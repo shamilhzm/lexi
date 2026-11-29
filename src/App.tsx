@@ -114,6 +114,8 @@ export default function App() {
   // The course level on view. Undefined is the learner's own (`studyLevel`), so a
   // bare `#/kurs` follows them as they move up.
   const [course, setCourse] = useState<CEFR | undefined>(boot.course);
+  // The unit open in the course, if any (`#/kurs/<level>/<unit>`).
+  const [unit, setUnit] = useState<string | undefined>(boot.unit);
   // A standalone run of one word-fact drill, opened by name from Blind spots.
   // Local state rather than a route: it is a scoped exercise set, which is not a
   // linkable thing, and it is always entered from the surface that motivated it.
@@ -286,6 +288,7 @@ export default function App() {
       setView(r.view);
       setWords(r.words);
       setCourse(r.course);
+      setUnit(r.unit);
       setTarget(r.target ?? (r.view === 'session' ? TODAY() : ALL));
     };
     window.addEventListener('hashchange', onHash);
@@ -296,14 +299,14 @@ export default function App() {
     if (fromHash.current) { fromHash.current = false; return; }
     // Which entries replace and which push, and why a word link keeps its hash
     // while its entry is open: `hashWrite` in route.ts, where they are tested.
-    const w = hashWrite(location.hash, toHash(view, target, words, course), { view, linkOpen: !!link });
+    const w = hashWrite(location.hash, toHash(view, target, words, course, unit), { view, linkOpen: !!link });
     // `replaceState` fires no `hashchange`, so it needs no `selfWrote`.
     if (w.settle) history.replaceState(history.state, '', location.pathname + location.search + w.settle);
     if (!w.hash) return;
     selfWrote.current = true;
     if (w.replace) location.replace(w.hash);
     else location.hash = w.hash;
-  }, [view, target, words, course, link]);
+  }, [view, target, words, course, unit, link]);
 
   /** Study a specific scope — a deck, a sector, a list of ids from a text. */
   const study = (t: Target) => {
@@ -327,7 +330,7 @@ export default function App() {
     if (v === 'session') setTarget(TODAY());
     if (v === 'words') setWords({ level: 'index' });
     // The course opens at the learner's own level, as the tab opens Themen at its index.
-    if (v === 'kurs') setCourse(undefined);
+    if (v === 'kurs') { setCourse(undefined); setUnit(undefined); }
     // The tab you are already on, pressed again, goes to the top — the feed
     // otherwise resumes where you were (see `Feed`'s `kept`).
     if (v === 'feed' && view === 'feed') forgetFeedPosition();
@@ -488,7 +491,12 @@ export default function App() {
                         // a session they just finished.
                         onPlacement={() => { location.replace('#/placement'); setView('placement'); }}
                         onPick={() => go('words')}
-                        onKurs={() => go('kurs')}
+                        // From a unit's lesson, back to that unit; from Heute, the course.
+                        onKurs={(l, u) => {
+                          if (!l && origin === 'kurs') { returnTo('kurs'); return; }
+                          go('kurs');
+                          if (l) { setCourse(l); setUnit(u); }
+                        }}
                         onBack={origin && BACK_TO[origin] ? () => returnTo(origin) : undefined}
                         backTo={origin ? BACK_TO[origin] : undefined}
                         onProfile={() => go('profile')}
@@ -496,7 +504,10 @@ export default function App() {
                     )}
                     {view === 'kurs' && (
                       <Suspense fallback={<div className="grid place-items-center min-h-[240px] text-dim">Loading…</div>}>
-                        <Kurs level={course ?? studyLevel()} onLevel={setCourse} onStudy={study} onToday={() => go('session')} />
+                        <Kurs level={course ?? studyLevel()} unit={unit}
+                          onLevel={(l) => { setCourse(l); setUnit(undefined); }}
+                          onUnit={(u) => { setCourse((c) => c ?? studyLevel()); setUnit(u); }}
+                          onStudy={study} onToday={() => go('session')} onSettings={() => go('settings')} />
                       </Suspense>
                     )}
                     {view === 'words' && <Words route={words} onNavigate={setWords} onStudy={study} onText={() => go('text')} />}
@@ -507,7 +518,7 @@ export default function App() {
                     {view === 'progress' && (
                       <Progress onStudy={study} onDrill={setDrill} onPlacement={() => go('placement')}
                         onOpenGroup={(g) => { setWords(g ? { level: 'group', group: g } : { level: 'index' }); setView('words'); }}
-                        onCourse={(l) => { setCourse(l); setView('kurs'); }} />
+                        onCourse={(l) => { setCourse(l); setUnit(undefined); setView('kurs'); }} />
                     )}
                     {view === 'exam' && (
                       <Suspense fallback={<div className="grid place-items-center min-h-[240px] text-dim">Loading…</div>}>

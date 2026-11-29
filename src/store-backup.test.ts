@@ -35,6 +35,16 @@ describe('exportData', () => {
     expect(b.settings['lexi.quiz.v1']).toBeDefined();
   });
 
+  it('carries the course: films watched and chapters read (2026-11-28)', async () => {
+    localStorage.setItem('lexi.films.v1', JSON.stringify(['a1-artikel']));
+    localStorage.setItem('lexi.kurs.v1', JSON.stringify({ read: { 'a1-hallo': 1 } }));
+    const store = await import('./store.ts');
+    await store.hydrate();
+    const b = JSON.parse(store.exportData());
+    expect(JSON.parse(b.settings['lexi.films.v1'])).toEqual(['a1-artikel']);
+    expect(JSON.parse(b.settings['lexi.kurs.v1']).read['a1-hallo']).toBe(1);
+  });
+
   it('carries the reader’s state', async () => {
     // 'lexi.ai.v1' (provider and model) left the list with bring-your-own-key, 2026-10-04.
     for (const k of ['lexi.news.topics.v1', 'lexi.reading.v1', 'lexi.savedfrom.v1', 'lexi.journal.v1']) {

@@ -147,6 +147,10 @@ describe('the course', () => {
       expect(toHash(r.view, r.target, r.words, r.course)).toBe(h);
     }
     expect(parseHash('#/kurs/b2').course).toBe('B2');
+    expect(parseHash('#/kurs/A1/a1-hallo')).toEqual({ view: 'kurs', words: { level: 'index' }, course: 'A1', unit: 'a1-hallo' });
+    // A unit needs its level, and an id that looks like one.
+    expect(parseHash('#/kurs/A1/<script>').unit).toBeUndefined();
+    expect(parseHash('#/kurs/D7/a1-hallo').unit).toBeUndefined();
     // An unknown level is the learner's own, not a 404.
     expect(parseHash('#/kurs/D7')).toEqual({ view: 'kurs', words: { level: 'index' }, course: undefined });
   });
@@ -245,6 +249,9 @@ describe('what the address bar does (hashWrite)', () => {
     expect(hashWrite('#/progress', '#/kurs/A2', { view: 'kurs', linkOpen: false })).toEqual({ hash: '#/kurs/A2', replace: false });
     // An old link, rewritten to where the course lives now, is one place, not two.
     expect(hashWrite('#/words/kurs/B1', '#/kurs/B1', { view: 'kurs', linkOpen: false })).toEqual({ hash: '#/kurs/B1', replace: true });
+    // A unit is a step: Back leaves it for its level.
+    expect(hashWrite('#/kurs/A1', '#/kurs/A1/a1-hallo', { view: 'kurs', linkOpen: false })).toEqual({ hash: '#/kurs/A1/a1-hallo', replace: false });
+    expect(hashWrite('#/kurs/A1/a1-hallo', '#/kurs/A1', { view: 'kurs', linkOpen: false })).toEqual({ hash: '#/kurs/A1', replace: true });
     expect(hashWrite('#/words', '#/words', { view: 'words', linkOpen: false })).toEqual({});
   });
 });

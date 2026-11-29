@@ -72,6 +72,17 @@ export type Beat =
   /** The hand-off to the unit's words. */
   | { kind: 'outro'; line: string };
 
+/** What the course knows about a film without its beats *(2026-11-29)*: generated
+ *  into `data/course-index.ts`, so drawing a unit never loads the films. The beats
+ *  load when a film is about to play (`load.ts`). */
+export interface FilmIndex {
+  id: string;
+  title: string;
+  minutes: number;
+  /** Every card term the beats name, in order, before any corpus lookup. */
+  terms: readonly string[];
+}
+
 export interface Film {
   id: string;
   title: string;

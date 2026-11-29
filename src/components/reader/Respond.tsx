@@ -11,7 +11,7 @@
 // Feedback needs an AI key and never marks anything: no score, no FSRS grade, no
 // effect on any number in the app. What is kept is the writing itself, in the
 // learner's journal, because having written is the point.
-import { useRef, useState } from 'react';
+import { useRef, useState, type ReactNode } from 'react';
 import { Sparkles, Loader2, Check } from 'lucide-react';
 import UmlautBar from '../UmlautBar.tsx';
 import { aiReady, aiConsented, correctWriting, AiError } from '../../lib/ai.ts';
@@ -26,12 +26,22 @@ const KIND_LABEL: Record<string, string> = {
 };
 const pill = 'tap-44 inline-flex items-center gap-1.5 rounded-full px-4 h-11 text-sm font-semibold active:scale-95 transition disabled:opacity-40';
 
-export default function Respond({ articleId, title, targets, onSettings }: {
+export default function Respond({ articleId, title, targets, onSettings, kicker = 'Your turn', heading = 'Was denkst du?',
+  intro, placeholder = 'Ich finde, dass …', limit = 3, rows = 4 }: {
   articleId: string;
   title: string;
   /** Words from this article worth trying to use — headwords, article stripped. */
   targets: string[];
   onSettings: () => void;
+  /** The course's writing task sets its own task (2026-11-28); the article's
+   *  write-back keeps these defaults. */
+  kicker?: string;
+  heading?: string;
+  intro?: ReactNode;
+  placeholder?: string;
+  /** How many words to suggest. */
+  limit?: number;
+  rows?: number;
 }) {
   const [text, setText] = useState('');
   const [state, setState] = useState<'idle' | 'checking' | 'saved'>('idle');
@@ -43,7 +53,7 @@ export default function Respond({ articleId, title, targets, onSettings }: {
   /** The first correction for a provider waits for a yes (lib/ai.ts, *consent*). */
   const [askingAi, setAskingAi] = useState(false);
   const box = useRef<HTMLTextAreaElement>(null);
-  const words = targets.slice(0, 3);
+  const words = targets.slice(0, limit);
   // A stem test, not a word test: *Konzept* is used in *Konzepte*. Plain string
   // search — the word is learner-facing data, never a pattern (LESSONS, Class 12).
   const used = (w: string) => text.toLowerCase().includes(w.toLowerCase().slice(0, Math.max(4, w.length - 2)));
@@ -74,11 +84,13 @@ export default function Respond({ articleId, title, targets, onSettings }: {
 
   return (
     <section aria-labelledby="respond-h" className="mt-10 border-t border-line pt-6">
-      <p className="font-semibold text-2xs uppercase tracking-widest text-accent">Your turn</p>
-      <h2 id="respond-h" lang="de" translate="no" className="headword text-2xl font-bold mt-1">Was denkst du?</h2>
-      <p className="text-sm text-dim mt-1">
-        Two to four sentences in German about what you just read: your opinion, a question, what it means for you.
-      </p>
+      <p className="font-semibold text-2xs uppercase tracking-widest text-accent">{kicker}</p>
+      <h2 id="respond-h" lang="de" translate="no" className="headword text-2xl font-bold mt-1">{heading}</h2>
+      {intro ?? (
+        <p className="text-sm text-dim mt-1">
+          Two to four sentences in German about what you just read: your opinion, a question, what it means for you.
+        </p>
+      )}
       {words.length > 0 && (
         <p className="mt-3 flex flex-wrap items-center gap-1.5 text-xs text-dim">
           Try to use
@@ -95,11 +107,11 @@ export default function Respond({ articleId, title, targets, onSettings }: {
         ref={box}
         value={text}
         onChange={(e) => { setText(e.target.value); if (state === 'saved') setState('idle'); }}
-        rows={4}
+        rows={rows}
         lang="de" translate="no"
         spellCheck={false}
         aria-label="Your response in German"
-        placeholder="Ich finde, dass …"
+        placeholder={placeholder}
         className="mt-3 w-full rounded-xl bg-panel2 border border-line p-3.5 text-base leading-relaxed focus:border-accent focus:outline-none"
       />
       <div className="mt-2"><UmlautBar targetRef={box} value={text} onChange={setText} /></div>

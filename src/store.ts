@@ -2263,8 +2263,8 @@ const SETTING_KEYS = [
   'lexi.onboarded.v1', 'lexi.retention.v1', 'lexi.hdvoice.v1', 'lexi.theme.v1',
   'lexi.profile.name.v1', 'lexi.interests.v1', 'lexi.flags.v1', 'lexi.goal.v1',
   'lexi.focus.v1', 'lexi.pace.v1',
-  // The course: films watched (2026-11-19).
-  'lexi.films.v1',
+  // The course: films watched (2026-11-19), chapters read (2026-11-28).
+  'lexi.films.v1', 'lexi.kurs.v1',
   // The exam room's sittings and short-test bests (restored 2026-11-26). A sitting
   // is an afternoon of the learner's own work — the letter they wrote is in it.
   // Literal keys, not imports: lib/exam-store.ts is a lazy chunk.

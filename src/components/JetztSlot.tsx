@@ -102,7 +102,7 @@ export default function JetztSlot({ onOpen, onSaved, onAnnounce }: {
   onAnnounce: (message: string) => void;
 }) {
   const v = useStore();
-  const tz = useMemo(timeZone, []);
+  const tz = useMemo(() => timeZone(), []);
   const now = useMinute();
   const mo = momentOf(now, tz);
   const [placed] = useState(() => momentOf(new Date(), tz));

@@ -112,9 +112,12 @@ describe('headwordEvidence — a lowercase token cannot be the noun that claims 
     expect(headwordEvidence(m3, TAUSEND_NUM, 'Das Fahrrad kostet fast tausend Euro.').ok).toBe(true);
   });
 
+  // Since 2026-11-28 the matcher reads the lowercase token as the numeral itself
+  // (rule 4c: a small letter mid-sentence is anything but a noun), so the noun is
+  // not found at all. The verdict is the same refusal; only its reason moved.
   it('still refuses the noun for that same lowercase token', () => {
     expect(headwordEvidence(m3, TAUSEND_N, 'Das Fahrrad kostet fast tausend Euro.'))
-      .toEqual({ ok: false, why: 'miscased', token: 'tausend' });
+      .toEqual({ ok: false, why: 'absent' });
   });
 
   it('credits the noun where the token is capitalised', () => {

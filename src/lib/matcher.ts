@@ -178,8 +178,10 @@ const TIME_NOUNS = new Set([
  *  reached *Ärztin*. German capitalises every noun, so that is not an edge case. */
 const UMLAUT: Record<string, string> = { a: 'ä', o: 'ö', u: 'ü', A: 'Ä', O: 'Ö', U: 'Ü' };
 const umlautStem = (s: string) => s.replace(/([aouAOU])(?!.*[aouAOU])/, (m) => UMLAUT[m] ?? m);
-// Adjective endings, longest first, so "schärfere" strips "ere" before "e".
-const ADJ_SUFFIXES = ['eren', 'erem', 'erer', 'eres', 'sten', 'ere', 'ste', 'en', 'em', 'er', 'es', 'e'];
+// Adjective endings, longest first, so "schärfere" strips "ere" before "e". The
+// superlative takes -est- after -t, -d, -s, -ß, -z *(2026-11-28)*: *die bekannteste*,
+// *ihr ältester Sohn*, *die neueste Version* resolved to nothing.
+const ADJ_SUFFIXES = ['esten', 'estem', 'ester', 'estes', 'eren', 'erem', 'erer', 'eres', 'sten', 'este', 'ere', 'ste', 'en', 'em', 'er', 'es', 'e'];
 
 /** The plural **surface form** a card describes, or `null` when it describes none.
  *
@@ -375,6 +377,12 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
    *  noun when a verb won the shared spelling — *die Verdächtigen* / *verdächtigen*. */
   const nounIndex = new Map<string, Word>();
   const addNoun = (k: string, w: Word) => { if (k && w.pos === 'noun' && !nounIndex.has(k)) nounIndex.set(k, w); };
+  /** Every card's own headword, split by class *(2026-11-28)*: a noun's, and any
+   *  other word's. `index` is first-wins across classes, so *gerade* went to
+   *  *die Gerade* and *Link* to the adjective *link*; rules 4b and 4c ask these
+   *  when the capital says which class the token is. */
+  const nounHead = new Map<string, Word>();
+  const plainHead = new Map<string, Word>();
 
   // Separable verbs, keyed by the *stem* token with the particle recorded beside it.
   // `conjugate('anrufen')` yields "rufe an" — a two-token string that single-token
@@ -463,9 +471,25 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     if (w.gender === 'das' && verbHeads.has(k)) continue;
     if (!headwordOf.has(k)) headwordOf.set(k, w);
   }
+  // A preposition card written with its case heads the bare preposition when no
+  // card is headed by it *(2026-11-28)*. *wegen + G* has no plain *wegen* card, so
+  // every *wegen der Inflation* went to the dative plural of *der Weg*. Where a
+  // plain card exists (*während*, *statt*, *dank*) it keeps the token.
+  const caseHead = (w: Word) => w.pos === 'preposition'
+    ? stripArticle(w.term).toLowerCase().match(/^(\S+) \+ [gda](?:\/[gda])?$/)?.[1] : undefined;
+  for (const w of corpus) {
+    const h = caseHead(w);
+    if (h && !headwordOf.has(h) && !verbHeads.has(h)) headwordOf.set(h, w);
+  }
   for (const w of corpus) {
     add(w.term.toLowerCase(), w);
     add(stripArticle(w.term).toLowerCase(), w);
+    { const h = caseHead(w); if (h && headwordOf.get(h) === w) add(h, w); }
+    {
+      const head = stripArticle(w.term).trim().toLowerCase();
+      const into = w.pos === 'noun' ? nounHead : plainHead;
+      if (head && !head.includes(' ') && !into.has(head)) into.set(head, w);
+    }
     for (const pl of pluralForms(w.term, w.plural)) {
       const k = pl.toLowerCase();
       const theirs = headwordOf.get(k);
@@ -763,6 +787,9 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   /** Articles and contractions that cannot stand before a plural noun (rule 4b). */
   const SINGULAR_ARTICLE = new Set(['das', 'dem', 'vom', 'zum', 'beim', 'im', 'ins', 'am', 'ans', 'aufs',
     'einem', 'keinem', 'meinem', 'deinem', 'seinem', 'ihrem', 'unserem', 'eurem', 'diesem', 'jedem', 'dieses', 'jedes']);
+  /** Prepositions without an article in them: a determiner never reaches across one. */
+  const PREP_STOP = new Set(['in', 'an', 'auf', 'aus', 'bei', 'mit', 'nach', 'von', 'zu', 'für', 'über', 'unter', 'vor',
+    'hinter', 'neben', 'zwischen', 'durch', 'gegen', 'ohne', 'um', 'seit', 'bis', 'wegen', 'trotz', 'während', 'statt']);
   /** …and the ones that can, which cancel the singular reading when both are near. */
   const PLURAL_CAPABLE = new Set(['die', 'den', 'der', 'keine', 'meine', 'deine', 'seine', 'ihre', 'unsere', 'eure', 'diese', 'alle', 'viele', 'zwei', 'drei']);
   /** What stands directly after a sentence-opening imperative (rule 4e): a
@@ -780,7 +807,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     for (const suf of ADJ_SUFFIXES) {
       if (lc.length - suf.length < 3 || !lc.endsWith(suf)) continue;
       const stem = lc.slice(0, -suf.length);
-      const w = adjIndex.get(stem) ?? adjIndex.get(deUmlaut(stem)) ?? adjIndex.get(`${stem}e`);
+      const w = adjIndex.get(stem) ?? adjIndex.get(deUmlaut(stem)) ?? adjIndex.get(`${stem}e`)
+        // An adjective in -er or -el drops that e before an ending *(2026-11-28)*:
+        // *teuer → teure*, *dunkel → dunkle*, *flexibel → flexible*.
+        ?? (/[lr]$/.test(stem) ? adjIndex.get(`${stem.slice(0, -1)}e${stem.slice(-1)}`) : undefined);
       if (w) return w;
     }
     return null;
@@ -891,7 +921,11 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     //    singular article. A noun whose headword *is* the token (*am Morgen*, *das
     //    Essen*) keeps it: that is the singular itself.
     if (direct && direct.pos !== 'noun' && pos > 0 && tok[0] !== tok[0].toLowerCase()) {
-      const noun = nounIndex.get(lc);
+      // A noun's own headword counts too: *den Link* is `der Link` and not the
+      // adjective `link` that won the spelling (2026-11-28).
+      const noun = nounIndex.get(lc) ?? nounHead.get(lc)
+        // …and a dative plural, *auf allen Wegen*, now that *wegen* is a preposition's.
+        ?? (/[^n]en$/.test(lc) ? nounIndex.get(lc.slice(0, -1)) : undefined);
       if (noun) {
         const isHeadword = stripArticle(noun.term).trim().toLowerCase() === lc;
         // The *nearest* determiner decides (*den Kindern das Bremsen*: `das`, not
@@ -902,6 +936,9 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         const last = before[before.length - 1] ?? '';
         if (last.length > 3 && last.endsWith('es') && !PLURAL_CAPABLE.has(last)) singular = true;
         for (let k = before.length - 1; k >= Math.max(0, before.length - 3) && !singular; k--) {
+          // A preposition closes the search *(2026-11-28)*: in *das Jahr in Zahlen*
+          // the `das` is the article of *Jahr*, and *Zahlen* went to the verb.
+          if (PREP_STOP.has(before[k])) break;
           if (PLURAL_CAPABLE.has(before[k])) break;
           if (SINGULAR_ARTICLE.has(before[k])) singular = true;
         }
@@ -926,6 +963,12 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       const nounNext = !!next && next[0] !== next[0].toLowerCase();
       if (adj && (!verb || nounNext)) return adj;
       if (verb) return verb;
+      // Nor only an adjective or a verb *(2026-11-28)*: an adverb, particle or
+      // preposition spelled like a noun. *Ich war gerade beim Arzt* is the adverb,
+      // not *die Gerade*; *Was ist los?* is not *das Los*; *dank seiner Hilfe* is
+      // not *der Dank*.
+      const plain = plainHead.get(lc);
+      if (plain) return plain;
     }
     // 4d. The sentence-initial half of 4c *(2026-10-16)*. Position 0 is capitalised
     //    whatever the class, so *Moderne Geräte*, *Leere Flaschen*, *Schwangere
@@ -1119,7 +1162,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     const sentB: boolean[] = new Array(n).fill(false);  // a sentence starts at token j
     const clauseB: boolean[] = new Array(n).fill(false);
     for (let j = 1; j < n; j++) {
-      const gap = gapBefore(j);
+      // Punctuation *inside a number* is not a boundary: *um 10:30 Uhr*, *9.15 Uhr*,
+      // *11,40 Euro*. Read as one, the colon closed the clause after *um*, and
+      // «Er kommt um 10:30 Uhr in Berlin an» became *umkommen*, to die (2026-11-28).
+      const gap = gapBefore(j).replace(/(\d)[.:,](?=\d)/g, '$1');
       const newline = /\n/.test(gap);
       const run = lineWords[j - 1] + 1;                 // words on the line that this gap ends
       sentB[j] = /[.!?;]/.test(gap) || (newline && run <= 3);

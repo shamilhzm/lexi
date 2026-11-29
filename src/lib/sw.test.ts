@@ -372,6 +372,29 @@ describe('the cache holds one build, and all of it', () => {
     ].sort());
   });
 
+  // The course names its chapters and films from its own chunk, not the entry
+  // (`stories/load.ts`, `films/load.ts`). A deploy that changed neither must not
+  // take them from a learner who read them online and opens them offline.
+  it('a chunk named only by a cached chunk survives a new shell, and is never fetched ahead', async () => {
+    const build = { ...BUILD_2, '/assets/index-NEWentry.js': 'import("./Kurs-CRUQpwuC.js");' };
+    const sw = load(server(build));
+    sw.cache.store.set('./index.html', basic(new Response(SHELL('index-OLDentry.js', 'index-OLDstyle.css'),
+      { headers: { ETag: '"b1"', 'Content-Type': 'text/html' } })));
+    const js = (text: string) => basic(new Response(text, { headers: { 'Content-Type': 'text/javascript' } }));
+    sw.cache.store.set(`${ORIGIN}/assets/Kurs-CRUQpwuC.js`, js('import("./a1-Q_uws24X.js");import("./films-DBcSYUID.js");import("./c2-B191QFDg.js")'));
+    sw.cache.store.set(`${ORIGIN}/assets/a1-Q_uws24X.js`, js('export const A1=[]'));
+    sw.cache.store.set(`${ORIGIN}/assets/films-DBcSYUID.js`, js('export const FILMS=[]'));
+    sw.cache.store.set(`${ORIGIN}/assets/a1-OLDchunk1.js`, js('export const A1=[]'));
+    await sw.request('/', { mode: 'navigate' });
+    await sw.settle();
+    const assets = (await sw.cache.keys()).filter((k) => k.includes('/assets/'));
+    expect(assets).toContain(`${ORIGIN}/assets/a1-Q_uws24X.js`);
+    expect(assets).toContain(`${ORIGIN}/assets/films-DBcSYUID.js`);
+    expect(assets).not.toContain(`${ORIGIN}/assets/a1-OLDchunk1.js`);
+    // c2 was named but never cached: it stays unfetched.
+    expect(sw.fetches).not.toContain(`${ORIGIN}/assets/c2-B191QFDg.js`);
+  });
+
   it('an unchanged shell prunes nothing', async () => {
     const sw = load(server(BUILD_2, '"same"'));
     sw.cache.store.set('./index.html', basic(new Response(BUILD_2.shell, { headers: { ETag: '"same"' } })));

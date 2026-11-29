@@ -49,22 +49,26 @@ where each beat gets its facts. Read both before you add a beat.
 ## Linking and checking
 
 1. Set `film: '<id>'` on its unit in `src/data/course.ts`.
-2. `npm test`. `src/films/films.test.ts` checks the contract: named cards exist; gender
+2. `node scripts/course-index.ts --write`. The course reads a film's title, length and
+   cards from the generated `data/course-index.ts`, not from `films.ts`, so the beats
+   can load lazily. `films.test.ts` fails while the index is stale. Run it again after
+   changing a chapter in `src/data/stories/` too.
+3. `npm test`. `src/films/films.test.ts` checks the contract: named cards exist; gender
    beats ask only about nouns; plurals exist and start with *die*; traps are in
    `lib/falseFriends.ts`; patterns hold; compounds take the last part's article;
    examples quote real sentences; choices are answerable; the beat count is right; no
    card is taught in two units.
-3. `node scripts/course-plan.ts --write` regenerates the plan table in
+4. `node scripts/course-plan.ts --write` regenerates the plan table in
    `docs/COURSE.md`, so the doc can't drift from `course.ts`.
-4. **Play it on the iPhone simulator** (see `lexi-persona-drive`) at
-   `#/kurs/<level>` (Üben's *Kurs* half since 2026-11-27). Three layout defects in the first films were found only that
+5. **Play it on the iPhone simulator** (see `lexi-persona-drive`) at
+   `#/kurs/<level>/<unit>` (Üben's *Kurs* half since 2026-11-27). Three layout defects in the first films were found only that
    way: wrapped pairs overlapping, *Weiter* hidden under the tab bar, and a tap freezing
    the slide-in.
 
 ## Hand-off
 
 ```bash
-git add src/films src/data/course.ts docs/COURSE.md docs/CHANGELOG.md
+git add src/films src/data/course.ts src/data/course-index.ts docs/COURSE.md docs/CHANGELOG.md
 ```
 ```bash
 git commit -m "<the film or unit, and the idea it explains>"

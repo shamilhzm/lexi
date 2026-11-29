@@ -197,10 +197,10 @@ export function headwordEvidence(matcher: Matcher, card: Word, de: string): Evid
     // Found authoring the A1 numeral `tausend`: the noun `die Tausend` owns the
     // key (the index is lowercased, correctly, for reading) so every example
     // written for the numeral was refused, and `hundert` is an A1 number card
-    // while `tausend` could not be written at all. The matcher is deliberately
-    // untouched — for *reading*, first-wins on a shared surface form is a separate
-    // question with its own trade-offs — but a gate that cannot tell a numeral
-    // from a noun blocks work it has no business blocking.
+    // while `tausend` could not be written at all. A gate that cannot tell a
+    // numeral from a noun blocks work it has no business blocking. Since 2026-11-28
+    // the matcher reads such a token as the non-noun itself (rule 4c), so this is
+    // now a backstop for a card the matcher's head maps do not reach.
     if (card.pos !== 'noun') {
       const own = stripArticle(card.term).replace(/^sich\s+/i, '').trim().toLowerCase();
       if (own && !/\s/.test(own)) {

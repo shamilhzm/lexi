@@ -30,9 +30,9 @@ const show = (w: Word) => {
 for (const id of ids) {
   const u = UNIT_BY_ID.get(id);
   if (!u) { console.log(`?? ${id}`); continue; }
-  console.log(`\n== ${u.id} · ${u.title} · ${u.focus} · ${u.sectors.join(', ')} · ${(u.levels ?? [u.level]).join('/')}`);
+  console.log(`\n== ${u.id} · ${u.title} · ${u.focus} · ${u.sectors.join(', ')} · ${u.level}`);
   if (pool) {
-    const levels = new Set(u.levels ?? [u.level]);
+    const levels = new Set([u.level]);
     const ws = u.sectors.flatMap((s) => WORDS_BY_SECTOR.get(s) ?? []).filter((w) => levels.has(w.level));
     const rank = (w: Word) => freqRankOf(w.id) ?? Number.MAX_SAFE_INTEGER;
     for (const w of [...new Map(ws.map((w) => [w.id, w])).values()].sort((a, b) => rank(a) - rank(b))) console.log(show(w));

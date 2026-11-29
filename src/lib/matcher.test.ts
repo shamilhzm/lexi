@@ -71,6 +71,81 @@ describe('buildMatcher — verbs in real sentences', () => {
     expect(inSentence('Ich rufe laut. Fang an!', 'rufe')).toBe('rufen');
   });
 
+  it('does not read punctuation inside a number as the end of a clause', () => {
+    // «Er kommt um 10:30 Uhr an» was *umkommen*, to die: the colon in the time
+    // closed the clause, so *um* sat at its end and looked like the particle.
+    const t: Word[] = [
+      w({ id: 'v:ankommen', term: 'ankommen', pos: 'verb' }),
+      w({ id: 'v:umkommen', term: 'umkommen', pos: 'verb' }),
+      w({ id: 'v:kommen', term: 'kommen', pos: 'verb' }),
+    ];
+    const tm = buildMatcher(t);
+    const read = (s: string) => tm.annotate(s).find((x) => x.isWord && x.text === 'kommt')?.word?.term;
+    expect(read('Er kommt um 10:30 Uhr in Berlin an.')).toBe('ankommen');
+    expect(read('Er kommt um 9.15 Uhr in Berlin an.')).toBe('ankommen');
+    expect(read('Er kommt um 10 Uhr an.')).toBe('ankommen');
+  });
+
+  it('lets the capital decide between a noun and another word spelled the same (2026-11-28)', () => {
+    // `index` is first-wins across classes: *Ich war gerade beim Arzt* was
+    // *die Gerade*, a straight line, and *Klick auf den Link* the adjective *link*.
+    // German capitalises every noun and nothing else mid-sentence.
+    const t: Word[] = [
+      w({ id: 'n:gerade', term: 'die Gerade', pos: 'noun', gender: 'die' }),
+      w({ id: 'adv:gerade', term: 'gerade', pos: 'adverb' }),
+      w({ id: 'n:los', term: 'das Los', pos: 'noun', gender: 'das' }),
+      w({ id: 'adv:los', term: 'los', pos: 'adverb' }),
+      w({ id: 'adj:link', term: 'link', pos: 'adjective' }),
+      w({ id: 'n:link', term: 'der Link', pos: 'noun', gender: 'der' }),
+      w({ id: 'adv:mal', term: 'mal', pos: 'adverb' }),
+      w({ id: 'n:mal', term: 'das Mal', pos: 'noun', gender: 'das' }),
+    ];
+    const tm = buildMatcher(t);
+    const read = (s: string, tok: string) => tm.annotate(s).find((x) => x.isWord && x.text === tok)?.word?.id;
+    expect(read('Ich war gerade beim Arzt.', 'gerade')).toBe('adv:gerade');
+    expect(read('Was ist denn los?', 'los')).toBe('adv:los');
+    expect(read('Klick bitte auf den Link.', 'Link')).toBe('n:link');
+    expect(read('Wir haben uns das erste Mal gesehen.', 'Mal')).toBe('n:mal');
+    expect(read('Komm mal her.', 'mal')).toBe('adv:mal');
+    // A sentence's first word is capitalised whatever it is, so it proves nothing.
+    expect(read('Gerade ist die Linie.', 'Gerade')).toBe('n:gerade');
+  });
+
+  it('reads an adjective in -er or -el that dropped its e, and a superlative in -est- (2026-11-28)', () => {
+    const t: Word[] = [
+      w({ id: 'adj:teuer', term: 'teuer', pos: 'adjective' }),
+      w({ id: 'adj:dunkel', term: 'dunkel', pos: 'adjective' }),
+      w({ id: 'adj:alt', term: 'alt', pos: 'adjective' }),
+      w({ id: 'adj:bekannt', term: 'bekannt', pos: 'adjective' }),
+    ];
+    const tm = buildMatcher(t);
+    const read = (s: string, tok: string) => tm.annotate(s).find((x) => x.isWord && x.text === tok)?.word?.id;
+    expect(read('Das sind teure Schuhe.', 'teure')).toBe('adj:teuer');
+    expect(read('In dem dunklen Zimmer war es still.', 'dunklen')).toBe('adj:dunkel');
+    expect(read('Ihr ältester Sohn wird bald zwanzig.', 'ältester')).toBe('adj:alt');
+    expect(read('Das ist die bekannteste Straße.', 'bekannteste')).toBe('adj:bekannt');
+  });
+
+  it('reads wegen as the preposition, and stops an article at a preposition (2026-11-28)', () => {
+    // *wegen + G* had no plain *wegen* card, so every *wegen* was the dative plural
+    // of *der Weg*; and in *das Jahr in Zahlen* the `das` of *Jahr* sent *Zahlen*
+    // to the verb, as if it were a nominalised infinitive.
+    const t: Word[] = [
+      w({ id: 'n:weg', term: 'der Weg', pos: 'noun', gender: 'der', plural: 'die Wege' }),
+      w({ id: 'p:wegen', term: 'wegen + G', pos: 'preposition' }),
+      w({ id: 'v:zahlen', term: 'zahlen', pos: 'verb' }),
+      w({ id: 'n:zahl', term: 'die Zahl', pos: 'noun', gender: 'die', plural: 'die Zahlen' }),
+      w({ id: 'n:jahr', term: 'das Jahr', pos: 'noun', gender: 'das', plural: 'die Jahre' }),
+    ];
+    const tm = buildMatcher(t);
+    const read = (s: string, tok: string) => tm.annotate(s).find((x) => x.isWord && x.text === tok)?.word?.id;
+    expect(read('Wir bleiben wegen des Regens zu Hause.', 'wegen')).toBe('p:wegen');
+    expect(read('Wegen des Regens bleiben wir zu Hause.', 'Wegen')).toBe('p:wegen');
+    expect(read('Auf allen Wegen lag Schnee.', 'Wegen')).toBe('n:weg');
+    expect(read('Das Jahr in Zahlen.', 'Zahlen')).toBe('n:zahl');
+    expect(read('Wir müssen die Miete zahlen.', 'zahlen')).toBe('v:zahlen');
+  });
+
   it('resolves the zu-infinitive of a separable verb', () => {
     expect(inSentence('Ich habe versucht, dich anzurufen.', 'anzurufen')).toBe('anrufen');
   });

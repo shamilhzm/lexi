@@ -55,11 +55,11 @@ import type { Target, Word, CEFR } from '../types.ts';
 const KursBand = lazy(() => import('./Kurs.tsx').then((m) => ({ default: m.KursBand })));
 /** The band, or nothing: if the course chunk cannot load (offline after a deploy),
  *  the recap stays whole. */
-function NextInKurs({ onKurs }: { onKurs: () => void }) {
+function NextInKurs({ onKurs }: { onKurs: (level?: CEFR, unit?: string) => void }) {
   return (
     <ErrorBoundary resetKey="kurs-band" fallback={null}>
       <Suspense fallback={<div className="min-h-[106px] mb-5" />}>
-        <KursBand bleed={false} onOpen={() => onKurs()} />
+        <KursBand bleed={false} onOpen={(l, u) => onKurs(l, u)} />
       </Suspense>
     </ErrorBoundary>
   );
@@ -135,7 +135,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
     onPick: () => void;
     /** The other half of Üben, the course. Offered on the day's own queue only: a
      *  scoped session has a way back instead. */
-    onKurs?: () => void;
+    onKurs?: (level?: CEFR, unit?: string) => void;
     /** Where a scoped session's Back arrow goes, and what it says — the surface
      *  that opened it (App keeps the origin). Absent: Themen, as before. */
     onBack?: () => void; backTo?: string;
@@ -1234,7 +1234,7 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
   { done: number; newLearned: number; retrieved: number; retrievedOk: number; drills: number; drillsOk: number; minedCount: number; comeback: { term: string; lapses: number } | null; firstRun: boolean; weakest?: string;
     composition?: RecapData['composition']; met: Word[]; onDone: () => void; onPick: () => void;
     /** The course's next unit, offered once the day's work is done. */
-    onKurs?: () => void;
+    onKurs?: (level?: CEFR, unit?: string) => void;
     onProfile: () => void;
     /** Offered from the first recap, once there is something to calibrate. */
     onPlacement?: () => void }) {
@@ -1352,7 +1352,7 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
  *  true thing to say to somebody who has served every review and spent the whole
  *  new-card budget. */
 function EmptyState({ target, scoped, onPick, onKurs }: {
-  target: Target; scoped: boolean; onPick: () => void; onKurs?: () => void;
+  target: Target; scoped: boolean; onPick: () => void; onKurs?: (level?: CEFR, unit?: string) => void;
 }) {
   const t = totals();
   return (

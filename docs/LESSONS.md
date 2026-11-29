@@ -2796,3 +2796,93 @@ to the data. The readout now reads `readiness()`.
 **Believed:** arrow keys would step the feed on the simulator, as they do in a desktop
 browser. **True:** they scrolled Safari, and the feed did not move. **Rule:** drive the
 feed on the simulator with swipes that start more than 4pt from an edge.
+
+## A time is not a clause *(added 2026-11-28)*
+
+**Believed:** the matcher's clause boundaries were punctuation, and punctuation was
+punctuation. **True:** the colon in *10:30* closed the clause, so in «Er kommt um 10:30
+Uhr in Berlin an» the *um* sat at the clause's end, looked like a particle, and *kommt*
+was read as *umkommen*, to die. The first course chapter that sent a train somewhere
+found it. **Rule:** a digit-to-digit `:`, `.` or `,` (*10:30*, *9.15*, *11,40*) is part of a
+number, not a boundary. `matcher.test.ts` holds all three.
+
+## A name can be read as two words *(added 2026-11-28)*
+
+**Believed:** a declared name was excluded from the reading meter. **True:** only when
+no card matched it, and *Hoffmann* and *Plagwitz* matched as compounds (*Mann*,
+*Witz*), so they counted as German the learner should know. **Rule:** a declared name
+that resolves only as a compound is a name. A name that is a word outright (*Koch*)
+still counts, so the serial's people are given names no card spells: the teacher is
+*Albers*, not *Wolf*.
+
+## The capital is the class *(added 2026-11-28)*
+
+**Believed:** where two cards share a spelling, the matcher's rules 4b and 4c chose
+between them. **True:** they only weighed nouns against verbs and adjectives, and
+first-wins settled everything else, so *Ich war gerade beim Arzt* was *die Gerade*, a
+straight line; *Was ist los?* was *das Los*; *Vielen Dank* was the preposition *dank*;
+*den Link* the adjective *link*. 250 tokens across 249 of the 27,037 example
+sentences, every one checked by hand and every one wrong before. A2 chapters written
+for the course found it. **Rule:** mid-sentence, a capital means a noun and a small
+letter means anything but. Rule 4b also asks a noun's own headword and 4c any other
+word's; the sentence's first word proves nothing. `matcher.test.ts` holds both.
+
+## A pattern card is also a word *(added 2026-11-28)*
+
+**Believed:** *wegen + G* was the card for *wegen*. **True:** the matcher indexed it
+only under its whole term, *wegen + g*, and no plain *wegen* card exists, so every
+*wegen* in the corpus went to the dative plural of *der Weg*: 112 tokens across 112 of
+the 27,037 example sentences. Its neighbour, *das Jahr in Zahlen*, sent *Zahlen* to the verb, because the article search for a nominalised
+infinitive reached past *in* to *Jahr*'s *das*. A B2 chapter on *wegen, trotz, während*
+found both. **Rule:** a preposition card written with its case heads the bare
+preposition when no other card does, and a determiner never reaches across a
+preposition. Together they moved 113 tokens, each checked by hand and each wrong
+before. `matcher.test.ts` holds both.
+
+## A reading fix moves the gate's reasons *(added 2026-11-29)*
+
+**Believed:** the matcher's capital-class fix was covered once `src/` passed. **True:**
+the authoring gate in `scripts/corpus/lib.ts` reads examples with the same matcher, and
+its test asserted *why* it refused the noun *die Tausend* in «kostet fast tausend Euro»:
+`miscased`, because the matcher used to hand the lowercase token to the noun. Rule 4c
+now hands it to the numeral, so the noun is `absent`. The refusal stood; only the reason
+moved, and only the full run showed it. **Rule:** after any matcher change, run the whole
+`npm test`, never a `src/` subset. Where a gate test fails on its reason alone, check that
+the verdict still holds before you update the expected reason.
+
+## What a thing was is read from git *(added 2026-11-29)*
+
+**Believed:** C1's Beruf route had been two units short of the Hochschule route, so the
+2026-11-28 pass "gave it the same weight". The first draft of COURSE.md said so.
+**True:** `git show HEAD:src/data/course.ts` has four units in each route, Kern, Beruf
+and Hochschule. What was unequal was the *naming*: the old COURSE.md gave the university
+route its exams (telc C1 Hochschule, DSH, TestDaF) and the work route only "telc C1, the
+workplace", which is the general exam, and the C1 page named neither. The claim came
+from the shape of the request, not from the files. **Rule:** a sentence about how
+something used to be is read from `git show HEAD:<file>` before it goes in a doc, the
+same as a number.
+
+## A chunk named by a chunk is out of the worker's sight *(added 2026-11-29)*
+
+**Believed:** prefetching the chapters and films from the Kurs page made the course
+readable offline once a learner had seen it online. **True:** `adoptShell` in
+`public/sw.js` keeps only the hashed files the new entry script and stylesheet name.
+The split put the chapters and films in chunks that only the Kurs chunk names
+(`grep -c a1-<hash>.js dist/assets/index-*.js` → 0), so every deploy deleted them, even
+a deploy that changed neither, and a learner offline after it was told the chapter
+"needs a connection the first time it opens", for a chapter they had already read.
+Before the split the same text sat inside the Kurs chunk, which the entry names, so it
+survived. Found while checking the docs' sentence "a course seen online reads offline".
+**Rule:** when code moves into a new lazy chunk, ask which file names it and whether
+the worker keeps what that file names. The worker now reads every kept chunk that is
+cached for the chunks it names, and `sw.test.ts` fails against the old worker.
+
+## A count is a set, not a product *(added 2026-11-29)*
+
+**Believed:** the committed course reached 1,248 cards, because it had 52 units and a
+unit taught 24, and the docs pass was about to say so. **True:** 1,220, counted as a
+set of card ids on a worktree of `HEAD`. A unit's film cards came before the cap,
+some sectors held fewer than 24 cards at the level, and no card was taught twice. The
+product was written down once, crossed a conversation summary, and arrived looking
+like a measurement. **Rule:** a number of things reached is counted as a set, by a
+script, and a "before" number is counted on a worktree of the commit it describes.

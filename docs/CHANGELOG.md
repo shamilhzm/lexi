@@ -11,11 +11,146 @@ it is already built.
 
 ---
 
+### 2026-11-28 · The course becomes a place to stay: every card, one serial, five parts a unit, and C1's three routes
+
+**Not deployed.** Built on `redesign/lexi-3` over `cb02bfe`, which is production. A
+push to `main` deploys, and that is the owner's call.
+
+**The board, convened** (BOARD.md). A Standard action across the course, with VISION
+edits the owner's request allowed in advance ("you have the freedom to rewrite any and
+every .md file"). Seats: the Principal and the six link governors, for a room that
+gained chapters, writing and tests. The Head of Curriculum, Film Director and Head of
+German (veto) took the course and its 14 new films. The Learning Scientist (veto)
+checked that only the lessons write FSRS. The Assessment Lead took the unit test,
+which is Prüfung's quiz and never writes FSRS. The Corpus Engineer took the matcher
+fixes. The Librarian and Legal & Licensing (veto) took the serial, which is written
+for Lexi, and the exams the C1 page names, with no affiliation claimed. The Registrar
+(veto), Lead Engineer and Safeguarding & DPO took the one new key, `lexi.kurs.v1`, which
+is in the backup. The Creative Director, Product Designer (veto), Inclusion Lead and
+Lesson Study Lead looked at it on the simulator. The Site Reliability Lead took the
+service worker, and the UX Writer, Clerk, QA Lead and People & Development also sat.
+No corpus file changed and no learner row was touched.
+
+**Every card is taught** (`unitCards`, `data/course.test.ts`). Each of the 11,582
+cards has exactly one home unit at its own level and one lesson in it. Until now a
+unit taught about 24 cards, and the course reached 1,220. A card goes to the unit that
+names it (its terms, its film, its chapter), else to the unit that lists its sector,
+else to the unit that claims the sector's theme (`data/themes.ts`). A building block
+with no situation (*machen*, *trotzdem*) goes where the serial first uses it, and the
+rest are dealt across the level, commonest first. A unit's cards are cut into lessons
+of at most twelve: 1,354 lessons in all.
+
+**Five parts a unit, one for each strand.** A unit was a film and *Learn the words*.
+It is now a **film**, a **chapter**, its **lessons**, a **writing task** and a
+**test**: Nation's four strands (language-focused study, meaning-focused input and
+output, fluency) and a check. The unit page (`views/kurs/UnitPage.tsx`, at
+`#/kurs/<level>/<unit>`) lists the parts. Its one yellow button is the next part for
+this learner, and it carries on into the next unit, so a long sitting only has to keep
+pressing it. The page gives each unit's time from `unitMinutes`, and by that estimate
+the first pass through the course takes about 85 hours: A1 10, A2 13, B1 19, B2 15,
+C1 22, C2 5. Only the lessons write FSRS. Having read a chapter is a mark in
+`lexi.kurs.v1`. The writing goes to the journal as `kurs:<unit>`, beside what a learner
+wrote back to articles; with a tutor key it can be corrected, and it is never scored.
+The test is fifteen questions from Prüfung's quiz (meaning both ways, gender, a word in
+context), and its best run is kept in `lexi.quiz.v1`.
+
+**One serial, 66 chapters** (`src/data/stories/`, `views/kurs/StoryLayer.tsx`). Maya
+Collins from Manchester arrives in Leipzig for a German course (*Hallo, ich bin Maya*),
+and the chapters follow her to C2. At C1 she runs the Leipzig office and studies
+part-time, and at C2 she becomes a German citizen. The last line answers the first.
+There are 17,377 words of German in real genres: dialogues, messages, e-mails, a diary,
+a contract, minutes, a seminar paper, an obituary. Every line has its English
+behind a toggle. Tapping a word opens its card or its dictionary entry, through the
+renderer the news layer uses (`components/reader/Tokens.tsx`, split out of
+`ArticleLayer`). `stories.test.ts` holds every chapter to `check.ts`, which reads it
+with the reader's matcher:
+- at least 90% of the words at or below the level, and 75% taught by then;
+- at most six from above the level and three outside the corpus, where a word inside a
+  taught idiom is that idiom;
+- eight or more cards it teaches;
+- a length that fits a sitting;
+- declared names, and a translation for every line;
+- a writing task with three phrases and four card words.
+
+`node scripts/probe/stories.ts <unit>` prints the report a writer works from. No German
+reader has read the chapters yet (BACKLOG).
+
+**C1: three routes, six units each, one line.** Kern, Beruf and Hochschule had four
+units each. The work route was the vague one: COURSE.md named the university's exams
+and called the work route "telc C1, the workplace", and the C1 page named no route.
+Each route now has six units, always in turn, and the page names each one and the exams
+that test that German. The Kern is the Goethe-Zertifikat C1, Beruf is telc Deutsch C1
+Beruf, and Hochschule is telc C1 Hochschule, DSH and TestDaF. Beruf gained *Projekte und
+Teams* (deadlines, and the office's English with its articles) and *Recht und Verträge*
+(contracts and liability). Hochschule gained *Geschichte und Kultur* and *Natur und
+Umwelt*, and the Kern gained *Politik und Gesellschaft* and *Körper und Seele*. In the
+serial the two routes are two halves of Maya's week. The ruling against a switch
+stands.
+
+**Fourteen new films, so every unit has one** (66, and 68 with the preludes):
+- A1: *du oder Sie* and *Nehmen Sie …*
+- A2: *billiger, am billigsten* and *Wo? Wohin?*
+- B1: *als oder wenn* and *war, hatte, ging*
+- B2: *wegen, trotz, während* and *je … desto*
+- Kern: *Er soll, sie will* and *Ärger, Wut, Zorn*
+- Beruf: *das Meeting, die Deadline* and *verstoßen gegen*
+- Hochschule: *Die 1989 gefallene Mauer* and *lässt sich, ist zu, -bar*
+
+Each holds to `films.test.ts`. A1, A2, B1 and B2 grew from eight units to ten, and C1
+from twelve to eighteen.
+
+**The reader reads better.** Writing chapters found misreadings that every learner's
+taps had been getting wrong. Each has a LESSONS entry and a test in `matcher.test.ts`:
+- A colon between digits (*10:30*) is not a clause boundary. «Er kommt um 10:30 Uhr …
+  an» was *umkommen*, to die.
+- Mid-sentence, the capital decides the class. *Ich war gerade beim Arzt* was *die
+  Gerade*, and *Vielen Dank* was the preposition: 250 tokens across 249 example
+  sentences, all wrong before.
+- *wegen + G* heads the bare *wegen*, and a determiner never reaches across a
+  preposition. *wegen der Inflation* was *der Weg*: 113 tokens.
+- An adjective in -er or -el drops its e (*teure*, *dunkle*), and the superlative's
+  *-est-* is read (*die bekannteste*).
+- A declared name that resolves only as a compound is a name. *Hoffmann* had been
+  *Mann*.
+
+The authoring gate reads examples with the same matcher, so one of its refusals now
+gives a different reason. The verdict stands (LESSONS, *A reading fix moves the gate's
+reasons*).
+
+**Inside the budget, and offline.** With the chapters inline, the Kurs chunk failed its
+64 KB budget. The course is now drawn from a generated index, `data/course-index.ts`
+(`node scripts/course-index.ts --write`). It holds which cards each chapter uses, each
+chapter's title, length, teaches and task, and each film's title, length and cards. The
+level page, a unit page and Heute's Kurs band never wait on text. The chapters load a
+level at a time and the films in one chunk, and the level page fetches them all once it
+has drawn. The Kurs chunk is 52.9 KB of 64, the entry 274.7 KB of 285, and the boot set
+725.4 KB of 860. The service worker kept only the chunks the entry names, so every
+deploy deleted the chapters, which only the Kurs chunk names. It now reads every
+cached chunk it keeps for the chunks that chunk names, and `sw.test.ts` fails against
+the old worker (LESSONS, *A chunk named by a chunk is out of the worker's sight*).
+
+**Also.** `JetztSlot.tsx` had `npm run lint`'s one error, from the last pass
+(`useMemo(timeZone, [])`), and now has none. CI does not run lint.
+
+**Checks.** `npm test`: 119 files and 3,112 tests passed. `typecheck` is clean, `lint`
+has 0 errors, `build` succeeds and `budget` passes. `devseed` is 0 in every bundle file,
+`corpus:validate` passes and `course-index` is current. On the iPhone simulator, on the
+production preview, these were driven: A1 and A2 units, a C1 Beruf unit and its new
+film, the C2 finale, chapters, the writing sheet, lazy loading and recovery after a
+reload. Not yet driven: the unit page at an accessibility text size, Heute's Kurs band
+after the split, and a chapter opened offline after a deploy. The worker's fix is held
+by its test only (BACKLOG).
+
+---
+
 ### 2026-11-27 · Kurs moves into Üben, Wortbau, the modern world, and a seam for open models
 
-**Not deployed.** Built on `redesign/lexi-3`, on top of the Jetzt entry below, from
-`main` at `49bd70f`, which is what production runs. A push to `main` is a deploy and
-waits for the owner's word.
+**Deployed** 2026-11-28 by `git push` as `cb02bfe` over `49bd70f`, together with the
+Jetzt entry below (`version.json` builtAt 2026-11-28T10:03:06Z). The branch reached `main`
+as a fast-forward, so production runs the commit CI tested: 117 files and 3,019 tests
+passed, `budget` PASS, `corpus:validate --strict` PASS. The live CSP still has
+`media-src 'none'` and no model host in `connect-src`. On the iPhone simulator, a
+returning learner's Üben opened on *Heute | Kurs*, and the A1 course loaded under it.
 
 **The board, convened** (BOARD.md). A Standard action with VISION edits, which the owner
 allowed in advance. Seats: the Principal and the six link governors. The Learning
@@ -26,7 +161,8 @@ German and Corpus Engineer took the 44 cards and three gloss fixes. The Head of
 Curriculum and Film Director took the course move. The Speech & Listening Teacher,
 Safeguarding & DPO (veto) and Legal & Licensing took the engine seam. The UX Writer,
 Classroom Teacher, Clerk, Lead Engineer and QA Lead also sat. No learner row or setting
-was touched, and no storage key was added.
+was touched, and no storage key was added. The deploy was convened on its own: Site
+Reliability Lead, Principal and the Chair, whose word it was.
 
 **Kurs is part of Üben** (`#/kurs/<level>`, `components/UebenSwitch.tsx`). The course
 is structured practice, and Üben is where practice lives, so a unit now sits beside the
@@ -100,8 +236,8 @@ the Settings readout, and *Back to Kurs* from a unit session.
 
 ### 2026-11-27 · Jetzt: the feed tells the time, and a saved word lands in Üben
 
-**Not deployed.** Built on `redesign/lexi-3` from `main` at `49bd70f`, which is what
-production runs. A push to `main` is a deploy and waits for the owner's word.
+**Deployed** 2026-11-28 as `cb02bfe`, together with the entry above. Built on
+`redesign/lexi-3` from `main` at `49bd70f`.
 
 **The board, convened** (BOARD.md). A Standard action that changes VISION, which the
 owner allowed in advance: "VISION and DESIGN aren't the bible, if you can justify the

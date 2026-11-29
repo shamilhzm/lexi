@@ -398,6 +398,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
 - **The course returns, as films** *(2026-11-19, at the owner's direction: "you are free
   to override VISION … while remaining true to pedagogic first principles")*. A course of
   **52 units**, A1 → C2 — eight a level, twelve at C1 — under Themen until 2026-11-27
+  *(66 units since 2026-11-28, each with a film and a chapter; see* The course becomes a
+  place to stay*, below)*
   and in Üben since (`#/kurs/<level>`, `data/course.ts`, [COURSE.md](COURSE.md); see *The
   course moves into Üben*, below). Each unit is a
   situation (*Beim Arzt*, *Besprechung und Protokoll*) and its words; **29** of them have
@@ -439,8 +441,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   one skill in both settings (arguing, describing a chart). A first version had a
   Beides/Beruf/Hochschule switch; it was removed before it shipped — a C1 exam and a C1
   life both mix the registers, and a switch invited learners to skip half of the
-  German they will meet. The test holds the balance (four units each) and the
-  alternation.
+  German they will meet. The test holds the balance (four units each, six since
+  2026-11-28) and the alternation.
 - **The web is the product, and a native shell only wraps it** *(2026-11-21; makes
   STORES.md's "web first" a ruling)*. **What it settles.** Lexi is a website before it
   is anything else: one origin, one build, one codebase, and a URL is how a learner
@@ -701,6 +703,60 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   engine; non-commercial or use-restricted weights. *Leaves open:* the three decisions
   in LOCAL-AI.md: clips rendered by Piper in the CC0 Thorsten voice, Whisper on the
   device, and a learner's own local model server as the tutor.
+- **The course becomes a place to stay** *(2026-11-28, at the owner's direction: "develop
+  a Kurs into something a user can truely sit with for 3hrs a day and work on their
+  german … every card that exist should be tied back to a story, example, or what you
+  deem approipiate to build as a lesson for that level")*. **What it settles.** The
+  course teaches every card. Each of the 11,582 cards has one home unit at its own
+  level. Until now a unit taught about 24, and the course reached 1,220 cards. There
+  are 66 units, ten a level from A1 to B2, eighteen at C1 and eight at C2, and each has a
+  film (68 films with the two preludes). A unit has five parts, one for each of Nation's
+  four strands and one to check: the **film** (language-focused); a **chapter** of one
+  serial, written at the unit's level and in its situation (meaning-focused input); the
+  **lessons**, every card of the unit, twelve at a time (language-focused, then spaced);
+  a **writing task** with phrases to build it from (meaning-focused output); and a
+  **test** of fifteen questions (fluency, and a check). The unit page has one yellow
+  button, the next part for this learner, so a three-hour sitting only has to keep
+  pressing it. By the app's own estimate the first pass through the course takes about
+  85 hours. [COURSE.md](COURSE.md) has the detail.
+
+  *Why.* A course a learner stays in for hours needs more than one kind of work. Nation
+  (2013) asks for roughly equal time on four strands, and Lexi had one, the scheduler's
+  flips. A word met again in a text the learner wants to read is met in context, which
+  is how a word's range is learned and not only its gloss. A text can be read without
+  help when 95–98% of its words are known (Hu & Nation 2000), so each chapter is built
+  from what the course has taught by then. There is one serial, Maya Collins from
+  Manchester, from *Hallo, ich bin Maya* at A1 to her citizenship at C2: a reader who
+  wants to know what happens next comes back, and an English speaker who moved to
+  Germany is the learner's own position. A course that reached a tenth of the cards was
+  a sampler.
+
+  *C1's three routes.* Each route has six units, always in turn: the Kern (general C1, as
+  the Goethe-Zertifikat C1 tests it), Beruf (telc Deutsch C1 Beruf) and Hochschule (telc
+  C1 Hochschule, DSH, TestDaF). The work route was the vague one: COURSE.md named the
+  university's exams and not its own, and it had no projects and no contracts. It now
+  covers what a business-German course covers: meetings and minutes, letters and
+  complaints, negotiation, projects and the office's English, business ethics,
+  contracts and liability. It stays one line. Maya runs the Leipzig office and studies
+  part-time, so the two routes are two halves of one week. The 2026-11-19 ruling against
+  a switch stands.
+
+  *The rules it keeps.* Only the lessons write FSRS. The film, the chapter, the writing
+  and the test never do: reading is not recall, a text a learner wrote is not scored,
+  and the test keeps its best run in the quiz store (`lexi.quiz.v1`), as Prüfung's
+  quizzes do. Nothing is locked. `stories.test.ts` holds every chapter to its level (90%
+  of its words at or below it, 75% already taught, at most six from above it and three
+  outside the corpus), to a length that fits a sitting, and to eight or more cards it
+  teaches, reading it with the reader's own matcher. No chapter is in the first
+  download: the course is drawn from a generated index (`data/course-index.ts`), and
+  the chapters load a level at a time, so the Kurs chunk stays in its budget. The serial is
+  written for Lexi; no course book's text is copied.
+
+  *Forbids:* a unit that locks, nags or counts down; a chapter, a writing task or a test
+  that writes FSRS; a chapter shipped while its check fails; a C1 switch; a card taught
+  in two units. *Leaves open:* the chapters' German has passed every script, and no
+  German reader has read it yet. That is the Head of German's seat (BOARD.md); whether
+  the read comes before the course ships is the owner's call (BACKLOG).
 
 ---
 

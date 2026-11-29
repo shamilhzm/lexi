@@ -49,12 +49,19 @@ export interface Route {
   /** The level the course shows (`#/kurs/<level>`); absent means the learner's
    *  study level. */
   course?: CEFR;
+  /** The unit open inside it (`#/kurs/<level>/<unit>`), by id. The view checks
+   *  that it exists; a unit that is gone shows its level. */
+  unit?: string;
 }
 
 // Three of these are nav destinations; the rest are places you open from one of
 // them. All are linkable, and none of the last four is a fourth thing competing
 // for the bottom bar.
 const VIEWS: View[] = ['feed', 'session', 'kurs', 'words', 'exam', 'progress', 'placement', 'interests', 'profile', 'settings', 'text'];
+
+/** A unit id as the course spells them (`a1-hallo`), so a hash cannot smuggle
+ *  anything else into the view. */
+const UNIT_ID = /^[a-z][a-z0-9-]{1,40}$/;
 
 /** A level named in a hash, or the learner's own when it names none we teach. */
 function levelIn(s: string | undefined): CEFR | undefined {
@@ -112,7 +119,12 @@ export function parseHash(hash = location.hash): Route {
 
   // The course: a part of Üben, beside the day's session (VISION, *The course
   // moves into Üben*).
-  if (view === 'kurs') return { view, words: INDEX, course: levelIn(parts[1]) };
+  if (view === 'kurs') {
+    const course = levelIn(parts[1]);
+    return course && parts[2] && UNIT_ID.test(parts[2])
+      ? { view, words: INDEX, course, unit: parts[2] }
+      : { view, words: INDEX, course };
+  }
 
   if (view === 'progress') {
     // The retired depth. `#/progress/decks/<group>` and `#/progress/map/<sector>`
@@ -178,8 +190,11 @@ export function hashWrite(current: string, next: string, o: { view: View; linkOp
   // empty hash → `#/feed`) is the same place. Pushing it left a Back entry that led
   // to the page already showing (2026-11-27).
   const r = parseHash(current);
-  const alias = toHash(r.view, r.target, r.words, r.course) === next;
-  const replace = o.view === 'session' || alias || (next.startsWith('#/kurs') && inUeben(current));
+  const alias = toHash(r.view, r.target, r.words, r.course, r.unit) === next;
+  // Opening a unit is a step into the course, so Back leaves it; a level chip or the
+  // Heute/Kurs switch is a tab, so it replaces.
+  const intoUnit = /^#\/kurs\/[^/]+\/[^/]+$/.test(next);
+  const replace = o.view === 'session' || alias || (!intoUnit && next.startsWith('#/kurs') && inUeben(current));
   return { settle, hash: next, replace };
 }
 
@@ -211,8 +226,8 @@ export function knownRoute(r: Route, k: KnownNames): Route {
 }
 
 /** Serialise a route to a hash. */
-export function toHash(view: View, target: Target | undefined, words: WordsRoute, course?: CEFR): string {
-  if (view === 'kurs') return course ? `#/kurs/${course}` : '#/kurs';
+export function toHash(view: View, target: Target | undefined, words: WordsRoute, course?: CEFR, unit?: string): string {
+  if (view === 'kurs') return course ? (unit ? `#/kurs/${course}/${unit}` : `#/kurs/${course}`) : '#/kurs';
   if (view === 'words') {
     if (words.level === 'map' && words.sector) return `#/words/map/${encodeURIComponent(words.sector)}`;
     if (words.level === 'group' && words.group) return `#/words/g/${encodeURIComponent(words.group)}`;

@@ -109,6 +109,12 @@ async function cacheCopy(cache, url) {
  *  learner's history. So everything under `assets/` that the new build does not
  *  name — directly, or from its entry script and stylesheet — is deleted.
  *
+ *  *A chunk named by a chunk* (2026-11-29). The course's chapters and films are
+ *  chunks the Kurs chunk names, not the entry, so every deploy pruned them, even
+ *  when they had not changed, and a learner offline after it could open a unit
+ *  and not read it. A kept chunk that is cached is read for the chunks *it* names,
+ *  as far down as they go. Still nothing is fetched ahead.
+ *
  *  A lazy chunk of the *outgoing* build that is still running can be pruned out
  *  from under it. It then misses, the server 404s, `asset()` drops the shell, and
  *  `main.tsx`'s one-shot `vite:preloadError` reload lands on the new build — the
@@ -116,8 +122,10 @@ async function cacheCopy(cache, url) {
 async function adoptShell(cache, html) {
   const shellUrl = new URL(INDEX, scopeUrl()).href;
   const keep = new Set();
+  const read = new Set();
   for (const url of assetRefs(html, shellUrl)) {
     keep.add(url);
+    read.add(url);
     const res = await cacheCopy(cache, url);
     if (!res) continue;
     const text = await res.clone().text();
@@ -127,6 +135,22 @@ async function adoptShell(cache, html) {
     // Chunks this build may ask for later: kept if a copy happens to be cached,
     // never fetched ahead — a learner who never opens Settings never pays for it.
     for (const m of text.matchAll(HASHED)) keep.add(new URL(m[0], url).href);
+  }
+  // …and the chunks those chunks name, read only from copies already cached.
+  const queue = [...keep].filter((u) => u.endsWith('.js') && !read.has(u));
+  while (queue.length) {
+    const url = queue.pop();
+    if (read.has(url)) continue;
+    read.add(url);
+    const hit = await cache.match(url);
+    if (!hit || (hit.headers.get('Content-Type') || '').includes('text/html')) continue;
+    const text = await hit.clone().text();
+    for (const m of text.matchAll(HASHED)) {
+      const named = new URL(m[0], url).href;
+      if (keep.has(named)) continue;
+      keep.add(named);
+      if (named.endsWith('.js')) queue.push(named);
+    }
   }
   for (const req of await cache.keys()) {
     const url = typeof req === 'string' ? req : req.url;

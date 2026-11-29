@@ -23,13 +23,71 @@
 >
 > ---
 >
+> ## The course as a place to stay — open work *(2026-11-28)*
+>
+> *Built on `redesign/lexi-3` over `cb02bfe` and not deployed (CHANGELOG 2026-11-28).*
+>
+> 1. **Owner: ship or hold.** A push to `main` deploys, so it waits for your word and
+>    the `lexi-deploy` pre-flight. Item 2 can come before it or after it.
+> 2. **A German reader for the serial.** 66 chapters (17,377 words) and 66 writing
+>    tasks have passed every script, and no fluent German reader has read them. Read for
+>    errors first, then for anything a course book would not print. The Head of German
+>    decides (BOARD.md). A wrong line is fixed in `src/data/stories/<level>.ts` and
+>    re-probed (`node scripts/probe/stories.ts <unit>`). · L
+> 3. **Not yet driven on the simulator:** the unit page and a chapter at an
+>    accessibility text size; Heute's Kurs band after the split; a chapter opened offline
+>    after a deploy. The worker's fix (`adoptShell` keeps a chunk named by a cached
+>    chunk) is held by `sw.test.ts` only. · S · 📱
+> 4. **Reader misreadings the chapters had to write around** (`lib/matcher.ts`; each
+>    fix gets a test in `matcher.test.ts` and a re-run of `lib/golden/annotate.txt`).
+>    Each was checked this session by running the sentence through `coverageOf`.
+>    - Reflexive phrase cards never match. *Ein Trend zeichnet sich ab* reads
+>      *zeichnen* and leaves *ab*; the same goes for *sich niederschlagen*,
+>      *sich bewähren* and *sich verselbstständigen*.
+>    - After *haben*, a participle that is also an adjective card is read as the
+>      adjective: *Er hat sich verletzt* is *verletzt*, and *hat sich bewährt* is
+>      *bewährt*. After *sein*, the adjective is often right (*Die Stelle ist besetzt*,
+>      *Ich bin das gewohnt*), so the fix has to tell the two apart, and *ist verstorben*
+>      shows the hard case.
+>    - A zu-infinitive of a pattern card is missed: *zurückzuführen* finds nothing,
+>      though *zurückführen auf* is a card.
+>    - In *Sie stellt das Problem dar*, *stellt* is read as *darstellen*, and the
+>      particle *dar* is then left over as a word of its own.
+>    - *Der Stand der Forschung* reads *Stand* as *stehen*, *Das Geld ist weg* reads
+>      *weg* as *der Weg*, and *Du hast recht* reads *recht* as *das Recht*.
+>    - The pronoun cards *jemand* and *niemand* do not take their case forms:
+>      *jemanden* and *niemandem* find nothing.
+>    - A name that is also a card is read as the card: *Faust* is *die Faust*. Declared
+>      names should win.
+>
+>    · M
+> 5. **Words the chapters wanted and the corpus lacks.** Each goes through
+>    `authoring:new`, and none is promised. The list: *Sehr geehrte* (the letter
+>    opening), *die Kosten*, *eine Entscheidung treffen* (the idea of a C1 unit),
+>    *in Betracht ziehen*, *zur Sprache bringen*, *lauten*, *der Slogan*, *das
+>    Briefing*, *der Pitch*, *die Leiterin*, *der Lehrauftrag*, *die Endung*, *das
+>    Suffix*, *die Korrelation*, *das Kolloquium*, *der Gutachter*, *der Fragebogen*,
+>    *der Physiker*, *die Partikel*, *das Wörtchen*, *zärtlich*, *die Ausländerin*,
+>    *der Spitzel*, *verjähren*, and the noun *die Pleite*. Without the noun card,
+>    *die Kosten* is read as the verb *kosten*. Once a card lands, the chapter that
+>    avoided it can use it. · M
+> 6. **Should the worker fetch the course ahead?** The chapters and films are 145 KB
+>    gzipped in seven chunks. The worker keeps them once they have been fetched, and
+>    the Kurs page fetches them all when it opens. Someone who installs Lexi and goes
+>    offline before opening Kurs cannot read a chapter. Fetching them at install would
+>    fix that for 145 KB per changed deploy, for every learner, including those who
+>    never open the course. That is the opposite of the worker's rule ("a learner who
+>    never opens Settings never pays for it"). The decision belongs to the Site
+>    Reliability Lead. · S
+>
+> ---
+>
 > ## Kurs in Üben, Wortbau, the modern world, open models — open work *(2026-11-27)*
 >
-> *Committed on `redesign/lexi-3` as `f07e2ee`, with the Jetzt pass below. Not pushed
-> or deployed (CHANGELOG 2026-11-27).*
+> *Live as `cb02bfe` (2026-11-28), with the Jetzt pass below (CHANGELOG 2026-11-27).*
 >
-> 1. **Owner: ship or hold.** One branch holds both passes. A push to `main` deploys,
->    so it waits for your word and the `lexi-deploy` pre-flight.
+> 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-28 as `cb02bfe`, on the owner's word,
+>    after the `lexi-deploy` pre-flight (CHANGELOG).
 > 2. **Not yet driven on the simulator:** the recap's Kurs band, the Settings readout,
 >    and *Back to Kurs* after a unit's session. · S · 📱
 > 3. **The three local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
@@ -62,10 +120,9 @@
 >
 > ## Jetzt and the save you can watch — open work *(2026-11-27)*
 >
-> *Built on `redesign/lexi-3` and not deployed (CHANGELOG 2026-11-27).*
+> *Live as `cb02bfe` (2026-11-28; CHANGELOG 2026-11-27).*
 >
-> 1. **Owner: ship or hold.** Now one decision with the pass above: both are on
->    `redesign/lexi-3` (`f07e2ee`).
+> 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-28 as `cb02bfe`, with the pass above.
 > 2. **Jetzt and the welcome at an accessibility text size, and on die Tafel.** They
 >    were measured in light, at the default size, at two phone heights. Look on the
 >    simulator before changing anything. · S · 📱

@@ -9,8 +9,10 @@ import { describe, it, expect, beforeAll } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { registerWords } from '../data/index.ts';
 import { primeFreq, ranksOrThrow } from '../lib/freq.ts';
-import { COURSE, PRELUDES, UNIT_SIZE, unitsFor, unitCards, cardByTerm, leadTerms } from '../data/course.ts';
+import { COURSE, PRELUDES, LESSON_SIZE, unitsFor, unitCards, lessonsOf, cardByTerm, leadTerms, storyTerms } from '../data/course.ts';
 import { FILMS, FILM_BY_ID } from './films.ts';
+import { filmIndex } from './terms.ts';
+import { FILM_INDEX } from '../data/course-index.ts';
 import { countEnding, suffixMatch, suffixPairs } from './measure.ts';
 import { splitMarks, pluralShape, markSpans } from '../components/film/FilmPlayer.tsx';
 import type { TransferData } from '../lib/transfer.ts';
@@ -30,12 +32,11 @@ const bare = (t: string) => t.replace(/^(der|die|das)\s+/i, '');
 const card = (t: string) => cardByTerm(t)!;
 
 describe('the course plan', () => {
-  it('has eight units a level, twelve at C1, with unique ids', () => {
+  it('has ten units a level, eighteen at C1 and eight at C2, with unique ids', () => {
     const ids = COURSE.map((u) => u.id);
     expect(new Set(ids).size).toBe(ids.length);
-    for (const l of ALL_LEVELS) {
-      expect(COURSE.filter((u) => u.level === l)).toHaveLength(l === 'C1' ? 12 : 8);
-    }
+    const want: Record<string, number> = { A1: 10, A2: 10, B1: 10, B2: 10, C1: 18, C2: 8 };
+    for (const l of ALL_LEVELS) expect(COURSE.filter((u) => u.level === l), l).toHaveLength(want[l]);
   });
 
   it('names only sectors that exist', () => {
@@ -44,10 +45,12 @@ describe('the course plan', () => {
     expect(missing).toEqual([]);
   });
 
-  it('gives every unit a session’s worth of its own level’s words', () => {
+  it('gives every unit at least a session’s worth of words, in lessons of four to twelve', () => {
     const thin = COURSE.map((u) => [u.id, unitCards(u).length] as const).filter(([, n]) => n < 16);
     expect(thin).toEqual([]);
-    for (const u of COURSE) expect(unitCards(u).length).toBeLessThanOrEqual(UNIT_SIZE + 12);
+    const odd = COURSE.flatMap((u) => lessonsOf(u).filter((l) => l.cards.length < 4 || l.cards.length > LESSON_SIZE)
+      .map((l) => `${l.id}: ${l.cards.length}`));
+    expect(odd).toEqual([]);
   });
 
   it('names only cards that exist', () => {
@@ -57,10 +60,10 @@ describe('the course plan', () => {
 
   it('teaches no card in two units, unless a unit names it', () => {
     // Sectors overlap, and drawn independently *Argumentieren* and *Karriere*
-    // opened on the same three words. A card a unit (or its film) names is that
-    // unit's to repeat; every other card belongs to one unit only.
+    // opened on the same three words. A card a unit (its film, its story) names is
+    // that unit's to repeat; every other card belongs to one unit only.
     const cards = new Map(COURSE.map((u) => [u.id, new Set(unitCards(u).map((w) => w.id))]));
-    const lead = new Map(COURSE.map((u) => [u.id, new Set(leadTerms(u).map((t) => card(t).id))]));
+    const lead = new Map(COURSE.map((u) => [u.id, new Set([...leadTerms(u), ...storyTerms(u)].map((t) => card(t).id))]));
     const dupes: string[] = [];
     for (const u of COURSE) for (const w of unitCards(u)) {
       if (lead.get(u.id)!.has(w.id)) continue;
@@ -78,7 +81,7 @@ describe('the course plan', () => {
     const named = (u: (typeof COURSE)[number]) => new Set((u.terms ?? []).map((t) => card(t).id));
     const low: string[] = [];
     for (const u of COURSE) {
-      const lowest = Math.min(...(u.levels ?? [u.level]).map((l) => ALL_LEVELS.indexOf(l)));
+      const lowest = ALL_LEVELS.indexOf(u.level);
       for (const w of unitCards(u)) {
         if (lowest - ALL_LEVELS.indexOf(w.level) >= 2 && !named(u).has(w.id)) low.push(`${u.id}: ${w.term} (${w.level})`);
       }
@@ -116,7 +119,7 @@ describe('C1 — the hybrid', () => {
   it('integrates both settings into one line, with nothing to choose', () => {
     // The owner's ruling (2026-11-19): no Beruf/Hochschule switch. Every C1 unit
     // is on every learner's line, in one order.
-    expect(unitsFor('C1')).toHaveLength(12);
+    expect(unitsFor('C1')).toHaveLength(18);
     expect(unitsFor('C1').map((u) => u.id)).toEqual(c1.map((u) => u.id));
     const src = readFileSync('src/views/Kurs.tsx', 'utf8');
     expect(src).not.toMatch(/radiogroup|courseLean|LeanPicker/);
@@ -313,5 +316,11 @@ describe('splitMarks', () => {
       { t: 'in Kraft', on: true }, { t: '.', on: false },
     ]);
     expect(splitMarks('nichts', ['fehlt'])).toEqual([{ t: 'nichts', on: false }]);
+  });
+});
+
+describe('course-index.ts', () => {
+  it('has every film\'s index: node scripts/course-index.ts --write', () => {
+    expect(FILM_INDEX).toEqual(filmIndex(FILMS));
   });
 });

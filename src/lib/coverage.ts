@@ -299,7 +299,9 @@ export function coverageOf(text: string, opts: CoverageOptions): Coverage {
     if (!seg.isWord) { tokens.push({ text: tok, isWord: false, word: null, counted: false, state: null }); continue; }
 
     const skip = excludedReason(tok)
-      ?? (!seg.word && names?.has(tok) ? 'entity' : null)
+      // A name read as a compound of words (*Hoffmann* as *Hoff* + *Mann*) is still
+      // the name; only a name that is a word outright (*Koch*) stays counted.
+      ?? ((!seg.word || seg.viaCompound) && names?.has(tok) ? 'entity' : null)
       ?? (inAddress(segs, i) ? 'entity' : null);
     // `Vor-` in *Vor- und Nachteile* is half of a word the text spells out next
     // to it (an Ergänzungsstrich), not a missing word to count or note.
