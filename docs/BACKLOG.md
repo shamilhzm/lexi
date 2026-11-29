@@ -25,19 +25,19 @@
 >
 > ## The course as a place to stay — open work *(2026-11-28)*
 >
-> *Built on `redesign/lexi-3` over `cb02bfe` and not deployed (CHANGELOG 2026-11-28).*
+> *Live as `9212ebe` since 2026-11-29 (CHANGELOG 2026-11-28).*
 >
-> 1. **Owner: ship or hold.** A push to `main` deploys, so it waits for your word and
->    the `lexi-deploy` pre-flight. Item 2 can come before it or after it.
+> 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-29 as `9212ebe`, on the owner's word,
+>    after the pre-flight. Item 2 comes after it.
 > 2. **A German reader for the serial.** 66 chapters (17,377 words) and 66 writing
 >    tasks have passed every script, and no fluent German reader has read them. Read for
 >    errors first, then for anything a course book would not print. The Head of German
 >    decides (BOARD.md). A wrong line is fixed in `src/data/stories/<level>.ts` and
 >    re-probed (`node scripts/probe/stories.ts <unit>`). · L
 > 3. **Not yet driven on the simulator:** the unit page and a chapter at an
->    accessibility text size; Heute's Kurs band after the split; a chapter opened offline
->    after a deploy. The worker's fix (`adoptShell` keeps a chunk named by a cached
->    chunk) is held by `sw.test.ts` only. · S · 📱
+>    accessibility text size; Heute's Kurs band after the split. A chapter opened
+>    offline after a deploy does not need driving: it fails, for the reason in item 6.
+>    · S · 📱
 > 4. **Reader misreadings the chapters had to write around** (`lib/matcher.ts`; each
 >    fix gets a test in `matcher.test.ts` and a re-run of `lib/golden/annotate.txt`).
 >    Each was checked this session by running the sentence through `coverageOf`.
@@ -71,14 +71,27 @@
 >    *der Spitzel*, *verjähren*, and the noun *die Pleite*. Without the noun card,
 >    *die Kosten* is read as the verb *kosten*. Once a card lands, the chapter that
 >    avoided it can use it. · M
-> 6. **Should the worker fetch the course ahead?** The chapters and films are 145 KB
->    gzipped in seven chunks. The worker keeps them once they have been fetched, and
->    the Kurs page fetches them all when it opens. Someone who installs Lexi and goes
->    offline before opening Kurs cannot read a chapter. Fetching them at install would
->    fix that for 145 KB per changed deploy, for every learner, including those who
->    never open the course. That is the opposite of the worker's rule ("a learner who
->    never opens Settings never pays for it"). The decision belongs to the Site
->    Reliability Lead. · S
+> 6. **Every deploy deletes the course from the worker's cache.** Measured 2026-11-29:
+>    two builds that differ only in `LEXI_BUILD_SHA` rename 15 of 32 assets, the entry
+>    and `Kurs` among them, because `__BUILD_SHA__` is compiled into the entry and a
+>    chunk that imports a renamed chunk is renamed. The seven chapter and film chunks
+>    keep their names, but only the new `Kurs` chunk names them, and no cache holds it
+>    when the shell lands, so `adoptShell` deletes them. A learner who was online for
+>    the deploy and offline after it cannot open Kurs until they are online again (the
+>    Exam chunk's papers go the same way). Three fixes, in rising cost:
+>    - The sha moves out of the entry into `index.html`. A deploy that changes no code
+>      then renames nothing, but a code deploy still renames `Kurs`.
+>    - The worker refreshes what the learner had. When the shell lands, a named chunk
+>      that is not cached, whose name stem (`Kurs-`, `a1-`) was cached under the old
+>      build, is fetched. That is about 200 KB gzipped for a learner who used the course and
+>      nothing for one who never opened it, so it keeps the worker's rule ("a learner
+>      who never opens Settings never pays for it").
+>    - The course is fetched at install for everyone: 145 KB gzipped plus the Kurs
+>      chunk, on every deploy, against that rule.
+>
+>    The comment *A chunk named by a chunk* in `public/sw.js` overstates the fix that
+>    shipped and is rewritten with whichever lands, and the test gets a fixture where
+>    the naming chunk is renamed. The Site Reliability Lead decides. · S
 >
 > ---
 >

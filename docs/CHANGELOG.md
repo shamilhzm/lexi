@@ -13,8 +13,10 @@ it is already built.
 
 ### 2026-11-28 · The course becomes a place to stay: every card, one serial, five parts a unit, and C1's three routes
 
-**Not deployed.** Built on `redesign/lexi-3` over `cb02bfe`, which is production. A
-push to `main` deploys, and that is the owner's call.
+**Live as `9212ebe`** (2026-11-29), pushed to `main` on the owner's word after the
+`lexi-deploy` pre-flight ran CI's checks on a clean copy of that exact commit. Checked
+on production in the pane and on the iPhone simulator: the A1 level page, a unit page
+and Kapitel 1.
 
 **The board, convened** (BOARD.md). A Standard action across the course, with VISION
 edits the owner's request allowed in advance ("you have the freedom to rewrite any and
@@ -128,6 +130,12 @@ has drawn. The Kurs chunk is 52.9 KB of 64, the entry 274.7 KB of 285, and the b
 deploy deleted the chapters, which only the Kurs chunk names. It now reads every
 cached chunk it keeps for the chunks that chunk names, and `sw.test.ts` fails against
 the old worker (LESSONS, *A chunk named by a chunk is out of the worker's sight*).
+**Corrected after the deploy: that does not keep them across a real deploy.** The build
+sha is compiled into the entry, so a deploy renames the entry and every chunk that
+imports it, `Kurs` included, and no cache holds the new `Kurs` chunk when the shell
+lands. The chapters are deleted as before and come back on the next online visit to
+Kurs. The change shipped as tested because it only ever keeps more. BACKLOG has the
+real fix (LESSONS, *A fixture that keeps a name proves nothing about a deploy*).
 
 **Also.** `JetztSlot.tsx` had `npm run lint`'s one error, from the last pass
 (`useMemo(timeZone, [])`), and now has none. CI does not run lint.

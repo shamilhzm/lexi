@@ -195,7 +195,9 @@ cards each chapter uses (`USES`), each chapter's number, title, length, teaches 
 is drawn from it, so the level page, a unit page and Heute's Kurs band never wait on a
 chapter. The chapters load a level at a time (`stories/load.ts`) and the films in one
 chunk (`films/load.ts`), when a unit page opens; the level page fetches all of them
-once it has drawn, so a course seen online reads offline. The Kurs chunk is 52.9 KB of
+once it has drawn, so a course seen online reads offline until the next deploy, which
+renames the Kurs chunk and needs one online visit to Kurs after it (BACKLOG, *The
+course as a place to stay*, item 6). The Kurs chunk is 52.9 KB of
 its 64 KB budget. `stories.test.ts` and `films.test.ts` fail while the index is stale.
 
 ## Writing a film

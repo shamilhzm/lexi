@@ -2886,3 +2886,21 @@ some sectors held fewer than 24 cards at the level, and no card was taught twice
 product was written down once, crossed a conversation summary, and arrived looking
 like a measurement. **Rule:** a number of things reached is counted as a set, by a
 script, and a "before" number is counted on a worktree of the commit it describes.
+
+## A fixture that keeps a name proves nothing about a deploy *(added 2026-11-29)*
+
+**Believed:** the worker fix of the entry above kept a learner's cached chapters across
+a deploy, because `sw.test.ts` passed and failed against the old worker. The deploy
+pre-flight said so, and the owner approved the push on it. **True:** two builds that
+differ only in `LEXI_BUILD_SHA` rename 15 of 32 assets, the entry and `Kurs` among
+them. `__BUILD_SHA__` is compiled into the entry, and Rollup renames every chunk that
+imports a renamed chunk. The chapter and film chunks keep their names, but the only
+file that names them is the new `Kurs` chunk, which no cache holds the moment the new
+shell lands, so the walk never reaches them and they are pruned as before. The fixture
+gave the naming chunk the same name in both builds, which was the very thing in
+question. The entry above is wrong for the same reason: before the split the text sat
+in a `Kurs` chunk that every deploy renamed, so it did not survive either. Found while
+planning to check the cache across the deploy that shipped `9212ebe`, which went out as
+tested because the fix is harmless (it only ever keeps more). **Rule:** a claim about
+what survives a deploy is measured on two real builds (`LEXI_BUILD_SHA=a` and `=b`,
+then compare `dist/assets`), not on a fixture that assumes the answer.
