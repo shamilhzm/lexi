@@ -2918,3 +2918,14 @@ fixtures' stylesheet had no data URI. The two-build run of the previous entry's 
 caught it before anything was committed. **Rule:** before an ignored failure gets a
 consequence, count how often it already happens on a real build. Nothing was watching
 it, so it may never have stopped happening.
+
+## A pipe reports the last command's exit *(added 2026-11-30)*
+
+**Believed:** the pre-flight for `d03b6a3` passed: the chain printed `exit=0`. **True:**
+two tests had failed. `npm test` was piped into `grep` to shorten its output, so the
+chain carried on with `grep`'s exit, and the build, budget and corpus steps ran green
+after it. Reading the output caught it before the push. The failures were the copy's
+fault, not the code's: `git archive` makes a tree with no `.git`, and
+`text-files.test.ts` runs `git ls-files`. A `git clone` of the same commit passed all
+3,107. **Rule:** run a pre-flight step unpiped, as `lexi-deploy` writes the chain, and
+make the clean copy a clone of the commit, which is what CI checks out.

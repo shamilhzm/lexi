@@ -13,8 +13,13 @@ it is already built.
 
 ### 2026-11-30 · The course survives a deploy: the worker fetches what the learner held, renamed
 
-**Not deployed.** Built on the owner's word as the second fix of BACKLOG, *The course as
-a place to stay*, item 6.
+**Live as `d03b6a3`** (2026-11-30, built 12:36:20Z), pushed to `main` on the owner's word
+after the `lexi-deploy` pre-flight ran CI's checks on a git clone of that commit (3,107
+tests); GitHub CI passed on it too. On production in the pane, the live `sw.js` is
+byte-identical to the commit's, the new worker is active, and Kurs A1 opened with its
+chapters cached under the new build. The old build ran once more first, its lazy
+`SearchSheet` chunk 404'd, and the one-shot reload brought up the new one. Built on the
+owner's word as the second fix of BACKLOG, *The course as a place to stay*, item 6.
 
 **The board, convened** (BOARD.md). Standard: `public/sw.js` is the Site Reliability
 Lead's, and its tests the Lead Engineer's and QA Lead's. People & Development first for

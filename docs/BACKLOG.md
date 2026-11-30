@@ -71,8 +71,8 @@
 >    *der Spitzel*, *verjähren*, and the noun *die Pleite*. Without the noun card,
 >    *die Kosten* is read as the verb *kosten*. Once a card lands, the chapter that
 >    avoided it can use it. · M
-> 6. ~~**Every deploy deletes the course from the worker's cache.**~~ ✅ Built
->    2026-11-30, not deployed: the worker fetches what the learner held, renamed
+> 6. ~~**Every deploy deletes the course from the worker's cache.**~~ ✅ Live
+>    2026-11-30 as `d03b6a3`: the worker fetches what the learner held, renamed
 >    (CHANGELOG 2026-11-30). Measured on real builds, a learner who opened Kurs keeps all
 >    8 course files through a deploy for 65.7 KB gzipped (80.1 KB when a chapter
 >    changed), and one who never opened it pays nothing. Still open, and smaller:

@@ -40,6 +40,11 @@ status, matching docs. Whether a tree is current can only be read from the deplo
 npm run typecheck && npm test && npm run build && node scripts/budget.ts && npm run corpus:validate -- --strict
 ```
 
+Run it on a clean copy that is a **git clone** of the commit (`git clone --shared . <dir>`, then
+`git checkout <sha>`), not `git archive`: `text-files.test.ts` runs `git ls-files`. Don't pipe
+a step through `grep` or `tail`: the chain then carries on with the pipe's exit, not the
+step's (LESSONS, *A pipe reports the last command's exit*).
+
 `budget.ts` enforces the boot-set and entry-chunk ceilings and fails if `devseed`
 reached the bundle. If a ceiling trips, don't raise it as a side effect. The one raise
 so far (820 → 860 KB, 2026-11-19) was its own commit, with the reason written in
