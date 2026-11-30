@@ -4771,6 +4771,20 @@
       }
     ]
   },
+  "voc:A1:das Lieblingsessen": {
+    "ex": [
+      {
+        "de": "Pizza ist mein Lieblingsessen.",
+        "en": "Pizza is my favourite food.",
+        "lvl": "A1"
+      },
+      {
+        "de": "Was ist dein Lieblingsessen?",
+        "en": "What is your favourite food?",
+        "lvl": "A1"
+      }
+    ]
+  },
   "voc:A1:das Lied": {
     "def": "song (musical composition sung with vocals or vocal lyrics)",
     "ex": [
@@ -26622,6 +26636,20 @@
         "de": "Das Auto müsste mal wieder gewaschen werden.",
         "en": "The car could use a wash again.",
         "lvl": "B1"
+      }
+    ]
+  },
+  "voc:A1:weg": {
+    "ex": [
+      {
+        "de": "Mein Schlüssel ist weg.",
+        "en": "My key is gone.",
+        "lvl": "A1"
+      },
+      {
+        "de": "Der Bus ist leider schon weg.",
+        "en": "Unfortunately the bus has already gone.",
+        "lvl": "A1"
       }
     ]
   },

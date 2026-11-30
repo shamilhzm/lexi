@@ -36,6 +36,8 @@ const level = rest[rest.indexOf('--level') + 1] ?? '';
 if (!patchPath) { console.error('Usage: node scripts/authoring/apply-authored.ts <patch.json|patch.tsv> [--level C1] [--dry]'); process.exit(1); }
 
 const LEVELS = new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+/** The three ways the corpus says a noun's plural does not arise (fix-authored's set). */
+const NO_PLURAL = new Set(['nur Singular', 'nur Plural', '—']);
 
 const vocab = readJSON<Word[]>(PATHS.vocab);
 const byId = new Map(vocab.map((c) => [c.id, c]));
@@ -81,7 +83,10 @@ for (const p of patches) {
     if (isStr(p.ipa, 80)) { c.ipa = p.ipa.replace(/[/[\]]/g, '').trim(); set++; } else { skipped++; reject(p.id, 'ipa rejected'); }
   }
   if (p.plural !== undefined && c.pos === 'noun' && !c.plural) {
-    if (isStr(p.plural, 60)) { c.plural = /^(die|der|das)\s/i.test(p.plural) ? p.plural.trim() : `die ${p.plural.trim()}`; set++; }
+    // `—`, *nur Singular* and *nur Plural* are values, not plurals missing their
+    // article; prefixing them wrote `die —` on seven cards (LESSONS, 2026-11-30).
+    const v = isStr(p.plural, 60) ? p.plural.trim() : '';
+    if (v) { c.plural = NO_PLURAL.has(v) || /^(die|der|das)\s/i.test(v) ? v : `die ${v}`; set++; }
     else { skipped++; reject(p.id, 'plural rejected'); }
   }
   if (p.gender !== undefined && c.pos === 'noun' && !c.gender) {

@@ -23,6 +23,7 @@ import Button from '../../components/ui/Button.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { Band } from '../../components/ui/Band.tsx';
 import { haptic, markColor } from '../../lib/ui.ts';
+import { chime } from '../../lib/sound.ts';
 import { recordQuiz } from '../../lib/exam-store.ts';
 import { isSaved, toggleSaved } from '../../store.ts';
 import type { QuizItem, QuizPreset } from '../../lib/quiz.ts';
@@ -65,6 +66,7 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
     const right = n === item.answer;
     setMarks((m) => [...m, right]);
     haptic(right ? 'grade' : 'wrong');
+    chime(right);
   };
   const next = () => { setPicked(null); setI((n) => n + 1); };
 

@@ -226,10 +226,53 @@ export function momentOf(d: Date, timeZone?: string): Moment {
   };
 }
 
-/** *Heute ist der 26. November.* */
-export function datum(mo: Moment): { de: string; spoken: string } {
-  return { de: `Heute ist der ${mo.date}. ${MONAT[mo.month]}.`, spoken: `der ${ordinal(mo.date)}` };
+/** *Heute ist der 26. November.* In Austria, *Heute ist der 3. Jänner.* */
+export function datum(mo: Moment, r: Region | null = null): { de: string; spoken: string } {
+  return { de: `Heute ist der ${mo.date}. ${monat(mo.month, r)}.`, spoken: `der ${ordinal(mo.date)}` };
 }
+
+// ---- regional German *(2026-11-30)* ---------------------------------------------
+//
+// Everything above is the standard, because the standard is understood everywhere.
+// A learner who says where they hear German (Settings) also gets what is said there,
+// beside the standard and never instead of it: a regional form is a second reading
+// of the same clock, not a correction of the first. Switzerland is not here yet:
+// its forms are not these, and a guess would teach the wrong one.
+
+export type Region = 'nord' | 'sued' | 'ost' | 'at';
+export const REGIONS: readonly { id: Region; label: string; where: string; in: string }[] = [
+  { id: 'nord', label: 'Northern Germany', where: 'Hamburg, Bremen, Kiel', in: 'In northern Germany' },
+  { id: 'ost', label: 'Eastern Germany', where: 'Leipzig, Dresden, Erfurt', in: 'In eastern Germany' },
+  { id: 'sued', label: 'Southern Germany', where: 'Munich, Stuttgart, Nuremberg', in: 'In southern Germany' },
+  { id: 'at', label: 'Austria', where: 'Vienna, Graz, Salzburg', in: 'In Austria' },
+];
+
+/** The quarter counted towards the next hour, as *halb* is: *viertel drei* is 2:15
+ *  and *dreiviertel drei* 2:45 in the east, much of the south and Austria, where
+ *  the north says *Viertel nach zwei*. The same trap as *halb*, one quarter over.
+ *  Null where the region does not say it, or the clock is not on a quarter. */
+export function viertelFor(h: number, m: number, r: Region | null): { de: string; clock: string; standard: string } | null {
+  if (r !== 'sued' && r !== 'ost' && r !== 'at') return null;
+  const t = uhrzeit(h, m).de;
+  const next = stunde(h + 1);
+  if (t.startsWith('Es ist Viertel nach')) return { de: `viertel ${next}`, clock: `${h12(h)}:15`, standard: `Viertel nach ${stunde(h)}` };
+  if (t.startsWith('Es ist Viertel vor')) return { de: `dreiviertel ${next}`, clock: `${h12(h)}:45`, standard: `Viertel vor ${next}` };
+  return null;
+}
+
+/** The month as the region writes it: *Jänner* is Austria's standard January, on
+ *  forms and in the news, not a dialect word. */
+export function monat(month: number, r: Region | null = null): string {
+  return r === 'at' && month === 0 ? 'Jänner' : MONAT[month];
+}
+
+/** The hellos a region says that the standard does not, as card terms, the polite
+ *  one first: *Moin* in the north at any hour, *Grüß Gott* in the south and in
+ *  Austria, *Servus* there among friends. The east says *Guten Tag* like the
+ *  standard. */
+export const REGION_GRUSS: Record<Region, readonly string[]> = {
+  nord: ['moin'], sued: ['Grüß Gott', 'servus'], ost: [], at: ['Grüß Gott', 'servus'],
+};
 
 // ---- words for the hour -------------------------------------------------------
 //
@@ -280,11 +323,85 @@ export const MONTH_EXTRA: Partial<Record<number, string[]>> = {
   11: ['Weihnachten', 'der Weihnachtsmarkt', 'die Kerze'],
 };
 
+// ---- the calendar ---------------------------------------------------------------
+//
+// The month knows Advent and Ostern; the day knows *Nikolaus* *(2026-11-30)*. A
+// named day is the most memorable date in a year, and German says it bare:
+// *Heute ist Nikolaus*, *Morgen ist Heiligabend*, with the article only where the
+// name carries one (*der Tag der Arbeit*, *der erste Advent*). Every name is a card
+// (`jetzt.test.ts`), and Easter, with the eight days hung on it, is computed.
+
+/** A day German names: its card, how it stands after *ist*, and what it is. */
+export interface Festtag { term: string; name: string; en: string }
+
+const at = (y: number, m: number, d: number) => new Date(y, m, d);
+const sameDay = (a: Date, b: Date) =>
+  a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
+
+/** Easter Sunday, by the Gregorian computus (Meeus/Jones/Butcher). */
+export function ostersonntag(y: number): Date {
+  const a = y % 19, b = Math.floor(y / 100), c = y % 100;
+  const d = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25);
+  const g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30;
+  const i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7;
+  const m = Math.floor((a + 11 * h + 22 * l) / 451);
+  const n = h + l - 7 * m + 114;
+  return at(y, Math.floor(n / 31) - 1, (n % 31) + 1);
+}
+
+/** A year's named days. Where two fall together the earlier entry wins:
+ *  *Nikolaus* over the second Advent, *Heiligabend* over the fourth. */
+export function festtage(y: number): { date: Date; tag: Festtag }[] {
+  const e = ostersonntag(y);
+  const easter = (n: number) => at(y, e.getMonth(), e.getDate() + n);
+  // The fourth Advent is the last Sunday before the 25th; the others step back a week.
+  const fourth = 25 - (at(y, 11, 25).getDay() || 7);
+  const advent = (k: number, word: string) => ({
+    date: at(y, 11, fourth - 7 * (4 - k)),
+    tag: { term: 'der Advent', name: `der ${word} Advent`, en: `the ${['first', 'second', 'third', 'fourth'][k - 1]} Sunday of Advent` },
+  });
+  const firstMaySunday = 1 + ((7 - at(y, 4, 1).getDay()) % 7);
+  return [
+    { date: at(y, 0, 1), tag: { term: 'das Neujahr', name: 'Neujahr', en: 'New Year’s Day' } },
+    { date: at(y, 1, 14), tag: { term: 'der Valentinstag', name: 'Valentinstag', en: 'Valentine’s Day' } },
+    { date: at(y, 4, 1), tag: { term: 'der Tag der Arbeit', name: 'der Tag der Arbeit', en: 'Labour Day' } },
+    { date: at(y, 9, 3), tag: { term: 'der Tag der Deutschen Einheit', name: 'der Tag der Deutschen Einheit', en: 'the Day of German Unity' } },
+    { date: at(y, 9, 31), tag: { term: 'der Reformationstag', name: 'Reformationstag', en: 'Reformation Day' } },
+    { date: at(y, 10, 11), tag: { term: 'der Martinstag', name: 'Martinstag', en: 'St Martin’s Day, with lantern walks after dark' } },
+    { date: at(y, 11, 6), tag: { term: 'der Nikolaus', name: 'Nikolaus', en: 'St Nicholas’ Day: boots by the door the night before' } },
+    { date: at(y, 11, 24), tag: { term: 'der Heiligabend', name: 'Heiligabend', en: 'Christmas Eve, when Germans give their presents' } },
+    { date: at(y, 11, 25), tag: { term: 'Weihnachten', name: 'Weihnachten', en: 'Christmas Day' } },
+    { date: at(y, 11, 26), tag: { term: 'Weihnachten', name: 'noch Weihnachten', en: 'still Christmas' } },
+    { date: at(y, 11, 31), tag: { term: 'das Silvester', name: 'Silvester', en: 'New Year’s Eve' } },
+    { date: easter(-48), tag: { term: 'der Rosenmontag', name: 'Rosenmontag', en: 'Rose Monday, carnival’s big day' } },
+    { date: easter(-46), tag: { term: 'der Aschermittwoch', name: 'Aschermittwoch', en: 'Ash Wednesday: carnival is over' } },
+    { date: easter(-2), tag: { term: 'der Karfreitag', name: 'Karfreitag', en: 'Good Friday' } },
+    { date: easter(0), tag: { term: 'Ostern', name: 'Ostern', en: 'Easter Sunday' } },
+    { date: easter(1), tag: { term: 'der Ostermontag', name: 'Ostermontag', en: 'Easter Monday' } },
+    { date: easter(39), tag: { term: 'der Vatertag', name: 'Vatertag', en: 'Father’s Day, on Ascension Day' } },
+    { date: easter(50), tag: { term: 'der Pfingstmontag', name: 'Pfingstmontag', en: 'Whit Monday' } },
+    { date: at(y, 4, firstMaySunday + 7), tag: { term: 'der Muttertag', name: 'Muttertag', en: 'Mother’s Day' } },
+    advent(1, 'erste'), advent(2, 'zweite'), advent(3, 'dritte'), advent(4, 'vierte'),
+  ];
+}
+
+/** Today's named day, or else tomorrow's: *Heute ist Nikolaus.* / *Morgen ist Nikolaus.* */
+export function festtagFor(d: Date): (Festtag & { de: string; line: string }) | null {
+  const tomorrow = at(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+  for (const [day, when, en] of [[d, 'Heute', 'Today'], [tomorrow, 'Morgen', 'Tomorrow']] as const) {
+    const hit = festtage(day.getFullYear()).find((f) => sameDay(f.date, day));
+    if (hit) return { ...hit.tag, de: `${when} ist ${hit.tag.name}.`, line: `${en} is ${hit.tag.en}.` };
+  }
+  return null;
+}
+
 /** Every term the moment can name: the lists, the parts of the day, the weekdays,
- *  the months, the seasons and the greetings' words. `jetzt.test.ts` holds each
- *  to a card. */
+ *  the months, the seasons, the named days and the greetings' words. `jetzt.test.ts`
+ *  holds each to a card. */
 export function allJetztTerms(): string[] {
   return [...new Set([
+    ...festtage(2026).map((f) => f.tag.term),
+    ...Object.values(REGION_GRUSS).flat(), 'der Jänner',
     ...Object.values(FOR_NOW).flat(),
     ...Object.values(WEEKEND).flatMap((x) => x ?? []),
     ...Object.values(SEASON).flat(),

@@ -1,0 +1,19 @@
+{
+  "note": "2026-11-30. Five glosses from BACKLOG (Kurs in Üben, Wortbau…, item 8), each read against the card's own examples first. stecken taught a Wiktionary cross-reference («causative of stecken when intransitive») as its meaning, and its two examples were both the stuck sense, one of them really feststecken; the transitive sense an A2 learner meets first (den Schlüssel ins Schloss stecken) now has a sentence. der Zettel carried a definition in its gloss. die Hochschule said «university» twice. das Werk lacked the work of art or writing that its own C1 example uses; «works» stays, because Wortbau's Werkzeug and Handwerk read it, and they now read «work». die Marke taught only «brand», though a learner meets it as a level reached (die Millionen-Marke) and in Briefmarke and Essensmarke.",
+  "rows": [
+    { "id": "voc:A2:stecken", "expect": { "en": "causative of stecken when intransitive, to stick" }, "en": "to put, stick (into); to be stuck" },
+    { "id": "voc:A2:stecken", "expect": { "def": "to stick; to be stuck; to be hiding (by location or causally behind something)" },
+      "def": "To put something into something else; also, to be stuck, or simply to be somewhere (Wo steckst du?)." },
+    { "id": "voc:A2:stecken", "at": 1,
+      "expect": { "de": "Wir stecken fest.", "en": "We're stuck." },
+      "de": "Er steckt den Schlüssel ins Schloss.", "en": "He puts the key in the lock." },
+    { "id": "voc:A2:der Zettel", "expect": { "en": "a small or loose piece of paper, slip" }, "en": "slip of paper, note" },
+    { "id": "voc:B1:die Hochschule", "expect": { "en": "university, college; university, higher education institution" }, "en": "university, college" },
+    { "id": "voc:B1:das Werk", "expect": { "en": "plant, works" }, "en": "plant, works; work, piece of work" },
+    { "id": "voc:B1:das Werk", "expect": { "def": "work, achievement (the result of working); work, piece (of art, literature, or the like)" },
+      "def": "A factory or plant; also a work, the result of somebody's work, such as a book, a piece of music or a painting." },
+    { "id": "voc:A2:die Marke", "expect": { "en": "brand" }, "en": "brand; mark, level; stamp, token" },
+    { "id": "voc:A2:die Marke", "expect": { "def": "mark (like trade mark), brand" },
+      "def": "A brand or make of goods; also a mark or level that is reached, and a stamp or token (Briefmarke, Essensmarke)." }
+  ]
+}

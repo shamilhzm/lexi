@@ -1,0 +1,50 @@
+[
+  {
+    "id": "voc:B2:der Wiedereinstieg",
+    "expect": {
+      "ipa": "ˈviːdɐˌaɪ̯nʃtiːk"
+    },
+    "ipa": "ˈviːdɐˌʔaɪ̯nʃtiːk",
+    "src": "wieder /ˈviːdɐ/ + Einstieg /ˈaɪ̯nʃtiːk/"
+  },
+  {
+    "id": "voc:C1:der Wiedereinsteiger",
+    "expect": {
+      "ipa": "ˈviːdɐˌaɪ̯nʃtaɪ̯ɡɐ"
+    },
+    "ipa": "ˈviːdɐˌʔaɪ̯nʃtaɪ̯ɡɐ",
+    "src": "wieder /ˈviːdɐ/ + Einsteiger /ˈaɪ̯nˌʃtaɪ̯ɡɐ/"
+  },
+  {
+    "id": "voc:B1:der Videoanruf",
+    "expect": {
+      "ipa": "ˈviːdeoˌanʁuːf"
+    },
+    "ipa": "ˈviːdeoˌʔanʁuːf",
+    "src": "Video /ˈviːdeo/ + Anruf /ˈanˌʁuːf/"
+  },
+  {
+    "id": "voc:B1:der Stromanbieter",
+    "expect": {
+      "ipa": "ˈʃtʁoːmˌanbiːtɐ"
+    },
+    "ipa": "ˈʃtʁoːmˌʔanbiːtɐ",
+    "src": "Strom /ʃtʁoːm/ + Anbieter /ˈanˌbiːtɐ/"
+  },
+  {
+    "id": "voc:C1:die Klimaanpassung",
+    "expect": {
+      "ipa": "ˈkliːmaˌanpasʊŋ"
+    },
+    "ipa": "ˈkliːmaˌʔanpasʊŋ",
+    "src": "Klima /ˈkliːma/ + Anpassung /ˈanˌpasʊŋ/"
+  },
+  {
+    "id": "voc:B1:die Meldebescheinigung",
+    "expect": {
+      "ipa": null
+    },
+    "ipa": "ˈmɛldəbəˌʃaɪ̯nɪɡʊŋ",
+    "src": "Melde /ˈmɛldə/ + Bescheinigung /bəˈʃaɪ̯nɪɡʊŋ/"
+  }
+]

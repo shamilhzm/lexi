@@ -142,26 +142,40 @@ export const AUTORELOAD_KEY = 'lexi.autoreload.v1';
  *    - **Never on a failure.** `unknown` — offline, no stamp, a 500 — is not
  *      evidence of anything and must not reload.
  *
+ *  **And not before the shell is there** *(2026-11-30)*. The worker revalidates
+ *  `index.html` in the background, and on production the first launch after
+ *  `001f968` reloaded before it had landed: the reload served the old shell, the
+ *  guard stopped there, and only the next launch was new. With the stamp in the
+ *  shell, the wait has something to read: `shellReady` holds the reload until
+ *  the cached shell carries the sha `version.json` reports, inside the boot
+ *  window. If it does not land in time nothing reloads ('shell-pending'), and the
+ *  next launch opens the new shell without a wasted reload.
+ *
  *  Returns what it decided, so the test does not have to observe a side effect.
  *  Progress is untouched by any of this: it lives in IndexedDB. */
-export type ReloadDecision = 'reloaded' | 'current' | 'already-tried' | 'in-session' | 'unknown';
+export type ReloadDecision = 'reloaded' | 'current' | 'already-tried' | 'in-session' | 'shell-pending' | 'unknown';
 
 export async function reloadIfBuildMoved(opts: {
   now: () => number;
   storage: Pick<Storage, 'getItem' | 'setItem'> | null;
   reload: () => void;
   check?: () => Promise<UpdateState>;
+  /** Whether a reload would open `sha`, given up to `withinMs` to become true. */
+  ready?: (sha: string, withinMs: number) => Promise<boolean>;
   windowMs?: number;
 } ): Promise<ReloadDecision> {
   const { now, storage, reload, check = checkForUpdate, windowMs = 5000 } = opts;
+  const ready = opts.ready ?? ((sha: string, withinMs: number) => shellReady(sha, { timeoutMs: withinMs }));
   try {
     if (storage?.getItem(AUTORELOAD_KEY) === '1') return 'already-tried';
     const state = await check();
     if (state.kind === 'current') return 'current';
     if (state.kind !== 'stale') return 'unknown';
-    // Checked *after* the network call: the answer can arrive late, and a reload
-    // is judged on when it would happen, not on when it was asked for.
+    const has = await ready(state.sha, Math.max(0, windowMs - now()));
+    // Checked *after* the network call and the wait: the answer can arrive late,
+    // and a reload is judged on when it would happen, not on when it was asked for.
     if (now() > windowMs) return 'in-session';
+    if (!has) return 'shell-pending';
     storage?.setItem(AUTORELOAD_KEY, '1');
     reload();
     return 'reloaded';
@@ -169,5 +183,45 @@ export async function reloadIfBuildMoved(opts: {
     // Private mode throws on `sessionStorage`. A missing guard is a possible
     // loop, so a throw here means: do nothing.
     return 'unknown';
+  }
+}
+
+/** The sha a shell's HTML was stamped with (`vite.config.ts`), or null. A regex,
+ *  not a DOMParser: it has to run under Node in the tests too, and the tag is ours. */
+export function shellSha(html: string): string | null {
+  const tag = /<meta\b[^>]*\bname=["']lexi-build["'][^>]*>/i.exec(html)?.[0];
+  return (tag && /\bcontent=["']([^"']*)["']/i.exec(tag)?.[1]) || null;
+}
+
+/** **Would a reload open `sha`?** *(2026-11-30)* A page the worker serves reloads
+ *  onto whatever shell the worker holds, so this polls Cache Storage until the
+ *  cached `index.html` carries `sha`, and says false if `timeoutMs` runs out first.
+ *  A page no worker controls reloads from the network, which already has the new
+ *  build: true at once. A cache read that throws counts as a shell not yet seen. */
+export async function shellReady(sha: string, opts: {
+  controlled?: boolean;
+  match?: (url: string) => Promise<Response | undefined>;
+  url?: string;
+  timeoutMs?: number;
+  intervalMs?: number;
+  now?: () => number;
+  sleep?: (ms: number) => Promise<void>;
+} = {}): Promise<boolean> {
+  const controlled = opts.controlled
+    ?? (typeof navigator !== 'undefined' && !!navigator.serviceWorker?.controller);
+  const match = opts.match
+    ?? (typeof caches !== 'undefined' ? (u: string) => caches.match(u) : undefined);
+  if (!controlled || !match) return true;
+  const url = opts.url ?? new URL(`${import.meta.env.BASE_URL}index.html`, location.href).href;
+  const { timeoutMs = 3000, intervalMs = 150, now = Date.now } = opts;
+  const sleep = opts.sleep ?? ((ms: number) => new Promise<void>((r) => setTimeout(r, ms)));
+  const deadline = now() + timeoutMs;
+  for (;;) {
+    try {
+      const hit = await match(url);
+      if (hit && shellSha(await hit.clone().text()) === sha) return true;
+    } catch { /* not yet seen */ }
+    if (now() + intervalMs > deadline) return false;
+    await sleep(intervalMs);
   }
 }

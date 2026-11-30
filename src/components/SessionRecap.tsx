@@ -55,14 +55,16 @@ export default function SessionRecap({ data, title = 'Session complete', childre
   const cols = Math.min(tiles.length, 4) || 1;
 
   return (
-    <Card pad="none" className="text-center px-5 sm:px-10 py-12 max-w-md w-full">
+    // `min-w-0` and px-capped sides: a grid item will not shrink below its widest
+    // child, and at an accessibility text size that was 547px on a 402px phone.
+    <Card pad="none" className="text-center px-[min(1.25rem,20px)] sm:px-[min(2.5rem,40px)] py-12 max-w-md w-full min-w-0">
       {/* **The day's work, stamped** *(2026-11-27)*. It was a green tick that sprang
           in from 40% and transparent — a verdict colour on a moment that judges
           nothing, entering the way §7 forbids. A Heft gets a stamp when the work is
           done: *Erledigt* and the date, pressed in the ink the page is written in.
           The English title under it is its gloss. */}
       <p aria-hidden className="mb-5 mt-1">
-        <span lang="de" translate="no" className="stamp stamp-in text-accent text-xl leading-none">
+        <span lang="de" translate="no" className="stamp stamp-in text-accent text-[length:min(1.25rem,24px)] leading-none">
           Erledigt<span className="block mt-1 font-mono text-2xs font-bold tracking-wider tabular-nums">{stampDate()}</span>
         </span>
       </p>

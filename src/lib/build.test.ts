@@ -6,7 +6,7 @@
 // what is deployed; this pins the comparison, and especially the cases where the
 // honest answer is "I don't know" rather than a reassuring green tick.
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, AUTORELOAD_KEY } from './build.ts';
+import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, shellReady, shellSha, AUTORELOAD_KEY } from './build.ts';
 
 const realFetch = globalThis.fetch;
 afterEach(() => { globalThis.fetch = realFetch; vi.unstubAllGlobals(); });
@@ -185,5 +185,76 @@ describe('reloadIfBuildMoved', () => {
       now: () => 0, storage: null, reload: () => { reloads++; }, check: stale,
     })).toBe('reloaded');
     expect(reloads).toBe(1);
+  });
+});
+
+// The first launch after 001f968 reloaded before the worker had stored the new
+// shell, so it reloaded onto the old build (BACKLOG, course item 6). The reload now
+// waits, inside the boot window, until a reload would open what was deployed.
+describe('the reload waits for the new shell', () => {
+  const stale = async () => ({ kind: 'stale', sha: 'abc1234', builtAt: '' }) as const;
+  const shell = (sha: string) => `<!doctype html><head><meta charset="utf-8"><meta name="lexi-build" content="${sha}"><meta name="lexi-built-at" content="x"></head>`;
+
+  it('reads the stamp out of a shell, and nothing out of a page without one', () => {
+    expect(shellSha(shell('abc1234'))).toBe('abc1234');
+    expect(shellSha('<meta content="abc1234" name="lexi-build">')).toBe('abc1234');
+    expect(shellSha('<meta name="lexi-built-at" content="2026">')).toBeNull();
+  });
+
+  it('polls the cache until the shell carries the deployed sha', async () => {
+    let t = 0, reads = 0;
+    const ok = await shellReady('abc1234', {
+      controlled: true, url: 'https://x/index.html', timeoutMs: 3000, intervalMs: 150,
+      now: () => t, sleep: async (ms) => { t += ms; },
+      match: async () => { reads++; return new Response(shell(reads < 4 ? 'old0000' : 'abc1234')); },
+    });
+    expect(ok).toBe(true);
+    expect(reads).toBe(4);
+  });
+
+  it('gives up when the shell does not land in time', async () => {
+    let t = 0;
+    expect(await shellReady('abc1234', {
+      controlled: true, url: 'https://x/index.html', timeoutMs: 600, intervalMs: 150,
+      now: () => t, sleep: async (ms) => { t += ms; },
+      match: async () => new Response(shell('old0000')),
+    })).toBe(false);
+  });
+
+  it('does not wait when no worker serves the page: a reload goes to the network', async () => {
+    let reads = 0;
+    expect(await shellReady('abc1234', { controlled: false, match: async () => { reads++; return undefined; } })).toBe(true);
+    expect(reads).toBe(0);
+  });
+
+  it('reloads once the shell is there, and not before', async () => {
+    let reloads = 0;
+    const seen: number[] = [];
+    expect(await reloadIfBuildMoved({
+      now: () => 1500, storage: null, reload: () => { reloads++; }, check: stale,
+      ready: async (sha, within) => { seen.push(within); return sha === 'abc1234'; },
+    })).toBe('reloaded');
+    expect(reloads).toBe(1);
+    expect(seen).toEqual([3500]); // what is left of the five-second window
+  });
+
+  it('skips a reload that would open the old shell, and leaves the guard unset', async () => {
+    let reloads = 0;
+    const m = new Map<string, string>();
+    const storage = { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => { m.set(k, v); } };
+    expect(await reloadIfBuildMoved({
+      now: () => 1500, storage, reload: () => { reloads++; }, check: stale, ready: async () => false,
+    })).toBe('shell-pending');
+    expect(reloads).toBe(0);
+    expect(m.has(AUTORELOAD_KEY)).toBe(false);
+  });
+
+  it('does not reload into a session the wait ran into', async () => {
+    let reloads = 0, t = 1500;
+    expect(await reloadIfBuildMoved({
+      now: () => t, storage: null, reload: () => { reloads++; }, check: stale,
+      ready: async () => { t = 5200; return true; },
+    })).toBe('in-session');
+    expect(reloads).toBe(0);
   });
 });

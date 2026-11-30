@@ -4297,6 +4297,20 @@
       }
     ]
   },
+  "voc:C1:das Briefing": {
+    "ex": [
+      {
+        "de": "Vor dem Projekt gibt es ein kurzes Briefing.",
+        "en": "There is a short briefing before the project.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Briefing hat die Chefin die Ziele erklärt.",
+        "en": "In the briefing the boss explained the goals.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:das Bundesverfassungsgericht": {
     "ex": [
       {
@@ -5579,6 +5593,20 @@
       }
     ]
   },
+  "voc:C1:das Kolloquium": {
+    "ex": [
+      {
+        "de": "Im Kolloquium stellen die Doktoranden ihre Arbeit vor.",
+        "en": "In the colloquium the doctoral students present their work.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Kolloquium findet jeden Dienstag statt.",
+        "en": "The colloquium takes place every Tuesday.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:das Komitee": {
     "ex": [
       {
@@ -6653,6 +6681,20 @@
       }
     ]
   },
+  "voc:C1:das Suffix": {
+    "ex": [
+      {
+        "de": "Das Suffix -heit macht aus einem Adjektiv ein Nomen.",
+        "en": "The suffix -heit turns an adjective into a noun.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wörter mit dem Suffix -chen sind immer neutral.",
+        "en": "Words with the suffix -chen are always neuter.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:das Symbolbild": {
     "ex": [
       {
@@ -7012,6 +7054,20 @@
       {
         "de": "Die Vorstandsmitglieder verzichten auf ihre Boni.",
         "en": "The board members are forgoing their bonuses.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Weh": {
+    "ex": [
+      {
+        "de": "Ein tiefes Weh lag in ihrer Stimme.",
+        "en": "There was a deep ache in her voice.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mit Weh im Herzen nahm er Abschied von der Stadt.",
+        "en": "With an ache in his heart he said goodbye to the city.",
         "lvl": "C1"
       }
     ]
@@ -9552,6 +9608,20 @@
       }
     ]
   },
+  "voc:C1:der Gutachter": {
+    "ex": [
+      {
+        "de": "Der Gutachter hat den Schaden am Auto geschätzt.",
+        "en": "The assessor estimated the damage to the car.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Arbeit wird von zwei Gutachtern bewertet.",
+        "en": "The thesis is assessed by two reviewers.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Haaransatz": {
     "ex": [
       {
@@ -10593,6 +10663,20 @@
       }
     ]
   },
+  "voc:C1:der Lehrauftrag": {
+    "ex": [
+      {
+        "de": "Er hat einen Lehrauftrag an der Universität Leipzig.",
+        "en": "He has a teaching assignment at Leipzig University.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Für den Lehrauftrag bekommt sie nur wenig Geld.",
+        "en": "She gets very little money for the teaching assignment.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Leib": {
     "ex": [
       {
@@ -11326,6 +11410,20 @@
       }
     ]
   },
+  "voc:C1:der Pitch": {
+    "ex": [
+      {
+        "de": "Unsere Agentur hat den Pitch gegen drei Konkurrenten gewonnen.",
+        "en": "Our agency won the pitch against three competitors.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Für den Pitch beim Kunden haben wir nur zehn Minuten.",
+        "en": "We only have ten minutes for the pitch at the client’s.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Planer": {
     "ex": [
       {
@@ -12018,6 +12116,20 @@
       }
     ]
   },
+  "voc:C1:der Schild": {
+    "ex": [
+      {
+        "de": "Die Wikinger trugen runde Schilde aus Holz.",
+        "en": "The Vikings carried round wooden shields.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Polizisten schützten sich mit ihren Schilden.",
+        "en": "The police officers protected themselves with their shields.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Schlepper": {
     "ex": [
       {
@@ -12352,6 +12464,20 @@
       {
         "de": "Beim Preis haben wir noch etwas Spielraum.",
         "en": "On price we still have some leeway.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Spitzel": {
+    "ex": [
+      {
+        "de": "Die Stasi hatte Tausende von Spitzeln.",
+        "en": "The Stasi had thousands of informers.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er war jahrelang ein Spitzel der Polizei.",
+        "en": "For years he was a police informer.",
         "lvl": "C1"
       }
     ]
@@ -20363,6 +20489,20 @@
       }
     ]
   },
+  "voc:C1:die Korrelation": {
+    "ex": [
+      {
+        "de": "Die Studie zeigt eine starke Korrelation zwischen Schlaf und Leistung.",
+        "en": "The study shows a strong correlation between sleep and performance.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Eine Korrelation beweist noch keine Ursache.",
+        "en": "A correlation does not yet prove a cause.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Korruption": {
     "def": "Dishonest use of power for private gain, such as bribery.",
     "ex": [
@@ -21631,6 +21771,20 @@
       {
         "de": "Man kann eine Parallele zur Geschichte ziehen.",
         "en": "One can draw a parallel with history.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Partikel": {
+    "ex": [
+      {
+        "de": "Im Deutschen gibt es viele Partikeln wie ja, doch und mal.",
+        "en": "German has many particles such as ja, doch and mal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Partikel mal macht eine Bitte freundlicher.",
+        "en": "The particle mal makes a request friendlier.",
         "lvl": "C1"
       }
     ]
@@ -23977,21 +24131,6 @@
       }
     ]
   },
-  "voc:C1:die Taschenlampe": {
-    "def": "A small portable electric light.",
-    "ex": [
-      {
-        "de": "Gib mir die Taschenlampe.",
-        "en": "Give the flashlight to me.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Hast du deine Taschenlampe?",
-        "en": "Do you have your flashlight?",
-        "lvl": "C1"
-      }
-    ]
-  },
   "voc:C1:die Tauschbörse": {
     "ex": [
       {
@@ -25663,6 +25802,20 @@
       {
         "de": "Die beiden Medikamente können in Wechselwirkung treten.",
         "en": "The two medications can interact with each other.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Wehr": {
+    "ex": [
+      {
+        "de": "Die Mieter setzen sich gegen die Kündigung zur Wehr.",
+        "en": "The tenants are fighting back against the notice to quit.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie hat sich mit allen Mitteln zur Wehr gesetzt.",
+        "en": "She defended herself by every means she had.",
         "lvl": "C1"
       }
     ]
@@ -30943,6 +31096,20 @@
       {
         "de": "Mit teuren Autos kann er niemandem imponieren.",
         "en": "He can't impress anyone with expensive cars.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:in Betracht ziehen": {
+    "ex": [
+      {
+        "de": "Wir sollten auch andere Möglichkeiten in Betracht ziehen.",
+        "en": "We should consider other options too.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Diese Möglichkeit sollten wir unbedingt in Betracht ziehen.",
+        "en": "We should definitely consider this option.",
         "lvl": "C1"
       }
     ]
@@ -41346,6 +41513,20 @@
       }
     ]
   },
+  "voc:C1:wohingegen": {
+    "ex": [
+      {
+        "de": "Mein Bruder liebt Sport, wohingegen ich lieber lese.",
+        "en": "My brother loves sport, whereas I prefer reading.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Norden regnet es oft, wohingegen der Süden eher trocken ist.",
+        "en": "It often rains in the north, whereas the south is rather dry.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:wohlauf": {
     "ex": [
       {
@@ -41739,6 +41920,20 @@
       {
         "de": "Ein Weg von einer Stunde ist noch zumutbar.",
         "en": "A journey of an hour is still reasonable.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:zur Sprache bringen": {
+    "ex": [
+      {
+        "de": "In der Sitzung will sie das Problem zur Sprache bringen.",
+        "en": "She wants to raise the problem in the meeting.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ich möchte noch einen letzten Punkt zur Sprache bringen.",
+        "en": "I would like to bring up one last point.",
         "lvl": "C1"
       }
     ]

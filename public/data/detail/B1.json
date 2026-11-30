@@ -1428,6 +1428,20 @@
       }
     ]
   },
+  "voc:B1:als ob": {
+    "ex": [
+      {
+        "de": "Er tut so, als ob er nichts gehört hätte.",
+        "en": "He acts as if he hadn't heard anything.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Es sieht aus, als ob es gleich regnet.",
+        "en": "It looks as if it's going to rain soon.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:alternativ": {
     "ex": [
       {
@@ -4323,8 +4337,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Tom redete völlig wild daher.",
-        "en": "Tom wasn't making sense.",
+        "de": "Der Zug hatte Verspätung, daher kam ich zu spät.",
+        "en": "The train was late, so I was late.",
         "lvl": "B1"
       }
     ]
@@ -5177,6 +5191,20 @@
       }
     ]
   },
+  "voc:B1:das Eisen": {
+    "ex": [
+      {
+        "de": "Das alte Tor ist aus Eisen.",
+        "en": "The old gate is made of iron.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Man muss das Eisen schmieden, solange es heiß ist.",
+        "en": "Strike while the iron is hot.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Eiweiß": {
     "def": "albumen, egg white",
     "ex": [
@@ -5384,6 +5412,20 @@
       {
         "de": "Fass dich!",
         "en": "Compose yourself!",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Faultier": {
+    "ex": [
+      {
+        "de": "Das Faultier hängt den ganzen Tag im Baum.",
+        "en": "The sloth hangs in the tree all day.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Faultiere bewegen sich sehr langsam.",
+        "en": "Sloths move very slowly.",
         "lvl": "B1"
       }
     ]
@@ -9344,7 +9386,7 @@
     ]
   },
   "voc:B1:das Werk": {
-    "def": "work, achievement (the result of working); work, piece (of art, literature, or the like)",
+    "def": "A factory or plant; also a work, the result of somebody's work, such as a book, a piece of music or a painting.",
     "ex": [
       {
         "de": "Im Werk werden Autos gebaut.",
@@ -9860,6 +9902,20 @@
       {
         "de": "Der Adler stürzt sich auf seine Beute.",
         "en": "The eagle swoops down on its prey.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Adventskranz": {
+    "ex": [
+      {
+        "de": "Auf dem Adventskranz stehen vier Kerzen.",
+        "en": "There are four candles on the Advent wreath.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir haben den Adventskranz selbst gemacht.",
+        "en": "We made the Advent wreath ourselves.",
         "lvl": "B1"
       }
     ]
@@ -12599,6 +12655,20 @@
       }
     ]
   },
+  "voc:B1:der Fragebogen": {
+    "ex": [
+      {
+        "de": "Bitte füllen Sie diesen Fragebogen aus.",
+        "en": "Please fill in this questionnaire.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Fragebogen hat zwanzig Fragen.",
+        "en": "The questionnaire has twenty questions.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Franken": {
     "def": "franc (Swiss currency); franc (former Belgian currency)",
     "ex": [
@@ -15056,6 +15126,20 @@
       }
     ]
   },
+  "voc:B1:der Martinstag": {
+    "ex": [
+      {
+        "de": "Am Martinstag gehen die Kinder mit Laternen durch die Straßen.",
+        "en": "On St Martin's Day the children walk through the streets with lanterns.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Martinstag ist am elften November.",
+        "en": "St Martin's Day is on the eleventh of November.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Mauerfall": {
     "def": "The 1989 opening of the Berlin Wall.",
     "ex": [
@@ -15922,6 +16006,20 @@
       {
         "de": "Tom band seinen Pferdeschwanz los.",
         "en": "Tom untied his ponytail.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Pfingstmontag": {
+    "ex": [
+      {
+        "de": "Am Pfingstmontag haben die Geschäfte geschlossen.",
+        "en": "On Whit Monday the shops are closed.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Pfingstmontag ist in Deutschland ein Feiertag.",
+        "en": "Whit Monday is a public holiday in Germany.",
         "lvl": "B1"
       }
     ]
@@ -17868,6 +17966,20 @@
       }
     ]
   },
+  "voc:B1:der Stand": {
+    "ex": [
+      {
+        "de": "Das entspricht dem aktuellen Stand der Forschung.",
+        "en": "That reflects the current state of research.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am Stand auf dem Markt kaufe ich frisches Obst.",
+        "en": "I buy fresh fruit at the stall at the market.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Standort": {
     "def": "location, place, site",
     "ex": [
@@ -18262,6 +18374,34 @@
       {
         "de": "Der Säugling krabbelt.",
         "en": "The baby is crawling.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Tag der Arbeit": {
+    "ex": [
+      {
+        "de": "Am Tag der Arbeit gibt es in vielen Städten Demonstrationen.",
+        "en": "On Labour Day there are demonstrations in many cities.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der erste Mai heißt auch Tag der Arbeit.",
+        "en": "The first of May is also called Labour Day.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Tag der Deutschen Einheit": {
+    "ex": [
+      {
+        "de": "Am Tag der Deutschen Einheit haben die meisten Menschen frei.",
+        "en": "On the Day of German Unity most people have the day off.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Tag der Deutschen Einheit ist am dritten Oktober.",
+        "en": "The Day of German Unity is on the third of October.",
         "lvl": "B1"
       }
     ]
@@ -19429,6 +19569,34 @@
       {
         "de": "Im Sommer kommen viele Wanderer in die Alpen.",
         "en": "Many hikers come to the Alps in summer.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Waschbär": {
+    "ex": [
+      {
+        "de": "In der Nacht hat ein Waschbär die Mülltonne umgeworfen.",
+        "en": "In the night a raccoon knocked over the bin.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Waschbär wäscht sein Futter oft im Wasser.",
+        "en": "The raccoon often washes its food in water.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Wasserhahn": {
+    "ex": [
+      {
+        "de": "Der Wasserhahn in der Küche tropft.",
+        "en": "The kitchen tap is dripping.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mach bitte den Wasserhahn zu, wenn du dir die Zähne putzt.",
+        "en": "Please turn off the tap while you brush your teeth.",
         "lvl": "B1"
       }
     ]
@@ -23436,6 +23604,20 @@
       {
         "de": "Danke für Ihre Empfehlung.",
         "en": "Thank you for your referral.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Endung": {
+    "ex": [
+      {
+        "de": "Viele Nomen mit der Endung -ung sind feminin.",
+        "en": "Many nouns ending in -ung are feminine.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Achte auf die Endung des Adjektivs.",
+        "en": "Pay attention to the adjective's ending.",
         "lvl": "B1"
       }
     ]
@@ -27728,6 +27910,20 @@
       }
     ]
   },
+  "voc:B1:die Leiterin": {
+    "ex": [
+      {
+        "de": "Sie ist die Leiterin der Abteilung.",
+        "en": "She is the head of the department.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Leiterin der Schule begrüßt die neuen Eltern.",
+        "en": "The head of the school welcomes the new parents.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Leitung": {
     "def": "cable, line, wire; line",
     "ex": [
@@ -28321,6 +28517,20 @@
       {
         "de": "Die Meisterschaft wird diese Woche wieder aufgenommen.",
         "en": "The championship will resume this week.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Meldebescheinigung": {
+    "ex": [
+      {
+        "de": "Für das Konto brauche ich eine Meldebescheinigung.",
+        "en": "I need a certificate of registration for the account.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Meldebescheinigung bekommst du beim Bürgeramt.",
+        "en": "You get the certificate of registration at the citizens' office.",
         "lvl": "B1"
       }
     ]
@@ -31921,6 +32131,20 @@
       }
     ]
   },
+  "voc:B1:die Suchmaschine": {
+    "ex": [
+      {
+        "de": "Ich habe den Begriff in eine Suchmaschine eingegeben.",
+        "en": "I typed the term into a search engine.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die meisten Menschen benutzen jeden Tag eine Suchmaschine.",
+        "en": "Most people use a search engine every day.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Sucht": {
     "ex": [
       {
@@ -35157,6 +35381,20 @@
         "de": "Das Ergebnis der Untersuchung ist eindeutig.",
         "en": "The result of the study is unambiguous.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:eine Entscheidung treffen": {
+    "ex": [
+      {
+        "de": "Wir müssen bis Freitag eine Entscheidung treffen.",
+        "en": "We have to make a decision by Friday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich will nicht allein eine Entscheidung treffen.",
+        "en": "I don't want to make a decision on my own.",
+        "lvl": "B1"
       }
     ]
   },
@@ -42278,6 +42516,20 @@
       {
         "de": "Wir rechnen mit einem vollen Saal.",
         "en": "We expect a full hall.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:recht": {
+    "ex": [
+      {
+        "de": "Er spricht schon recht gut Deutsch.",
+        "en": "He already speaks German quite well.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Hotel war recht teuer.",
+        "en": "The hotel was rather expensive.",
         "lvl": "B1"
       }
     ]

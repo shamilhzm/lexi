@@ -5,7 +5,8 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import {
   zahl, ordinal, uhrzeit, uhrzeitFormal, kompositum, gruss, tageszeit, jahreszeit, southern,
-  momentOf, nowTerms, seededOrder, allJetztTerms, datum, FOR_NOW, type Tageszeit,
+  momentOf, nowTerms, seededOrder, allJetztTerms, datum, FOR_NOW, ostersonntag, festtagFor, festtage, type Tageszeit,
+  viertelFor, monat, REGION_GRUSS, REGIONS,
 } from './jetzt.ts';
 
 describe('zahl', () => {
@@ -174,5 +175,94 @@ describe('seededOrder', () => {
     expect(seededOrder(xs, '10-26-abend')).toEqual(seededOrder(xs, '10-26-abend'));
     expect(seededOrder(xs, '10-26-abend')).not.toEqual(seededOrder(xs, '10-27-morgen'));
     expect([...seededOrder(xs, 'x')].sort((a, b) => a - b)).toEqual(xs);
+  });
+});
+
+describe('the calendar', () => {
+  const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+  it.each([
+    [2000, '2000-04-23'], [2019, '2019-04-21'], [2024, '2024-03-31'], [2025, '2025-04-20'],
+    [2026, '2026-04-05'], [2027, '2027-03-28'], [2038, '2038-04-25'], [1818, '1818-03-22'],
+  ])('Easter %i is %s', (y, want) => expect(ymd(ostersonntag(y))).toBe(want));
+
+  const on = (s: string) => { const [y, m, d] = s.split('-').map(Number); return festtagFor(new Date(y, m - 1, d)); };
+
+  it.each([
+    ['2026-12-06', 'Heute ist Nikolaus.'],
+    ['2026-12-05', 'Morgen ist Nikolaus.'],
+    ['2026-10-03', 'Heute ist der Tag der Deutschen Einheit.'],
+    ['2026-05-01', 'Heute ist der Tag der Arbeit.'],
+    ['2026-11-29', 'Heute ist der erste Advent.'],
+    ['2026-11-28', 'Morgen ist der erste Advent.'],
+    ['2026-12-20', 'Heute ist der vierte Advent.'],
+    ['2026-02-16', 'Heute ist Rosenmontag.'],
+    ['2026-02-18', 'Heute ist Aschermittwoch.'],
+    ['2026-04-03', 'Heute ist Karfreitag.'],
+    ['2026-04-05', 'Heute ist Ostern.'],
+    ['2026-04-06', 'Heute ist Ostermontag.'],
+    ['2026-05-10', 'Heute ist Muttertag.'],
+    ['2026-05-14', 'Heute ist Vatertag.'],
+    ['2026-05-25', 'Heute ist Pfingstmontag.'],
+    ['2026-12-24', 'Heute ist Heiligabend.'],
+    ['2026-12-26', 'Heute ist noch Weihnachten.'],
+    ['2026-12-31', 'Heute ist Silvester.'],
+    ['2026-12-30', 'Morgen ist Silvester.'],
+    ['2027-01-01', 'Heute ist Neujahr.'],
+  ])('%s: %s', (d, want) => expect(on(d)?.de).toBe(want));
+
+  it('lets the older custom win a shared date', () => {
+    // 2023: the fourth Advent fell on the 24th; 2026: the second on the 6th.
+    expect(on('2023-12-24')?.de).toBe('Heute ist Heiligabend.');
+    expect(on('2026-12-06')?.term).toBe('der Nikolaus');
+  });
+
+  it('says nothing on a plain day', () => expect(on('2026-07-15')).toBeNull());
+
+  it('puts every Advent Sunday on a Sunday, the fourth before Christmas', () => {
+    for (const y of [2022, 2023, 2024, 2025, 2026, 2027]) {
+      const sundays = festtage(y).filter((f) => f.tag.term === 'der Advent').map((f) => f.date);
+      expect(sundays.map((d) => d.getDay())).toEqual([0, 0, 0, 0]);
+      const last = sundays[3];
+      expect(last.getMonth()).toBe(11);
+      expect(last.getDate()).toBeGreaterThanOrEqual(18);
+      expect(last.getDate()).toBeLessThanOrEqual(24);
+    }
+  });
+});
+
+describe('regional German (2026-11-30)', () => {
+  it('counts the quarter towards the next hour in the east, the south and Austria', () => {
+    expect(viertelFor(14, 15, 'ost')).toEqual({ de: 'viertel drei', clock: '2:15', standard: 'Viertel nach zwei' });
+    expect(viertelFor(14, 45, 'sued')).toEqual({ de: 'dreiviertel drei', clock: '2:45', standard: 'Viertel vor drei' });
+    expect(viertelFor(12, 15, 'at')?.de).toBe('viertel eins');
+    expect(viertelFor(23, 45, 'at')).toEqual({ de: 'dreiviertel zwölf', clock: '11:45', standard: 'Viertel vor zwölf' });
+    // On the clock's rounding, as the sentence above it is.
+    expect(viertelFor(8, 14, 'ost')?.de).toBe('viertel neun');
+  });
+
+  it('says nothing where the region says Viertel nach, or off the quarter', () => {
+    expect(viertelFor(14, 15, 'nord')).toBeNull();
+    expect(viertelFor(14, 15, null)).toBeNull();
+    for (const m of [0, 10, 20, 30, 40, 50]) expect(viertelFor(14, m, 'ost')).toBeNull();
+    // *kurz nach* is not a quarter.
+    expect(viertelFor(14, 2, 'sued')).toBeNull();
+  });
+
+  it('writes January as Austria does, and only there', () => {
+    expect(monat(0, 'at')).toBe('Jänner');
+    expect(monat(0, 'sued')).toBe('Januar');
+    expect(monat(1, 'at')).toBe('Februar');
+    const mo = momentOf(new Date(2027, 0, 3, 10, 0));
+    expect(datum(mo, 'at').de).toBe('Heute ist der 3. Jänner.');
+    expect(datum(mo).de).toBe('Heute ist der 3. Januar.');
+  });
+
+  it('greets politely first, and every region has a label and a place', () => {
+    expect(REGION_GRUSS.nord).toEqual(['moin']);
+    expect(REGION_GRUSS.at[0]).toBe('Grüß Gott');
+    expect(REGION_GRUSS.ost).toEqual([]);
+    expect(REGIONS.map((r) => r.id).sort()).toEqual(['at', 'nord', 'ost', 'sued']);
+    for (const r of REGIONS) expect(r.in.startsWith('In ')).toBe(true);
   });
 });

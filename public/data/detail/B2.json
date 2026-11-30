@@ -3463,6 +3463,20 @@
       }
     ]
   },
+  "voc:B2:das Blei": {
+    "ex": [
+      {
+        "de": "Alte Wasserrohre waren oft aus Blei.",
+        "en": "Old water pipes were often made of lead.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Blei ist ein schweres, giftiges Metall.",
+        "en": "Lead is a heavy, poisonous metal.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Blutbild": {
     "ex": [
       {
@@ -3688,6 +3702,20 @@
       {
         "de": "Ich habe noch ein Exemplar für dich.",
         "en": "I still have a copy for you.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Fernweh": {
+    "ex": [
+      {
+        "de": "Im Winter bekomme ich immer Fernweh.",
+        "en": "In winter I always get wanderlust.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Gegenteil von Heimweh ist Fernweh.",
+        "en": "The opposite of homesickness is wanderlust.",
         "lvl": "B2"
       }
     ]
@@ -5533,6 +5561,20 @@
       {
         "de": "In einem Wohnhaus hat es gebrannt.",
         "en": "There was a fire in a residential building.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Wörtchen": {
+    "ex": [
+      {
+        "de": "Ein kleines Wörtchen kann viel verändern.",
+        "en": "One little word can change a lot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Da habe ich auch noch ein Wörtchen mitzureden.",
+        "en": "I have a say in that too.",
         "lvl": "B2"
       }
     ]
@@ -9483,6 +9525,20 @@
       }
     ]
   },
+  "voc:B2:der Ohrwurm": {
+    "ex": [
+      {
+        "de": "Dieses Lied ist ein echter Ohrwurm.",
+        "en": "This song is a real earworm.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Seit dem Konzert habe ich einen Ohrwurm.",
+        "en": "I've had a tune stuck in my head since the concert.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Optimismus": {
     "ex": [
       {
@@ -9593,6 +9649,20 @@
       {
         "de": "Der Philosoph stellte unbequeme Fragen.",
         "en": "The philosopher asked uncomfortable questions.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Physiker": {
+    "ex": [
+      {
+        "de": "Albert Einstein war ein berühmter Physiker.",
+        "en": "Albert Einstein was a famous physicist.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mein Bruder arbeitet als Physiker in einem Labor.",
+        "en": "My brother works as a physicist in a laboratory.",
         "lvl": "B2"
       }
     ]
@@ -9862,6 +9932,20 @@
       {
         "de": "Nach dem Vortrag stellten die Zuhörer dem Redner Fragen.",
         "en": "After the talk the audience asked the speaker questions.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Reformationstag": {
+    "ex": [
+      {
+        "de": "Der Reformationstag ist in Norddeutschland ein Feiertag.",
+        "en": "Reformation Day is a public holiday in northern Germany.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Am Reformationstag erinnert man an Martin Luther.",
+        "en": "On Reformation Day people remember Martin Luther.",
         "lvl": "B2"
       }
     ]
@@ -10601,6 +10685,20 @@
       {
         "de": "Auf der Packung steht ein Sicherheitshinweis.",
         "en": "There is a safety notice on the pack.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Slogan": {
+    "ex": [
+      {
+        "de": "Die Firma sucht einen neuen Slogan.",
+        "en": "The company is looking for a new slogan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Jeder kennt diesen Slogan aus der Werbung.",
+        "en": "Everyone knows this slogan from the advert.",
         "lvl": "B2"
       }
     ]
@@ -16540,6 +16638,20 @@
       }
     ]
   },
+  "voc:B2:die Kröte": {
+    "ex": [
+      {
+        "de": "Im Frühling wandern viele Kröten zu ihrem Teich.",
+        "en": "In spring many toads migrate to their pond.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Auf dem Weg saß eine dicke Kröte.",
+        "en": "A fat toad was sitting on the path.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Kulisse": {
     "def": "scenery; set; flat; scenery; setting; background (place or context in which something happens)",
     "ex": [
@@ -17653,6 +17765,20 @@
       }
     ]
   },
+  "voc:B2:die Pleite": {
+    "ex": [
+      {
+        "de": "Nach der Pleite verloren alle ihre Arbeit.",
+        "en": "After the bankruptcy everyone lost their job.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Party war eine totale Pleite.",
+        "en": "The party was a total flop.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Pole-Position": {
     "ex": [
       {
@@ -18217,6 +18343,20 @@
       {
         "de": "Die Sanktion trifft vor allem die Banken.",
         "en": "The sanction hits the banks above all.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Schadenfreude": {
+    "ex": [
+      {
+        "de": "Als er hinfiel, konnte sein Bruder die Schadenfreude kaum verbergen.",
+        "en": "When he fell over, his brother could hardly hide his glee.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Schadenfreude ist kein schönes Gefühl, aber jeder kennt sie.",
+        "en": "Schadenfreude is not a nice feeling, but everyone knows it.",
         "lvl": "B2"
       }
     ]
@@ -25338,6 +25478,20 @@
       }
     ]
   },
+  "voc:B2:lauten": {
+    "ex": [
+      {
+        "de": "Wie lautet Ihre neue Adresse?",
+        "en": "What is your new address?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Antwort auf diese Frage lautet: Nein.",
+        "en": "The answer to this question is: no.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:lautlos": {
     "ex": [
       {
@@ -26357,6 +26511,20 @@
       {
         "de": "Sie geht offensiv mit ihrer Krankheit um.",
         "en": "She is open and upfront about her illness.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:ohne dass": {
+    "ex": [
+      {
+        "de": "Er ist gegangen, ohne dass wir es gemerkt haben.",
+        "en": "He left without us noticing.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat mir geholfen, ohne dass ich sie darum gebeten habe.",
+        "en": "She helped me without my asking her to.",
         "lvl": "B2"
       }
     ]
@@ -32814,6 +32982,20 @@
       {
         "de": "Die Teilnahme ist zwingend erforderlich.",
         "en": "Attendance is strictly required.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zärtlich": {
+    "ex": [
+      {
+        "de": "Die Mutter streichelt ihr Kind zärtlich.",
+        "en": "The mother strokes her child tenderly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er hat ihr einen zärtlichen Brief geschrieben.",
+        "en": "He wrote her a tender letter.",
         "lvl": "B2"
       }
     ]

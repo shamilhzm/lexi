@@ -40,6 +40,10 @@ walk, *Sag es*, ASR, the clip pipeline, `audio.json`, even the about page's goos
 until an open-source German voice exists (VISION, refusal *A closed voice*). The papers are
 sat without Hören and scored on what was sat (`SILENT`, `sittable` in `lib/exam.ts`).
 Do not add audio back through a closed model, the device's speech synthesis included.
+**Two tones** *(2026-11-30, owner-directed)* are not a voice: `lib/sound.ts` synthesizes
+a right and a wrong tone from oscillators when an answer is checked (drills, quizzes, a
+unit's test, a film's guess), off with one switch (`lexi.chime.v1`). Never a sample,
+never where nothing was answered (VISION, *Two tones*).
 
 **Das Heft** *(2026-11-26)* is the look: paper ground, Königsblau ink (`accent`), the yellow
 highlighter (`key`/`mark`) for the one primary thing, the article highlighters
@@ -80,7 +84,9 @@ corrects write-backs; it never scores and never writes a card field. See VISION,
 (`components/JetztSlot.tsx`, `data/jetzt.ts`) tells the time as a German says it, once
 per part of the day. **Wortbau** (`components/WortbauSlot.tsx`, `data/wortbau.ts`) joins
 two cards into a compound after the learner guesses. Neither carries `data-word`, and
-each writes only the bookmark. Wortbau's rows are hand-picked and `wortbau.test.ts` holds
+each writes only the bookmark. Since 2026-11-30 Jetzt names the day (23 a year, Easter
+computed) and, for a learner who picks a region in Settings, says the region's German
+beside the standard, never instead of it (VISION, *Regional German beside the standard*). Wortbau's rows are hand-picked and `wortbau.test.ts` holds
 each to the cards: never feed it the compound splitter's output, which was about one in
 six wrong (LESSONS, *A generator is sampled before it is shown*).
 
@@ -132,7 +138,7 @@ four surfaces look like four apps.
   Themen. A miss offers "note this word" → `store.noteWanted` → listed in Profile
   (`WantedWords.tsx`) and exportable for `authoring:new`. **Never promise a noted
   word will be added** — the authoring gate decides, not the note.
-- **The five surfaces**: `Feed.tsx` (the word feed — also the welcome slot), `Words.tsx` (Themen: decks, word map, text scanner), `Review.tsx` + `Kurs.tsx` (Üben: *Heute*, the session, its empty state and recap; *Kurs*, the course at `#/kurs/<level>` and a unit at `#/kurs/<level>/<unit>`, since 2026-11-27 — `#/words/kurs` still lands there), `Exam.tsx` (Prüfung: the room, the quiz loop, the paper runner; `views/exam/` holds its parts), `Progress.tsx` (the number, the level path, the heatmap, blind spots). `WordDetail.tsx` is the sheet the feed's ⓘ opens — the old flip-card back face, now reachable from any word without being tested on it.
+- **The five surfaces**: `Feed.tsx` (the word feed — also the welcome slot), `Words.tsx` (Themen: decks, word map, text scanner, and `Konnektoren.tsx` at `#/words/konnektoren`, the connectors sorted by what they do to the verb), `Review.tsx` + `Kurs.tsx` (Üben: *Heute*, the session, its empty state and recap; *Kurs*, the course at `#/kurs/<level>` and a unit at `#/kurs/<level>/<unit>`, since 2026-11-27 — `#/words/kurs` still lands there), `Exam.tsx` (Prüfung: the room, the quiz loop, the paper runner; `views/exam/` holds its parts), `Progress.tsx` (the number, the level path, the heatmap, blind spots). `WordDetail.tsx` is the sheet the feed's ⓘ opens — the old flip-card back face, now reachable from any word without being tested on it.
 - **The goal**: a **beautiful, bulletproof, effective, open-source, pedagogically sound**
   English→German app, built so a second language pair is an implementation and not a
   rewrite. `docs/VISION.md` is the anchor — it holds the six commitments, what each one

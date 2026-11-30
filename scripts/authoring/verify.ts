@@ -673,11 +673,19 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
     syn: c.syn ?? [], ant: c.ant ?? [], ex: [], field: c.field, kind: 'word',
   };
 
+  // **A head of several words is held verbatim, as a phrase is** *(2026-11-30)*.
+  // The matcher resolves one token at a time, so *als ob* lights up `als` and `ob`
+  // and never itself; the shipped `je nachdem` fails it the same way, which makes
+  // it the gate's blind spot and not the cards' fault. The chunk is the surface
+  // form (*Tag der Deutschen Einheit*, *ohne dass*), so containing it, case and
+  // all, is the strong check here, exactly as `verifyPhrase` argues.
+  const multi = /\s/.test(head.trim());
+  const chunk = new RegExp(`(?<!\\p{L})${escapeRe(head.trim())}(?!\\p{L})`, 'u');
   for (const [i, e] of (c.ex ?? []).entries()) {
     if (!e.de?.trim() || !e.en?.trim()) { reasons.push(`example ${i + 1} is incomplete`); continue; }
     if (!/[.!?]$/.test(e.de.trim())) reasons.push(`example ${i + 1} has no sentence-final punctuation`);
-    if (!exampleTeachesWord(draft, e.de, corpus)) {
-      reasons.push(`example ${i + 1} does not contain "${head}" — "${e.de}"`);
+    if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus)) {
+      reasons.push(`example ${i + 1} does not contain "${head}"${multi ? ' verbatim' : ''} — "${e.de}"`);
     }
     // Umlauts inside a capitalised word are a name — "Mr Müller", "Köln" — and a
     // perfectly ordinary thing to find in an English sentence.

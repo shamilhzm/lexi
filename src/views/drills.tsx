@@ -47,6 +47,7 @@ import { cardOf, review, levels, logMiss, logAttempt, streak, statusOf, type Mis
 import { useStore } from '../useStore.ts';
 import { isDue, Rating } from '../srs.ts';
 import { haptic, markColor } from '../lib/ui.ts';
+import { chime } from '../lib/sound.ts';
 import { lookupSurface } from '../lib/surface.ts';
 import UmlautBar from '../components/UmlautBar.tsx';
 import { GenderTerm, fitStyle } from '../components/Reveal.tsx';
@@ -568,6 +569,7 @@ export function GenderItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
   const choose = (g: string) => {
     if (picked) return;
     setPicked(g);
+    chime(g === word.gender);
     // The confusion, not just the failure: "wanted die, chose der" over a month
     // is the shape of a learner's gender error.
     setTimeout(() => onGrade(g === word.gender, { asked: word.gender ?? '', chose: g }), 750);
@@ -665,10 +667,17 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
 }) {
   const [picked, setPicked] = useState<number | null>(null);
   const settle = (i: number) => onGrade(i === correct, { asked: askedLabel ?? options[correct], chose: options[i] });
+  // The answer is checked when it is picked, so that is when it chimes: in the
+  // tap, or the key, that the browser counts as the gesture.
+  const pick = (i: number) => {
+    if (picked !== null) return;
+    setPicked(i);
+    chime(i === correct);
+  };
   useChoiceKeys({
     count: options.length,
     answered: picked !== null,
-    onPick: setPicked,
+    onPick: pick,
     onNext: () => picked !== null && settle(picked),
   });
   return (
@@ -680,7 +689,7 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
         {options.map((o, i) => {
           const state = picked === null ? 'idle' : i === correct ? 'right' : i === picked ? 'wrong' : 'idle';
           return (
-            <button key={i} onClick={() => picked === null && setPicked(i)} disabled={picked !== null}
+            <button key={i} onClick={() => pick(i)} disabled={picked !== null}
               className={`key rounded-key py-3 short:py-2 px-5 text-base text-center ${
                 state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt'
@@ -1273,6 +1282,7 @@ export function TypeItem({ ex, onGrade, promptLang = 'de', noteFor }: {
     setHit(matched);
     setNear(ok && !ex.accept.some((a) => canon(unpunct(a)) === canon(unpunct(val))));
     setResult(ok);
+    chime(ok);
   };
   const nearNote = near
     ? spellingDiff(val, hit)

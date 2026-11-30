@@ -45,6 +45,21 @@ describe('exportData', () => {
     expect(JSON.parse(b.settings['lexi.kurs.v1']).read['a1-hallo']).toBe(1);
   });
 
+  it('carries where they hear German, and whether answers chime (2026-11-30)', async () => {
+    localStorage.setItem('lexi.region.v1', 'at');
+    localStorage.setItem('lexi.chime.v1', '0');
+    const store = await import('./store.ts');
+    await store.hydrate();
+    expect(store.region()).toBe('at');
+    expect(store.chimeOn()).toBe(false);
+    const b = JSON.parse(store.exportData());
+    expect(b.settings['lexi.region.v1']).toBe('at');
+    expect(b.settings['lexi.chime.v1']).toBe('0');
+    // An unknown region reads as the standard, never as a guess.
+    localStorage.setItem('lexi.region.v1', 'ch');
+    expect(store.region()).toBeNull();
+  });
+
   it('carries the reader’s state', async () => {
     // 'lexi.ai.v1' (provider and model) left the list with bring-your-own-key, 2026-10-04.
     for (const k of ['lexi.news.topics.v1', 'lexi.reading.v1', 'lexi.savedfrom.v1', 'lexi.journal.v1']) {

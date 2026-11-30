@@ -31,7 +31,7 @@ import type { View } from './App.tsx';
 /** Where you are inside Words. The index is the deck list; `group` filters it;
  *  `map` is the sector's word map, one level deeper. (The course lived here as
  *  `kurs` until 2026-11-27; it is part of Üben now, at `#/kurs`.) */
-export type WordsLevel = 'index' | 'group' | 'map';
+export type WordsLevel = 'index' | 'group' | 'map' | 'konnektoren';
 
 export interface WordsRoute {
   level: WordsLevel;
@@ -112,6 +112,7 @@ export function parseHash(hash = location.hash): Route {
     const rest = parts.slice(2).join('/');
     if (parts[1] === 'map' && rest) return { view, words: { level: 'map', sector: rest } };
     if (parts[1] === 'g' && rest) return { view, words: { level: 'group', group: rest } };
+    if (parts[1] === 'konnektoren') return { view, words: { level: 'konnektoren' } };
     // The course's address from 2026-11-19 to 2026-11-27, when it moved into Üben.
     if (parts[1] === 'kurs') return { view: 'kurs', words: INDEX, course: levelIn(parts[2]) };
     return { view, words: INDEX };
@@ -231,6 +232,7 @@ export function toHash(view: View, target: Target | undefined, words: WordsRoute
   if (view === 'words') {
     if (words.level === 'map' && words.sector) return `#/words/map/${encodeURIComponent(words.sector)}`;
     if (words.level === 'group' && words.group) return `#/words/g/${encodeURIComponent(words.group)}`;
+    if (words.level === 'konnektoren') return '#/words/konnektoren';
     return '#/words';
   }
   if (view === 'session') {

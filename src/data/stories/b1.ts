@@ -23,8 +23,8 @@ export const B1: Story[] = [
       ] },
       { genre: 'Brief', head: 'Ihre Anzeige vom 2. Oktober', lines: [
         { de: 'Sehr geehrte Frau Dr. Roth,', en: 'Dear Dr Roth,' },
-        { de: 'mit großem Interesse habe ich Ihre Anzeige gelesen und bewerbe mich um die Stelle in der Leitung Ihrer Station.', en: 'I read your advert with great interest and am applying for the post of ward manager.' },
-        { de: 'Seit acht Jahren arbeite ich als Krankenpfleger in Leipzig. Dort bin ich auch für die Ausbildung der neuen Kolleginnen und Kollegen zuständig.', en: 'I have worked as a nurse in Leipzig for eight years. There I am also responsible for training new colleagues.' },
+        { de: 'mit großem Interesse habe ich Ihre Anzeige gelesen und bewerbe mich um die Leitung Ihrer Station.', en: 'I read your advert with great interest and am applying for the post of ward manager.' },
+        { de: 'Seit acht Jahren arbeite ich als Krankenpfleger in einem Krankenhaus in Leipzig. Dort bin ich auch für die Ausbildung der neuen Kolleginnen und Kollegen zuständig.', en: 'I have worked as a nurse in a hospital in Leipzig for eight years. There I am also responsible for training new colleagues.' },
         { de: 'In meinem Beruf zeige ich jeden Tag viel Einsatz, auch in schwierigen Situationen und wenn Überstunden nötig sind.', en: 'In my work I show great commitment every day, even in difficult situations and when overtime is needed.' },
         { de: 'Ich bin flexibel und arbeite gern im Team. Beruflich möchte ich jetzt mehr Verantwortung übernehmen.', en: 'I am flexible and enjoy working in a team. Professionally, I would now like to take on more responsibility.' },
         { de: 'Über eine Einladung zu einem persönlichen Gespräch freue ich mich sehr.', en: 'I would be delighted to be invited to an interview.' },
@@ -33,7 +33,7 @@ export const B1: Story[] = [
       ] },
       { genre: 'Dialog', head: 'Das Gespräch', lines: [
         { who: 'Dr. Roth', de: 'Herr Lorenz, warum möchten Sie die Stelle wechseln?', en: 'Mr Lorenz, why do you want to change jobs?' },
-        { who: 'Jonas', de: 'Ich arbeite sehr gern in der Pflege. Aber ich möchte meine Erfahrung an andere geben und ein Team leiten.', en: 'I really enjoy nursing. But I’d like to pass on my experience and lead a team.' },
+        { who: 'Jonas', de: 'Ich arbeite sehr gern in der Pflege. Aber ich möchte meine Erfahrung an andere weitergeben und ein Team leiten.', en: 'I really enjoy nursing. But I’d like to pass on my experience and lead a team.' },
         { who: 'Dr. Roth', de: 'Unsere Station ist groß, und wir haben zu wenig Personal. Was machen Sie, wenn es stressig wird?', en: 'Our ward is big, and we don’t have enough staff. What do you do when things get stressful?' },
         { who: 'Jonas', de: 'Ich bleibe ruhig und rede mit dem Team. Dann verteilen wir die Aufgaben neu.', en: 'I stay calm and talk to the team. Then we share out the tasks again.' },
         { who: 'Dr. Roth', de: 'Und was können Sie nicht so gut?', en: 'And what are you not so good at?' },
@@ -245,7 +245,7 @@ export const B1: Story[] = [
       { genre: 'Dialog', head: 'Im Fahrradgeschäft', lines: [
         { who: 'Händler', de: 'Das ist unser bestes E-Bike. Mit dem Akku fahren Sie 120 Kilometer weit.', en: 'This is our best e-bike. The battery takes you 120 kilometres.' },
         { who: 'Jonas', de: 'Und was kostet es?', en: 'And what does it cost?' },
-        { who: 'Händler', de: '2900 Euro. Aber Sie können es finanzieren: 24 Raten zu je 121 Euro, ganz ohne Zinsen.', en: '2,900 euros. But you can pay in instalments: 24 payments of 121 euros, with no interest at all.' },
+        { who: 'Händler', de: '2900 Euro. Aber Sie können es finanzieren: 36 Raten zu je 81 Euro, ganz ohne Zinsen.', en: '2,900 euros. But you can pay in instalments: 36 payments of 81 euros, with no interest at all.' },
         { who: 'Maya', de: 'Ohne Zinsen? Wo ist der Haken?', en: 'No interest? What’s the catch?' },
         { who: 'Händler', de: 'Es gibt keinen Haken. Der Hersteller bezahlt die Zinsen, damit die Nachfrage steigt.', en: 'There’s no catch. The manufacturer pays the interest so that demand goes up.' },
         { who: 'Jonas', de: 'Klingt gut, oder?', en: 'Sounds good, doesn’t it?' },
@@ -288,11 +288,11 @@ export const B1: Story[] = [
     parts: [
       { genre: 'Blog', head: 'Tag 1: Die Ankunft', lines: [
         { de: 'Am Samstag fuhren wir mit dem Zug nach Garmisch. Die Fahrt dauerte sieben Stunden, aber die Aussicht aus dem Fenster war wunderbar.', en: 'On Saturday we took the train to Garmisch. The journey took seven hours, but the view from the window was wonderful.' },
-        { de: 'Unsere Pension lag direkt am Berg. Die Chefin begrüßte uns mit Kaffee und einem großen Stück Kuchen.', en: 'Our guesthouse was right at the foot of the mountain. The owner welcomed us with coffee and a big piece of cake.' },
+        { de: 'Unsere Pension lag in einem kleinen Dorf direkt am Berg. Die Chefin begrüßte uns mit Kaffee und einem großen Stück Kuchen.', en: 'Our guesthouse was in a small village right at the foot of the mountain. The owner welcomed us with coffee and a big piece of cake.' },
         { de: 'Am Abend saßen wir lange auf dem Balkon und planten die Woche. Jonas wollte jeden Tag auf einen anderen Berg.', en: 'In the evening we sat on the balcony for a long time and planned the week. Jonas wanted to climb a different mountain every day.' },
       ] },
       { genre: 'Blog', head: 'Tag 3: Der Berg', lines: [
-        { de: 'Am Dienstag wollten wir auf einen Gipfel wandern. Der Weg war steil, und wir kamen nur langsam nach oben.', en: 'On Tuesday we wanted to hike up to a summit. The path was steep, and we only made slow progress upwards.' },
+        { de: 'Am Montag wollten wir auf einen Gipfel wandern. Der Weg war steil, und wir kamen nur langsam nach oben.', en: 'On Monday we wanted to hike up to a summit. The path was steep, and we only made slow progress upwards.' },
         { de: 'Nach drei Stunden machten wir eine Pause an einer Hütte. Dort trafen wir eine Gruppe aus Hamburg.', en: 'After three hours we took a break at a hut. There we met a group from Hamburg.' },
         { de: 'Auf dem Rückweg passierte es: Jonas rutschte auf einem nassen Stein und stürzte.', en: 'On the way back it happened: Jonas slipped on a wet stone and fell.' },
         { de: 'Zum Glück war es nicht schlimm. Er hatte nur eine kleine Wunde am Knie, und ich hatte ein Pflaster dabei.', en: 'Luckily it wasn’t serious. He just had a small cut on his knee, and I had a plaster with me.' },
@@ -304,7 +304,7 @@ export const B1: Story[] = [
         { de: 'Ich verstand nicht alles, weil sie Dialekt sprachen. Aber die Stimmung war toll, und am Ende verbeugten sich alle auf der Bühne.', en: 'I didn’t understand everything, because they spoke dialect. But the atmosphere was great, and at the end everyone bowed on the stage.' },
       ] },
       { genre: 'Blog', head: 'Tag 7: Der Abschied', lines: [
-        { de: 'Heute fahren wir zurück. Es war eine Woche voller Aktivität: das Wandern, das Schwimmen im See, das Theater.', en: 'Today we’re going back. It was a week full of activity: the hiking, the swimming in the lake, the theatre.' },
+        { de: 'Heute fahren wir zurück. Es war eine Woche voller Aktivitäten: das Wandern, das Schwimmen im See, das Theater.', en: 'Today we’re going back. It was a week full of activity: the hiking, the swimming in the lake, the theatre.' },
         { de: 'Mein Rucksack ist jetzt schwerer als vorher, denn ich habe im Dorf Käse für alle Kollegen gekauft.', en: 'My rucksack is heavier than before now, because I bought cheese in the village for all my colleagues.' },
         { de: 'Jonas sagt, nächstes Jahr fahren wir wieder hin. Diesmal ohne Sturz.', en: 'Jonas says we’ll go back next year. Without a fall this time.' },
       ] },
@@ -386,12 +386,12 @@ export const B1: Story[] = [
         { who: 'Paul', de: 'In unserer Gesellschaft sind viele alte Menschen allein. Wir helfen denen, die nicht mehr gut einkaufen können.', en: 'In our society many old people are alone. We help those who can’t do their shopping easily any more.' },
         { who: 'Frau Petzold', de: 'Paul trägt jeden Freitag meinen Einkauf in den vierten Stock. Er ist ein Vorbild für die jungen Leute.', en: 'Every Friday Paul carries my shopping up to the fourth floor. He’s a role model for young people.' },
         { who: 'Maya', de: 'Kann ich mich auch beteiligen? Ich kann Plakate gestalten.', en: 'Can I get involved too? I can design posters.' },
-        { who: 'Paul', de: 'Super! Jeder Bürger kann mitmachen, und Leute, die gut mit Bildern sind, brauchen wir immer.', en: 'Great! Anyone can join in, and we always need people who are good with pictures.' },
+        { who: 'Paul', de: 'Super! Jeder Bürger kann mitmachen, und Leute, die gut zeichnen können, brauchen wir immer.', en: 'Great! Anyone can join in, and we always need people who can draw.' },
       ] },
       { genre: 'Nachricht', head: 'Maya an Leyla', lines: [
         { de: 'Das Hoffest war toll! Ich habe heute mehr Nachbarn kennengelernt als in zwei Jahren.', en: 'The courtyard party was great! I met more neighbours today than in two years.' },
         { de: 'Frau Petzold, die unter mir wohnt, hat mir ihr ganzes Leben erzählt. Und ich mache jetzt bei einem Verein mit, der sich für die Nachbarschaft einsetzt.', en: 'Mrs Petzold, who lives below me, told me her whole life story. And I’m now part of a club that works for the neighbourhood.' },
-        { de: 'Kommt ihr nächstes Mal mit? Nour würde es lieben.', en: 'Will you come next time? Nour would love it.' },
+        { de: 'Kommt ihr nächstes Mal mit? Nour würde es bestimmt toll finden.', en: 'Will you come next time? Nour would love it.' },
       ] },
     ],
     task: {
@@ -415,9 +415,9 @@ export const B1: Story[] = [
     parts: [
       { genre: 'Erzählung', head: 'Woher kommen wir?', lines: [
         { de: 'Guten Morgen! Ich bin Leyla, die Mama von Nour. Ich komme aus Syrien, aus der Stadt Aleppo.', en: 'Good morning! I’m Leyla, Nour’s mum. I come from Syria, from the city of Aleppo.' },
-        { de: 'Vor neun Jahren mussten wir aus unserem Land flüchten, weil dort Krieg war. Der Abschied von meiner Mutter war sehr schwer.', en: 'Nine years ago we had to flee our country because there was a war. Saying goodbye to my mother was very hard.' },
-        { de: 'Anfangs war hier alles schwer. Ich verstand die Sprache nicht, und ich kannte die Gesetze und Regeln nicht.', en: 'At first everything here was hard. I didn’t understand the language, and I didn’t know the laws and rules.' },
-        { de: 'Wir wohnten zuerst in einem Heim für Flüchtlinge. Dann bekamen wir eine kleine Wohnung.', en: 'At first we lived in a hostel for refugees. Then we got a small flat.' },
+        { de: 'Vor vier Jahren mussten wir aus unserem Land flüchten, weil dort Krieg war. Der Abschied von meiner Mutter war sehr schwer.', en: 'Four years ago we had to flee our country because there was a war. Saying goodbye to my mother was very hard.' },
+        { de: 'Anfangs war hier alles fremd. Ich verstand die Sprache nicht, und ich kannte die Gesetze und Regeln nicht.', en: 'At first everything here was strange. I didn’t understand the language, and I didn’t know the laws and rules.' },
+        { de: 'Wir wohnten zuerst in einem Heim für Flüchtlinge. Schließlich bekamen wir eine kleine Wohnung.', en: 'At first we lived in a hostel for refugees. In the end we got a small flat.' },
         { de: 'Ich war oft beim Amt. Dort musste ich viele Angaben machen: über meine Herkunft, meine Familie, meine Ausbildung.', en: 'I was often at the council offices. There I had to give lots of details: about where I come from, my family, my training.' },
         { de: 'In Syrien habe ich in einer Apotheke gearbeitet. Hier musste ich viele Prüfungen machen. Erst dann durfte ich wieder in meinem Beruf arbeiten.', en: 'In Syria I worked in a pharmacy. Here I had to take lots of exams. Only then was I allowed to work in my profession again.' },
         { de: 'Inzwischen arbeite ich wieder in einer Apotheke, und Nour geht hier zur Schule.', en: 'Now I work in a pharmacy again, and Nour goes to school here.' },
@@ -429,14 +429,14 @@ export const B1: Story[] = [
         { who: 'Kind', de: 'Ist Deutsch schwer?', en: 'Is German hard?' },
         { who: 'Leyla', de: 'Sehr! Besonders die langen Wörter. Wisst ihr, was eine Aufenthaltsgenehmigung ist?', en: 'Very! Especially the long words. Do you know what an “Aufenthaltsgenehmigung” is?' },
         { who: 'Kinder', de: 'Nein!', en: 'No!' },
-        { who: 'Leyla', de: 'Ich auch nicht, am Anfang! Das Wort hat zwei Teile: der Aufenthalt und die Genehmigung. Man darf hier wohnen.', en: 'Neither did I, at the start! The word has two parts: the stay and the permit. It means you’re allowed to live here.' },
+        { who: 'Leyla', de: 'Am Anfang wusste ich es auch nicht! Das Wort hat zwei Teile: der Aufenthalt und die Genehmigung. Man darf hier wohnen.', en: 'Neither did I, at the start! The word has two parts: the stay and the permit. It means you’re allowed to live here.' },
         { who: 'Kind', de: 'Und was ist Integration?', en: 'And what is integration?' },
         { who: 'Leyla', de: 'Für mich heißt Integration: Ich gehöre dazu, und ich bleibe trotzdem ich selbst.', en: 'For me integration means: I belong, and I still stay myself.' },
         { who: 'Nour', de: 'Und Mama bekommt bald einen deutschen Pass!', en: 'And Mum is getting a German passport soon!' },
       ] },
       { genre: 'Brief', head: 'Stadt Leipzig', lines: [
         { de: 'Sehr geehrte Frau Haddad,', en: 'Dear Ms Haddad,' },
-        { de: 'Ihr Antrag ist schließlich komplett. Bitte kommen Sie am 14. Mai um 10 Uhr zu einem Termin in unser Amt.', en: 'Your application is now finally complete. Please come to our office for an appointment on 14 May at 10 a.m.' },
+        { de: 'Ihr Antrag ist jetzt komplett. Bitte kommen Sie am 14. Mai um 10 Uhr zu einem Termin in unser Amt.', en: 'Your application is now complete. Please come to our office for an appointment on 14 May at 10 a.m.' },
         { de: 'Bringen Sie bitte Ihren Pass und alle Urkunden mit.', en: 'Please bring your passport and all your certificates.' },
         { de: 'Mit freundlichen Grüßen', en: 'Yours sincerely' },
       ] },

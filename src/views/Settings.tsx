@@ -3,9 +3,11 @@
 // an open-source German voice exists — VISION.) Everything here lives in localStorage / the browser; nothing is sent
 // anywhere.
 import { useState, useRef, type ChangeEvent } from 'react';
-import { Check, Loader2, Download, Upload, Archive, X, Palette, Sun, Moon, Monitor, Gauge, Type, DoorOpen, CalendarClock, List, Layers, RefreshCw, Info, History, ArrowLeft } from 'lucide-react';
+import { Check, Loader2, Download, Upload, Archive, X, Palette, Sun, Moon, Monitor, Gauge, Type, DoorOpen, CalendarClock, List, Layers, RefreshCw, Info, History, ArrowLeft, MapPin, Volume2, Play } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
-import { retention, setRetentionTarget, importData, textScale, setTextScale, pace, setPace, PACE, statusOf, mutedModes, toggleDrillMode, setAllDrillModes, type Pace } from '../store.ts';
+import { retention, setRetentionTarget, importData, textScale, setTextScale, pace, setPace, PACE, statusOf, mutedModes, toggleDrillMode, setAllDrillModes, region, setRegion, chimeOn, setChimeOn, type Pace } from '../store.ts';
+import { chime } from '../lib/sound.ts';
+import { REGIONS } from '../data/jetzt.ts';
 import { downloadBackup } from '../lib/backup.ts';
 import { MODE_TAG, MODES, type Mode } from './drills.tsx';
 import { FOCUS } from '../lib/focus.ts';
@@ -141,6 +143,42 @@ export default function Settings({ onExit }: { onExit: () => void }) {
             </button>
           ))}
         </div>
+      </Card>
+
+      {/* Sounds (2026-11-30): two synthesized tones when an answer is checked. Not a
+          voice: VISION, *Two tones*. */}
+      <Card as="section" className="mb-4">
+        <div className="flex items-center gap-2 mb-1"><Volume2 size={16} className="text-accent" /><h2 className="text-base font-semibold">Sounds</h2></div>
+        <p className="text-dim text-xs mb-3">
+          Two short tones when an answer is checked: a bell when it’s right, two soft notes when it isn’t.
+          They are not a voice. On an iPhone, the silent switch mutes them.
+        </p>
+        <div className="flex flex-wrap gap-2">
+          <button onClick={() => setChimeOn(true)} aria-pressed={chimeOn()} className={toggle(chimeOn())}>On</button>
+          <button onClick={() => setChimeOn(false)} aria-pressed={!chimeOn()} className={toggle(!chimeOn())}>Off</button>
+        </div>
+        <div className="flex flex-wrap gap-2 mt-3">
+          <Button variant="secondary" size="sm" onClick={() => chime(true, { force: true })}><Play size={13} aria-hidden /> Right</Button>
+          <Button variant="secondary" size="sm" onClick={() => chime(false, { force: true })}><Play size={13} aria-hidden /> Wrong</Button>
+        </div>
+      </Card>
+
+      {/* Regional German (2026-11-30): what Jetzt adds beside the standard. */}
+      <Card as="section" className="mb-4">
+        <div className="flex items-center gap-2 mb-1"><MapPin size={16} className="text-accent" /><h2 className="text-base font-semibold">Regional German</h2></div>
+        <p className="text-dim text-xs mb-3">
+          Lexi teaches the standard, which is understood everywhere. Say where you hear German and <i lang="de" translate="no">Jetzt</i> adds
+          what is said there too, such as <i lang="de" translate="no">viertel drei</i> for 2:15, <i lang="de" translate="no">Moin</i> or <i lang="de" translate="no">Jänner</i>.
+        </p>
+        <div className="flex flex-wrap gap-2">
+          <button onClick={() => setRegion(null)} aria-pressed={region() === null} className={toggle(region() === null)}>Standard only</button>
+          {REGIONS.map(({ id, label }) => (
+            <button key={id} onClick={() => setRegion(id)} aria-pressed={region() === id} className={toggle(region() === id)}>
+              {label}
+            </button>
+          ))}
+        </div>
+        {region() && <p className="text-dim text-xs mt-2">{REGIONS.find((r) => r.id === region())?.where}, and around.</p>}
       </Card>
 
       {/* The first-visit tours (components/Tour.tsx), on demand. */}

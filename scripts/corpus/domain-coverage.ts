@@ -49,7 +49,15 @@ const bare = (term: string) => term.replace(/^(der|die|das)\s+/i, '').trim();
 // first-wins Map over a corpus with known duplicates silently picks one copy.
 // (LESSONS.md, the duplicate-corpus rule.)
 const TAUGHT = new Set<string>();
-for (const c of cards) TAUGHT.add(bare(c.term).toLowerCase());
+for (const c of cards) {
+  TAUGHT.add(bare(c.term).toLowerCase());
+  // An adjectival noun is headed *der/die* (*der/die Geflüchtete*), and a phrase card
+  // can open with its object's article (*einen Termin ausmachen*). The probe asked for
+  // *Geflüchtete* and *Termin ausmachen* and called both absent while both were cards,
+  // and the app's search found them (2026-11-30). Teaching keys only: the lookup layer
+  // keeps the plain strip.
+  TAUGHT.add(c.term.replace(/^(?:der\/die|einen|eine|ein)\s+/i, '').trim().toLowerCase());
+}
 
 // ---- layer 2: what Lexi can answer ----------------------------------------
 // `public/data/lex` is 233 shards plus an index whose `bounds[i]` is the first

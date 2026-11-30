@@ -3,7 +3,7 @@
 // The matcher resolves an unlisted compound to its **head** — *Gruppenticket* to
 // *das Ticket* — on the reasoning that a learner who knows both parts can read
 // it. That is true for the productive compounds German invents by the thousand,
-// and false for the lexicalised ones: Schadenfreude is not a kind of joy.
+// and false for the lexicalised ones: Lampenfieber is not a kind of fever (Schadenfreude was the example until it became a card, 2026-11-30).
 //
 // Returning the head as though it were the lemma turns those into confident
 // wrong answers, and this file exists because a wrong answer is worse than a
@@ -23,8 +23,8 @@ const seg = (tok: string) => m.annotate(tok)[0];
 
 describe('the matcher says which kind of match it made', () => {
   it('flags a compound resolved through its head', () => {
-    const s = seg('Schadenfreude');
-    expect(s.word?.term).toBe('die Freude');   // still resolved — it is useful
+    const s = seg('Lampenfieber');
+    expect(s.word?.term).toBe('das Fieber');  // still resolved — it is useful
     expect(s.viaCompound).toBe(true);          // but never mistaken for the lemma
   });
 
@@ -49,13 +49,13 @@ describe('the reading meter does not score a compound as read', () => {
   const known = () => 'known' as const;
 
   it('counts it, but not as known — and offers no unlock for it', () => {
-    const cov = coverageOf('Die Schadenfreude war groß.', { stateOf: known });
-    const tok = cov.tokens.find((t) => t.text === 'Schadenfreude');
+    const cov = coverageOf('Das Lampenfieber war groß.', { stateOf: known });
+    const tok = cov.tokens.find((t) => t.text === 'Lampenfieber');
     expect(tok?.state).toBe('compound');
     expect(tok?.counted).toBe(true);
     // The unlock plan promises "learn these and the text opens up". Learning
-    // *die Freude* does not open up *Schadenfreude*, so it must not be offered.
-    expect(cov.unlocks.some((u) => u.word.term === 'die Freude')).toBe(false);
+    // *das Fieber* does not open up *Lampenfieber*, so it must not be offered.
+    expect(cov.unlocks.some((u) => u.word.term === 'das Fieber')).toBe(false);
   });
 
   it('a real card in the same sentence still counts as known', () => {

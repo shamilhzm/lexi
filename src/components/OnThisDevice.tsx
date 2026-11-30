@@ -20,9 +20,10 @@ export default function OnThisDevice() {
     <Card as="section" className="mt-4">
       <div className="flex items-center gap-2 mb-1"><Cpu size={16} className="text-accent" /><h2 className="text-base font-semibold">Open models on this device</h2></div>
       <p className="text-dim text-xs mb-3 max-w-[60ch]">
-        Lexi stays silent until it can speak through an open German voice. When an open voice,
-        listener or tutor is good enough, it will run on this device, and what you say will stay
-        here. Nothing is installed today.
+        Lexi speaks no German until it can through an open German voice; its only sounds are
+        two tones when an answer is checked. When an open voice, listener or tutor is good
+        enough, it will run on this device, and what you say will stay here. Nothing is
+        installed today.
       </p>
       {!caps ? <p className="text-dim text-xs">Checking this device…</p> : (
         <dl className="text-xs divide-y divide-line border-y border-line">
@@ -36,9 +37,12 @@ export default function OnThisDevice() {
             return (
               // The status is the device's, never a model's: nothing is installed, so
               // "ready" may only mean this machine could run one.
-              <div key={r.kind} className="flex items-baseline gap-3 py-2">
-                <dt className="flex-1 min-w-0"><span className="font-semibold">{r.label}</span><span className="text-dim"> · {r.job}</span></dt>
-                <dd className={`flex-shrink-0 text-right ${ok ? 'text-green' : 'text-dim'}`}>
+              // The row wraps rather than squeezes: at an accessibility text size the
+              // status drops under the label instead of crushing it to a word a line
+              // and printing over it (2026-11-30, on the simulator).
+              <div key={r.kind} className="flex flex-wrap items-baseline gap-x-3 gap-y-0.5 py-2">
+                <dt className="grow min-w-0"><span className="font-semibold">{r.label}</span><span className="text-dim"> · {r.job}</span></dt>
+                <dd className={`ml-auto min-w-0 text-right ${ok ? 'text-green' : 'text-dim'}`}>
                   {ok ? 'Device ready' : `Needs ${routes.join(' or ') || 'an open model'}`}
                 </dd>
               </div>

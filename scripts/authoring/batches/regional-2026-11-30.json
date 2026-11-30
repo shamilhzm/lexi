@@ -1,0 +1,47 @@
+[
+ {
+  "term": "moin",
+  "en": "hi, hello (northern Germany, at any time of day)",
+  "pos": "interjection",
+  "level": "A2",
+  "field": "Greetings",
+  "ex": [
+   { "de": "Moin, ich bin der Neue im Team.", "en": "Hi, I’m the new one on the team." },
+   { "de": "Moin! Kommst du heute mit zum Hafen?", "en": "Hi! Are you coming to the harbour with us today?" }
+  ]
+ },
+ {
+  "term": "Grüß Gott",
+  "en": "hello (southern Germany and Austria)",
+  "pos": "phrase",
+  "level": "A2",
+  "field": "Greetings",
+  "ex": [
+   { "de": "Grüß Gott, Frau Huber, wie geht es Ihnen?", "en": "Hello, Mrs Huber, how are you?" },
+   { "de": "In München sagt man im Laden oft Grüß Gott.", "en": "In Munich people often say Grüß Gott in a shop." }
+  ]
+ },
+ {
+  "term": "servus",
+  "en": "hi; bye (southern Germany and Austria, informal)",
+  "pos": "interjection",
+  "level": "A2",
+  "field": "Greetings",
+  "ex": [
+   { "de": "Servus, Andi, lange nicht gesehen!", "en": "Hi, Andi, long time no see!" },
+   { "de": "Servus, bis morgen!", "en": "Bye, see you tomorrow!" }
+  ]
+ },
+ {
+  "term": "der Jänner",
+  "en": "January (Austria)",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Days & dates",
+  "gender": "der",
+  "ex": [
+   { "de": "Im Jänner fahren wir in die Berge.", "en": "In January we go to the mountains." },
+   { "de": "Der Kurs in Wien beginnt am 7. Jänner.", "en": "The course in Vienna starts on 7 January." }
+  ]
+ }
+]

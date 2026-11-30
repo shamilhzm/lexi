@@ -1,0 +1,8 @@
+[
+ {
+  "id": "voc:A2:die Kosten",
+  "expect": { "plural": "die Kosten" },
+  "plural": "nur Plural",
+  "src": "de.wiktionary \"Kosten\": «|Genus=0», «|Nominativ Singular=—», «{{kSg.}}» — a plurale tantum, written \"nur Plural\" as die Leute and die Eltern are"
+ }
+]

@@ -194,6 +194,13 @@ html[data-type='ax'] .gender-keys { grid-template-columns: minmax(0, 1fr); }
    *die Erlaubnis* broke after its article. */
 .hw-front  { --hw-size: min(var(--text-4xl), 46px); }
 .hw-answer { --hw-size: min(var(--text-3xl), 40px); }
+
+/* The welcome's greeting stops growing too *(2026-11-30)*: at an accessibility size
+   3.25rem was 130px of display type in a 282px column, and *Guten Abend* ran off the
+   right edge of the phone. */
+.greet-title { font-size: min(3.25rem, 60px); }
+@media (min-width: 640px) { .greet-title { font-size: min(3.75rem, 72px); } }
+@media (max-height: 700px) { .greet-title { font-size: min(2.75rem, 52px); } }
 .hw-feed   { --hw-size: var(--text-6xl); --hw-floor: 0.6; }
 .hw-entry  { --hw-size: var(--text-4xl); }
 @media (min-width: 640px) {

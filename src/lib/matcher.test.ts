@@ -461,6 +461,149 @@ describe('lowercase tokens prefer the adjective over a same-spelled noun', () =>
   });
 });
 
+// ── Rule 4f: the attributive slot is the adjective's (2026-11-30) ────────────
+//
+// Measured on the golden snapshot (26,443 sentences): 43 lines moved, every one an
+// adjective or participle that a same-spelled verb had won — *die gleiche Uniform*
+// was `gleichen`, *in naher Zukunft* `sich nähern`, *am achten März* `achten`.
+describe('a verb form between a determiner and a noun is the adjective', () => {
+  const words: Word[] = [
+    w({ id: 'v:heissen', term: 'heißen', pos: 'verb' }),
+    w({ id: 'a:heiss', term: 'heiß', pos: 'adjective' }),
+    w({ id: 'v:lauten', term: 'lauten', pos: 'verb' }),
+    w({ id: 'a:laut', term: 'laut', pos: 'adjective' }),
+    w({ id: 'v:lernen', term: 'lernen', pos: 'verb' }),
+    w({ id: 'n:laut', term: 'der Laut', pos: 'noun', gender: 'der', plural: 'die Laute' }),
+    w({ id: 'v:lesen', term: 'lesen', pos: 'verb' }),
+  ];
+  const mm = buildMatcher(words);
+  const at = (s: string, tok: string) => mm.annotate(s).find((x) => x.text === tok)?.word?.term ?? null;
+
+  it('reads the adjective after an article or a preposition', () => {
+    expect(at('Bei dem lauten Konzert hielt ich mir die Ohren zu.', 'lauten')).toBe('laut');
+    expect(at('An heißen Tagen trinke ich viel.', 'heißen')).toBe('heiß');
+    expect(at('Das war ein Tropfen auf den heißen Stein.', 'heißen')).toBe('heiß');
+  });
+
+  it('keeps the verb where a verb stands', () => {
+    expect(at('Sie heißen Anna und Tom.', 'heißen')).toBe('heißen');
+    expect(at('Wie lautet Ihre Adresse?', 'lautet')).toBe('lauten');
+    expect(at('Die Antwort muss lauten: nein.', 'lauten')).toBe('lauten');
+    // *zu* marks an infinitive as well as a place, so it never opens the slot.
+    expect(at('Es macht Spaß, zu lernen Deutsch.', 'lernen')).toBe('lernen');
+  });
+
+  it('reads the adjective where a noun plural sent the token to the verb', () => {
+    // *Laute* is the plural of *der Laut*, so rule 4 offered *ich laute* first.
+    expect(at('Die laute Musik tut weh.', 'laute')).toBe('laut');
+    expect(at('Ich laute die Glocke.', 'laute')).toBe('lauten');
+  });
+
+  it('makes no imperative German does not have', () => {
+    // *lautest* less its *-t* is *lautes*, which is only ever the adjective.
+    expect(at('Vom Platz kam lautes Getöse.', 'lautes')).toBe('laut');
+    // …while a stem that swallows the ending's s keeps its imperative.
+    expect(at('Lies das bitte!', 'Lies')).toBe('lesen');
+  });
+});
+
+describe('a vowel-final word joins a compound bare', () => {
+  const words: Word[] = [
+    w({ id: 'n:radio', term: 'das Radio', pos: 'noun', gender: 'das', plural: 'die Radios' }),
+    w({ id: 'n:sendung', term: 'die Sendung', pos: 'noun', gender: 'die', plural: 'die Sendungen' }),
+    w({ id: 'n:endung', term: 'die Endung', pos: 'noun', gender: 'die', plural: 'die Endungen' }),
+    w({ id: 'n:arbeit', term: 'die Arbeit', pos: 'noun', gender: 'die', plural: 'die Arbeiten' }),
+    w({ id: 'n:amt', term: 'das Amt', pos: 'noun', gender: 'das', plural: 'die Ämter' }),
+    w({ id: 'n:liebe', term: 'die Liebe', pos: 'noun', gender: 'die', plural: null }),
+    w({ id: 'n:brief', term: 'der Brief', pos: 'noun', gender: 'der', plural: 'die Briefe' }),
+  ];
+  const mm = buildMatcher(words);
+  const at = (s: string, tok: string) => mm.annotate(s).find((x) => x.text === tok)?.word?.term ?? null;
+
+  it('cuts Radio|sendung, not Radios|endung', () => {
+    expect(at('Die Radiosendung beginnt gleich.', 'Radiosendung')).toBe('die Sendung');
+  });
+
+  it('keeps the linking -s after a consonant or a schwa', () => {
+    expect(at('Er geht zum Arbeitsamt.', 'Arbeitsamt')).toBe('das Amt');
+    expect(at('Sie schreibt einen Liebesbrief.', 'Liebesbrief')).toBe('der Brief');
+  });
+});
+
+describe('the indefinite pronouns take their cases', () => {
+  const mm = buildMatcher([
+    w({ id: 'p:jemand', term: 'jemand', pos: 'pronoun' }),
+    w({ id: 'p:niemand', term: 'niemand', pos: 'pronoun' }),
+  ]);
+  const at = (s: string, tok: string) => mm.annotate(s).find((x) => x.text === tok)?.word?.term ?? null;
+  it('reads jemanden, niemandem and the genitive as the card', () => {
+    expect(at('Ich habe jemanden gesehen.', 'jemanden')).toBe('jemand');
+    expect(at('Er hat niemandem geholfen.', 'niemandem')).toBe('niemand');
+    expect(at('Das ist jemandes Schuld.', 'jemandes')).toBe('jemand');
+  });
+});
+
+describe('a separable verb owns its particle, and a pattern card its zu-infinitive', () => {
+  const mm = buildMatcher([
+    w({ id: 'v:darstellen', term: 'darstellen', pos: 'verb' }),
+    w({ id: 'v:anrufen', term: 'anrufen', pos: 'verb' }),
+    w({ id: 'v:zurueck', term: 'zurückführen auf', pos: 'verb' }),
+    w({ id: 'p:ab', term: 'ab', pos: 'preposition' }),
+    w({ id: 'v:abholen', term: 'abholen', pos: 'verb' }),
+    w({ id: 'n:problem', term: 'das Problem', pos: 'noun', gender: 'das', plural: 'die Probleme' }),
+  ]);
+  const read = (s: string) => mm.annotate(s).filter((x) => x.isWord).map((x) => `${x.text}=${x.word?.term ?? '∅'}${x.particle ? '*' : ''}`);
+  it('reads the particle at the clause end as the verb, marked as its particle', () => {
+    expect(read('Sie stellt das Problem dar.')).toContain('dar=darstellen*');
+    expect(read('Ich rufe dich morgen an.')).toContain('an=anrufen*');
+    expect(read('Ich hole dich ab.')).toContain('ab=abholen*');
+  });
+  it('leaves a preposition alone when no verb claims it', () => {
+    expect(read('Ab morgen bin ich da.')).toContain('Ab=ab');
+  });
+  it('reads a governed card named without its case, in all its forms', () => {
+    expect(read('Das ist auf den Regen zurückzuführen.')).toContain('zurückzuführen=zurückführen auf');
+    expect(read('Sie führt das Problem auf den Regen zurück.')).toEqual(expect.arrayContaining(['führt=zurückführen auf', 'zurück=zurückführen auf*']));
+  });
+});
+
+describe('the Perfekt participle, the reflexive phrase card, and the noun inside a sentence', () => {
+  const mm = buildMatcher([
+    w({ id: 'v:verletzen', term: 'verletzen', pos: 'verb' }),
+    w({ id: 'a:verletzt', term: 'verletzt', pos: 'adjective' }),
+    w({ id: 'p:abzeichnen', term: 'sich abzeichnen', pos: 'phrase' }),
+    w({ id: 'v:zeichnen', term: 'zeichnen', pos: 'verb' }),
+    w({ id: 'v:einschraenken', term: 'einschränken', pos: 'verb' }),
+    w({ id: 'n:schrank', term: 'der Schrank', pos: 'noun', gender: 'der', plural: 'die Schränke' }),
+    w({ id: 'v:loswerden', term: 'loswerden', pos: 'verb' }),
+    w({ id: 'p:wir', term: 'wir', pos: 'pronoun' }),
+    w({ id: 'v:spenden', term: 'spenden', pos: 'verb' }),
+    w({ id: 'v:lauten', term: 'lauten', pos: 'verb' }),
+    w({ id: 'a:laut', term: 'laut', pos: 'adjective' }),
+    w({ id: 'v:heissen', term: 'heißen', pos: 'verb' }),
+    w({ id: 'a:heiss', term: 'heiß', pos: 'adjective' }),
+  ]);
+  const at = (s: string, tok: string) => mm.annotate(s).find((x) => x.text === tok)?.word?.term ?? null;
+  it('reads the participle that closes a clause with haben as the verb, and keeps it after sein', () => {
+    expect(at('Er hat sich verletzt.', 'verletzt')).toBe('verletzen');
+    expect(at('Ich weiß, dass er sich verletzt hat.', 'verletzt')).toBe('verletzen');
+    expect(at('Er ist verletzt.', 'verletzt')).toBe('verletzt');
+  });
+  it('conjugates a reflexive card filed as a phrase, and gives it its particle', () => {
+    const segs = mm.annotate('Ein Trend zeichnet sich ab.');
+    expect(segs.filter((x) => x.word?.term === 'sich abzeichnen').map((x) => x.text)).toEqual(['zeichnet', 'ab']);
+    expect(at('Er zeichnet ein Bild.', 'zeichnet')).toBe('zeichnen');
+  });
+  it('never reads a capital inside the sentence as a separable stem, nor a pronoun as an imperative', () => {
+    expect(at('Ich räume die Teller in den Schrank ein.', 'Schrank')).toBe('der Schrank');
+    expect(at('Wir müssen los, der Bus kommt.', 'Wir')).toBe('wir');
+  });
+  it('reads the attributive adjective after a finite verb, but not after a pronoun', () => {
+    expect(at('Das Publikum spendet lauten Beifall.', 'lauten')).toBe('laut');
+    expect(at('Sie heißen Anna.', 'heißen')).toBe('heißen');
+  });
+});
+
 // ── 2026-10-17: verbs over nouns, particles at the clause end ────────────────
 //
 // Measured over every example sentence: 706 tokens changed owner, 29 gained their
@@ -564,5 +707,42 @@ describe("a headword wins over another card's plural, in either corpus order", (
     expect(owner(cards, 'Die Zuhörer stellten dem Redner Fragen.', 'Fragen')).toBe('die Frage');
     expect(owner(cards, 'Sie erzählt von ihren Reisen.', 'Reisen')).toBe('die Reise');
     expect(owner(cards, 'Wir fragen den Lehrer.', 'fragen')).toBe('fragen');
+  });
+});
+
+describe('the possessive beside the verb meinen', () => {
+  // *meine* and *meinen* are spellings of both; first-wins gave them to the verb, so
+  // *Meine Mutter* was "to mean" (rule 4h, 2026-11-30).
+  const cards = [
+    w({ id: 'p:mein', term: 'mein', pos: 'pronoun' }),
+    w({ id: 'v:meinen', term: 'meinen', pos: 'verb' }),
+    w({ id: 'n:mutter', term: 'die Mutter', pos: 'noun', gender: 'die', plural: 'die Mütter' }),
+    w({ id: 'n:freund', term: 'der Freund', pos: 'noun', gender: 'der', plural: 'die Freunde' }),
+    w({ id: 'a:alt', term: 'alt', pos: 'adjective' }),
+    w({ id: 'a:gut', term: 'gut', pos: 'adjective' }),
+    w({ id: 'n:arbeit', term: 'die Arbeit', pos: 'noun', gender: 'die', plural: 'die Arbeiten' }),
+    w({ id: 'n:oma', term: 'die Oma', pos: 'noun', gender: 'die', plural: 'die Omas' }),
+    w({ id: 'v:besuchen', term: 'besuchen', pos: 'verb' }),
+  ];
+  const owners = (s: string, tok: string) =>
+    buildMatcher(cards).annotate(s).filter((x) => x.text === tok).map((x) => x.word?.term ?? null);
+
+  it('reads a determiner before its noun phrase as mein', () => {
+    expect(owners('Meine Mutter kocht gut.', 'Meine')).toEqual(['mein']);
+    expect(owners('Ich besuche meinen alten Freund.', 'meinen')).toEqual(['mein']);
+    expect(owners('Sie ist meine beste Freundin.', 'meine')).toEqual(['mein']);
+    // The pronoun beside it is another verb's subject: inverted, or in a verb-final clause.
+    expect(owners('Heute besuche ich meine Oma.', 'meine')).toEqual(['mein']);
+    expect(owners('Wichtig ist, dass ich meine Arbeit mag.', 'meine')).toEqual(['mein']);
+  });
+
+  it('keeps the verb beside its subject, or where no noun phrase follows', () => {
+    expect(owners('Ich meine, dass es stimmt.', 'meine')).toEqual(['meinen']);
+    expect(owners('Was meinen Sie damit?', 'meinen')).toEqual(['meinen']);
+    expect(owners('Ich meine Berlin, nicht München.', 'meine')).toEqual(['meinen']);
+    expect(owners('Kritiker meinen, dass es stimmt.', 'meinen')).toEqual(['meinen']);
+    // A comma ends the clause: the capital after it is no noun the word determines.
+    expect(owners('Andere meinen, Freunde seien wichtiger.', 'meinen')).toEqual(['meinen']);
+    expect(owners('Ich meine meine Mutter.', 'meine')).toEqual(['meinen', 'mein']);
   });
 });

@@ -28,7 +28,7 @@
 // back-stack. Decks and Wortkarte are unchanged; they moved house, they were not
 // rewritten.
 import { useMemo } from 'react';
-import { ArrowLeft, ChevronRight, FileText } from 'lucide-react';
+import { ArrowLeft, ChevronRight, FileText, Link2 } from 'lucide-react';
 import { WORDS, GROUPS, GROUP_SECTORS, WORDS_BY_SECTOR } from '../data/index.ts';
 import { groupStats, levels } from '../store.ts';
 import { useStore } from '../useStore.ts';
@@ -36,6 +36,7 @@ import { fmt, heatText } from '../lib/ui.ts';
 import { conceptForSector, conceptPaths } from '../lib/illustration.tsx';
 import Decks from './Decks.tsx';
 import Wortkarte from './Wortkarte.tsx';
+import Konnektoren from './Konnektoren.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
 import Tour, { type TourStep } from '../components/Tour.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
@@ -80,13 +81,18 @@ export default function Words({ route, onNavigate, onStudy, onText }: {
     );
   }
 
-  return <Index onOpenGroup={(g) => onNavigate({ level: 'group', group: g })} onText={onText} />;
+  if (route.level === 'konnektoren') {
+    return <Konnektoren onBack={() => onNavigate({ level: 'index' })} onStudy={onStudy} />;
+  }
+
+  return <Index onOpenGroup={(g) => onNavigate({ level: 'group', group: g })} onText={onText}
+    onConnectors={() => onNavigate({ level: 'konnektoren' })} />;
 }
 
 /** The index. Search first, because that is what the surface is for; the
  *  taxonomy underneath is for the learner who does not yet have a word in mind. */
-function Index({ onOpenGroup, onText }: {
-  onOpenGroup: (g: string) => void; onText: () => void;
+function Index({ onOpenGroup, onText, onConnectors }: {
+  onOpenGroup: (g: string) => void; onText: () => void; onConnectors: () => void;
 }) {
   // `useStore()` at the top of `Words` re-renders this on a filter change, and
   // the filter is a Set the store mutates by replacement — so key the memo on a
@@ -136,6 +142,24 @@ function Index({ onOpenGroup, onText }: {
           <span lang="de" translate="no" className="block text-lg font-semibold leading-tight">Wörter aus einem Text</span>
           <span className="block text-xs text-dim mt-1">
             Paste an article, or the words from today’s class. Lexi marks what you know and saves the rest for Üben.
+          </span>
+        </span>
+        <ChevronRight size={18} className="text-dim flex-shrink-0" />
+      </button>
+      {/* A set across the themes (2026-11-30): the words that join clauses, sorted by
+          what each does to the verb. A learner asked a chat for "the B2 connectors"
+          and got a list; this is the list, with the property that matters. */}
+      <button onClick={onConnectors}
+        className="-mx-3 sm:-mx-5 w-[calc(100%+1.5rem)] sm:w-[calc(100%+2.5rem)] border-b border-line
+          flex items-center gap-3.5 px-3 sm:px-5 py-4 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
+        <span className="grid place-items-center w-[44px] h-[44px] rounded-md flex-shrink-0 text-accent"
+          style={{ background: 'color-mix(in srgb, var(--color-accent) 12%, transparent)' }}>
+          <Link2 size={20} />
+        </span>
+        <span className="flex-1 min-w-0">
+          <span lang="de" translate="no" className="block text-lg font-semibold leading-tight">Konnektoren</span>
+          <span className="block text-xs text-dim mt-1">
+            weil, deshalb, trotzdem and the rest, sorted by where each one puts the verb.
           </span>
         </span>
         <ChevronRight size={18} className="text-dim flex-shrink-0" />

@@ -4,7 +4,7 @@
 // that does the work, so an entry without it is only half a correction.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { FALSE_FRIENDS, falseFriend } from './falseFriends.ts';
+import { FALSE_FRIENDS, falseFriend, trapOptions } from './falseFriends.ts';
 import type { Word } from '../types.ts';
 
 const corpus: Word[] = JSON.parse(readFileSync('public/data/vocab.json', 'utf8'));
@@ -58,4 +58,23 @@ describe('false friends', () => {
       expect(FALSE_FRIENDS[k], `${k} missing`).toBeDefined();
     }
   });
+
+  it('asks a film’s trap question with the look-alike, the meaning and one other', () => {
+    const posOf = (k: string) => corpus.find((w) => w.kind === 'word' && strip(w.term).toLowerCase() === k)?.pos;
+    expect(trapOptions('bekommen', posOf)!.options).toEqual(expect.arrayContaining(['to become', 'to get, to receive']));
+    for (const k of Object.keys(FALSE_FRIENDS)) {
+      const q = trapOptions(k, posOf)!;
+      expect(new Set(q.options).size, k).toBe(3);
+      expect(q.options[q.answer], k).toBe(FALSE_FRIENDS[k].actually);
+      // Every option of a verb's question reads as a verb, so "to" gives nothing away.
+      if (/^to\s/.test(FALSE_FRIENDS[k].actually)) for (const o of q.options) expect(o, k).toMatch(/^to\s/);
+    }
+    // The right answer does not always sit in one place.
+    expect(new Set(Object.keys(FALSE_FRIENDS).map((k) => trapOptions(k, posOf)!.answer)).size).toBe(3);
+    // A noun is asked against nouns.
+    const chef = trapOptions('der Chef', posOf)!.options;
+    const nounMeanings = Object.entries(FALSE_FRIENDS).filter(([k]) => posOf(k) === 'noun').map(([, f]) => f.actually.replace(/\s*\([^)]*\)/g, '').trim());
+    expect(chef.filter((o) => o !== 'chef' && o !== 'boss').every((o) => nounMeanings.includes(o))).toBe(true);
+  });
 });
+

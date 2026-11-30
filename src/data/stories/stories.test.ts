@@ -14,9 +14,10 @@ import { primeFreq, ranksOrThrow } from '../../lib/freq.ts';
 import { setInflections } from '../../lib/inflections.ts';
 import { COURSE, UNIT_BY_ID, homeUnitOf, cardByTerm } from '../course.ts';
 import { STORIES } from './index.ts';
-import { checkStory, storyUses, type StoryReport } from './check.ts';
+import { checkStory, storyText, storyUses, type StoryReport } from './check.ts';
 import { USES, CHAPTERS } from '../course-index.ts';
-import { chapterIndex, storyWords } from './names.ts';
+import { chapterIndex, storyDeclared, storyWords } from './names.ts';
+import { appMatcher } from '../../lib/appMatcher.ts';
 import type { Word } from '../../types.ts';
 
 const corpus: Word[] = JSON.parse(readFileSync('public/data/vocab.json', 'utf8'));
@@ -114,6 +115,22 @@ describe('every chapter', () => {
   it('declares only names it uses', () => {
     const bad = STORIES.flatMap((s) => reports.get(s.unit)!.namesMissing.map((n) => `${s.unit}: ${n}`));
     expect(bad).toEqual([]);
+  });
+
+  // A declared name wins over a card in the reader (2026-11-30), so declaring a word
+  // hides it: *Mama* and *England* were declared and stopped being A1 cards. A
+  // chapter declares a card-word only when the text means somebody by it, and this
+  // list is where that is decided.
+  it('declares a word as a name only where the text means a name', () => {
+    const NAMES_THAT_ARE_WORDS = ['a2-beruf: Lange', 'b2-kultur: Faust', 'c2-stil: Dorn'];
+    const hits = new Set<string>();
+    for (const s of STORIES) {
+      const declared = storyDeclared(s);
+      for (const g of appMatcher().annotate(storyText(s))) {
+        if (g.word && !g.viaCompound && declared.has(g.text)) hits.add(`${s.unit}: ${g.text}`);
+      }
+    }
+    expect([...hits].sort()).toEqual(NAMES_THAT_ARE_WORDS);
   });
 
   it('sets a writing task with phrases and real words', () => {

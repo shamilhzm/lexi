@@ -24,10 +24,14 @@ const VARIANT: Record<ButtonVariant, string> = {
   quiet: 'border border-line text-dim font-semibold hover:border-accent hover:text-accent',
 };
 
+// The side padding and the gap stop growing at their default size (index.css, *the
+// caps are written with min()*); the label still grows. In rem, *Browse Themen*
+// came to 370px at an accessibility text size and pushed the session recap past
+// both edges of a 402px phone (2026-11-30).
 const SIZE: Record<ButtonSize, string> = {
-  sm: 'gap-1.5 px-3.5 py-2 text-xs',
-  md: 'gap-2 px-5 py-2.5 text-sm',
-  lg: 'gap-2 px-6 py-3 text-base',
+  sm: 'gap-[min(0.375rem,6px)] px-[min(0.875rem,14px)] py-2 text-xs',
+  md: 'gap-[min(0.5rem,8px)] px-[min(1.25rem,20px)] py-2.5 text-sm',
+  lg: 'gap-[min(0.5rem,8px)] px-[min(1.5rem,24px)] py-3 text-base',
 };
 
 // Keys are pills (`rounded-key`, 28px — a full pill at any default height, a

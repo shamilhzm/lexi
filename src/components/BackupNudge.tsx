@@ -43,7 +43,7 @@ export default function BackupNudge(_props: { onBackup?: () => void }) {
   };
 
   return (
-    <Card pad="none" className="px-4 py-3.5 mb-4 flex items-start gap-3">
+    <Card pad="none" className="px-[min(1rem,16px)] py-3.5 mb-4 flex items-start gap-[min(0.75rem,12px)]">
       <span className="grid place-items-center w-[36px] h-[36px] rounded-md bg-panel2 text-accent flex-shrink-0 mt-0.5">
         <Archive size={18} aria-hidden />
       </span>

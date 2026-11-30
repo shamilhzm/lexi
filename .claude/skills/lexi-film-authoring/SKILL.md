@@ -27,7 +27,7 @@ where each beat gets its facts. Read both before you add a beat.
 
 - **Shape:** a `title` first and an `outro` last, 5–10 beats in all, one idea, about two
   minutes.
-- **Guess before the answer.** `gender` and `choice` beats hold the film until the
+- **Guess before the answer.** `gender`, `choice` and `trap` beats hold the film until the
   learner commits.
 - **Pattern beats:** the claimed article must be the corpus majority, at ≥ 85% of
   ≥ 15 nouns. Check with `countEnding()` from `measure.ts` before you write the line.

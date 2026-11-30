@@ -213,7 +213,7 @@ kinds (`src/films/types.ts`):
 | `gender` | Guess a card's article, then the reveal | The card |
 | `choice` | Guess between written options | Written — grammar has no card |
 | `plural` | Singular → plural, ending and umlaut lit | The cards' `plural` |
-| `trap` | A false friend: looks like, means, say instead | `lib/falseFriends.ts` |
+| `trap` | A false friend, asked first: the look-alike, the meaning and another trap's meaning; then looks like, means, say instead *(asks since 2026-11-30)* | `lib/falseFriends.ts` |
 | `pattern` | How the corpus genders an ending, counted live | `films/measure.ts` over the corpus |
 | `compound` | Parts slide together; the article comes from the last | The cards |
 | `order` | Sentences stacked so one position lines up | Written |

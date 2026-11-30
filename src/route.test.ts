@@ -53,6 +53,8 @@ describe('Words depth', () => {
     expect(parseHash('#/words').words).toEqual({ level: 'index' });
     expect(parseHash('#/words/g/Daily%20Life').words).toEqual({ level: 'group', group: 'Daily Life' });
     expect(parseHash('#/words/map/Core%20verbs').words).toEqual({ level: 'map', sector: 'Core verbs' });
+    expect(parseHash('#/words/konnektoren').words).toEqual({ level: 'konnektoren' });
+    expect(toHash('words', undefined, { level: 'konnektoren' })).toBe('#/words/konnektoren');
   });
 
   // Sector names are authored text. "Arts, Media & Leisure" has no slash today and

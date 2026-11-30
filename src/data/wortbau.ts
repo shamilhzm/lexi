@@ -33,7 +33,7 @@ export const WORTBAU: readonly Wortbau[] = [
   // -zeug: stuff. Five things German names by what the stuff is for.
   W('das Flugzeug', ['Flug', 'der Flug', 'flight'], ['zeug', 'das Zeug', 'stuff']),
   W('das Spielzeug', ['Spiel', 'spielen', 'play'], ['zeug', 'das Zeug', 'stuff']),
-  W('das Werkzeug', ['Werk', 'das Werk', 'works'], ['zeug', 'das Zeug', 'stuff']),
+  W('das Werkzeug', ['Werk', 'das Werk', 'work'], ['zeug', 'das Zeug', 'stuff']),
   W('das Fahrzeug', ['Fahr', 'fahren', 'drive'], ['zeug', 'das Zeug', 'stuff']),
   W('das Feuerzeug', ['Feuer', 'das Feuer', 'fire'], ['zeug', 'das Zeug', 'stuff']),
   // -stoff: material. Chemistry in plain words.
@@ -45,7 +45,10 @@ export const WORTBAU: readonly Wortbau[] = [
   // Hand-
   W('der Handschuh', ['Hand', 'die Hand', 'hand'], ['schuh', 'der Schuh', 'shoe']),
   W('das Handtuch', ['Hand', 'die Hand', 'hand'], ['tuch', 'das Tuch', 'cloth']),
-  W('das Handwerk', ['Hand', 'die Hand', 'hand'], ['werk', 'das Werk', 'works']),
+  W('das Handwerk', ['Hand', 'die Hand', 'hand'], ['werk', 'das Werk', 'work']),
+  // -schuh: a shoe named by where, or what for
+  W('der Hausschuh', ['Haus', 'das Haus', 'house'], ['schuh', 'der Schuh', 'shoe']),
+  W('der Turnschuh', ['Turn', 'turnen', 'do gymnastics'], ['schuh', 'der Schuh', 'shoe']),
   // Kranken-, and -haus
   W('das Krankenhaus', ['Kranken', 'krank', 'sick'], ['haus', 'das Haus', 'house']),
   W('der Krankenwagen', ['Kranken', 'krank', 'sick'], ['wagen', 'der Wagen', 'car']),
@@ -67,6 +70,7 @@ export const WORTBAU: readonly Wortbau[] = [
   W('die Autobahn', ['Auto', 'das Auto', 'car'], ['bahn', 'die Bahn', 'track']),
   W('die Straßenbahn', ['Straßen', 'die Straße', 'street'], ['bahn', 'die Bahn', 'railway']),
   W('die Seilbahn', ['Seil', 'das Seil', 'rope'], ['bahn', 'die Bahn', 'railway']),
+  W('die Eisenbahn', ['Eisen', 'das Eisen', 'iron'], ['bahn', 'die Bahn', 'track']),
   W('der Bahnhof', ['Bahn', 'die Bahn', 'railway'], ['hof', 'der Hof', 'courtyard']),
   W('der Flughafen', ['Flug', 'der Flug', 'flight'], ['hafen', 'der Hafen', 'harbour']),
   // Hoch-, and time
@@ -83,11 +87,15 @@ export const WORTBAU: readonly Wortbau[] = [
   W('das Mittagessen', ['Mittag', 'der Mittag', 'midday'], ['essen', 'das Essen', 'food']),
   W('das Abendessen', ['Abend', 'der Abend', 'evening'], ['essen', 'das Essen', 'food']),
   W('der Nachtisch', ['Nach', 'nach', 'after'], ['tisch', 'der Tisch', 'table']),
+  W('das Lieblingsessen', ['Lieblings', 'der Liebling', 'darling'], ['essen', 'das Essen', 'food']),
   // At home
   W('der Kühlschrank', ['Kühl', 'kühl', 'cool'], ['schrank', 'der Schrank', 'cupboard']),
   W('der Kleiderschrank', ['Kleider', 'das Kleid', 'dress'], ['schrank', 'der Schrank', 'cupboard']),
   W('der Schreibtisch', ['Schreib', 'schreiben', 'write'], ['tisch', 'der Tisch', 'table']),
   W('die Spülmaschine', ['Spül', 'spülen', 'rinse'], ['maschine', 'die Maschine', 'machine']),
+  W('die Suchmaschine', ['Such', 'suchen', 'search'], ['maschine', 'die Maschine', 'machine']),
+  W('der Wasserhahn', ['Wasser', 'das Wasser', 'water'], ['hahn', 'der Hahn', 'rooster']),
+  W('der Mülleimer', ['Müll', 'der Müll', 'rubbish'], ['eimer', 'der Eimer', 'bucket']),
   W('die Glühbirne', ['Glüh', 'glühen', 'glow'], ['birne', 'die Birne', 'pear']),
   W('die Fernbedienung', ['Fern', 'fern', 'distant'], ['bedienung', 'die Bedienung', 'operation']),
   W('das Schlafzimmer', ['Schlaf', 'der Schlaf', 'sleep'], ['zimmer', 'das Zimmer', 'room']),
@@ -104,15 +112,35 @@ export const WORTBAU: readonly Wortbau[] = [
   W('der Kopfhörer', ['Kopf', 'der Kopf', 'head'], ['hörer', 'der Hörer', 'listener']),
   W('der Führerschein', ['Führer', 'der Führer', 'driver'], ['schein', 'der Schein', 'certificate']),
   W('der Geldautomat', ['Geld', 'das Geld', 'money'], ['automat', 'der Automat', 'machine']),
+  W('der Bleistift', ['Blei', 'das Blei', 'lead (the metal)'], ['stift', 'der Stift', 'pen']),
+  W('der Kinderwagen', ['Kinder', 'das Kind', 'child'], ['wagen', 'der Wagen', 'carriage']),
   // People and places
   W('der Zahnarzt', ['Zahn', 'der Zahn', 'tooth'], ['arzt', 'der Arzt', 'doctor']),
   W('der Tierarzt', ['Tier', 'das Tier', 'animal'], ['arzt', 'der Arzt', 'doctor']),
   W('die Großmutter', ['Groß', 'groß', 'big'], ['mutter', 'die Mutter', 'mother']),
   W('der Kindergarten', ['Kinder', 'das Kind', 'child'], ['garten', 'der Garten', 'garden']),
+  W('die Rolltreppe', ['Roll', 'rollen', 'roll'], ['treppe', 'die Treppe', 'stairs']),
+  W('der Muttertag', ['Mutter', 'die Mutter', 'mother'], ['tag', 'der Tag', 'day']),
+  W('der Vatertag', ['Vater', 'der Vater', 'father'], ['tag', 'der Tag', 'day']),
   W('die Erdbeere', ['Erd', 'die Erde', 'earth'], ['beere', 'die Beere', 'berry']),
+  W('die Feuerwehr', ['Feuer', 'das Feuer', 'fire'], ['wehr', 'die Wehr', 'defence']),
+  // Outdoors
+  W('die Sonnenblume', ['Sonnen', 'die Sonne', 'sun'], ['blume', 'die Blume', 'flower']),
+  W('der Schneemann', ['Schnee', 'der Schnee', 'snow'], ['mann', 'der Mann', 'man']),
+  // Animals named for a habit, or for a look
+  W('das Faultier', ['Faul', 'faul', 'lazy'], ['tier', 'das Tier', 'animal']),
+  W('der Waschbär', ['Wasch', 'waschen', 'wash'], ['bär', 'der Bär', 'bear']),
+  W('die Schildkröte', ['Schild', 'der Schild', 'shield'], ['kröte', 'die Kröte', 'toad']),
+  // Two feelings English borrowed whole
+  W('die Schadenfreude', ['Schaden', 'der Schaden', 'damage'], ['freude', 'die Freude', 'joy']),
+  W('der Ohrwurm', ['Ohr', 'das Ohr', 'ear'], ['wurm', 'der Wurm', 'worm']),
+  // An ache, named by where it pulls
+  W('das Fernweh', ['Fern', 'fern', 'distant'], ['weh', 'das Weh', 'ache']),
+  W('das Heimweh', ['Heim', 'das Heim', 'home'], ['weh', 'das Weh', 'ache']),
   // Words about words
   W('das Wörterbuch', ['Wörter', 'das Wort', 'word'], ['buch', 'das Buch', 'book']),
   W('der Wortschatz', ['Wort', 'das Wort', 'word'], ['schatz', 'der Schatz', 'treasure']),
+  W('der Fragebogen', ['Frage', 'die Frage', 'question'], ['bogen', 'der Bogen', 'sheet (of paper)']),
   W('die Muttersprache', ['Mutter', 'die Mutter', 'mother'], ['sprache', 'die Sprache', 'language']),
 ];
 

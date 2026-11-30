@@ -1,0 +1,114 @@
+[
+ {
+  "id": "voc:B2:die Schadenfreude",
+  "expect": {
+   "plural": null
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Schadenfreude\": «|Nominativ Plural=—», «{{kPl.}}» — Singularetantum"
+ },
+ {
+  "id": "voc:B2:das Fernweh",
+  "expect": {
+   "plural": null
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Fernweh\": «|Nominativ Plural=—», «{{kPl.}}» — Singularetantum"
+ },
+ {
+  "id": "voc:B2:das Blei",
+  "expect": {
+   "plural": null
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Blei\": «|Nominativ Plural=—», «{{kPl.}}» — Singularetantum (the metal; Bleie is another sense)"
+ },
+ {
+  "id": "voc:A2:das Neujahr",
+  "expect": {
+   "plural": null
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Neujahr\": «|Nominativ Plural=—», «{{kPl.}}» — Singularetantum"
+ },
+ {
+  "id": "voc:B1:der Tag der Deutschen Einheit",
+  "expect": {
+   "plural": null
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Tag der Deutschen Einheit\": «|Nominativ Plural=—», «{{kPl.}}» — Singularetantum"
+ },
+ {
+  "id": "voc:A2:das Christkind",
+  "expect": {
+   "plural": null
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Christkind\": «|Nominativ Plural=—», «{{kPl.}}» — Singularetantum"
+ },
+ {
+  "id": "voc:B1:der Tag der Arbeit",
+  "expect": {
+   "plural": null
+  },
+  "plural": "die Tage der Arbeit",
+  "src": "de.wiktionary \"Tag der Arbeit\": «|Nominativ Plural=Tage der Arbeit»"
+ },
+ {
+  "id": "voc:B2:das Umland",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Umland\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ },
+ {
+  "id": "voc:C1:die Freiwilligkeit",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Freiwilligkeit\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ },
+ {
+  "id": "voc:C1:der Wegfall",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Wegfall\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ },
+ {
+  "id": "voc:B2:der Rennsport",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Rennsport\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ },
+ {
+  "id": "voc:C2:die Fortdauer",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Fortdauer\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ },
+ {
+  "id": "voc:C1:der Sachverstand",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Sachverstand\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ },
+ {
+  "id": "voc:C1:der Prunk",
+  "expect": {
+   "plural": "die –"
+  },
+  "plural": "nur Singular",
+  "src": "de.wiktionary \"Prunk\": «|Nominativ Plural=–», «{{kPl.}}» — Singularetantum; the shipped \"die –\" was the dash copied with an article"
+ }
+]

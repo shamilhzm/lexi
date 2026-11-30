@@ -19,8 +19,8 @@ export const A2: Story[] = [
       ] },
       { genre: 'Dialog', head: 'Bei Dr. Schulze', lines: [
         { who: 'Dr. Schulze', de: 'Guten Tag, Frau Collins. Was fehlt Ihnen denn?', en: 'Hello, Ms Collins. What seems to be the trouble?' },
-        { who: 'Maya', de: 'Ich bin mit dem Fahrrad gefallen. Jetzt habe ich starke Schmerzen in der Schulter.', en: 'I fell off my bike. Now I have bad pain in my shoulder.' },
-        { who: 'Dr. Schulze', de: 'Können Sie den Arm hoch nehmen?', en: 'Can you lift your arm?' },
+        { who: 'Maya', de: 'Ich bin vom Fahrrad gefallen. Jetzt habe ich starke Schmerzen in der Schulter.', en: 'I fell off my bike. Now I have bad pain in my shoulder.' },
+        { who: 'Dr. Schulze', de: 'Können Sie den Arm heben?', en: 'Can you lift your arm?' },
         { who: 'Maya', de: 'Nur ein bisschen. Es tut sehr weh.', en: 'Only a little. It really hurts.' },
         { who: 'Dr. Schulze', de: 'Ich muss Sie untersuchen. … Gut, der Knochen ist nicht gebrochen.', en: 'I need to examine you. … Good, the bone isn’t broken.' },
         { who: 'Dr. Schulze', de: 'Die Verletzung ist nicht schlimm, aber sie braucht Zeit.', en: 'The injury isn’t serious, but it needs time.' },
@@ -243,7 +243,7 @@ export const A2: Story[] = [
   {
     unit: 'a2-feste', level: 'A2', title: 'Die Hochzeit', en: 'The wedding',
     setup: 'June. Felix marries Hanna, and Maya wears the blue dress.',
-    names: ['Felix', 'Hanna', 'England', 'Jonas', 'Maya', 'Leyla'],
+    names: ['Felix', 'Hanna', 'Jonas', 'Maya', 'Leyla'],
     teaches: ['sich freuen auf + A', 'das Paar', 'warten auf + A', 'schenken', 'die Tradition', 'denken an + A', 'das Fest', 'sich streiten',
       'die Liebe', 'die Ehe', 'singen', 'die Rede', 'weinen'],
     parts: [
@@ -263,7 +263,7 @@ export const A2: Story[] = [
       ] },
       { genre: 'Rede', head: 'Jonas spricht', lines: [
         { de: 'Felix, Hanna, ich kenne euch seit der Schule.', en: 'Felix, Hanna, I’ve known you since school.' },
-        { de: 'Heute denke ich an viele schöne Tage mit euch: an unsere Reisen, an eure erste Wohnung und an viele Feste in eurem Garten.', en: 'Today I’m thinking of many lovely days with you: of our trips, your first flat and many parties in your garden.' },
+        { de: 'Heute denke ich an viele schöne Tage mit euch: an unsere Reisen, an eure erste Wohnung und an viele Feste bei euch.', en: 'Today I’m thinking of many lovely days with you: of our trips, your first flat and many parties at your place.' },
         { de: 'Ihr lacht viel zusammen, und ihr helft euch immer. Das ist für mich Liebe.', en: 'You laugh together a lot, and you always help each other. To me, that is love.' },
         { de: 'Ich wünsche euch alles Gute für eure Ehe!', en: 'I wish you all the best for your marriage!' },
         { de: 'Und jetzt Musik! Wer singt mit?', en: 'And now, music! Who’s singing along?' },
@@ -299,9 +299,9 @@ export const A2: Story[] = [
         { who: 'Sara', de: 'Zeig mal. Funktioniert das Handy noch?', en: 'Show me. Does the phone still work?' },
         { who: 'Maya', de: 'Nein, nichts geht mehr. Und alle meine Fotos sind auf dem Handy! Die Fotos aus Dresden, das Video von der Hochzeit …', en: 'No, nothing works any more. And all my photos are on the phone! The photos from Dresden, the video of the wedding …' },
         { who: 'Sara', de: 'Hast du sie nicht auch auf dem Computer gespeichert?', en: 'Haven’t you saved them on your computer too?' },
-        { who: 'Maya', de: 'Ich weiß es nicht. Eventuell?', en: 'I don’t know. Eventually?' },
-        { who: 'Sara', de: 'Eventuell heißt »vielleicht«, Maya. Du meinst: Ich hoffe es!', en: '“Eventuell” means “maybe”, Maya. You mean: I hope so!' },
-        { who: 'Maya', de: 'Ja, genau. Ich hoffe es!', en: 'Yes, exactly. I hope so!' },
+        { who: 'Maya', de: 'Ich weiß es nicht. Ich wollte das eventuell machen …', en: 'I don’t know. I wanted to do it eventually …' },
+        { who: 'Sara', de: 'Eventuell heißt »vielleicht«, Maya. Du meinst: irgendwann!', en: '“Eventuell” means “maybe”, Maya. You mean: at some point!' },
+        { who: 'Maya', de: 'Ja, genau. Irgendwann!', en: 'Yes, exactly. At some point!' },
         { who: 'Sara', de: 'Komm, wir schauen mal am Computer. … Hier, alle Dateien sind da.', en: 'Come on, let’s check on the computer. … Here, all the files are there.' },
         { who: 'Maya', de: 'Zum Glück! Danke, Sara.', en: 'Thank goodness! Thanks, Sara.' },
       ] },
@@ -333,7 +333,7 @@ export const A2: Story[] = [
   {
     unit: 'a2-natur', level: 'A2', title: 'Wandern im Erzgebirge', en: 'Hiking in the Ore Mountains',
     setup: 'July. Jonas has an idea for the weekend: the mountains, with Leyla and Nour.',
-    names: ['Jonas', 'Maya', 'Nour', 'Erzgebirge', 'Mama'],
+    names: ['Jonas', 'Maya', 'Nour', 'Erzgebirge'],
     teaches: ['der Berg', 'die Natur', 'die Luft', 'der Gipfel', 'die Aussicht', 'die Landschaft', 'das Tal', 'die Wolke', 'der Wetterbericht',
       'das Gewitter', 'sonnig', 'neblig', 'der Bauernhof', 'das Kaninchen', 'der Stein'],
     parts: [
@@ -378,7 +378,7 @@ export const A2: Story[] = [
   {
     unit: 'a2-reisen', level: 'A2', title: 'Eine Reise an die Ostsee', en: 'A trip to the Baltic',
     setup: 'August. Maya’s brother Sam visits from England, and they take the train to the sea.',
-    names: ['Sam', 'Maya', 'Berlin', 'Rostock', 'Warnemünde', 'Ostsee', 'Deutsche Bahn', 'Mama', 'Papa'],
+    names: ['Sam', 'Maya', 'Berlin', 'Rostock', 'Warnemünde', 'Ostsee', 'Deutsche Bahn'],
     teaches: ['der Flug', 'landen', 'packen', 'die Verspätung', 'das Gleis', 'umsteigen', 'die Fahrt', 'die Ferienwohnung', 'zu Fuß gehen',
       'der Hafen', 'gegenüber', 'die Reise', 'der Rucksack', 'der Turm'],
     parts: [
@@ -447,11 +447,11 @@ export const A2: Story[] = [
       { genre: 'Dialog', head: 'Am Telefon', lines: [
         { who: 'Bank', de: 'Guten Tag, Sparkasse Leipzig. Was kann ich für Sie tun?', en: 'Hello, Sparkasse Leipzig. What can I do for you?' },
         { who: 'Maya', de: 'Ich habe meine EC-Karte verloren. Bitte sperren Sie die Karte.', en: 'I’ve lost my bank card. Please block the card.' },
-        { who: 'Bank', de: 'Natürlich. Wie ist Ihr Name und Ihr Geburtsdatum? … Danke. Die Karte ist jetzt gesperrt.', en: 'Of course. What’s your name and date of birth? … Thank you. The card is now blocked.' },
+        { who: 'Bank', de: 'Natürlich. Ihren Namen und Ihr Geburtsdatum, bitte. … Danke. Die Karte ist jetzt gesperrt.', en: 'Of course. Your name and date of birth, please. … Thank you. The card is now blocked.' },
         { who: 'Bank', de: 'Eine neue Karte bekommen Sie in fünf Tagen. Wir bestätigen das auch schriftlich.', en: 'You’ll get a new card in five days. We’ll also confirm this in writing.' },
       ] },
       { genre: 'Nachricht', head: 'Leyla an Maya, zehn Minuten später', lines: [
-        { de: 'Maya, ich bin noch im Café. Hier liegt deine Karte! Sie war unter dem Tisch. :)', en: 'Maya, I’m still at the café. Your card is here! It was under the table. :)' },
+        { de: 'Maya, ich war noch einmal in der Bank. Deine Karte lag unter dem Tisch! :)', en: 'Maya, I went back into the bank. Your card was under the table! :)' },
         { who: 'Maya', de: 'Zu spät, sie ist schon gesperrt! Aber danke! ;)', en: 'Too late, it’s already blocked! But thanks! ;)' },
       ] },
     ],

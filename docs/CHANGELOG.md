@@ -11,6 +11,153 @@ it is already built.
 
 ---
 
+### 2026-11-30 · The course's backlog, the next ten, and two tones
+
+Built on the owner's word in two passes and shipped as one deploy: first the backlog's
+teaching work, then the next ten open items, with a right and a wrong sound of Lexi's
+own. Pushed to `main` on the owner's yes for this deploy.
+
+**The board, convened** (BOARD.md). Reserved, on the owner's yes this turn: the deploy and
+two VISION rulings. Standard: the Lexicographer, the Corpus Engineer and the Registrar
+for 75 cards and a relevel, with Legal & Licensing Counsel for the five cards whose
+rulings cite de.wiktionary, Wikidata and DWDS; the Head of German for the serial, the connectors and regional
+German; the Lead Engineer and the QA Lead for the reader and the reload; the Product
+Designer, the Creative Director and the Inclusion Lead for the tones and the phone pass;
+the Speech & Listening Teacher, whose refusal *A closed voice* the tones had to clear; the
+Safeguarding Lead, because a region is chosen and never inferred.
+
+**The corpus: 75 cards and a relevel.** Every card went through `authoring:new`, and
+11,692 cards became 11,767.
+- The 25 words the serial's chapters had written around (BACKLOG, the course's item 5),
+  from *Sehr geehrte Damen und Herren* to *die Pleite*, with *der Pitch* last. Without
+  the noun, *die Kosten* was read as the verb *kosten*: 74 sentences moved to it.
+- The 14 everyday compounds whose parts were cards (*Kinderwagen*, *Mülleimer* …
+  *Lieblingsessen*), *die Rolltreppe* with *rollen*, the parts four old compounds lacked
+  (*die Kröte*, *das Eisen*, *das Blei*, *die Wehr*), and *das Weh* and *der Schild*
+  for *Fernweh*, *Heimweh* and *Schildkröte*.
+- 14 named days for Jetzt's calendar (*das Neujahr* … *der Tannenbaum*), 3 connectors
+  (*als ob*, *wohingegen*, *ohne dass*), 4 words the reader misread for want of a card
+  (*weg*, *recht*, *recht haben*, *der Stand*), 3 probe words (*die Meldebescheinigung*,
+  *die Paketstation*, *einen Termin ausmachen*) and 4 regional ones (*moin*, *Grüß
+  Gott*, *servus*, *der Jänner*).
+- Five cards the gate could not verify carry cited rulings (13 rows in
+  `verify-rulings.tsv`, citing de.wiktionary, Wikidata lexemes and DWDS), and the gate
+  now checks a multi-word head verbatim, as it checks a phrase.
+- *Die Taschenlampe* moved from C1 to A2, its id mapped in `idmap.ts`.
+- Repaired through `fix-authored`: five glosses (*stecken*, *der Zettel*, *die
+  Hochschule*, *das Werk*, *die Marke*), two the Konnektoren set exposed (*daher* taught
+  "thence"; *dagegen* lacked "by contrast"), and 14 nouns without a plural, now on the
+  house value *nur Singular*. `apply-authored` had written `die —` on seven of them
+  (LESSONS); it now passes the three no-plural values through, and `validate` fails on
+  an article in front of one.
+- Composed IPA takes the glottal stop: a vowel-initial part after the first takes ʔ, as
+  de.wiktionary writes it (*Mülleimer* ˈmʏlˌʔaɪ̯mɐ, *Videoanruf* ˈviːdeoˌʔanʁuːf). Five
+  shipped cards and one new one were recomposed, and *Paketstation* was composed from
+  its parts.
+
+`corpus:validate --strict` passes with 0 errors and 0 warnings (IPA 99.8%, examples
+100%, noun plurals 99.2%). `corpus:ownership` moved 163 tokens to the new cards; each of
+the 12 forms taken from an old card was read and is right (*die Kosten* 74, *weg* 24,
+*recht* 24 …). `corpus:domains` now reads 213 of 215 probe words taught and none absent:
+its article strip had missed *der/die Geflüchtete*, a card all along, and *einen Termin
+ausmachen*.
+
+**The reader reads more German right** (`lib/matcher.ts`, with 180 lines of new tests).
+All seven misreadings the chapters wrote around (BACKLOG, the course's item 4) now read
+right. A particle is consumed by its verb (*Sie stellt das Problem dar* is *darstellen*,
+with no stray *dar*). A reflexive phrase card matches (*Ein Trend zeichnet sich ab*).
+After *haben* a participle is the verb (*Er hat sich verletzt*). A pattern card's
+zu-infinitive is found (*zurückzuführen*). *jemanden* and *niemandem* reach their
+pronouns. *Stand*, *weg* and *recht* have cards. A chapter's declared names win over
+cards: *Faust* the play is a name and *eine Faust* is the fist, and the name lists stopped
+hiding real words (*Mama*, *Oma*, *England* …). Two found on the way:
+- **Possessive *meine***. At HEAD all 329 possessive *meine* and *meinen* in the golden
+  file read as the verb *meinen*, so *Meine Mutter* linked to "to mean". Now 327 read
+  *mein*, and the two left are real verbs. A comma ends the possessive reading (*Andere
+  meinen, Leerverkäufe …* stays the verb).
+- **A verb form between a determiner and a noun yields to the adjective**, and a
+  vowel-final word takes no linking *-s*: *Zum Lachs* had read *lachen* through a made-up
+  *lachs*.
+
+**The serial, read as one story.** The Head of German's seat read A2 to C2 as its
+continuity editor (BACKLOG, the course's item 2) and fixed what no test can see. The
+examiner at Maya's C2 defence was a Herr Lorenz, Jonas's surname since B1; he is Herr
+Brehm. A C1 chart kept the staff at twelve after B2's hire made fourteen. Maya's weekly
+C1 meeting fell on the Friday her contract makes a paid study day; it is Thursday. And a
+pharmacist refused to sell to a chain, which German law does not allow to exist; he
+will not sell to a colleague who would make it one more branch. `stories.test.ts` holds
+every chapter to its level as before, and the regenerated index has 66 chapters, 1,616
+uses and 68 films. A fluent human reader is still wanted (BACKLOG).
+
+**A film asks about a false friend before it explains it.** The trap beat
+(`FilmPlayer.tsx`, `trapOptions` in `lib/falseFriends.ts`) holds the film on three
+meanings: the real one, the look-alike's, and another trap's. After the pick it strikes
+the look-alike through. On an SE a guess beat opened with an option under the footer,
+and after the pick its reveal opened under *Weiter*. The options, then the reveal, now
+scroll into view, and `Layer`'s `scroll-padding` names the footer, so they land clear of
+it.
+
+**Konnektoren** (Themen, `#/words/konnektoren`). 66 connectors in four groups, sorted by
+what each does to the verb: send it to the end (*weil*), take first place so it follows
+(*deshalb*), leave the order alone (*und*), or come in two parts (*weder … noch*). Each
+group shows its effect in one sentence. Hand-sorted by the German school;
+`connectors.test.ts` holds every term to a card. *Study these* opens an ordinary Üben
+session over the set's cards, and nothing on the page grades.
+
+**Jetzt names the day, and speaks a region's German.** *Heute ist Nikolaus.* *Morgen ist
+der Tag der Deutschen Einheit.* There are 23 named days in 2026, Easter computed
+(`ostersonntag`), each name a card (`jetzt.test.ts`). With every calendar line forced
+into the slot at 375×550, the worst left 16px to spare. The worst real hour, day and line
+together came to −1px, under a pixel, and the slot reports no overflow. A learner who picks a region in
+Settings also gets *viertel drei*, *Jänner* and the region's hello, beside the standard
+and never instead of it (VISION, *Regional German beside the standard*;
+`lexi.region.v1`, carried in the backup).
+
+**Wortbau** gained 23 rows (94 in all), each held to its cards by `wortbau.test.ts`. *Das
+Werk* now reads "work" in *Werkzeug* and *Handwerk*.
+
+**Two tones** (VISION, *Two tones*; `lib/sound.ts`, five tests). When an answer is checked,
+a right one sounds a nib's tick and a small bell, and a wrong one two soft falling notes.
+Both are synthesized from oscillators. Rendered offline they peak at −6.1 dBFS and last
+about 0.53 s and 0.32 s. They are on by default, with one switch in Settings, *Sounds*
+(`lexi.chime.v1`, carried in the backup). Safari reports `interrupted` after the app has
+been in the background, so the context resumes from any state that is not running.
+
+**The reload waits for the new shell** (BACKLOG, the course's item 6, its last part). On
+production the first launch after `001f968` reloaded onto the old shell, because the
+worker had not stored the new one yet. `shellReady` in `lib/build.ts` now holds the
+one-shot reload until the cached `index.html` carries the sha `version.json` reports,
+within the boot window. If it is not there in time, nothing reloads (`shell-pending`) and
+the next launch opens the new build. `build.test.ts` has 26 tests.
+
+**The phone pass.** On the iPhone 17 Pro at an accessibility text size, and on a new
+"Lexi SE" simulator (375×667):
+- Kurs: the level title (*Selbstständig…*) ran off the edge and now hyphenates
+  (`lang="de"`, `hyphens-auto`). *Weiter: Be…* hid the unit's name and now wraps, and so
+  do a unit's part lines. A chapter's dialogue kept its speaker column and set German
+  one word to a line. Under 18rem the speaker now stacks above the line, through a
+  container query, so the default size is untouched.
+- Settings: the device readout crushed each label to a word a line and printed
+  *Listening* over *Device ready*. The row now wraps.
+- Jetzt: *Es ist Montagnachmittag.* ran off the phone and now hyphenates. The welcome's
+  *Guten Abend* was clipped and now caps at 60px. At the default size it is still 52px.
+- The session recap was 547px wide on a 402px phone. `Button`'s side padding and gap
+  are now capped in px, the card takes `min-w-0`, and it fits at 28, 33 and 40px roots
+  with the default unchanged.
+- *Back to Kurs* after a unit's session returns from mid-session and from the recap.
+- On the SE the feed and Jetzt fit, and the film's guess beats are fixed (above).
+  Wortbau, measured in the pane at the SE's 375×550, fits in both states.
+
+**Checks.** `npm run typecheck` is clean, and 3,257 tests in 121 files pass.
+
+**Found on the way** (LESSONS). `apply-authored` wrote `die —`. A catch around a loop
+body hid a ReferenceError. A golden file had recorded *meine* as the verb, and every
+re-record had carried it forward. A chapter test reads the words, not the story. A
+padding in rem overflowed a grid item. Truncation passed for fitting. A reveal opened
+under the footer. And a diff's added lines nearly put 25 Wortbau rows in this entry.
+
+---
+
 ### 2026-11-30 · The build stamp moves into the shell: a deploy that changes no code renames nothing
 
 **Live as `001f968`** (2026-11-30, built 13:05:28Z), pushed to `main` on the owner's

@@ -260,8 +260,11 @@ export default function Layer({ children, side, label, back = 'Wort', onClose, f
       onDragEnd={(_, info) => settle(info.offset.x, info.velocity.x)}>
       {/* The bars sit above this at z-50; the padding is what stops content
           hiding underneath them. */}
+      {/* The scroll-padding is the bars, and the footer that floats over the
+          bottom: `scrollIntoView` keeps what it brings in clear of all three. */}
       <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain
-        pt-[var(--bar-t)] pb-[var(--bar-b)]">
+        pt-[var(--bar-t)] pb-[var(--bar-b)]"
+        style={{ scrollPaddingTop: 'var(--bar-t)', scrollPaddingBottom: footer ? 'calc(var(--bar-b) + 4.75rem)' : 'var(--bar-b)' }}>
         <div className="mx-auto w-full max-w-[620px] px-5 pt-3">
           {/* **An arrow at the word, not an ×.** A cross says "destroy this";
               nothing is being destroyed, you are moving one step along a strip.

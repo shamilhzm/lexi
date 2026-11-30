@@ -17,7 +17,7 @@
 import { coverageOf } from '../../lib/coverage.ts';
 import { appMatcher } from '../../lib/appMatcher.ts';
 import { homeUnitOf, unitsFor, cardByTerm } from '../course.ts';
-import { storyNames } from './names.ts';
+import { storyDeclared, storyNames } from './names.ts';
 import { ALL_LEVELS, type Word } from '../../types.ts';
 import type { Story } from './types.ts';
 
@@ -74,10 +74,10 @@ export function phraseFound(term: string, text: string): boolean {
 /** The cards at a chapter's own level that its text uses, by id, sorted: the input
  *  to `uses.ts`. A compound's head is not a use, and neither is a declared name. */
 export function storyUses(s: Story): string[] {
-  const names = storyNames(s);
+  const declared = storyDeclared(s);
   const ids = new Set<string>();
   for (const g of appMatcher().annotate(storyText(s))) {
-    if (!g.word || g.viaCompound || names.has(g.text)) continue;
+    if (!g.word || g.viaCompound || declared.has(g.text)) continue;
     if (g.word.level === s.level && g.word.kind === 'word') ids.add(g.word.id);
   }
   return [...ids].sort();
@@ -87,11 +87,12 @@ export function checkStory(s: Story): StoryReport {
   const text = storyText(s);
   const lv = ALL_LEVELS.indexOf(s.level);
   const names = storyNames(s);
+  const declared = storyDeclared(s);
   const order = unitsFor(s.level).map((u) => u.id);
   const here = order.indexOf(s.unit);
   const teaches = new Set(s.teaches.map((t) => cardByTerm(t)?.id).filter(Boolean) as string[]);
 
-  const byLevel = coverageOf(text, { stateOf: (w) => (L(w) <= lv ? 'known' : 'new'), names });
+  const byLevel = coverageOf(text, { stateOf: (w) => (L(w) <= lv ? 'known' : 'new'), names, declared });
   const byOrder = coverageOf(text, {
     stateOf: (w) => {
       if (L(w) < lv || teaches.has(w.id)) return 'known';
@@ -100,6 +101,7 @@ export function checkStory(s: Story): StoryReport {
       return home && order.indexOf(home.id) <= here ? 'known' : 'new';
     },
     names,
+    declared,
   });
 
   // A word that lives only inside an idiom the chapter teaches (*Flinte* in *die

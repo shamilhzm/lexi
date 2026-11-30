@@ -2054,5 +2054,6 @@ export const ID_MAP: Record<string, string> = {
   "voc:B2:zwar": "voc:B1:zwar",
   "voc:B1:wegen + G": "voc:A2:wegen + G",
   "voc:B2:die Kriminalpolizei": "voc:B1:die Kriminalpolizei",
-  "voc:B2:die Richterin": "voc:B1:die Richterin"
+  "voc:B2:die Richterin": "voc:B1:die Richterin",
+  "voc:C1:die Taschenlampe": "voc:A2:die Taschenlampe"
 };

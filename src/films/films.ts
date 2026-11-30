@@ -549,7 +549,7 @@ export const FILMS: Film[] = [
         line: 'geben gives the root. ausgeben is giving money out, so spending it:' },
       { kind: 'example', term: 'ausgeben', match: 'zu viel Geld', mark: ['gebe', 'aus'],
         line: 'aus splits off and goes to the end, like ein in einkaufen. ver- never does. You met be-, ver- and er- at A2.' },
-      { kind: 'trap', term: 'spenden', line: 'And the trap: to spend is not spenden.' },
+      { kind: 'trap', term: 'spenden', line: 'And a trap. Guess before you read on:' },
       { kind: 'choice', prompt: 'Die Hose passt nicht. Kann ich sie …?', options: ['umtauschen', 'ausgeben', 'verkaufen'], answer: 0,
         line: 'Your turn.', reveal: 'umtauschen: to exchange it in the shop. tauschen alone means to swap.' },
       { kind: 'words', terms: ['brauchen', 'verbrauchen', 'der Verbraucher'],

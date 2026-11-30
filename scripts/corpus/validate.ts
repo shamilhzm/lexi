@@ -136,6 +136,11 @@ function schemaCheck(cards: Word[]): { errors: Issue[]; warnings: Issue[] } {
     if (w.kind === 'word' && w.pos === 'noun' && !w.plural && !properNoun) {
       warnings.push({ id, msg: 'noun without plural' });
     }
+    // An article on an absence (2026-11-30): `apply-authored` wrote `die —` on seven
+    // cards, and a check for *presence* passed them. The drill reads the string.
+    if (w.plural && /^(der|die|das)\s+(—|–|-|nur\s)/.test(w.plural)) {
+      errors.push({ id, msg: `plural "${w.plural}" puts an article on an absence — write "—", "nur Singular" or "nur Plural"` });
+    }
     if (w.kind === 'word' && !w.ipa && !IPA_ABSENT.has(id)) warnings.push({ id, msg: 'no ipa' });
     // An example-less card is a bare gloss, so it fails outright; one example is
     // a thin connection between word and use, so it only warns.

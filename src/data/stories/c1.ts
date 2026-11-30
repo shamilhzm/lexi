@@ -162,17 +162,17 @@ export const C1: Story[] = [
       'nachvollziehen', 'verkraften', 'bewährt', 'hinsichtlich', 'das Ausmaß', 'einigermaßen', 'bedenken'],
     parts: [
       { genre: 'Dialog', head: 'In der Apotheke, nach Ladenschluss', lines: [
-        { who: 'Herr Wiegand', de: 'Frau Haddad, Sie wissen, dass ich im Sommer aufhöre. Ich möchte die Apotheke nicht an eine Kette verkaufen. Ich möchte sie Ihnen anbieten.', en: 'Mrs Haddad, you know I’m stopping in the summer. I don’t want to sell the pharmacy to a chain. I want to offer it to you.' },
-        { who: 'Herr Wiegand', de: 'Eine Kette würde die Apotheke nach einem Jahr schließen oder ganz verändern. Das hat das Viertel nicht verdient.', en: 'A chain would close the pharmacy after a year or change it completely. The neighbourhood doesn’t deserve that.' },
+        { who: 'Herr Wiegand', de: 'Frau Haddad, Sie wissen, dass ich im Sommer aufhöre. Ich möchte die Apotheke nicht an einen Kollegen verkaufen, der nur eine weitere Filiale daraus macht. Ich möchte sie Ihnen anbieten.', en: 'Mrs Haddad, you know I’m stopping in the summer. I don’t want to sell the pharmacy to a colleague who will only make it one more branch. I want to offer it to you.' },
+        { who: 'Herr Wiegand', de: 'Filialen werden oft nach einem Jahr geschlossen oder ganz verändert. Das hat das Viertel nicht verdient.', en: 'Branches are often closed after a year or changed completely. The neighbourhood doesn’t deserve that.' },
         { who: 'Leyla', de: 'Mir? Damit habe ich nicht gerechnet. Ich weiß nicht, ob ich das finanziell verkraften kann.', en: 'To me? I wasn’t expecting that. I don’t know whether I can cope with it financially.' },
         { who: 'Herr Wiegand', de: 'Das Risiko ist nicht klein, das gebe ich zu. Aber Sie übernehmen ein bewährtes Team, und die Kunden vertrauen Ihnen mehr als mir.', en: 'The risk isn’t small, I admit. But you are taking over a team that has proved itself, and the customers trust you more than me.' },
         { who: 'Leyla', de: 'Bevor ich Stellung beziehe, muss ich mit der Bank sprechen. Und mit meiner Tochter.', en: 'Before I take a position, I have to talk to the bank. And to my daughter.' },
         { who: 'Herr Wiegand', de: 'Natürlich. Bedenken Sie alles in Ruhe. Ich gebe Ihnen bis Ostern Zeit.', en: 'Of course. Think everything over calmly. I’ll give you until Easter.' },
       ] },
       { genre: 'Dialog', head: 'Am Küchentisch', lines: [
-        { who: 'Leyla', de: 'Angesichts der Summe wird mir ganz anders. Die Bank verlangt einen Kredit über zehn Jahre.', en: 'Looking at the sum, I feel quite queasy. The bank wants a loan over ten years.' },
+        { who: 'Leyla', de: 'Angesichts der Summe wird mir ganz anders. Ich bräuchte einen Kredit über zehn Jahre.', en: 'Looking at the sum, I feel quite queasy. I’d need a loan over ten years.' },
         { who: 'Jonas', de: 'Ich stelle nicht in Frage, dass du das kannst. Ich frage mich nur, ob du den Stress in Kauf nehmen willst.', en: 'I don’t question that you can do it. I only wonder whether you want to accept the stress.' },
-        { who: 'Leyla', de: 'Letztlich ist das die Frage. Als Angestellte gehe ich um sechs nach Hause. Als Inhaber trage ich die Verantwortung für alles.', en: 'In the end that is the question. As an employee I go home at six. As the owner I carry the responsibility for everything.' },
+        { who: 'Leyla', de: 'Letztlich ist das die Frage. Als Angestellte gehe ich um sechs nach Hause. Als Inhaberin trage ich die Verantwortung für alles.', en: 'In the end that is the question. As an employee I go home at six. As the owner I carry the responsibility for everything.' },
         { who: 'Maya', de: 'Und was ist für dich ausschlaggebend?', en: 'And what is decisive for you?' },
         { who: 'Leyla', de: 'Nour. Ich will ihr zeigen, dass man hier etwas aufbauen kann, auch wenn man mit nichts angekommen ist.', en: 'Nour. I want to show her that you can build something here, even if you arrived with nothing.' },
         { who: 'Jonas', de: 'Das kann ich gut nachvollziehen. Und hinsichtlich des Geldes: Hast du dich beraten lassen?', en: 'I understand that well. And as for the money: have you taken advice?' },
@@ -232,7 +232,7 @@ export const C1: Story[] = [
         { de: 'Die fehlerhafte Telefonnummer geht auf einen Fehler in unserem Haus zurück. Diesbezüglich haben wir unsere Abläufe geändert: Künftig prüfen zwei Personen jede Anzeige, bevor sie erscheint.', en: 'The incorrect telephone number was due to an error on our part. In this regard we have changed our procedures: in future, two people will check every advert before it appears.' },
         { de: 'Der verspätete Start geht darauf zurück, dass uns das Bildmaterial erst am 25. September vorlag. Dies ist aus unserer Korrespondenz im Anhang ersichtlich.', en: 'The late start is due to the fact that we only received the images on 25 September. This is evident from the enclosed correspondence.' },
         { de: 'Als Ausgleich beabsichtigen wir, die Anzeigen im November kostenlos zu wiederholen. Gern gewähren wir Ihnen außerdem einen Nachlass von zehn Prozent auf die Rechnung.', en: 'By way of compensation, we intend to repeat the adverts free of charge in November. We are also happy to grant you a ten per cent discount on the invoice.' },
-        { de: 'Wir bitten Sie, uns bis zum 31. Oktober verbindlich mitzuteilen, ob Sie mit diesem Vorschlag einverstanden sind. Die korrigierten Anzeigen sind bereits unverzüglich online gegangen.', en: 'Please let us know by 31 October whether you accept this proposal. The corrected adverts have already gone online without delay.' },
+        { de: 'Wir bitten Sie, uns bis zum 31. Oktober verbindlich mitzuteilen, ob Sie mit diesem Vorschlag einverstanden sind. Die Anzeigen haben wir unverzüglich korrigiert, und sie sind bereits online.', en: 'Please let us know by 31 October, as a firm answer, whether you accept this proposal. We corrected the adverts without delay, and they are already online.' },
         { de: 'Für eine telefonische Klärung stehe ich Ihnen jederzeit gern zur Verfügung.', en: 'I am happy to discuss this by phone at any time.' },
         { de: 'Mit freundlichen Grüßen, Maya Collins, Leitung des Standorts Leipzig', en: 'Yours sincerely, Maya Collins, Head of the Leipzig office' },
       ] },
@@ -308,7 +308,7 @@ export const C1: Story[] = [
         { who: 'Maya', de: 'Ich habe nicht gesagt, dass es wirkungslos ist. Ich relativiere nur, was man davon erwarten kann.', en: 'I didn’t say it was useless. I’m only putting into perspective what one can expect from it.' },
         { who: 'Frau Hagen', de: 'Schön. Frau Collins gibt also zu, dass ein Verbot wirkt, bezweifelt aber, dass es genügt. Wie untermauern Sie das?', en: 'Good. So Ms Collins admits that a ban works, but doubts that it is enough. How do you back that up?' },
         { who: 'Maya', de: 'Mit Großbritannien. Dort gibt es seit Jahren strenge Regeln für Werbung im Fernsehen für Kinder, und trotzdem ist der Anteil übergewichtiger Kinder nicht gesunken.', en: 'With Britain. There have been strict rules on advertising in children’s TV there for years, and yet the share of overweight children has not fallen.' },
-        { who: 'Jakob', de: 'Weil die Regeln nur für das Fernsehen gelten. Im Netz ist fast alles erlaubt. Ihr Beispiel ist eher subjektiv gewählt.', en: 'Because the rules only apply to television. Online almost anything goes. Your example is chosen rather subjectively.' },
+        { who: 'Jakob', de: 'Weil die Regeln lange nur für das Fernsehen galten. Im Netz war fast alles erlaubt. Ihr Beispiel ist eher subjektiv gewählt.', en: 'Because for years the rules only applied to television. Online almost anything went. Your example is chosen rather subjectively.' },
         { who: 'Frau Hagen', de: 'Das ist ein subtiler, aber wichtiger Punkt. Objektiv betrachtet ist eine Regel nur so gut wie ihre Lücken.', en: 'That is a subtle but important point. Seen objectively, a rule is only as good as its loopholes.' },
       ] },
       { genre: 'Dialog', head: 'Zwei Tage später, in der Agentur', lines: [
@@ -451,7 +451,7 @@ export const C1: Story[] = [
         { de: 'Nach einem Zuwachs von zwölf Prozent im ersten Halbjahr war die Entwicklung ab Juli rückläufig. Im dritten Quartal sank der Umsatz um vier Prozent.', en: 'After growth of twelve per cent in the first half of the year, the trend was downward from July. In the third quarter turnover fell by four per cent.' },
         { de: 'Der Anteil der Online-Werbung am Umsatz ging um drei Prozentpunkte auf 41 Prozent zurück.', en: 'The share of online advertising in turnover fell by three percentage points to 41 per cent.' },
         { de: 'Die Kosten stiegen moderat um zwei Prozent, sodass erstmals ein Defizit von 30.000 Euro entstand.', en: 'Costs rose moderately by two per cent, so that for the first time a deficit of 30,000 euros arose.' },
-        { de: 'Die Zahl der Mitarbeiter blieb mit zwölf unverändert.', en: 'The number of employees remained unchanged at twelve.' },
+        { de: 'Die Zahl der Mitarbeiter blieb mit vierzehn unverändert.', en: 'The number of employees remained unchanged at fourteen.' },
         { de: 'Mittelfristig rechnen wir damit, dass sich der Umsatz stabilisiert. Zwei neue Kunden im Bereich Bildung sollen den Rückgang kompensieren.', en: 'In the medium term we expect turnover to stabilise. Two new clients in education are to make up for the fall.' },
         { de: 'Wir prognostizieren für das kommende Jahr einen Umsatz von 2,1 Millionen Euro. Ob diese Erwartung übertroffen wird, ist derzeit nicht absehbar.', en: 'We forecast turnover of 2.1 million euros for the coming year. Whether this expectation will be exceeded cannot be foreseen at present.' },
       ] },
@@ -487,7 +487,7 @@ export const C1: Story[] = [
         { de: 'Hallo zusammen,', en: 'Hello everyone,' },
         { de: 'wir haben die Ausschreibung gewonnen! Die Verkehrsbetriebe bauen die Linie 17 aus, und wir begleiten den Ausbau mit einer Kampagne.', en: 'we won the tender! The transport company is extending line 17, and we will accompany the extension with a campaign.' },
         { de: 'Das Meeting zum Start ist am Montag um 9 Uhr. Bitte lest vorher die Unterlagen des Kunden.', en: 'The kick-off meeting is on Monday at 9. Please read the client’s documents beforehand.' },
-        { de: 'Die Deadline für die ersten Entwürfe ist der 15. März. Die neue Strecke wird am 1. Juni eingeweiht.', en: 'The deadline for the first drafts is 15 March. The new route opens on 1 June.' },
+        { de: 'Die Deadline für die ersten Entwürfe ist der 15. März. Die Bauarbeiten beginnen am 1. Juni, eingeweiht wird die Strecke ein Jahr später.', en: 'The deadline for the first drafts is 15 March. Construction starts on 1 June, and the route opens a year later.' },
         { de: 'Viele Grüße, Maya', en: 'Best, Maya' },
       ] },
       { genre: 'Dialog', head: 'Das Meeting', lines: [
@@ -500,7 +500,7 @@ export const C1: Story[] = [
         { who: 'Erik', de: 'Gute Idee. Aber wer ist im Ernstfall zuständig, wenn sich der Zeitplan verschiebt?', en: 'Good idea. But who is responsible if it comes to it and the schedule slips?' },
         { who: 'Maya', de: 'Ich. Bei geringfügigen Änderungen entscheidet ihr autonom. Bei allem, was dringlich ist oder den Kunden betrifft, sagt ihr mir Bescheid.', en: 'I am. For minor changes you decide on your own. For anything urgent or that concerns the client, you let me know.' },
         { who: 'Erik', de: 'Und das Feedback des Kunden?', en: 'And the client’s feedback?' },
-        { who: 'Maya', de: 'Jeden Freitag in einem festen Termin. So können wir schnell agieren, statt nur zu reagieren.', en: 'Every Friday in a fixed slot. That way we can act quickly instead of only reacting.' },
+        { who: 'Maya', de: 'Jeden Donnerstag in einem festen Termin. So können wir schnell agieren, statt nur zu reagieren.', en: 'Every Thursday in a fixed slot. That way we can act quickly instead of only reacting.' },
       ] },
       { genre: 'Notizen', head: 'Maya: Wörter für Carmen, die Neue im Team', lines: [
         { de: 'Carmen kommt aus Madrid und lernt seit einem Jahr Deutsch. Hier sind die Wörter, die sie bei uns jeden Tag hört.', en: 'Carmen is from Madrid and has been learning German for a year. Here are the words she hears at our office every day.' },
@@ -509,7 +509,7 @@ export const C1: Story[] = [
         { de: 'Der Laptop und der Computer: wie der Rechner.', en: 'The laptop and the computer: like der Rechner.' },
         { de: 'Das ist keine feste Regel, aber eine gute Frage für den Anfang: Welches deutsche Wort steht dahinter?', en: 'It isn’t a fixed rule, but a good question to start with: which German word stands behind it?' },
         { de: 'Und wenn du unsicher bist: Frag einfach. Hier hat jeder schon einmal »das Deadline« gesagt.', en: 'And if you’re unsure: just ask. Everyone here has said “das Deadline” at some point.' },
-        { de: 'Und noch etwas: Unsere Sprache braucht offenbar ständig Erneuerung. Vor zehn Jahren hat hier niemand »Deadline« gesagt.', en: 'And one more thing: our language apparently needs constant renewal. Ten years ago nobody here said “deadline”.' },
+        { de: 'Und noch etwas: Unsere Sprache braucht offenbar ständig Erneuerung. Vor dreißig Jahren hat hier kaum jemand »Deadline« gesagt.', en: 'And one more thing: our language apparently needs constant renewal. Thirty years ago hardly anyone here said “deadline”.' },
       ] },
     ],
     task: {
@@ -762,7 +762,7 @@ export const C1: Story[] = [
   {
     unit: 'c1-recht', level: 'C1', title: 'Der Vertrag', en: 'The contract',
     setup: 'Nordwind has hung the campaign’s photos in its shops all over Europe. The photographer says the contract does not allow it.',
-    names: ['Collins', 'Frau Collins', 'Yilmaz', 'Dr. Yilmaz', 'Kretschmer', 'Paul Kretschmer', 'Nordwind', 'Deutschland', 'EU'],
+    names: ['Collins', 'Frau Collins', 'Yilmaz', 'Dr. Yilmaz', 'Kretschmer', 'Paul Kretschmer', 'Nordwind', 'EU'],
     teaches: ['der Verstoß', 'verstoßen', 'juristisch', 'besagen', 'vorsehen', 'das Landgericht', 'die Instanz', 'aussetzen',
       'die Richtlinie', 'untersagen', 'unterbinden', 'das Eigentum', 'mindern'],
     parts: [
@@ -788,7 +788,7 @@ export const C1: Story[] = [
         { who: 'Dr. Yilmaz', de: 'Deshalb brauchen wir eine Richtlinie: Kein Bild verlässt das Haus ohne schriftliche Angabe, wo und wie lange es genutzt werden darf. Und die Weitergabe an Dritte untersagen wir den Kunden ausdrücklich.', en: 'That’s why we need a guideline: no picture leaves the building without a written statement of where and for how long it may be used. And we expressly forbid clients to pass pictures on to third parties.' },
       ] },
       { genre: 'Vertrag', head: 'Vereinbarung zwischen Paul Kretschmer und der Agentur', lines: [
-        { de: '1. Der Fotograf erlaubt der Agentur, die Fotos zusätzlich in Geschäften in der EU zu nutzen, bis zum 31. Dezember.', en: '1. The photographer permits the agency to use the photos additionally in shops in the EU, until 31 December.' },
+        { de: '1. Der Fotograf erlaubt der Agentur und ihrem Kunden Nordwind, die Fotos zusätzlich in Geschäften in der EU zu nutzen, bis zum 31. Dezember.', en: '1. The photographer permits the agency and its client Nordwind to use the photos additionally in shops in the EU, until 31 December.' },
         { de: '2. Für diese Nutzung zahlt die Agentur eine einmalige Gebühr von 8.000 Euro.', en: '2. For this use the agency pays a one-off fee of 8,000 euros.' },
         { de: '3. Mit der Zahlung sind alle Ansprüche aus dem bisherigen Verstoß erledigt.', en: '3. Payment settles all claims arising from the breach so far.' },
         { de: '4. Eine Weitergabe der Fotos an weitere Dritte ist untersagt.', en: '4. Passing the photos on to any further third parties is prohibited.' },

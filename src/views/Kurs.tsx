@@ -105,7 +105,9 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy, o
       <UebenSwitch at="kurs" onGo={(h) => { if (h === 'heute') onToday(); }} className="mt-[9px] mb-4" />
 
       <Kicker className="block mb-0.5">Kurs · {level}</Kicker>
-      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1">{LEVEL_NAME[level]}</h1>
+      {/* `hyphens-auto`: at an accessibility text size *Selbstständig* is wider than
+          the phone, and German hyphenates it where a German would (2026-11-30). */}
+      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1 hyphens-auto break-words">{LEVEL_NAME[level]}</h1>
       <p className="text-dim text-sm mb-4 max-w-[60ch] text-balance">{LEVEL_LINE[level]}</p>
 
       {/* Levels as chips — taps, never a swipe: one horizontal axis per app. */}
@@ -133,9 +135,11 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy, o
         </div>
         {suggested && (
           <button onClick={() => onUnit(suggested.id)}
-            className="tap-44 mt-3.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 h-12 active:scale-[0.98] transition">
-            <GraduationCap size={16} />
-            <span lang="de" translate="no" className="truncate">Weiter: {suggested.title}</span>
+            className="tap-44 mt-3.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
+            <GraduationCap size={16} className="shrink-0" />
+            {/* Wraps rather than truncates: at an accessibility text size the unit's
+                name was cut to *Weiter: Be…*, which is the half that says where. */}
+            <span lang="de" translate="no" className="text-balance leading-tight">Weiter: {suggested.title}</span>
           </button>
         )}
       </div>
@@ -269,13 +273,13 @@ export function KursBand({ onOpen, bleed = true }: { onOpen: (l: CEFR, unit?: st
   return (
     <button onClick={() => onOpen(level, next.id)} data-tour="kurs"
       className={`${bleed ? '-mx-3 sm:-mx-5 w-[calc(100%+1.5rem)] sm:w-[calc(100%+2.5rem)] px-3 sm:px-5' : 'w-full px-1'}
-        border-y border-line mb-5 flex items-center gap-3.5 py-4 text-left hover:bg-panel2 active:bg-panel2 transition-colors`}>
+        border-y border-line mb-5 flex items-center gap-[min(0.875rem,14px)] py-4 text-left hover:bg-panel2 active:bg-panel2 transition-colors`}>
       <span className="grid place-items-center w-[44px] h-[44px] rounded-full flex-shrink-0 bg-key text-key-ink border-[1.5px] border-lip">
         {film ? <Play size={18} className="translate-x-[1px]" /> : <GraduationCap size={19} />}
       </span>
       <span className="flex-1 min-w-0">
         <Kicker className="block">Next in your course · {level}</Kicker>
-        <span lang="de" translate="no" className="block text-lg font-semibold leading-tight mt-0.5">{next.title}</span>
+        <span lang="de" translate="no" className="block text-lg font-semibold leading-tight mt-0.5 hyphens-auto break-words">{next.title}</span>
         <span className="block text-xs text-dim mt-0.5">
           Unit {n} of {main.length} · <span lang="de" translate="no">{what}</span>
         </span>

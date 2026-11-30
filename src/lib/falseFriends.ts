@@ -91,3 +91,31 @@ const stripArticle = (t: string) => t.replace(/^(der|die|das)\s+/i, '').trim();
 export function falseFriend(term: string): FalseFriend | null {
   return FALSE_FRIENDS[stripArticle(term).toLowerCase()] ?? null;
 }
+
+/** The question a film's trap beat asks before it explains *(2026-11-30)*: the
+ *  look-alike, the real meaning, and the real meaning of another trap of the same
+ *  part of speech, in an order fixed by the word. Three, not two, because the beat's
+ *  own line often says "false friend", and between the look-alike and one other
+ *  there would be nothing left to guess. A verb's look-alike takes its *to*, so the
+ *  answer is not the only option that has one; a distractor drops its aside
+ *  (*to want (ich will: I want)* is *to want*).
+ *  @param posOf the part of speech of a lemma's card — a noun is asked against a
+ *  noun, never against *so, therefore*. */
+export function trapOptions(term: string, posOf: (lemma: string) => string | undefined): { options: string[]; answer: number } | null {
+  const key = stripArticle(term).toLowerCase();
+  const f = FALSE_FRIENDS[key];
+  if (!f) return null;
+  const kind = (k: string) => { const p = posOf(k); return p === 'noun' || p === 'verb' ? p : 'other'; };
+  const verb = /^to\s/.test(f.actually);
+  const looks = verb && !/^to\s/.test(f.looksLike) ? `to ${f.looksLike}` : f.looksLike;
+  const seed = [...key].reduce((h, ch) => (h * 31 + ch.codePointAt(0)!) % 9973, 7);
+  const others = Object.keys(FALSE_FRIENDS).filter((k) => k !== key && kind(k) === kind(key)
+    && /^to\s/.test(FALSE_FRIENDS[k].actually) === verb)
+    .map((k) => FALSE_FRIENDS[k].actually.replace(/\s*\([^)]*\)/g, '').trim())
+    .filter((o) => o !== f.actually && o !== looks);
+  const other = others.length ? others[seed % others.length] : null;
+  const list = [looks, f.actually, ...(other ? [other] : [])];
+  const shift = seed % list.length;
+  const options = list.map((_, k) => list[(k + shift) % list.length]);
+  return { options, answer: options.indexOf(f.actually) };
+}

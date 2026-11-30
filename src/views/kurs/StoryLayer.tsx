@@ -27,7 +27,7 @@ import { fmt, haptic } from '../../lib/ui.ts';
 import { WORDS } from '../../data/index.ts';
 import { cardByTerm } from '../../data/course.ts';
 import type { Story } from '../../data/stories/types.ts';
-import { storyNames, storyWords } from '../../data/stories/names.ts';
+import { storyDeclared, storyNames, storyWords } from '../../data/stories/names.ts';
 import type { Word } from '../../types.ts';
 
 const MESSAGE = new Set(['E-Mail', 'Brief', 'Nachricht', 'Anzeige', 'Aushang', 'Blog', 'Forum', 'Protokoll', 'Vertrag', 'Tagebuch']);
@@ -50,19 +50,20 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
   const [drill, setDrill] = useState<Word | null>(null);
   const read = chapterRead(story.unit);
   const names = useMemo(() => storyNames(story), [story]);
+  const declared = useMemo(() => storyDeclared(story), [story]);
 
   // One flat list of lines, so a token's address is `line:token`, as the news
   // layer's is `paragraph:token`.
   const lines = useMemo(() => story.parts.flatMap((p, pi) => p.lines.map((l, li) => ({ ...l, part: pi, first: li === 0 }))), [story]);
   const covs: Coverage[] = useMemo(
-    () => lines.map((l) => coverageOf(l.de, { stateOf, names })),
+    () => lines.map((l) => coverageOf(l.de, { stateOf, names, declared })),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [lines, names, v, WORDS.length],
+    [lines, names, declared, v, WORDS.length],
   );
   const all = useMemo(
-    () => coverageOf(lines.map((l) => l.de).join('\n'), { stateOf, names }),
+    () => coverageOf(lines.map((l) => l.de).join('\n'), { stateOf, names, declared }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [lines, names, v, WORDS.length],
+    [lines, names, declared, v, WORDS.length],
   );
   const pct = all.counted ? Math.round((all.known / all.counted) * 100) : 0;
   const teaches = story.teaches.map((t) => cardByTerm(t)).filter((w): w is Word => !!w);
@@ -129,10 +130,15 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
                 <section key={pi} className={`mb-6 ${msg ? 'lined border-l-2 border-accent/40 pl-4 py-2' : ''}`}>
                   <p className="text-2xs font-semibold uppercase tracking-widest text-dim mb-2" translate="no">{part.genre}</p>
                   {part.head && <p className="headword text-lg font-bold mb-2 leading-snug">{part.head}</p>}
-                  <div className="flex flex-col gap-3">
+                  {/* A script's two columns, until the column is narrower than 18rem:
+                      at an accessibility text size the name took two fifths of the
+                      phone and the line wrapped one word at a time, so the name
+                      goes above its line instead (2026-11-30). `rem`, so it is the
+                      text size that decides, not the phone. */}
+                  <div className="flex flex-col gap-3 @container">
                     {lines.map((l, li) => (l.part !== pi ? null : (
-                      <div key={li} className={l.who ? 'grid grid-cols-[minmax(3.5rem,auto)_1fr] gap-x-3' : ''}>
-                        {l.who && <span className="text-2xs font-semibold uppercase tracking-wider text-dim pt-[0.45rem]">{l.who}</span>}
+                      <div key={li} className={l.who ? 'grid grid-cols-[minmax(3.5rem,auto)_1fr] @max-[18rem]:grid-cols-1 gap-x-3' : ''}>
+                        {l.who && <span className="text-2xs font-semibold uppercase tracking-wider text-dim pt-[0.45rem] @max-[18rem]:pt-0">{l.who}</span>}
                         <p className="text-lg leading-[1.75]">
                           {renderTokens(covs[li], li, picked?.key)}
                           {english && <span lang="en" className="block text-sm text-dim leading-snug mt-0.5">{l.en}</span>}

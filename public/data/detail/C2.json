@@ -3311,6 +3311,20 @@
       }
     ]
   },
+  "voc:C2:verjähren": {
+    "ex": [
+      {
+        "de": "Die Tat ist inzwischen verjährt.",
+        "en": "The offence is now time-barred.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Mord verjährt in Deutschland nicht.",
+        "en": "In Germany murder is not subject to a time limit.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:vermittels": {
     "def": "Through the use of; by way of.",
     "ex": [

@@ -401,6 +401,12 @@ export const FORM_RULINGS: FormRuling[] = [
       + 'plural is what spells the tree. Same case as der/die Band. Ruled 2026-11-23.',
   },
   {
+    rule: 'keep', form: 'voc:C1:der Schild', lemma: 'voc:A1:das Schild',
+    why: 'der Schild (die Schilde) is a shield, the Schild- of die Schildkröte; das Schild '
+      + '(die Schilder) is a sign. de.wiktionary files them as two entries with their own '
+      + 'genders and plurals. Same case as der/die Band. Ruled 2026-11-30.',
+  },
+  {
     rule: 'keep', form: 'voc:A2:die Alpen', lemma: 'voc:B1:die Alp',
     why: 'die Alpen is a proper name. die Alp is an alpine pasture (and, separately, a '
       + 'nightmare); the mountain range is not its plural in any useful sense.',

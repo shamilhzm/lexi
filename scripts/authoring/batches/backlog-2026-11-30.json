@@ -1,0 +1,109 @@
+[
+ {
+  "term": "der Pitch",
+  "en": "pitch (a presentation to win a client)",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Advertising & Consumption",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Unsere Agentur hat den Pitch gegen drei Konkurrenten gewonnen.",
+    "en": "Our agency won the pitch against three competitors."
+   },
+   {
+    "de": "Für den Pitch beim Kunden haben wir nur zehn Minuten.",
+    "en": "We only have ten minutes for the pitch at the client’s."
+   }
+  ]
+ },
+ {
+  "term": "einen Termin ausmachen",
+  "en": "to make an appointment, to arrange a time",
+  "pos": "phrase",
+  "level": "A2",
+  "field": "Useful Phrases",
+  "ex": [
+   {
+    "de": "Kann ich bei Ihnen einen Termin ausmachen?",
+    "en": "Can I make an appointment with you?"
+   },
+   {
+    "de": "Wir sollten bald einen Termin ausmachen.",
+    "en": "We should arrange a time soon."
+   }
+  ]
+ },
+ {
+  "term": "die Paketstation",
+  "en": "parcel locker",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Post & Communication",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Ich hole das Paket morgen an der Paketstation ab.",
+    "en": "I’ll pick the parcel up from the parcel locker tomorrow."
+   },
+   {
+    "de": "Die Paketstation am Bahnhof ist rund um die Uhr offen.",
+    "en": "The parcel locker at the station is open round the clock."
+   }
+  ]
+ },
+ {
+  "term": "die Wehr",
+  "en": "defence, resistance",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Abstract",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Die Mieter setzen sich gegen die Kündigung zur Wehr.",
+    "en": "The tenants are fighting back against the notice to quit."
+   },
+   {
+    "de": "Sie hat sich mit allen Mitteln zur Wehr gesetzt.",
+    "en": "She defended herself by every means she had."
+   }
+  ]
+ },
+ {
+  "term": "das Weh",
+  "en": "ache, pain, woe",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Emotions",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Ein tiefes Weh lag in ihrer Stimme.",
+    "en": "There was a deep ache in her voice."
+   },
+   {
+    "de": "Mit Weh im Herzen nahm er Abschied von der Stadt.",
+    "en": "With an ache in his heart he said goodbye to the city."
+   }
+  ]
+ },
+ {
+  "term": "der Schild",
+  "en": "shield",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Objects & Materials",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Die Wikinger trugen runde Schilde aus Holz.",
+    "en": "The Vikings carried round wooden shields."
+   },
+   {
+    "de": "Die Polizisten schützten sich mit ihren Schilden.",
+    "en": "The police officers protected themselves with their shields."
+   }
+  ]
+ }
+]

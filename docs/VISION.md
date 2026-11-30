@@ -265,7 +265,7 @@ changed.
 | **A teacher dashboard** | Needs accounts, which every teacher persona named as the thing they would lose. |
 | **Saying "you can now …" from a word count** | It would be the most dishonest sentence in the app. |
 | **A home screen** | *New, 2026-09-05.* A briefing whose job is to reach a word is a word you have not shown yet. The app opens on the feed. |
-| **A closed voice** | *New, 2026-11-26, at the owner's direction.* Lexi speaks with an open model or not at all. Every voice it had — the device's speech synthesis, a hosted neural voice, pre-rendered clips — came from a model nobody can inspect, reproduce or ship under the corpus's terms, and recognition the same. Until an open-source German voice exists that can be pinned and shipped, Lexi is **silent**: no pronunciation audio, no Hören, no listening parts in the exam room. IPA stays; it is text. |
+| **A closed voice** | *New, 2026-11-26, at the owner's direction.* Lexi speaks with an open model or not at all. Every voice it had — the device's speech synthesis, a hosted neural voice, pre-rendered clips — came from a model nobody can inspect, reproduce or ship under the corpus's terms, and recognition the same. Until an open-source German voice exists that can be pinned and shipped, Lexi is **silent**: no pronunciation audio, no Hören, no listening parts in the exam room. IPA stays; it is text. *Narrowed 2026-11-30, at the owner's direction:* two synthesized tones mark a checked answer. They say no German and come from no model, so they are not a voice (Settled decisions, *Two tones*). |
 | **Grading the feed** | *New, 2026-09-05.* Scrolling is not evidence. A feed that marked words *seen* would feed the scheduler its strongest signal from the app's weakest event. Bookmark is deliberate; a thumb is not. |
 
 ---
@@ -757,6 +757,50 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   in two units. *Leaves open:* the chapters' German has passed every script, and no
   German reader has read it yet. That is the Head of German's seat (BOARD.md); whether
   the read comes before the course ships is the owner's call (BACKLOG).
+
+- **Two tones** *(2026-11-30, at the owner's direction: a success and an error sound
+  that are Lexi's own)*. When an answer is checked (a drill, a quiz in Prüfung or a
+  unit's test, a film's guess), a right one sounds a nib's tick and a small bell, and a
+  wrong one two soft falling notes. `lib/sound.ts` synthesizes both from oscillators at
+  the moment of checking: nothing is fetched or decoded, no sample ships, and no
+  AudioContext exists until the first answer is checked. They peak at −6.1 dBFS and
+  last about half a second and a third of one. They are on by default and off with one
+  switch (Settings, *Sounds*; `lexi.chime.v1`). On an iPhone the audio session is
+  `ambient`, so the silent switch silences them and the learner's music keeps playing.
+
+  *Why they are not a voice.* The refusal *A closed voice* is about speech: German
+  said by a model nobody can inspect or ship under the corpus's terms. A tone says no
+  German and comes from no model; it is a few lines of arithmetic in the repo. The
+  refusal stands, and `lexi.sound.v1` stays reserved for the open voice it waits for.
+
+  *Why sound at all.* The owner asked for it as a learner. A tone arrives with the
+  answer, before the colour is read, and costs nothing to ignore. Each tone is Lexi's
+  own, made from the Heft's materials (a pen on paper, a small bell), and copies no
+  other app's sounds.
+
+  *Forbids:* a tone where nothing was answered (the feed, a save, a self-grade, a page
+  turn, a film beat that asks nothing); a recorded sample; a fanfare, a streak sound,
+  or a tone that grows with a run of right answers, which is the game layer refused
+  above; a tone while the page is hidden.
+
+- **Regional German beside the standard** *(2026-11-30, BACKLOG's Jetzt item 4)*. Jetzt
+  tells the time in the standard first, always. A learner who says in Settings where
+  they hear German (northern, eastern or southern Germany, or Austria) also gets what
+  is said there, beside it: *viertel drei* and *dreiviertel drei* for 2:15 and 2:45 in
+  the east, the south and Austria; *Jänner* in Austria; and the region's hello, *Moin*
+  in the north, *Grüß Gott* and *Servus* in the south and Austria, as cards to save.
+  The four are cards (*moin*, *Grüß Gott*, *servus*, *der Jänner*) and went through
+  the gate like any other.
+
+  *Why.* A learner in Munich hears *viertel drei* in their first week, and a clock
+  taught only as *Viertel nach zwei* is one they cannot read there. A regional form is
+  a second reading of the same clock, not a correction of the first: the standard is
+  understood everywhere, and a learner who moves keeps it.
+
+  *Forbids:* a regional form shown instead of the standard; a region guessed from the
+  device's language or location (the learner says, and nothing leaves the device);
+  Switzerland until its forms are researched, because they are not the south's.
+  *Leaves open:* Switzerland (BACKLOG).
 
 ---
 

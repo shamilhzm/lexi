@@ -1,0 +1,13 @@
+{
+  "note": "2026-11-30. Two connector glosses the Konnektoren set exposed. daher taught «from there, thence» while its own first example (Genieße daher jeden Tag!) is the connector, and its second was daherreden, a different verb; the connector sense leads now and the second sentence shows it. dagegen taught only «against it», and the contrast sense the set files it under had no sentence; «Tritt mal dagegen!» gives way to one.",
+  "rows": [
+    { "id": "voc:B1:daher", "expect": { "en": "from there, thence" }, "en": "therefore, that's why; from there" },
+    { "id": "voc:B1:daher", "at": 1,
+      "expect": { "de": "Tom redete völlig wild daher.", "en": "Tom wasn't making sense." },
+      "de": "Der Zug hatte Verspätung, daher kam ich zu spät.", "en": "The train was late, so I was late." },
+    { "id": "voc:A2:dagegen", "expect": { "en": "against it, against that" }, "en": "against it; by contrast" },
+    { "id": "voc:A2:dagegen", "at": 1,
+      "expect": { "de": "Tritt mal dagegen!", "en": "Give it a kick." },
+      "de": "Im Norden regnet es oft, im Süden dagegen scheint fast immer die Sonne.", "en": "In the north it often rains; in the south, by contrast, the sun almost always shines." }
+  ]
+}

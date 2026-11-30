@@ -1,0 +1,1093 @@
+[
+ {
+  "term": "der Kinderwagen",
+  "en": "pram, pushchair",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Family",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Sie schiebt den Kinderwagen durch den Park.",
+    "en": "She pushes the pram through the park."
+   },
+   {
+    "de": "Im Bus ist Platz für zwei Kinderwagen.",
+    "en": "There is room for two prams on the bus."
+   }
+  ]
+ },
+ {
+  "term": "der Mülleimer",
+  "en": "rubbish bin, trash can",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Wirf das bitte in den Mülleimer.",
+    "en": "Please throw that in the bin."
+   },
+   {
+    "de": "Der Mülleimer in der Küche ist schon wieder voll.",
+    "en": "The kitchen bin is full again."
+   }
+  ]
+ },
+ {
+  "term": "der Turnschuh",
+  "en": "trainer, sneaker",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Clothing",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Für den Sportunterricht brauchst du Turnschuhe.",
+    "en": "You need trainers for PE."
+   },
+   {
+    "de": "Er trägt fast immer weiße Turnschuhe.",
+    "en": "He almost always wears white trainers."
+   }
+  ]
+ },
+ {
+  "term": "der Hausschuh",
+  "en": "slipper",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Clothing",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Zu Hause trage ich immer Hausschuhe.",
+    "en": "At home I always wear slippers."
+   },
+   {
+    "de": "Bei Oma gibt es Hausschuhe für alle Gäste.",
+    "en": "At Grandma's there are slippers for every guest."
+   }
+  ]
+ },
+ {
+  "term": "der Wasserhahn",
+  "en": "tap, faucet",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Der Wasserhahn in der Küche tropft.",
+    "en": "The kitchen tap is dripping."
+   },
+   {
+    "de": "Mach bitte den Wasserhahn zu, wenn du dir die Zähne putzt.",
+    "en": "Please turn off the tap while you brush your teeth."
+   }
+  ]
+ },
+ {
+  "term": "der Schneemann",
+  "en": "snowman",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Weather & nature",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Die Kinder bauen im Garten einen Schneemann.",
+    "en": "The children are building a snowman in the garden."
+   },
+   {
+    "de": "Der Schneemann hat eine Karotte als Nase.",
+    "en": "The snowman has a carrot for a nose."
+   }
+  ]
+ },
+ {
+  "term": "die Sonnenblume",
+  "en": "sunflower",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Weather & nature",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Im Sommer blühen auf dem Feld Sonnenblumen.",
+    "en": "In summer, sunflowers bloom in the field."
+   },
+   {
+    "de": "Sie hat mir eine Sonnenblume geschenkt.",
+    "en": "She gave me a sunflower."
+   }
+  ]
+ },
+ {
+  "term": "die Suchmaschine",
+  "en": "search engine",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Technology",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Ich habe den Begriff in eine Suchmaschine eingegeben.",
+    "en": "I typed the term into a search engine."
+   },
+   {
+    "de": "Die meisten Menschen benutzen jeden Tag eine Suchmaschine.",
+    "en": "Most people use a search engine every day."
+   }
+  ]
+ },
+ {
+  "term": "das Faultier",
+  "en": "sloth",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Animals",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Das Faultier hängt den ganzen Tag im Baum.",
+    "en": "The sloth hangs in the tree all day."
+   },
+   {
+    "de": "Faultiere bewegen sich sehr langsam.",
+    "en": "Sloths move very slowly."
+   }
+  ]
+ },
+ {
+  "term": "der Waschbär",
+  "en": "raccoon",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Animals",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "In der Nacht hat ein Waschbär die Mülltonne umgeworfen.",
+    "en": "In the night a raccoon knocked over the bin."
+   },
+   {
+    "de": "Der Waschbär wäscht sein Futter oft im Wasser.",
+    "en": "The raccoon often washes its food in water."
+   }
+  ]
+ },
+ {
+  "term": "der Ohrwurm",
+  "en": "earworm, catchy tune",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Music & Theatre",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Dieses Lied ist ein echter Ohrwurm.",
+    "en": "This song is a real earworm."
+   },
+   {
+    "de": "Seit dem Konzert habe ich einen Ohrwurm.",
+    "en": "I've had a tune stuck in my head since the concert."
+   }
+  ]
+ },
+ {
+  "term": "die Schadenfreude",
+  "en": "malicious joy, pleasure at someone else's misfortune",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Als er hinfiel, konnte sein Bruder die Schadenfreude kaum verbergen.",
+    "en": "When he fell over, his brother could hardly hide his glee."
+   },
+   {
+    "de": "Schadenfreude ist kein schönes Gefühl, aber jeder kennt sie.",
+    "en": "Schadenfreude is not a nice feeling, but everyone knows it."
+   }
+  ]
+ },
+ {
+  "term": "das Fernweh",
+  "en": "wanderlust, longing for faraway places",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Im Winter bekomme ich immer Fernweh.",
+    "en": "In winter I always get wanderlust."
+   },
+   {
+    "de": "Das Gegenteil von Heimweh ist Fernweh.",
+    "en": "The opposite of homesickness is wanderlust."
+   }
+  ]
+ },
+ {
+  "term": "das Lieblingsessen",
+  "en": "favourite food, favourite dish",
+  "pos": "noun",
+  "level": "A1",
+  "field": "Food & drink",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Pizza ist mein Lieblingsessen.",
+    "en": "Pizza is my favourite food."
+   },
+   {
+    "de": "Was ist dein Lieblingsessen?",
+    "en": "What is your favourite food?"
+   }
+  ]
+ },
+ {
+  "term": "die Rolltreppe",
+  "en": "escalator",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Town & travel",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Nimm die Rolltreppe in den zweiten Stock.",
+    "en": "Take the escalator to the second floor."
+   },
+   {
+    "de": "Die Rolltreppe am Bahnhof ist kaputt.",
+    "en": "The escalator at the station is broken."
+   }
+  ]
+ },
+ {
+  "term": "rollen",
+  "en": "to roll",
+  "pos": "verb",
+  "level": "A2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Der Ball rollt unter das Auto.",
+    "en": "The ball rolls under the car."
+   },
+   {
+    "de": "Der Zug rollt langsam in den Bahnhof.",
+    "en": "The train rolls slowly into the station."
+   }
+  ]
+ },
+ {
+  "term": "die Kröte",
+  "en": "toad",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Animals",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Im Frühling wandern viele Kröten zu ihrem Teich.",
+    "en": "In spring many toads migrate to their pond."
+   },
+   {
+    "de": "Auf dem Weg saß eine dicke Kröte.",
+    "en": "A fat toad was sitting on the path."
+   }
+  ]
+ },
+ {
+  "term": "das Eisen",
+  "en": "iron",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Objects & Materials",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Das alte Tor ist aus Eisen.",
+    "en": "The old gate is made of iron."
+   },
+   {
+    "de": "Man muss das Eisen schmieden, solange es heiß ist.",
+    "en": "Strike while the iron is hot."
+   }
+  ]
+ },
+ {
+  "term": "das Blei",
+  "en": "lead (the metal)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Objects & Materials",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Alte Wasserrohre waren oft aus Blei.",
+    "en": "Old water pipes were often made of lead."
+   },
+   {
+    "de": "Blei ist ein schweres, giftiges Metall.",
+    "en": "Lead is a heavy, poisonous metal."
+   }
+  ]
+ },
+ {
+  "term": "Sehr geehrte Damen und Herren",
+  "en": "Dear Sir or Madam",
+  "pos": "phrase",
+  "level": "A2",
+  "field": "Business Correspondence",
+  "ex": [
+   {
+    "de": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen meiner Bestellung.",
+    "en": "Dear Sir or Madam, I am writing to you about my order."
+   },
+   {
+    "de": "Einen formellen Brief beginnt man mit „Sehr geehrte Damen und Herren“.",
+    "en": "You begin a formal letter with \"Dear Sir or Madam\"."
+   }
+  ]
+ },
+ {
+  "term": "die Kosten",
+  "en": "costs, expenses",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Money & shopping",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Die Kosten für die Reise teilen wir uns.",
+    "en": "We'll split the costs of the trip."
+   },
+   {
+    "de": "Die Firma übernimmt die Kosten für den Kurs.",
+    "en": "The company covers the costs of the course."
+   }
+  ]
+ },
+ {
+  "term": "eine Entscheidung treffen",
+  "en": "to make a decision",
+  "pos": "phrase",
+  "level": "B1",
+  "field": "Decisions",
+  "ex": [
+   {
+    "de": "Wir müssen bis Freitag eine Entscheidung treffen.",
+    "en": "We have to make a decision by Friday."
+   },
+   {
+    "de": "Ich will nicht allein eine Entscheidung treffen.",
+    "en": "I don't want to make a decision on my own."
+   }
+  ]
+ },
+ {
+  "term": "in Betracht ziehen",
+  "en": "to consider, take into account",
+  "pos": "phrase",
+  "level": "C1",
+  "field": "Negotiation & Argument",
+  "ex": [
+   {
+    "de": "Wir sollten auch andere Möglichkeiten in Betracht ziehen.",
+    "en": "We should consider other options too."
+   },
+   {
+    "de": "Diese Möglichkeit sollten wir unbedingt in Betracht ziehen.",
+    "en": "We should definitely consider this option."
+   }
+  ]
+ },
+ {
+  "term": "zur Sprache bringen",
+  "en": "to raise, bring up (a topic)",
+  "pos": "phrase",
+  "level": "C1",
+  "field": "Negotiation & Argument",
+  "ex": [
+   {
+    "de": "In der Sitzung will sie das Problem zur Sprache bringen.",
+    "en": "She wants to raise the problem in the meeting."
+   },
+   {
+    "de": "Ich möchte noch einen letzten Punkt zur Sprache bringen.",
+    "en": "I would like to bring up one last point."
+   }
+  ]
+ },
+ {
+  "term": "lauten",
+  "en": "to be, to read, to go (of wording)",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Communication",
+  "ex": [
+   {
+    "de": "Wie lautet Ihre neue Adresse?",
+    "en": "What is your new address?"
+   },
+   {
+    "de": "Die Antwort auf diese Frage lautet: Nein.",
+    "en": "The answer to this question is: no."
+   }
+  ]
+ },
+ {
+  "term": "der Slogan",
+  "en": "slogan",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Advertising & Consumption",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Die Firma sucht einen neuen Slogan.",
+    "en": "The company is looking for a new slogan."
+   },
+   {
+    "de": "Jeder kennt diesen Slogan aus der Werbung.",
+    "en": "Everyone knows this slogan from the advert."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "das Briefing",
+  "en": "briefing",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Business & Workplace",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Vor dem Projekt gibt es ein kurzes Briefing.",
+    "en": "There is a short briefing before the project."
+   },
+   {
+    "de": "Im Briefing hat die Chefin die Ziele erklärt.",
+    "en": "In the briefing the boss explained the goals."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Leiterin",
+  "en": "head, manager, leader (woman)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Sie ist die Leiterin der Abteilung.",
+    "en": "She is the head of the department."
+   },
+   {
+    "de": "Die Leiterin der Schule begrüßt die neuen Eltern.",
+    "en": "The head of the school welcomes the new parents."
+   }
+  ]
+ },
+ {
+  "term": "der Lehrauftrag",
+  "en": "teaching assignment (at a university)",
+  "pos": "noun",
+  "level": "C1",
+  "field": "University & Studies",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Er hat einen Lehrauftrag an der Universität Leipzig.",
+    "en": "He has a teaching assignment at Leipzig University."
+   },
+   {
+    "de": "Für den Lehrauftrag bekommt sie nur wenig Geld.",
+    "en": "She gets very little money for the teaching assignment."
+   }
+  ]
+ },
+ {
+  "term": "die Endung",
+  "en": "ending (of a word)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Language",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Viele Nomen mit der Endung -ung sind feminin.",
+    "en": "Many nouns ending in -ung are feminine."
+   },
+   {
+    "de": "Achte auf die Endung des Adjektivs.",
+    "en": "Pay attention to the adjective's ending."
+   }
+  ]
+ },
+ {
+  "term": "das Suffix",
+  "en": "suffix",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Language",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Das Suffix -heit macht aus einem Adjektiv ein Nomen.",
+    "en": "The suffix -heit turns an adjective into a noun."
+   },
+   {
+    "de": "Wörter mit dem Suffix -chen sind immer neutral.",
+    "en": "Words with the suffix -chen are always neuter."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Korrelation",
+  "en": "correlation",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Academic Writing",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Die Studie zeigt eine starke Korrelation zwischen Schlaf und Leistung.",
+    "en": "The study shows a strong correlation between sleep and performance."
+   },
+   {
+    "de": "Eine Korrelation beweist noch keine Ursache.",
+    "en": "A correlation does not yet prove a cause."
+   }
+  ]
+ },
+ {
+  "term": "das Kolloquium",
+  "en": "colloquium",
+  "pos": "noun",
+  "level": "C1",
+  "field": "University & Studies",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Im Kolloquium stellen die Doktoranden ihre Arbeit vor.",
+    "en": "In the colloquium the doctoral students present their work."
+   },
+   {
+    "de": "Das Kolloquium findet jeden Dienstag statt.",
+    "en": "The colloquium takes place every Tuesday."
+   }
+  ]
+ },
+ {
+  "term": "der Gutachter",
+  "en": "assessor, reviewer, expert",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Academic Work",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Der Gutachter hat den Schaden am Auto geschätzt.",
+    "en": "The assessor estimated the damage to the car."
+   },
+   {
+    "de": "Die Arbeit wird von zwei Gutachtern bewertet.",
+    "en": "The thesis is assessed by two reviewers."
+   }
+  ]
+ },
+ {
+  "term": "der Fragebogen",
+  "en": "questionnaire",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Administration",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Bitte füllen Sie diesen Fragebogen aus.",
+    "en": "Please fill in this questionnaire."
+   },
+   {
+    "de": "Der Fragebogen hat zwanzig Fragen.",
+    "en": "The questionnaire has twenty questions."
+   }
+  ]
+ },
+ {
+  "term": "der Physiker",
+  "en": "physicist",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Science",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Albert Einstein war ein berühmter Physiker.",
+    "en": "Albert Einstein was a famous physicist."
+   },
+   {
+    "de": "Mein Bruder arbeitet als Physiker in einem Labor.",
+    "en": "My brother works as a physicist in a laboratory."
+   }
+  ]
+ },
+ {
+  "term": "die Partikel",
+  "en": "particle (a small word such as doch, ja, mal)",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Language",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Im Deutschen gibt es viele Partikeln wie ja, doch und mal.",
+    "en": "German has many particles such as ja, doch and mal."
+   },
+   {
+    "de": "Die Partikel mal macht eine Bitte freundlicher.",
+    "en": "The particle mal makes a request friendlier."
+   }
+  ]
+ },
+ {
+  "term": "das Wörtchen",
+  "en": "little word",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Language",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Ein kleines Wörtchen kann viel verändern.",
+    "en": "One little word can change a lot."
+   },
+   {
+    "de": "Da habe ich auch noch ein Wörtchen mitzureden.",
+    "en": "I have a say in that too."
+   }
+  ]
+ },
+ {
+  "term": "zärtlich",
+  "en": "tender, affectionate",
+  "pos": "adjective",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Die Mutter streichelt ihr Kind zärtlich.",
+    "en": "The mother strokes her child tenderly."
+   },
+   {
+    "de": "Er hat ihr einen zärtlichen Brief geschrieben.",
+    "en": "He wrote her a tender letter."
+   }
+  ]
+ },
+ {
+  "term": "die Ausländerin",
+  "en": "foreigner (woman)",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Migration & Integration",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Als Ausländerin braucht sie ein Visum.",
+    "en": "As a foreigner she needs a visa."
+   },
+   {
+    "de": "In ihrem Kurs ist sie nicht die einzige Ausländerin.",
+    "en": "She is not the only foreigner in her course."
+   }
+  ]
+ },
+ {
+  "term": "der Spitzel",
+  "en": "informer, spy",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Politics & History",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Die Stasi hatte Tausende von Spitzeln.",
+    "en": "The Stasi had thousands of informers."
+   },
+   {
+    "de": "Er war jahrelang ein Spitzel der Polizei.",
+    "en": "For years he was a police informer."
+   }
+  ]
+ },
+ {
+  "term": "verjähren",
+  "en": "to become time-barred, to lapse",
+  "pos": "verb",
+  "level": "C2",
+  "field": "Legal Terms",
+  "ex": [
+   {
+    "de": "Die Tat ist inzwischen verjährt.",
+    "en": "The offence is now time-barred."
+   },
+   {
+    "de": "Mord verjährt in Deutschland nicht.",
+    "en": "In Germany murder is not subject to a time limit."
+   }
+  ]
+ },
+ {
+  "term": "die Pleite",
+  "en": "bankruptcy; flop",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Economy & Markets",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Nach der Pleite verloren alle ihre Arbeit.",
+    "en": "After the bankruptcy everyone lost their job."
+   },
+   {
+    "de": "Die Party war eine totale Pleite.",
+    "en": "The party was a total flop."
+   }
+  ]
+ },
+ {
+  "term": "die Meldebescheinigung",
+  "en": "certificate of registration (of an address)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Administration",
+  "gender": "die",
+  "ex": [
+   {
+    "de": "Für das Konto brauche ich eine Meldebescheinigung.",
+    "en": "I need a certificate of registration for the account."
+   },
+   {
+    "de": "Die Meldebescheinigung bekommst du beim Bürgeramt.",
+    "en": "You get the certificate of registration at the citizens' office."
+   }
+  ]
+ },
+ {
+  "term": "das Neujahr",
+  "en": "New Year's Day",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "An Neujahr schlafen viele Leute lange.",
+    "en": "On New Year's Day many people sleep late."
+   },
+   {
+    "de": "Prosit Neujahr!",
+    "en": "Happy New Year!"
+   }
+  ]
+ },
+ {
+  "term": "der Pfingstmontag",
+  "en": "Whit Monday",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Pfingstmontag haben die Geschäfte geschlossen.",
+    "en": "On Whit Monday the shops are closed."
+   },
+   {
+    "de": "Der Pfingstmontag ist in Deutschland ein Feiertag.",
+    "en": "Whit Monday is a public holiday in Germany."
+   }
+  ]
+ },
+ {
+  "term": "der Ostermontag",
+  "en": "Easter Monday",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Ostermontag besuchen wir meine Tante.",
+    "en": "On Easter Monday we're visiting my aunt."
+   },
+   {
+    "de": "Der Ostermontag ist ein Feiertag.",
+    "en": "Easter Monday is a public holiday."
+   }
+  ]
+ },
+ {
+  "term": "der Muttertag",
+  "en": "Mother's Day",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Zum Muttertag schenke ich meiner Mutter Blumen.",
+    "en": "For Mother's Day I give my mother flowers."
+   },
+   {
+    "de": "Der Muttertag ist immer im Mai.",
+    "en": "Mother's Day is always in May."
+   }
+  ]
+ },
+ {
+  "term": "der Vatertag",
+  "en": "Father's Day",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Vatertag machen viele Männer einen Ausflug.",
+    "en": "On Father's Day many men go on an outing."
+   },
+   {
+    "de": "In Deutschland ist der Vatertag an Christi Himmelfahrt.",
+    "en": "In Germany Father's Day falls on Ascension Day."
+   }
+  ]
+ },
+ {
+  "term": "der Advent",
+  "en": "Advent",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Im Advent zünden wir jeden Sonntag eine Kerze mehr an.",
+    "en": "In Advent we light one more candle every Sunday."
+   },
+   {
+    "de": "Am ersten Advent backen wir Plätzchen.",
+    "en": "On the first Sunday of Advent we bake biscuits."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "der Adventskranz",
+  "en": "Advent wreath",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Auf dem Adventskranz stehen vier Kerzen.",
+    "en": "There are four candles on the Advent wreath."
+   },
+   {
+    "de": "Wir haben den Adventskranz selbst gemacht.",
+    "en": "We made the Advent wreath ourselves."
+   }
+  ]
+ },
+ {
+  "term": "der Martinstag",
+  "en": "St Martin's Day (11 November)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Martinstag gehen die Kinder mit Laternen durch die Straßen.",
+    "en": "On St Martin's Day the children walk through the streets with lanterns."
+   },
+   {
+    "de": "Der Martinstag ist am elften November.",
+    "en": "St Martin's Day is on the eleventh of November."
+   }
+  ]
+ },
+ {
+  "term": "der Reformationstag",
+  "en": "Reformation Day (31 October)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Der Reformationstag ist in Norddeutschland ein Feiertag.",
+    "en": "Reformation Day is a public holiday in northern Germany."
+   },
+   {
+    "de": "Am Reformationstag erinnert man an Martin Luther.",
+    "en": "On Reformation Day people remember Martin Luther."
+   }
+  ]
+ },
+ {
+  "term": "der Tag der Deutschen Einheit",
+  "en": "Day of German Unity (3 October)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Tag der Deutschen Einheit haben die meisten Menschen frei.",
+    "en": "On the Day of German Unity most people have the day off."
+   },
+   {
+    "de": "Der Tag der Deutschen Einheit ist am dritten Oktober.",
+    "en": "The Day of German Unity is on the third of October."
+   }
+  ]
+ },
+ {
+  "term": "der Tag der Arbeit",
+  "en": "Labour Day (1 May)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Tag der Arbeit gibt es in vielen Städten Demonstrationen.",
+    "en": "On Labour Day there are demonstrations in many cities."
+   },
+   {
+    "de": "Der erste Mai heißt auch Tag der Arbeit.",
+    "en": "The first of May is also called Labour Day."
+   }
+  ]
+ },
+ {
+  "term": "das Christkind",
+  "en": "the Christ Child (who brings presents)",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "In Süddeutschland bringt das Christkind die Geschenke.",
+    "en": "In southern Germany the Christ Child brings the presents."
+   },
+   {
+    "de": "Die Kinder schreiben einen Brief an das Christkind.",
+    "en": "The children write a letter to the Christ Child."
+   }
+  ]
+ },
+ {
+  "term": "der Osterhase",
+  "en": "Easter bunny",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Der Osterhase versteckt die Eier im Garten.",
+    "en": "The Easter bunny hides the eggs in the garden."
+   },
+   {
+    "de": "Im Supermarkt gibt es schon Osterhasen aus Schokolade.",
+    "en": "The supermarket already has chocolate Easter bunnies."
+   }
+  ]
+ },
+ {
+  "term": "der Tannenbaum",
+  "en": "fir tree; Christmas tree",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Festivals & customs",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Am Wochenende schmücken wir den Tannenbaum.",
+    "en": "At the weekend we're decorating the Christmas tree."
+   },
+   {
+    "de": "Im Wald stehen viele Tannenbäume.",
+    "en": "There are many fir trees in the forest."
+   }
+  ]
+ },
+ {
+  "term": "als ob",
+  "en": "as if, as though",
+  "pos": "conjunction",
+  "level": "B1",
+  "field": "Connectors",
+  "ex": [
+   {
+    "de": "Er tut so, als ob er nichts gehört hätte.",
+    "en": "He acts as if he hadn't heard anything."
+   },
+   {
+    "de": "Es sieht aus, als ob es gleich regnet.",
+    "en": "It looks as if it's going to rain soon."
+   }
+  ]
+ },
+ {
+  "term": "wohingegen",
+  "en": "whereas",
+  "pos": "conjunction",
+  "level": "C1",
+  "field": "Connectors",
+  "ex": [
+   {
+    "de": "Mein Bruder liebt Sport, wohingegen ich lieber lese.",
+    "en": "My brother loves sport, whereas I prefer reading."
+   },
+   {
+    "de": "Im Norden regnet es oft, wohingegen der Süden eher trocken ist.",
+    "en": "It often rains in the north, whereas the south is rather dry."
+   }
+  ]
+ },
+ {
+  "term": "ohne dass",
+  "en": "without (doing something)",
+  "pos": "phrase",
+  "level": "B2",
+  "field": "Connectors",
+  "ex": [
+   {
+    "de": "Er ist gegangen, ohne dass wir es gemerkt haben.",
+    "en": "He left without us noticing."
+   },
+   {
+    "de": "Sie hat mir geholfen, ohne dass ich sie darum gebeten habe.",
+    "en": "She helped me without my asking her to."
+   }
+  ]
+ }
+]

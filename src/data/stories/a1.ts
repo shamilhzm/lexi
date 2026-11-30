@@ -5,7 +5,7 @@ export const A1: Story[] = [
   {
     unit: 'a1-hallo', level: 'A1', title: 'Hallo, ich bin Maya', en: 'Hello, I’m Maya',
     setup: 'Monday morning in Leipzig. Maya Collins, from Manchester, has her first day at a German course.',
-    names: ['Maya', 'Collins', 'Anna Albers', 'Frau Albers', 'Leyla', 'Manchester', 'Leipzig', 'Syrien', 'Plagwitz', 'Mama'],
+    names: ['Maya', 'Collins', 'Anna Albers', 'Frau Albers', 'Leyla', 'Manchester', 'Leipzig', 'Syrien', 'Plagwitz'],
     teaches: ['Guten Morgen', 'Herzlich willkommen', 'heißen', 'kommen aus', 'wohnen', 'sprechen', 'lernen', 'verstehen',
       'die Lehrerin', 'der Kurs', 'die Freundin', 'die Entschuldigung', 'Noch einmal, bitte.', 'die Pause', 'Bis morgen', 'tschüss'],
     parts: [
@@ -20,7 +20,7 @@ export const A1: Story[] = [
         { who: 'Maya', de: 'Ich spreche Englisch und ein bisschen Deutsch.', en: 'I speak English and a little German.' },
         { who: 'Frau Albers', de: 'Sehr gut! Und Sie?', en: 'Very good! And you?' },
         { who: 'Leyla', de: 'Hallo, ich bin Leyla. Ich komme aus Syrien.', en: 'Hello, I’m Leyla. I’m from Syria.' },
-        { who: 'Leyla', de: 'Ich spreche Englisch, und jetzt lerne ich Deutsch.', en: 'I speak English, and now I’m learning German.' },
+        { who: 'Leyla', de: 'Ich spreche Arabisch und Englisch, und jetzt lerne ich Deutsch.', en: 'I speak Arabic and English, and now I’m learning German.' },
       ] },
       { genre: 'Dialog', head: 'In der Pause', lines: [
         { who: 'Leyla', de: 'Maya, wohnst du in Leipzig?', en: 'Maya, do you live in Leipzig?' },
@@ -53,7 +53,7 @@ export const A1: Story[] = [
   {
     unit: 'a1-familie', level: 'A1', title: 'Fotos von der Familie', en: 'Family photos',
     setup: 'On the stairs, Maya meets Jonas, who lives one floor up. He has photos on his phone.',
-    names: ['Maya', 'Jonas', 'Sam', 'Lena', 'Ben', 'Mia', 'Dresden', 'Manchester', 'England', 'Leipzig'],
+    names: ['Maya', 'Jonas', 'Sam', 'Lena', 'Ben', 'Mia', 'Dresden', 'Manchester', 'Leipzig'],
     teaches: ['die Geschwister', 'der Bruder', 'die Schwester', 'die Eltern', 'der Vater', 'die Mutter', 'verheiratet',
       'die Tochter', 'das Baby', 'der Onkel', 'die Oma', 'der Lehrer', 'kennenlernen', 'besuchen'],
     parts: [
@@ -104,7 +104,7 @@ export const A1: Story[] = [
         { who: 'Kellner', de: 'Wir haben Apfelkuchen und Käsekuchen.', en: 'We have apple cake and cheesecake.' },
         { who: 'Maya', de: 'Apfelkuchen, bitte.', en: 'Apple cake, please.' },
         { who: 'Leyla', de: 'Du hast aber Hunger!', en: 'You really are hungry!' },
-        { who: 'Maya', de: 'Ja, ich esse nie Frühstück. Der Kuchen schmeckt sehr gut.', en: 'Yes, I never eat breakfast. The cake tastes very good.' },
+        { who: 'Maya', de: 'Ja, ich esse nie etwas zum Frühstück. Der Kuchen schmeckt sehr gut.', en: 'Yes, I never eat anything for breakfast. The cake tastes very good.' },
         { who: 'Leyla', de: 'Was isst du gern?', en: 'What do you like to eat?' },
         { who: 'Maya', de: 'Fisch und Gemüse. Fleisch esse ich nicht. Und du?', en: 'Fish and vegetables. I don’t eat meat. And you?' },
         { who: 'Leyla', de: 'Ich koche gern. Am Wochenende koche ich oft Reis mit Hähnchen.', en: 'I like cooking. At the weekend I often cook rice with chicken.' },
@@ -135,7 +135,7 @@ export const A1: Story[] = [
   {
     unit: 'a1-wohnen', level: 'A1', title: 'Meine Wohnung', en: 'My flat',
     setup: 'Maya has found a flat. The caretaker gives her the key, and she writes to her mother.',
-    names: ['Maya', 'Collins', 'Herr Krause', 'Krause', 'Mama'],
+    names: ['Maya', 'Collins', 'Herr Krause', 'Krause'],
     teaches: ['der Hausmeister', 'der Schlüssel', 'die Waschmaschine', 'die Wohnung', 'gemütlich', 'das Zimmer', 'die Küche',
       'das Bad', 'das Sofa', 'der Stuhl', 'das Bett', 'der Schrank', 'das Fenster', 'der Garten', 'der Balkon', 'die Miete', 'putzen', 'das Regal'],
     parts: [
@@ -143,7 +143,7 @@ export const A1: Story[] = [
         { who: 'Herr Krause', de: 'Guten Tag, Frau Collins. Ich bin Herr Krause, der Hausmeister.', en: 'Hello, Ms Collins. I’m Mr Krause, the caretaker.' },
         { who: 'Herr Krause', de: 'Hier ist Ihr Schlüssel.', en: 'Here’s your key.' },
         { who: 'Maya', de: 'Danke! Wo ist die Waschmaschine?', en: 'Thank you! Where’s the washing machine?' },
-        { who: 'Herr Krause', de: 'Unten, neben der Treppe. Und der Müll kommt in den Garten, links.', en: 'Downstairs, next to the stairs. And the rubbish goes in the garden, on the left.' },
+        { who: 'Herr Krause', de: 'Unten, neben der Treppe. Und die Mülltonnen stehen im Garten, links.', en: 'Downstairs, next to the stairs. And the bins are in the garden, on the left.' },
         { who: 'Maya', de: 'Alles klar. Danke schön!', en: 'Got it. Thank you!' },
       ] },
       { genre: 'E-Mail', head: 'Meine Wohnung!', lines: [
@@ -151,7 +151,7 @@ export const A1: Story[] = [
         { de: 'jetzt habe ich eine Wohnung! Sie ist nicht groß, aber sehr gemütlich.', en: 'I have a flat now! It isn’t big, but it’s very cosy.' },
         { de: 'Sie hat zwei Zimmer, eine Küche und ein Bad.', en: 'It has two rooms, a kitchen and a bathroom.' },
         { de: 'Im großen Zimmer stehen ein Sofa, ein Tisch und zwei Stühle.', en: 'In the big room there’s a sofa, a table and two chairs.' },
-        { de: 'Das kleine Zimmer ist für die Nacht. Dort sind ein Bett und ein Schrank.', en: 'The small room is for sleeping. There’s a bed and a wardrobe in it.' },
+        { de: 'Im kleinen Zimmer schlafe ich. Dort sind ein Bett und ein Schrank.', en: 'I sleep in the small room. There’s a bed and a wardrobe in it.' },
         { de: 'Das Fenster geht zum Garten, und es gibt einen Balkon!', en: 'The window looks onto the garden, and there’s a balcony!' },
         { de: 'Die Küche ist neu, aber der Herd ist alt.', en: 'The kitchen is new, but the cooker is old.' },
         { de: 'Die Miete ist nicht teuer: 480 Euro im Monat.', en: 'The rent isn’t expensive: 480 euros a month.' },
@@ -193,7 +193,8 @@ export const A1: Story[] = [
         { who: 'Maya', de: 'Es ist Viertel nach zwölf.', en: 'It’s a quarter past twelve.' },
         { who: 'Leyla', de: 'Oh, schon so spät! Hast du diese Woche Zeit? Wir können zusammen lernen.', en: 'Oh, it’s that late already! Do you have time this week? We could study together.' },
         { who: 'Maya', de: 'Am Mittwoch arbeite ich bis sechs. Geht Donnerstag?', en: 'On Wednesday I work until six. Does Thursday work?' },
-        { who: 'Leyla', de: 'Ja, Donnerstag um vier. Wie lange?', en: 'Yes, Thursday at four. For how long?' },
+        { who: 'Leyla', de: 'Ja, Donnerstag um vier.', en: 'Yes, Thursday at four.' },
+        { who: 'Maya', de: 'Wie lange?', en: 'For how long?' },
         { who: 'Leyla', de: 'Eine Stunde. Dann hole ich meine Tochter ab.', en: 'An hour. Then I pick up my daughter.' },
         { who: 'Maya', de: 'Gut, bis Donnerstag!', en: 'Good, see you Thursday!' },
       ] },
@@ -226,7 +227,7 @@ export const A1: Story[] = [
         { who: 'Maya', de: 'Hallo Tom, ich bin Maya. Und Herr Brandt?', en: 'Hi Tom, I’m Maya. And Mr Brandt?' },
         { who: 'Tom', de: 'Zum Chef sagen wir Sie. Hast du noch eine Frage?', en: 'We say Sie to the boss. Any other questions?' },
         { who: 'Maya', de: 'Ja. Wie funktioniert das Telefon?', en: 'Yes. How does the phone work?' },
-        { who: 'Tom', de: 'Ganz einfach. Und das Internet: Das Wort steht hier auf dem Papier.', en: 'Very simple. And the internet: the password is written here on the paper.' },
+        { who: 'Tom', de: 'Ganz einfach. Und das Internet: Das Passwort steht hier auf dem Papier.', en: 'Very simple. And the internet: the password is written here on the paper.' },
         { who: 'Herr Brandt', de: 'Frau Collins, haben Sie heute Nachmittag Zeit? Wir haben ein Gespräch mit einem Kunden.', en: 'Ms Collins, do you have time this afternoon? We have a meeting with a client.' },
         { who: 'Maya', de: 'Ja, natürlich. Was ist meine Aufgabe?', en: 'Yes, of course. What’s my task?' },
         { who: 'Herr Brandt', de: 'Heute hören Sie nur. Am Ende sagen Sie uns Ihre Idee.', en: 'Today you just listen. At the end, tell us your idea.' },
@@ -349,7 +350,7 @@ export const A1: Story[] = [
         { who: 'Ärztin', de: 'Tut der Rücken auch weh? Oder der Bauch?', en: 'Does your back hurt too? Or your stomach?' },
         { who: 'Maya', de: 'Nein, nur der Kopf und der Hals.', en: 'No, only my head and my throat.' },
         { who: 'Ärztin', de: 'Sie sind nicht sehr krank. Trinken Sie viel Tee und schlafen Sie viel.', en: 'You’re not very ill. Drink lots of tea and sleep a lot.' },
-        { who: 'Ärztin', de: 'Bleiben Sie drei Tage zu Hause. Und waschen Sie oft die Hände!', en: 'Stay at home for three days. And wash your hands often!' },
+        { who: 'Ärztin', de: 'Bleiben Sie drei Tage zu Hause. Und waschen Sie sich oft die Hände!', en: 'Stay at home for three days. And wash your hands often!' },
         { who: 'Maya', de: 'Und arbeiten? Mein Computer ist zu Hause …', en: 'And working? My computer is at home …' },
         { who: 'Ärztin', de: 'Nein! Schließen Sie die Augen und schlafen Sie. Dann sind Sie bald wieder gesund.', en: 'No! Close your eyes and sleep. Then you’ll soon be well again.' },
         { who: 'Ärztin', de: 'Viele Patienten arbeiten krank. Das ist nicht gut.', en: 'Lots of patients work when they’re ill. That isn’t good.' },
@@ -373,7 +374,7 @@ export const A1: Story[] = [
   {
     unit: 'a1-stadt', level: 'A1', title: 'Wo ist der Bahnhof?', en: 'Where is the station?',
     setup: 'Maya’s parents visit Leipzig. Maya is at work, so they explore the city alone.',
-    names: ['Maya', 'Thomaskirche', 'Leipzig', 'Berlin', 'Augustusplatz', 'Mama', 'Papa'],
+    names: ['Maya', 'Thomaskirche', 'Leipzig', 'Berlin', 'Augustusplatz'],
     teaches: ['wo', 'die Straße', 'geradeaus', 'links', 'rechts', 'die Kirche', 'der Platz', 'die Haltestelle', 'die Straßenbahn',
       'der Bahnhof', 'der Zug', 'wann', 'die Fahrkarte', 'das Museum', 'der Tourist', 'ankommen'],
     parts: [

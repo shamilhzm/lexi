@@ -62,7 +62,7 @@ export const B2: Story[] = [
         { de: 'Zuerst eine Definition: Unter Wahrnehmung versteht man in der Psychologie, wie wir Informationen aus der Umwelt aufnehmen und ordnen.', en: 'First a definition: in psychology, perception means how we take in information from our surroundings and order it.' },
         { de: 'Die Annahme unseres Experiments war einfach: Ein Produkt, das wir oft sehen, finden wir sympathischer.', en: 'The assumption behind our experiment was simple: a product we see often, we find more likeable.' },
         { de: 'Wir zeigten 120 Studierenden Bilder von unbekannten Marken, manche zehn Mal, manche nur einmal.', en: 'We showed 120 students pictures of unknown brands, some ten times, some only once.' },
-        { de: 'Das Resultat war erheblich: Die Marken, die öfter gezeigt wurden, wurden deutlich besser bewertet.', en: 'The result was considerable: the brands shown more often were rated much more highly.' },
+        { de: 'Der Effekt war erheblich: Die Marken, die öfter gezeigt wurden, wurden deutlich besser bewertet.', en: 'The effect was considerable: the brands shown more often were rated much more highly.' },
         { de: 'In der Psychologie ist dieses Phänomen gut bekannt: Wir mögen, was wir kennen.', en: 'In psychology this phenomenon is well known: we like what we know.' },
         { de: 'Allerdings gibt es einen wichtigen Aspekt. Der Effekt ist nur wirksam, solange die Werbung nicht nervig ist.', en: 'There is one important aspect, though. The effect only works as long as the advertising isn’t annoying.' },
         { de: 'Für die Werbung bedeutet das: Wer seine Anzeige zu oft zeigt, erreicht am Ende das Gegenteil.', en: 'For advertising, that means: show your ad too often, and in the end you achieve the opposite.' },
@@ -162,9 +162,9 @@ export const B2: Story[] = [
         { who: 'Leyla', de: 'Warum nicht? Du wohnst doch seit Jahren hier.', en: 'Why not? You’ve lived here for years.' },
         { who: 'Maya', de: 'Bürger aus der EU dürfen in ihrer Kommune wählen. Aber seit dem Brexit gehöre ich nicht mehr dazu.', en: 'EU citizens may vote in their local area. But since Brexit I’m no longer one of them.' },
         { who: 'Leyla', de: 'Das ist ungerecht. Du zahlst hier Steuern und engagierst dich im Viertel.', en: 'That’s unfair. You pay taxes here and you’re involved in the neighbourhood.' },
-        { who: 'Maya', de: 'Ich könnte die Einbürgerung beantragen. Früher hätte ich dafür meinen britischen Pass abgeben müssen.', en: 'I could apply for naturalisation. In the past I’d have had to give up my British passport for it.' },
+        { who: 'Maya', de: 'In ein paar Jahren könnte ich die Einbürgerung beantragen. Früher hätte ich dafür meinen britischen Pass abgeben müssen.', en: 'In a few years I could apply for naturalisation. In the past I’d have had to give up my British passport for it.' },
         { who: 'Leyla', de: 'Das Gesetz wurde geändert. Heute ist die doppelte Staatsangehörigkeit erlaubt.', en: 'The law has been changed. Dual citizenship is allowed now.' },
-        { who: 'Maya', de: 'Wirklich? Dann sollte ich den Antrag stellen.', en: 'Really? Then I should apply.' },
+        { who: 'Maya', de: 'Wirklich? Dann stelle ich den Antrag, sobald ich darf.', en: 'Really? Then I’ll apply as soon as I’m allowed to.' },
       ] },
       { genre: 'Aufruf', head: 'Eine neue Grundschule für Gohlis!', lines: [
         { de: 'In unserem Viertel fehlt eine Grundschule. Die Klassen sind zu groß, und viele Kinder müssen jeden Tag in andere Stadtteile fahren.', en: 'Our neighbourhood lacks a primary school. The classes are too big, and many children have to travel to other districts every day.' },
@@ -195,7 +195,7 @@ export const B2: Story[] = [
     parts: [
       { genre: 'Dialog', head: 'Schon wieder eine Absage', lines: [
         { who: 'Jonas', de: 'Schon wieder eine Absage. Wegen der vielen Bewerber hatten wir keine Chance.', en: 'Another rejection. Because of all the other applicants we didn’t stand a chance.' },
-        { who: 'Maya', de: 'Vor fünf Jahren war das ganz anders. Damals war Leipzig billig.', en: 'Five years ago it was completely different. Back then Leipzig was cheap.' },
+        { who: 'Maya', de: 'Vor ein paar Jahren war das ganz anders. Damals war Leipzig billig.', en: 'A few years ago it was completely different. Back then Leipzig was cheap.' },
         { who: 'Jonas', de: 'Während der letzten Jahre sind so viele Menschen hierher gezogen. Der Wohnraum reicht einfach nicht.', en: 'Over the last few years so many people have moved here. There just isn’t enough housing.' },
         { who: 'Maya', de: 'Und die alten Häuser werden saniert, und danach kostet die Miete das Doppelte.', en: 'And the old buildings get renovated, and afterwards the rent costs twice as much.' },
         { who: 'Jonas', de: 'Frau Petzold hat mir erzählt, dass unser Haus nächstes Jahr saniert wird. Sie hat Angst, dass sie ausziehen muss.', en: 'Mrs Petzold told me our building is being renovated next year. She’s afraid she’ll have to move out.' },
@@ -242,7 +242,7 @@ export const B2: Story[] = [
       { genre: 'Dialog', head: 'In der Agentur', lines: [
         { who: 'Sara', de: 'Hast du die Schlagzeile gesehen? »Fünf Millionen für Plakate!« Schon 20.000 Leute teilen den Beitrag.', en: 'Have you seen the headline? “Five million on posters!” 20,000 people are already sharing the post.' },
         { who: 'Maya', de: 'Das ist doch Unsinn. Die ganze Kampagne hat 180.000 Euro gekostet.', en: 'That’s nonsense. The whole campaign cost 180,000 euros.' },
-        { who: 'Sara', de: 'Das weiß ich. Aber das Profil, das es verbreitet hat, ist anonym, und unter dem Beitrag stehen über tausend Kommentare.', en: 'I know. But the profile spreading it is anonymous, and there are over a thousand comments under the post.' },
+        { who: 'Sara', de: 'Das weiß ich. Aber das Profil, das den Beitrag verbreitet hat, ist anonym, und darunter stehen über tausend Kommentare.', en: 'I know. But the profile that spread the post is anonymous, and there are over a thousand comments under it.' },
         { who: 'Maya', de: 'Wir dürfen das nicht unterschätzen. Woher kommt die Zahl überhaupt? Gibt es eine Quelle?', en: 'We mustn’t underestimate this. Where does the figure even come from? Is there a source?' },
         { who: 'Sara', de: 'Keine. Jemand hat sie einfach erfunden.', en: 'None. Somebody just made it up.' },
         { who: 'Maya', de: 'Dann schreiben wir ein Statement. Sachlich, mit Fakten und ohne Emotionen.', en: 'Then we’ll write a statement. Factual, with facts, and without emotion.' },
@@ -285,7 +285,7 @@ export const B2: Story[] = [
       { genre: 'Dialog', head: 'Der Rundgang', lines: [
         { who: 'Vater', de: 'Willkommen auf dem Land! Bis Dresden sind es nur zwanzig Minuten, aber hier ist es ländlich und ruhig. Nachts hört man nur die Stille, und man sieht alle Sterne.', en: 'Welcome to the country! Dresden is only twenty minutes away, but it’s rural and quiet here. At night you only hear the silence, and you can see all the stars.' },
         { who: 'Maya', de: 'Das Haus ist wunderschön. Aber ist es im Winter nicht furchtbar kalt?', en: 'The house is beautiful. But isn’t it terribly cold in winter?' },
-        { who: 'Vater', de: 'Bisher schon. Der Verbrauch war enorm: viertausend Liter Öl im Jahr. Wir haben praktisch mit Erdöl geheizt wie vor fünfzig Jahren.', en: 'It has been so far. The consumption was enormous: four thousand litres of oil a year. We were heating with oil just like fifty years ago.' },
+        { who: 'Vater', de: 'Bisher schon. Der Verbrauch war enorm: viertausend Liter Öl im Jahr. Wir heizen immer noch mit Erdöl, wie vor fünfzig Jahren.', en: 'It has been so far. The consumption was enormous: four thousand litres of oil a year. We still heat with oil, just like fifty years ago.' },
         { who: 'Jonas', de: 'Und was wollt ihr jetzt machen?', en: 'And what are you going to do now?' },
         { who: 'Vater', de: 'Zuerst isolieren wir das Dach und die Wände. Dann kommt eine Wärmepumpe, und auf das Dach eine Solaranlage.', en: 'First we’ll insulate the roof and the walls. Then a heat pump goes in, and solar panels on the roof.' },
         { who: 'Maya', de: 'Das kostet doch ein Vermögen.', en: 'That must cost a fortune.' },
@@ -294,15 +294,15 @@ export const B2: Story[] = [
       ] },
       { genre: 'Ratgeber', head: 'Energie sparen: vier Irrtümer', lines: [
         { de: 'Erster Irrtum: »Licht aus spart kaum etwas.« Falsch. In einem Haushalt macht Licht bis zu zehn Prozent des Stroms aus. Nutzen Sie das Tageslicht.', en: 'First myth: “Switching off lights hardly saves anything.” Wrong. In a household, lighting accounts for up to ten per cent of electricity. Use daylight.' },
-        { de: 'Zweiter Irrtum: »Ein Gerät, das nicht läuft, verbraucht nichts.« Auch viele kleine Geräte zusammen sind verschwenderisch. Ziehen Sie den Stecker.', en: 'Second myth: “An appliance that isn’t running uses nothing.” Lots of small appliances together are wasteful too. Pull the plug.' },
+        { de: 'Zweiter Irrtum: »Ein Gerät, das nicht läuft, verbraucht nichts.« Viele Geräte brauchen auch dann Strom, und zusammen ist das verschwenderisch. Ziehen Sie den Stecker.', en: 'Second myth: “An appliance that isn’t running uses nothing.” Many appliances still draw power, and together that is wasteful. Pull the plug.' },
         { de: 'Dritter Irrtum: »Eine Wärmepumpe funktioniert nur im Neubau.« In einem gut isolierten Altbau kann sie sehr effizient sein.', en: 'Third myth: “A heat pump only works in a new building.” In a well-insulated old building it can be very efficient.' },
-        { de: 'Vierter Irrtum: »Ein offenes Fenster schadet im Winter nicht.« Besser ist es, das Fenster fünf Minuten ganz zu öffnen und dann wieder zu schließen.', en: 'Fourth myth: “An open window does no harm in winter.” It is better to open the window wide for five minutes and then close it again.' },
+        { de: 'Vierter Irrtum: »Ein gekipptes Fenster schadet im Winter nicht.« Besser ist es, das Fenster fünf Minuten ganz zu öffnen und dann wieder zu schließen.', en: 'Fourth myth: “A window left on the tilt does no harm in winter.” It is better to open the window wide for five minutes and then close it again.' },
         { de: 'Die wichtigste Ressource ist die Energie, die wir gar nicht erst verbrauchen.', en: 'The most important resource is the energy we never use in the first place.' },
       ] },
       { genre: 'Dialog', head: 'Am Abend auf der Terrasse', lines: [
         { who: 'Maya', de: 'Deine Eltern setzen wirklich um, worüber andere nur reden.', en: 'Your parents really do what others only talk about.' },
         { who: 'Jonas', de: 'Mein Vater hat vierzig Jahre in einem Kraftwerk gearbeitet, das mit Kohle lief. Jetzt will er die Emissionen seines Hauses auf null bringen.', en: 'My father worked for forty years in a coal-fired power station. Now he wants to get his house’s emissions down to zero.' },
-        { who: 'Maya', de: 'Vielleicht ist das sein Beitrag zum Kreislauf: Was er früher verbraucht hat, gibt er jetzt zurück.', en: 'Maybe that’s his contribution to the cycle: what he used up before, he’s now giving back.' },
+        { who: 'Maya', de: 'Vielleicht schließt sich so für ihn ein Kreislauf: Was er früher verbraucht hat, gibt er jetzt zurück.', en: 'Maybe that’s how a cycle closes for him: what he used up before, he’s now giving back.' },
       ] },
     ],
     task: {
@@ -320,7 +320,7 @@ export const B2: Story[] = [
   {
     unit: 'b2-miteinander', level: 'B2', title: 'Neunzig Jahre', en: 'Ninety years',
     setup: 'Jonas’s grandmother, Oma Erika, turns ninety. Three generations at one table, and a story from the tram that makes everyone fall silent.',
-    names: ['Oma Erika', 'Erika', 'Nour', 'DDR', 'Bundesrepublik', 'Deutschland'],
+    names: ['Oma Erika', 'Erika', 'Nour', 'DDR'],
     teaches: ['prägen', 'respektieren', 'der Charakter', 'wagen', 'der Rassismus', 'nach wie vor', 'weit verbreitet', 'allmählich',
       'die Toleranz', 'der Entschluss', 'die Ehre', 'lebenslang', 'sich sehnen'],
     parts: [
@@ -370,7 +370,7 @@ export const B2: Story[] = [
       { genre: 'Dialog', head: 'Am Bett', lines: [
         { who: 'Dr. Okafor', de: 'Frau Petzold, Sie haben eine Entzündung der Lunge. In Ihrem Alter ist das ernst, aber man kann es gut behandeln.', en: 'Mrs Petzold, you have an infection of the lungs. At your age that is serious, but it can be treated well.' },
         { who: 'Frau Petzold', de: 'Bin ich ansteckend? Meine Nachbarin möchte mich besuchen.', en: 'Am I infectious? My neighbour would like to visit me.' },
-        { who: 'Dr. Okafor', de: 'Nicht mehr, wenn das Antibiotikum zwei Tage wirkt. Wir erhöhen vorsorglich die Dosis.', en: 'Not once the antibiotic has been working for two days. We’re increasing the dose as a precaution.' },
+        { who: 'Dr. Okafor', de: 'Nicht mehr, wenn das Antibiotikum zwei Tage gewirkt hat. Wir erhöhen vorsorglich die Dosis.', en: 'Not once the antibiotic has been working for two days. We’re increasing the dose as a precaution.' },
         { who: 'Jonas', de: 'Ich achte darauf, dass Sie genug trinken. Und darüber, wann Sie nach Hause dürfen, sprechen wir am Freitag.', en: 'I’ll make sure you drink enough. And we’ll talk on Friday about when you can go home.' },
         { who: 'Frau Petzold', de: 'Darauf freue ich mich jetzt schon. Meine Katze ist nämlich allein zu Hause.', en: 'I’m looking forward to that already. My cat is at home on her own, you see.' },
         { who: 'Jonas', de: 'Darüber müssen Sie sich keine Sorgen machen. Ihre Nachbarin hat mir gesagt, dass sie jeden Tag nach ihr schaut.', en: 'You needn’t worry about that. Your neighbour told me she looks in on her every day.' },
@@ -419,7 +419,7 @@ export const B2: Story[] = [
         { who: 'Maya', de: 'Das ist Faust, das berühmteste Drama von Goethe. Ein Mann, der alles wissen will, verkauft seine Seele an den Teufel.', en: 'This is Faust, Goethe’s most famous drama. A man who wants to know everything sells his soul to the devil.' },
         { who: 'Mama', de: 'Faust? Ist eine Faust nicht eine geschlossene Hand?', en: 'Faust? Isn’t a Faust a closed hand?' },
         { who: 'Maya', de: 'Ja, aber hier ist es ein Name. Deutsche Namen sind oft auch Wörter.', en: 'Yes, but here it’s a name. German names are often words as well.' },
-        { who: 'Mama', de: 'Und warum trägt der Teufel einen Anzug und ein Handy?', en: 'And why does the devil wear a suit and carry a phone?' },
+        { who: 'Mama', de: 'Und warum trägt der Teufel einen Anzug und hat ein Handy?', en: 'And why does the devil wear a suit and carry a phone?' },
         { who: 'Maya', de: 'Das ist die Interpretation des Regisseurs. Er zeigt Mephisto als Manager.', en: 'That’s the director’s interpretation. He shows Mephisto as a manager.' },
         { who: 'Papa', de: 'Ich hätte mir eine klassische Aufführung gewünscht, mit Kostümen und Kerzen.', en: 'I’d have liked a classic production, with costumes and candles.' },
         { who: 'Maya', de: 'Wenn alles klassisch wäre, würde sich keiner mehr wundern. Die Regie will uns überraschen.', en: 'If everything were classic, nobody would be surprised any more. The direction wants to surprise us.' },

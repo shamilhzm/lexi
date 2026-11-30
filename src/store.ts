@@ -10,6 +10,7 @@ import { logReview, dropLastReview, loadLedger, replaceLedger, type ReviewEvent 
 import type { Word, GroupStat, SectorStat, Target, CEFR } from './types.ts';
 import { ALL_LEVELS } from './types.ts';
 import { FOCUS, visibleMode } from './lib/focus.ts';
+import type { Region } from './data/jetzt.ts';
 
 const CARDS_KEY = 'lexi.cards.v1';
 const VISITS_KEY = 'lexi.visits.v1';
@@ -1598,6 +1599,36 @@ export function setTextScale(scale: number) {
   emit();
 }
 
+// ---- regional German *(2026-11-30)* ----------------------------------------
+// Where the learner hears German, if they say. Jetzt adds what is said there
+// (*viertel drei*, *Moin*, *Jänner*) beside the standard, never instead of it.
+// Null, the default, is the standard alone.
+const REGION_KEY = 'lexi.region.v1';
+const REGION_IDS: readonly string[] = ['nord', 'sued', 'ost', 'at'];
+export function region(): Region | null {
+  try {
+    const v = localStorage.getItem(REGION_KEY);
+    return v && REGION_IDS.includes(v) ? v as Region : null;
+  } catch { return null; }
+}
+export function setRegion(r: Region | null) {
+  try { if (r) localStorage.setItem(REGION_KEY, r); else localStorage.removeItem(REGION_KEY); } catch { /* quota */ }
+  emit();
+}
+
+// ---- feedback tones *(2026-11-30)* -------------------------------------------
+// Two short synthesized tones when an answer is checked (`lib/sound.ts`): not a
+// voice, so not `lexi.sound.v1`, which stays reserved for an open one. On by
+// default, off with one switch in Settings.
+const CHIME_KEY = 'lexi.chime.v1';
+export function chimeOn(): boolean {
+  try { return localStorage.getItem(CHIME_KEY) !== '0'; } catch { return true; }
+}
+export function setChimeOn(on: boolean) {
+  try { if (on) localStorage.removeItem(CHIME_KEY); else localStorage.setItem(CHIME_KEY, '0'); } catch { /* quota */ }
+  emit();
+}
+
 // ---- sound: retired 2026-11-26 ---------------------------------------------
 // Lexi is silent (VISION), so nothing reads `lexi.sound.v1` any more and its
 // getter and setter went. The key stays in SETTING_KEYS: a learner's choice
@@ -2291,6 +2322,8 @@ const SETTING_KEYS = [
   // sense — they went looking.
   'lexi.wanted.v1',
   'lexi.reviewlog.v1', 'lexi.textscale.v1', 'lexi.sound.v1', 'lexi.reminder.v1',
+  // Where they hear German, and whether answers chime (both 2026-11-30).
+  'lexi.region.v1', 'lexi.chime.v1',
   'lexi.completions.v1',
   // The days the streak counts (a grade or a save) — see `STUDY_KEY`. Without it a
   // restore would re-seed them from visits, which is the rule it replaced.

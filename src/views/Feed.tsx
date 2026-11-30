@@ -689,7 +689,7 @@ function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) =
         {/* `h2`, not `h1`. The feed's `h1` names the surface; every slot below it
             is a sibling — this one, each word, and the end of the list. */}
         <h2 id="feed-welcome" lang="de" translate="no"
-          className="greet-in display text-[3.25rem] short:text-[2.75rem] sm:text-6xl leading-[0.98] text-balance" style={{ '--rise': '18px' } as React.CSSProperties}>
+          className="greet-in greet-title display leading-[0.98] text-balance" style={{ '--rise': '18px' } as React.CSSProperties}>
           {g.de}
         </h2>
         <p className="greet-in text-dim text-lg mt-2" style={{ '--rise': '12px' } as React.CSSProperties}>{g.en}</p>

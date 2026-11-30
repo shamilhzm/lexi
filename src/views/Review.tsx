@@ -1361,7 +1361,7 @@ function EmptyState({ target, scoped, onPick, onKurs }: {
           the day runs out. */}
       {onKurs && <UebenSwitch at="heute" onGo={(h) => { if (h === 'kurs') onKurs(); }} className="self-start mt-[9px]" />}
     <div className="grid place-items-center flex-1">
-      <div className="text-center px-8 sm:px-10 py-12 max-w-md">
+      <div className="text-center px-[min(2rem,32px)] sm:px-[min(2.5rem,40px)] py-12 max-w-md min-w-0">
         <span className="grid place-items-center w-[48px] h-[48px] rounded-full mx-auto mb-4" style={{ background: 'var(--color-green-d)' }}>
           <Check size={22} className="text-green" />
         </span>

@@ -23,6 +23,36 @@
 >
 > ---
 >
+> ## Two tones and the next ten — open work *(2026-11-30)*
+>
+> *Shipped with the course's backlog pass (CHANGELOG 2026-11-30).*
+>
+> 1. **A chapter opened offline after a deploy, on the simulator against production.**
+>    The worker keeps the course through a deploy (`d03b6a3`); it has been checked
+>    offline in the pane and not yet on a phone. · XS · 📱
+> 2. **Three misreadings found on the way** (`lib/matcher.ts`, each fix with a test):
+>    *Du hast recht* reads the adjective *recht*, not *recht haben*; *Abgesehen von*
+>    reads *absehen*; *seinen Schild* reads *das Schild*, though the article says
+>    which. · S
+> 3. **Two cards for one word:** `voc:B1:beitragen zu + D` and `voc:C1:beitragen zu`.
+>    A merge is a schedule migration (`idmap.ts`), for the Registrar. · XS
+> 4. **Nine *sich* cards are filed as pos `phrase`.** Seven are reflexive verbs
+>    (*sich abzeichnen*, *sich bewähren*, *sich gewöhnen an* …); *sich Sorgen machen*
+>    and *sich gezwungen sehen* are phrases. Check what the drills and the matcher do
+>    with a verb's pos before changing any. · S
+> 5. **Two card repairs** through `fix-authored`: *bevorzugen*'s IPA carries a
+>    secondary stress on *bə-* (ˌbəˈfoːɐ̯tsuːɡn), and the *Schlips* example (*… sieht
+>    daher formlos aus*) is not what a German would say. · XS
+> 6. **At an accessibility text size the session still truncates** its hint line
+>    (*Tap to turn · swipe right…*, *First time seeing this. T…*), and the *Still
+>    learning* key is tight. Heute's own Kurs band was not reached; the same component
+>    was checked in the session recap. · S · 📱
+> 7. **A fluent German reader for the serial** (the course's item 2, below). · L
+> 8. **Switzerland in regional German.** Its forms are not the south's, and a guess
+>    would teach the wrong one (VISION, *Regional German beside the standard*). · M
+>
+> ---
+>
 > ## The course as a place to stay — open work *(2026-11-28)*
 >
 > *Live as `9212ebe` since 2026-11-29 (CHANGELOG 2026-11-28).*
@@ -33,14 +63,21 @@
 >    tasks have passed every script, and no fluent German reader has read them. Read for
 >    errors first, then for anything a course book would not print. The Head of German
 >    decides (BOARD.md). A wrong line is fixed in `src/data/stories/<level>.ts` and
->    re-probed (`node scripts/probe/stories.ts <unit>`). · L
-> 3. **Not yet driven on the simulator:** the unit page and a chapter at an
->    accessibility text size; Heute's Kurs band after the split. A chapter opened
->    offline after a deploy opens since item 6, checked in the pane on a staged deploy
->    and not yet on the simulator. · S · 📱
+>    re-probed (`node scripts/probe/stories.ts <unit>`).
+>    *Read once on 2026-11-30, as the serial's continuity editor* (CHANGELOG): the
+>    examiner at Maya's C2 defence had Jonas's surname, a C1 chart undid a B2 hire, a
+>    weekly meeting fell on Maya's paid study day, and a pharmacist refused to sell to a
+>    chain, which German law does not allow to exist. Each is fixed. That read was not
+>    a fluent human's, and one is still wanted. · L
+> 3. ~~**Not yet driven on the simulator:** the unit page and a chapter at an
+>    accessibility text size; Heute's Kurs band after the split.~~ ✅ Driven 2026-11-30
+>    on an iPhone 17 Pro at an accessibility size; the defects it found are fixed
+>    (CHANGELOG). The offline chapter moved to the 2026-11-30 list above.
 > 4. **Reader misreadings the chapters had to write around** (`lib/matcher.ts`; each
 >    fix gets a test in `matcher.test.ts` and a re-run of `lib/golden/annotate.txt`).
 >    Each was checked this session by running the sentence through `coverageOf`.
+>    ✅ **All seven read right since 2026-11-30**, each with a test (CHANGELOG). Three
+>    new misreadings are in the 2026-11-30 list above.
 >    - Reflexive phrase cards never match. *Ein Trend zeichnet sich ab* reads
 >      *zeichnen* and leaves *ab*; the same goes for *sich niederschlagen*,
 >      *sich bewähren* and *sich verselbstständigen*.
@@ -61,7 +98,8 @@
 >      names should win.
 >
 >    · M
-> 5. **Words the chapters wanted and the corpus lacks.** Each goes through
+> 5. ✅ *All 25 are cards since 2026-11-30, `der Pitch` last (CHANGELOG).*
+>    **Words the chapters wanted and the corpus lacks.** Each goes through
 >    `authoring:new`, and none is promised. The list: *Sehr geehrte* (the letter
 >    opening), *die Kosten*, *eine Entscheidung treffen* (the idea of a C1 unit),
 >    *in Betracht ziehen*, *zur Sprache bringen*, *lauten*, *der Slogan*, *das
@@ -81,7 +119,9 @@
 >      builds that differ only in their sha now share all 32 assets, so a deploy that
 >      changes no code costs a learner the 4.6 KB shell, not the 275.2 KB entry and the
 >      refresh. `scripts/budget.ts` fails if the stamp reaches a chunk again.
->    - **The one-shot reload can beat the new shell.** On production, the first launch
+>    - ✅ *Fixed 2026-11-30 (CHANGELOG): `shellReady` holds the reload until the
+>      cached shell carries the new sha, inside the boot window, and otherwise does
+>      not reload.* **The one-shot reload can beat the new shell.** On production, the first launch
 >      after `001f968` reloaded before the worker had stored the new shell, so it
 >      reloaded onto the old build, and only the next launch was new. With the stamp in
 >      the shell, `reloadIfBuildMoved` can wait until the cached `index.html` carries the
@@ -95,29 +135,35 @@
 >
 > 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-28 as `cb02bfe`, on the owner's word,
 >    after the `lexi-deploy` pre-flight (CHANGELOG).
-> 2. **Not yet driven on the simulator:** the recap's Kurs band, the Settings readout,
->    and *Back to Kurs* after a unit's session. · S · 📱
+> 2. ~~**Not yet driven on the simulator:** the recap's Kurs band, the Settings readout,
+>    and *Back to Kurs* after a unit's session.~~ ✅ Driven 2026-11-30: at an
+>    accessibility size the recap ran off both edges and the readout crushed its labels,
+>    both fixed; *Back to Kurs* returns from mid-session and from the recap (CHANGELOG).
 > 3. **The three local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
 >    by Piper in the CC0 Thorsten voice; Whisper on the device; a learner's own model
 >    server as the tutor. Each reopens *A closed voice*, changes the CSP, or changes
 >    what leaves the device.
-> 4. **Composed IPA has no glottal stop.** `compose-ipa.ts` joins its segments without
+> 4. ✅ *Done 2026-11-30: a vowel-initial part after the first takes ʔ, and six cards
+>    were recomposed (CHANGELOG).* **Composed IPA has no glottal stop.** `compose-ipa.ts` joins its segments without
 >    the ʔ that a vowel-initial part takes. *Videoanruf* reads ˈviːdeoˌanʁuːf, and so do
 >    *Stromanbieter* and *Klimaanpassung*, while 644 of the corpus's 11,558 IPA fields
 >    write it (*Mittagessen* ˈmɪtaːkˌʔɛsn̩). · S
-> 5. **Four probe words absent** (`corpus:domains`): *Paketstation* (no source found);
+> 5. ✅ *Done 2026-11-30: three are cards now, and* der/die Geflüchtete *already was one;
+>    the probe's article strip missed it. `corpus:domains` reads 213/215 taught, 0
+>    absent.* **Four probe words absent** (`corpus:domains`): *Paketstation* (no source found);
 >    *der/die Geflüchtete*, an adjectival noun, in the shape *der/die Erwachsene*
 >    already uses; *Meldebescheinigung*; *Termin ausmachen*. · S
-> 6. ***Die Taschenlampe* is filed at C1 and is an A2 word.** A relevel is a schedule
+> 6. ✅ *A2 since 2026-11-30, with its id mapped.* ***Die Taschenlampe* is filed at C1 and is an A2 word.** A relevel is a schedule
 >    migration (`idmap.ts`), for the Registrar. · XS
-> 7. **Everyday compounds that are not cards yet, though both their parts are:**
+> 7. ✅ *Done 2026-11-30: all are cards, with* rollen, die Kröte, das Eisen, das Blei
+>    *and* die Wehr*, and Wortbau has 23 new rows, 94 in all.* **Everyday compounds that are not cards yet, though both their parts are:**
 >    *Kinderwagen, Mülleimer, Turnschuh, Hausschuh, Wasserhahn, Schneemann,
 >    Sonnenblume, Suchmaschine, Faultier, Waschbär, Ohrwurm, Schadenfreude, Fernweh,
 >    Lieblingsessen*. Each goes through `authoring:new`, then gets a Wortbau row.
 >    *Rolltreppe* also needs *rollen*. Four are cards already, but one part is not:
 >    *Schildkröte* (*Kröte*), *Eisenbahn* (*Eisen*), *Bleistift* (*Blei*), *Feuerwehr*
 >    (*Wehr*). · M
-> 8. **Glosses to repair through `fix-authored`:** *stecken* ("causative of stecken
+> 8. ✅ *Done 2026-11-30 (CHANGELOG).* **Glosses to repair through `fix-authored`:** *stecken* ("causative of stecken
 >    when intransitive, to stick"); *der Zettel* ("a small or loose piece of paper,
 >    slip", a definition); *die Hochschule*, which says "university" twice; *das Werk*
 >    ("plant, works"), which lacks "work"; *die Marke* ("brand"), which lacks "stamp,
@@ -130,16 +176,19 @@
 > *Live as `cb02bfe` (2026-11-28; CHANGELOG 2026-11-27).*
 >
 > 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-28 as `cb02bfe`, with the pass above.
-> 2. **Jetzt and the welcome at an accessibility text size, and on die Tafel.** They
+> 2. ✅ *Done 2026-11-30: the compound line and the greeting ran off the phone, both
+>    fixed (CHANGELOG).* **Jetzt and the welcome at an accessibility text size, and on die Tafel.** They
 >    were measured in light, at the default size, at two phone heights. Look on the
 >    simulator before changing anything. · S · 📱
-> 3. **An SE on the simulator.** The smallest simulator installed is the iPhone 17e
+> 3. ✅ *Done 2026-11-30 on a "Lexi SE" simulator (375×667, iOS 26.5): the feed fit,
+>    and a film's guess beat hid its options and its reveal under the footer, fixed.*
+>    **An SE on the simulator.** The smallest simulator installed is the iPhone 17e
 >    (390pt), so the 375×550 case was measured in the pane. Add an SE simulator and drive
 >    the feed on it. · S · 📱
-> 4. **Regional German in Jetzt.** *Grüß Gott*, *Moin*, *Servus*; *viertel drei* for
+> 4. ✅ *Done 2026-11-30 (VISION, *Regional German beside the standard*).* **Regional German in Jetzt.** *Grüß Gott*, *Moin*, *Servus*; *viertel drei* for
 >    2:15 in the south and east; *Jänner* in Austria. Each needs a region setting the app
 >    does not have, and tests like the ones that hold the standard forms. · M
-> 5. **The calendar in Jetzt.** The slot knows the month (Advent, Fasching, Ostern) but
+> 5. ✅ *Done 2026-11-30: 23 named days a year, Easter computed (CHANGELOG).* **The calendar in Jetzt.** The slot knows the month (Advent, Fasching, Ostern) but
 >    not the day: *Morgen ist Nikolaus*, *Heute ist der Tag der Deutschen Einheit*,
 >    *Silvester*. Every name must be a card, and Easter is computed, not listed. · M
 >

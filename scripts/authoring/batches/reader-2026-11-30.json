@@ -1,0 +1,47 @@
+[
+ {
+  "term": "weg",
+  "en": "away; gone",
+  "pos": "adverb",
+  "level": "A1",
+  "field": "Adverbs",
+  "ex": [
+   { "de": "Mein Schlüssel ist weg.", "en": "My key is gone." },
+   { "de": "Der Bus ist leider schon weg.", "en": "Unfortunately the bus has already gone." }
+  ]
+ },
+ {
+  "term": "recht haben",
+  "en": "to be right",
+  "pos": "phrase",
+  "level": "A2",
+  "field": "Useful Phrases",
+  "ex": [
+   { "de": "Sie will immer recht haben.", "en": "She always wants to be right." },
+   { "de": "Da könntest du recht haben.", "en": "You could be right there." }
+  ]
+ },
+ {
+  "term": "recht",
+  "en": "quite, rather; right",
+  "pos": "adjective",
+  "level": "B1",
+  "field": "Adverbs",
+  "ex": [
+   { "de": "Er spricht schon recht gut Deutsch.", "en": "He already speaks German quite well." },
+   { "de": "Das Hotel war recht teuer.", "en": "The hotel was rather expensive." }
+  ]
+ },
+ {
+  "term": "der Stand",
+  "en": "state, level; stall, stand",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Abstract",
+  "gender": "der",
+  "ex": [
+   { "de": "Das entspricht dem aktuellen Stand der Forschung.", "en": "That reflects the current state of research." },
+   { "de": "Am Stand auf dem Markt kaufe ich frisches Obst.", "en": "I buy fresh fruit at the stall at the market." }
+  ]
+ }
+]

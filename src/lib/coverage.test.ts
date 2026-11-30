@@ -208,6 +208,19 @@ describe('names the dictionary vouches for', () => {
   });
 });
 
+describe('names the text declares', () => {
+  // A chapter's own name list is not a dictionary's guess: the author put it there.
+  it('wins over a card, so the name is never glossed as the word', () => {
+    const c = coverageOf('Klopp sagt, der Hund schläft.', { stateOf: allKnownBut({}), declared: new Set(['Hund']) });
+    expect(c.tokens.find((t) => t.text === 'Hund')).toMatchObject({ word: null, counted: false });
+    expect(c.excluded.entity).toBe(1);
+  });
+  it('gives the word back after an indefinite article or a possessive', () => {
+    const c = coverageOf('Hund? Ist ein Hund nicht mein Hund?', { stateOf: allKnownBut({}), declared: new Set(['Hund']) });
+    expect(c.tokens.filter((t) => t.text === 'Hund').map((t) => !!t.word)).toEqual([false, true, true]);
+  });
+});
+
 describe('addresses', () => {
   it('does not count the parts of a web or mail address as words', () => {
     const c = coverageOf('Spenden unter www.glueckskette.ch oder hilfe@example.org.', { stateOf: allKnownBut({}) });

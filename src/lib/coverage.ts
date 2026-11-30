@@ -130,6 +130,14 @@ export function excludedReason(tok: string): 'neutral' | 'entity' | null {
  *  articles end with them, and "glueckskette" is not a German word the learner
  *  failed to know. Decided from the separators touching the token: a dot, `@`,
  *  colon or slash with no space, between two word tokens. */
+/** *eine Faust* is a fist, whoever else is called Faust: a name takes no indefinite
+ *  article, no *kein* and no possessive, so after one of those the word is the word. */
+const COMMON_NOUN_LEFT = /^(?:ein|kein|mein|dein|unser|euer|eur)(?:e|en|em|er|es)?$/i;
+function asCommonNoun(segs: { text: string; isWord: boolean }[], i: number): boolean {
+  for (let j = i - 1; j >= 0; j--) if (segs[j].isWord) return COMMON_NOUN_LEFT.test(segs[j].text);
+  return false;
+}
+
 const ADDRESS_SEP = /^[.@/:]$/;
 function inAddress(segs: { text: string; isWord: boolean }[], i: number): boolean {
   const prev = segs[i - 1], next = segs[i + 1];
@@ -281,10 +289,16 @@ export interface CoverageOptions {
    *  rejected for sweeping up nouns; a dictionary saying "Nachname" is evidence, a
    *  capital letter is not. */
   names?: ReadonlySet<string>;
+  /** Names the text's own author declared (a chapter's `names`). These are certain,
+   *  so unlike `names` they win over a card: *Faust* in a chapter about Goethe is
+   *  the play, not *die Faust*, and *Herr Dorn* is not a thorn. After an indefinite
+   *  article or a possessive the word is back (*eine Faust*). A chapter that means a
+   *  word (*Mama*, *England*) does not declare it. */
+  declared?: ReadonlySet<string>;
 }
 
 export function coverageOf(text: string, opts: CoverageOptions): Coverage {
-  const { stateOf, minLength = 3, names } = opts;
+  const { stateOf, minLength = 3, names, declared } = opts;
   const tokens: CoverageToken[] = [];
   const excluded = { neutral: 0, entity: 0 };
   let counted = 0, known = 0, learning = 0, fresh = 0, absent = 0;
@@ -299,6 +313,7 @@ export function coverageOf(text: string, opts: CoverageOptions): Coverage {
     if (!seg.isWord) { tokens.push({ text: tok, isWord: false, word: null, counted: false, state: null }); continue; }
 
     const skip = excludedReason(tok)
+      ?? (declared?.has(tok) && !asCommonNoun(segs, i) ? 'entity' : null)
       // A name read as a compound of words (*Hoffmann* as *Hoff* + *Mann*) is still
       // the name; only a name that is a word outright (*Koch*) stays counted.
       ?? ((!seg.word || seg.viaCompound) && names?.has(tok) ? 'entity' : null)
@@ -330,7 +345,8 @@ export function coverageOf(text: string, opts: CoverageOptions): Coverage {
     // No occurrence row for a compound: the unlock plan's promise is "learn these
     // cards and the text opens up", and learning *die Freude* does not unlock
     // *Schadenfreude*. Offering it would be the same wrong claim, priced as work.
-    if (word && state !== 'known' && state !== 'compound') {
+    // A separable verb's particle is the verb again (*stellt … dar*): one occurrence.
+    if (word && state !== 'known' && state !== 'compound' && !seg.particle) {
       const e = occurrences.get(word.id) ?? { word, n: 0 };
       e.n++;
       occurrences.set(word.id, e);

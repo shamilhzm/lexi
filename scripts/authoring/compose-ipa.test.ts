@@ -32,6 +32,20 @@ describe('compose', () => {
     }
   });
 
+  it('closes a vowel-initial later constituent with a glottal stop', () => {
+    // de.wiktionary writes the ʔ inside compounds (Mülleimer ˈmʏlˌʔaɪ̯mɐ, Mittagessen
+    // ˈmɪtaːkˌʔɛsn̩) and never at a word's start, so the join has to add it.
+    expect(compose(['ˈviːdeo', 'ˈanˌʁuːf'])).toBe('ˈviːdeoˌʔanʁuːf');
+    expect(compose(['ˈmɪtaːk', 'ˈɛsn̩'])).toBe('ˈmɪtaːkˌʔɛsn̩');
+    expect(compose(['ˈviːdɐ', 'ˈaɪ̯nˌʃtiːk'])).toBe('ˈviːdɐˌʔaɪ̯nʃtiːk');
+  });
+
+  it('gives the first constituent no glottal stop, and never a second one', () => {
+    expect(compose(['aʊ̯s', 'ˈzɛt͡sʊŋ'])).toBe('ˈaʊ̯sˌzɛt͡sʊŋ');
+    expect(compose(['ˈʊn', 'ˈpʁaktɪʃ'])).toBe('ˈʊnˌpʁaktɪʃ');
+    expect(compose(['ˈmʏl', 'ˈʔaɪ̯mɐ'])).toBe('ˈmʏlˌʔaɪ̯mɐ');
+  });
+
   it('matches the pattern the corpus already ships for separable verbs', () => {
     // `rauskommen` is ˈʁaʊ̯sˌkɔmən in vocab.json; `reinkommen` must come out the
     // same shape or the six new cards will read as foreign next to the other 1,100.

@@ -194,8 +194,9 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy, onSettings }: 
 
       {step && (
         <button onClick={() => start(step)}
-          className="tap-44 mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 h-12 active:scale-[0.98] transition">
-          {stepIcon} <span lang="de" translate="no" className="truncate">{stepLabel}</span>
+          className="tap-44 mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
+          {/* Wraps rather than truncates, as Kurs's *Weiter* does (2026-11-30). */}
+          {stepIcon} <span lang="de" translate="no" className="text-balance leading-tight">{stepLabel}</span>
         </button>
       )}
 
@@ -286,7 +287,8 @@ function Part({ icon, done, label, title, line, onClick }: {
         <span className="flex-1 min-w-0">
           <span className="block text-2xs font-semibold uppercase tracking-widest text-dim">{label}</span>
           <span lang="de" translate="no" className="block font-semibold leading-snug">{title}</span>
-          <span className="block text-xs text-dim truncate">{line}</span>
+          {/* Wraps: truncated, an accessibility text size kept *74 of 229 stu…*. */}
+          <span className="block text-xs text-dim text-pretty">{line}</span>
         </span>
         <ChevronRight size={16} className="text-dim flex-shrink-0" />
       </button>

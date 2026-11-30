@@ -20,7 +20,7 @@
 // Nothing here is written by hand except the split, and the split is checked
 // against the spelling it claims to describe.
 //
-//   node scripts/authoring/compose-ipa.ts [--out batch.json]
+//   node scripts/authoring/compose-ipa.ts [--out batch.json] [--recompose]
 import { writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { PATHS } from '../corpus/config.ts';
@@ -76,6 +76,13 @@ const SEGMENTS: Record<string, string[]> = {
   'voc:C1:die Klimaanpassung':   ['Klima', 'Anpassung'],
   'voc:B1:das Lastenrad':        ['Lasten', 'Rad'],
   'voc:C1:der Pflegenotstand':   ['Pflege', 'Notstand'],
+  // 2026-11-30, the teaching batch: Wikidata L1434660 attests the gender, no
+  // dictionary has a page. `Melde` is read for the sound of the spelled part (the
+  // stem of *melden* with its linking e); its page is the plant, ˈmɛldə.
+  'voc:B1:die Meldebescheinigung': ['Melde', 'Bescheinigung'],
+  // 2026-11-30, the backlog batch: DWDS attests the gender (verify-rulings.tsv), no
+  // dictionary has a page, and both parts are transcribed.
+  'voc:A2:die Paketstation':      ['Paket', 'Station'],
 };
 
 const arg = (n: string): string | undefined => {
@@ -83,14 +90,27 @@ const arg = (n: string): string | undefined => {
   return i >= 0 ? process.argv[i + 1] : undefined;
 };
 const OUT = arg('--out') ?? 'scripts/authoring/batches/ipa-composed-01.json';
+const RECOMPOSE = process.argv.includes('--recompose');
 
-/** One primary stress, on the first constituent; secondary on the rest. */
+/** A transcription that opens on a vowel, once its stress mark is set aside. */
+const VOWEL_START = /^[ˈˌ]?[aeiouyøœɛɪɔʊʏəɐæɑɒ]/u;
+
+/** One primary stress, on the first constituent; secondary on the rest.
+ *
+ *  **And a vowel-initial constituent after the first opens with a glottal stop**
+ *  *(2026-11-30)*. A dictionary writes no ʔ at the start of a word, so *Anruf* is
+ *  ˈanˌʁuːf on its own page — but inside a compound the onset is no longer the
+ *  word's start, and German closes it: de.wiktionary writes *Mülleimer* ˈmʏlˌʔaɪ̯mɐ,
+ *  *Lieblingsessen* ˈliːplɪŋsˌʔɛsn̩, *Mittagessen* ˈmɪtaːkˌʔɛsn̩. Joining without it
+ *  gave *Videoanruf* ˈviːdeoˌanʁuːf, a sound no German speaker makes. The first
+ *  constituent takes none, as the dictionary's own word-initial vowels take none. */
 export function compose(parts: string[]): string {
   return parts.map((raw, i) => {
     const s = raw.replace(/ˌ/g, '');
     if (i === 0) return /ˈ/.test(s) ? s : `ˈ${s}`;
     const demoted = s.replace(/ˈ/g, 'ˌ');
-    return /ˌ/.test(demoted) ? demoted : `ˌ${demoted}`;
+    const marked = /ˌ/.test(demoted) ? demoted : `ˌ${demoted}`;
+    return VOWEL_START.test(marked) ? marked.replace(/^ˌ/, 'ˌʔ') : marked;
   }).join('');
 }
 
@@ -112,7 +132,11 @@ const refused: string[] = [];
 for (const [id, parts] of Object.entries(SEGMENTS)) {
   const w = byId.get(id);
   if (!w) { refused.push(`${id} — no such card`); continue; }
-  if ((w.ipa ?? '').trim()) { refused.push(`${id} — already has an ipa`); continue; }
+  // `--recompose` re-derives a transcription this file wrote under an older rule
+  // (the glottal stop, 2026-11-30). The row expects the value it replaces, so
+  // fix-authored refuses it if anyone has changed the card since.
+  const current = (w.ipa ?? '').trim();
+  if (current && !RECOMPOSE) { refused.push(`${id} — already has an ipa`); continue; }
 
   const joined = parts.map(spell).join('').toLowerCase();
   const head = lookupLemma(w.term).replace(/\s+/g, '').toLowerCase();
@@ -129,8 +153,10 @@ for (const [id, parts] of Object.entries(SEGMENTS)) {
   }
   if (missing) { refused.push(`${id} — no attested transcription for "${missing}"`); continue; }
 
+  const ipa = compose(got);
+  if (current === ipa) { refused.push(`${id} — already ${ipa}`); continue; }
   rows.push({
-    id, expect: { ipa: null }, ipa: compose(got),
+    id, expect: { ipa: current || null }, ipa,
     src: parts.map((p, i) => `${p} /${got[i]}/`).join(' + '),
   });
 }

@@ -28,8 +28,9 @@ import { cardByTerm, filmTerms } from '../../data/course.ts';
 import { loadDetailFor } from '../../data/detail.ts';
 import { countEnding, suffixMatch, suffixPairs } from '../../films/measure.ts';
 import { genderColor, haptic } from '../../lib/ui.ts';
+import { chime } from '../../lib/sound.ts';
 import { shownTerm } from '../../lib/focus.ts';
-import { falseFriend } from '../../lib/falseFriends.ts';
+import { falseFriend, trapOptions } from '../../lib/falseFriends.ts';
 import { markFilmSeen } from '../../store.ts';
 import { loadTransfer, type TransferData } from '../../lib/transfer.ts';
 import type { Beat, Film, Gender } from '../../films/types.ts';
@@ -39,7 +40,7 @@ const ARTICLES: Gender[] = ['der', 'die', 'das'];
 const bare = (t: string) => t.replace(/^(der|die|das)\s+/i, '');
 
 /** A beat that asks for a guess holds the film until it is answered. */
-const asks = (b: Beat) => b.kind === 'gender' || b.kind === 'choice';
+const asks = (b: Beat) => b.kind === 'gender' || b.kind === 'choice' || b.kind === 'trap';
 
 export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClose }: {
   film: Film;
@@ -87,11 +88,29 @@ export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClos
   // After a guess the picked option is disabled and would strand focus: hand it
   // to Weiter, which is what comes next.
   const foot = useRef<HTMLDivElement>(null);
+  const still = useReducedMotion();
   const answer = (k: number) => {
     if (answered[i] !== undefined) return;
     setAnswered((a) => ({ ...a, [i]: k }));
     requestAnimationFrame(() => foot.current?.querySelector<HTMLButtonElement>('button:last-child')?.focus({ preventScroll: true }));
+    // The reveal opens under the options, and on a small phone under the footer
+    // too: an SE put *German ch is often…* behind Weiter (2026-11-30). Bring its
+    // last line up, or Weiter is pressed over an explanation never seen.
+    window.setTimeout(() => {
+      body.current?.querySelector('[data-reveal]')?.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' });
+    }, 80);
   };
+  // A guess beat's options can open below the fold on a small phone, under the
+  // footer that floats over the film: an SE showed one of the two answers to
+  // *bekommen* and a dimmed "Guess first" (2026-11-30). Once the beat has slid in,
+  // bring the options above the footer (Layer's scroll-padding).
+  useEffect(() => {
+    if (answered[i] !== undefined) return;
+    const t = window.setTimeout(() => {
+      body.current?.querySelector('[data-options]')?.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' });
+    }, 280);
+    return () => window.clearTimeout(t);
+  }, [i, answered, still]);
   // What the live region reads: the beat's own text, once it has rendered.
   const [said, setSaid] = useState('');
   useEffect(() => {
@@ -174,7 +193,7 @@ function render(beat: Beat, picked: number | undefined, onPick: (k: number) => v
     case 'gender': return <GenderBeat term={beat.term} line={beat.line} picked={picked} onPick={onPick} />;
     case 'choice': return <ChoiceBeat beat={beat} picked={picked} onPick={onPick} />;
     case 'plural': return <><Line>{beat.line}</Line><PluralBeat terms={beat.terms} /></>;
-    case 'trap': return <><Line>{beat.line}</Line><TrapBeat term={beat.term} /></>;
+    case 'trap': return <><Line>{beat.line}</Line><TrapBeat term={beat.term} picked={picked} onPick={onPick} /></>;
     case 'pattern': return <><Line>{beat.line}</Line><PatternBeat endings={beat.endings} /></>;
     case 'compound': return <><Line>{beat.line}</Line><CompoundBeat parts={beat.parts} whole={beat.whole} glue={beat.glue} /></>;
     case 'order': return <><Line>{beat.line}</Line><OrderBeat rows={beat.rows} slot={beat.slot} label={beat.label} /></>;
@@ -247,12 +266,12 @@ function GenderBeat({ term, line, picked, onPick }: { term: string; line: string
         </div>
         {picked !== undefined && <p className="text-dim text-sm mt-2">{w.en}</p>}
       </div>
-      <div className="grid grid-cols-3 gap-2.5">
+      <div data-options className="grid grid-cols-3 gap-2.5">
         {ARTICLES.map((g, k) => {
           const state = picked === undefined ? 'idle' : k === right ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
             <button key={g} disabled={picked !== undefined}
-              onClick={() => { onPick(k); haptic(k === right ? 'grade' : 'wrong'); }}
+              onClick={() => { onPick(k); haptic(k === right ? 'grade' : 'wrong'); chime(k === right); }}
               className={`key rounded-key py-3 font-bold text-xl ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}
               style={state === 'idle' ? { color: genderColor(g) } : undefined}>
@@ -270,12 +289,12 @@ function ChoiceBeat({ beat, picked, onPick }: { beat: Extract<Beat, { kind: 'cho
     <>
       <Line>{beat.line}</Line>
       <p lang="de" translate="no" className="headword text-xl font-bold leading-snug mb-4 text-balance">{beat.prompt}</p>
-      <div className="grid gap-2.5">
+      <div data-options className="grid gap-2.5">
         {beat.options.map((o, k) => {
           const state = picked === undefined ? 'idle' : k === beat.answer ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
             <button key={o} disabled={picked !== undefined}
-              onClick={() => { onPick(k); haptic(k === beat.answer ? 'grade' : 'wrong'); }}
+              onClick={() => { onPick(k); haptic(k === beat.answer ? 'grade' : 'wrong'); chime(k === beat.answer); }}
               className={`key rounded-key py-3 px-5 text-base text-left ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}>
               {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
@@ -285,7 +304,7 @@ function ChoiceBeat({ beat, picked, onPick }: { beat: Extract<Beat, { kind: 'cho
           );
         })}
       </div>
-      {picked !== undefined && <p className="mt-4 text-sm leading-relaxed text-balance">{beat.reveal}</p>}
+      {picked !== undefined && <p data-reveal className="mt-4 text-sm leading-relaxed text-balance">{beat.reveal}</p>}
     </>
   );
 }
@@ -563,11 +582,14 @@ function PluralRow({ term, delay }: { term: string; delay: number }) {
 }
 
 /** A false friend, from the app's own list. */
-function TrapBeat({ term }: { term: string }) {
+/** A false friend, asked before it is explained *(2026-11-30)*: the learner commits
+ *  to a meaning, and the look-alike they were drawn to is then struck through. */
+function TrapBeat({ term, picked, onPick }: { term: string; picked?: number; onPick: (k: number) => void }) {
   const w = cardByTerm(term);
   const f = falseFriend(term);
-  const a = useIn(0); const b = useIn(0.25); const c = useIn(0.5);
-  if (!w || !f) return null;
+  const q = useMemo(() => trapOptions(term, (k) => cardByTerm(k)?.pos), [term]);
+  const a = useIn(0); const b = useIn(0.15); const c = useIn(0.35);
+  if (!w || !f || !q) return null;
   return (
     <div className="space-y-3">
       {/* w-full: a button shrink-wraps even as a block, and the fitted headword
@@ -576,15 +598,35 @@ function TrapBeat({ term }: { term: string }) {
       <motion.div {...a} className="block w-full text-left">
         <GenderTerm term={w.term} gender={w.gender} swash fit className="headword hw-answer font-bold" />
       </motion.div>
-      <motion.p {...b} className="text-base">
-        <span className="text-dim">Looks like </span>
-        <span className="line-through decoration-2 decoration-[var(--color-red)]">{f.looksLike}</span>
-        <span className="text-dim">, but means </span><span className="font-semibold">{f.actually}</span>
-      </motion.p>
-      <motion.p {...c} className="text-sm">
-        <span className="text-dim">For “{f.looksLike}”, say </span>
-        <span lang="de" translate="no" className="font-semibold">{f.insteadSay}</span>
-      </motion.p>
+      <p className="text-sm text-dim">means …?</p>
+      <div data-options className="grid gap-2.5">
+        {q.options.map((o, k) => {
+          const state = picked === undefined ? 'idle' : k === q.answer ? 'right' : k === picked ? 'wrong' : 'idle';
+          return (
+            <button key={o} disabled={picked !== undefined}
+              onClick={() => { onPick(k); haptic(k === q.answer ? 'grade' : 'wrong'); chime(k === q.answer); }}
+              className={`key rounded-key py-3 px-5 text-base text-left ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
+                : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}>
+              {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
+              {state === 'wrong' && <X size={14} className="inline -mt-0.5 mr-1.5" />}
+              {o}
+            </button>
+          );
+        })}
+      </div>
+      {picked !== undefined && (
+        <>
+          <motion.p {...b} className="text-base pt-1">
+            <span className="text-dim">Looks like </span>
+            <span className="line-through decoration-2 decoration-[var(--color-red)]">{f.looksLike}</span>
+            <span className="text-dim">, but means </span><span className="font-semibold">{f.actually}</span>
+          </motion.p>
+          <motion.p {...c} data-reveal className="text-sm">
+            <span className="text-dim">For “{f.looksLike}”, say </span>
+            <span lang="de" translate="no" className="font-semibold">{f.insteadSay}</span>
+          </motion.p>
+        </>
+      )}
     </div>
   );
 }

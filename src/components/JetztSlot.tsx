@@ -17,10 +17,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BookmarkPlus, Check } from 'lucide-react';
 import { WORDS, LEVELS } from '../data/index.ts';
 import {
-  momentOf, uhrzeit, uhrzeitFormal, kompositum, datum, nowTerms, seededOrder,
-  FOR_THE_HOUR, TAGESZEIT_TERM, type Moment,
+  momentOf, uhrzeit, uhrzeitFormal, kompositum, datum, nowTerms, seededOrder, festtagFor, viertelFor,
+  FOR_THE_HOUR, TAGESZEIT_TERM, REGION_GRUSS, REGIONS, type Moment, type Region,
 } from '../data/jetzt.ts';
-import { isSaved, toggleSaved, statusOf, levels } from '../store.ts';
+import { isSaved, toggleSaved, statusOf, levels, region } from '../store.ts';
 import { useStore } from '../useStore.ts';
 import { haptic, genderColor } from '../lib/ui.ts';
 import { shownTerm } from '../lib/focus.ts';
@@ -51,8 +51,19 @@ function timeZone(): string | undefined {
  *  for the hour: what the learner does not know yet first, then what is inside
  *  their level filter, in an order that holds for the whole part of the day. The
  *  part of the day itself is left out: the compound above already names it. */
-export function pickForMoment(mo: Moment, n = 6): Word[] {
+export function pickForMoment(mo: Moment, n = 6, day?: string, reg: Region | null = null): Word[] {
   const shown = new Set([TAGESZEIT_TERM[mo.tageszeit]]);
+  // A named day takes the first season place, unless the learner knows it: on
+  // *Nikolaus* the word to save is *der Nikolaus*. In Austria in January, on a
+  // day with no name, *der Jänner* does.
+  const term = day ?? (reg === 'at' && mo.month === 0 ? 'der Jänner' : undefined);
+  const named = term ? cardForTerm(term) : undefined;
+  const pin = named && statusOf(named.id) !== 'known' ? [named] : [];
+  if (pin.length) shown.add(term!);
+  // A region's hello takes the first hour place, outside the night, unless the
+  // learner knows it: in Hamburg the word for the morning is *Moin* *(2026-11-30)*.
+  const hello = !reg || mo.tageszeit === 'nacht' ? []
+    : REGION_GRUSS[reg].map((t) => cardForTerm(t)).filter((w): w is Word => !!w && statusOf(w.id) !== 'known').slice(0, 1);
   const scope = levels();
   const seed = `${mo.month}-${mo.date}-${mo.tageszeit}`;
   const rank = (terms: string[], n: number) => {
@@ -69,7 +80,7 @@ export function pickForMoment(mo: Moment, n = 6): Word[] {
   };
   const { hour, season } = nowTerms(mo);
   const s = n >= 6 ? 2 : 1;
-  return [...rank(hour, n - s), ...rank(season, s)];
+  return [...hello, ...rank(hour, n - s - hello.length), ...pin, ...rank(season, s - pin.length)];
 }
 
 /** A screen under 700pt tall: the `short:` variant's own query. Six chips wrap to
@@ -107,12 +118,16 @@ export default function JetztSlot({ onOpen, onSaved, onAnnounce }: {
   const mo = momentOf(now, tz);
   const [placed] = useState(() => momentOf(new Date(), tz));
   const [compact] = useState(shortScreen);
-  const [words] = useState(() => pickForMoment(placed, compact ? 4 : 6));
+  const reg = region();
+  const [words] = useState(() => pickForMoment(placed, compact ? 4 : 6, festtagFor(new Date())?.term, reg));
   const chips = useRef<(HTMLButtonElement | null)[]>([]);
 
   const time = uhrzeit(mo.h, mo.m);
   const komp = kompositum(mo.day, mo.h);
-  const dat = datum(mo);
+  const dat = datum(mo, reg);
+  const viertel = viertelFor(mo.h, mo.m, reg);
+  const jaenner = reg === 'at' && mo.month === 0;
+  const fest = festtagFor(now);
   const hhmm = `${String(mo.h).padStart(2, '0')}:${String(mo.m).padStart(2, '0')}`;
   const unsaved = useMemo(() => words.filter((w) => !isSaved(w.id)), [words, v]);
 
@@ -151,13 +166,23 @@ export default function JetztSlot({ onOpen, onSaved, onAnnounce }: {
             German counts the half towards the next hour.
           </p>
         )}
+        {/* The same trap one quarter over, where the learner said they hear it
+            (Settings, *Regional German*): *viertel drei* is 2:15. */}
+        {!time.halb && viertel && (
+          <p className="heft-note mt-4 short:mt-2.5 mx-auto max-w-[34ch] short:max-w-none text-left text-sm leading-snug">
+            {REGIONS.find((r) => r.id === reg)?.in}, <b lang="de" translate="no" className="font-semibold">{viertel.de}</b> is {viertel.clock}.
+            The quarter counts towards the next hour, as <i lang="de" translate="no">halb</i> does.
+          </p>
+        )}
 
         {/* The day as one word. The compound takes its last part's article — and at
             night that is *die*, which is the case that shows the rule. */}
         <div className="mt-5 pt-5 short:mt-3 short:pt-3 border-t border-line">
           {komp ? (
             <>
-              <p lang="de" translate="no" className="display text-xl leading-tight">Es ist {komp.term.split(' ')[1]}.</p>
+              {/* One long compound (Donnerstagnachmittag) is wider than a phone at an
+                  accessibility text size: it breaks where German breaks it. */}
+              <p lang="de" translate="no" className="display text-xl leading-tight hyphens-auto break-words">Es ist {komp.term.split(' ')[1]}.</p>
               <p className="text-sm text-dim mt-1 text-balance">
                 {komp.en}: <span lang="de" translate="no"><InkedArticle term={komp.parts[0]} gender="der" /></span>
                 {' + '}<span lang="de" translate="no"><InkedArticle term={komp.parts[1]} gender={komp.gender} /></span>
@@ -176,12 +201,20 @@ export default function JetztSlot({ onOpen, onSaved, onAnnounce }: {
               takes the date's room. The date is the same all day; the trap is only
               there for these fifteen minutes. (With both, a 375pt phone overran the
               slot at every *halb* minute, short screen or not.) */}
-          {!time.halb && (
+          {/* A named day takes the date's place: *Heute ist Nikolaus* is the line a
+              learner keeps, and it is there only a day or two at a time. */}
+          {/* A regional quarter's note takes it the same way. */}
+          {!time.halb && !viertel && (fest ? (
+            <p className="mt-3 text-sm text-balance">
+              <span lang="de" translate="no">{fest.de}</span>
+              <span className="text-dim"> {fest.line}</span>
+            </p>
+          ) : (
             <p className="mt-3 text-sm text-balance">
               <span lang="de" translate="no">{dat.de}</span>
-              <span className="text-dim"> Say <i lang="de" translate="no">{dat.spoken}</i>.</span>
+              <span className="text-dim"> Say <i lang="de" translate="no">{dat.spoken}</i>.{jaenner && <> <i lang="de" translate="no">Jänner</i> is Austria’s January.</>}</span>
             </p>
-          )}
+          ))}
         </div>
 
         {/* What people say at this hour. A tap opens the card; the button saves them

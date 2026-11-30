@@ -39,9 +39,10 @@
 // build. That is the honest trade and it is not left dangling: `main.tsx` asks
 // `/version.json` after first paint — a stamp, not an ETag, so no content
 // negotiation can make two equal builds look different — and reloads once if the
-// sha moved. One-shot, guarded, and bounded: if the background revalidate has
-// not landed yet the reload serves the same shell, the guard stops there, and
-// the next launch has it. Never a loop.
+// sha moved. One-shot, guarded, and bounded. Since 2026-11-30 it first waits,
+// inside the boot window, until the shell this file cached carries that sha
+// (`shellReady` in `lib/build.ts`); if the background revalidate has not landed
+// by then it does not reload at all, and the next launch has it. Never a loop.
 //
 // `CACHE` is deliberately **not** bumped for this change. Bumping is how you
 // invalidate content; this is a change of strategy, and the old entries are

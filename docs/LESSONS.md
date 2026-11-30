@@ -2941,3 +2941,102 @@ not reloaded. That was a finding about code that never ran, caught because the
 navigation entry's `type` still said `navigate`, from the first load. **Rule:** reload
 with `location.reload()`, and check that `performance.getEntriesByType('navigation')`
 says `reload` before reading anything after it.
+
+## A fill that normalises its input can write a value nobody wrote *(added 2026-11-30)*
+
+**Believed:** `apply-authored` filled the seven new uncountable nouns (*Schadenfreude*,
+*Fernweh*, *Tag der Arbeit* …) with `—`, the corpus's mark for a noun whose plural does
+not arise, and `corpus:validate --strict` passed on it. **True:** it wrote `die —`. The
+tool puts `die` in front of any plural that arrives without an article, so the absence
+became a malformed plural. The dry run printed only *fields set: 7*, not the values,
+and validate checks that a plural is present, not that it is well formed. It was caught
+by reading the cards while choosing Wortbau rows. `fix-authored` had known since
+2026-08-25 that `—`, `nur Singular` and `nur Plural` are values, not plurals missing an
+article. **Rule:** after a fill, read the values it wrote. And a field with sentinel
+values needs them named in every tool that writes it, not only in the one that broke
+first.
+
+## A catch around a loop body turns a crash into a smaller index *(added 2026-11-30)*
+
+**Believed:** the guard that keeps a separable verb's imperative from being a subject
+pronoun (*wirst los* → `wir`) worked: the probe sentence read right afterwards. **True:**
+it named `SUBJECT_PRONOUN`, which `buildMatcher` declares further down, so every
+separable verb with a two-letter-plus imperative threw a ReferenceError. The conjugation
+loop wraps its body in `try { … } catch { /* skip unconjugable */ }`, so nothing
+failed: each of those verbs silently lost its imperatives, and *Lies das bitte vor*
+stopped reading `vorlesen`. The probe passed because the bug removed the wrong reading
+along with the right ones. `tsc` caught it (TS2448); the run did not. **Rule:** run
+`npm run typecheck` after any matcher edit, before reading its output, and check that a
+fix still reads one sentence it should *gain*, not only one it should lose.
+
+## A golden file records a misreading as faithfully as a reading *(added 2026-11-30)*
+
+**Believed:** the serial's word links were right wherever the golden file agreed with
+them, and every re-record of `annotate.txt` had been read. **True:** at HEAD the matcher
+read every *meine* (263) and every *meinen* (66) in the golden as the verb *meinen*, so
+*Meine Mutter* linked to "to mean". *meine* is a form of both cards, and the verb won the
+lookup. Each re-record carried it forward, because a re-record diff shows only what
+changed, and this never did. It was caught reading the serial chapter by chapter, not by
+a test. The first fix then read *Andere meinen, Leerverkäufe …* as a possessive across
+the comma, which came out of reading all 327 lines the fix moved, not a sample.
+**Rule:** a golden file is a record, not a check. When a form belongs to two cards
+(*meine*, *sein*, *recht*), grep the golden for it and read what it reads as before
+trusting a chapter that uses it, and read every line a fix moves.
+
+## A chapter test reads the words, not the story *(added 2026-11-30)*
+
+**Believed:** the serial was checked: `stories.test.ts` holds every chapter to its
+level, and each chapter had been read for its German. **True:** reading A2 to C2 as one
+story, for who, when and how many, found errors no test can see. The examiner at Maya's
+C2 defence was a Herr Lorenz, Jonas's surname since B1. A C1 chart kept the staff at
+twelve after B2 had raised it to fourteen. Maya's weekly C1 meeting fell on the Friday
+her contract makes a paid study day. A pharmacist refused to sell to a chain, which
+German law does not allow to exist. **Rule:** read a serial as its continuity editor:
+keep a sheet of names, dates, numbers and places, and check each chapter against it as
+well as against its level. Check a world fact (a law, a date, a ban) before a character
+leans on it.
+
+## A padding in rem grows with the text, and a grid item will not shrink to fit it *(added 2026-11-30)*
+
+**Believed:** the session recap was safe at an accessibility text size: its text wraps,
+and DESIGN's caps hold the chrome. **True:** at a 28px root the recap card was 547px wide
+on a 402px phone and clipped on both sides. `Button`'s side padding and gap were in rem,
+so they grew with the text, and a label that does not wrap plus its padding (*Browse
+Themen*, 370px) was wider than the card. The card is a grid item, and a grid item will
+not shrink below its widest child, so the page widened instead of anything wrapping. The
+backup nudge and Üben's empty state had the same shape. **Rule:** cap chrome's padding
+and gaps with `min(<rem>, <px>)` (index.css, *the caps are written with min()*), so the
+default size is unchanged and only the text grows. Give a grid or flex item that holds a
+button `min-w-0`. Measure at 28, 33 and 40px roots, not only at the default.
+
+## Truncation is an overflow nobody reports *(added 2026-11-30)*
+
+**Believed:** the course passed the accessibility-size check, because nothing on its
+pages overflowed. **True:** it fitted by cutting its text. The one yellow button read
+*Weiter: Be…*, hiding the unit it opens; each part of a unit read *The applicati…* and
+*74 of 229 stu…*. A check that compares `scrollWidth` with `clientWidth` passes all of
+them, because `truncate` is an overflow, handled. **Rule:** at an accessibility size,
+read every `truncate` and `line-clamp` on the screen, not only the overflow. A label that
+names what its action acts on (a unit's name) wraps; it does not truncate.
+
+## An answer that opens under the footer is an answer never read *(added 2026-11-30)*
+
+**Believed:** a film's guess beats worked on a small phone, because on the iPhone 17 Pro
+the options and the reveal sat above the footer that floats over the film. **True:** on
+an SE (375×667, with Safari's bars) a guess beat opened with an option under the dimmed
+*Guess first*, and after a pick the reveal, which is the beat's point, opened under
+*Weiter*. The learner could press Weiter over an explanation they never saw. The pane at
+375×550 had not shown it, because the reveal exists only after a tap. **Rule:** scroll
+whatever appears in answer to a tap into view (`scrollIntoView({ block: 'nearest' })`),
+and give the scroller a `scroll-padding` that names every bar floating over it, so
+*nearest* means clear of the chrome. Check a guess on the smallest phone after the tap,
+not only before it.
+
+## A diff's added lines are not added rows *(added 2026-11-30)*
+
+**Believed:** Wortbau gained 25 rows: `git diff | grep -c '^+  W('` said so, and the
+number went into BACKLOG. **True:** it gained 23. Two of the 25 were rows already there,
+edited (*das Werk* now reads "work", not "works"), and a diff shows an edit as one line
+out and one line in. It was caught by counting the file at both ends: 71 rows at HEAD and
+94 now. **Rule:** count rows in the file at both ends (`git show HEAD:<file>`), never the
+`+` lines of a diff.

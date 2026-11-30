@@ -48399,13 +48399,13 @@
   {
     "id": "voc:A2:die Marke",
     "term": "die Marke",
-    "en": "brand",
+    "en": "brand; mark, level; stamp, token",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
     "plural": "die Marken",
     "ipa": "ˈmaʁkə",
-    "def": "mark (like trade mark), brand",
+    "def": "A brand or make of goods; also a mark or level that is reached, and a stamp or token (Briefmarke, Essensmarke).",
     "syn": [],
     "ant": [],
     "ex": [
@@ -55491,7 +55491,7 @@
   {
     "id": "voc:B1:die Hochschule",
     "term": "die Hochschule",
-    "en": "university, college; university, higher education institution",
+    "en": "university, college",
     "pos": "noun",
     "level": "B1",
     "gender": "die",
@@ -65374,13 +65374,13 @@
   {
     "id": "voc:B1:das Werk",
     "term": "das Werk",
-    "en": "plant, works",
+    "en": "plant, works; work, piece of work",
     "pos": "noun",
     "level": "B1",
     "gender": "das",
     "plural": "die Werke",
     "ipa": "vɛʁk",
-    "def": "work, achievement (the result of working); work, piece (of art, literature, or the like)",
+    "def": "A factory or plant; also a work, the result of somebody's work, such as a book, a piece of music or a painting.",
     "syn": [],
     "ant": [],
     "ex": [
@@ -139167,7 +139167,7 @@
   {
     "id": "voc:A2:dagegen",
     "term": "dagegen",
-    "en": "against it, against that",
+    "en": "against it; by contrast",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -139183,8 +139183,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Tritt mal dagegen!",
-        "en": "Give it a kick.",
+        "de": "Im Norden regnet es oft, im Süden dagegen scheint fast immer die Sonne.",
+        "en": "In the north it often rains; in the south, by contrast, the sun almost always shines.",
         "lvl": "B1"
       }
     ],
@@ -139194,7 +139194,7 @@
   {
     "id": "voc:B1:daher",
     "term": "daher",
-    "en": "from there, thence",
+    "en": "therefore, that's why; from there",
     "pos": "adverb",
     "level": "B1",
     "gender": null,
@@ -139212,8 +139212,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Tom redete völlig wild daher.",
-        "en": "Tom wasn't making sense.",
+        "de": "Der Zug hatte Verspätung, daher kam ich zu spät.",
+        "en": "The train was late, so I was late.",
         "lvl": "B1"
       }
     ],
@@ -172520,7 +172520,7 @@
   {
     "id": "voc:A2:der Zettel",
     "term": "der Zettel",
-    "en": "a small or loose piece of paper, slip",
+    "en": "slip of paper, note",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -180428,11 +180428,11 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:die Taschenlampe",
+    "id": "voc:A2:die Taschenlampe",
     "term": "die Taschenlampe",
     "en": "torch, flashlight",
     "pos": "noun",
-    "level": "C1",
+    "level": "A2",
     "gender": "die",
     "plural": "die Taschenlampen",
     "ipa": "ˈtaʃn̩ˌlampə",
@@ -190233,13 +190233,13 @@
   {
     "id": "voc:A2:stecken",
     "term": "stecken",
-    "en": "causative of stecken when intransitive, to stick",
+    "en": "to put, stick (into); to be stuck",
     "pos": "verb",
     "level": "A2",
     "gender": null,
     "plural": null,
     "ipa": "ˈʃtɛkən",
-    "def": "to stick; to be stuck; to be hiding (by location or causally behind something)",
+    "def": "To put something into something else; also, to be stuck, or simply to be somewhere (Wo steckst du?).",
     "syn": [
       "zustecken",
       "mitteilen"
@@ -190252,8 +190252,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Wir stecken fest.",
-        "en": "We're stuck.",
+        "de": "Er steckt den Schlüssel ins Schloss.",
+        "en": "He puts the key in the lock.",
         "lvl": "A2"
       }
     ],
@@ -202561,7 +202561,7 @@
     "pos": "noun",
     "level": "B2",
     "gender": "das",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "ˈʊmˌlant",
     "def": "The country and smaller towns surrounding a city.",
     "syn": [],
@@ -203128,7 +203128,7 @@
     "pos": "noun",
     "level": "C1",
     "gender": "die",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "ˈfʁaɪ̯vɪlɪçkaɪ̯t",
     "def": "The quality of being done by choice rather than under obligation.",
     "syn": [],
@@ -248071,7 +248071,7 @@
     "pos": "noun",
     "level": "C1",
     "gender": "der",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "ˈvɛkˌfal",
     "def": null,
     "syn": [],
@@ -269320,7 +269320,7 @@
     "pos": "noun",
     "level": "B2",
     "gender": "der",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "ˈʁɛnˌʃpɔʁt",
     "def": null,
     "syn": [],
@@ -271075,7 +271075,7 @@
     "pos": "noun",
     "level": "C2",
     "gender": "die",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "ˈfɔʁtˌdaʊ̯ɐ",
     "def": null,
     "syn": [],
@@ -273964,7 +273964,7 @@
     "pos": "noun",
     "level": "C1",
     "gender": "der",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "ˈzaxfɛɐ̯ˌʃtant",
     "def": null,
     "syn": [],
@@ -276097,7 +276097,7 @@
     "pos": "noun",
     "level": "C1",
     "gender": "der",
-    "plural": "die –",
+    "plural": "nur Singular",
     "ipa": "pʁʊŋk",
     "def": null,
     "syn": [],
@@ -305609,7 +305609,7 @@
     "level": "B2",
     "gender": "der",
     "plural": "die Wiedereinstiege",
-    "ipa": "ˈviːdɐˌaɪ̯nʃtiːk",
+    "ipa": "ˈviːdɐˌʔaɪ̯nʃtiːk",
     "def": null,
     "syn": [],
     "ant": [],
@@ -306041,7 +306041,7 @@
     "level": "C1",
     "gender": "der",
     "plural": "die Wiedereinsteiger",
-    "ipa": "ˈviːdɐˌaɪ̯nʃtaɪ̯ɡɐ",
+    "ipa": "ˈviːdɐˌʔaɪ̯nʃtaɪ̯ɡɐ",
     "def": null,
     "syn": [],
     "ant": [],
@@ -343625,7 +343625,7 @@
     "level": "B1",
     "gender": "der",
     "plural": "die Videoanrufe",
-    "ipa": "ˈviːdeoˌanʁuːf",
+    "ipa": "ˈviːdeoˌʔanʁuːf",
     "def": "A call over the internet in which you can see each other.",
     "syn": [],
     "ant": [],
@@ -343841,7 +343841,7 @@
     "level": "B1",
     "gender": "der",
     "plural": "die Stromanbieter",
-    "ipa": "ˈʃtʁoːmˌanbiːtɐ",
+    "ipa": "ˈʃtʁoːmˌʔanbiːtɐ",
     "def": "A company that supplies electricity to homes.",
     "syn": [],
     "ant": [],
@@ -343895,7 +343895,7 @@
     "level": "C1",
     "gender": "die",
     "plural": "die Klimaanpassungen",
-    "ipa": "ˈkliːmaˌanpasʊŋ",
+    "ipa": "ˈkliːmaˌʔanpasʊŋ",
     "def": "Measures that help people and places cope with a changing climate.",
     "syn": [],
     "ant": [],
@@ -344344,6 +344344,2031 @@
       }
     ],
     "field": "Politics & History",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Kinderwagen",
+    "term": "der Kinderwagen",
+    "en": "pram, pushchair",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Kinderwagen",
+    "ipa": "ˈkɪndɐˌvaːɡn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie schiebt den Kinderwagen durch den Park.",
+        "en": "She pushes the pram through the park.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Bus ist Platz für zwei Kinderwagen.",
+        "en": "There is room for two prams on the bus.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Family",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Mülleimer",
+    "term": "der Mülleimer",
+    "en": "rubbish bin, trash can",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Mülleimer",
+    "ipa": "ˈmʏlˌʔaɪ̯mɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wirf das bitte in den Mülleimer.",
+        "en": "Please throw that in the bin.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Mülleimer in der Küche ist schon wieder voll.",
+        "en": "The kitchen bin is full again.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Home",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Turnschuh",
+    "term": "der Turnschuh",
+    "en": "trainer, sneaker",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Turnschuhe",
+    "ipa": "ˈtʊʁnˌʃuː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Für den Sportunterricht brauchst du Turnschuhe.",
+        "en": "You need trainers for PE.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Er trägt fast immer weiße Turnschuhe.",
+        "en": "He almost always wears white trainers.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Clothing",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Hausschuh",
+    "term": "der Hausschuh",
+    "en": "slipper",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Hausschuhe",
+    "ipa": "ˈhaʊ̯sˌʃuː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Zu Hause trage ich immer Hausschuhe.",
+        "en": "At home I always wear slippers.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Bei Oma gibt es Hausschuhe für alle Gäste.",
+        "en": "At Grandma's there are slippers for every guest.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Clothing",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Wasserhahn",
+    "term": "der Wasserhahn",
+    "en": "tap, faucet",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Wasserhähne",
+    "ipa": "ˈvasɐˌhaːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Wasserhahn in der Küche tropft.",
+        "en": "The kitchen tap is dripping.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mach bitte den Wasserhahn zu, wenn du dir die Zähne putzt.",
+        "en": "Please turn off the tap while you brush your teeth.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Home",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Schneemann",
+    "term": "der Schneemann",
+    "en": "snowman",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Schneemänner",
+    "ipa": "ˈʃneːˌman",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Kinder bauen im Garten einen Schneemann.",
+        "en": "The children are building a snowman in the garden.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Schneemann hat eine Karotte als Nase.",
+        "en": "The snowman has a carrot for a nose.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Weather & nature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:die Sonnenblume",
+    "term": "die Sonnenblume",
+    "en": "sunflower",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "die",
+    "plural": "die Sonnenblumen",
+    "ipa": "ˈzɔnənˌbluːmə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Sommer blühen auf dem Feld Sonnenblumen.",
+        "en": "In summer, sunflowers bloom in the field.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Sie hat mir eine Sonnenblume geschenkt.",
+        "en": "She gave me a sunflower.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Weather & nature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Suchmaschine",
+    "term": "die Suchmaschine",
+    "en": "search engine",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "die Suchmaschinen",
+    "ipa": "ˈzuːxmaˌʃiːnə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ich habe den Begriff in eine Suchmaschine eingegeben.",
+        "en": "I typed the term into a search engine.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die meisten Menschen benutzen jeden Tag eine Suchmaschine.",
+        "en": "Most people use a search engine every day.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Technology",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:das Faultier",
+    "term": "das Faultier",
+    "en": "sloth",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "das",
+    "plural": "die Faultiere",
+    "ipa": "ˈfaʊ̯lˌtiːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Faultier hängt den ganzen Tag im Baum.",
+        "en": "The sloth hangs in the tree all day.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Faultiere bewegen sich sehr langsam.",
+        "en": "Sloths move very slowly.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Animals",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Waschbär",
+    "term": "der Waschbär",
+    "en": "raccoon",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Waschbären",
+    "ipa": "ˈvaʃˌbɛːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In der Nacht hat ein Waschbär die Mülltonne umgeworfen.",
+        "en": "In the night a raccoon knocked over the bin.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Waschbär wäscht sein Futter oft im Wasser.",
+        "en": "The raccoon often washes its food in water.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Animals",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:der Ohrwurm",
+    "term": "der Ohrwurm",
+    "en": "earworm, catchy tune",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "der",
+    "plural": "die Ohrwürmer",
+    "ipa": "ˈoːɐ̯ˌvʊʁm",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Dieses Lied ist ein echter Ohrwurm.",
+        "en": "This song is a real earworm.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Seit dem Konzert habe ich einen Ohrwurm.",
+        "en": "I've had a tune stuck in my head since the concert.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Music & Theatre",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:die Schadenfreude",
+    "term": "die Schadenfreude",
+    "en": "malicious joy, pleasure at someone else's misfortune",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "die",
+    "plural": "nur Singular",
+    "ipa": "ˈʃaːdn̩ˌfʁɔɪ̯də",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Als er hinfiel, konnte sein Bruder die Schadenfreude kaum verbergen.",
+        "en": "When he fell over, his brother could hardly hide his glee.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Schadenfreude ist kein schönes Gefühl, aber jeder kennt sie.",
+        "en": "Schadenfreude is not a nice feeling, but everyone knows it.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:das Fernweh",
+    "term": "das Fernweh",
+    "en": "wanderlust, longing for faraway places",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "ˈfɛʁnˌveː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Winter bekomme ich immer Fernweh.",
+        "en": "In winter I always get wanderlust.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Gegenteil von Heimweh ist Fernweh.",
+        "en": "The opposite of homesickness is wanderlust.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A1:das Lieblingsessen",
+    "term": "das Lieblingsessen",
+    "en": "favourite food, favourite dish",
+    "pos": "noun",
+    "level": "A1",
+    "gender": "das",
+    "plural": "die Lieblingsessen",
+    "ipa": "ˈliːplɪŋsˌʔɛsn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Pizza ist mein Lieblingsessen.",
+        "en": "Pizza is my favourite food.",
+        "lvl": "A1"
+      },
+      {
+        "de": "Was ist dein Lieblingsessen?",
+        "en": "What is your favourite food?",
+        "lvl": "A1"
+      }
+    ],
+    "field": "Food & drink",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:die Rolltreppe",
+    "term": "die Rolltreppe",
+    "en": "escalator",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "die",
+    "plural": "die Rolltreppen",
+    "ipa": "ˈʁɔlˌtʁɛpə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Nimm die Rolltreppe in den zweiten Stock.",
+        "en": "Take the escalator to the second floor.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Rolltreppe am Bahnhof ist kaputt.",
+        "en": "The escalator at the station is broken.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Town & travel",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:rollen",
+    "term": "rollen",
+    "en": "to roll",
+    "pos": "verb",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʁɔlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Ball rollt unter das Auto.",
+        "en": "The ball rolls under the car.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Zug rollt langsam in den Bahnhof.",
+        "en": "The train rolls slowly into the station.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:die Kröte",
+    "term": "die Kröte",
+    "en": "toad",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "die",
+    "plural": "die Kröten",
+    "ipa": "ˈkʁøːtə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Frühling wandern viele Kröten zu ihrem Teich.",
+        "en": "In spring many toads migrate to their pond.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Auf dem Weg saß eine dicke Kröte.",
+        "en": "A fat toad was sitting on the path.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Animals",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:das Eisen",
+    "term": "das Eisen",
+    "en": "iron",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "das",
+    "plural": "die Eisen",
+    "ipa": "ˈaɪ̯zn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das alte Tor ist aus Eisen.",
+        "en": "The old gate is made of iron.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Man muss das Eisen schmieden, solange es heiß ist.",
+        "en": "Strike while the iron is hot.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Objects & Materials",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:das Blei",
+    "term": "das Blei",
+    "en": "lead (the metal)",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "blaɪ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Alte Wasserrohre waren oft aus Blei.",
+        "en": "Old water pipes were often made of lead.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Blei ist ein schweres, giftiges Metall.",
+        "en": "Lead is a heavy, poisonous metal.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Objects & Materials",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:Sehr geehrte Damen und Herren",
+    "term": "Sehr geehrte Damen und Herren",
+    "en": "Dear Sir or Madam",
+    "pos": "phrase",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "zeːɐ̯ ɡəˈʔeːɐ̯tə ˈdaːmən ʊnt ˈhɛʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen meiner Bestellung.",
+        "en": "Dear Sir or Madam, I am writing to you about my order.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Einen formellen Brief beginnt man mit „Sehr geehrte Damen und Herren“.",
+        "en": "You begin a formal letter with \"Dear Sir or Madam\".",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Business Correspondence",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:die Kosten",
+    "term": "die Kosten",
+    "en": "costs, expenses",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "die",
+    "plural": "nur Plural",
+    "ipa": "ˈkɔstn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Kosten für die Reise teilen wir uns.",
+        "en": "We'll split the costs of the trip.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Firma übernimmt die Kosten für den Kurs.",
+        "en": "The company covers the costs of the course.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Money & shopping",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:eine Entscheidung treffen",
+    "term": "eine Entscheidung treffen",
+    "en": "to make a decision",
+    "pos": "phrase",
+    "level": "B1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaɪ̯nə ɛntˈʃaɪ̯dʊŋ ˈtʁɛfn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir müssen bis Freitag eine Entscheidung treffen.",
+        "en": "We have to make a decision by Friday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich will nicht allein eine Entscheidung treffen.",
+        "en": "I don't want to make a decision on my own.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Decisions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:in Betracht ziehen",
+    "term": "in Betracht ziehen",
+    "en": "to consider, take into account",
+    "pos": "phrase",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ɪn bəˈtʁaxt ˈt͡siːən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir sollten auch andere Möglichkeiten in Betracht ziehen.",
+        "en": "We should consider other options too.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Diese Möglichkeit sollten wir unbedingt in Betracht ziehen.",
+        "en": "We should definitely consider this option.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Negotiation & Argument",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:zur Sprache bringen",
+    "term": "zur Sprache bringen",
+    "en": "to raise, bring up (a topic)",
+    "pos": "phrase",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "t͡suːɐ̯ ˈʃpʁaːxə ˈbʁɪŋən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In der Sitzung will sie das Problem zur Sprache bringen.",
+        "en": "She wants to raise the problem in the meeting.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ich möchte noch einen letzten Punkt zur Sprache bringen.",
+        "en": "I would like to bring up one last point.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Negotiation & Argument",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:lauten",
+    "term": "lauten",
+    "en": "to be, to read, to go (of wording)",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈlaʊ̯tn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wie lautet Ihre neue Adresse?",
+        "en": "What is your new address?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Antwort auf diese Frage lautet: Nein.",
+        "en": "The answer to this question is: no.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:der Slogan",
+    "term": "der Slogan",
+    "en": "slogan",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "der",
+    "plural": "die Slogans",
+    "ipa": "ˈsloːɡn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Firma sucht einen neuen Slogan.",
+        "en": "The company is looking for a new slogan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Jeder kennt diesen Slogan aus der Werbung.",
+        "en": "Everyone knows this slogan from the advert.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Advertising & Consumption",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Briefing",
+    "term": "das Briefing",
+    "en": "briefing",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Briefings",
+    "ipa": null,
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Vor dem Projekt gibt es ein kurzes Briefing.",
+        "en": "There is a short briefing before the project.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Briefing hat die Chefin die Ziele erklärt.",
+        "en": "In the briefing the boss explained the goals.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Business & Workplace",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Leiterin",
+    "term": "die Leiterin",
+    "en": "head, manager, leader (woman)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "die Leiterinnen",
+    "ipa": "ˈlaɪ̯təʁɪn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie ist die Leiterin der Abteilung.",
+        "en": "She is the head of the department.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Leiterin der Schule begrüßt die neuen Eltern.",
+        "en": "The head of the school welcomes the new parents.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Work",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Lehrauftrag",
+    "term": "der Lehrauftrag",
+    "en": "teaching assignment (at a university)",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Lehraufträge",
+    "ipa": "ˈleːɐ̯ʔaʊ̯fˌtʁaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er hat einen Lehrauftrag an der Universität Leipzig.",
+        "en": "He has a teaching assignment at Leipzig University.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Für den Lehrauftrag bekommt sie nur wenig Geld.",
+        "en": "She gets very little money for the teaching assignment.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "University & Studies",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Endung",
+    "term": "die Endung",
+    "en": "ending (of a word)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "die Endungen",
+    "ipa": "ˈɛndʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Viele Nomen mit der Endung -ung sind feminin.",
+        "en": "Many nouns ending in -ung are feminine.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Achte auf die Endung des Adjektivs.",
+        "en": "Pay attention to the adjective's ending.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Suffix",
+    "term": "das Suffix",
+    "en": "suffix",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Suffixe",
+    "ipa": "ˈzʊfɪks",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Suffix -heit macht aus einem Adjektiv ein Nomen.",
+        "en": "The suffix -heit turns an adjective into a noun.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wörter mit dem Suffix -chen sind immer neutral.",
+        "en": "Words with the suffix -chen are always neuter.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Korrelation",
+    "term": "die Korrelation",
+    "en": "correlation",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Korrelationen",
+    "ipa": "kɔʁelaˈt͡si̯oːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Studie zeigt eine starke Korrelation zwischen Schlaf und Leistung.",
+        "en": "The study shows a strong correlation between sleep and performance.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Eine Korrelation beweist noch keine Ursache.",
+        "en": "A correlation does not yet prove a cause.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Academic Writing",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Kolloquium",
+    "term": "das Kolloquium",
+    "en": "colloquium",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Kolloquien",
+    "ipa": "kɔˈlɔkviʊm",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Kolloquium stellen die Doktoranden ihre Arbeit vor.",
+        "en": "In the colloquium the doctoral students present their work.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Kolloquium findet jeden Dienstag statt.",
+        "en": "The colloquium takes place every Tuesday.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "University & Studies",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Gutachter",
+    "term": "der Gutachter",
+    "en": "assessor, reviewer, expert",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Gutachter",
+    "ipa": "ˈɡuːtˌʔaxtɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Gutachter hat den Schaden am Auto geschätzt.",
+        "en": "The assessor estimated the damage to the car.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Arbeit wird von zwei Gutachtern bewertet.",
+        "en": "The thesis is assessed by two reviewers.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Academic Work",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Fragebogen",
+    "term": "der Fragebogen",
+    "en": "questionnaire",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Fragebogen / die Fragebögen",
+    "ipa": "ˈfʁaːɡəˌboːɡn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Bitte füllen Sie diesen Fragebogen aus.",
+        "en": "Please fill in this questionnaire.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Fragebogen hat zwanzig Fragen.",
+        "en": "The questionnaire has twenty questions.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Administration",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:der Physiker",
+    "term": "der Physiker",
+    "en": "physicist",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "der",
+    "plural": "die Physiker",
+    "ipa": "ˈfyːzɪkɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Albert Einstein war ein berühmter Physiker.",
+        "en": "Albert Einstein was a famous physicist.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mein Bruder arbeitet als Physiker in einem Labor.",
+        "en": "My brother works as a physicist in a laboratory.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Science",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Partikel",
+    "term": "die Partikel",
+    "en": "particle (a small word such as doch, ja, mal)",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Partikeln",
+    "ipa": "paʁˈtɪkl̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Deutschen gibt es viele Partikeln wie ja, doch und mal.",
+        "en": "German has many particles such as ja, doch and mal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Partikel mal macht eine Bitte freundlicher.",
+        "en": "The particle mal makes a request friendlier.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:das Wörtchen",
+    "term": "das Wörtchen",
+    "en": "little word",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "das",
+    "plural": "die Wörtchen",
+    "ipa": "ˈvœʁtçən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ein kleines Wörtchen kann viel verändern.",
+        "en": "One little word can change a lot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Da habe ich auch noch ein Wörtchen mitzureden.",
+        "en": "I have a say in that too.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:zärtlich",
+    "term": "zärtlich",
+    "en": "tender, affectionate",
+    "pos": "adjective",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈt͡sɛːɐ̯tlɪç",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Mutter streichelt ihr Kind zärtlich.",
+        "en": "The mother strokes her child tenderly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er hat ihr einen zärtlichen Brief geschrieben.",
+        "en": "He wrote her a tender letter.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:die Ausländerin",
+    "term": "die Ausländerin",
+    "en": "foreigner (woman)",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "die",
+    "plural": "die Ausländerinnen",
+    "ipa": "ˈaʊ̯sˌlɛndəʁɪn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Als Ausländerin braucht sie ein Visum.",
+        "en": "As a foreigner she needs a visa.",
+        "lvl": "A2"
+      },
+      {
+        "de": "In ihrem Kurs ist sie nicht die einzige Ausländerin.",
+        "en": "She is not the only foreigner in her course.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Migration & Integration",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Spitzel",
+    "term": "der Spitzel",
+    "en": "informer, spy",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Spitzel",
+    "ipa": "ˈʃpɪt͡sl̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Stasi hatte Tausende von Spitzeln.",
+        "en": "The Stasi had thousands of informers.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er war jahrelang ein Spitzel der Polizei.",
+        "en": "For years he was a police informer.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Politics & History",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:verjähren",
+    "term": "verjähren",
+    "en": "to become time-barred, to lapse",
+    "pos": "verb",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈjɛːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Tat ist inzwischen verjährt.",
+        "en": "The offence is now time-barred.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Mord verjährt in Deutschland nicht.",
+        "en": "In Germany murder is not subject to a time limit.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:die Pleite",
+    "term": "die Pleite",
+    "en": "bankruptcy; flop",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "die",
+    "plural": "die Pleiten",
+    "ipa": "ˈplaɪ̯tə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Nach der Pleite verloren alle ihre Arbeit.",
+        "en": "After the bankruptcy everyone lost their job.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Party war eine totale Pleite.",
+        "en": "The party was a total flop.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Economy & Markets",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Meldebescheinigung",
+    "term": "die Meldebescheinigung",
+    "en": "certificate of registration (of an address)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "die Meldebescheinigungen",
+    "ipa": "ˈmɛldəbəˌʃaɪ̯nɪɡʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Für das Konto brauche ich eine Meldebescheinigung.",
+        "en": "I need a certificate of registration for the account.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Meldebescheinigung bekommst du beim Bürgeramt.",
+        "en": "You get the certificate of registration at the citizens' office.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Administration",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:das Neujahr",
+    "term": "das Neujahr",
+    "en": "New Year's Day",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "ˈnɔɪ̯ˌjaːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "An Neujahr schlafen viele Leute lange.",
+        "en": "On New Year's Day many people sleep late.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Prosit Neujahr!",
+        "en": "Happy New Year!",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Pfingstmontag",
+    "term": "der Pfingstmontag",
+    "en": "Whit Monday",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Pfingstmontage",
+    "ipa": "p͡fɪŋstˈmoːntaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Pfingstmontag haben die Geschäfte geschlossen.",
+        "en": "On Whit Monday the shops are closed.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Pfingstmontag ist in Deutschland ein Feiertag.",
+        "en": "Whit Monday is a public holiday in Germany.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Ostermontag",
+    "term": "der Ostermontag",
+    "en": "Easter Monday",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Ostermontage",
+    "ipa": "ˌoːstɐˈmoːntaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Ostermontag besuchen wir meine Tante.",
+        "en": "On Easter Monday we're visiting my aunt.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Ostermontag ist ein Feiertag.",
+        "en": "Easter Monday is a public holiday.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Muttertag",
+    "term": "der Muttertag",
+    "en": "Mother's Day",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Muttertage",
+    "ipa": "ˈmʊtɐˌtaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Zum Muttertag schenke ich meiner Mutter Blumen.",
+        "en": "For Mother's Day I give my mother flowers.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Muttertag ist immer im Mai.",
+        "en": "Mother's Day is always in May.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Vatertag",
+    "term": "der Vatertag",
+    "en": "Father's Day",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Vatertage",
+    "ipa": "ˈfaːtɐˌtaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Vatertag machen viele Männer einen Ausflug.",
+        "en": "On Father's Day many men go on an outing.",
+        "lvl": "A2"
+      },
+      {
+        "de": "In Deutschland ist der Vatertag an Christi Himmelfahrt.",
+        "en": "In Germany Father's Day falls on Ascension Day.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Advent",
+    "term": "der Advent",
+    "en": "Advent",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Advente",
+    "ipa": "atˈvɛnt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Advent zünden wir jeden Sonntag eine Kerze mehr an.",
+        "en": "In Advent we light one more candle every Sunday.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Am ersten Advent backen wir Plätzchen.",
+        "en": "On the first Sunday of Advent we bake biscuits.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Adventskranz",
+    "term": "der Adventskranz",
+    "en": "Advent wreath",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Adventskränze",
+    "ipa": "atˈvɛnt͡sˌkʁant͡s",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Auf dem Adventskranz stehen vier Kerzen.",
+        "en": "There are four candles on the Advent wreath.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir haben den Adventskranz selbst gemacht.",
+        "en": "We made the Advent wreath ourselves.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Martinstag",
+    "term": "der Martinstag",
+    "en": "St Martin's Day (11 November)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Martinstage",
+    "ipa": "ˈmaʁtiːnsˌtaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Martinstag gehen die Kinder mit Laternen durch die Straßen.",
+        "en": "On St Martin's Day the children walk through the streets with lanterns.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Martinstag ist am elften November.",
+        "en": "St Martin's Day is on the eleventh of November.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:der Reformationstag",
+    "term": "der Reformationstag",
+    "en": "Reformation Day (31 October)",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "der",
+    "plural": "die Reformationstage",
+    "ipa": "ʁefɔʁmaˈt͡si̯oːnsˌtaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Reformationstag ist in Norddeutschland ein Feiertag.",
+        "en": "Reformation Day is a public holiday in northern Germany.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Am Reformationstag erinnert man an Martin Luther.",
+        "en": "On Reformation Day people remember Martin Luther.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Tag der Deutschen Einheit",
+    "term": "der Tag der Deutschen Einheit",
+    "en": "Day of German Unity (3 October)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "nur Singular",
+    "ipa": "ˈtaːk deːɐ̯ ˈdɔɪ̯t͡ʃn̩ ˈaɪ̯n̩haɪ̯t",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Tag der Deutschen Einheit haben die meisten Menschen frei.",
+        "en": "On the Day of German Unity most people have the day off.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Tag der Deutschen Einheit ist am dritten Oktober.",
+        "en": "The Day of German Unity is on the third of October.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Tag der Arbeit",
+    "term": "der Tag der Arbeit",
+    "en": "Labour Day (1 May)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Tage der Arbeit",
+    "ipa": "ˈtaːk deːɐ̯ ˈaʁbaɪ̯t",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Tag der Arbeit gibt es in vielen Städten Demonstrationen.",
+        "en": "On Labour Day there are demonstrations in many cities.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der erste Mai heißt auch Tag der Arbeit.",
+        "en": "The first of May is also called Labour Day.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:das Christkind",
+    "term": "das Christkind",
+    "en": "the Christ Child (who brings presents)",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "ˈkʁɪstˌkɪnt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In Süddeutschland bringt das Christkind die Geschenke.",
+        "en": "In southern Germany the Christ Child brings the presents.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Kinder schreiben einen Brief an das Christkind.",
+        "en": "The children write a letter to the Christ Child.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Osterhase",
+    "term": "der Osterhase",
+    "en": "Easter bunny",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Osterhasen",
+    "ipa": "ˈoːstɐˌhaːzə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Osterhase versteckt die Eier im Garten.",
+        "en": "The Easter bunny hides the eggs in the garden.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Supermarkt gibt es schon Osterhasen aus Schokolade.",
+        "en": "The supermarket already has chocolate Easter bunnies.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Tannenbaum",
+    "term": "der Tannenbaum",
+    "en": "fir tree; Christmas tree",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Tannenbäume",
+    "ipa": "ˈtanənˌbaʊ̯m",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Wochenende schmücken wir den Tannenbaum.",
+        "en": "At the weekend we're decorating the Christmas tree.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Wald stehen viele Tannenbäume.",
+        "en": "There are many fir trees in the forest.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Festivals & customs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:als ob",
+    "term": "als ob",
+    "en": "as if, as though",
+    "pos": "conjunction",
+    "level": "B1",
+    "gender": null,
+    "plural": null,
+    "ipa": "als ʔɔp",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er tut so, als ob er nichts gehört hätte.",
+        "en": "He acts as if he hadn't heard anything.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Es sieht aus, als ob es gleich regnet.",
+        "en": "It looks as if it's going to rain soon.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Connectors",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:wohingegen",
+    "term": "wohingegen",
+    "en": "whereas",
+    "pos": "conjunction",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "vohɪnˈɡeːɡn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mein Bruder liebt Sport, wohingegen ich lieber lese.",
+        "en": "My brother loves sport, whereas I prefer reading.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Norden regnet es oft, wohingegen der Süden eher trocken ist.",
+        "en": "It often rains in the north, whereas the south is rather dry.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Connectors",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ohne dass",
+    "term": "ohne dass",
+    "en": "without (doing something)",
+    "pos": "phrase",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈoːnə das",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er ist gegangen, ohne dass wir es gemerkt haben.",
+        "en": "He left without us noticing.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat mir geholfen, ohne dass ich sie darum gebeten habe.",
+        "en": "She helped me without my asking her to.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Connectors",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A1:weg",
+    "term": "weg",
+    "en": "away; gone",
+    "pos": "adverb",
+    "level": "A1",
+    "gender": null,
+    "plural": null,
+    "ipa": "vɛk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mein Schlüssel ist weg.",
+        "en": "My key is gone.",
+        "lvl": "A1"
+      },
+      {
+        "de": "Der Bus ist leider schon weg.",
+        "en": "Unfortunately the bus has already gone.",
+        "lvl": "A1"
+      }
+    ],
+    "field": "Adverbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:recht haben",
+    "term": "recht haben",
+    "en": "to be right",
+    "pos": "phrase",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ʁɛçt ˈhaːbn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie will immer recht haben.",
+        "en": "She always wants to be right.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Da könntest du recht haben.",
+        "en": "You could be right there.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Useful Phrases",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:recht",
+    "term": "recht",
+    "en": "quite, rather; right",
+    "pos": "adjective",
+    "level": "B1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ʁɛçt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er spricht schon recht gut Deutsch.",
+        "en": "He already speaks German quite well.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Hotel war recht teuer.",
+        "en": "The hotel was rather expensive.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Adverbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Stand",
+    "term": "der Stand",
+    "en": "state, level; stall, stand",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Stände",
+    "ipa": "ʃtant",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das entspricht dem aktuellen Stand der Forschung.",
+        "en": "That reflects the current state of research.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am Stand auf dem Markt kaufe ich frisches Obst.",
+        "en": "I buy fresh fruit at the stall at the market.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Pitch",
+    "term": "der Pitch",
+    "en": "pitch (a presentation to win a client)",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Pitches",
+    "ipa": null,
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Unsere Agentur hat den Pitch gegen drei Konkurrenten gewonnen.",
+        "en": "Our agency won the pitch against three competitors.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Für den Pitch beim Kunden haben wir nur zehn Minuten.",
+        "en": "We only have ten minutes for the pitch at the client’s.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Advertising & Consumption",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:einen Termin ausmachen",
+    "term": "einen Termin ausmachen",
+    "en": "to make an appointment, to arrange a time",
+    "pos": "phrase",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaɪ̯nən tɛʁˈmiːn ˈaʊ̯sˌmaxn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Kann ich bei Ihnen einen Termin ausmachen?",
+        "en": "Can I make an appointment with you?",
+        "lvl": "A2"
+      },
+      {
+        "de": "Wir sollten bald einen Termin ausmachen.",
+        "en": "We should arrange a time soon.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Useful Phrases",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:die Paketstation",
+    "term": "die Paketstation",
+    "en": "parcel locker",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "die",
+    "plural": "die Paketstationen",
+    "ipa": "paˈkeːtʃtaˌt͡si̯oːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ich hole das Paket morgen an der Paketstation ab.",
+        "en": "I’ll pick the parcel up from the parcel locker tomorrow.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Paketstation am Bahnhof ist rund um die Uhr offen.",
+        "en": "The parcel locker at the station is open round the clock.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Post & Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Wehr",
+    "term": "die Wehr",
+    "en": "defence, resistance",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Wehren",
+    "ipa": "veːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Mieter setzen sich gegen die Kündigung zur Wehr.",
+        "en": "The tenants are fighting back against the notice to quit.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie hat sich mit allen Mitteln zur Wehr gesetzt.",
+        "en": "She defended herself by every means she had.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Weh",
+    "term": "das Weh",
+    "en": "ache, pain, woe",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Wehe",
+    "ipa": "veː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ein tiefes Weh lag in ihrer Stimme.",
+        "en": "There was a deep ache in her voice.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mit Weh im Herzen nahm er Abschied von der Stadt.",
+        "en": "With an ache in his heart he said goodbye to the city.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Schild",
+    "term": "der Schild",
+    "en": "shield",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Schilde",
+    "ipa": "ʃɪlt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Wikinger trugen runde Schilde aus Holz.",
+        "en": "The Vikings carried round wooden shields.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Polizisten schützten sich mit ihren Schilden.",
+        "en": "The police officers protected themselves with their shields.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Objects & Materials",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:moin",
+    "term": "moin",
+    "en": "hi, hello (northern Germany, at any time of day)",
+    "pos": "interjection",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "mɔɪ̯n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Moin, ich bin der Neue im Team.",
+        "en": "Hi, I’m the new one on the team.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Moin! Kommst du heute mit zum Hafen?",
+        "en": "Hi! Are you coming to the harbour with us today?",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:Grüß Gott",
+    "term": "Grüß Gott",
+    "en": "hello (southern Germany and Austria)",
+    "pos": "phrase",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ɡʁyːs ɡɔt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Grüß Gott, Frau Huber, wie geht es Ihnen?",
+        "en": "Hello, Mrs Huber, how are you?",
+        "lvl": "A2"
+      },
+      {
+        "de": "In München sagt man im Laden oft Grüß Gott.",
+        "en": "In Munich people often say Grüß Gott in a shop.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:servus",
+    "term": "servus",
+    "en": "hi; bye (southern Germany and Austria, informal)",
+    "pos": "interjection",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈseɐ̯vus",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Servus, Andi, lange nicht gesehen!",
+        "en": "Hi, Andi, long time no see!",
+        "lvl": "A2"
+      },
+      {
+        "de": "Servus, bis morgen!",
+        "en": "Bye, see you tomorrow!",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:der Jänner",
+    "term": "der Jänner",
+    "en": "January (Austria)",
+    "pos": "noun",
+    "level": "A2",
+    "gender": "der",
+    "plural": "die Jänner",
+    "ipa": "ˈjɛnɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Jänner fahren wir in die Berge.",
+        "en": "In January we go to the mountains.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Kurs in Wien beginnt am 7. Jänner.",
+        "en": "The course in Vienna starts on 7 January.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Days & dates",
     "kind": "word"
   }
 ]

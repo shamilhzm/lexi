@@ -130,6 +130,20 @@
       }
     ]
   },
+  "voc:A2:Grüß Gott": {
+    "ex": [
+      {
+        "de": "Grüß Gott, Frau Huber, wie geht es Ihnen?",
+        "en": "Hello, Mrs Huber, how are you?",
+        "lvl": "A2"
+      },
+      {
+        "de": "In München sagt man im Laden oft Grüß Gott.",
+        "en": "In Munich people often say Grüß Gott in a shop.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:Gute Besserung!": {
     "def": "A phrase used to wish a sick person a quick recovery.",
     "ex": [
@@ -236,6 +250,20 @@
         "de": "Ostern fällt jedes Jahr auf ein anderes Datum.",
         "en": "Easter falls on a different date every year.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:Sehr geehrte Damen und Herren": {
+    "ex": [
+      {
+        "de": "Sehr geehrte Damen und Herren, ich schreibe Ihnen wegen meiner Bestellung.",
+        "en": "Dear Sir or Madam, I am writing to you about my order.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Einen formellen Brief beginnt man mit „Sehr geehrte Damen und Herren“.",
+        "en": "You begin a formal letter with \"Dear Sir or Madam\".",
+        "lvl": "A2"
       }
     ]
   },
@@ -2496,8 +2524,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Tritt mal dagegen!",
-        "en": "Give it a kick.",
+        "de": "Im Norden regnet es oft, im Süden dagegen scheint fast immer die Sonne.",
+        "en": "In the north it often rains; in the south, by contrast, the sun almost always shines.",
         "lvl": "B1"
       }
     ]
@@ -2985,6 +3013,20 @@
       {
         "de": "In Deutschland misst man die Temperatur in Celsius.",
         "en": "In Germany temperature is measured in Celsius.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:das Christkind": {
+    "ex": [
+      {
+        "de": "In Süddeutschland bringt das Christkind die Geschenke.",
+        "en": "In southern Germany the Christ Child brings the presents.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Kinder schreiben einen Brief an das Christkind.",
+        "en": "The children write a letter to the Christ Child.",
         "lvl": "A2"
       }
     ]
@@ -4931,6 +4973,20 @@
       }
     ]
   },
+  "voc:A2:das Neujahr": {
+    "ex": [
+      {
+        "de": "An Neujahr schlafen viele Leute lange.",
+        "en": "On New Year's Day many people sleep late.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Prosit Neujahr!",
+        "en": "Happy New Year!",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:das Neujahrsfest": {
     "def": "A celebration marking the start of the new year.",
     "ex": [
@@ -6699,6 +6755,20 @@
         "de": "Der kleine Abstellraum quoll bereits über.",
         "en": "The small storage room was already overflowing.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:der Advent": {
+    "ex": [
+      {
+        "de": "Im Advent zünden wir jeden Sonntag eine Kerze mehr an.",
+        "en": "In Advent we light one more candle every Sunday.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Am ersten Advent backen wir Plätzchen.",
+        "en": "On the first Sunday of Advent we bake biscuits.",
+        "lvl": "A2"
       }
     ]
   },
@@ -8904,6 +8974,20 @@
       }
     ]
   },
+  "voc:A2:der Hausschuh": {
+    "ex": [
+      {
+        "de": "Zu Hause trage ich immer Hausschuhe.",
+        "en": "At home I always wear slippers.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Bei Oma gibt es Hausschuhe für alle Gäste.",
+        "en": "At Grandma's there are slippers for every guest.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Heiligabend": {
     "def": "The evening of 24 December, before Christmas Day.",
     "ex": [
@@ -9084,6 +9168,20 @@
       {
         "de": "Sie arbeitet als Journalistin beim WDR.",
         "en": "She works as a journalist at the WDR.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Jänner": {
+    "ex": [
+      {
+        "de": "Im Jänner fahren wir in die Berge.",
+        "en": "In January we go to the mountains.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Kurs in Wien beginnt am 7. Jänner.",
+        "en": "The course in Vienna starts on 7 January.",
         "lvl": "A2"
       }
     ]
@@ -9272,6 +9370,20 @@
       {
         "de": "In Kirschen ist ein Kern.",
         "en": "Cherries have stones in them.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Kinderwagen": {
+    "ex": [
+      {
+        "de": "Sie schiebt den Kinderwagen durch den Park.",
+        "en": "She pushes the pram through the park.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Bus ist Platz für zwei Kinderwagen.",
+        "en": "There is room for two prams on the bus.",
         "lvl": "A2"
       }
     ]
@@ -10204,6 +10316,34 @@
       }
     ]
   },
+  "voc:A2:der Muttertag": {
+    "ex": [
+      {
+        "de": "Zum Muttertag schenke ich meiner Mutter Blumen.",
+        "en": "For Mother's Day I give my mother flowers.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Muttertag ist immer im Mai.",
+        "en": "Mother's Day is always in May.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Mülleimer": {
+    "ex": [
+      {
+        "de": "Wirf das bitte in den Mülleimer.",
+        "en": "Please throw that in the bin.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Mülleimer in der Küche ist schon wieder voll.",
+        "en": "The kitchen bin is full again.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Nachbar": {
     "def": "female: die Nachbarin",
     "ex": [
@@ -10488,6 +10628,34 @@
         "de": "Am Originalschauplatz zu drehen wirkt glaubwürdiger als im Studio.",
         "en": "Filming at the original location feels more credible than in the studio.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:der Osterhase": {
+    "ex": [
+      {
+        "de": "Der Osterhase versteckt die Eier im Garten.",
+        "en": "The Easter bunny hides the eggs in the garden.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Supermarkt gibt es schon Osterhasen aus Schokolade.",
+        "en": "The supermarket already has chocolate Easter bunnies.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Ostermontag": {
+    "ex": [
+      {
+        "de": "Am Ostermontag besuchen wir meine Tante.",
+        "en": "On Easter Monday we're visiting my aunt.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Ostermontag ist ein Feiertag.",
+        "en": "Easter Monday is a public holiday.",
+        "lvl": "A2"
       }
     ]
   },
@@ -11237,6 +11405,20 @@
         "de": "Echter Schmuck behält über die Jahre seinen Wert.",
         "en": "Real jewellery keeps its value over the years.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:der Schneemann": {
+    "ex": [
+      {
+        "de": "Die Kinder bauen im Garten einen Schneemann.",
+        "en": "The children are building a snowman in the garden.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Schneemann hat eine Karotte als Nase.",
+        "en": "The snowman has a carrot for a nose.",
+        "lvl": "A2"
       }
     ]
   },
@@ -12113,6 +12295,20 @@
       }
     ]
   },
+  "voc:A2:der Tannenbaum": {
+    "ex": [
+      {
+        "de": "Am Wochenende schmücken wir den Tannenbaum.",
+        "en": "At the weekend we're decorating the Christmas tree.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Wald stehen viele Tannenbäume.",
+        "en": "There are many fir trees in the forest.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Tausch": {
     "def": "exchange, barter (an exchange of one item for another of equal value)",
     "ex": [
@@ -12376,6 +12572,20 @@
       }
     ]
   },
+  "voc:A2:der Turnschuh": {
+    "ex": [
+      {
+        "de": "Für den Sportunterricht brauchst du Turnschuhe.",
+        "en": "You need trainers for PE.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Er trägt fast immer weiße Turnschuhe.",
+        "en": "He almost always wears white trainers.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Typ": {
     "def": "A kind or sort; also an informal word for a guy.",
     "ex": [
@@ -12590,6 +12800,20 @@
       {
         "de": "Im April waren nicht viele Urlauber auf der Insel.",
         "en": "There weren't many visitors spending their vacations on the island in April.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Vatertag": {
+    "ex": [
+      {
+        "de": "Am Vatertag machen viele Männer einen Ausflug.",
+        "en": "On Father's Day many men go on an outing.",
+        "lvl": "A2"
+      },
+      {
+        "de": "In Deutschland ist der Vatertag an Christi Himmelfahrt.",
+        "en": "In Germany Father's Day falls on Ascension Day.",
         "lvl": "A2"
       }
     ]
@@ -13949,6 +14173,20 @@
         "de": "Auslandserfahrung wird von vielen Arbeitgebern geschätzt.",
         "en": "Experience abroad is valued by many employers.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:die Ausländerin": {
+    "ex": [
+      {
+        "de": "Als Ausländerin braucht sie ein Visum.",
+        "en": "As a foreigner she needs a visa.",
+        "lvl": "A2"
+      },
+      {
+        "de": "In ihrem Kurs ist sie nicht die einzige Ausländerin.",
+        "en": "She is not the only foreigner in her course.",
+        "lvl": "A2"
       }
     ]
   },
@@ -17240,6 +17478,20 @@
       }
     ]
   },
+  "voc:A2:die Kosten": {
+    "ex": [
+      {
+        "de": "Die Kosten für die Reise teilen wir uns.",
+        "en": "We'll split the costs of the trip.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Firma übernimmt die Kosten für den Kurs.",
+        "en": "The company covers the costs of the course.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Krankenkasse": {
     "def": "health insurance company",
     "ex": [
@@ -17935,7 +18187,7 @@
     ]
   },
   "voc:A2:die Marke": {
-    "def": "mark (like trade mark), brand",
+    "def": "A brand or make of goods; also a mark or level that is reached, and a stamp or token (Briefmarke, Essensmarke).",
     "ex": [
       {
         "de": "Welche Marke ist das?",
@@ -18521,6 +18773,20 @@
       {
         "de": "Bitte geben Sie Ihre PIN ein und drücken Sie grün.",
         "en": "Please enter your PIN and press green.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Paketstation": {
+    "ex": [
+      {
+        "de": "Ich hole das Paket morgen an der Paketstation ab.",
+        "en": "I’ll pick the parcel up from the parcel locker tomorrow.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Paketstation am Bahnhof ist rund um die Uhr offen.",
+        "en": "The parcel locker at the station is open round the clock.",
         "lvl": "A2"
       }
     ]
@@ -19300,6 +19566,20 @@
       }
     ]
   },
+  "voc:A2:die Rolltreppe": {
+    "ex": [
+      {
+        "de": "Nimm die Rolltreppe in den zweiten Stock.",
+        "en": "Take the escalator to the second floor.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Rolltreppe am Bahnhof ist kaputt.",
+        "en": "The escalator at the station is broken.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Route": {
     "def": "The way you take to get from one place to another.",
     "ex": [
@@ -19906,6 +20186,20 @@
       }
     ]
   },
+  "voc:A2:die Sonnenblume": {
+    "ex": [
+      {
+        "de": "Im Sommer blühen auf dem Feld Sonnenblumen.",
+        "en": "In summer, sunflowers bloom in the field.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Sie hat mir eine Sonnenblume geschenkt.",
+        "en": "She gave me a sunflower.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Sonnenbrille": {
     "ex": [
       {
@@ -20465,6 +20759,21 @@
         "de": "Du kannst zu jeder Tageszeit anrufen.",
         "en": "You can call at any time of day.",
         "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Taschenlampe": {
+    "def": "A small portable electric light.",
+    "ex": [
+      {
+        "de": "Gib mir die Taschenlampe.",
+        "en": "Give the flashlight to me.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Hast du deine Taschenlampe?",
+        "en": "Do you have your flashlight?",
+        "lvl": "C1"
       }
     ]
   },
@@ -22738,6 +23047,20 @@
         "de": "Sie hat den Beruf der Köchin erlernt.",
         "en": "She trained as a cook.",
         "lvl": "B1"
+      }
+    ]
+  },
+  "voc:A2:einen Termin ausmachen": {
+    "ex": [
+      {
+        "de": "Kann ich bei Ihnen einen Termin ausmachen?",
+        "en": "Can I make an appointment with you?",
+        "lvl": "A2"
+      },
+      {
+        "de": "Wir sollten bald einen Termin ausmachen.",
+        "en": "We should arrange a time soon.",
+        "lvl": "A2"
       }
     ]
   },
@@ -26097,6 +26420,20 @@
       }
     ]
   },
+  "voc:A2:moin": {
+    "ex": [
+      {
+        "de": "Moin, ich bin der Neue im Team.",
+        "en": "Hi, I’m the new one on the team.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Moin! Kommst du heute mit zum Hafen?",
+        "en": "Hi! Are you coming to the harbour with us today?",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:monatlich": {
     "def": "Happening once a month or every month.",
     "ex": [
@@ -27153,6 +27490,20 @@
       }
     ]
   },
+  "voc:A2:recht haben": {
+    "ex": [
+      {
+        "de": "Sie will immer recht haben.",
+        "en": "She always wants to be right.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Da könntest du recht haben.",
+        "en": "You could be right there.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:reden": {
     "def": "To talk with someone, less formal and less prepared than sprechen.",
     "ex": [
@@ -27390,6 +27741,20 @@
         "de": "Der Umzug bedeutete einen riesigen organisatorischen Aufwand.",
         "en": "The move meant a huge organisational effort.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:rollen": {
+    "ex": [
+      {
+        "de": "Der Ball rollt unter das Auto.",
+        "en": "The ball rolls under the car.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Zug rollt langsam in den Bahnhof.",
+        "en": "The train rolls slowly into the station.",
+        "lvl": "A2"
       }
     ]
   },
@@ -28037,6 +28402,20 @@
       {
         "de": "Der Kellner serviert den Kaffee.",
         "en": "The waiter serves the coffee.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:servus": {
+    "ex": [
+      {
+        "de": "Servus, Andi, lange nicht gesehen!",
+        "en": "Hi, Andi, long time no see!",
+        "lvl": "A2"
+      },
+      {
+        "de": "Servus, bis morgen!",
+        "en": "Bye, see you tomorrow!",
         "lvl": "A2"
       }
     ]
@@ -29143,7 +29522,7 @@
     ]
   },
   "voc:A2:stecken": {
-    "def": "to stick; to be stuck; to be hiding (by location or causally behind something)",
+    "def": "To put something into something else; also, to be stuck, or simply to be somewhere (Wo steckst du?).",
     "ex": [
       {
         "de": "Er blieb stecken.",
@@ -29151,8 +29530,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Wir stecken fest.",
-        "en": "We're stuck.",
+        "de": "Er steckt den Schlüssel ins Schloss.",
+        "en": "He puts the key in the lock.",
         "lvl": "A2"
       }
     ]
