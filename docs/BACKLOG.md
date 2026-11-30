@@ -36,8 +36,8 @@
 >    re-probed (`node scripts/probe/stories.ts <unit>`). · L
 > 3. **Not yet driven on the simulator:** the unit page and a chapter at an
 >    accessibility text size; Heute's Kurs band after the split. A chapter opened
->    offline after a deploy does not need driving: it fails, for the reason in item 6.
->    · S · 📱
+>    offline after a deploy opens since item 6, checked in the pane on a staged deploy
+>    and not yet on the simulator. · S · 📱
 > 4. **Reader misreadings the chapters had to write around** (`lib/matcher.ts`; each
 >    fix gets a test in `matcher.test.ts` and a re-run of `lib/golden/annotate.txt`).
 >    Each was checked this session by running the sentence through `coverageOf`.
@@ -71,27 +71,17 @@
 >    *der Spitzel*, *verjähren*, and the noun *die Pleite*. Without the noun card,
 >    *die Kosten* is read as the verb *kosten*. Once a card lands, the chapter that
 >    avoided it can use it. · M
-> 6. **Every deploy deletes the course from the worker's cache.** Measured 2026-11-29:
->    two builds that differ only in `LEXI_BUILD_SHA` rename 15 of 32 assets, the entry
->    and `Kurs` among them, because `__BUILD_SHA__` is compiled into the entry and a
->    chunk that imports a renamed chunk is renamed. The seven chapter and film chunks
->    keep their names, but only the new `Kurs` chunk names them, and no cache holds it
->    when the shell lands, so `adoptShell` deletes them. A learner who was online for
->    the deploy and offline after it cannot open Kurs until they are online again (the
->    Exam chunk's papers go the same way). Three fixes, in rising cost:
->    - The sha moves out of the entry into `index.html`. A deploy that changes no code
->      then renames nothing, but a code deploy still renames `Kurs`.
->    - The worker refreshes what the learner had. When the shell lands, a named chunk
->      that is not cached, whose name stem (`Kurs-`, `a1-`) was cached under the old
->      build, is fetched. That is about 200 KB gzipped for a learner who used the course and
->      nothing for one who never opened it, so it keeps the worker's rule ("a learner
->      who never opens Settings never pays for it").
->    - The course is fetched at install for everyone: 145 KB gzipped plus the Kurs
->      chunk, on every deploy, against that rule.
->
->    The comment *A chunk named by a chunk* in `public/sw.js` overstates the fix that
->    shipped and is rewritten with whichever lands, and the test gets a fixture where
->    the naming chunk is renamed. The Site Reliability Lead decides. · S
+> 6. ~~**Every deploy deletes the course from the worker's cache.**~~ ✅ Built
+>    2026-11-30, not deployed: the worker fetches what the learner held, renamed
+>    (CHANGELOG 2026-11-30). Measured on real builds, a learner who opened Kurs keeps all
+>    8 course files through a deploy for 65.7 KB gzipped (80.1 KB when a chapter
+>    changed), and one who never opened it pays nothing. Still open, and smaller:
+>    - **The sha moves out of the entry into `index.html`.** `__BUILD_SHA__` and
+>      `__BUILD_TIME__` are compiled into the entry, so every deploy renames it and the
+>      15 files that import it. With the stamp in the shell, a deploy that changes no
+>      code renames nothing and costs no learner the 275.2 KB entry or the refresh.
+>      `BUILD` in `lib/build.ts` is the one reader, behind the version check, the
+>      offline pack's staleness and error reports. · S
 >
 > ---
 >

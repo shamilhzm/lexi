@@ -311,7 +311,10 @@ describe('the cache holds one build, and all of it', () => {
   const SHELL = (js: string, css: string) =>
     `<!doctype html><script type="module" crossorigin src="/assets/${js}"></script>` +
     `<link rel="stylesheet" crossorigin href="/assets/${css}">`;
-  const CSS = 'body{font-family:x}@font-face{src:url(/assets/bricolage-grotesque-var-DihXLNYH.woff2)}';
+  // The paper grain is the real stylesheet's trap: an SVG in a data URI whose own
+  // `url(%23n)` resolves to `assets/%23n`, a file that does not exist.
+  const CSS = 'body{font-family:x}@font-face{src:url(/assets/bricolage-grotesque-var-DihXLNYH.woff2)}' +
+    `.grain{background:url("data:image/svg+xml,%3Csvg%3E%3Cfilter id='n'/%3E%3Crect filter='url(%23n)'/%3E%3C/svg%3E")}`;
   const ENTRY = 'import("./Settings-zumihNS4.js");const d=["assets/ArticleLayer-D5ZsCXgN.js"];';
 
   /** A server holding one build: its shell, entry, stylesheet, font and data. */
@@ -340,8 +343,9 @@ describe('the cache holds one build, and all of it', () => {
       '/assets/bricolage-grotesque-var-DihXLNYH.woff2', '/data/cards.pack.json', '/data/sectors.json', '/data/freq.json']) {
       expect(keys).toContain(`${ORIGIN}${f}`);
     }
-    // Lazy chunks are named but never fetched ahead.
+    // Lazy chunks are named but never fetched ahead, and a data URI names no file.
     expect(sw.fetches).not.toContain(`${ORIGIN}/assets/Settings-zumihNS4.js`);
+    expect(sw.fetches.filter((u) => u.includes('%23'))).toEqual([]);
   });
 
   it('an extra that cannot be fetched never fails the install', async () => {
@@ -393,6 +397,88 @@ describe('the cache holds one build, and all of it', () => {
     expect(assets).not.toContain(`${ORIGIN}/assets/a1-OLDchunk1.js`);
     // c2 was named but never cached: it stays unfetched.
     expect(sw.fetches).not.toContain(`${ORIGIN}/assets/c2-B191QFDg.js`);
+  });
+
+  // What the test above missed (LESSONS, *A fixture that keeps a name proves nothing
+  // about a deploy*): a real deploy renames the entry *and* Kurs, because the build
+  // stamp is compiled into the entry and Kurs imports it. The chapters keep their
+  // names, but the one file that names them is the new Kurs, which nobody holds yet.
+  const js = (text: string) => basic(new Response(text, { headers: { 'Content-Type': 'text/javascript' } }));
+  const DEPLOY = {
+    ...BUILD_2,
+    '/assets/index-NEWentry.js': 'import("./Kurs-NEWkurs1.js");import("./Settings-zumihNS4.js");' +
+      'import("./Tuer-NEWtuer1.js");import("./Tuer-NEWtuer2.js");import("./index-NEWlazy1.js");',
+    '/assets/Kurs-NEWkurs1.js': 'import("./a1-Q_uws24X.js");import("./a2-NEWa2xxx.js");' +
+      'import("./films-DBcSYUID.js");import("./c2-B191QFDg.js");',
+    '/assets/a1-Q_uws24X.js': 'export const A1=[]',
+    '/assets/a2-NEWa2xxx.js': 'export const A2=[]',
+    '/assets/films-DBcSYUID.js': 'export const FILMS=[]',
+    '/assets/c2-B191QFDg.js': 'export const C2=[]',
+    '/assets/Settings-zumihNS4.js': '', '/assets/index-NEWlazy1.js': '',
+    '/assets/Tuer-NEWtuer1.js': '', '/assets/Tuer-NEWtuer2.js': '',
+  };
+  /** A learner on the outgoing build: its boot set and font, plus whatever else they opened. */
+  function learner(sw: ReturnType<typeof load>, opened: Record<string, string>) {
+    sw.cache.store.set('./index.html', basic(new Response(SHELL('index-OLDentry.js', 'index-OLDstyle.css'),
+      { headers: { ETag: '"b1"', 'Content-Type': 'text/html' } })));
+    const files = { 'index-OLDentry.js': 'import("./Kurs-OLDkurs1.js");import("./Tuer-OLDtuer1.js")',
+      'index-OLDstyle.css': CSS, 'bricolage-grotesque-var-DihXLNYH.woff2': 'font', ...opened };
+    for (const [f, text] of Object.entries(files)) sw.cache.store.set(`${ORIGIN}/assets/${f}`, js(text));
+  }
+  const COURSE = {
+    'Kurs-OLDkurs1.js': 'import("./a1-Q_uws24X.js");import("./a2-OLDa2xxx.js");import("./films-DBcSYUID.js")',
+    'a1-Q_uws24X.js': 'export const A1=[]', 'a2-OLDa2xxx.js': 'export const A2=[]', 'films-DBcSYUID.js': 'export const FILMS=[]',
+  };
+  const names = (urls: string[]) => urls.filter((u) => u.includes('/assets/')).map((u) => u.split('/assets/')[1]).sort();
+
+  it('a deploy that renames Kurs fetches the new Kurs and the changed chapter, and keeps the rest of the course', async () => {
+    const sw = load(server(DEPLOY));
+    learner(sw, COURSE);
+    await sw.request('/', { mode: 'navigate' });
+    await sw.settle();
+    expect(names(await sw.cache.keys())).toEqual(names([
+      'index-NEWentry.js', 'index-NEWstyle.css', 'bricolage-grotesque-var-DihXLNYH.woff2',
+      'Kurs-NEWkurs1.js', 'a1-Q_uws24X.js', 'a2-NEWa2xxx.js', 'films-DBcSYUID.js',
+    ].map((f) => `${ORIGIN}/assets/${f}`)));
+    // Fetched: the boot set, the renamed Kurs, the changed chapter. Not c2, which the
+    // learner never held, nor Settings, which they never opened.
+    expect(names(sw.fetches)).toEqual(names([
+      'index-NEWentry.js', 'index-NEWstyle.css', 'Kurs-NEWkurs1.js', 'a2-NEWa2xxx.js',
+    ].map((f) => `${ORIGIN}/assets/${f}`)));
+  });
+
+  it('a learner who never opened the course is sent none of it', async () => {
+    const sw = load(server(DEPLOY));
+    learner(sw, {});
+    await sw.request('/', { mode: 'navigate' });
+    await sw.settle();
+    expect(names(sw.fetches)).toEqual(names([`${ORIGIN}/assets/index-NEWentry.js`, `${ORIGIN}/assets/index-NEWstyle.css`]));
+  });
+
+  // `index.js` had one copy, the old entry, and the new entry fills it: the lazy
+  // `index-NEWlazy1.js` is not fetched on its account. `Tuer.js` had one copy and the
+  // new build names two, so which replaces it cannot be told, and neither is fetched.
+  it('a stem keeps as many copies as it had, and guesses at none', async () => {
+    const sw = load(server(DEPLOY));
+    learner(sw, { 'Tuer-OLDtuer1.js': 'export const T=1' });
+    await sw.request('/', { mode: 'navigate' });
+    await sw.settle();
+    expect(names(sw.fetches)).toEqual(names([`${ORIGIN}/assets/index-NEWentry.js`, `${ORIGIN}/assets/index-NEWstyle.css`]));
+  });
+
+  // The connection drops between the shell and the new Kurs. Pruning now would take
+  // the course from a learner at the moment they are about to be offline.
+  it('an adopt that cannot fetch a replacement deletes nothing', async () => {
+    const { '/assets/Kurs-NEWkurs1.js': _missing, ...partial } = DEPLOY;
+    void _missing;
+    const sw = load(server(partial));
+    learner(sw, COURSE);
+    await sw.request('/', { mode: 'navigate' });
+    await sw.settle();
+    expect(sw.deletes).toEqual([]);
+    const held = names(await sw.cache.keys());
+    for (const f of Object.keys(COURSE)) expect(held).toContain(f);
+    expect(held).toContain('index-NEWentry.js');
   });
 
   it('an unchanged shell prunes nothing', async () => {

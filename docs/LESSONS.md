@@ -2904,3 +2904,17 @@ planning to check the cache across the deploy that shipped `9212ebe`, which went
 tested because the fix is harmless (it only ever keeps more). **Rule:** a claim about
 what survives a deploy is measured on two real builds (`LEXI_BUILD_SHA=a` and `=b`,
 then compare `dist/assets`), not on a fixture that assumes the answer.
+
+## A failure that was always ignored is already happening *(added 2026-11-30)*
+
+**Believed:** while building the refresh for the entry above, an adopt that could not
+fetch a file was a rare event (a connection dropping half-way), so it could safely mean
+"delete nothing this time". All 30 worker tests passed, and each new one failed against
+the old worker or a mutant. **True:** every adopt already fails a fetch. The paper grain
+is an SVG inside a data URI in the stylesheet, and its own `filter='url(%23n)'` matched
+`assetRefs`, resolved to `assets/%23n`, and was fetched as if it were a font, a 404
+every time, ignored. With the new rule the worker would never have pruned again. The
+fixtures' stylesheet had no data URI. The two-build run of the previous entry's rule
+caught it before anything was committed. **Rule:** before an ignored failure gets a
+consequence, count how often it already happens on a real build. Nothing was watching
+it, so it may never have stopped happening.

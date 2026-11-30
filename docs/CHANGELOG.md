@@ -11,6 +11,60 @@ it is already built.
 
 ---
 
+### 2026-11-30 · The course survives a deploy: the worker fetches what the learner held, renamed
+
+**Not deployed.** Built on the owner's word as the second fix of BACKLOG, *The course as
+a place to stay*, item 6.
+
+**The board, convened** (BOARD.md). Standard: `public/sw.js` is the Site Reliability
+Lead's, and its tests the Lead Engineer's and QA Lead's. People & Development first for
+the mistake caught on the way (below).
+
+**What was wrong.** The build stamp is compiled into the entry, so a deploy renames the
+entry and every chunk that imports it: 15 of 32 files on two builds that differ only in
+their sha, `Kurs` and `Exam` among them. The worker kept what it could reach through
+copies it held, and no cache holds the new `Kurs` chunk when its shell lands, so every
+chapter and film behind it was deleted. A learner online for a deploy and offline after
+it could not open the course, and Exam's practice papers went the same way.
+
+**What the worker does now.** When a new shell lands, a file it names that the cache
+lacks is fetched if the learner held a file of the same name stem that the build no
+longer names. The new `Kurs` replaces the old, is read, and keeps the chapters it names,
+and a chapter that changed is fetched too. Each stem keeps as many copies as it had, so
+the new entry fills the old entry's place and a lazy chunk the learner never opened is
+not fetched on its account. Where one old file meets two new ones, nothing is guessed.
+An adopt that could not fetch what it went for deletes nothing.
+
+**Measured on three real builds** (two that differ only in their sha, and a third with
+one chapter changed), gzipped, beyond the 275.2 KB entry every learner fetches at every
+deploy:
+
+| The learner had | Fetched by the refresh | Course files kept |
+|---|---|---|
+| never opened Kurs | nothing | — |
+| opened Kurs | 6 files, 65.7 KB (7, 80.1 KB with the chapter changed) | 8 of 8 (0 before) |
+| opened everything | 14 files, 121.4 KB (15, 135.9 KB) | 8 of 8 (0 before) |
+
+Then in the browser pane, on a local server switched from one build to the other: the
+learner opened Kurs, the deploy landed while they read the feed, the server was
+stopped, and a cold reload opened the A1 page and Kapitel 1 from the cache.
+
+**Found on the way: a request that 404'd on every adopt.** The paper grain is an SVG
+in a data URI, and its own `filter='url(%23n)'` was read as a file in `assets/`,
+fetched, and ignored. Under the new rule it would have stopped the worker pruning for
+good. The fixtures had no data URI, and only the two-build run caught it. `assetRefs`
+now takes a hashed name only (LESSONS, *A failure that was always ignored is already
+happening*).
+
+**Tests.** `sw.test.ts` has 30: four new ones on a fixture whose naming chunk is
+renamed, and the fixture stylesheet now carries the grain. Each new test fails against
+the old worker or a mutant of the new one (a stem that fetches every match, a prune
+that runs anyway, `assetRefs` without the hashed-name test).
+
+**Not covered.** The deploy that ships this is adopted by the outgoing worker, which can
+evict the course one last time. And the sha still sits in the entry, so a deploy that
+changes no code still costs every learner the entry and the refresh (BACKLOG item 6).
+
 ### 2026-11-28 · The course becomes a place to stay: every card, one serial, five parts a unit, and C1's three routes
 
 **Live as `9212ebe`** (2026-11-29), pushed to `main` on the owner's word after the

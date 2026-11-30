@@ -67,22 +67,38 @@ const HASHED = /[\w.-]+-[\w-]{8}\.(?:js|css|woff2?)/g;
 const scopeUrl = () => (self.registration && self.registration.scope) || `${self.location.origin}/`;
 const isAsset = (url) => new URL(url, scopeUrl()).pathname.includes('/assets/');
 
-/** `src="…"`, `href="…"` and `url(…)` references into `assets/`, resolved. */
+/** `src="…"`, `href="…"` and `url(…)` references to files Vite emitted into
+ *  `assets/`, resolved. Only a hashed name is a file: the paper grain is an SVG in a
+ *  data URI whose own `filter='url(%23n)'` resolves to `assets/%23n`, which every
+ *  adopt fetched, 404'd and ignored until the 2026-11-30 refresh gave a failed fetch
+ *  a meaning (LESSONS, *A failure that was always ignored is already happening*). */
 function assetRefs(text, base) {
   const out = new Set();
   for (const m of text.matchAll(/(?:src=|href=|url\()["']?([^"')\s>]+)/g)) {
     let u;
     try { u = new URL(m[1], base); } catch { continue; }
-    if (u.origin === self.location.origin && isAsset(u.href)) out.add(u.href);
+    if (u.origin === self.location.origin && isAsset(u.href) && /-[\w-]{8}\.\w+$/.test(u.pathname)) out.add(u.href);
   }
   return [...out];
+}
+
+/** `…/assets/Kurs-BCQ-_7lc.js` → `Kurs.js`: what a file is called in every build. */
+function stemOf(url) {
+  const m = /([\w.-]+)-[\w-]{8}\.(js|css|woff2?)$/.exec(new URL(url, scopeUrl()).pathname);
+  return m ? `${m[1]}.${m[2]}` : null;
+}
+
+/** A usable cached copy, or null. An SPA fallback page is not a copy. */
+async function held(cache, url) {
+  const hit = await cache.match(url);
+  return hit && !(hit.headers.get('Content-Type') || '').includes('text/html') ? hit : null;
 }
 
 /** The cached copy, or a fresh one put into the cache. Null when the network has
  *  nothing usable — never an SPA fallback page (see `isSpaFallback`). */
 async function cacheCopy(cache, url) {
-  const hit = await cache.match(url);
-  if (hit && !(hit.headers.get('Content-Type') || '').includes('text/html')) return hit;
+  const hit = await held(cache, url);
+  if (hit) return hit;
   let res;
   try { res = await fetch(url); } catch { return null; }
   if (!res.ok || res.type !== 'basic' || (res.headers.get('Content-Type') || '').includes('text/html')) return null;
@@ -110,10 +126,22 @@ async function cacheCopy(cache, url) {
  *  name — directly, or from its entry script and stylesheet — is deleted.
  *
  *  *A chunk named by a chunk* (2026-11-29). The course's chapters and films are
- *  chunks the Kurs chunk names, not the entry, so every deploy pruned them, even
- *  when they had not changed, and a learner offline after it could open a unit
- *  and not read it. A kept chunk that is cached is read for the chunks *it* names,
- *  as far down as they go. Still nothing is fetched ahead.
+ *  chunks the Kurs chunk names, not the entry. A kept chunk that is cached is read
+ *  for the chunks *it* names, as far down as they go. That alone kept nothing
+ *  across a real deploy: the build stamp is compiled into the entry, so a deploy
+ *  renames the entry and every chunk that imports it (15 of 32 files, Kurs and
+ *  Exam among them), and the new Kurs chunk is never cached when its shell lands.
+ *  The walk stopped there, and the chapters behind it were pruned.
+ *
+ *  *What the learner held, renamed* (2026-11-30). So a file the new build names
+ *  and the cache lacks is fetched when the learner held a file of the same name
+ *  stem that the build no longer names: `Kurs-<new>.js` replaces `Kurs-<old>.js`,
+ *  is read, and keeps the chapters it names (`replacements`). A learner who never
+ *  opened the course still never pays for it. One who did pays for the renamed
+ *  files once, in the background, instead of losing them offline. And an adopt
+ *  that could not fetch what it went for deletes nothing: a connection that drops
+ *  half-way is the moment a learner most needs what they had. The next shell's
+ *  adopt prunes it.
  *
  *  A lazy chunk of the *outgoing* build that is still running can be pruned out
  *  from under it. It then misses, the server 404s, `asset()` drops the shell, and
@@ -121,41 +149,85 @@ async function cacheCopy(cache, url) {
  *  same place the version check would have taken it. */
 async function adoptShell(cache, html) {
   const shellUrl = new URL(INDEX, scopeUrl()).href;
+  // What the learner holds of the outgoing build, counted by name stem.
+  const had = new Map();
+  for (const req of await cache.keys()) {
+    const url = typeof req === 'string' ? req : req.url;
+    const stem = isAsset(url) && stemOf(url);
+    if (stem) had.set(stem, (had.get(stem) || 0) + 1);
+  }
   const keep = new Set();
   const read = new Set();
+  let short = false; // something this adopt went for could not be fetched
   for (const url of assetRefs(html, shellUrl)) {
     keep.add(url);
     read.add(url);
     const res = await cacheCopy(cache, url);
-    if (!res) continue;
+    if (!res) { short = true; continue; }
     const text = await res.clone().text();
     if (url.endsWith('.css')) {
-      for (const font of assetRefs(text, url)) { keep.add(font); await cacheCopy(cache, font); }
+      for (const font of assetRefs(text, url)) {
+        keep.add(font);
+        if (!(await cacheCopy(cache, font))) short = true;
+      }
     }
     // Chunks this build may ask for later: kept if a copy happens to be cached,
     // never fetched ahead — a learner who never opens Settings never pays for it.
     for (const m of text.matchAll(HASHED)) keep.add(new URL(m[0], url).href);
   }
-  // …and the chunks those chunks name, read only from copies already cached.
-  const queue = [...keep].filter((u) => u.endsWith('.js') && !read.has(u));
+  const tried = new Set();
+  let queue = [...keep].filter((u) => u.endsWith('.js') && !read.has(u));
   while (queue.length) {
-    const url = queue.pop();
-    if (read.has(url)) continue;
-    read.add(url);
-    const hit = await cache.match(url);
-    if (!hit || (hit.headers.get('Content-Type') || '').includes('text/html')) continue;
-    const text = await hit.clone().text();
-    for (const m of text.matchAll(HASHED)) {
-      const named = new URL(m[0], url).href;
-      if (keep.has(named)) continue;
-      keep.add(named);
-      if (named.endsWith('.js')) queue.push(named);
+    // The chunks those chunks name, read from copies already held…
+    while (queue.length) {
+      const url = queue.pop();
+      if (read.has(url)) continue;
+      const hit = await held(cache, url);
+      if (!hit) continue;
+      read.add(url);
+      for (const m of (await hit.clone().text()).matchAll(HASHED)) {
+        const named = new URL(m[0], url).href;
+        if (keep.has(named)) continue;
+        keep.add(named);
+        if (named.endsWith('.js')) queue.push(named);
+      }
+    }
+    // …then the renamed files the learner held, fetched, and read in turn.
+    queue = await replacements(cache, had, keep, tried);
+    for (const url of queue) {
+      tried.add(url);
+      if (!(await cacheCopy(cache, url))) short = true;
     }
   }
+  if (short) return;
   for (const req of await cache.keys()) {
     const url = typeof req === 'string' ? req : req.url;
     if (isAsset(url) && !keep.has(url)) await cache.delete(req);
   }
+}
+
+/** **The files this build renamed that the learner held**, to fetch now: named by
+ *  the build, missing from the cache, of a name stem the learner held a copy of.
+ *
+ *  Each stem keeps as many copies as it had. `index.js` had one, the outgoing
+ *  entry, and the new entry (fetched as the boot set) already fills it, so a lazy
+ *  `index-….js` the learner never opened is not fetched on the entry's account.
+ *  Where the files wanted outnumber the copies missing, which one replaces which
+ *  cannot be told, and none is fetched: a lazy chunk still arrives on first use. */
+async function replacements(cache, had, keep, tried) {
+  const holding = new Map();
+  const wanted = new Map();
+  for (const url of keep) {
+    const stem = stemOf(url);
+    if (!stem || !had.has(stem)) continue;
+    if (await held(cache, url)) holding.set(stem, (holding.get(stem) || 0) + 1);
+    else if (!tried.has(url)) wanted.set(stem, [...(wanted.get(stem) || []), url]);
+  }
+  const out = [];
+  for (const [stem, urls] of wanted) {
+    if (urls.length <= had.get(stem) - (holding.get(stem) || 0)) out.push(...urls);
+  }
+  return out;
 }
 
 self.addEventListener('install', (e) => {
