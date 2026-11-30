@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import { rmSync, readFileSync } from 'node:fs';
@@ -11,8 +11,8 @@ import { packCards } from './src/data/pack.ts';
  *
  *  There was no way to tell whether the app on a phone was the build you just
  *  deployed — the service worker serves an offline-first shell, so "did my fix
- *  land?" was answered by reloading and hoping. Baked in at build time and read
- *  back by Settings.
+ *  land?" was answered by reloading and hoping. Written into `index.html` at build
+ *  time (`buildStamp`, below) and read back by `lib/build.ts`.
  *
  *  Vercel exposes the commit in the environment; a local build asks git; neither
  *  is fatal, because a stamp that fails the build is worse than a stamp that says
@@ -51,6 +51,21 @@ const versionStamp = {
       source: JSON.stringify({ sha: buildSha, builtAt: buildTime }) + '\n',
     });
   },
+};
+
+/** The stamp goes in the shell, not the bundle (2026-11-30). It was a `define`, compiled
+ *  into the entry, so every build renamed the entry and the 14 chunks that import it,
+ *  and a deploy that changed no code cost every learner the 275 KB entry and the worker
+ *  a refresh of everything else they held. `index.html` is fetched on every deploy
+ *  anyway, and the stamp names *that* page's build, which is what it is asked. Two
+ *  `<meta>` tags, so the CSP's pinned inline script is untouched; `scripts/budget.ts`
+ *  fails if the stamp reaches a chunk again. */
+const buildStamp: Plugin = {
+  name: 'lexi-build-stamp',
+  transformIndexHtml: () => [
+    { tag: 'meta', attrs: { name: 'lexi-build', content: buildSha }, injectTo: 'head' },
+    { tag: 'meta', attrs: { name: 'lexi-built-at', content: buildTime }, injectTo: 'head' },
+  ],
 };
 
 /** `public/` is copied verbatim, so the canonical corpus would ride along as 5.4 MB
@@ -117,9 +132,5 @@ export default defineConfig({
   base: storeBuild ? './' : process.env.VERCEL ? '/' : '/lexi/',
   // `publicCopy` stamps the word counts and the public origin into index.html's
   // meta tags from the shipped data (see src/lib/publicCopy.ts).
-  plugins: [react(), tailwindcss(), dropCanonicalCorpus, versionStamp, cardsPack, publicCopy()],
-  define: {
-    __BUILD_SHA__: JSON.stringify(buildSha),
-    __BUILD_TIME__: JSON.stringify(buildTime),
-  },
+  plugins: [react(), tailwindcss(), dropCanonicalCorpus, versionStamp, buildStamp, cardsPack, publicCopy()],
 });

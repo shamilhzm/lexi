@@ -37,6 +37,9 @@
 //
 // Also fails if the persona seeder reached the bundle: `lib/devseed.ts` is gated
 // on `import.meta.env.DEV` and CLAUDE.md asks for this grep by hand.
+//
+// And if the build stamp left `index.html` for a chunk (2026-11-30): compiled into the
+// entry, it renamed the entry and the 14 chunks that import it on every deploy.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
@@ -89,6 +92,22 @@ for (const r of rows) {
 
 const seeded = assets.filter((a) => a.endsWith('.js') && readFileSync(join(DIST, 'assets', a), 'utf8').includes('devseed'));
 if (seeded.length) { failed = true; console.error(`budget: devseed is in the production bundle (${seeded.join(', ')})`); }
+
+// The stamp is in the shell and nowhere else (vite.config.ts, `buildStamp`). `builtAt` is
+// unique to a build, so finding it is never chance; the sha is looked for as a quoted
+// literal, because seven hex digits can turn up by chance in minified code.
+const stamp = JSON.parse(readFileSync(join(DIST, 'version.json'), 'utf8')) as { sha: string; builtAt: string };
+const meta = (name: string) => new RegExp(`<meta name="${name}" content="([^"]*)"`).exec(html)?.[1];
+if (meta('lexi-build') !== stamp.sha || meta('lexi-built-at') !== stamp.builtAt) {
+  failed = true;
+  console.error(`budget: index.html does not carry the stamp version.json reports (${stamp.sha}, ${stamp.builtAt})`);
+}
+const quoted = new RegExp(`["'\`]${stamp.sha}["'\`]`);
+const stamped = assets.filter((a) => /\.(js|css)$/.test(a)).filter((a) => {
+  const text = readFileSync(join(DIST, 'assets', a), 'utf8');
+  return text.includes(stamp.builtAt) || (stamp.sha !== 'dev' && quoted.test(text));
+});
+if (stamped.length) { failed = true; console.error(`budget: the build stamp is compiled into ${stamped.join(', ')}; it belongs in index.html`); }
 
 if (failed) { console.error('budget: FAIL'); process.exit(1); }
 console.log('budget: PASS');

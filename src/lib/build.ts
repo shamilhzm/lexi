@@ -7,8 +7,10 @@
 //
 // Two halves, and both are needed:
 //
-//   * **What am I running?** `BUILD` is stamped into the bundle at build time by
-//     `vite.config.ts` (the commit, and when it was built).
+//   * **What am I running?** `BUILD` is read from the page: `vite.config.ts`
+//     writes the commit and the build time into `index.html` as two `<meta>`
+//     tags. Not into the bundle, since 2026-11-30: a value compiled into the
+//     entry renamed it, and every chunk that imports it, on every deploy.
 //   * **What is deployed?** `version.json` is emitted beside the bundle with the
 //     same stamp, and fetched with `cache: 'no-store'` so neither the HTTP cache
 //     nor the service worker can answer for it.
@@ -41,10 +43,17 @@ export const PREVIOUS_BUILD = {
   label: 'before the 2026-09-05 redesign, with the flip-card home, five tabs and grammar drills',
 };
 
-/** The build this code was compiled into. */
+/** A `<meta>` tag's content in the page this code runs in, or null: under Node
+ *  (the tests) there is no page. */
+export function stampFrom(doc: Pick<Document, 'querySelector'> | undefined, name: string): string | null {
+  return doc?.querySelector<HTMLMetaElement>(`meta[name="${name}"]`)?.content || null;
+}
+
+/** The build of the shell this page was loaded from. The bundle can be shared by
+ *  several builds now, so it is the shell, not the code, that knows which one. */
 export const BUILD = {
-  sha: typeof __BUILD_SHA__ === 'string' ? __BUILD_SHA__ : 'dev',
-  builtAt: typeof __BUILD_TIME__ === 'string' ? __BUILD_TIME__ : new Date().toISOString(),
+  sha: stampFrom(globalThis.document, 'lexi-build') ?? 'dev',
+  builtAt: stampFrom(globalThis.document, 'lexi-built-at') ?? new Date().toISOString(),
 };
 
 /** Human form: "16 Aug 2026, 18:31". Locale-independent order (day first) because

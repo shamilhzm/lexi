@@ -11,6 +11,53 @@ it is already built.
 
 ---
 
+### 2026-11-30 · The build stamp moves into the shell: a deploy that changes no code renames nothing
+
+**Not deployed.** Built on the owner's word as the last open part of BACKLOG, *The course
+as a place to stay*, item 6.
+
+**The board, convened** (BOARD.md). Standard: the Site Reliability Lead for `version.json`
+and the budget, the Lead Engineer and QA Lead for `lib/build.ts` and its three readers,
+and the Security Officer, because the CSP pins `index.html`'s inline script by its hash.
+People & Development first for the mistake caught on the way (below).
+
+**What was wrong.** `__BUILD_SHA__` and `__BUILD_TIME__` were `define`s compiled into the
+entry, so every build renamed the entry and the 14 chunks that import it. A deploy that
+changed no code cost every learner the 275.2 KB entry, and the worker a refresh of the
+renamed files they held: 65.7 KB more for a learner who had opened Kurs.
+
+**What it does now.** `vite.config.ts` writes the commit and the build time into
+`index.html` as `<meta name="lexi-build">` and `<meta name="lexi-built-at">`, and
+`lib/build.ts` reads them from the page (`stampFrom`). The shell is fetched on every
+deploy anyway, and since the bundle can now be shared by several builds, it is the shell
+that knows which build it is. Under Node there is no page, and the stamp says `dev` as
+before. The CSP's pinned inline script is untouched.
+
+**Measured.** Two builds that differ only in their sha share all 32 assets byte for byte.
+In the whole 79 MB `dist`, the only differences are the two tags in `index.html` and
+`version.json`. The live worker across them keeps every file for every learner, fetches
+no asset, and the deploy costs the shell, 4.6 KB gzipped. Then in the browser pane, on a
+local server switched from one build to the other, with the course cached: the app ran
+the cached shell, saw `version.json` move, and reloaded once onto the new shell. The
+server saw no request under `/assets/`, and all 8 course files stayed. The deploy that
+ships this changes the entry, so it costs what a code deploy costs, once: 275.2 KB, and
+65.7 KB more for a learner who opened Kurs, with the course kept.
+
+**Guarded.** `scripts/budget.ts` fails if `index.html` does not carry the stamp that
+`version.json` reports, or if the build time or the sha, as a quoted literal, turns up
+in any chunk. Run against a build of the code before this change, it fails on both
+counts.
+
+**Found on the way.** Navigating the pane to the URL it already showed is not a reload,
+and the first reading after the staged deploy described code that never ran (LESSONS,
+*A navigate to the URL you are on is not a reload*).
+
+**Tests.** `build.test.ts` gains three, for `stampFrom`.
+
+**Not covered.** The offline pack still compares the sha (`OfflinePack.tsx`), so after
+any deploy, docs included, it says a downloaded pack is from an earlier version. A
+refresh then mostly revalidates what is held.
+
 ### 2026-11-30 · The course survives a deploy: the worker fetches what the learner held, renamed
 
 **Live as `d03b6a3`** (2026-11-30, built 12:36:20Z), pushed to `main` on the owner's word

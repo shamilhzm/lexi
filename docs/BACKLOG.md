@@ -75,13 +75,12 @@
 >    2026-11-30 as `d03b6a3`: the worker fetches what the learner held, renamed
 >    (CHANGELOG 2026-11-30). Measured on real builds, a learner who opened Kurs keeps all
 >    8 course files through a deploy for 65.7 KB gzipped (80.1 KB when a chapter
->    changed), and one who never opened it pays nothing. Still open, and smaller:
->    - **The sha moves out of the entry into `index.html`.** `__BUILD_SHA__` and
->      `__BUILD_TIME__` are compiled into the entry, so every deploy renames it and the
->      15 files that import it. With the stamp in the shell, a deploy that changes no
->      code renames nothing and costs no learner the 275.2 KB entry or the refresh.
->      `BUILD` in `lib/build.ts` is the one reader, behind the version check, the
->      offline pack's staleness and error reports. · S
+>    changed), and one who never opened it pays nothing. Then the last part:
+>    - ~~**The sha moves out of the entry into `index.html`.**~~ ✅ Built 2026-11-30, not
+>      deployed (CHANGELOG 2026-11-30, *The build stamp moves into the shell*). Two
+>      builds that differ only in their sha now share all 32 assets, so a deploy that
+>      changes no code costs a learner the 4.6 KB shell, not the 275.2 KB entry and the
+>      refresh. `scripts/budget.ts` fails if the stamp reaches a chunk again.
 >
 > ---
 >

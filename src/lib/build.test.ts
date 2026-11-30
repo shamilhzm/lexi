@@ -6,7 +6,7 @@
 // what is deployed; this pins the comparison, and especially the cases where the
 // honest answer is "I don't know" rather than a reassuring green tick.
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, AUTORELOAD_KEY } from './build.ts';
+import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, AUTORELOAD_KEY } from './build.ts';
 
 const realFetch = globalThis.fetch;
 afterEach(() => { globalThis.fetch = realFetch; vi.unstubAllGlobals(); });
@@ -16,6 +16,33 @@ const serve = (body: unknown, ok = true, status = 200) => {
     ok, status, json: async () => body,
   })) as unknown as typeof fetch;
 };
+
+// The stamp lives in the shell's two `<meta>` tags, not in the bundle (2026-11-30):
+// compiled into the entry, it renamed the entry and 14 chunks on every deploy.
+describe('stampFrom', () => {
+  const page = (tags: Record<string, string>) => ({
+    querySelector: (sel: string) => {
+      const name = /name="([^"]+)"/.exec(sel)?.[1] ?? '';
+      return name in tags ? { content: tags[name] } : null;
+    },
+  }) as unknown as Pick<Document, 'querySelector'>;
+
+  it('reads the commit and the build time from the shell', () => {
+    const doc = page({ 'lexi-build': 'd03b6a3', 'lexi-built-at': '2026-11-30T12:36:20.934Z' });
+    expect(stampFrom(doc, 'lexi-build')).toBe('d03b6a3');
+    expect(stampFrom(doc, 'lexi-built-at')).toBe('2026-11-30T12:36:20.934Z');
+  });
+
+  it('answers null for a missing or empty tag, and for no page at all', () => {
+    expect(stampFrom(page({}), 'lexi-build')).toBeNull();
+    expect(stampFrom(page({ 'lexi-build': '' }), 'lexi-build')).toBeNull();
+    expect(stampFrom(undefined, 'lexi-build')).toBeNull();
+  });
+
+  it('falls back to "dev" under Node, where there is no page', () => {
+    expect(BUILD.sha).toBe('dev');
+  });
+});
 
 describe('buildLabel', () => {
   it('formats a build time day-first', () => {

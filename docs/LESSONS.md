@@ -2929,3 +2929,15 @@ fault, not the code's: `git archive` makes a tree with no `.git`, and
 `text-files.test.ts` runs `git ls-files`. A `git clone` of the same commit passed all
 3,107. **Rule:** run a pre-flight step unpiped, as `lexi-deploy` writes the chain, and
 make the clean copy a clone of the commit, which is what CI checks out.
+
+## A navigate to the URL you are on is not a reload *(added 2026-11-30)*
+
+**Believed:** navigating the pane to `…/#/kurs/a1` while it showed `…/#/kurs/a1` reloaded
+the page, so a staged deploy could be checked by navigating again. **True:** when two URLs
+differ in nothing but the fragment, or not at all, the navigation stays in the document:
+nothing is fetched, the worker sees no navigation, and the page carries on. The first
+reading after the switch said the worker had not adopted the new shell and the app had
+not reloaded. That was a finding about code that never ran, caught because the
+navigation entry's `type` still said `navigate`, from the first load. **Rule:** reload
+with `location.reload()`, and check that `performance.getEntriesByType('navigation')`
+says `reload` before reading anything after it.
