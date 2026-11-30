@@ -25,11 +25,12 @@
 >
 > ## Two tones and the next ten — open work *(2026-11-30)*
 >
-> *Shipped with the course's backlog pass (CHANGELOG 2026-11-30).*
+> *Live as `25f9502` (2026-11-30; CHANGELOG 2026-11-30).*
 >
 > 1. **A chapter opened offline after a deploy, on the simulator against production.**
->    The worker keeps the course through a deploy (`d03b6a3`); it has been checked
->    offline in the pane and not yet on a phone. · XS · 📱
+>    Through `25f9502` the worker kept the renamed A1 chapter in the pane's production
+>    profile. Opening it offline has been checked in the pane on a staged deploy, and
+>    not yet on a phone. · XS · 📱
 > 2. **Three misreadings found on the way** (`lib/matcher.ts`, each fix with a test):
 >    *Du hast recht* reads the adjective *recht*, not *recht haben*; *Abgesehen von*
 >    reads *absehen*; *seinen Schild* reads *das Schild*, though the article says
@@ -124,7 +125,7 @@
 >      refresh. `scripts/budget.ts` fails if the stamp reaches a chunk again.
 >    - ✅ *Fixed 2026-11-30 (CHANGELOG): `shellReady` holds the reload until the
 >      cached shell carries the new sha, inside the boot window, and otherwise does
->      not reload.* **The one-shot reload can beat the new shell.** On production, the first launch
+>      not reload. On production the first launch after `25f9502` reloaded onto it.* **The one-shot reload can beat the new shell.** On production, the first launch
 >      after `001f968` reloaded before the worker had stored the new shell, so it
 >      reloaded onto the old build, and only the next launch was new. With the stamp in
 >      the shell, `reloadIfBuildMoved` can wait until the cached `index.html` carries the

@@ -13,9 +13,17 @@ it is already built.
 
 ### 2026-11-30 · The course's backlog, the next ten, and two tones
 
-Built on the owner's word in two passes and shipped as one deploy: first the backlog's
-teaching work, then the next ten open items, with a right and a wrong sound of Lexi's
-own. Pushed to `main` on the owner's yes for this deploy.
+**Live as `25f9502`** (2026-11-30, built 21:34:47Z). It was pushed to `main` on the
+owner's word after the pre-flight passed on a git clone of that commit (3,249 tests).
+Built in two passes and shipped as one deploy: first the backlog's teaching work, then
+the next ten open items, with a right and a wrong sound of Lexi's own.
+
+The first launch proved two fixes on production. The browser pane's production profile
+held the course under `001f968`, and one launch reloaded it onto `25f9502`. The race
+that kept `001f968`'s first launch on the old build is gone. The worker kept the course,
+fetching the renamed Kurs, films and A1 chapter. Against production on the SE simulator,
+the film's guess beat and its reveal clear the footer, and Settings shows *Sounds* and
+*Regional German*.
 
 **The board, convened** (BOARD.md). Reserved, on the owner's yes this turn: the deploy and
 two VISION rulings. Standard: the Lexicographer, the Corpus Engineer and the Registrar
