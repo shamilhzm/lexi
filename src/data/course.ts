@@ -40,6 +40,7 @@
 // claim: a unit shows how many of its words you know, never that you "can" do the
 // situation.
 import { WORDS, SECTORS } from './index.ts';
+import { cardByTerm } from './byTerm.ts';
 import { freqRankOf } from '../lib/freq.ts';
 import { USES, CHAPTERS, FILM_INDEX } from './course-index.ts';
 import { beatTerms } from '../films/terms.ts';
@@ -546,27 +547,9 @@ export function knownSectors(): Set<string> { return new Set(SECTORS.map((s) => 
 /** Sector names the theme table covers. */
 export function themedSectors(): Set<string> { return new Set(Object.keys(SECTORS_DE)); }
 
-let byTerm: Map<string, Word> | null = null;
-let byTermFor: Word[] | null = null;
-let byTermN = 0;
-/** A card by its exact term (`der Tisch`), or by its article-stripped headword.
- *  Rebuilt when the lexicon grows — the learner's own words join `WORDS` in place. */
-export function cardByTerm(term: string): Word | undefined {
-  if (!byTerm || byTermFor !== WORDS || byTermN !== WORDS.length) {
-    byTerm = new Map();
-    for (const w of WORDS) {
-      const k = w.term.toLowerCase();
-      if (!byTerm.has(k)) byTerm.set(k, w);
-    }
-    for (const w of WORDS) {
-      const k = w.term.replace(/^(der|die|das)\s+/i, '').toLowerCase();
-      if (!byTerm.has(k)) byTerm.set(k, w);
-    }
-    byTermFor = WORDS;
-    byTermN = WORDS.length;
-  }
-  return byTerm.get(term.toLowerCase());
-}
+// Lives in `byTerm.ts` since 2026-11-30, so a page outside the course can look a
+// card up without carrying the course's index into the entry. Re-exported here.
+export { cardByTerm };
 
 /** Where a learner is in a level: the first unit whose words are not mostly known. */
 export function nextUnit(units: Unit[], knownShare: (u: Unit) => number): Unit | undefined {

@@ -3,7 +3,7 @@
 // way are in `data/connectors.ts`. This page browses and studies; it never grades.
 import { useMemo, useState } from 'react';
 import { ArrowLeft, Play } from 'lucide-react';
-import { cardByTerm } from '../data/course.ts';
+import { cardByTerm } from '../data/byTerm.ts';
 import { CONNECTORS } from '../data/connectors.ts';
 import { levels } from '../store.ts';
 import { LEVEL_INK } from '../lib/ui.ts';

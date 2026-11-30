@@ -50,6 +50,9 @@
 > 7. **A fluent German reader for the serial** (the course's item 2, below). · L
 > 8. **Switzerland in regional German.** Its forms are not the south's, and a guess
 >    would teach the wrong one (VISION, *Regional German beside the standard*). · M
+> 9. **The entry chunk has 3.6 KB left** (281.4 of 285 KB gzipped, `scripts/budget.ts`).
+>    Before the next eager feature, move something out rather than raise the ceiling:
+>    Konnektoren and the Jetzt calendar could load with their pages. · S
 >
 > ---
 >

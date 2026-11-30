@@ -3040,3 +3040,16 @@ edited (*das Werk* now reads "work", not "works"), and a diff shows an edit as o
 out and one line in. It was caught by counting the file at both ends: 71 rows at HEAD and
 94 now. **Rule:** count rows in the file at both ends (`git show HEAD:<file>`), never the
 `+` lines of a diff.
+
+## An import from a lazy chunk's module brings the whole module into the entry *(added 2026-11-30)*
+
+**Believed:** the Konnektoren page was small, about 2.5 KB, and safe to load with
+Themen. **True:** it imported `cardByTerm` from `data/course.ts`. That module carries the
+course's index and its themes, so the course's data, about 119 KB raw, moved from the
+lazy Kurs chunk into the entry, and the entry grew from 275.2 to 317.6 KB gzipped
+against a 285 KB ceiling. Every learner would have downloaded the course before first
+paint. Typecheck and 3,257 tests passed; the budget in the clean-clone pre-flight caught
+it. **Rule:** before a page that loads with the app imports from a module inside a lazy
+chunk (`course.ts`, `films/`, `stories/`), read what that module imports. Run `npm run
+build && node scripts/budget.ts` when adding an eager page, not only at the pre-flight. A
+helper that needs only the lexicon lives on its own (`data/byTerm.ts`).

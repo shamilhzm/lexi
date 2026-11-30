@@ -148,13 +148,19 @@ the next launch opens the new build. `build.test.ts` has 26 tests.
 - On the SE the feed and Jetzt fit, and the film's guess beats are fixed (above).
   Wortbau, measured in the pane at the SE's 375×550, fits in both states.
 
-**Checks.** `npm run typecheck` is clean, and 3,257 tests in 121 files pass.
+**Checks.** `npm run typecheck` is clean, and 3,257 tests in 121 files pass. The entry
+chunk is 281.4 KB gzipped, against a 285 KB ceiling, up 6.2 KB on `001f968` (Jetzt, the
+reader, Wortbau, the tones, Konnektoren). The first pre-flight failed on it at 317.6 KB:
+Konnektoren took `cardByTerm` from `data/course.ts`, which pulled the course's index
+into the entry. The lookup now lives in `data/byTerm.ts`, and `course.ts` re-exports
+it.
 
 **Found on the way** (LESSONS). `apply-authored` wrote `die —`. A catch around a loop
 body hid a ReferenceError. A golden file had recorded *meine* as the verb, and every
 re-record had carried it forward. A chapter test reads the words, not the story. A
 padding in rem overflowed a grid item. Truncation passed for fitting. A reveal opened
-under the footer. And a diff's added lines nearly put 25 Wortbau rows in this entry.
+under the footer. A diff's added lines nearly put 25 Wortbau rows in this entry. And
+an import from a lazy chunk's module brought the course into the entry.
 
 ---
 
