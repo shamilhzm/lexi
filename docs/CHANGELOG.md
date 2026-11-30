@@ -13,8 +13,15 @@ it is already built.
 
 ### 2026-11-30 · The build stamp moves into the shell: a deploy that changes no code renames nothing
 
-**Not deployed.** Built on the owner's word as the last open part of BACKLOG, *The course
-as a place to stay*, item 6.
+**Live as `001f968`** (2026-11-30, built 13:05:28Z), pushed to `main` on the owner's
+word after the pre-flight passed on a git clone of that commit (3,110 tests). It was the
+first deploy the new worker adopted, and the browser pane's production profile shows
+the fix at work: the refresh fetched the new entry and the renamed `Kurs`, and the six
+chapter files and the films kept the copies cached at 12:37, before the deploy. The
+one-shot reload ran before the new shell was stored, so that launch stayed on the old
+build and the next one opened the new. That race is older than this change (BACKLOG).
+Built on the owner's word as the last open part of BACKLOG, *The course as a place to
+stay*, item 6.
 
 **The board, convened** (BOARD.md). Standard: the Site Reliability Lead for `version.json`
 and the budget, the Lead Engineer and QA Lead for `lib/build.ts` and its three readers,

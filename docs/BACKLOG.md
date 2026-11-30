@@ -76,11 +76,16 @@
 >    (CHANGELOG 2026-11-30). Measured on real builds, a learner who opened Kurs keeps all
 >    8 course files through a deploy for 65.7 KB gzipped (80.1 KB when a chapter
 >    changed), and one who never opened it pays nothing. Then the last part:
->    - ~~**The sha moves out of the entry into `index.html`.**~~ ✅ Built 2026-11-30, not
->      deployed (CHANGELOG 2026-11-30, *The build stamp moves into the shell*). Two
+>    - ~~**The sha moves out of the entry into `index.html`.**~~ ✅ Live 2026-11-30 as
+>      `001f968` (CHANGELOG 2026-11-30, *The build stamp moves into the shell*). Two
 >      builds that differ only in their sha now share all 32 assets, so a deploy that
 >      changes no code costs a learner the 4.6 KB shell, not the 275.2 KB entry and the
 >      refresh. `scripts/budget.ts` fails if the stamp reaches a chunk again.
+>    - **The one-shot reload can beat the new shell.** On production, the first launch
+>      after `001f968` reloaded before the worker had stored the new shell, so it
+>      reloaded onto the old build, and only the next launch was new. With the stamp in
+>      the shell, `reloadIfBuildMoved` can wait until the cached `index.html` carries the
+>      sha `version.json` reports. · S
 >
 > ---
 >
