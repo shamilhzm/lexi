@@ -21,6 +21,7 @@
 import { WORDS } from '../data/index.ts';
 import { byFrequency } from './freq.ts';
 import { State } from '../srs.ts';
+import { localDayKey } from '../store.ts';
 import type { Word, CEFR } from '../types.ts';
 
 const DAY = 86_400_000;
@@ -93,6 +94,9 @@ interface Persona {
   /** What a tester should be looking at on this run. */
   looksAt: string;
   build: () => { cards: Record<string, unknown>; settings: Record<string, string>; visits: string[]; misses: unknown[] };
+  /** Keys a backup does not carry, written as the app writes them. Today's new-word
+   *  budget resets at midnight, so `importData` rightly leaves it out. */
+  local?: () => Record<string, string>;
 }
 
 /** Days of visits ending today, for the streak. */
@@ -256,6 +260,15 @@ export const PERSONAS: Record<string, Persona> = {
     looksAt: 'the caught-up state — nothing due, fresh words offered rather than forced',
     build: make({ level: 'A2', filter: ['A1', 'A2'], counts: [400, 0, 0], streak: 9, name: 'Sam' }),
   },
+  // *clear* still offers the day's new words, so no persona reached Heute's empty
+  // state, and its Kurs band went undriven on two passes (2026-12-01).
+  empty: {
+    name: '11 · The day done',
+    looksAt: 'Heute with nothing left — nothing due, the day’s new words spent: “All clear” and its Kurs band',
+    build: make({ level: 'A2', filter: ['A1', 'A2'], counts: [400, 0, 0], streak: 9, name: 'Sam' }),
+    // Fifty: the most any pace introduces in a day (`PACE.intense`).
+    local: () => ({ 'lexi.introduced.v1': JSON.stringify({ day: localDayKey(), ids: Array.from({ length: 50 }, (_, i) => `seed:${i}`) }) }),
+  },
 };
 
 /** Apply `?seed=<name>` if there is one.
@@ -282,6 +295,7 @@ export async function applySeedFromUrl(
   await importData(JSON.stringify({ app: 'lexi', v: 1, cards, misses, visits, settings }));
   // The first-visit tours belong to a brand-new learner. Every other persona has
   // had them, and a bubble over the screen under test hides what is being tested.
+  for (const [k, v] of Object.entries(persona.local?.() ?? {})) localStorage.setItem(k, v);
   if (name !== 'cold' && name !== 'day2') {
     localStorage.setItem('lexi.hints.v1', JSON.stringify(['feed', 'session', 'themen', 'progress']));
   }

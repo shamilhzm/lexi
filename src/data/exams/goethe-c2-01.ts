@@ -50,7 +50,7 @@ export const PAPER: ExamPaper = {
   id: 'goethe-c2-01',
   provider: 'goethe',
   level: 'C2',
-  title: 'Goethe-Zertifikat C2 · GDS',
+  title: 'Goethe-Zertifikat C2 · GDS · Übungstest 1',
   blurb: 'The Großes Deutsches Sprachdiplom in Goethe’s modular format — 40 items where the wrong '
     + 'answers are all things the text says, a 350-word Leserbrief, and the oral with the examiner.',
   oralFormat: '(mit der Prüferin / dem Prüfer, 15 Minuten Vorbereitung davor)',

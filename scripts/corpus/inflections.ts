@@ -114,7 +114,9 @@ for (const [k, list] of byHead) {
 }
 
 const out = new Map<string, Set<string>>();
-let entries = 0, matchedCards = 0, formsKept = 0;
+let entries = 0, matchedCards = 0, formsKept = 0, entriesSetAside = 0;
+/** Each entry's forms for a card, with the genders its head line names. */
+const contrib = new Map<string, { genders: Set<string>; forms: Set<string> }[]>();
 
 const rl = createInterface({ input: createReadStream(SRC) });
 for await (const line of rl) {
@@ -122,6 +124,7 @@ for await (const line of rl) {
     word?: string; pos?: string;
     senses?: { form_of?: { word?: string }[] }[];
     forms?: { form?: string; tags?: string[] }[];
+    head_templates?: { expansion?: string }[];
   };
   try { j = JSON.parse(line); } catch { continue; }
   if (!j.word || !j.pos || !j.forms?.length) continue;
@@ -131,10 +134,14 @@ for await (const line of rl) {
 
   const cards = byHead.get(j.word.toLowerCase());
   if (!cards) continue;
+  // The genders the head line names — «Schild n (strong, …)», «Band f», «Joghurt
+  // m or n». Read here, applied below once every entry for the card is in.
+  const headGenders = new Set(
+    [...((j.head_templates?.[0]?.expansion ?? '').match(/^\S+((?:\s+(?:[mfn]|or|pl))*)\b/)?.[1] ?? '').matchAll(/\b([mfn])\b/g)]
+      .map((m) => ({ m: 'der', f: 'die', n: 'das' } as Record<string, string>)[m[1]]));
   for (const card of cards) {
     if (!(POS_MATCH[card.pos] ?? []).includes(j.pos)) continue;
-    const set = out.get(card.id) ?? new Set<string>();
-    if (!out.has(card.id)) matchedCards++;
+    const set = new Set<string>();
     for (const f of j.forms) {
       let form = f.form?.trim();
       if (!form || form === '-' || form.length < 2 || form.length > 32) continue;
@@ -171,8 +178,29 @@ for await (const line of rl) {
       if (lc.includes(' ')) continue;   // multi-word rows are phrases, not forms
       set.add(lc);
     }
-    out.set(card.id, set);
+    (contrib.get(card.id) ?? contrib.set(card.id, []).get(card.id)!).push({ genders: headGenders, forms: set });
   }
+}
+
+// **A noun's table is its own gender's** *(2026-12-01)*. Wiktionary gives *das
+// Schild* (sign) and *der Schild* (shield) an entry each, and both tables went to
+// both cards: *der Schild* took *Schilder*, *die Band* took *Bände*, *das Erbe* took
+// the heirs' *Erben*. Where a card has several entries and some of them agree with
+// its gender, it takes only those, and any entry whose head names no gender. Where
+// none agrees it takes them all: *Schneebrett* has one entry, which says *m* where
+// de.wiktionary and the card say *das*, and *die Möbel*'s *die* is a plural's.
+const cardById = new Map(corpus.map((w) => [w.id, w]));
+for (const [id, list] of contrib) {
+  const card = cardById.get(id)!;
+  const own = card.pos === 'noun' && card.gender
+    ? new Set(/^der\/die\s/i.test(card.term) ? ['der', 'die'] : [card.gender]) : null;
+  const agrees = (e: { genders: Set<string> }) => !!own && [...e.genders].some((g) => own.has(g));
+  const use = own && list.some(agrees) ? list.filter((e) => !e.genders.size || agrees(e)) : list;
+  entriesSetAside += list.length - use.length;
+  const set = new Set<string>();
+  for (const e of use) for (const f of e.forms) set.add(f);
+  out.set(id, set);
+  matchedCards++;
 }
 
 const rows: Record<string, string[]> = {};
@@ -188,5 +216,6 @@ console.log(`wiktionary entries with a table   ${entries.toLocaleString()}`);
 console.log(`cards matched                     ${matchedCards.toLocaleString()} of ${corpus.length.toLocaleString()}  (${(matchedCards / corpus.length * 100).toFixed(1)}%)`);
 console.log(`cards with at least one form      ${Object.keys(rows).length.toLocaleString()}`);
 console.log(`attested forms                    ${formsKept.toLocaleString()}   (mean ${(formsKept / Object.keys(rows).length).toFixed(1)} per card)`);
+console.log(`entries set aside by gender       ${entriesSetAside.toLocaleString()}`);
 console.log(`file                              ${kb(JSON.stringify(rows).length)}`);
 console.log(`→ ${OUT}`);

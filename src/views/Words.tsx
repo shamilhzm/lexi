@@ -27,7 +27,7 @@
 // thing — the same rule Progress won when it absorbed Explore's hand-rolled
 // back-stack. Decks and Wortkarte are unchanged; they moved house, they were not
 // rewritten.
-import { useMemo } from 'react';
+import { lazy, Suspense, useMemo } from 'react';
 import { ArrowLeft, ChevronRight, FileText, Link2 } from 'lucide-react';
 import { WORDS, GROUPS, GROUP_SECTORS, WORDS_BY_SECTOR } from '../data/index.ts';
 import { groupStats, levels } from '../store.ts';
@@ -36,12 +36,15 @@ import { fmt, heatText } from '../lib/ui.ts';
 import { conceptForSector, conceptPaths } from '../lib/illustration.tsx';
 import Decks from './Decks.tsx';
 import Wortkarte from './Wortkarte.tsx';
-import Konnektoren from './Konnektoren.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
 import Tour, { type TourStep } from '../components/Tour.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
 import type { WordsRoute } from '../route.ts';
 import type { Target } from '../types.ts';
+
+// Konnektoren is a page of its own, opened from a row here: it loads when opened
+// (2026-12-01), not with the entry chunk.
+const Konnektoren = lazy(() => import('./Konnektoren.tsx'));
 
 export default function Words({ route, onNavigate, onStudy, onText }: {
   route: WordsRoute;
@@ -82,7 +85,7 @@ export default function Words({ route, onNavigate, onStudy, onText }: {
   }
 
   if (route.level === 'konnektoren') {
-    return <Konnektoren onBack={() => onNavigate({ level: 'index' })} onStudy={onStudy} />;
+    return <Suspense fallback={null}><Konnektoren onBack={() => onNavigate({ level: 'index' })} onStudy={onStudy} /></Suspense>;
   }
 
   return <Index onOpenGroup={(g) => onNavigate({ level: 'group', group: g })} onText={onText}
@@ -108,7 +111,7 @@ function Index({ onOpenGroup, onText, onConnectors }: {
           The tab won: *Wortschatz* is also too close to *Wörter* next door for
           two tabs to carry both. */}
       <Kicker className="block mb-0.5">Topics</Kicker>
-      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1">Themen</h1>
+      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1 hyphens-auto">Themen</h1>
       <p className="text-dim text-xs mb-4">
         {/* The count has to agree with the tiles below it. It said 6,520 — the
             whole corpus — above nine groups that are level-filtered, so a

@@ -120,7 +120,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
 
       {/* Appearance */}
       <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><Palette size={16} className="text-accent" /><h2 className="text-base font-semibold">Appearance</h2></div>
+        <div className="flex items-center gap-2 mb-1"><Palette size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Appearance</h2></div>
         <p className="text-dim text-xs mb-3">Lexi is light by default, because it’s made for reading. Pick a fixed theme or follow your system.</p>
         <div className="flex flex-wrap gap-2">
           {THEMES.map(({ id, label, icon: Icon }) => (
@@ -134,7 +134,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
       {/* Text size — the rem ramp scales from the root. "Standard" defers to the
           browser/OS preference (incl. iOS Dynamic Type); a choice overrides it. */}
       <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><Type size={16} className="text-accent" /><h2 className="text-base font-semibold">Text size</h2></div>
+        <div className="flex items-center gap-2 mb-1"><Type size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Text size</h2></div>
         <p className="text-dim text-xs mb-3">Standard follows your device’s text-size setting.</p>
         <div className="flex flex-wrap gap-2">
           {[{ v: 0.875, label: 'Compact' }, { v: 1, label: 'Standard' }, { v: 1.125, label: 'Large' }, { v: 1.25, label: 'Larger' }].map(({ v, label }) => (
@@ -148,7 +148,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
       {/* Sounds (2026-11-30): two synthesized tones when an answer is checked. Not a
           voice: VISION, *Two tones*. */}
       <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><Volume2 size={16} className="text-accent" /><h2 className="text-base font-semibold">Sounds</h2></div>
+        <div className="flex items-center gap-2 mb-1"><Volume2 size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Sounds</h2></div>
         <p className="text-dim text-xs mb-3">
           Two short tones when an answer is checked: a bell when it’s right, two soft notes when it isn’t.
           They are not a voice. On an iPhone, the silent switch mutes them.
@@ -165,10 +165,10 @@ export default function Settings({ onExit }: { onExit: () => void }) {
 
       {/* Regional German (2026-11-30): what Jetzt adds beside the standard. */}
       <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><MapPin size={16} className="text-accent" /><h2 className="text-base font-semibold">Regional German</h2></div>
+        <div className="flex items-center gap-2 mb-1"><MapPin size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Regional German</h2></div>
         <p className="text-dim text-xs mb-3">
           Lexi teaches the standard, which is understood everywhere. Say where you hear German and <i lang="de" translate="no">Jetzt</i> adds
-          what is said there too, such as <i lang="de" translate="no">viertel drei</i> for 2:15, <i lang="de" translate="no">Moin</i> or <i lang="de" translate="no">Jänner</i>.
+          what is said there too, such as <i lang="de" translate="no">viertel drei</i> for 2:15, <i lang="de" translate="no">Moin</i>, <i lang="de" translate="no">Grüezi</i> or <i lang="de" translate="no">Jänner</i>.
         </p>
         <div className="flex flex-wrap gap-2">
           <button onClick={() => setRegion(null)} aria-pressed={region() === null} className={toggle(region() === null)}>Standard only</button>
@@ -183,7 +183,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
 
       {/* The first-visit tours (components/Tour.tsx), on demand. */}
       <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><Info size={16} className="text-accent" /><h2 className="text-base font-semibold">Tips</h2></div>
+        <div className="flex items-center gap-2 mb-1"><Info size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Tips</h2></div>
         <p className="text-dim text-xs mb-3">Each screen has a short tour the first time you open it. Bring them back if you want a reminder.</p>
         <Button variant="secondary" size="sm" onClick={() => { resetTours(); setToursReset(true); }} disabled={toursReset}>
           {toursReset ? 'Tips will show on each screen' : 'Show the tips again'}
@@ -192,7 +192,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
 
       {/* Der Türsteher, phase 0 (lib/tuer.ts): the guide to the Shortcuts door. */}
       <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><DoorOpen size={16} className="text-accent" /><h2 className="text-base font-semibold"><span lang="de" translate="no">Türsteher</span> (prototype)</h2></div>
+        <div className="flex items-center gap-2 mb-1"><DoorOpen size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold"><span lang="de" translate="no">Türsteher</span> (prototype)</h2></div>
         <p className="text-dim text-xs mb-3">Three words before Reddit, Instagram or YouTube opens. Set up once with two shortcuts on your iPhone.</p>
         <Button variant="secondary" size="sm" onClick={() => { location.hash = '#/tuer'; }}>Set up the door</Button>
       </Card>
@@ -200,7 +200,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
       {/* Review intensity (FSRS desired retention). Hidden while Lexi does one
           thing (lib/focus.ts): the recommended 90% applies, the stored choice waits. */}
       {FOCUS.tuning && <Card as="section" className="mb-4">
-        <div className="flex items-center gap-2 mb-1"><Gauge size={16} className="text-accent" /><h2 className="text-base font-semibold">Review intensity</h2></div>
+        <div className="flex items-center gap-2 mb-1"><Gauge size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Review intensity</h2></div>
         <p className="text-dim text-xs mb-3">
           How hard the scheduler pushes. Higher retention means shorter intervals and
           more reviews per day, but you forget less. 90% is the recommended balance.
@@ -228,7 +228,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
 
       {/* Your data — backup & restore (local-first insurance) */}
       <Card as="section" className="mt-4">
-        <div className="flex items-center gap-2 mb-1"><Archive size={16} className="text-accent" /><h2 className="text-base font-semibold">Your data</h2></div>
+        <div className="flex items-center gap-2 mb-1"><Archive size={16} className="text-accent" /><h2 className="min-w-0 break-words text-base font-semibold">Your data</h2></div>
         <p className="text-dim text-xs mb-3">
           Everything lives on this device. Export a backup to keep your cards, streak and progress safe, or to move to another device. Importing replaces what’s
           on this device, so export first if unsure.
@@ -265,7 +265,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
           identical. The stamp says what is running; the check asks the server what
           is deployed and compares. See lib/build.ts. */}
       <Card pad="none" className="p-4 mt-4">
-        <h2 className="text-base font-semibold flex items-center gap-2 mb-1"><Info size={16} className="text-accent" /> Version</h2>
+        <h2 className="min-w-0 break-words text-base font-semibold flex items-center gap-2 mb-1"><Info size={16} className="text-accent flex-shrink-0" /> <span className="min-w-0">Version</span></h2>
         <p className="text-dim text-xs mb-3 max-w-[60ch]">
           What this device is running. If you’ve just been sent a fix, check here before
           deciding whether it worked.
@@ -326,7 +326,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
           Governs *sessions only*: opening a drill by name from Blind spots still
           drills it, because there you asked for it. */}
       {FOCUS.grammar && <Card pad="none" className="p-4">
-        <h2 className="text-base font-semibold flex items-center gap-2 mb-1"><Layers size={16} className="text-accent" /> What’s in a session</h2>
+        <h2 className="min-w-0 break-words text-base font-semibold flex items-center gap-2 mb-1"><Layers size={16} className="text-accent" /> What’s in a session</h2>
         <p className="text-dim text-xs mb-3 max-w-[60ch]">
           Flip cards are always there. These are the drills woven between them, asking the same word another way. Switch any off and it stops appearing in sessions; turn them
           all off to just flick through words. Blind spots on Fortschritt still runs any of them
@@ -354,7 +354,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
       {/* Daily pace. The caps were good defaults and also a ceiling with no
           override — an exam in three weeks could not ask for more. */}
       {FOCUS.tuning && <Card pad="none" className="p-4">
-        <h2 className="text-base font-semibold flex items-center gap-2 mb-1"><CalendarClock size={16} className="text-accent" /> Daily pace</h2>
+        <h2 className="min-w-0 break-words text-base font-semibold flex items-center gap-2 mb-1"><CalendarClock size={16} className="text-accent" /> Daily pace</h2>
         <p className="text-dim text-xs mb-3 max-w-[60ch]">
           How many new words a day, and how much of a backlog one day serves. The new-word
           budget is for the whole day, however many times you open Üben; your saved words

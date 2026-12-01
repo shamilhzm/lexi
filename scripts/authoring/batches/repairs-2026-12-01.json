@@ -1,0 +1,7 @@
+{ "rows": [
+  { "id": "voc:C1:bevorzugen", "expect": { "ipa": "ˌbəˈfoːɐ̯tsuːɡn" }, "ipa": "bəˈfoːɐ̯ˌt͡suːɡn̩",
+    "src": "de.wiktionary, bevorzugen (read 2026-12-01): no stress on the unstressed prefix bə-, the secondary on -zu-" },
+  { "id": "voc:B1:der Schlips", "at": 0,
+    "expect": { "de": "Er hat seinen Schlips vergessen und sieht daher formlos aus.", "en": "He forgot his tie and therefore looks informal." },
+    "de": "Nach der Sitzung lockerte er seinen Schlips.", "en": "After the meeting, he loosened his tie." }
+] }

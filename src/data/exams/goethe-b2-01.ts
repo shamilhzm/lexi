@@ -50,7 +50,7 @@ export const PAPER: ExamPaper = {
   id: 'goethe-b2-01',
   provider: 'goethe',
   level: 'B2',
-  title: 'Goethe-Zertifikat B2',
+  title: 'Goethe-Zertifikat B2 · Übungstest 1',
   blurb: 'The reformed modular B2 — 40 scored items across five reading and four listening tasks, '
     + 'a forum post and a message, and the four-minute talk plus debate, with models at three levels.',
   oralFormat: '(paarweise, 15 Minuten Vorbereitung davor)',

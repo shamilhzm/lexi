@@ -1604,7 +1604,7 @@ export function setTextScale(scale: number) {
 // (*viertel drei*, *Moin*, *Jänner*) beside the standard, never instead of it.
 // Null, the default, is the standard alone.
 const REGION_KEY = 'lexi.region.v1';
-const REGION_IDS: readonly string[] = ['nord', 'sued', 'ost', 'at'];
+const REGION_IDS: readonly string[] = ['nord', 'sued', 'ost', 'at', 'ch'];
 export function region(): Region | null {
   try {
     const v = localStorage.getItem(REGION_KEY);

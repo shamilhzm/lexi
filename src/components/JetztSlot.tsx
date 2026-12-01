@@ -15,12 +15,13 @@
 // turns. `data/jetzt.ts` holds the German, and its test holds the German.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BookmarkPlus, Check } from 'lucide-react';
-import { WORDS, LEVELS } from '../data/index.ts';
+import { LEVELS } from '../data/index.ts';
 import {
   momentOf, uhrzeit, uhrzeitFormal, kompositum, datum, nowTerms, seededOrder, festtagFor, viertelFor,
   FOR_THE_HOUR, TAGESZEIT_TERM, REGION_GRUSS, REGIONS, type Moment, type Region,
 } from '../data/jetzt.ts';
 import { isSaved, toggleSaved, statusOf, levels, region } from '../store.ts';
+import { cardForTerm } from '../data/byTerm.ts';
 import { useStore } from '../useStore.ts';
 import { haptic, genderColor } from '../lib/ui.ts';
 import { shownTerm } from '../lib/focus.ts';
@@ -30,17 +31,9 @@ import Kicker from './ui/Kicker.tsx';
 import Button from './ui/Button.tsx';
 import type { Word } from '../types.ts';
 
-let byTerm: Map<string, Word> | null = null;
-let byTermSize = -1;
-/** A card by its exact term. Rebuilt when the lexicon grows (a learner's own words). */
-export function cardForTerm(term: string): Word | undefined {
-  if (!byTerm || byTermSize !== WORDS.length) {
-    byTerm = new Map();
-    for (const w of WORDS) if (!byTerm.has(w.term)) byTerm.set(w.term, w);
-    byTermSize = WORDS.length;
-  }
-  return byTerm.get(term);
-}
+// `cardForTerm` lives in `data/byTerm.ts`: the feed's welcome needs it before first
+// paint, and this slot is a lazy chunk.
+export { cardForTerm } from '../data/byTerm.ts';
 
 /** The device's time zone, for the hemisphere and nothing else. */
 function timeZone(): string | undefined {

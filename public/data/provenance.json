@@ -4831,7 +4831,7 @@
   {
     "id": "voc:A1:lieb",
     "lemma": "lieb",
-    "level": "A2",
+    "level": "A1",
     "levelSource": "reference",
     "freqRank": 1814,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -4919,7 +4919,7 @@
   {
     "id": "voc:A1:meist",
     "lemma": "meist",
-    "level": "A2",
+    "level": "A1",
     "levelSource": "frequency",
     "freqRank": 876,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -6437,7 +6437,7 @@
   {
     "id": "voc:A2:aktuell",
     "lemma": "aktuell",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 379,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -6624,7 +6624,7 @@
   {
     "id": "voc:A2:aufregend",
     "lemma": "aufregend",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 4179,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -6734,7 +6734,7 @@
   {
     "id": "voc:A2:außerhalb",
     "lemma": "außerhalb",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1764,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -7163,7 +7163,7 @@
   {
     "id": "voc:A2:dabei",
     "lemma": "dabei",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 120,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -7174,7 +7174,7 @@
   {
     "id": "voc:A2:dafür",
     "lemma": "dafür",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 162,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -7185,7 +7185,7 @@
   {
     "id": "voc:A2:dagegen",
     "lemma": "dagegen",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 555,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -7229,7 +7229,7 @@
   {
     "id": "voc:A2:damals",
     "lemma": "damals",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 422,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -7537,7 +7537,7 @@
   {
     "id": "voc:A2:das Mittel",
     "lemma": "Mittel",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1257,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -8065,7 +8065,7 @@
   {
     "id": "voc:A2:der Flug",
     "lemma": "Flug",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2714,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -8802,7 +8802,7 @@
   {
     "id": "voc:A2:der Stock",
     "lemma": "Stock",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 3104,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -8813,7 +8813,7 @@
   {
     "id": "voc:A2:der Strand",
     "lemma": "Strand",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2827,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -9198,7 +9198,7 @@
   {
     "id": "voc:A2:deswegen",
     "lemma": "deswegen",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1968,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -10573,7 +10573,7 @@
   {
     "id": "voc:A2:die Messe",
     "lemma": "Messe",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2759,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -10848,7 +10848,7 @@
   {
     "id": "voc:A2:die Qualität",
     "lemma": "Qualität",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1275,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -11574,7 +11574,7 @@
   {
     "id": "voc:A2:drüben",
     "lemma": "drüben",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1120,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -11717,7 +11717,7 @@
   {
     "id": "voc:A2:einverstanden",
     "lemma": "einverstanden",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2288,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -12421,7 +12421,7 @@
   {
     "id": "voc:A2:herein",
     "lemma": "herein",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2079,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -12608,7 +12608,7 @@
   {
     "id": "voc:A2:intelligent",
     "lemma": "intelligent",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 7089,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -12872,7 +12872,7 @@
   {
     "id": "voc:A2:liefern",
     "lemma": "liefern",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1388,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13158,7 +13158,7 @@
   {
     "id": "voc:A2:online",
     "lemma": "online",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1537,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13312,7 +13312,7 @@
   {
     "id": "voc:A2:rein",
     "lemma": "rein",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1900,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13378,7 +13378,7 @@
   {
     "id": "voc:A2:rund",
     "lemma": "rund",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 110,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13411,7 +13411,7 @@
   {
     "id": "voc:A2:schaffen",
     "lemma": "schaffen",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 624,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13488,7 +13488,7 @@
   {
     "id": "voc:A2:schrecklich",
     "lemma": "schrecklich",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1708,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13708,7 +13708,7 @@
   {
     "id": "voc:A2:stehlen",
     "lemma": "stehlen",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2874,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13752,7 +13752,7 @@
   {
     "id": "voc:A2:streng",
     "lemma": "streng",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 5352,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -13950,7 +13950,7 @@
   {
     "id": "voc:A2:unbedingt",
     "lemma": "unbedingt",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1190,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -14258,7 +14258,7 @@
   {
     "id": "voc:A2:verschieben",
     "lemma": "verschieben",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 6734,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -14412,7 +14412,7 @@
   {
     "id": "voc:A2:vorwärts",
     "lemma": "vorwärts",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 2577,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -14467,7 +14467,7 @@
   {
     "id": "voc:A2:wenigstens",
     "lemma": "wenigstens",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 5267,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -14544,7 +14544,7 @@
   {
     "id": "voc:A2:witzig",
     "lemma": "witzig",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 1880,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -14786,7 +14786,7 @@
   {
     "id": "voc:A2:zuletzt",
     "lemma": "zuletzt",
-    "level": "B1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 301,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15028,7 +15028,7 @@
   {
     "id": "voc:B1:anschließen",
     "lemma": "anschließen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8768,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15050,7 +15050,7 @@
   {
     "id": "voc:B1:anwesend",
     "lemma": "anwesend",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8296,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15160,7 +15160,7 @@
   {
     "id": "voc:B1:ausschließlich",
     "lemma": "ausschließlich",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 1786,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15171,7 +15171,7 @@
   {
     "id": "voc:A2:aussprechen",
     "lemma": "aussprechen",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 8330,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15248,7 +15248,7 @@
   {
     "id": "voc:B1:beleidigen",
     "lemma": "beleidigen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8182,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15270,7 +15270,7 @@
   {
     "id": "voc:B1:bemerken",
     "lemma": "bemerken",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8602,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15292,7 +15292,7 @@
   {
     "id": "voc:B1:besetzen",
     "lemma": "besetzen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 9318,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15523,7 +15523,7 @@
   {
     "id": "voc:B1:das Ehepaar",
     "lemma": "Ehepaar",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6743,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15545,7 +15545,7 @@
   {
     "id": "voc:B1:das Forum",
     "lemma": "Forum",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6973,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15655,7 +15655,7 @@
   {
     "id": "voc:A2:das Klavier",
     "lemma": "Klavier",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 6058,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15699,7 +15699,7 @@
   {
     "id": "voc:B1:das Laster",
     "lemma": "Laster",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6101,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15721,7 +15721,7 @@
   {
     "id": "voc:B1:das Magazin",
     "lemma": "Magazin",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6593,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15732,7 +15732,7 @@
   {
     "id": "voc:B1:das Motorrad",
     "lemma": "Motorrad",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6169,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15743,7 +15743,7 @@
   {
     "id": "voc:B1:das Personal",
     "lemma": "Personal",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 1322,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15875,7 +15875,7 @@
   {
     "id": "voc:B1:der Anbieter",
     "lemma": "Anbieter",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 2016,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -15908,7 +15908,7 @@
   {
     "id": "voc:A2:der Apparat",
     "lemma": "Apparat",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 6682,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16227,7 +16227,7 @@
   {
     "id": "voc:B1:der Kanal",
     "lemma": "Kanal",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6895,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16337,7 +16337,7 @@
   {
     "id": "voc:B1:der Profi",
     "lemma": "Profi",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6796,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16348,7 +16348,7 @@
   {
     "id": "voc:B1:der Rand",
     "lemma": "Rand",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6216,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16491,7 +16491,7 @@
   {
     "id": "voc:B1:der Transport",
     "lemma": "Transport",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6838,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16590,7 +16590,7 @@
   {
     "id": "voc:A2:der Zirkus",
     "lemma": "Zirkus",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 6367,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16601,7 +16601,7 @@
   {
     "id": "voc:A2:der Zoo",
     "lemma": "Zoo",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 6453,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16986,7 +16986,7 @@
   {
     "id": "voc:B1:die Burg",
     "lemma": "Burg",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6776,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16997,7 +16997,7 @@
   {
     "id": "voc:B1:die Darstellung",
     "lemma": "Darstellung",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 3432,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -17129,7 +17129,7 @@
   {
     "id": "voc:B1:die Erhöhung",
     "lemma": "Erhöhung",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 2109,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -17360,7 +17360,7 @@
   {
     "id": "voc:B1:die Gewerkschaft",
     "lemma": "Gewerkschaft",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 1724,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -17481,7 +17481,7 @@
   {
     "id": "voc:B1:die Intelligenz",
     "lemma": "Intelligenz",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 1335,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -17580,7 +17580,7 @@
   {
     "id": "voc:B1:die Kriminalpolizei",
     "lemma": "Kriminalpolizei",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 5130,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -17690,7 +17690,7 @@
   {
     "id": "voc:B1:die Mobilität",
     "lemma": "Mobilität",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 3743,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -17822,7 +17822,7 @@
   {
     "id": "voc:B1:die Richterin",
     "lemma": "Richterin",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 4883,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18218,7 +18218,7 @@
   {
     "id": "voc:B1:einigen",
     "lemma": "einigen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 486,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18229,7 +18229,7 @@
   {
     "id": "voc:B1:einnehmen",
     "lemma": "einnehmen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8699,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18251,7 +18251,7 @@
   {
     "id": "voc:B1:einschließlich",
     "lemma": "einschließlich",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 3114,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18339,7 +18339,7 @@
   {
     "id": "voc:B1:entschlossen",
     "lemma": "entschlossen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 4761,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18361,7 +18361,7 @@
   {
     "id": "voc:B1:erfinden",
     "lemma": "erfinden",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 9664,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18372,7 +18372,7 @@
   {
     "id": "voc:B1:erforderlich",
     "lemma": "erforderlich",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 2480,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18438,7 +18438,7 @@
   {
     "id": "voc:B1:erleichtern",
     "lemma": "erleichtern",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 4257,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18482,7 +18482,7 @@
   {
     "id": "voc:B1:ernähren",
     "lemma": "ernähren",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 9391,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18625,7 +18625,7 @@
   {
     "id": "voc:B1:fällig",
     "lemma": "fällig",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 5195,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18636,7 +18636,7 @@
   {
     "id": "voc:B1:garantieren",
     "lemma": "garantieren",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 9469,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18768,7 +18768,7 @@
   {
     "id": "voc:B1:gratis",
     "lemma": "gratis",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8990,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18900,7 +18900,7 @@
   {
     "id": "voc:B1:hinterlassen",
     "lemma": "hinterlassen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 3704,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -18955,7 +18955,7 @@
   {
     "id": "voc:B1:jeweils",
     "lemma": "jeweils",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 600,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19076,7 +19076,7 @@
   {
     "id": "voc:B1:kürzlich",
     "lemma": "kürzlich",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 1102,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19153,7 +19153,7 @@
   {
     "id": "voc:B1:maximal",
     "lemma": "maximal",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 1819,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19186,7 +19186,7 @@
   {
     "id": "voc:B1:meinetwegen",
     "lemma": "meinetwegen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 4617,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19230,7 +19230,7 @@
   {
     "id": "voc:B1:nebenbei",
     "lemma": "nebenbei",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6857,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19252,7 +19252,7 @@
   {
     "id": "voc:B1:offenbar",
     "lemma": "offenbar",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 462,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19274,7 +19274,7 @@
   {
     "id": "voc:B1:operieren",
     "lemma": "operieren",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8057,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19296,7 +19296,7 @@
   {
     "id": "voc:A2:parken",
     "lemma": "parken",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 9284,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19373,7 +19373,7 @@
   {
     "id": "voc:B1:rückwärts",
     "lemma": "rückwärts",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 8540,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19725,7 +19725,7 @@
   {
     "id": "voc:A2:vergangen",
     "lemma": "vergangen",
-    "level": "B2",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 7741,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19846,7 +19846,7 @@
   {
     "id": "voc:B1:verurteilen",
     "lemma": "verurteilen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 9527,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -19978,7 +19978,7 @@
   {
     "id": "voc:B1:vorlesen",
     "lemma": "vorlesen",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 9276,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20099,7 +20099,7 @@
   {
     "id": "voc:B1:zugänglich",
     "lemma": "zugänglich",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 3593,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20209,7 +20209,7 @@
   {
     "id": "voc:B1:überfahren",
     "lemma": "überfahren",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 7635,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20275,7 +20275,7 @@
   {
     "id": "voc:B1:angeben",
     "lemma": "angeben",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 14133,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20616,7 +20616,7 @@
   {
     "id": "voc:A2:das Plakat",
     "lemma": "Plakat",
-    "level": "C1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 13156,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20660,7 +20660,7 @@
   {
     "id": "voc:B1:der Abfall",
     "lemma": "Abfall",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13520,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20671,7 +20671,7 @@
   {
     "id": "voc:B1:der Betreuer",
     "lemma": "Betreuer",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13470,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20847,7 +20847,7 @@
   {
     "id": "voc:B1:die Festplatte",
     "lemma": "Festplatte",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13339,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -20858,7 +20858,7 @@
   {
     "id": "voc:B1:die Fotografie",
     "lemma": "Fotografie",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13497,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21012,7 +21012,7 @@
   {
     "id": "voc:A2:die Taschenlampe",
     "lemma": "Taschenlampe",
-    "level": "C1",
+    "level": "A2",
     "levelSource": "reference",
     "freqRank": 13217,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21023,7 +21023,7 @@
   {
     "id": "voc:B1:die Vorschrift",
     "lemma": "Vorschrift",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13351,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21045,7 +21045,7 @@
   {
     "id": "voc:B1:die Zeichnung",
     "lemma": "Zeichnung",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13038,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21056,7 +21056,7 @@
   {
     "id": "voc:B1:die Zeile",
     "lemma": "Zeile",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13469,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21100,7 +21100,7 @@
   {
     "id": "voc:B1:einführen",
     "lemma": "einführen",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13810,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21155,7 +21155,7 @@
   {
     "id": "voc:B1:erfordern",
     "lemma": "erfordern",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13121,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21342,7 +21342,7 @@
   {
     "id": "voc:B1:kleben",
     "lemma": "kleben",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13308,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21364,7 +21364,7 @@
   {
     "id": "voc:B1:korrigieren",
     "lemma": "korrigieren",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13161,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21650,7 +21650,7 @@
   {
     "id": "voc:B1:vergrößern",
     "lemma": "vergrößern",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13682,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -21672,7 +21672,7 @@
   {
     "id": "voc:B1:verwechseln",
     "lemma": "verwechseln",
-    "level": "C1",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 13684,
     "glossSource": "wiktextract:kaikki-de.jsonl",

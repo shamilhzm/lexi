@@ -36,7 +36,7 @@ export const PAPER: ExamPaper = {
   id: 'goethe-a1-01',
   provider: 'goethe',
   level: 'A1',
-  title: 'Goethe-Zertifikat A1 · Start Deutsch 1',
+  title: 'Goethe-Zertifikat A1 · Start Deutsch 1 · Übungstest 1',
   blurb: 'The whole A1 exam in Goethe’s format — 30 scored items across listening and reading, '
     + 'the short written message, and the three-part group oral with model answers at three levels.',
   oralFormat: '(in der Gruppe, ohne Vorbereitungszeit)',

@@ -59,6 +59,21 @@ export function layout(order: { id: string }[]): Star[] {
 /** The radius that encloses the first `k` seeds — where to draw "the 500 commonest". */
 export const ringAt = (k: number, n: number) => Math.sqrt(Math.min(k, n) / n);
 
+/** Where each ring's label sits, rings innermost first: where the ring crosses
+ *  12 o'clock, or 6 o'clock when that pill would touch one already placed, or
+ *  nowhere when both would (the legend under the sky still names every ring).
+ *  On a 375pt phone the 500 and 1k pills stood 14px apart on 14px pills and
+ *  touched; at 360pt they overlapped *(2026-12-01)*. */
+export function ringLabelSides(radii: number[], pill = 14, gap = 2): ('top' | 'bottom' | null)[] {
+  const taken: number[] = [];
+  return radii.map((r) => {
+    for (const [side, y] of [['top', -r], ['bottom', r]] as const) {
+      if (taken.every((t) => Math.abs(t - y) >= pill + gap)) { taken.push(y); return side; }
+    }
+    return null;
+  });
+}
+
 // ---- history ------------------------------------------------------------------
 
 /** When each word was first lit: its earliest review in the ledger, or — for a

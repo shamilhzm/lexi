@@ -55,8 +55,9 @@ describe('exportData', () => {
     const b = JSON.parse(store.exportData());
     expect(b.settings['lexi.region.v1']).toBe('at');
     expect(b.settings['lexi.chime.v1']).toBe('0');
-    // An unknown region reads as the standard, never as a guess.
-    localStorage.setItem('lexi.region.v1', 'ch');
+    // An unknown region reads as the standard, never as a guess. ('ch' was the
+    // unknown one until Switzerland joined on 2026-12-01; 'zz' is never a region.)
+    localStorage.setItem('lexi.region.v1', 'zz');
     expect(store.region()).toBeNull();
   });
 

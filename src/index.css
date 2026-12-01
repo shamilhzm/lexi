@@ -1,4 +1,9 @@
-@import "tailwindcss";
+/* Classes come from the app's own files *(2026-12-01)*. Scanning the whole repo
+   generated utilities from the docs and the corpus: *pb-20* and *inline-grid* from
+   CHANGELOG lines, *capitalize* from a gloss. Sixteen such selectors shipped to
+   every learner, and the stylesheet needed the room. */
+@import "tailwindcss" source(".");
+@source "../index.html";
 
 /* ============================================================
    Typefaces — self-hosted, so the identity is the same on every
@@ -392,6 +397,82 @@ html[data-type='ax'] nav[aria-label='Main'] .tab-icon { width: 26px; height: 26p
 .goal-pill { padding: min(0.375rem, 6px) min(0.75rem, 12px); gap: min(0.5rem, 8px); }
 .goal-pill span { font-size: min(0.6875rem, 13px); }
 
+/* Üben's switch and the session's card count, by the same method *(2026-12-01)*.
+   Both joined the session's header row after the row was fixed, with rem type and
+   rem padding, so at a 40px root on a 375px phone the switch alone measured 317px
+   (its 35px words overflowing a 34px pill) and the row ended at 649px: the page
+   scrolled sideways and the count, undo and skip sat off the right edge. */
+.ueben-switch button { font-size: min(0.875rem, 15px); padding-inline: min(0.875rem, 14px); }
+.session-count { font-size: min(0.6875rem, 13px); padding: min(0.125rem, 2px) min(0.5rem, 8px); gap: min(0.25rem, 4px); }
+.session-head { column-gap: min(0.625rem, 10px); }
+.session-tools { gap: min(0.25rem, 4px); }
+/* Capped, the row still ran 14px past the phone at a 40px root and 43px at 53,
+   because the column's gutters are rem and scale. So at `ax` the count goes, as the
+   tab labels do: the progress track under the row carries the same position, and
+   announces it as "7 of 40 done". */
+html[data-type='ax'] .session-count { display: none; }
+
+/* The grade keys are controls, so their words stop growing where the card's do not
+   *(2026-12-01)*. Uncapped at a 40px root, *learning* at 35px ran out of its 143px
+   key, and *14 days* in mono came to the edge of it. Capped, and with the icon free to
+   wrap above a label that no longer fits beside it, both keys hold from a 16px root
+   to a 53px one. Every value is what the Tailwind class resolves to at rest. */
+.grade-keys { gap: min(0.5rem, 8px); }
+.grade-key { padding: min(0.5rem, 8px) min(0.75rem, 12px); }
+.grade-key-label { font-size: min(0.875rem, 24px); gap: min(0.375rem, 6px); flex-wrap: wrap; justify-content: center; }
+.grade-key-when { font-size: min(0.6875rem, 16px); }
+@media (min-width: 640px) {
+  .grade-keys { gap: min(0.625rem, 10px); }
+  .grade-key-label { font-size: min(1rem, 24px); }
+}
+
+/* A title is a word or two in the display face, and at an accessibility size one
+   word can be wider than the phone. Swept at 375px *(2026-12-01)*: at a 40px root
+   *Prüfung* ran 70px off the screen and *Konnektoren* 68; at 53, *Fortschritt* 110
+   and *Themen* 13. A word that cannot fit its line now breaks (with a hyphen where
+   the element names its language and carries `hyphens-auto`) instead of being cut
+   off. `anywhere`, not `break-word`, so a title that is a flex item (Placement's)
+   can shrink to its row. Nothing changes at rest, where every title word fits. */
+h1.display, h2.display { overflow-wrap: anywhere; }
+/* The room's title was the one page title at `text-5xl`, 120px at a 40px root.
+   Capped like the welcome's: 48px and 60px at rest, as before. */
+.room-title { font-size: min(3rem, 60px); }
+@media (min-width: 640px) { .room-title { font-size: min(3.75rem, 72px); } }
+/* The level switch is six keys in one row of a phone, so it is chrome: at a 53px
+   root *A2* measured 61px in a 32px key. */
+.level-keys { gap: min(0.25rem, 4px); padding: min(0.25rem, 4px); }
+.level-key { font-size: min(1rem, 18px); }
+/* The level's own mark on its paper, 238px at a 53px root in a 152px column. */
+.level-stamp { font-size: min(4.5rem, 96px); }
+/* Fortschritt's charts sit two to a row, and a tile's `p-4` is rem: at a 40px root
+   each title had 59px, so *Reviews per day* ran 82px out of its tile. One to a row
+   from `lg`, as the gender keys do. */
+html[data-type='lg'] .chart-grid,
+html[data-type='ax'] .chart-grid { grid-template-columns: minmax(0, 1fr); }
+/* A wide tile's `col-span-2` would make an implicit second track, and the first
+   collapsed to 0px beside it. */
+html[data-type='lg'] .chart-grid > *,
+html[data-type='ax'] .chart-grid > * { grid-column: 1 / -1; }
+/* And a panel's own padding stops growing: at 53px it was 53px a side, and
+   *scheduler* in *Was the scheduler right?* no longer fitted between. */
+.stat-panel { padding: min(1rem, 16px); }
+/* A connector's row is word · gloss · level. From `lg` the word takes its own line,
+   since *währenddessen* at a 40px root is wider than the row it shared. */
+html[data-type='lg'] .konn-row,
+html[data-type='ax'] .konn-row { flex-wrap: wrap; }
+/* Wortbau's part tiles: a tile's article and word wrap inside it before the tile
+   leaves the slot (at a 53px root *die Zeit* came to 396px of 296). */
+.wortbau-tile { gap: min(0.375rem, 6px); padding: min(0.5rem, 8px) min(0.875rem, 14px); }
+/* The exam room at a 40px root: the paper's margin was 50px a side, which left
+   *Prüfungsmodus* 215px and the page scrolled sideways on the phone. The margins
+   and the mode keys' padding stop growing, the short tests go one to a row, and
+   a mode's name hyphenates if it still cannot fit. */
+.paper-pad { padding: min(1.25rem, 20px); }
+@media (min-width: 640px) { .paper-pad { padding: min(1.75rem, 28px); } }
+.mode-key { padding: min(0.75rem, 12px) min(1rem, 16px); }
+html[data-type='lg'] .quiz-grid,
+html[data-type='ax'] .quiz-grid { grid-template-columns: minmax(0, 1fr); }
+
 /* First-visit tours (components/Tour.tsx). The bubble's type is capped, not
    scaled: at a 40px root an uncapped bubble outgrew the phone and covered the very
    control it pointed at. It is chrome over the page, so it is pinned like the bars. */
@@ -663,6 +744,15 @@ body {
     transform: translateY(2px);
     box-shadow: 0 1px 0 0 var(--color-lip);
   }
+  /* **Die Anzeige** — a small ad cut from the paper, for telc Lesen Teil 3
+     *(2026-12-01)*. The ads sat on the sunken grey, the rubric's tone, so on the
+     phone twelve of them read as twelve more instruction boxes. Newsprint instead:
+     cream, cut square, an inked edge, laid on the squares rather than lifted. */
+  .clipping {
+    background-color: var(--color-panel);
+    border: 1px solid color-mix(in srgb, var(--color-txt) 42%, transparent);
+    border-radius: 3px;
+  }
 }
 @media (prefers-reduced-motion: reduce) { .key { transition: none; } }
 
@@ -731,7 +821,10 @@ body {
   background-image:
     linear-gradient(var(--color-karo) 1px, transparent 1px),
     linear-gradient(90deg, var(--color-karo) 1px, transparent 1px);
-  background-size: 20px 20px;
+  /* In rem, so the squares grow with the writing as they would in a Heft: at a 40px
+     root, fixed 20px squares put two lines through every letter of the running
+     text (2026-12-01). 20px at rest, as before. */
+  background-size: 1.25rem 1.25rem;
   background-position: -1px -1px;
 }
 /* **Lineatur** — ruled lines with a margin, for the writing task. The rule pitch is
@@ -932,7 +1025,6 @@ body {
    contents — a physical distance, like the inset it backstops. In rem it grew to
    25px at an accessibility size and pushed the bar 15px taller for nothing. */
 .safe-top { padding-top: max(10px, env(safe-area-inset-top)); }
-.safe-bottom { padding-bottom: env(safe-area-inset-bottom); }
 
 /* thin terminal scrollbars */
 *::-webkit-scrollbar { width: 9px; height: 9px; }
@@ -1281,66 +1373,16 @@ html[data-scrolled='true'] .glass-bar {
   box-shadow: 0 0 0 1px var(--color-accent);
 }
 
-/* ---- paper ---------------------------------------------------------------
-   The worksheet surface (views/Print.tsx) is the one screen in this app whose
-   real output is not a screen. Everything the app puts around content — the top
-   bar, the bottom nav, the controls that built the sheet — is furniture, and
-   furniture must not cost a teacher a second sheet of paper.
-
-   The sheet renders white-on-black-text at every screen theme deliberately: a
-   preview that matches the paper is the whole point of a preview, and a dark
-   preview that prints light is a surprise at the printer. */
-.sheet {
-  /* A4 content width at 96dpi minus 2cm margins, so the on-screen preview
-     breaks lines where the paper will. */
-  max-width: 17cm;
-}
-
+/* ---- print ---------------------------------------------------------------
+   The worksheet printer (views/Print.tsx) was retired with the rest of the
+   syllabus, and its `.sheet` rules went with it on 2026-12-01, when the stylesheet
+   needed the room. What stays is the courtesy any page owes a printer: no app
+   chrome, black on white, no link URLs. */
 @media print {
-  /* Give the page its margins here rather than relying on the browser's
-     default, which differs across engines and silently reflows the sheet. */
   @page { size: A4 portrait; margin: 1.6cm; }
-
-  html, body {
-    background: #fff !important;
-    color: #000 !important;
-  }
-
-  /* Chrome, in both senses.
-     `.no-print` is carried explicitly by the chrome components (TopBar,
-     BottomNav) and by this view's own controls — explicit because the
-     first version of this rule matched `header[class*="fixed"]`, and the top bar
-     is not fixed, so the whole nav printed. The bare `nav`/`header` selectors
-     stay underneath as a backstop for anything added later that forgets. */
-  .no-print,
-  header,
-  nav,
-  [data-nav] { display: none !important; }
-
-  /* …except the sheet's own header, which carries the title, the note and the
-     name/date line. Bare `header` is the right net for app chrome and it caught
-     this too — verified by applying the print rules and finding a worksheet with
-     no title on it. */
-  .sheet header { display: block !important; }
-
-  .sheet {
-    max-width: none !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    border-radius: 0 !important;
-    box-shadow: none !important;
-    background: #fff !important;
-    color: #000 !important;
-  }
-
-  /* An item split across a page break is a question whose answer line is on the
-     next sheet. */
-  li, .break-inside-avoid { break-inside: avoid; page-break-inside: avoid; }
-
-  /* The key starts its own page: a worksheet with the answers visible at the
-     bottom is not a worksheet. This is the single most important rule here. */
-  .key-page { break-before: page; page-break-before: always; }
-
-  /* Print the URL of links? No. A worksheet is not a web page. */
+  html, body { background: #fff !important; color: #000 !important; }
+  /* `.no-print` is carried by the chrome itself (TopBar, BottomNav); bare `nav`
+     and `header` are the backstop for anything added later that forgets. */
+  .no-print, header, nav, [data-nav] { display: none !important; }
   a[href]::after { content: none !important; }
 }

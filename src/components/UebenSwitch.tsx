@@ -22,7 +22,7 @@ export default function UebenSwitch({ at, onGo, className = '' }: {
   className?: string;
 }) {
   return (
-    <div role="tablist" aria-label="Üben" className={`inline-flex flex-shrink-0 p-[3px] rounded-full bg-panel2 border border-line ${className}`}>
+    <div role="tablist" aria-label="Üben" className={`ueben-switch inline-flex flex-shrink-0 p-[3px] rounded-full bg-panel2 border border-line ${className}`}>
       {(['heute', 'kurs'] as const).map((k) => (
         <button key={k} role="tab" aria-selected={at === k} title={HINT[k]}
           onClick={() => { if (at !== k) onGo(k); }}

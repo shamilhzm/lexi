@@ -12,19 +12,11 @@
 // learn it (BOARD, *Trust and school*). Every term named below is a card, and
 // `jetzt.test.ts` holds the lists to the corpus.
 
-export type Tageszeit = 'morgen' | 'vormittag' | 'mittag' | 'nachmittag' | 'abend' | 'nacht';
+// The part of the day and the greeting live in `gruss.ts`, which the feed's welcome
+// needs before first paint; everything else here loads with the Jetzt slot.
+import { tageszeit, type Tageszeit } from './gruss.ts';
+export { tageszeit, gruss, type Tageszeit } from './gruss.ts';
 export type Jahreszeit = 'frühling' | 'sommer' | 'herbst' | 'winter';
-
-/** The part of the day, as German divides it. *Vormittag* is its own part —
- *  English has no word for the hours between breakfast and lunch. */
-export function tageszeit(h: number): Tageszeit {
-  if (h >= 5 && h < 9) return 'morgen';
-  if (h >= 9 && h < 12) return 'vormittag';
-  if (h >= 12 && h < 14) return 'mittag';
-  if (h >= 14 && h < 18) return 'nachmittag';
-  if (h >= 18 && h < 23) return 'abend';
-  return 'nacht';
-}
 
 /** The card each part of the day is. */
 export const TAGESZEIT_TERM: Record<Tageszeit, string> = {
@@ -42,16 +34,6 @@ export const FOR_THE_HOUR: Record<Tageszeit, string> = {
   morgen: 'this morning', vormittag: 'this morning', mittag: 'lunchtime',
   nachmittag: 'this afternoon', abend: 'this evening', nacht: 'tonight',
 };
-
-/** How a German says hello at this hour, and the card the greeting is made of.
- *  After midnight nobody says *Guten Abend* to a person still awake, and *Gute
- *  Nacht* is a goodbye, so the small hours get the question instead. */
-export function gruss(h: number): { de: string; en: string; term: string } {
-  if (h >= 5 && h < 11) return { de: 'Guten Morgen', en: 'Good morning.', term: 'der Morgen' };
-  if (h >= 11 && h < 18) return { de: 'Guten Tag', en: 'Hello. Literally, good day.', term: 'der Tag' };
-  if (h >= 18) return { de: 'Guten Abend', en: 'Good evening.', term: 'der Abend' };
-  return { de: 'Noch wach?', en: 'Still up?', term: 'wach' };
-}
 
 // ---- numbers ----------------------------------------------------------------
 
@@ -236,15 +218,21 @@ export function datum(mo: Moment, r: Region | null = null): { de: string; spoken
 // Everything above is the standard, because the standard is understood everywhere.
 // A learner who says where they hear German (Settings) also gets what is said there,
 // beside the standard and never instead of it: a regional form is a second reading
-// of the same clock, not a correction of the first. Switzerland is not here yet:
-// its forms are not these, and a guess would teach the wrong one.
+// of the same clock, not a correction of the first.
+//
+// **Switzerland** *(2026-12-01)* has what de.wiktionary attests and nothing more:
+// *grüezi* ("in Teilen der deutschsprachigen Schweiz", to people one calls *Sie*)
+// and *salü* (Schweizer Hochdeutsch, colloquial; hello and goodbye). No source
+// consulted marks a Swiss way of telling the time, so the Swiss clock is the
+// standard one, and never the south's *viertel drei*, which is not Swiss.
 
-export type Region = 'nord' | 'sued' | 'ost' | 'at';
+export type Region = 'nord' | 'sued' | 'ost' | 'at' | 'ch';
 export const REGIONS: readonly { id: Region; label: string; where: string; in: string }[] = [
   { id: 'nord', label: 'Northern Germany', where: 'Hamburg, Bremen, Kiel', in: 'In northern Germany' },
   { id: 'ost', label: 'Eastern Germany', where: 'Leipzig, Dresden, Erfurt', in: 'In eastern Germany' },
   { id: 'sued', label: 'Southern Germany', where: 'Munich, Stuttgart, Nuremberg', in: 'In southern Germany' },
   { id: 'at', label: 'Austria', where: 'Vienna, Graz, Salzburg', in: 'In Austria' },
+  { id: 'ch', label: 'Switzerland', where: 'Zürich, Bern, Basel', in: 'In Switzerland' },
 ];
 
 /** The quarter counted towards the next hour, as *halb* is: *viertel drei* is 2:15
@@ -272,6 +260,7 @@ export function monat(month: number, r: Region | null = null): string {
  *  standard. */
 export const REGION_GRUSS: Record<Region, readonly string[]> = {
   nord: ['moin'], sued: ['Grüß Gott', 'servus'], ost: [], at: ['Grüß Gott', 'servus'],
+  ch: ['grüezi', 'salü'],
 };
 
 // ---- words for the hour -------------------------------------------------------

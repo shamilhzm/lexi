@@ -621,11 +621,24 @@ export const PAPERS: PaperMeta[] = [
     silentMinutes: 30,
     load: () => import('../data/exams/telc-b1-01.ts').then((m) => m.PAPER),
   },
+  // **A second paper a level** (2026-12-01): new reading, Sprachbausteine and
+  // writing, so a retake is a new paper. Hören and the oral sheet are paper 1's
+  // (BACKLOG, *Das Heft* #3), so the clock is paper 1's too.
+  {
+    id: 'telc-b1-02',
+    provider: 'telc',
+    level: 'B1',
+    title: 'telc Deutsch B1 · Übungstest 2',
+    blurb: 'A second full paper — new reading, Sprachbausteine and letter; the same oral.',
+    minutes: 150,
+    silentMinutes: 30,
+    load: () => import('../data/exams/telc-b1-02.ts').then((m) => m.PAPER),
+  },
   {
     id: 'goethe-a1-01',
     provider: 'goethe',
     level: 'A1',
-    title: 'Goethe-Zertifikat A1 · Start Deutsch 1',
+    title: 'Goethe-Zertifikat A1 · Start Deutsch 1 · Übungstest 1',
     blurb: 'The A1 exam in Goethe’s format — the reading items, the form and the short message, '
       + 'and the three-part group oral with model answers at three levels.',
     minutes: 80,
@@ -633,10 +646,20 @@ export const PAPERS: PaperMeta[] = [
     load: () => import('../data/exams/goethe-a1-01.ts').then((m) => m.PAPER),
   },
   {
+    id: 'goethe-a1-02',
+    provider: 'goethe',
+    level: 'A1',
+    title: 'Goethe-Zertifikat A1 · Start Deutsch 1 · Übungstest 2',
+    blurb: 'A second A1 paper — new emails, adverts and notices, and a new message to write.',
+    minutes: 80,
+    silentMinutes: 20,
+    load: () => import('../data/exams/goethe-a1-02.ts').then((m) => m.PAPER),
+  },
+  {
     id: 'goethe-a2-01',
     provider: 'goethe',
     level: 'A2',
-    title: 'Goethe-Zertifikat A2',
+    title: 'Goethe-Zertifikat A2 · Übungstest 1',
     blurb: 'The A2 exam in Goethe’s format — the reading items, an SMS and an email, '
       + 'and the paired oral with model answers at three levels.',
     minutes: 105,
@@ -644,10 +667,20 @@ export const PAPERS: PaperMeta[] = [
     load: () => import('../data/exams/goethe-a2-01.ts').then((m) => m.PAPER),
   },
   {
+    id: 'goethe-a2-02',
+    provider: 'goethe',
+    level: 'A2',
+    title: 'Goethe-Zertifikat A2 · Übungstest 2',
+    blurb: 'A second A2 paper — a new article, directory, email and job adverts, and an email to write.',
+    minutes: 105,
+    silentMinutes: 30,
+    load: () => import('../data/exams/goethe-a2-02.ts').then((m) => m.PAPER),
+  },
+  {
     id: 'goethe-b2-01',
     provider: 'goethe',
     level: 'B2',
-    title: 'Goethe-Zertifikat B2',
+    title: 'Goethe-Zertifikat B2 · Übungstest 1',
     blurb: 'The reformed modular B2 — five reading tasks, a forum post and a message, '
       + 'and the four-minute talk plus debate, with models at three levels.',
     minutes: 195,
@@ -655,10 +688,20 @@ export const PAPERS: PaperMeta[] = [
     load: () => import('../data/exams/goethe-b2-01.ts').then((m) => m.PAPER),
   },
   {
+    id: 'goethe-b2-02',
+    provider: 'goethe',
+    level: 'B2',
+    title: 'Goethe-Zertifikat B2 · Übungstest 2',
+    blurb: 'A second modular B2 — five new reading tasks and a new forum post.',
+    minutes: 195,
+    silentMinutes: 40,
+    load: () => import('../data/exams/goethe-b2-02.ts').then((m) => m.PAPER),
+  },
+  {
     id: 'goethe-c1-01',
     provider: 'goethe',
     level: 'C1',
-    title: 'Goethe-Zertifikat C1',
+    title: 'Goethe-Zertifikat C1 · Übungstest 1',
     blurb: 'The C1 in Goethe’s format — the reading items and the register task, a structured '
       + 'essay, and the oral’s talk-from-data and joint decision, with models at three levels.',
     minutes: 205,
@@ -666,15 +709,35 @@ export const PAPERS: PaperMeta[] = [
     load: () => import('../data/exams/goethe-c1-01.ts').then((m) => m.PAPER),
   },
   {
+    id: 'goethe-c1-02',
+    provider: 'goethe',
+    level: 'C1',
+    title: 'Goethe-Zertifikat C1 · Übungstest 2',
+    blurb: 'A second C1 — new reading, a new register letter and a new essay.',
+    minutes: 205,
+    silentMinutes: 40,
+    load: () => import('../data/exams/goethe-c1-02.ts').then((m) => m.PAPER),
+  },
+  {
     id: 'goethe-c2-01',
     provider: 'goethe',
     level: 'C2',
-    title: 'Goethe-Zertifikat C2 · GDS',
+    title: 'Goethe-Zertifikat C2 · GDS · Übungstest 1',
     blurb: 'The Großes Deutsches Sprachdiplom in Goethe’s modular format — reading where the wrong '
       + 'answers are all things the text says, a 350-word Leserbrief, and the oral with the examiner.',
     minutes: 210,
     silentMinutes: 35,
     load: () => import('../data/exams/goethe-c2-01.ts').then((m) => m.PAPER),
+  },
+  {
+    id: 'goethe-c2-02',
+    provider: 'goethe',
+    level: 'C2',
+    title: 'Goethe-Zertifikat C2 · GDS · Übungstest 2',
+    blurb: 'A second modular C2 — four new reading tasks and a new Leserbrief.',
+    minutes: 210,
+    silentMinutes: 35,
+    load: () => import('../data/exams/goethe-c2-02.ts').then((m) => m.PAPER),
   },
 ];
 

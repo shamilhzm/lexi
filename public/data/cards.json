@@ -30542,7 +30542,7 @@
     "id": "voc:A2:sich gewöhnen an",
     "term": "sich gewöhnen an",
     "en": "to get used to",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "A2",
     "gender": null,
     "plural": null,
@@ -30709,7 +30709,7 @@
     "id": "voc:B1:sich entscheiden für",
     "term": "sich entscheiden für",
     "en": "to decide on",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "B1",
     "gender": null,
     "plural": null,
@@ -30723,7 +30723,7 @@
     "id": "voc:B1:sich beteiligen an",
     "term": "sich beteiligen an",
     "en": "to take part in",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "B1",
     "gender": null,
     "plural": null,
@@ -31357,7 +31357,9 @@
     "gender": null,
     "plural": null,
     "ipa": "ˈbaɪ̯tʁaːɡn̩ t͡suː",
-    "syn": [],
+    "syn": [
+      "mitwirken"
+    ],
     "ant": [],
     "field": "Core verbs",
     "kind": "word"
@@ -37375,22 +37377,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:sich einsetzen für",
-    "term": "sich einsetzen für",
-    "en": "to advocate for",
-    "pos": "verb",
-    "level": "C1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈaɪ̯nzɛt͡sn̩",
-    "syn": [
-      "eintreten"
-    ],
-    "ant": [],
-    "field": "Civil Society & Engagement",
-    "kind": "word"
-  },
-  {
     "id": "voc:C1:gemeinnützig",
     "term": "gemeinnützig",
     "en": "non-profit, charitable",
@@ -37841,22 +37827,6 @@
     "syn": [
       "erreichen",
       "auslösen"
-    ],
-    "ant": [],
-    "field": "Individual & System",
-    "kind": "word"
-  },
-  {
-    "id": "voc:C1:beitragen zu",
-    "term": "beitragen zu",
-    "en": "to contribute to",
-    "pos": "verb",
-    "level": "C1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈbaɪ̯tʁaːɡn̩",
-    "syn": [
-      "mitwirken"
     ],
     "ant": [],
     "field": "Individual & System",
@@ -41348,20 +41318,6 @@
     ],
     "ant": [],
     "field": "Culture & Encounter",
-    "kind": "word"
-  },
-  {
-    "id": "voc:B2:rechnen mit",
-    "term": "rechnen mit",
-    "en": "to reckon with, expect",
-    "pos": "verb",
-    "level": "B2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈʁɛçnən",
-    "syn": [],
-    "ant": [],
-    "field": "Getting Around & Communication",
     "kind": "word"
   },
   {
@@ -61623,7 +61579,7 @@
     "id": "voc:C1:sich abzeichnen",
     "term": "sich abzeichnen",
     "en": "to emerge / loom",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C1",
     "gender": null,
     "plural": null,
@@ -61637,7 +61593,7 @@
     "id": "voc:C1:sich niederschlagen",
     "term": "sich niederschlagen",
     "en": "to be reflected",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C1",
     "gender": null,
     "plural": null,
@@ -61651,7 +61607,7 @@
     "id": "voc:C1:sich bewähren",
     "term": "sich bewähren",
     "en": "to prove oneself, to prove its worth",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C1",
     "gender": null,
     "plural": null,
@@ -62960,7 +62916,7 @@
     "id": "voc:C2:sich verselbstständigen",
     "term": "sich verselbstständigen",
     "en": "to take on a life of its own",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C2",
     "gender": null,
     "plural": null,
@@ -89865,7 +89821,7 @@
     "level": "C1",
     "gender": null,
     "plural": null,
-    "ipa": "ˌbəˈfoːɐ̯tsuːɡn",
+    "ipa": "bəˈfoːɐ̯ˌt͡suːɡn̩",
     "syn": [],
     "ant": [],
     "field": "Core verbs",
@@ -174285,6 +174241,34 @@
     "syn": [],
     "ant": [],
     "field": "Days & dates",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:grüezi",
+    "term": "grüezi",
+    "en": "hello (Switzerland, polite: to people you call Sie)",
+    "pos": "interjection",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈɡryə̯t͡sɪ",
+    "syn": [],
+    "ant": [],
+    "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:salü",
+    "term": "salü",
+    "en": "hi; bye (Switzerland, informal)",
+    "pos": "interjection",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈzaly",
+    "syn": [],
+    "ant": [],
+    "field": "Greetings",
     "kind": "word"
   }
 ]

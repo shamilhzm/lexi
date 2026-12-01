@@ -46,6 +46,7 @@ through `store.importData`, the app's own restore path. It runs in dev only.
 | `c1` | C1, narrow filter | a feed scoped to two bands; the level strip agreeing |
 | `c2` | C2 near the end of the corpus | the feed's end-of-list slot; no fake 100% |
 | `clear` | Nothing due | the caught-up state; fresh words offered, not forced |
+| `empty` | The day done | Heute's empty state: nothing due, the day's new words spent; *All clear* and its Kurs band |
 
 The source of truth is `src/lib/devseed.ts` (`looksAt` on each persona). Read it if this
 table and the code disagree.

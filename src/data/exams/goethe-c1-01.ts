@@ -53,7 +53,7 @@ export const PAPER: ExamPaper = {
   id: 'goethe-c1-01',
   provider: 'goethe',
   level: 'C1',
-  title: 'Goethe-Zertifikat C1',
+  title: 'Goethe-Zertifikat C1 · Übungstest 1',
   blurb: 'The full C1 in Goethe’s format — 40 scored items plus the register task, a structured '
     + 'essay, and the oral’s talk-from-data and joint decision, with models at three levels.',
   oralFormat: '(paarweise, 15 Minuten Vorbereitung davor)',

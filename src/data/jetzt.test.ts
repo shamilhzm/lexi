@@ -258,11 +258,18 @@ describe('regional German (2026-11-30)', () => {
     expect(datum(mo).de).toBe('Heute ist der 3. Januar.');
   });
 
+  it('gives Switzerland its own hellos and the standard clock, never the south’s', () => {
+    expect(REGION_GRUSS.ch).toEqual(['grüezi', 'salü']);
+    expect(viertelFor(14, 15, 'ch')).toBeNull();
+    expect(viertelFor(14, 45, 'ch')).toBeNull();
+    expect(monat(0, 'ch')).toBe('Januar');
+  });
+
   it('greets politely first, and every region has a label and a place', () => {
     expect(REGION_GRUSS.nord).toEqual(['moin']);
     expect(REGION_GRUSS.at[0]).toBe('Grüß Gott');
     expect(REGION_GRUSS.ost).toEqual([]);
-    expect(REGIONS.map((r) => r.id).sort()).toEqual(['at', 'nord', 'ost', 'sued']);
+    expect(REGIONS.map((r) => r.id).sort()).toEqual(['at', 'ch', 'nord', 'ost', 'sued']);
     for (const r of REGIONS) expect(r.in.startsWith('In ')).toBe(true);
   });
 });

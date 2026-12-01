@@ -49,7 +49,10 @@ export function government(term: string): { lemma: string; prep: string } | null
 /** A card the matcher conjugates. Four reflexive verbs were filed as `phrase`
  *  (*sich abzeichnen*, *sich bewähren*, *sich niederschlagen*, *sich
  *  verselbstständigen*), so *«Ein Trend zeichnet sich ab»* read `zeichnen` and a
- *  stray *ab* *(2026-11-30)*. A reflexive verb is a verb, as the other 104 are. */
+ *  stray *ab* *(2026-11-30)*. They were recarded as verbs on 2026-12-01 and
+ *  `corpus:validate` now refuses the misfiling, so the live corpus no longer
+ *  needs the `phrase` arm. It stays because the golden replay's frozen corpus
+ *  (`golden/inputs.json.gz`) still files them as phrases. */
 const isVerbCard = (w: Word) => w.pos === 'verb' || (w.pos === 'phrase' && /^sich\s+\S+$/i.test(w.term.trim()));
 
 /** Preposition + article, written as one word. German does this constantly and a
@@ -507,6 +510,8 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     const h = caseHead(w);
     if (h && !headwordOf.has(h) && !verbHeads.has(h)) headwordOf.set(h, w);
   }
+  /** Each noun's plural as its card declares it, for the attested pass below. */
+  const declaredPlural = new Map<string, Word>();
   for (const w of corpus) {
     add(w.term.toLowerCase(), w);
     add(stripArticle(w.term).toLowerCase(), w);
@@ -518,6 +523,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     }
     for (const pl of pluralForms(w.term, w.plural)) {
       const k = pl.toLowerCase();
+      if (w.pos === 'noun' && !declaredPlural.has(k)) declaredPlural.set(k, w);
       const theirs = headwordOf.get(k);
       if (theirs && theirs !== w) { addNoun(k, w); continue; }
       if (!index.has(k)) pluralOnly.add(k);
@@ -574,6 +580,14 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       const reflexive = isVerbCard(w) && /^sich\s/i.test(w.term);
       for (const f of forms) {
         if (reflexive && adjClaims(f)) continue;
+        // A form another noun declares as its own plural, or as that plural's
+        // dative, is that noun's: *das Schild*'s table lists the rare plural
+        // *Schilde, Schilden*, and *mit ihren Schilden* went to the sign, not the
+        // shields *(2026-12-01)*.
+        if (w.pos === 'noun') {
+          const o = declaredPlural.get(f) ?? (f.endsWith('n') ? declaredPlural.get(f.slice(0, -1)) : undefined);
+          if (o && o !== w) continue;
+        }
         if (w.pos === 'noun' && !index.has(f)) pluralOnly.add(f);
         addNoun(f, w);
         add(f, w);
@@ -697,21 +711,29 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   // `beitragen zu`, `grenzen an`) and have no plain card beside them, so nothing
   // read *«ist darauf zurückzuführen»* or *«trägt dazu bei»* at all *(2026-11-30)*.
   // They are read as governed too. One whose lemma is a card of its own keeps the
-  // plain reading (*kommen aus* leaves *kommen* alone), and a lemma that is its own
-  // participle is not a verb (*abgesehen von*).
+  // plain reading (*kommen aus* leaves *kommen* alone).
+  //
+  // A lemma that is its own participle is no verb to conjugate, but a phrase card
+  // of that shape is a fixed pattern: *Abgesehen von dem Regen*, *Davon abgesehen*.
+  // It went to the participle of *absehen*, to foresee *(2026-12-01)*. Indexed as
+  // written, it needs its preposition in the sentence like any other pattern.
   const plainTerms = new Set(corpus.map((x) => stripArticle(x.term).toLowerCase()));
-  const bareGoverned = (w: Word): { lemma: string; prep: string } | null => {
+  const bareGoverned = (w: Word): { lemma: string; prep: string; fixed?: true } | null => {
     if (w.pos !== 'verb' && w.pos !== 'phrase') return null;
     const m = /^(.*?)\s+(an|auf|aus|bei|für|gegen|in|mit|nach|über|um|unter|von|vor|zu)$/i.exec(stripArticle(w.term).trim());
     if (!m) return null;
     const lemma = m[1].replace(/^sich\s+/i, '').trim();
     const lc = lemma.toLowerCase();
     if (!lemma || lemma.includes(' ') || plainTerms.has(lc) || plainTerms.has(`sich ${lc}`) || !canConjugate(lemma)) return null;
-    try { if (conjugate(lemma).partizip.toLowerCase() === lc) return null; } catch { return null; }
+    try {
+      if (conjugate(lemma).partizip.toLowerCase() === lc) {
+        return w.pos === 'phrase' ? { lemma, prep: m[2].toLowerCase(), fixed: true } : null;
+      }
+    } catch { return null; }
     return { lemma, prep: m[2].toLowerCase() };
   };
   for (const w of corpus) {
-    const g = government(w.term) ?? bareGoverned(w);
+    const g: { lemma: string; prep: string; fixed?: true } | null = government(w.term) ?? bareGoverned(w);
     if (!g) continue;
     const forms = new Set<string>([g.lemma.toLowerCase()]);
     /** form → the persons it can be, or null once a form is reachable by a
@@ -740,7 +762,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     // its own «Sie *arbeitet* als Krankenschwester». The lemma either conjugates or
     // it does not; that is the better question to ask. Adjectives (`abhängig von`)
     // and the genitive prepositions keep the bare form, as they should.
-    if ((w.pos === 'verb' || w.pos === 'phrase') && canConjugate(g.lemma)) {
+    if ((w.pos === 'verb' || w.pos === 'phrase') && !g.fixed && canConjugate(g.lemma)) {
       try {
         const c = conjugate(g.lemma);
         const withPerson: [string, number | null][] = [
@@ -813,6 +835,47 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     }
   }
 
+  // Two-word phrase cards whose second word is a verb *(2026-12-01)*: *recht
+  // haben*, *weh tun*, *spazieren gehen*, *bar bezahlen*. A token is one word, so
+  // nothing read them, and *Du hast recht* was `haben` beside the adjective
+  // `recht` (quite). `annotate` pairs the first word with a form of the verb: right
+  // after it (*recht haben*, *dass du recht hast*, *spazieren gegangen*), or as the
+  // word that closes a clause whose finite verb is the card's (*Du hast recht*,
+  // *Das tut weh*). Only where the first word is written lowercase, as the card
+  // writes it, so *Er hat das Recht* stays the noun; and never a function word or
+  // *zu*, so an infinitive with *zu* is not the sign *zu vermieten*.
+  const pairsByCompanion = new Map<string, { word: Word; forms: Set<string>; finite: Set<string> }[]>();
+  for (const w of corpus) {
+    if (w.kind !== 'word' || w.pos !== 'phrase') continue;
+    const m = /^(\p{Ll}+)\s+(\p{Ll}+)$/u.exec(w.term.trim());
+    // A verb card that writes the two as one word already reads them as its own
+    // separable particle: *wehtun* owns *tut … weh*.
+    if (!m || isFunctionWord(m[1]) || m[1] === 'zu' || !verbHeads.has(m[2]) || verbHeads.has(m[1] + m[2])) continue;
+    let c: ReturnType<typeof conjugate>;
+    try { c = conjugate(m[2]); } catch { continue; }
+    const one = (f: string) => !!f && !f.includes(' ');
+    const finite = new Set([...c.praesens, ...c.praeteritum].filter(one).map((f) => f.toLowerCase()));
+    const forms = new Set([...finite, m[2], c.partizip.toLowerCase()].filter(one));
+    const list = pairsByCompanion.get(m[1]) ?? [];
+    list.push({ word: w, forms, finite });
+    pairsByCompanion.set(m[1], list);
+  }
+
+  // Nouns spelled alike and told apart by gender: *der Schild* (shield) and *das
+  // Schild* (sign), *der See* and *die See*. Keyed by the singular headword; rule
+  // 4i asks the determiner.
+  const nounTwins = new Map<string, Word[]>();
+  {
+    const byHead = new Map<string, Word[]>();
+    for (const w of corpus) {
+      if (w.pos !== 'noun' || (w.gender !== 'der' && w.gender !== 'die' && w.gender !== 'das')) continue;
+      const k = stripArticle(w.term).trim().toLowerCase();
+      if (k.includes(' ')) continue;
+      (byHead.get(k) ?? byHead.set(k, []).get(k)!).push(w);
+    }
+    for (const [k, ws] of byHead) if (new Set(ws.map((x) => x.gender)).size > 1) nounTwins.set(k, ws);
+  }
+
   // Feminine derivation — and deliberately the **last** pass over the corpus.
   //
   // Exam texts use paired and Binnen-I forms constantly ("acht Schülerinnen und
@@ -851,6 +914,37 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     'hinter', 'neben', 'zwischen', 'durch', 'gegen', 'ohne', 'um', 'seit', 'bis', 'wegen', 'trotz', 'während', 'statt']);
   /** …and the ones that can, which cancel the singular reading when both are near. */
   const PLURAL_CAPABLE = new Set(['die', 'den', 'der', 'keine', 'meine', 'deine', 'seine', 'ihre', 'unsere', 'eure', 'diese', 'alle', 'viele', 'zwei', 'drei']);
+  /** The genders a determiner leaves open before a **singular** noun (rule 4i):
+   *  *seinen* is masculine accusative and nothing else, *dem* masculine or neuter,
+   *  *der* masculine nominative or feminine dative. Contractions carry their
+   *  article: *im* is *in dem*, *zur* *zu der*, *ins* *in das*. */
+  const DET_GENDER = new Map<string, string>();
+  {
+    const put = (forms: string[], g: string) => { for (const f of forms) DET_GENDER.set(f, g); };
+    put(['der'], 'mf'); put(['den'], 'm'); put(['dem', 'des'], 'mn'); put(['die'], 'f'); put(['das'], 'n');
+    put(['im', 'am', 'vom', 'zum', 'beim'], 'mn'); put(['zur'], 'f'); put(['ins', 'ans', 'aufs', 'übers', 'ums', 'durchs', 'fürs'], 'n');
+    for (const p of ['ein', 'kein', 'mein', 'dein', 'sein', 'ihr', 'unser', 'euer']) {
+      // *unser* and *euer* end in -er already: their -er form is *unserer*, *eurer*.
+      const stem = p === 'euer' ? 'eur' : p;
+      put([p], 'mn'); put([`${stem}en`, ...(p === 'unser' ? ['unsren'] : [])], 'm');
+      put([`${stem}em`, `${stem}es`], 'mn'); put([`${stem}e`, `${stem}er`], 'f');
+    }
+    for (const p of ['dies', 'jed', 'jen', 'welch', 'manch', 'solch']) {
+      put([`${p}er`], 'mf'); put([`${p}en`], 'm'); put([`${p}em`, `${p}es`], 'mn'); put([`${p}e`], 'f');
+    }
+  }
+  const GENDER_OF: Record<string, 'der' | 'die' | 'das'> = { m: 'der', f: 'die', n: 'das' };
+  /** The nearest determiner before the token, over any inflected adjectives
+   *  between them (*seinen alten Schild*), as the genders it allows. */
+  const determinerGenders = (before: string[]): { genders: Set<string>; det: string } | null => {
+    for (let k = before.length - 1; k >= Math.max(0, before.length - 4); k--) {
+      const t = before[k];
+      const g = DET_GENDER.get(t);
+      if (g) return { genders: new Set([...g].map((x) => GENDER_OF[x])), det: t };
+      if (!(t.length > 3 && /(?:e|en|em|er|es)$/.test(t) && deinflectAdjective(t))) return null;
+    }
+    return null;
+  };
   /** What stands directly after a sentence-opening imperative (rule 4e): a
    *  softener, an object pronoun, or the polite *Sie*. Matched on the raw token,
    *  so *Sie* is the capitalised pronoun and never *sie*. */
@@ -1122,6 +1216,21 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       const own = index.get('mein');
       if (own && !subjectHere && (nounNext || adjNext)) return own;
     }
+    // 4i. Two nouns spelled alike, told apart by gender *(2026-12-01)*. First-wins
+    //    gave every *Schild* to *das Schild* (sign), though *seinen Schild* can only
+    //    be *der Schild* (shield). The nearest determiner decides where its case
+    //    leaves one of the two; where it leaves both (*dem Schild*, *ein Schild*),
+    //    first-wins stands. A twin whose plural is spelled like the headword (*die
+    //    Leiter*, ladder or leaders) is not decided by a determiner a plural can take.
+    if (direct && direct.pos === 'noun' && tok[0] !== tok[0].toLowerCase()) {
+      const twins = nounTwins.get(lc);
+      const d = twins ? determinerGenders(before) : null;
+      if (twins && d) {
+        const pluralToo = twins.some((t) => pluralForms(t.term, t.plural).some((p) => p.toLowerCase() === lc));
+        const one = twins.filter((t) => d.genders.has(t.gender!));
+        if (one.length === 1 && !(pluralToo && PLURAL_CAPABLE.has(d.det))) return one[0];
+      }
+    }
     if (direct) return direct;
     // 5. A verb form that lost the first-wins race to an unrelated lemma.
     const verb = verbIndex.get(lc);
@@ -1345,6 +1454,28 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     let posInSentence = 0;
     /** Particles a separable verb earlier in the clause has claimed, by token. */
     const claimed = new Map<number, Word>();
+    /** Verbs a two-word phrase card has claimed, by token (see `pairsByCompanion`):
+     *  the verb is the reading, and the word it pairs with is its particle. */
+    const heads = new Map<number, Word>();
+    for (let j = 0; j < n; j++) {
+      const list = pairsByCompanion.get(toks[j].text);
+      if (!list || claimed.has(j) || heads.has(j)) continue;
+      const ce = Math.min(cEnd[j], j + 1 + REACH);
+      for (const e of list) {
+        // Right after it: *recht haben*, *dass du recht hast*, *ist krachend
+        // gescheitert*, where the pair closes the clause or one verb follows it.
+        if (j + 1 < ce && e.forms.has(lower[j + 1]) && !heads.has(j + 1)
+          && (closes(j + 1, ce) || (j + 2 < ce && closes(j + 2, ce)))) {
+          claimed.set(j, e.word); heads.set(j + 1, e.word); break;
+        }
+        // Closing a clause whose finite verb is the card's: *Du hast recht*.
+        if (closes(j, ce)) {
+          let k = -1;
+          for (let t = cStart[j]; t < j; t++) if (e.finite.has(lower[t]) && !heads.has(t)) { k = t; break; }
+          if (k >= 0) { claimed.set(j, e.word); heads.set(k, e.word); break; }
+        }
+      }
+    }
     for (let i = 0; i < toks.length; i++) {
       const { text: tok, start } = toks[i];
       if (start > last) out.push({ text: text.slice(last, start), word: null, isWord: false });
@@ -1364,9 +1495,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         if (j === ce - 1 || CLAUSE_JOIN.has(toks[j + 1].text.toLowerCase())) slots.add(toks[j].text.toLowerCase());
       }
       const own = claimed.get(i);
+      const head = heads.get(i);
       const perfekt = (closes(i, ce) && lower.slice(cStart[i], i).some((t) => HABEN.has(t)))
         || (i + 1 < ce && HABEN.has(lower[i + 1]) && closes(i + 1, ce));
-      const w = own ?? (tok.length >= 2 ? matchWord(tok, after, prev, posInSentence, before, prov, next, slots, perfekt, i + 1 < toks.length && clauseB[i + 1]) : null);
+      const w = head ?? own ?? (tok.length >= 2 ? matchWord(tok, after, prev, posInSentence, before, prov, next, slots, perfekt, i + 1 < toks.length && clauseB[i + 1]) : null);
       // The particle the verb was matched on is the verb's too: the slot it landed
       // in, the first one that spells it.
       if (w && prov.particle) {
@@ -1374,7 +1506,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
           if (toks[j].text.toLowerCase() === prov.particle && (j === ce - 1 || CLAUSE_JOIN.has(toks[j + 1].text.toLowerCase()))) { claimed.set(j, w); break; }
         }
       }
-      out.push(own ? { text: tok, word: own, isWord: true, particle: true } : { text: tok, word: w, isWord: true, viaCompound: prov.viaCompound });
+      out.push(own && !head ? { text: tok, word: own, isWord: true, particle: true } : { text: tok, word: w, isWord: true, viaCompound: prov.viaCompound });
       last = start + tok.length;
       // Reset at a sentence boundary so "second position" means second in *this*
       // clause, not the paragraph.

@@ -102,9 +102,9 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
     <div ref={top} className="w-full max-w-[820px] mx-auto scroll-mt-4">
       <header className="mb-5">
         <Kicker tone="accent">Testraum · A1–C2</Kicker>
-        <h1 className="display text-5xl sm:text-6xl leading-none mt-1.5">Prüfung</h1>
+        <h1 lang="de" translate="no" className="display room-title leading-none mt-1.5 hyphens-auto">Prüfung</h1>
         <p className="text-sm text-dim leading-relaxed mt-3 max-w-[56ch]">
-          Short tests built from the cards you are learning, and a full paper at every level in the
+          Short tests built from the cards you are learning, and two full papers at every level in the
           telc and Goethe formats. A test reports; it never touches your schedule.
         </p>
       </header>
@@ -114,7 +114,13 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
 
       <section className="mt-6" aria-labelledby="paper-h">
         <h2 id="paper-h" className="text-lg font-bold mb-2.5">Die Prüfung</h2>
-        {papers.map((meta) => <Cover key={meta.id} meta={meta} onLab={() => setLab(meta.id)} />)}
+        {/* Two papers a level since 2026-12-01. They share the level's oral sheet,
+            so its lab is offered once, on the first cover. */}
+        <div className="grid gap-4">
+          {papers.map((meta, i) => (
+            <Cover key={meta.id} meta={meta} onLab={i === 0 ? () => setLab(meta.id) : undefined} />
+          ))}
+        </div>
       </section>
 
       <section className="mt-8" aria-labelledby="quiz-h">
@@ -126,7 +132,7 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
           Generated from Lexi’s cards at {level} and below, so every level has them. Answer, find out,
           move on.
         </p>
-        <div className="grid grid-cols-2 gap-2">
+        <div className="quiz-grid grid grid-cols-2 gap-2">
           {PRESETS.map((p) => (
             <QuizTile key={p.key} preset={p} level={level}
               onClick={() => setQuiz({ preset: p, seed: seed(), run: 0 })} />
@@ -148,12 +154,12 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
 /** Six levels, one highlighter — the same pressed key the bottom bar uses. */
 function LevelTabs({ level, onChange }: { level: CEFR; onChange: (l: CEFR) => void }) {
   return (
-    <div role="tablist" aria-label="Niveau" className="grid grid-cols-6 gap-1 p-1 rounded-key bg-panel2">
+    <div role="tablist" aria-label="Niveau" className="level-keys grid grid-cols-6 gap-1 p-1 rounded-key bg-panel2">
       {ALL_LEVELS.map((l) => {
         const on = l === level;
         return (
           <button key={l} role="tab" aria-selected={on} onClick={() => onChange(l)}
-            className={`tap-44 rounded-key py-2 display text-base transition-colors
+            className={`tap-44 rounded-key py-2 display text-base level-key transition-colors
               ${on ? 'bg-key text-key-ink' : 'text-dim hover:text-txt'}`}>
             {l}
           </button>
@@ -185,20 +191,20 @@ function Standing({ level }: { level: CEFR }) {
 
 /** The paper's cover sheet: squared paper, the level in its band ink, what is
  *  in it and what is not, and the two ways to sit it. */
-function Cover({ meta, onLab }: { meta: PaperMeta; onLab: () => void }) {
+function Cover({ meta, onLab }: { meta: PaperMeta; onLab?: () => void }) {
   const best = ex.best(meta.id);
   const minutes = meta.minutes - meta.silentMinutes;
   const parts = SUBTESTS[meta.provider];
   return (
     <article className="karo relative overflow-hidden rounded-lg border border-line shadow-[0_18px_40px_-28px_rgba(22,24,31,0.45)]">
-      <div className="p-5 sm:p-7">
+      <div className="paper-pad p-5 sm:p-7">
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0">
             <Kicker>{FORMAT[meta.provider]}</Kicker>
-            <p className="display text-7xl leading-[0.9] mt-2" style={{ color: LEVEL_INK[meta.level] }}>
+            <p className="display text-7xl level-stamp leading-[0.9] mt-2" style={{ color: LEVEL_INK[meta.level] }}>
               {meta.level}
             </p>
-            <h3 className="text-base font-bold mt-2 leading-snug">{meta.title}</h3>
+            <h3 lang="de" translate="no" className="text-base font-bold mt-2 leading-snug hyphens-auto break-words">{meta.title}</h3>
           </div>
           {best && (
             <span className={`stamp text-xs mt-1 flex-shrink-0 ${
@@ -223,21 +229,23 @@ function Cover({ meta, onLab }: { meta: PaperMeta; onLab: () => void }) {
           ~{minutes} min ohne Hören · {meta.minutes} min im Original
         </p>
 
-        <div className="mt-5 grid sm:grid-cols-2 gap-2">
+        <div className="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-2">
           <Mode title="Übungsmodus" sub="Check each Teil as you finish it and read why every key is the key."
             icon={<Play size={14} />} primary onClick={() => ex.start(meta.id, 'practice')} />
           <Mode title="Prüfungsmodus" sub="Timed. Each block locks when it runs out; nothing is marked until you hand in."
             icon={<Timer size={14} />} onClick={() => ex.start(meta.id, 'exam')} />
         </div>
-        <button onClick={onLab}
-          className="tap-44 mt-2 w-full flex items-center gap-3 rounded-md border border-line bg-card px-3.5 py-3 text-left hover:border-accent transition-colors">
-          <MessagesSquare size={16} className="text-accent flex-shrink-0" />
-          <span className="flex-1 min-w-0">
-            <span className="block text-sm font-semibold">Sprechen — Aufgaben und Modelle</span>
-            <span className="block text-2xs text-dim">The oral on its own, with model answers at three strengths. No sitting needed.</span>
-          </span>
-          <ArrowRight size={15} className="text-dim flex-shrink-0" />
-        </button>
+        {onLab && (
+          <button onClick={onLab}
+            className="tap-44 mt-2 w-full flex items-center gap-3 rounded-md border border-line bg-card px-3.5 py-3 text-left hover:border-accent transition-colors">
+            <MessagesSquare size={16} className="text-accent flex-shrink-0" />
+            <span className="flex-1 min-w-0">
+              <span className="block text-sm font-semibold">Sprechen — Aufgaben und Modelle</span>
+              <span className="block text-2xs text-dim">The oral on its own, with model answers at three strengths. No sitting needed.</span>
+            </span>
+            <ArrowRight size={15} className="text-dim flex-shrink-0" />
+          </button>
+        )}
       </div>
     </article>
   );
@@ -254,9 +262,9 @@ function Mode({ title, sub, icon, onClick, primary = false }: {
 }) {
   return (
     <button onClick={onClick}
-      className={`key tap-44 w-full rounded-md px-4 py-3 text-left transition-colors
+      className={`key mode-key tap-44 w-full min-w-0 rounded-md px-4 py-3 text-left transition-colors
         ${primary ? 'bg-key text-key-ink' : 'bg-card text-txt'}`}>
-      <span className="flex items-center gap-2 text-sm font-bold">{icon}{title}</span>
+      <span className="flex items-center gap-2 text-sm font-bold">{icon}<span lang="de" translate="no" className="min-w-0 hyphens-auto [overflow-wrap:anywhere]">{title}</span></span>
       <span className={`block text-2xs leading-relaxed mt-1 ${primary ? '' : 'text-dim'}`}>{sub}</span>
     </button>
   );
@@ -268,12 +276,12 @@ function QuizTile({ preset, level, onClick }: { preset: QuizPreset; level: CEFR;
   const pct = best ? Math.round((100 * best.correct) / best.total) : null;
   return (
     <button onClick={onClick}
-      className="tap-44 w-full rounded-md border border-line bg-card p-3.5 text-left hover:border-accent transition-colors flex flex-col">
-      <span className="flex items-center justify-between gap-2">
+      className="tap-44 w-full min-w-0 rounded-md border border-line bg-card p-3.5 text-left hover:border-accent transition-colors flex flex-col">
+      <span className="flex flex-wrap items-center justify-between gap-2">
         <Glyph k={preset.key} />
         <span className="font-mono text-2xs text-dim tabular-nums whitespace-nowrap">{preset.n} · {preset.minutes}′</span>
       </span>
-      <span className="block text-sm font-bold mt-3 leading-snug">{preset.label}</span>
+      <span className="block text-sm font-bold mt-3 leading-snug hyphens-auto [overflow-wrap:anywhere]">{preset.label}</span>
       <span className="block text-2xs text-dim leading-relaxed mt-1 flex-1">{preset.blurb}</span>
       <span className={`block font-mono text-2xs tabular-nums mt-2 ${pct == null ? 'text-dim' : pct >= 60 ? 'text-green' : 'text-red-txt'}`}>
         {pct == null ? 'noch nicht gemacht' : `bestes ${pct}%`}

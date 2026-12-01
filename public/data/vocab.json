@@ -71769,7 +71769,7 @@
     "id": "voc:A2:sich gewöhnen an",
     "term": "sich gewöhnen an",
     "en": "to get used to",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "A2",
     "gender": null,
     "plural": null,
@@ -72160,7 +72160,7 @@
     "id": "voc:B1:sich entscheiden für",
     "term": "sich entscheiden für",
     "en": "to decide on",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "B1",
     "gender": null,
     "plural": null,
@@ -72187,7 +72187,7 @@
     "id": "voc:B1:sich beteiligen an",
     "term": "sich beteiligen an",
     "en": "to take part in",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "B1",
     "gender": null,
     "plural": null,
@@ -72955,6 +72955,16 @@
         "de": "Er setzt sich für die Rechte der Mieter ein.",
         "en": "He stands up for tenants' rights.",
         "lvl": "B1"
+      },
+      {
+        "de": "Er setzt sich für bezahlbaren Wohnraum ein.",
+        "en": "He advocates for affordable housing.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Abgeordnete setzt sich seit Jahren für bessere Radwege ein.",
+        "en": "The MP has been advocating for better cycle paths for years.",
+        "lvl": "C1"
       }
     ],
     "field": "Volunteering",
@@ -73048,6 +73058,16 @@
         "de": "Wir rechnen mit einem vollen Saal.",
         "en": "We expect a full hall.",
         "lvl": "B1"
+      },
+      {
+        "de": "Ich hatte nicht damit gerechnet.",
+        "en": "I hadn't reckoned with that.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit so vielen Absagen hatten wir nicht gerechnet.",
+        "en": "We hadn't reckoned with so many cancellations.",
+        "lvl": "B2"
       }
     ],
     "field": "Personal finance",
@@ -73424,7 +73444,9 @@
     "plural": null,
     "ipa": "ˈbaɪ̯tʁaːɡn̩ t͡suː",
     "def": "To help bring about a result.",
-    "syn": [],
+    "syn": [
+      "mitwirken"
+    ],
     "ant": [],
     "ex": [
       {
@@ -73441,6 +73463,16 @@
         "de": "wesentlich dazu beitragen.",
         "en": "to significantly contribute to.",
         "lvl": "B2"
+      },
+      {
+        "de": "Jeder kann etwas zum Gelingen beitragen.",
+        "en": "Everyone can contribute something to the success.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mehrere Faktoren haben zu dem Unglück beigetragen.",
+        "en": "Several factors contributed to the accident.",
+        "lvl": "C1"
       }
     ],
     "field": "Core verbs",
@@ -85679,35 +85711,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:sich einsetzen für",
-    "term": "sich einsetzen für",
-    "en": "to advocate for",
-    "pos": "verb",
-    "level": "C1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈaɪ̯nzɛt͡sn̩",
-    "def": "To work actively in support of a person or cause.",
-    "syn": [
-      "eintreten"
-    ],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Er setzt sich für bezahlbaren Wohnraum ein.",
-        "en": "He advocates for affordable housing.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Die Abgeordnete setzt sich seit Jahren für bessere Radwege ein.",
-        "en": "The MP has been advocating for better cycle paths for years.",
-        "lvl": "C1"
-      }
-    ],
-    "field": "Civil Society & Engagement",
-    "kind": "word"
-  },
-  {
     "id": "voc:C1:gemeinnützig",
     "term": "gemeinnützig",
     "en": "non-profit, charitable",
@@ -86521,35 +86524,6 @@
       {
         "de": "Die Beschwerde hat immerhin bewirkt, dass die Ampel repariert wurde.",
         "en": "The complaint did at least bring about the repair of the traffic light.",
-        "lvl": "C1"
-      }
-    ],
-    "field": "Individual & System",
-    "kind": "word"
-  },
-  {
-    "id": "voc:C1:beitragen zu",
-    "term": "beitragen zu",
-    "en": "to contribute to",
-    "pos": "verb",
-    "level": "C1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈbaɪ̯tʁaːɡn̩",
-    "def": "To help bring about a result.",
-    "syn": [
-      "mitwirken"
-    ],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Jeder kann etwas zum Gelingen beitragen.",
-        "en": "Everyone can contribute something to the success.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Mehrere Faktoren haben zu dem Unglück beigetragen.",
-        "en": "Several factors contributed to the accident.",
         "lvl": "C1"
       }
     ],
@@ -93039,33 +93013,6 @@
     "field": "Culture & Encounter",
     "kind": "word",
     "defDe": "Werk oder Errungenschaft, das/die innerhalb einer Kultur einen Wert hat und deshalb bewahrt wird"
-  },
-  {
-    "id": "voc:B2:rechnen mit",
-    "term": "rechnen mit",
-    "en": "to reckon with, expect",
-    "pos": "verb",
-    "level": "B2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈʁɛçnən",
-    "def": "To expect something or count on it happening.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Ich hatte nicht damit gerechnet.",
-        "en": "I hadn't reckoned with that.",
-        "lvl": "B2"
-      },
-      {
-        "de": "Mit so vielen Absagen hatten wir nicht gerechnet.",
-        "en": "We hadn't reckoned with so many cancellations.",
-        "lvl": "B2"
-      }
-    ],
-    "field": "Getting Around & Communication",
-    "kind": "word"
   },
   {
     "id": "voc:B2:informieren (über)",
@@ -107155,8 +107102,8 @@
     "ant": [],
     "ex": [
       {
-        "de": "Er hat seinen Schlips vergessen und sieht daher formlos aus.",
-        "en": "He forgot his tie and therefore looks informal.",
+        "de": "Nach der Sitzung lockerte er seinen Schlips.",
+        "en": "After the meeting, he loosened his tie.",
         "lvl": "B1"
       },
       {
@@ -131903,7 +131850,7 @@
     "id": "voc:C1:sich abzeichnen",
     "term": "sich abzeichnen",
     "en": "to emerge / loom",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C1",
     "gender": null,
     "plural": null,
@@ -131930,7 +131877,7 @@
     "id": "voc:C1:sich niederschlagen",
     "term": "sich niederschlagen",
     "en": "to be reflected",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C1",
     "gender": null,
     "plural": null,
@@ -131957,7 +131904,7 @@
     "id": "voc:C1:sich bewähren",
     "term": "sich bewähren",
     "en": "to prove oneself, to prove its worth",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C1",
     "gender": null,
     "plural": null,
@@ -134349,7 +134296,7 @@
     "id": "voc:C2:sich verselbstständigen",
     "term": "sich verselbstständigen",
     "en": "to take on a life of its own",
-    "pos": "phrase",
+    "pos": "verb",
     "level": "C2",
     "gender": null,
     "plural": null,
@@ -183288,7 +183235,7 @@
     "level": "C1",
     "gender": null,
     "plural": null,
-    "ipa": "ˌbəˈfoːɐ̯tsuːɡn",
+    "ipa": "bəˈfoːɐ̯ˌt͡suːɡn̩",
     "def": "To like or choose one thing over another.",
     "syn": [],
     "ant": [],
@@ -346369,6 +346316,60 @@
       }
     ],
     "field": "Days & dates",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:grüezi",
+    "term": "grüezi",
+    "en": "hello (Switzerland, polite: to people you call Sie)",
+    "pos": "interjection",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈɡryə̯t͡sɪ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Grüezi, Frau Meier, wie geht es Ihnen?",
+        "en": "Hello, Mrs Meier, how are you?",
+        "lvl": "A2"
+      },
+      {
+        "de": "In Zürich sagt man im Laden oft Grüezi.",
+        "en": "In Zurich people often say Grüezi in a shop.",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:A2:salü",
+    "term": "salü",
+    "en": "hi; bye (Switzerland, informal)",
+    "pos": "interjection",
+    "level": "A2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈzaly",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Salü, Nicole, kommst du heute Abend auch?",
+        "en": "Hi, Nicole, are you coming tonight too?",
+        "lvl": "A2"
+      },
+      {
+        "de": "Salü zusammen, bis morgen!",
+        "en": "Bye, everyone, see you tomorrow!",
+        "lvl": "A2"
+      }
+    ],
+    "field": "Greetings",
     "kind": "word"
   }
 ]

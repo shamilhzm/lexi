@@ -30,3 +30,19 @@ export function cardByTerm(term: string): Word | undefined {
   }
   return byTerm.get(term.toLowerCase());
 }
+
+let exact: Map<string, Word> | null = null;
+let exactFor: Word[] | null = null;
+let exactN = 0;
+/** A card by its exact term, article and case included (*der Morgen*). Jetzt's,
+ *  Wortbau's and the welcome's lookup; moved here from `JetztSlot.tsx` so the feed
+ *  can load those slots lazily (2026-12-01). */
+export function cardForTerm(term: string): Word | undefined {
+  if (!exact || exactFor !== WORDS || exactN !== WORDS.length) {
+    exact = new Map();
+    for (const w of WORDS) if (!exact.has(w.term)) exact.set(w.term, w);
+    exactFor = WORDS;
+    exactN = WORDS.length;
+  }
+  return exact.get(term);
+}

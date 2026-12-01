@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { layout, sowingOrder, ringAt, firstLight, memoryCurve, reachCurve, GOLDEN } from './sky.ts';
+import { layout, sowingOrder, ringAt, ringLabelSides, firstLight, memoryCurve, reachCurve, GOLDEN } from './sky.ts';
 import { emptyCard, schedule, Rating, State } from '../srs.ts';
 import type { ReviewEvent } from './ledger.ts';
 import type { Word } from '../types.ts';
@@ -87,4 +87,25 @@ describe('the replay camera', () => {
     expect(reach[4]).toBeLessThanOrEqual(0.9);
   });
   it('is empty for an empty sky', () => expect(reachCurve([])).toEqual([]));
+});
+
+describe('ringLabelSides', () => {
+  const RINGS = [100, 500, 1000, 3000];
+  // R is the sky's radius in px: 155 on the 375pt phone, 147 at 360pt, 128 at 320pt.
+  it.each([155, 147, 128, 270])('never lets two labels touch at R = %i', (R) => {
+    const radii = RINGS.map((k) => ringAt(k, 11_656) * R);
+    const sides = ringLabelSides(radii);
+    const ys = radii.flatMap((r, i) => sides[i] === 'top' ? [-r] : sides[i] === 'bottom' ? [r] : []);
+    for (const a of ys) for (const b of ys) if (a !== b) expect(Math.abs(a - b)).toBeGreaterThanOrEqual(16);
+    expect(sides.filter(Boolean).length).toBe(RINGS.length);
+  });
+
+  it('keeps every label at 12 o’clock where there is room, as the share card has', () => {
+    expect(ringLabelSides(RINGS.map((k) => ringAt(k, 11_656) * 270))).toEqual(['top', 'top', 'top', 'top']);
+  });
+
+  it('sends the one that would touch to 6 o’clock, and drops one that fits nowhere', () => {
+    expect(ringLabelSides([15.3, 34.2, 48.3, 83.7])).toEqual(['top', 'top', 'bottom', 'top']);
+    expect(ringLabelSides([10, 12, 14])).toEqual(['top', 'bottom', null]);
+  });
 });

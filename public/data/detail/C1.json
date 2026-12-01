@@ -2807,21 +2807,6 @@
       }
     ]
   },
-  "voc:C1:beitragen zu": {
-    "def": "To help bring about a result.",
-    "ex": [
-      {
-        "de": "Jeder kann etwas zum Gelingen beitragen.",
-        "en": "Everyone can contribute something to the success.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Mehrere Faktoren haben zu dem Unglück beigetragen.",
-        "en": "Several factors contributed to the accident.",
-        "lvl": "C1"
-      }
-    ]
-  },
   "voc:C1:bejubeln": {
     "ex": [
       {
@@ -36144,21 +36129,6 @@
       {
         "de": "Er hat sich von der Gruppe distanziert.",
         "en": "He distanced himself from the group.",
-        "lvl": "C1"
-      }
-    ]
-  },
-  "voc:C1:sich einsetzen für": {
-    "def": "To work actively in support of a person or cause.",
-    "ex": [
-      {
-        "de": "Er setzt sich für bezahlbaren Wohnraum ein.",
-        "en": "He advocates for affordable housing.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Die Abgeordnete setzt sich seit Jahren für bessere Radwege ein.",
-        "en": "The MP has been advocating for better cycle paths for years.",
         "lvl": "C1"
       }
     ]

@@ -1,0 +1,24 @@
+[
+ {
+  "term": "grüezi",
+  "en": "hello (Switzerland, polite: to people you call Sie)",
+  "pos": "interjection",
+  "level": "A2",
+  "field": "Greetings",
+  "ex": [
+   { "de": "Grüezi, Frau Meier, wie geht es Ihnen?", "en": "Hello, Mrs Meier, how are you?" },
+   { "de": "In Zürich sagt man im Laden oft Grüezi.", "en": "In Zurich people often say Grüezi in a shop." }
+  ]
+ },
+ {
+  "term": "salü",
+  "en": "hi; bye (Switzerland, informal)",
+  "pos": "interjection",
+  "level": "A2",
+  "field": "Greetings",
+  "ex": [
+   { "de": "Salü, Nicole, kommst du heute Abend auch?", "en": "Hi, Nicole, are you coming tonight too?" },
+   { "de": "Salü zusammen, bis morgen!", "en": "Bye, everyone, see you tomorrow!" }
+  ]
+ }
+]

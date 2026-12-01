@@ -23,37 +23,98 @@
 >
 > ---
 >
+> ## The next ten, done — open work *(2026-12-01)*
+>
+> *Uncommitted on `redesign/lexi-3`; production is still `25f9502` (CHANGELOG
+> 2026-12-01). The pre-flight passed on the working tree.*
+>
+> 1. **Owner: ship or hold.** A push to `main` is a deploy (Reserved).
+> 2. **Owner: two VISION lines this work puts out of date** (Reserved). Proposed wording:
+>    - *The exam room returns*: "*Leaves open:* which open German voice to wait for
+>      (BACKLOG). *Settled 2026-12-01:* two papers a level, the second new in everything
+>      sat; while Lexi is silent, its Hören is the first paper's."
+>    - *Regional German beside the standard*: in *Forbids*, "Switzerland until its forms
+>      are researched, because they are not the south's" becomes "a Swiss form no source
+>      attests, and the south's forms in Switzerland"; "*Leaves open:* Switzerland"
+>      becomes "*Settled 2026-12-01:* Switzerland says what de.wiktionary attests,
+>      *grüezi* and *salü*, and tells the time in the standard, since no source consulted
+>      marks a Swiss way of telling it."
+> 3. **The offline chapter against production.** It passed on a staged deploy on the SE
+>    simulator. After the next real deploy, open a chapter offline on production. · XS · 📱
+> 4. **Paper 2's Hören** is paper 1's while Lexi is silent. Once an open voice exists,
+>    each second paper needs Hören scripts of its own (Das Heft, item 2). · M
+> 5. **A bank cloze strikes a used word through but keeps it selectable.** Where a bank
+>    allows a word twice (Goethe C1 Lesen Teil 1, *hängt*), the strike-through tells the
+>    learner the word is spent when it is not. Pre-existing, `views/exam/Parts.tsx`. · S
+> 6. **Corpus, for the Lexicographer and the Registrar:**
+>    - *weh tun* (A1, phrase) and *wehtun* (A2, verb) are one word carded twice, both
+>      "to hurt". A merge is a schedule migration (`idmap.ts`). · XS
+>    - *das Plastik* (plastic) carries *die Plastiken*, the plural of *die Plastik*, a
+>      sculpture. Read de.wiktionary, then repair through `fix-authored`. · XS
+>    - *die Tausend* (B1) is the numeral as a noun, plural *die Tausenden*. *Tausende* in
+>      «Tausende von Menschen» is the plural of *das Tausend*, which is not a card. Check
+>      what the reader does with it first. · S
+> 7. **Switzerland, next.** *Auffahrt* (Ascension Day) and the *Bundesfeiertag* (1 August)
+>    for Jetzt's named days, each a card first. And whether Swiss Standard German says
+>    *Viertel ab* for :15: no source consulted marks it, so the clock stays standard until
+>    one does. · S
+> 8. **Left from the accessibility sweep**, to look at on the phone at an accessibility
+>    size before changing anything:
+>    - the interests chips;
+>    - Kurs's level switch;
+>    - the C1 route rows;
+>    - a paragraph in placement;
+>    - the profile name input;
+>    - Fortschritt's table and level buttons;
+>    - Settings' buttons.
+>
+>    · S · 📱
+> 9. **The stylesheet has 0.1 KB left** (15.9 of 16 KB, `scripts/budget.ts`). Find room
+>    before the next rule rather than raise the ceiling. · S
+>
+> ---
+>
 > ## Two tones and the next ten — open work *(2026-11-30)*
 >
-> *Live as `25f9502` (2026-11-30; CHANGELOG 2026-11-30).*
+> *Live as `25f9502` (2026-11-30; CHANGELOG 2026-11-30). Items 1–6, 8 and 9 were done on
+> 2026-12-01 and are not yet deployed (CHANGELOG 2026-12-01). Item 7 is open.*
 >
-> 1. **A chapter opened offline after a deploy, on the simulator against production.**
->    Through `25f9502` the worker kept the renamed A1 chapter in the pane's production
->    profile. Opening it offline has been checked in the pane on a staged deploy, and
->    not yet on a phone. · XS · 📱
-> 2. **Three misreadings found on the way** (`lib/matcher.ts`, each fix with a test):
->    *Du hast recht* reads the adjective *recht*, not *recht haben*; *Abgesehen von*
->    reads *absehen*; *seinen Schild* reads *das Schild*, though the article says
->    which. · S
-> 3. **Two cards for one word:** `voc:B1:beitragen zu + D` and `voc:C1:beitragen zu`.
->    A merge is a schedule migration (`idmap.ts`), for the Registrar. · XS
-> 4. **Nine *sich* cards are filed as pos `phrase`.** Seven are reflexive verbs
->    (*sich abzeichnen*, *sich bewähren*, *sich gewöhnen an* …); *sich Sorgen machen*
->    and *sich gezwungen sehen* are phrases. Check what the drills and the matcher do
->    with a verb's pos before changing any. · S
-> 5. **Two card repairs** through `fix-authored`: *bevorzugen*'s IPA carries a
->    secondary stress on *bə-* (ˌbəˈfoːɐ̯tsuːɡn), and the *Schlips* example (*… sieht
->    daher formlos aus*) is not what a German would say. · XS
-> 6. **At an accessibility text size the session still truncates** its hint line
->    (*Tap to turn · swipe right…*, *First time seeing this. T…*), and the *Still
->    learning* key is tight. Heute's own Kurs band was not reached; the same component
->    was checked in the session recap. · S · 📱
+> 1. ✅ *Passed 2026-12-01 on a staged deploy on the SE simulator; production waits for the
+>    next deploy (above, item 3).* **A chapter opened offline after a deploy, on the
+>    simulator against production.** Through `25f9502` the worker kept the renamed A1
+>    chapter in the pane's production profile. Opening it offline has been checked in the
+>    pane on a staged deploy, and not yet on a phone. · XS · 📱
+> 2. ✅ *Done 2026-12-01, each with a test.* **Three misreadings found on the way**
+>    (`lib/matcher.ts`): *Du hast recht* reads the adjective *recht*, not *recht haben*;
+>    *Abgesehen von* reads *absehen*; *seinen Schild* reads *das Schild*, though the
+>    article says which. · S
+> 3. ✅ *Merged 2026-12-01, with* rechnen mit *and* sich einsetzen für*, which the widened
+>    detector found.* **Two cards for one word:** `voc:B1:beitragen zu + D` and
+>    `voc:C1:beitragen zu`. A merge is a schedule migration (`idmap.ts`), for the
+>    Registrar. · XS
+> 4. ✅ *Done 2026-12-01: the seven are verbs, and `validate` fails a reflexive verb filed
+>    as a phrase.* **Nine *sich* cards are filed as pos `phrase`.** Seven are reflexive
+>    verbs (*sich abzeichnen*, *sich bewähren*, *sich gewöhnen an* …); *sich Sorgen
+>    machen* and *sich gezwungen sehen* are phrases. Check what the drills and the matcher
+>    do with a verb's pos before changing any. · S
+> 5. ✅ *Done 2026-12-01.* **Two card repairs** through `fix-authored`: *bevorzugen*'s IPA
+>    carries a secondary stress on *bə-* (ˌbəˈfoːɐ̯tsuːɡn), and the *Schlips* example
+>    (*… sieht daher formlos aus*) is not what a German would say. · XS
+> 6. ✅ *Done 2026-12-01: the hint wraps, the keys fit, and Heute's Kurs band, reached
+>    with `?seed=empty`, holds at AX3.* **At an accessibility text size the session still
+>    truncates** its hint line (*Tap to turn · swipe right…*, *First time seeing this.
+>    T…*), and the *Still learning* key is tight. Heute's own Kurs band was not reached;
+>    the same component was checked in the session recap. · S · 📱
 > 7. **A fluent German reader for the serial** (the course's item 2, below). · L
-> 8. **Switzerland in regional German.** Its forms are not the south's, and a guess
->    would teach the wrong one (VISION, *Regional German beside the standard*). · M
-> 9. **The entry chunk has 3.6 KB left** (281.4 of 285 KB gzipped, `scripts/budget.ts`).
->    Before the next eager feature, move something out rather than raise the ceiling:
->    Konnektoren and the Jetzt calendar could load with their pages. · S
+> 8. ✅ *Done 2026-12-01:* grüezi*,* salü *and the standard clock; the VISION line is the
+>    owner's (above, item 2).* **Switzerland in regional German.** Its forms are not the
+>    south's, and a guess would teach the wrong one (VISION, *Regional German beside the
+>    standard*). · M
+> 9. ✅ *Done 2026-12-01: Konnektoren, Jetzt and Wortbau load with their pages; the entry
+>    is at 270.4 of 285 KB.* **The entry chunk has 3.6 KB left** (281.4 of 285 KB
+>    gzipped, `scripts/budget.ts`). Before the next eager feature, move something out
+>    rather than raise the ceiling: Konnektoren and the Jetzt calendar could load with
+>    their pages. · S
 >
 > ---
 >
@@ -209,7 +270,9 @@
 >    voice with open weights and an open licence, running on the device or on a host Lexi
 >    controls (VISION, refusal *A closed voice*). The exam room's first step back is one
 >    line, `SILENT` in `lib/exam.ts`. Sittings already saved keep the score they got.
-> 3. **A second paper per level.** Each level has one practice paper (Goethe A1, A2, B2,
+> 3. ✅ *Done 2026-12-01, not yet deployed: six* Übungstest 2 *papers, new in everything
+>    sat, with the first paper's Hören while Lexi is silent (CHANGELOG 2026-12-01).*
+>    **A second paper per level.** Each level has one practice paper (Goethe A1, A2, B2,
 >    C1 and C2, telc B1) and a Sprechen sheet. A second paper per level would make a
 >    retake a new paper instead of the same one. It is written for Lexi, never copied
 >    from a Modellsatz.
@@ -221,8 +284,10 @@
 >    Nobody has watched Safari honour it: turning translation on sends the page to
 >    Apple, which is the learner's choice to make, not the test's. Translate one feed
 >    word, one drill and the exam room, and check the German stays German. · S · 📱
-> 6. **Design checks left from the second pass**, each to be looked at on the phone
->    before anything changes:
+> 6. ✅ *Done 2026-12-01 on the phone: the treemap reads as steps and stays; the sky's
+>    labels no longer touch; the squares grow with the writing; the ads are clippings
+>    (CHANGELOG 2026-12-01).* **Design checks left from the second pass**, each to be
+>    looked at on the phone before anything changes:
 >    - the word map's treemap is Königsblau tile after tile, which reads as one blue
 >      block (Creative Director);
 >    - the sky's ring labels crowd each other near the centre at 360pt;

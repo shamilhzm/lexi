@@ -23,7 +23,7 @@ import { useStore } from '../useStore.ts';
 import { haptic, genderColor, markColor } from '../lib/ui.ts';
 import { flyToUeben } from '../lib/flight.ts';
 import { fitStyle } from './Reveal.tsx';
-import { cardForTerm } from './JetztSlot.tsx';
+import { cardForTerm } from '../data/byTerm.ts';
 import Kicker from './ui/Kicker.tsx';
 import Button from './ui/Button.tsx';
 import type { Word } from '../types.ts';
@@ -220,7 +220,7 @@ function Tile({ card, phase, artId, wordId, reduce }: {
   const word = card.term.replace(ART, '');
   const on = phase === 'apart';
   return (
-    <span className="relative inline-flex items-baseline gap-1.5 px-3.5 py-2">
+    <span className="wortbau-tile relative inline-flex items-baseline justify-center flex-wrap max-w-full gap-1.5 px-3.5 py-2">
       <motion.span aria-hidden className="absolute inset-0 rounded-lg border border-line bg-card"
         animate={reduce ? undefined : { opacity: on ? 1 : 0 }} transition={{ duration: 0.18 }} />
       {art && (
@@ -230,7 +230,7 @@ function Tile({ card, phase, artId, wordId, reduce }: {
           style={{ color: genderColor(card.gender) }}
           animate={reduce || artId ? undefined : { opacity: on ? 1 : 0 }} transition={{ duration: 0.18 }}>{art}</motion.span>
       )}
-      <motion.span layoutId={wordId} className="relative inline-block headword text-2xl">{word}</motion.span>
+      <motion.span layoutId={wordId} className="relative inline-block max-w-full headword text-2xl hyphens-auto [overflow-wrap:anywhere]">{word}</motion.span>
     </span>
   );
 }

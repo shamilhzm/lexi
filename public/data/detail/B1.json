@@ -3087,6 +3087,16 @@
         "de": "wesentlich dazu beitragen.",
         "en": "to significantly contribute to.",
         "lvl": "B2"
+      },
+      {
+        "de": "Jeder kann etwas zum Gelingen beitragen.",
+        "en": "Everyone can contribute something to the success.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mehrere Faktoren haben zu dem Unglück beigetragen.",
+        "en": "Several factors contributed to the accident.",
+        "lvl": "C1"
       }
     ]
   },
@@ -17080,8 +17090,8 @@
     "defDe": "Krawatte; ein schmaler Streifen aus Stoff, der um den Hals gebunden und typischerweise zu Hemd und Anzug getragen wird",
     "ex": [
       {
-        "de": "Er hat seinen Schlips vergessen und sieht daher formlos aus.",
-        "en": "He forgot his tie and therefore looks informal.",
+        "de": "Nach der Sitzung lockerte er seinen Schlips.",
+        "en": "After the meeting, he loosened his tie.",
         "lvl": "B1"
       },
       {
@@ -42517,6 +42527,16 @@
         "de": "Wir rechnen mit einem vollen Saal.",
         "en": "We expect a full hall.",
         "lvl": "B1"
+      },
+      {
+        "de": "Ich hatte nicht damit gerechnet.",
+        "en": "I hadn't reckoned with that.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit so vielen Absagen hatten wir nicht gerechnet.",
+        "en": "We hadn't reckoned with so many cancellations.",
+        "lvl": "B2"
       }
     ]
   },
@@ -43981,6 +44001,16 @@
         "de": "Er setzt sich für die Rechte der Mieter ein.",
         "en": "He stands up for tenants' rights.",
         "lvl": "B1"
+      },
+      {
+        "de": "Er setzt sich für bezahlbaren Wohnraum ein.",
+        "en": "He advocates for affordable housing.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Abgeordnete setzt sich seit Jahren für bessere Radwege ein.",
+        "en": "The MP has been advocating for better cycle paths for years.",
+        "lvl": "C1"
       }
     ]
   },

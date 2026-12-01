@@ -3053,3 +3053,113 @@ it. **Rule:** before a page that loads with the app imports from a module inside
 chunk (`course.ts`, `films/`, `stories/`), read what that module imports. Run `npm run
 build && node scripts/budget.ts` when adding an eager page, not only at the pre-flight. A
 helper that needs only the lexicon lives on its own (`data/byTerm.ts`).
+
+## A fixture that stands for "unknown" goes stale when the value becomes real *(added 2026-12-01)*
+
+**Believed:** `store-backup.test.ts` proved that a region the app does not know reads as
+the standard, using `'ch'`. **True:** the day Switzerland joined, `'ch'` was a region,
+and the test failed on correct code. **Rule:** a fixture that stands for *not a value*
+takes one that can never become one (`'zz'` is no region and no country code), and says
+so in a comment.
+
+## A table for a headword is not a table per card *(added 2026-12-01)*
+
+**Believed:** `corpus:inflections` gave each card the forms of its own Wiktionary entry.
+**True:** it keyed the entries by headword, so two cards sharing one took both tables:
+*der Schild* (shield) took the sign's *Schilder*, *die Band* the volumes' *Bände*, *das
+Erbe* the heirs' *Erben*. **Rule:** where a source has several entries for one string,
+give each card the entries that agree with what the card says (its gender), and merge
+only those. And filter only where there is a choice: *das Schneebrett* has one entry,
+which says *m* where de.wiktionary and the card say *das*, and *die Möbel*'s *die* is a
+plural's. A card whose entries all disagree keeps them all, or it is left with nothing.
+
+## A new reading rule defers to the cards that already read the words *(added 2026-12-01)*
+
+**Believed:** pairing a two-word phrase card's first word with its verb (*recht haben*,
+*weh tun*) only added readings. **True:** *wehtun* is a card too, and already reads *Das
+tut weh* through its separable particle, so the pairing had to stand aside for it. The two
+cards exist because one word was carded twice (BACKLOG). **Rule:** before a matcher rule
+claims tokens, find the cards that already read them; then re-record the golden file and
+read every line that moved.
+
+## A glob under zsh is expanded before grep sees it *(added 2026-12-01)*
+
+**Believed:** `grep -rn … --include=*.ts` had found no references left. **True:** zsh
+expands an unquoted `*.ts` itself, or stops with *no matches found*, so grep never
+searched what was meant. It happened twice in one session. **Rule:** quote every glob
+passed as an argument (`--include='*.ts'`), and have a check that finds nothing say how
+many files it read (see *A grep that finds nothing may not have looked*).
+
+## The pane passed a page that scrolled sideways on the phone *(added 2026-12-01)*
+
+**Believed:** a sweep in the pane comparing each page's `scrollWidth` with its width had
+found every page that scrolled sideways at an accessibility size. **True:** on the SE
+simulator, a page it had passed still moved sideways under a thumb. **Rule:** a sideways
+scroll is found on the phone, by dragging the page sideways at the size under test. The
+pane's number is a first pass, never the verdict.
+
+## No seed reached the empty day *(added 2026-12-01)*
+
+**Believed:** two phone passes had driven Heute at an accessibility size. **True:**
+Heute's Kurs band shows only on a day with nothing due and no new words left, and every
+persona, *clear* included, still had the day's new words, so neither pass reached it.
+**Rule:** when a pass reports a screen *not reached*, the fix is a seed that reaches it
+(`?seed=empty`), written before the next pass.
+
+## Tailwind scanned the docs and the corpus *(added 2026-12-01)*
+
+**Believed:** every utility in the stylesheet was used by a component. **True:**
+Tailwind v4 scans the whole repository unless told otherwise, so CHANGELOG lines
+generated *pb-20* and *inline-grid*, and a gloss *capitalize*: sixteen selectors no
+component used, shipped to every learner against a 16 KB ceiling. **Rule:** the
+stylesheet names its sources (`@import "tailwindcss" source(".")` and `@source
+"../index.html"`). A new place that writes class names goes on that list, or its classes
+are silently missing from the build.
+
+## Driving Mobile Safari on the simulator: four traps *(added 2026-12-01)*
+
+- A swipe that starts on the sky's canvas pans the sky, not the page. Scroll from a strip
+  with no canvas under it (x ≈ 24pt).
+- On the SE, a swipe that started at y ≈ 580 of 667 opened Safari's tab switcher. Start
+  swipes at y ≤ 470.
+- Every `open_url` opens a new tab, and one session piled up more than a dozen. Close
+  them in the switcher between runs.
+- A tap made while the page is loading is lost. Take a screenshot, and tap once the page
+  is up.
+
+**Rule:** what the simulator does with a gesture is a fact about Safari before it is a
+fact about Lexi. Look at the screen after each gesture before reading anything into it.
+
+## A hand-typed list of papers never covers the newest one *(added 2026-12-01)*
+
+**Believed:** `exam.test.ts` held every paper to its structural checks. **True:** it named
+the six papers by hand in four places, so six new papers would have been checked by none
+of them unless all four lists were found and extended. **Rule:** derive a test's cases
+from the registry (`PAPERS`), or assert that the hand list equals it, so a new entry is
+either tested or fails a test.
+
+## A build stamp to the minute cannot tell two builds apart *(added 2026-12-01)*
+
+**Believed:** Settings → Version would show which of two staged builds the worker had
+adopted. **True:** two builds made three seconds apart (02:51:52Z and 02:51:55Z) showed
+the same minute, so the screen could not tell a deploy from none. The second was rebuilt
+a minute later. **Rule:** when a check depends on telling builds apart, make them differ
+in what it reads, or read `builtAt` in full from `version.json`.
+
+## The stylesheet's tests decide what a text size may gate *(added 2026-12-01)*
+
+**Believed:** four `html[data-type]` rules (the session's count, Fortschritt's charts, the
+exam room's short tests, a connector's row) needed only to look right on the phone.
+**True:** `dynamic-type.test.ts` keeps the list of what a text-size threshold may change,
+because a capped size is unconditional by rule, and the pre-flight failed on the first of
+the four. Each was a reflow or a removal, the kind the test allows, so each joined its
+list with its reason. **Rule:** before adding a rule to `index.css`, find the tests that
+read it (`grep -rl --include='*.test.ts' 'index.css' src`) and run them.
+
+## A timeout on a loaded machine is not a failing test *(added 2026-12-01)*
+
+**Believed:** `session-modes.test.ts` had broken. **True:** at a load average of 25,
+mostly macOS's own daemons, the file took 901 s and one test hit its 5 s timeout. Alone
+it passed in about a second, and the whole suite then passed in 24 s. **Rule:** rerun a
+timed-out file alone before reading anything into it, then rerun the suite once the load
+drops. Never raise a timeout to make a loaded run pass.

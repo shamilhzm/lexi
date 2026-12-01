@@ -97,11 +97,15 @@ describe('chrome caps are unconditional', () => {
   // *(2026-10-16)* stacking der/die/das — a reflow from three columns to one, which
   // no capped size can do (a third of a 375pt card is narrower than an
   // accessibility-size "der" at any cap that still reads as large text).
+  // *(2026-12-01)* Four more of the same kind, each measured in index.css: the
+  // session's count goes at `ax` as the tab labels do, Fortschritt's charts and the
+  // exam room's short tests go one to a row, and a connector's word takes its own
+  // line. Each is a reflow or a removal; none is a size.
   it('keeps data-type only for the structural changes', () => {
     const gated = css.match(/^html\[data-type='(?:ax|lg)'\][^{]*/gm) ?? [];
     expect(gated.length).toBeGreaterThan(0);
     for (const sel of gated) {
-      expect(sel).toMatch(/nav\[aria-label='Main'\]|\.feed-scroller|\.feed-slot|\.gender-keys/);
+      expect(sel).toMatch(/nav\[aria-label='Main'\]|\.feed-scroller|\.feed-slot|\.gender-keys|\.session-count|\.chart-grid|\.quiz-grid|\.konn-row/);
     }
   });
 });

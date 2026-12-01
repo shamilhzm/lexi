@@ -30,7 +30,8 @@ each, always in turn — the owner ruled out a track switch; do not add one.
 
 **The exam room came back on 2026-11-26** as **Prüfung**, the fifth door (`views/Exam.tsx`,
 `lib/exam.ts`, `lib/quiz.ts`, `src/data/exams/`): four short tests a level generated from
-the cards, and one practice paper a level in the telc/Goethe format. **It never writes
+the cards, and two practice papers a level in the telc/Goethe format (the second since
+2026-12-01, new in everything sat; its Hören is the first's while Lexi is silent). **It never writes
 FSRS**, never ranks work by an exam date, and never answers *am I ready* — a result is
 points on a paper written for Lexi. Lexi is not affiliated with either board; no
 Modellsatz text is ever copied in.
@@ -162,7 +163,7 @@ four surfaces look like four apps.
   The 110 `kind: 'grammar'` cards are still in the corpus and filtered at load in
   `src/data/index.ts` — that is deliberate, and reversing it is one line.
 - **Persona testing**: `?seed=<name>` in dev constructs a learner state — `cold`,
-  `day2`, `a1`, `saver`, `b1`, `backlog`, `b2`, `c1`, `c2`, `clear`. See
+  `day2`, `a1`, `saver`, `b1`, `backlog`, `b2`, `c1`, `c2`, `clear`, `empty`. See
   `src/lib/devseed.ts`. It is gated on `import.meta.env.DEV` and must stay absent
   from the bundle (`npm run build && grep -c devseed dist/assets/*.js` → 0).
   **Drive the app on a phone before believing a layout works** — six real defects

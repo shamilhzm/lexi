@@ -69,7 +69,7 @@ export default function Stats() {
           and one number: at 440px, two of them side by side are still legible and
           the whole trend reads in one look, which is the only thing a trend
           section is for. */}
-      <div className="grid grid-cols-2 gap-2.5 sm:gap-3 lg:gap-4">
+      <div className="chart-grid grid grid-cols-2 gap-2.5 sm:gap-3 lg:gap-4">
         <Panel title="Reviews per day" sub="last 14 days">
           {anyReviews
             ? <Bars values={perDay} labels={days.map(dayLabel)} color="var(--color-accent)" />
@@ -223,7 +223,7 @@ function Panel({ title, sub, children }: { title: string; sub: string; children:
     // STUDY DAY" ran to four lines, which pushed that panel's chart 70pt below its
     // neighbour's. A kicker is a label, and this is a sentence: it is set as one,
     // and whatever height it takes, the two charts in a row share a baseline.
-    <Card pad="none" className="p-4 flex flex-col h-full">
+    <Card pad="none" className="stat-panel p-4 flex flex-col h-full">
       <h3 className="text-base font-semibold leading-tight">{title}</h3>
       <p className="text-2xs text-dim mt-1 mb-3">{sub}</p>
       <div className="mt-auto">{children}</div>

@@ -298,16 +298,16 @@ function AdsView({ part, responses, onAnswer, reveal, locked }: PartProps & { pa
           // An ad already given to a situation is marked as *used* — dashed edge, its
           // letter struck — rather than faded, which would drop its text below the
           // contrast it was tested at (DESIGN §2) while it may still be the answer.
-          <Card key={a.k} tone="sunken" pad="sm" className={used.has(a.k) ? 'border-dashed' : ''}>
+          <div key={a.k} className={`clipping p-3 sm:p-4 ${used.has(a.k) ? 'border-dashed' : ''}`}>
             <div className="flex items-start gap-2.5">
-              <span className={`grid place-items-center w-[2em] h-[2em] rounded-md font-mono font-bold text-sm flex-shrink-0 ${
-                used.has(a.k) ? 'bg-panel2 text-dim line-through' : 'bg-panel'}`}>{a.k}</span>
+              <span className={`grid place-items-center w-[2em] h-[2em] rounded-[3px] border font-mono font-bold text-sm flex-shrink-0 ${
+                used.has(a.k) ? 'border-dashed border-line text-dim line-through' : 'border-line'}`}>{a.k}</span>
               <div className="min-w-0">
                 <p className="text-sm font-bold leading-snug">{a.head}</p>
                 <p className="text-xs text-dim leading-relaxed mt-1">{a.body}</p>
               </div>
             </div>
-          </Card>
+          </div>
         ))}
       </div>
     </>

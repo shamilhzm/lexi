@@ -85,7 +85,7 @@ export default function Progress({ onStudy, onDrill, onOpenGroup, onPlacement, o
           oversight rather than a choice. `Fortschritt` is a B1 word the learner
           meets on the way past this screen anyway. */}
       <Kicker className="block mb-0.5">Progress</Kicker>
-      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-3">Fortschritt</h1>
+      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-3 hyphens-auto">Fortschritt</h1>
 
       {/* The KPI strip used to sit here (it rode on top of the Karte view).
           Composing the two surfaces made it obvious they were the same four

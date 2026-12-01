@@ -562,7 +562,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
             the card, which then clipped its own example sentence. Flag moved to the
             back face (it is a verdict *about the card*, made after reading it), the
             title truncates instead of wrapping, and the row no longer wraps at all. */}
-        <div className="flex items-center gap-2.5 px-3 sm:px-5 py-2">
+        <div className="session-head flex items-center gap-2.5 px-3 sm:px-5 py-2">
           {/* A scoped session was opened from somewhere and has a way back. The
               day's queue is the app's root and has none — a back arrow on the
               screen the app opens into is an arrow pointing at nothing. */}
@@ -576,10 +576,10 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
               session reads as a backlog with no floor; "7 / 92" is the same fact
               as somewhere you are inside something finite, and it moves forward
               rather than only shrinking. */}
-          <Chip aria-label={`Card ${Math.min(i + 1, queue.length)} of ${queue.length} in this session`}>
+          <Chip className="session-count" aria-label={`Card ${Math.min(i + 1, queue.length)} of ${queue.length} in this session`}>
             {Math.min(i + 1, queue.length)} / {queue.length}
           </Chip>
-          <div data-tour="session-tools" className="ml-auto flex items-center gap-1 flex-shrink-0">
+          <div data-tour="session-tools" className="session-tools ml-auto flex items-center gap-1 flex-shrink-0">
             {/* It restores the FSRS state of the last grade (or steps back over a
                 skip), so it is named for what it does: "Previous card" described
                 the movement and hid the consequence. */}
@@ -902,7 +902,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
           <div className="mt-3 short:mt-2 flex flex-col items-center gap-1.5 w-full">
             <div className="grid w-full max-w-[580px]">
               <div inert={!showGrades}
-                className={`col-start-1 row-start-1 grid grid-cols-2 gap-2 sm:gap-2.5 ${showGrades ? '' : 'invisible'}`}>
+                className={`grade-keys col-start-1 row-start-1 grid grid-cols-2 gap-2 sm:gap-2.5 ${showGrades ? '' : 'invisible'}`}>
                 {SCALE.map((s) => {
                   const label = isNew ? s.firstSight : s.label;
                   const when = preview?.get(s.rating);
@@ -913,14 +913,17 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
                       aria-label={`${label}${when ? `, back in ${when}` : ''}`}
                       // Keys in the wash's own two colours, so the button and the
                       // swipe are visibly the same verdict *(2026-10-11)*.
-                      className={`key flex flex-col items-center rounded-key px-3 py-2 text-txt
-                        justify-center font-semibold ${s.rating === Rating.Again ? 'bg-again' : 'bg-knew'}`}>
-                      <span className="flex items-center gap-1.5 text-sm sm:text-base">
+                      // `grade-key*` cap the type and spacing (index.css), so at an
+                      // accessibility text size *Still learning* fits its key
+                      // (2026-12-01).
+                      className={`key grade-key min-w-0 flex flex-col items-center rounded-key px-3 py-2 text-txt
+                        justify-center text-center font-semibold ${s.rating === Rating.Again ? 'bg-again' : 'bg-knew'}`}>
+                      <span className="grade-key-label flex items-center gap-1.5 text-sm sm:text-base min-w-0">
                         {s.rating === Rating.Again && <X size={15} className="flex-shrink-0" />}
                         {s.rating === Rating.Good && <Check size={15} className="flex-shrink-0" />}
-                        {label}
+                        <span className="min-w-0 text-balance">{label}</span>
                       </span>
-                      {when && <span className="text-2xs text-dim font-mono font-normal mt-0.5">{when}</span>}
+                      {when && <span className="grade-key-when text-2xs text-dim font-mono font-normal mt-0.5">{when}</span>}
                     </button>
                   );
                 })}
@@ -940,7 +943,11 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
                 once read "Space to flip" on phones, which have no Space key.
                 `aria-hidden`: the grade is announced by the live region, and the
                 hint describes gestures the controls above already cover. */}
-            <span aria-hidden className="text-dim text-xs h-4 leading-4 text-center max-w-full truncate">
+            {/* It wraps rather than truncates: at an accessibility text size one
+                line held *Tap to turn · swipe right…* and *First time seeing this.
+                T…* (2026-12-01). One line is still reserved, so the card above does
+                not move when the acknowledgement replaces the hint. */}
+            <span aria-hidden className="text-dim text-xs min-h-4 leading-4 text-center max-w-full text-balance">
               {ack ? <Acknowledgement ack={ack} />
                 : isNew
                   ? 'First time seeing this. Take it in, then say how it landed.'

@@ -28,6 +28,7 @@
 // Pure by design: `merge-forms.ts` applies it and `validate.ts` gates on it, so
 // nothing here may read a file or touch the corpus at import time.
 import { government, pluralForm } from '../../src/lib/matcher.ts';
+import { headPrep } from '../../src/lib/valency.ts';
 import type { Word } from '../../src/types.ts';
 
 const strip = (term: string) => term.replace(/^(der|die|das)\s+/i, '').trim();
@@ -168,7 +169,14 @@ export function findFormCollisions(cards: Word[]): FormCollision[] {
     }
   }
 
-  const lemmaOf = (w: Word) => (government(w.term)?.lemma ?? w.term).toLowerCase().trim();
+  // `government()` reads only the authored marker (`+ A`), so a verb carded once
+  // as `beitragen zu + D` and again as `beitragen zu` never met itself here: one
+  // verb, one preposition, two notations, two schedules (2026-12-01). `headPrep`
+  // reads all three ways the corpus writes a preposition into a headword.
+  const lemmaOf = (w: Word) => {
+    const h = headPrep(w.term);
+    return (h ? h.head.replace(/^sich\s+/i, '') : (government(w.term)?.lemma ?? w.term)).toLowerCase().trim();
+  };
   const byLemma = new Map<string, Word[]>();
   for (const w of verbs) {
     const k = lemmaOf(w);
@@ -680,6 +688,66 @@ export const FORM_RULINGS: FormRuling[] = [
   {
     rule: 'keep', form: 'voc:B2:verfügen', lemma: 'voc:A2:verfügen über + A',
     why: 'verfügen über has something at your disposal; plain verfügen decrees. (The B2 card\'s example is the über-pattern and is fixed separately.)',
+  },
+
+  // Ruled 2026-12-01, when the detector learned the two notations without a case
+  // marker (`beitragen zu`, `leiden (unter)`). **3 merges, 10 keeps.** The merges are
+  // one governed verb carded twice — same verb, same preposition, same gloss — and
+  // the keeper is the lower card, which already wrote the case. The keeps follow
+  // `warten` × `warten auf`: the bare verb is a word of its own at its own level.
+  {
+    rule: 'merge', form: 'voc:C1:beitragen zu', lemma: 'voc:B1:beitragen zu + D', level: 'B1',
+    why: 'One verb with one preposition, glossed "to contribute to" on both cards. The C1 card is the B1 card without its case marker. Keeper stays at B1, the lower.',
+  },
+  {
+    rule: 'merge', form: 'voc:B2:rechnen mit', lemma: 'voc:B1:rechnen mit + D', level: 'B1',
+    why: 'Glossed "to reckon with, expect" on both cards, and the B2 card\'s «Mit so vielen Absagen hatten wir nicht gerechnet» is the B1 card\'s «Mit so vielen Gästen hatte ich nicht gerechnet» again. The B2 card is the B1 card without its case marker.',
+  },
+  {
+    rule: 'merge', form: 'voc:C1:sich einsetzen für', lemma: 'voc:B1:sich einsetzen für + A', level: 'B1', dropSyn: true,
+    why: '"to advocate for" and "to stand up for, champion" are one sense, and every example on both cards is a cause somebody campaigns for. The C1 card\'s synonym *eintreten* stays behind: alone it means to enter, and only *eintreten für* says this.',
+  },
+  {
+    rule: 'keep', form: 'voc:A2:rechnen', lemma: 'voc:B2:rechnen mit',
+    superseded: 'The B2 card merged into voc:B1:rechnen mit + D in the same pass, and that pair is ruled keep above.',
+    why: 'rechnen calculates; rechnen mit expects, as for the B1 pattern card.',
+  },
+  {
+    rule: 'keep', form: 'voc:B1:einsetzen', lemma: 'voc:C1:sich einsetzen für',
+    superseded: 'The C1 card merged into voc:B1:sich einsetzen für + A in the same pass, and that pair is ruled keep above.',
+    why: 'einsetzen deploys or inserts; sich einsetzen für campaigns for a cause, as for the B1 pattern card.',
+  },
+  {
+    rule: 'keep', form: 'voc:A1:informieren', lemma: 'voc:B2:informieren (über)',
+    why: 'As warten and warten auf: «Ich informiere dich später» is the bare verb at A1, and sich informieren über is the B2 pattern.',
+  },
+  {
+    rule: 'keep', form: 'voc:B1:leiden', lemma: 'voc:B2:leiden (unter)',
+    why: 'As warten and warten auf: leiden is suffering at B1, and leiden unter is the pattern the B2 health unit and its film *Worauf? Darauf.* teach.',
+  },
+  {
+    rule: 'keep', form: 'voc:A2:sich freuen auf + A', lemma: 'voc:B1:sich freuen über',
+    why: 'Two prepositions, two meanings: sich freuen auf looks forward to what is coming, sich freuen über is glad about what has happened. The pair learners are taught to keep apart.',
+  },
+  {
+    rule: 'keep', form: 'voc:A2:eintreten', lemma: 'voc:C1:eintreten für',
+    why: 'eintreten enters a room, or happens; eintreten für stands up for somebody. Unrelated senses.',
+  },
+  {
+    rule: 'keep', form: 'voc:B2:identifizieren', lemma: 'voc:C1:sich identifizieren mit',
+    why: 'identifizieren recognises who somebody is; sich identifizieren mit is feeling at one with a group or a role.',
+  },
+  {
+    rule: 'keep', form: 'voc:B1:ausrichten', lemma: 'voc:C1:ausrichten auf',
+    why: 'ausrichten passes on a message or hosts an event; ausrichten auf aims a strategy or a plan at a goal.',
+  },
+  {
+    rule: 'keep', form: 'voc:B1:wenden', lemma: 'voc:B1:sich wenden an',
+    why: 'wenden turns a page or a car; sich wenden an turns to a person for help.',
+  },
+  {
+    rule: 'keep', form: 'voc:B1:entscheiden', lemma: 'voc:B1:sich entscheiden für',
+    why: 'entscheiden settles a question — «Du musst selbst entscheiden, was du willst» — and sich entscheiden für picks one of the options. Met when the pattern card was recarded from phrase to verb the same day; as vorbereiten and sich vorbereiten auf.',
   },
 
   // ---- shape 5: one word, two spellings ------------------------------------

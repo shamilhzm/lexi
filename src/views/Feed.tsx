@@ -34,7 +34,8 @@
 // lexicon. Scrolling with your eyes shut still meets the right words in roughly
 // the right order — which is the one thing a feed can inherit from a scheduler
 // and no amount of content budget can buy.
-import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import ErrorBoundary from '../components/ErrorBoundary.tsx';
 import { loadDetailFor } from '../data/detail.ts';
 import { AnimatePresence, motion, useMotionValue, useTransform, useReducedMotion, animate } from 'motion/react';
 import { Info, Bookmark, GraduationCap, Play, ChevronDown } from 'lucide-react';
@@ -51,9 +52,8 @@ import { byFrequency } from '../lib/freq.ts';
 import { haptic, fmt, LEVEL_INK } from '../lib/ui.ts';
 import Tour, { useSwipeDemo, type TourStep } from '../components/Tour.tsx';
 import { GenderTerm, InkedArticle } from '../components/Reveal.tsx';
-import JetztSlot, { cardForTerm } from '../components/JetztSlot.tsx';
-import WortbauSlot from '../components/WortbauSlot.tsx';
-import { gruss, tageszeit } from '../data/jetzt.ts';
+import { cardForTerm } from '../data/byTerm.ts';
+import { gruss, tageszeit } from '../data/gruss.ts';
 import { flyToUeben } from '../lib/flight.ts';
 import { freqRankOf } from '../lib/freq.ts';
 import Picto from '../components/Picto.tsx';
@@ -71,6 +71,23 @@ import type { Target, Word } from '../types.ts';
 // The reader proper — the word sheet, the write-back, the AI client — is opened
 // deliberately and is most of the stories' code, so it loads on first use.
 const ArticleLayer = lazy(() => import('../components/reader/ArticleLayer.tsx'));
+
+// Jetzt and Wortbau are a slot each, several screens down, with their own data (the
+// named days, the regions, the compounds). They load after first paint rather than
+// in the entry chunk *(2026-12-01, which won back its headroom)*. Until a chunk
+// arrives its place holds as an empty page, so the snap points never move; if it
+// cannot arrive (offline after a deploy) the slot is left out.
+const JetztSlot = lazy(() => import('../components/JetztSlot.tsx'));
+const WortbauSlot = lazy(() => import('../components/WortbauSlot.tsx'));
+function LazySlot({ id, children }: { id: string; children: ReactNode }) {
+  return (
+    <ErrorBoundary resetKey={id} fallback={null}>
+      <Suspense fallback={<section aria-hidden className="feed-slot snap-start snap-always h-full flex-shrink-0 w-full" />}>
+        {children}
+      </Suspense>
+    </ErrorBoundary>
+  );
+}
 
 /** A story after every this-many words. Enough words between stories that the
  *  feed is still a word feed; few enough that a story arrives before the learner
@@ -570,11 +587,11 @@ export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
           <Fragment key={w.id}>
             <Slot word={w} at={i} version={v} watch={watch} onAnnounce={announce} onSaved={onSaved}
               onInfo={() => setDetail(w)} onDrill={() => setDrill(w)} />
-            {i === jetztAt && <JetztSlot onOpen={setDetail} onSaved={onSaved} onAnnounce={announce} />}
+            {i === jetztAt && <LazySlot id="jetzt"><JetztSlot onOpen={setDetail} onSaved={onSaved} onAnnounce={announce} /></LazySlot>}
             {i === TOPIC_SLOT_AT && askTopics && (
               <TopicSlot onChosen={() => setTopicsKey((newsTopics() ?? []).join(','))} />
             )}
-            {wortbauAt(i) !== null && <WortbauSlot k={wortbauAt(i)!} onOpen={setDetail} onSaved={onSaved} onAnnounce={announce} />}
+            {wortbauAt(i) !== null && <LazySlot id={`wortbau-${i}`}><WortbauSlot k={wortbauAt(i)!} onOpen={setDetail} onSaved={onSaved} onAnnounce={announce} /></LazySlot>}
             {story && <StorySlot story={story} onOpen={setReading} />}
             {i === readyAt && (
               <ReadySlot ready={ready}

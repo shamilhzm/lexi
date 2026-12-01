@@ -172,7 +172,7 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy, o
           </span>
           <div className="flex-1 min-w-0">
             <Kicker className="block">Before you start</Kicker>
-            <h2 lang="de" translate="no" className="headword text-xl font-bold leading-tight">{pre.title}</h2>
+            <h2 lang="de" translate="no" className="headword text-xl font-bold leading-tight hyphens-auto break-words">{pre.title}</h2>
             <p className="text-sm text-dim">{pre.en}</p>
             <button onClick={() => { setPrelude(true); if (!preBeats) preFetch.retry(); }}
               className="tap-44 mt-3 inline-flex items-center gap-1.5 rounded-full glass font-semibold text-sm px-4 h-10 active:scale-95 transition">
@@ -226,7 +226,7 @@ function UnitRow({ n, unit, next, onOpen }: { n: number; unit: Unit; next: boole
         </span>
         <span className="flex-1 min-w-0">
           <span className="flex items-baseline gap-2 flex-wrap">
-            <span lang="de" translate="no" className="headword text-xl font-bold leading-tight">{unit.title}</span>
+            <span lang="de" translate="no" className="headword text-xl font-bold leading-tight hyphens-auto break-words">{unit.title}</span>
             {unit.strand && (
               <span className={`text-2xs font-semibold uppercase tracking-widest ${unit.bridge ? 'text-accent' : 'text-dim'}`}>
                 {unit.bridge ? 'Brücke' : STRAND_LABEL[unit.strand]}

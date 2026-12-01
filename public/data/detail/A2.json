@@ -24709,6 +24709,20 @@
       }
     ]
   },
+  "voc:A2:grüezi": {
+    "ex": [
+      {
+        "de": "Grüezi, Frau Meier, wie geht es Ihnen?",
+        "en": "Hello, Mrs Meier, how are you?",
+        "lvl": "A2"
+      },
+      {
+        "de": "In Zürich sagt man im Laden oft Grüezi.",
+        "en": "In Zurich people often say Grüezi in a shop.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:gründen": {
     "def": "to found, to establish (a community, settlement, organization, company, etc.); to form (intransitively), to be founded",
     "ex": [
@@ -27858,6 +27872,20 @@
       {
         "de": "Ich komme rüber.",
         "en": "I'll come over.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:salü": {
+    "ex": [
+      {
+        "de": "Salü, Nicole, kommst du heute Abend auch?",
+        "en": "Hi, Nicole, are you coming tonight too?",
+        "lvl": "A2"
+      },
+      {
+        "de": "Salü zusammen, bis morgen!",
+        "en": "Bye, everyone, see you tomorrow!",
         "lvl": "A2"
       }
     ]

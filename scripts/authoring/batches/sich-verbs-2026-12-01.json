@@ -1,0 +1,16 @@
+[
+  { "id": "voc:A2:sich gewöhnen an", "expect": { "term": "sich gewöhnen an", "level": "A2", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb with its preposition, as sich freuen auf + A is; de.wiktionary files gewöhnen as Verb." },
+  { "id": "voc:B1:sich entscheiden für", "expect": { "term": "sich entscheiden für", "level": "B1", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb with its preposition; de.wiktionary files entscheiden as Verb." },
+  { "id": "voc:B1:sich beteiligen an", "expect": { "term": "sich beteiligen an", "level": "B1", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb with its preposition; de.wiktionary files beteiligen as Verb." },
+  { "id": "voc:C1:sich abzeichnen", "expect": { "term": "sich abzeichnen", "level": "C1", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb, as the other sich verb cards are; de.wiktionary files abzeichnen as Verb." },
+  { "id": "voc:C1:sich niederschlagen", "expect": { "term": "sich niederschlagen", "level": "C1", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb; de.wiktionary files niederschlagen as Verb." },
+  { "id": "voc:C1:sich bewähren", "expect": { "term": "sich bewähren", "level": "C1", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb; de.wiktionary files bewähren as Verb." },
+  { "id": "voc:C2:sich verselbstständigen", "expect": { "term": "sich verselbstständigen", "level": "C2", "pos": "phrase" }, "pos": "verb",
+    "why": "A reflexive verb; de.wiktionary files verselbstständigen as Verb." }
+]

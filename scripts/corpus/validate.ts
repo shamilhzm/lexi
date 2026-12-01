@@ -37,6 +37,8 @@ function sample<T>(a: T[], n: number, rng: () => number): T[] {
   return b.slice(0, n);
 }
 
+/** `sich` + a lowercase verb, with or without its governed preposition. */
+const REFLEXIVE_VERB = /^sich\s+\p{Ll}+(?:\s+(?:an|auf|aus|bei|für|gegen|in|mit|nach|über|um|unter|von|vor|zu)(?:\s*\+\s*[ADG])?)?$/u;
 const isStr = (v: unknown) => typeof v === 'string';
 const isArr = (v: unknown) => Array.isArray(v);
 
@@ -159,6 +161,13 @@ function schemaCheck(cards: Word[]): { errors: Issue[]; warnings: Issue[] } {
     // Miscapitalised headwords are caught in dupeCheck, where the lowercase-twin
     // set already exists to tell a duplicate from a lone miscapitalisation.
     if (w.kind === 'word' && w.pos && !ALLOWED_POS.has(w.pos)) warnings.push({ id, msg: `pos "${w.pos}" outside new-card set` });
+    // A reflexive verb is a verb. Seven were filed as `phrase`, so the matcher kept
+    // a special case to conjugate them and Kurs listed them among its phrases
+    // (2026-12-01). *sich Sorgen machen* and *sich gezwungen sehen* stay phrases:
+    // a noun or a participle stands between *sich* and the verb.
+    if (w.kind === 'word' && w.pos === 'phrase' && REFLEXIVE_VERB.test(w.term.trim())) {
+      errors.push({ id, msg: 'a reflexive verb filed as a phrase — recard it as verb (scripts/authoring/recard.ts)' });
+    }
     // Definition quality (corpus:definitions owns the full audit; these two are
     // the classes that have been cleared to zero and must stay there).
     //

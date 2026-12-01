@@ -746,3 +746,67 @@ describe('the possessive beside the verb meinen', () => {
     expect(owners('Ich meine meine Mutter.', 'meine')).toEqual(['meinen', 'mein']);
   });
 });
+
+describe('the phrase card, the fixed pattern, and the noun its determiner decides', () => {
+  // Three misreadings found reading the serial (BACKLOG 2026-11-30, item 2).
+  const cards = [
+    w({ id: 'v:haben', term: 'haben', pos: 'verb' }),
+    w({ id: 'v:tun', term: 'tun', pos: 'verb' }),
+    w({ id: 'v:lesen', term: 'lesen', pos: 'verb' }),
+    w({ id: 'v:tragen', term: 'tragen', pos: 'verb' }),
+    w({ id: 'a:recht', term: 'recht', pos: 'adjective' }),
+    w({ id: 'n:recht', term: 'das Recht', pos: 'noun', gender: 'das', plural: 'die Rechte' }),
+    w({ id: 'p:rechthaben', term: 'recht haben', pos: 'phrase' }),
+    w({ id: 'p:wehtun', term: 'weh tun', pos: 'phrase' }),
+    w({ id: 'p:vermieten', term: 'zu vermieten', pos: 'phrase' }),
+    w({ id: 'v:vermieten', term: 'vermieten', pos: 'verb' }),
+    w({ id: 'v:absehen', term: 'absehen', pos: 'verb' }),
+    w({ id: 'p:abgesehen', term: 'abgesehen von', pos: 'phrase' }),
+    w({ id: 'n:regen', term: 'der Regen', pos: 'noun', gender: 'der', plural: null }),
+    w({ id: 'n:schild-n', term: 'das Schild', pos: 'noun', gender: 'das', plural: 'die Schilder' }),
+    w({ id: 'n:schild-m', term: 'der Schild', pos: 'noun', gender: 'der', plural: 'die Schilde' }),
+    w({ id: 'a:alt', term: 'alt', pos: 'adjective' }),
+    w({ id: 'a:gut', term: 'gut', pos: 'adjective' }),
+  ];
+  const mm = buildMatcher(cards);
+  const owners = (s: string) => mm.annotate(s).filter((x) => x.isWord)
+    .map((x) => `${x.text}=${x.word?.id ?? '-'}${x.particle ? '*' : ''}`);
+
+  it('reads recht haben wherever the two meet, the verb first or last', () => {
+    expect(owners('Du hast recht.')).toEqual(expect.arrayContaining(['hast=p:rechthaben', 'recht=p:rechthaben*']));
+    expect(owners('Da hast du vollkommen recht.')).toEqual(expect.arrayContaining(['hast=p:rechthaben', 'recht=p:rechthaben*']));
+    expect(owners('Da könntest du recht haben.')).toEqual(expect.arrayContaining(['recht=p:rechthaben*', 'haben=p:rechthaben']));
+    expect(owners('Ich glaube, dass du recht hast.')).toEqual(expect.arrayContaining(['recht=p:rechthaben*', 'hast=p:rechthaben']));
+    expect(owners('Das tut weh.')).toEqual(expect.arrayContaining(['tut=p:wehtun', 'weh=p:wehtun*']));
+  });
+
+  it('leaves the adjective, the noun and the zu-infinitive alone', () => {
+    expect(owners('Er hat recht gut gelesen.')).toEqual(expect.arrayContaining(['hat=v:haben', 'recht=a:recht']));
+    expect(owners('Er hat das Recht.')).toEqual(expect.arrayContaining(['hat=v:haben', 'Recht=n:recht']));
+    expect(owners('Er hat keine Lust, die Wohnung zu vermieten.')).toEqual(expect.arrayContaining(['vermieten=v:vermieten']));
+  });
+
+  it('reads abgesehen von as the pattern, and the participle of absehen without it', () => {
+    expect(owners('Abgesehen von dem Regen war es schön.')).toContain('Abgesehen=p:abgesehen');
+    expect(owners('Davon abgesehen war es schön.')).toContain('abgesehen=p:abgesehen');
+    expect(owners('Niemand hat das Ende abgesehen.')).toContain('abgesehen=v:absehen');
+  });
+
+  it('lets the determiner choose between two nouns spelled alike', () => {
+    expect(owners('Er trägt seinen alten Schild.')).toContain('Schild=n:schild-m');
+    expect(owners('Ich lese das Schild.')).toContain('Schild=n:schild-n');
+    // *ein* is masculine or neuter: nothing to decide, so the first card stands.
+    expect(owners('Ich lese ein Schild.')).toContain('Schild=n:schild-n');
+  });
+
+  it("gives a plural to the noun that declares it, whatever the other's table lists", () => {
+    // Wiktionary lists the rare plural *Schilde* under the sign too.
+    const withTables = buildMatcher(cards, {
+      'n:schild-n': ['schilde', 'schilden', 'schilder', 'schildern', 'schildes'],
+      'n:schild-m': ['schilde', 'schilden', 'schildes'],
+    });
+    const at = (s: string, tok: string) => withTables.annotate(s).find((x) => x.text === tok)?.word?.id ?? null;
+    expect(at('Sie schützten sich mit ihren Schilden.', 'Schilden')).toBe('n:schild-m');
+    expect(at('Er las die Namen auf den Schildern.', 'Schildern')).toBe('n:schild-n');
+  });
+});

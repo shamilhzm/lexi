@@ -45,7 +45,7 @@ export const PAPER: ExamPaper = {
   id: 'goethe-a2-01',
   provider: 'goethe',
   level: 'A2',
-  title: 'Goethe-Zertifikat A2',
+  title: 'Goethe-Zertifikat A2 · Übungstest 1',
   blurb: 'The full A2 exam in Goethe’s format — 40 scored items across reading and listening, '
     + 'an SMS and an email, and the paired oral with model answers at three levels.',
   oralFormat: '(paarweise, ohne Vorbereitungszeit)',

@@ -37,7 +37,7 @@ export default function Konnektoren({ onBack, onStudy }: { onBack: () => void; o
         </nav>
       </div>
 
-      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1">Konnektoren</h1>
+      <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1 hyphens-auto">Konnektoren</h1>
       <p className="text-sm text-dim mb-4 max-w-[60ch] text-balance">
         The words that join one clause to another, sorted by what each one does to the verb.
         The same sentence, three ways, shows the difference.
@@ -58,8 +58,8 @@ export default function Konnektoren({ onBack, onStudy }: { onBack: () => void; o
           <Band label={g.en}>
             {g.words.map((w) => (
               <button key={w.id} onClick={() => setOpen(w)}
-                className="w-full flex items-baseline gap-3 px-3 sm:px-5 py-2.5 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
-                <span lang="de" translate="no" className="headword font-semibold text-base min-w-[8.5rem]">{w.term}</span>
+                className="konn-row w-full flex items-baseline gap-3 px-3 sm:px-5 py-2.5 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
+                <span lang="de" translate="no" className="headword font-semibold text-base min-w-[min(8.5rem,136px)] hyphens-auto [overflow-wrap:anywhere]">{w.term}</span>
                 <span className="flex-1 min-w-0 text-sm text-dim truncate">{w.en}</span>
                 <span className="font-mono text-2xs font-bold" style={{ color: LEVEL_INK[w.level] }}>{w.level}</span>
               </button>

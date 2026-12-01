@@ -20,6 +20,19 @@ import { PAPER as A2 } from '../data/exams/goethe-a2-01.ts';
 import { PAPER as B2 } from '../data/exams/goethe-b2-01.ts';
 import { PAPER as C1 } from '../data/exams/goethe-c1-01.ts';
 import { PAPER as C2 } from '../data/exams/goethe-c2-01.ts';
+import { PAPER as B1b } from '../data/exams/telc-b1-02.ts';
+import { PAPER as A1b } from '../data/exams/goethe-a1-02.ts';
+import { PAPER as A2b } from '../data/exams/goethe-a2-02.ts';
+import { PAPER as B2b } from '../data/exams/goethe-b2-02.ts';
+import { PAPER as C1b } from '../data/exams/goethe-c1-02.ts';
+import { PAPER as C2b } from '../data/exams/goethe-c2-02.ts';
+
+/** Every paper the room can load: paper 1 at each level, then paper 2
+ *  (2026-12-01). A test that names its papers by hand checks one level twice
+ *  and the newest paper never, so the lists below are these. */
+const FIRSTS: ExamPaper[] = [PAPER, A1, A2, B2, C1, C2];
+const SECONDS: ExamPaper[] = [B1b, A1b, A2b, B2b, C1b, C2b];
+const EVERY: ExamPaper[] = [...FIRSTS, ...SECONDS];
 
 const marks = (o: Partial<WritingMarks> = {}): WritingMarks => ({
   leitpunkte: 'A', gestaltung: 'A', richtigkeit: 'A', extraRange: false, extraLength: false, ...o,
@@ -297,7 +310,7 @@ describe('cloze markers', () => {
 // multiple-choice-over-audio and true/false-over-a-sign, neither of which the
 // telc-shaped model could express.
 
-describe.each([['telc B1', PAPER], ['Goethe A1', A1], ['Goethe A2', A2], ['Goethe B2', B2], ['Goethe C1', C1], ['Goethe C2', C2]])('%s — structural integrity', (_name, paper) => {
+describe.each(EVERY.map((p) => [p.id, p] as const))('%s — structural integrity', (_name, paper) => {
   it('numbers its items consecutively with no gaps or repeats', () => {
     const ns = paper.parts.flatMap((p) => p.items.map((i) => i.n)).sort((a, b) => a - b);
     expect(ns).toEqual(Array.from({ length: ns.length }, (_, i) => i + ns[0]));
@@ -390,7 +403,7 @@ describe('the pass rule is the paper’s own, and a blank sheet never passes', (
   // 0` — so an untouched Goethe sheet came back **bestanden** with a grade of
   // *nicht bestanden* printed beside it. The total is now part of the rule.
   it('fails an empty sheet on every paper', () => {
-    for (const paper of [PAPER, A1, A2, B2, C1, C2]) {
+    for (const paper of EVERY) {
       const r = scoreExam(paper, { responses: {} });
       expect(r.passed, paper.id).toBe(false);
       expect(r.note, paper.id).toBe('nicht bestanden');
@@ -398,7 +411,7 @@ describe('the pass rule is the paper’s own, and a blank sheet never passes', (
   });
 
   it('agrees with itself: passing is exactly the bottom band', () => {
-    for (const paper of [PAPER, A1, A2, B2, C1, C2]) {
+    for (const paper of EVERY) {
       const s = paper.scheme ?? MAX;
       expect(s.pass.total, paper.id).toBe(s.bands[s.bands.length - 1][0]);
       expect(s.pass.written + s.pass.oral, paper.id).toBeLessThanOrEqual(s.pass.total);
@@ -460,7 +473,7 @@ describe('Goethe A1 scoring differs from telc B1, and the scheme travels with th
 // Hören is not set while there is no open voice to set it with. These pin that
 // the room tells the truth about what a sitting here is.
 describe('while Lexi is silent', () => {
-  const all: ExamPaper[] = [PAPER, A1, A2, B2, C1, C2];
+  const all = EVERY;
 
   it('sets no Hören part and no Hören block', () => {
     for (const p of all) {
@@ -492,3 +505,52 @@ describe('while Lexi is silent', () => {
     expect(writingClock(B2)).toEqual({ label: 'Schreiben', minutes: B2.writing.minutes });
   });
 });
+
+// ---- the second papers (2026-12-01) ------------------------------------------
+// A retake should be a new paper. These pin what "new" means while Lexi is
+// silent: everything that can be sat is rewritten, and only Hören, which cannot
+// be sat or checked without an open voice, is carried over from paper 1.
+describe('the registry', () => {
+  it('lists exactly the papers this suite checks, two a level', () => {
+    expect(PAPERS.map((m) => m.id).sort()).toEqual(EVERY.map((p) => p.id).sort());
+    for (const level of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const) {
+      expect(PAPERS.filter((m) => m.level === level), level).toHaveLength(2);
+    }
+  });
+
+  it('describes each paper as the paper describes itself', async () => {
+    for (const meta of PAPERS) {
+      const paper = await meta.load();
+      expect([paper.id, paper.provider, paper.level, paper.title], meta.id)
+        .toEqual([meta.id, meta.provider, meta.level, meta.title]);
+    }
+  });
+});
+
+describe.each(SECONDS.map((p, i) => [p.id, p, FIRSTS[i]] as const))('%s — a new paper, not paper 1 again', (_id, second, first) => {
+  const sat = (p: ExamPaper) => p.parts.filter((x) => !SILENT.includes(x.subtest));
+  const why = (p: ExamPaper) => sat(p).flatMap((x) => x.items.map((i) => i.why));
+
+  it('sits at the same level, in the same format, on the same clock', () => {
+    expect([second.provider, second.level]).toEqual([first.provider, first.level]);
+    expect(second.blocks).toEqual(first.blocks);
+    expect(second.scheme).toEqual(first.scheme);
+    expect(sat(second).map((x) => [x.id, x.kind, x.items.length]))
+      .toEqual(sat(first).map((x) => [x.id, x.kind, x.items.length]));
+  });
+
+  it('rewrites everything that is sat: no explanation, rubric or writing task repeats', () => {
+    const before = new Set(why(first));
+    expect(why(second).filter((w) => before.has(w))).toEqual([]);
+    const rubrics = new Set(sat(first).map((x) => x.rubricEn));
+    expect(sat(second).filter((x) => rubrics.has(x.rubricEn)).map((x) => x.id)).toEqual([]);
+    expect(second.writing.id).not.toBe(first.writing.id);
+    expect(second.writing.letter.body.join(' ')).not.toBe(first.writing.letter.body.join(' '));
+  });
+
+  it('carries Hören over unchanged while Lexi is silent', () => {
+    const heard = (p: ExamPaper) => p.parts.filter((x) => SILENT.includes(x.subtest));
+    expect(heard(second)).toEqual(heard(first));
+  });
+});
+

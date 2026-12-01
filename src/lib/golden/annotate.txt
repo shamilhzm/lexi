@@ -238,7 +238,7 @@ Zum	Mittagessen=das Mittagessen	gibt=geben	es=es gibt + A	heute=heute	Suppe=die 
 Ein	Butterbrot~das Brot	war=sein	mein=mein	einziges=einzig	Mittagessen=das Mittagessen
 Das	Abendessen=das Abendessen	ist=sein	um=um	sieben=sieben
 Zum	Abendessen=das Abendessen	gibt=geben	es=es gibt + A	Suppe=die Suppe
-Nach=nach	dem	Abendessen=das Abendessen	gehen=gehen	wir=wir	oft=oft	noch=noch	spazieren=spazieren
+Nach=nach	dem	Abendessen=das Abendessen	gehen=spazieren gehen	wir=wir	oft=oft	noch=noch	spazieren=spazieren gehen
 Das	Abendessen=das Abendessen	ist=sein	um=um	sieben=sieben	Uhr=die Uhr	fertig=fertig
 Ich=ich	trinke=trinken	gern=gern	Tee=der Tee
 Möchtest=mögen	du=du	einen	Tee=der Tee	mit=mit	Zitrone=die Zitrone
@@ -366,7 +366,7 @@ Die	Post=die Post	ist=sein	neben=neben	der	Bank=die Bank
 Ich=ich	bringe=bringen	den	Brief=der Brief	zur	Post=die Post
 Die	Post=die Post	kommt=kommen	bei=bei	uns=uns	meistens=meistens	am	Vormittag=der Vormittag
 Der	Park=der Park	ist=sein	grün=grün
-Wir=wir	gehen=gehen	im	Park=der Park	spazieren=spazieren
+Wir=wir	gehen=spazieren gehen	im	Park=der Park	spazieren=spazieren gehen
 Im	Park=der Park	kann=können	man=man	joggen=joggen	lesen=lesen	oder=oder	einfach=einfach	die	Ruhe=die Ruhe	genießen=genießen
 Im	Park=der Park	joggen=joggen	morgens=morgens	viele=viel	Leute=die Leute
 Auch=auch	die	Vegetation	des	Parkes=der Park	war=sein	hier=hier	wie=wie	allerwärts	in=in	Irland=Irland	eine	bewundernswerthe
@@ -519,7 +519,7 @@ Mit=mit	seinen	Meter=der Meter	Länge=die Länge	und=und	mitunter=mitunter	mehr=
 Wenn=wenn	er=er	getrunken=trinken	hat=haben	wird=werden	er=er	zum	Tier=das Tier
 Der	Hund=der Hund	ist=sein	freundlich=freundlich
 Mein=mein	Hund=der Hund	heißt=heißen	Bello
-Jeden	Morgen=der Morgen	gehe=gehen	ich=ich	mit=mit	dem	Hund=der Hund	spazieren=spazieren
+Jeden	Morgen=der Morgen	gehe=spazieren gehen	ich=ich	mit=mit	dem	Hund=der Hund	spazieren=spazieren gehen
 Der	Hund=der Hund	bellt	die	ganze=ganz	Nacht=die Nacht
 Der	Hund=der Hund	bellt	den	Fremden=der/die Fremde	an=an
 Der	Hund=der Hund	wartet=warten	geduldig=geduldig	vor=vor	der	Tür=die Tür
@@ -690,7 +690,7 @@ Wir=wir	haben=haben	im	Urlaub=der Urlaub	viele=viel	nette=nett	Leute=die Leute	k
 Ich=ich	trinke=trinken	immer=immer	Kaffee=der Kaffee
 Er=er	kommt=kommen	immer=immer	zu=zu	spät=spät
 Sie=sie	ist=sein	immer=immer	für=für	mich=mich	da=da	wenn=wenn	ich=ich	sie=sie	brauche=brauchen
-Ich=ich	gehe=gehen	oft=oft	spazieren=spazieren
+Ich=ich	gehe=spazieren gehen	oft=oft	spazieren=spazieren gehen
 Wie=wie	oft=oft	machst=machen	du=du	Sport=der Sport
 Früher=früher	haben=haben	wir=wir	uns=uns	viel=viel	öfter=öfter	gesehen=sehen
 Ich=ich	bin=sein	hier=hier
@@ -698,7 +698,7 @@ Hier=hier	gibt=geben	es=es gibt + A	ein	gutes=gut	Restaurant=das Restaurant
 Hier=hier	in=in	der	Gegend=die Gegend	ist=sein	es=es	abends=abends	sehr=sehr	ruhig=ruhig
 Ich=ich	komme=kommen	auch=auch
 Meine=mein	Schwester=die Schwester	spricht=sprechen	auch=auch	Englisch=englisch
-Auch=auch	wenn=wenn	es=es	regnet=regnen	gehen=gehen	wir=wir	spazieren=spazieren
+Auch=auch	wenn=wenn	es=es	regnet=regnen	gehen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Ich=ich	trinke=trinken	gern=gern	Tee=der Tee
 Ich=ich	helfe=helfen	dir=dir	gern=gern
 Am	liebsten=gern	verbringe=verbringen	ich=ich	den	Sonntag=der Sonntag	mit=mit	der	Familie=die Familie
@@ -1531,10 +1531,10 @@ Auf=auf	dem	Bauernhof=der Bauernhof	haben=haben	sie=sie	Pferde=das Pferd	Kühe=d
 Das	Pferd=das Pferd	galoppiert	über=über	die	Wiese=die Wiese
 Meine=mein	Mutter=die Mutter	hat=haben	ein	Pferd=das Pferd	und=und	das	ist=sein	sehr=sehr	süß=süß
 Der	Wald=der Wald	ist=sein	groß=groß
-Am	Sonntag=der Sonntag	gehen=gehen	wir=wir	im	Wald=der Wald	spazieren=spazieren
+Am	Sonntag=der Sonntag	gehen=spazieren gehen	wir=wir	im	Wald=der Wald	spazieren=spazieren gehen
 Im	Wald=der Wald	ist=sein	die	Luft=die Luft	viel=viel	frischer=frisch	als=als	in=in	der	Stadt=die Stadt
 Im	Wald=der Wald	ist=sein	es=es	kühl=kühl	und=und	ruhig=ruhig
-Wir=wir	gehen=gehen	im	Wald=der Wald	spazieren=spazieren
+Wir=wir	gehen=spazieren gehen	im	Wald=der Wald	spazieren=spazieren gehen
 Der	See=der See	ist=sein	tief=tief
 Im	Sommer=der Sommer	schwimmen=schwimmen	wir=wir	im	See=der See
 Rund=rund	um=um	den	See=der See	gibt=geben	es=es gibt + A	einen	schönen=schön	Wanderweg=der Wanderweg
@@ -2954,10 +2954,10 @@ Wahrscheinlich=wahrscheinlich	hat=haben	er=er	einfach=einfach	den	Termin=der Ter
 Eigentlich=eigentlich	habe=haben	ich=ich	keine	Zeit=die Zeit
 Wo=wo	wolltest=wollen	du=du	eigentlich=eigentlich	hin=hin
 Eigentlich=eigentlich	hatte=haben	ich=ich	etwas=etwas	ganz=ganz	anderes	geplant=planen	aber=aber	es=es	kam=kommen	anders=anders
-Es=es	regnet=regnen	trotzdem=trotzdem	gehe=gehen	ich=ich	spazieren=spazieren
+Es=es	regnet=regnen	trotzdem=trotzdem	gehe=spazieren gehen	ich=ich	spazieren=spazieren gehen
 Die	Arbeit=die Arbeit	war=sein	schwer=schwer	trotzdem=trotzdem	hat=haben	es=es	Spaß=der Spaß	gemacht=machen
 Obwohl=obwohl	er=er	kaum=kaum	geübt=üben	hatte=haben	bestand=bestehen	er=er	die	Prüfung=die Prüfung	trotzdem=trotzdem
-Es=es	regnete=regnen	trotzdem=trotzdem	gingen=gehen	wir=wir	spazieren=spazieren
+Es=es	regnete=regnen	trotzdem=trotzdem	gingen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Ich=ich	verstehe=verstehen	deine	Sichtweise~die Weise	Trotzdem=trotzdem	bin=sein	ich=ich	anderer=anderer	Meinung=die Meinung
 Es=es	ist=sein	spät=spät	deshalb=deshalb	gehe=gehen	ich=ich	nach=nach	Hause=das Haus
 Ich=ich	war=sein	krank=krank	deshalb=deshalb	konnte=können	ich=ich	nicht=nicht	kommen=kommen
@@ -2967,7 +2967,7 @@ Es=es	wäre=sein	gefährlich=gefährlich	für=für	die	Stabilität=die Stabilit�
 Ich=ich	glaube=glauben	dass=dass	es=es	morgen=morgen	regnet=regnen
 Es=es	freut=sich freuen	mich=mich	dass=dass	du=du	gekommen=kommen	bist=sein
 Dass=dass	er=er	sich=sich	nicht=nicht	gemeldet=melden	hat=haben	hat=haben	mich=mich	ehrlich=ehrlich	gesagt=sagen	enttäuscht=enttäuschen
-Obwohl=obwohl	es=es	regnet=regnen	gehen=gehen	wir=wir	spazieren=spazieren
+Obwohl=obwohl	es=es	regnet=regnen	gehen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Sie=sie	kam=kommen	zur	Arbeit=die Arbeit	obwohl=obwohl	sie=sie	krank=krank	war=sein
 Obwohl=obwohl	alle=alle	abgeraten	hatten=haben	hielt=festhalten	er=er	an=an	seinem	Plan=der Plan	fest=festhalten
 Obwohl=obwohl	es=es	spät=spät	war=sein	arbeitete=arbeiten	sie=sie	weiter=weiter
@@ -4199,7 +4199,7 @@ Welche	Krankenkasse=die Krankenkasse	hast=haben	du=du
 Die	Krankenkasse=die Krankenkasse	übernimmt=übernehmen	die	Kosten=kosten	der	Behandlung=die Behandlung
 Nicht=nicht	jede	Krankenkasse=die Krankenkasse	zahlt=zahlen	für=für	alternative=alternativ	Medizin=die Medizin
 Die	Krankenkasse=die Krankenkasse	übernimmt=übernehmen	die	Kosten=kosten
-Bist=sein	du=du	bei=bei	einer	gesetzlichen=gesetzlich	oder=oder	privaten=privat	Krankenkasse=die Krankenkasse	versichert=versichert
+Bist=versichert sein	du=du	bei=bei	einer	gesetzlichen=gesetzlich	oder=oder	privaten=privat	Krankenkasse=die Krankenkasse	versichert=versichert sein
 Bitte=bitte	zeigen=zeigen	Sie=sie	Ihre	Versichertenkarte=die Versichertenkarte
 Ohne=ohne	Versichertenkarte=die Versichertenkarte	muss=müssen	man=man	zunächst=zunächst	selbst=selbst	zahlen=zahlen
 Auf=auf	der	Versichertenkarte=die Versichertenkarte	sind=sein	Ihre	Daten=das Datum	gespeichert=speichern
@@ -5361,7 +5361,7 @@ Während=während	die	einen	den	Wandel=der Wandel	begrüßten=begrüßen	lehnten
 Bevor=bevor	ich=ich	gehe=gehen	rufe=anrufen	ich=ich	dich=dich	an=anrufen
 Wasch=waschen	dir=dir	die	Hände=die Hand	bevor=bevor	du=du	isst=essen
 Bevor=bevor	man=man	urteilt	sollte=sollen	man=man	beide=beide	Seiten=die Seite	gehört=hören	haben=haben
-Nachdem=nachdem	ich=ich	gegessen=essen	hatte=haben	ging=gehen	ich=ich	spazieren=spazieren
+Nachdem=nachdem	ich=ich	gegessen=essen	hatte=haben	ging=spazieren gehen	ich=ich	spazieren=spazieren gehen
 Nachdem=nachdem	sie=sie	umgezogen=umziehen	war=sein	fühlte=sich wohlfühlen	sie=sie	sich=sich	schnell=schnell	wohl=sich wohlfühlen
 Nachdem=nachdem	alle=alle	Argumente=das Argument	ausgetauscht	waren=sein	kam=kommen	es=es	endlich=endlich	zur	Abstimmung=die Abstimmung
 Seitdem=seitdem	ich=ich	hier=hier	wohne=wohnen	bin=sein	ich=ich	glücklich=glücklich
@@ -7196,8 +7196,8 @@ Morgen=morgen	unterschreibe=unterschreiben	ich=ich	den	neuen=neu	Vertrag=der Ver
 Lies=lesen	alles=alle	genau=genau	bevor=bevor	du=du	einen	Vertrag=der Vertrag	unterschreibst=unterschreiben
 Sie=sie	verdient=verdienen	Euro=der Euro	brutto=brutto	im	Monat=der Monat
 Vom	Bruttolohn~der Lohn	gehen=gehen	noch=noch	Steuern=die Steuer	ab=ab
-Beide=beide	Eltern=die Eltern	sind=sein	voll=voll	berufstätig=berufstätig
-Seit=seit	der	Geburt=die Geburt	ist=sein	sie=sie	wieder=wieder	berufstätig=berufstätig
+Beide=beide	Eltern=die Eltern	sind=berufstätig sein	voll=voll	berufstätig=berufstätig sein
+Seit=seit	der	Geburt=die Geburt	ist=berufstätig sein	sie=sie	wieder=wieder	berufstätig=berufstätig sein
 Sie=sie	arbeitet=arbeiten als + N	als=als	Krankenschwester=die Krankenschwester
 Er=er	arbeitet=arbeiten als + N	als=als	Ingenieur=der Ingenieur	in=in	München
 Jeder=jeder	kann=können	zum	Umweltschutz=der Umweltschutz	beitragen=beitragen zu + D
@@ -7306,8 +7306,8 @@ Am	Ende=das Ende	waren=sein	alle=alle	zufrieden=zufrieden
 Am	Ende=das Ende	des	Films=der Film	weint=weinen	sie=sie	immer=immer
 Nach=nach	dem	Diebstahl=der Diebstahl	ließ=lassen	er=er	seine	Karte=die Karte	sperren=sperren
 Wenn=wenn	du=du	die	Karte=die Karte	verlierst=verlieren	musst=müssen	du=du	sie=sie	sofort=sofort	sperren=sperren	lassen=lassen
-Kann=können	ich=ich	hier=hier	bar=bar	bezahlen=bezahlen
-Ich=ich	bezahle=bezahlen	lieber=gern	bar=bar	als=als	mit=mit	Karte=die Karte
+Kann=können	ich=ich	hier=hier	bar=bar bezahlen	bezahlen=bar bezahlen
+Ich=ich	bezahle=bar bezahlen	lieber=gern	bar=bar bezahlen	als=als	mit=mit	Karte=die Karte
 Geben=eingeben	Sie=sie	bitte=bitte	Ihre	PIN	ein=eingeben
 Bitte=bitte	geben=eingeben	Sie=sie	Ihre	PIN	ein=eingeben	und=und	drücken=drücken	Sie=sie	grün=grün
 Führen=einführen	Sie=sie	die	Karte=die Karte	in=in	den	Automaten=der Automat	ein=einführen
@@ -7328,8 +7328,8 @@ Rund=rund	um=um	den	See=der See	gibt=geben	es=es gibt + A	einen	Wanderweg=der Wa
 Rund=rund	um=um	das	Thema=das Thema	Gesundheit=die Gesundheit	gibt=geben	es=es gibt + A	viele=viel	Fragen=die Frage
 Mein=mein	Rücken=der Rücken	tut=wehtun	weh=wehtun
 Meine=mein	Füße=der Fuß	tun=wehtun	nach=nach	dem	Wandern=das Wandern	weh=wehtun
-Zum	Glück=das Glück	war=sein	das	Auto=das Auto	gut=gut	versichert=versichert
-Sind=sein	Sie=sie	gegen=gegen	Unfälle=der Unfall	versichert=versichert
+Zum	Glück=das Glück	war=versichert sein	das	Auto=das Auto	gut=gut	versichert=versichert sein
+Sind=versichert sein	Sie=sie	gegen=gegen	Unfälle=der Unfall	versichert=versichert sein
 Die	Behandlung=die Behandlung	beim	Zahnarzt=der Zahnarzt	tat=wehtun	nicht=nicht	weh=wehtun
 Der	Patient=der Patient	sprach=ansprechen	auf=auf	die	Behandlung=die Behandlung	an=ansprechen
 Die	Behandlung=die Behandlung	dauert=dauern	eine	Woche=die Woche
@@ -7385,7 +7385,7 @@ Sie=sie	ist=sein	unterwegs=unterwegs
 Übrigens=übrigens	hast=haben	du=du	schon=schon	gegessen=essen
 Übrigens=übrigens	ich=ich	habe=haben	morgen=morgen	frei=frei
 Er=er	ist=sein	Vegetarier	d	h	er=er	isst=essen	kein=kein	Fleisch=das Fleisch
-Sie=sie	ist=sein	berufstätig=berufstätig	d	h	sie=sie	arbeitet=arbeiten	den	ganzen=ganz	Tag=der Tag
+Sie=sie	ist=berufstätig sein	berufstätig=berufstätig sein	d	h	sie=sie	arbeitet=arbeiten	den	ganzen=ganz	Tag=der Tag
 Es=es	ist=sein	anders=anders	als=als	geplant=planen	gelaufen=laufen
 Der	Urlaub=der Urlaub	war=sein	schön=schön	aber=aber	anders=anders	als=als	geplant=planen
 Mit=mit	dem	Abschluss=der Abschluss	kann=können	sie=sie	eine	Ausbildung=die Ausbildung	beginnen=beginnen
@@ -7993,7 +7993,7 @@ Die	Krankheit=die Krankheit	ist=sein	in=in	den	ersten=erste	Tagen=der Tag	hoch=h
 Masern	sind=sein	hochansteckend
 Als=als	Selbstständige=selbstständig	muss=müssen	sie=sie	sich=sich	privat=privat	versichern=sich versichern
 Vor=vor	der	Reise=die Reise	sollte=sollen	man=man	sich=sich	gut=gut	versichern=sich versichern
-Die	meisten=sehr	Deutschen=deutsch	sind=sein	gesetzlich=gesetzlich	versichert=versichert
+Die	meisten=sehr	Deutschen=deutsch	sind=versichert sein	gesetzlich=gesetzlich	versichert=versichert sein
 Die	gesetzliche=gesetzlich	Krankenkasse=die Krankenkasse	übernimmt=übernehmen	die	Kosten=kosten
 Sport=der Sport	ist=sein	für=für	viele=viel	der	beste=gut	Weg=der Weg	zum	Stressabbau=der Stressabbau
 Für=für	den	Stressabbau=der Stressabbau	reicht=reichen	oft=oft	ein	kurzer=kurz	Spaziergang=der Spaziergang
@@ -9352,8 +9352,8 @@ Für=für	das	Paket=das Paket	musst=müssen	du=du	hier=hier	unterschreiben=unter
 Heute=heute	kommt=kommen	ein	Paket=das Paket	für=für	dich=dich
 Das	Paket=das Paket	wurde=werden	beim	Nachbarn=der Nachbar	abgegeben=abgeben
 Der	Online-Handel	lässt=lassen	die	Zahl=die Zahl	der	Pakete=das Paket	jährlich=jährlich	steigen=steigen
-Ich=ich	gehe=gehen	jeden	Abend=der Abend	spazieren=spazieren
-Bei=bei	schönem=schön	Wetter=das Wetter	gehen=gehen	wir=wir	gern=gern	spazieren=spazieren
+Ich=ich	gehe=spazieren gehen	jeden	Abend=der Abend	spazieren=spazieren gehen
+Bei=bei	schönem=schön	Wetter=das Wetter	gehen=spazieren gehen	wir=wir	gern=gern	spazieren=spazieren gehen
 Kannst=können	du=du	mir=mir	den	Weg=der Weg	zeigen=zeigen
 Man=man	zeigt=zeigen	nicht=nicht	mit=mit	dem	Finger=der Finger	auf=auf	die	Leute=die Leute
 Das	Schlafzimmer=das Schlafzimmer	ist=sein	oben=oben
@@ -9634,8 +9634,8 @@ Eine	Reiseversicherung=die Reiseversicherung	ist=sein	bei=bei	Fernreisen=die Fer
 Die	Reiseversicherung=die Reiseversicherung	zahlt=zahlen	bei=bei	Krankheit=die Krankheit	im	Ausland=das Ausland
 Ohne=ohne	Reiseversicherung=die Reiseversicherung	würde=werden	ich=ich	diese=dieser	Trekkingtour	nicht=nicht	machen=machen
 Die	Reiseversicherung=die Reiseversicherung	deckt=abdecken	auch=auch	verlorenes=verlieren	Gepäck=das Gepäck	ab=abdecken
-Sind=sein	Sie=sie	für=für	diese=dieser	Reise=die Reise	ausreichend=ausreichend	versichert=versichert
-Das	Paket=das Paket	ist=sein	bis=bis	Euro=der Euro	versichert=versichert
+Sind=versichert sein	Sie=sie	für=für	diese=dieser	Reise=die Reise	ausreichend=ausreichend	versichert=versichert sein
+Das	Paket=das Paket	ist=versichert sein	bis=bis	Euro=der Euro	versichert=versichert sein
 Legen=legen	Sie=sie	Ihre	Tasche=die Tasche	bitte=bitte	ins	Gepäckfach=das Gepäckfach
 Das	Gepäckfach=das Gepäckfach	über=über	den	Sitzen=der Sitz	ist=sein	schon=schon	voll=voll
 Der	Mietwagen=der Mietwagen	kostet=kosten	fünfzig=fünfzig	Euro=der Euro	pro=pro	Tag=der Tag
@@ -10865,7 +10865,7 @@ Mit=mit	der	schweren=schwer	Hantel=die Hantel	trainiert=trainieren	er=er	die	Bei
 Nach=nach	dem	Training=das Training	sind=sein	seine	Arme=der Arm	kräftig=kräftig	geworden=werden
 Er=er	ist=sein	kräftig=kräftig	genug=genug	um=um	den	Schrank=der Schrank	allein=allein	zu=zu	tragen=tragen
 Sie=sie	hält=halten	sich=sich	mit=mit	Yoga=das Yoga	fit=fit
-Ich=ich	war=sein	die	letzte=letzte	Woche=die Woche	krank=krank	aber=aber	inzwischen=inzwischen	bin=sein	ich=ich	wieder=wieder	fit=fit
+Ich=ich	war=sein	die	letzte=letzte	Woche=die Woche	krank=krank	aber=aber	inzwischen=inzwischen	bin=fit sein	ich=ich	wieder=wieder	fit=fit sein
 Nach=nach	dem	Laufen=laufen	benutzt=benutzen	sie=sie	eine	Schaumrolle=die Schaumrolle
 Mit=mit	der	Schaumrolle=die Schaumrolle	lockert=lockern	er=er	die	Muskeln=der Muskel
 Mit=mit	Fitness-Tracking=das Fitness-Tracking	sehe=sehen	ich=ich	meine=mein	Fortschritte=der Fortschritt
@@ -11317,7 +11317,7 @@ Hier=hier	sind=sein	noch=noch	zwei=zwei	Gurken=die Gurke	über=über	Willst=woll
 überbleiben
 Die	Katze=die Katze	liegt=liegen	unter=unter	dem	Tisch=der Tisch
 Der	Ball=der Ball	rollte	unter=unter	das	Auto=das Auto
-Nach=nach	dem	Essen=das Essen	gehen=gehen	wir=wir	spazieren=spazieren
+Nach=nach	dem	Essen=das Essen	gehen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Der	Zug=der Zug	nach=nach	Berlin	fährt=fahren	um=um	zehn=zehn
 Wir=wir	fahren=fahren	nach=nach	Berlin
 Nach=nach	der	Schule=die Schule	spielen=spielen	wir=wir	Fußball=der Fußball
@@ -11536,7 +11536,7 @@ Die	Lage=die Lage	bleibt=bleiben	unverändert=unverändert	angespannt=angespannt
 Seine	Meinung=die Meinung	blieb=bleiben	über=über	Jahre=das Jahr	unverändert=unverändert
 Das	klingt=klingen	gut=gut	allerdings=allerdings	ist=sein	es=es	teuer=teuer
 Es=es	wird=werden	allerdings=allerdings	die	Vermutung=die Vermutung	ausgesprochen=ausgesprochen
-Es=es	regnete=regnen	dennoch=dennoch	gingen=gehen	wir=wir	spazieren=spazieren
+Es=es	regnete=regnen	dennoch=dennoch	gingen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Sie=sie	hat=haben	einen	schlechten=schlecht	Tag=der Tag	hinter=hinter	sich=sich	dennoch=dennoch	lächelt=lächeln	sie=sie
 Er=er	war=sein	krank=krank	folglich=folglich	blieb=bleiben	er=er	zu=zu	Hause=das Haus
 Die	Nachfrage=die Nachfrage	sinkt=sinken	folglich=folglich	fallen=fallen	die	Preise=der Preis
@@ -11646,8 +11646,8 @@ Die	Reform=die Reform	schlägt=sich niederschlagen	sich=sich	in=in	besseren=gut	
 Die	gute=gut	Ernte=die Ernte	schlägt=sich niederschlagen	sich=sich	in=in	den	Preisen=der Preis	nieder=sich niederschlagen
 Das	Konzept=das Konzept	hat=haben	sich=sich	über=über	Jahre=das Jahr	bewährt=sich bewähren
 Im	Ernstfall=der Ernstfall	muss=müssen	sich=sich	das	Verfahren=das Verfahren	erst=erst	noch=noch	bewähren=sich bewähren
-Der	Entscheidung=die Entscheidung	liegt=liegen	eine	gründliche=gründlich	Analyse=die Analyse	zugrunde
-Welche	Daten=das Datum	liegen=liegen	dieser=dieser	Grafik=die Grafik	zugrunde
+Der	Entscheidung=die Entscheidung	liegt=zugrunde liegen	eine	gründliche=gründlich	Analyse=die Analyse	zugrunde=zugrunde liegen
+Welche	Daten=das Datum	liegen=zugrunde liegen	dieser=dieser	Grafik=die Grafik	zugrunde=zugrunde liegen
 Sie=sie	fassen=fassen	einen	Umzug=der Umzug	ins	Ausland=das Ausland	ins	Auge=das Auge
 Für=für	fasst=fassen	die	Stadt=die Stadt	einen	Neubau=der Neubau	ins	Auge=das Auge
 Ausschlaggebend=ausschlaggebend	war=sein	am	Ende=das Ende	der	Preis=der Preis
@@ -11816,8 +11816,8 @@ Das	Gerücht=das Gerücht	hatte=haben	sich=sich	längst=längst	verselbstständi
 Aus=aus	dem	Projekt=das Projekt	hat=haben	sich=sich	inzwischen=inzwischen	eine	eigene=eigen	Firma=die Firma	verselbstständigt=sich verselbstständigen
 Nach=nach	dem	Skandal=der Skandal	geriet=geraten	seine	Position=die Position	ins	Wanken=wanken
 Die	Mehrheit=die Mehrheit	der	Regierung=die Regierung	geriet=geraten	erstmals=erstmals	ins	Wanken=wanken
-Bei=bei	der	Prüfung=die Prüfung	traten=treten	gravierende=gravierend	Mängel=der Mangel	zutage
-Erst=erst	nach=nach	Jahren=das Jahr	trat=treten	der	wahre=wahr	Umfang=der Umfang	des	Schadens=der Schaden	zutage
+Bei=bei	der	Prüfung=die Prüfung	traten=zutage treten	gravierende=gravierend	Mängel=der Mangel	zutage=zutage treten
+Erst=erst	nach=nach	Jahren=das Jahr	trat=zutage treten	der	wahre=wahr	Umfang=der Umfang	des	Schadens=der Schaden	zutage=zutage treten
 Digitale=digital	Werkzeuge=das Werkzeug	halten=halten	in=in	jedem	Klassenzimmer=das Klassenzimmer	Einzug=der Einzug
 In=in	vielen=viel	Behörden=die Behörde	hält=halten	die	digitale=digital	Akte=die Akte	erst=erst	jetzt=jetzt	Einzug=der Einzug
 Wenn=wenn	die	Bürokratie=die Bürokratie	überhandnimmt	leidet=leiden	die	Arbeit=die Arbeit
@@ -12799,7 +12799,7 @@ Zeitweise=zeitweise	fällt=ausfallen	der	Regen=der Regen	auch=auch	kräftig=krä
 Die	Ölversorgung	war=sein	zeitweise=zeitweise	eingestellt=einstellen	wegen=wegen + G	Kämpfen=der Kampf	in=in	dieser=dieser	Region=die Region
 Äußert=äußern	euch=euch	hierzu=hierzu
 Sie=sie	äußerten=äußern	ihre	Bedenken=bedenken
-Tom	ist=sein	äußerst=äußerst	fit=fit
+Tom	ist=fit sein	äußerst=äußerst	fit=fit sein
 Es=es	war=sein	äußerst=äußerst	kalt=kalt
 Eine	Gruppe=die Gruppe	von=von	Anlegern=der Anleger	versucht=versuchen	eine	fremdfinanzierte	Übernahme=die Übernahme	der	Firma=die Firma
 Im	sechsten=sechste	Jahrhundert=das Jahrhundert	übernahmen=übernehmen	die	Angelsachsen~die Achse	die	lateinische=lateinisch	Schrift=die Schrift
@@ -14080,8 +14080,8 @@ Er=er	ist=sein	schwul=schwul
 Du=du	bist=sein	schwul=schwul
 Er=er	ist=sein	sexy=sexy
 Er=er	ist=sein	sehr=sehr	sexy=sexy
-Geht=gehen	spazieren=spazieren
-Er=er	ging=gehen	spazieren=spazieren
+Geht=spazieren gehen	spazieren=spazieren gehen
+Er=er	ging=spazieren gehen	spazieren=spazieren gehen
 Verdammt=verdammt
 Verdammter=verdammt	Dieb=der Dieb
 Wiederholt=wiederholt	es=es
@@ -16603,7 +16603,7 @@ Sie=sie	hat=haben	eine	eigene=eigen	Wohnung=die Wohnung
 Jeder=jeder	hat=haben	seine	eigenen=eigen	Gründe=der Grund
 Auffällig=auffällig	ist=sein	vor=vor	allem=alle	der	große=groß	Unterschied=der Unterschied
 Sie=sie	trägt=tragen	eine	auffällige=auffällig	Jacke=die Jacke
-Beide=beide	Eltern=die Eltern	sind=sein	berufstätig=berufstätig
+Beide=beide	Eltern=die Eltern	sind=berufstätig sein	berufstätig=berufstätig sein
 Der	Kurs=der Kurs	ist=sein	für=für	Berufstätige=berufstätig
 Die	Beratung=die Beratung	ist=sein	kostenlos=kostenlos	und=und	unverbindlich=unverbindlich
 Fragen=fragen	Sie=sie	unverbindlich=unverbindlich	nach=nach	dem	Preis=der Preis
@@ -23803,7 +23803,7 @@ Der	Film=der Film	basiert=basieren	auf=auf	dem	gleichnamigen=gleichnamig	Roman=d
 Die	Stadt=die Stadt	liegt=liegen	am	gleichnamigen=gleichnamig	Fluss=der Fluss
 Er=er	hat=haben	jahrzehntelang=jahrzehntelang	bei=bei	Ford	gearbeitet=arbeiten
 Nach=nach	jahrzehntelangem=jahrzehntelang	Streit=der Streit	gibt=geben	es=es gibt + A	eine	Lösung=die Lösung
-Am	Sonntagnachmittag=der Sonntagnachmittag	gehen=gehen	wir=wir	spazieren=spazieren
+Am	Sonntagnachmittag=der Sonntagnachmittag	gehen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Der	Sonntagnachmittag=der Sonntagnachmittag	gehört=hören	der	Familie=die Familie
 Das	Gesundheitsministerium=das Gesundheitsministerium	empfiehlt=empfehlen	die	Impfung=die Impfung
 Die	Zahlen=die Zahl	kommen=kommen	vom	Gesundheitsministerium=das Gesundheitsministerium
@@ -24157,7 +24157,7 @@ Gute=gut	Reise=die Reise	Ruf=anrufen	mich=mich	an=anrufen	wenn=wenn	du=du	ankomm
 Gute=gut	Reise=die Reise	Bis=bis	nächste=nah	Woche=die Woche
 Schönes=schön	Wochenende=das Wochenende	Bis=bis	Montag=der Montag
 Schönes=schön	Wochenende=das Wochenende	Was=was	machst=machen	du=du	am	Samstag=der Samstag
-Wir=wir	gehen=gehen	spazieren=spazieren	es=es	sei=sein	denn=denn	es=es	regnet=regnen
+Wir=wir	gehen=spazieren gehen	spazieren=spazieren gehen	es=es	sei=sein	denn=denn	es=es	regnet=regnen
 Die	Zeit=die Zeit	vergeht=vergehen	schnell=schnell	es=es	sei=sein	denn=denn	man=man	wartet=warten
 Deshalb=deshalb	ist=sein	ein	Konnektor=der Konnektor	der	eine	Folge=die Folge	einleitet=einleiten
 Mit=mit	Konnektoren=der Konnektor	klingt=klingen	dein=dein	Text=der Text	flüssiger=flüssig
@@ -26233,7 +26233,7 @@ Am	Sonntag=der Sonntag	gehen=gehen	wir=wir	mit=mit	den	Kindern=das Kind	in=in	de
 Im	Tierpark=der Tierpark	kann=können	man=man	die	Ziegen=die Ziege	füttern=füttern
 Bei=bei	dem	Unfall=der Unfall	gab=geben	es=es	zwei=zwei	Tote=der/die Tote
 Die	Toten=der/die Tote	wurden=werden	noch=noch	nicht=nicht	identifiziert=identifizieren
-Trotz=trotz	des	Regens=der Regen	gingen=gehen	wir=wir	spazieren=spazieren
+Trotz=trotz	des	Regens=der Regen	gingen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Trotz=trotz	seiner	Erkältung=die Erkältung	ist=sein	er=er	zur	Arbeit=die Arbeit	gekommen=kommen
 Ein	Umtausch=der Umtausch	ist=sein	nur=nur	mit=mit	Kassenbon	möglich=möglich
 Reduzierte=reduzieren	Ware=die Ware	ist=sein	vom	Umtausch=der Umtausch	ausgeschlossen=ausschließen
@@ -26333,8 +26333,8 @@ Die	Partei=die Partei	vollzog=vollziehen	einen	deutlichen=deutlich	Richtungswech
 Nach=nach	dem	Studium=das Studium	wagte=wagen	sie=sie	einen	beruflichen=beruflich	Richtungswechsel=der Richtungswechsel
 Er=er	ist=sein	ein	geradliniger=geradlinig	Mensch=der Mensch	der	sagt=sagen	was=was	er=er	denkt=denken
 Ihr=ihr	Lebenslauf=der Lebenslauf	verlief=verlaufen	nicht=nicht	ganz=ganz	geradlinig=geradlinig
-Im	Aufsatz=der Aufsatz	musst=müssen	du=du	deine	Position=die Position	schlüssig=schlüssig	darlegen=darlegen
-Er=er	konnte=können	seine	Gründe=der Grund	nicht=nicht	schlüssig=schlüssig	darlegen=darlegen
+Im	Aufsatz=der Aufsatz	musst=müssen	du=du	deine	Position=die Position	schlüssig=schlüssig darlegen	darlegen=schlüssig darlegen
+Er=er	konnte=können	seine	Gründe=der Grund	nicht=nicht	schlüssig=schlüssig darlegen	darlegen=schlüssig darlegen
 Er=er	wollte=wollen	das	Projekt=das Projekt	auf=auf	Biegen=biegen	und=und	Brechen=brechen	durchsetzen=durchsetzen
 Man=man	sollte=sollen	eine	Beziehung=die Beziehung	nicht=nicht	auf=auf	Biegen=biegen	und=und	Brechen=brechen	retten=retten	wollen=wollen
 Ich=ich	frage=nachfragen	im	Zweifel=der Zweifel	lieber=gern	noch=noch	einmal=einmal	nach=nachfragen
@@ -26353,8 +26353,8 @@ Beim	Sprechen=sprechen	habe=haben	ich=ich	manchmal=manchmal	noch=noch	Hemmungen=
 Er=er	hatte=haben	keine	Hemmungen=die Hemmung	die	Wahrheit=die Wahrheit	zu=zu	sagen=sagen
 Der	Skandal=der Skandal	hat=haben	dem	Ansehen=das Ansehen	der	Firma=die Firma	geschadet=schaden
 Sie=sie	genießt=genießen	unter=unter	Kollegen=der Kollege	hohes=hoch	Ansehen=das Ansehen
-Der	Urlaub=der Urlaub	war=sein	schön=schön	abgesehen=absehen	von=von	dem	Regen=der Regen	am	letzten=letzte	Tag=der Tag
-Ich=ich	habe=haben	abgesehen=absehen	von=von	einer	Frage=die Frage	alles=alle	verstanden=verstehen
+Der	Urlaub=der Urlaub	war=sein	schön=schön	abgesehen=abgesehen von	von=von	dem	Regen=der Regen	am	letzten=letzte	Tag=der Tag
+Ich=ich	habe=haben	abgesehen=abgesehen von	von=von	einer	Frage=die Frage	alles=alle	verstanden=verstehen
 Die	Bohnen=die Bohne	werden=werden	in=in	einer	kleinen=klein	Rösterei	geröstet=rösten
 Ich=ich	röste=rösten	das	Brot=das Brot	kurz=kurz	in=in	der	Pfanne=die Pfanne
 Die	Bürokratie=die Bürokratie	war=sein	der	größte=groß	Stolperstein=der Stolperstein	bei=bei	der	Gründung=die Gründung
@@ -26369,8 +26369,8 @@ Der	Kurs=der Kurs	richtet=richten	sich=sich	an=an	angehende=angehend	Lehrerinnen
 Als=als	angehender=angehend	Ingenieur=der Ingenieur	interessiert=sich interessieren für + A	er=er	sich=sich	für=für	Raumfahrt=die Raumfahrt
 Die	Kinder=das Kind	raufen=raufen	auf=auf	dem	Schulhof~der Hof
 Bei=bei	dieser=dieser	Bürokratie=die Bürokratie	könnte=können	ich=ich	mir=mir	die	Haare=das Haar	raufen=raufen
-Ohne=ohne	Plan=der Plan	könnte=können	das	Projekt=das Projekt	krachend=krachen	scheitern=scheitern
-Niemand=niemand	will=wollen	vor=vor	Publikum=das Publikum	krachend=krachen	scheitern=scheitern
+Ohne=ohne	Plan=der Plan	könnte=können	das	Projekt=das Projekt	krachend=krachend scheitern	scheitern=krachend scheitern
+Niemand=niemand	will=wollen	vor=vor	Publikum=das Publikum	krachend=krachend scheitern	scheitern=krachend scheitern
 Das	Streben=das Streben	nach=nach	Glück=das Glück	ist=sein	ein	menschliches=menschlich	Grundbedürfnis~das Bedürfnis
 Sein=sein	Streben=das Streben	nach=nach	Perfektion	macht=machen	ihn=ihn	manchmal=manchmal	unglücklich=unglücklich
 Die	App=die App	richtet=richten	sich=sich	an=an	Lernende=der/die Lernende	aller=alle	Niveaus=das Niveau
@@ -26435,7 +26435,7 @@ Die	Gelehrten=der/die Gelehrte	des	Mittelalters=das Mittelalter	schrieben=schrei
 Ein	Gelehrter=der/die Gelehrte	widmet=widmen	sein=sein	Leben=das Leben	der	Wissenschaft=die Wissenschaft
 Er=er	galt=gelten als + N	schon=schon	in=in	der	Schule=die Schule	als=als	Freidenker=der Freidenker
 Freidenker=der Freidenker	stellen=stellen	Traditionen=die Tradition	infrage
-Das	Lexikon=das Lexikon	erscheint=erscheinen	in=in	zwanzig=zwanzig	Bänden=die Band
+Das	Lexikon=das Lexikon	erscheint=erscheinen	in=in	zwanzig=zwanzig	Bänden=der Band
 Die	Reihe=die Reihe	umfasst=umfassen	inzwischen=inzwischen	zwölf=zwölf	Bände=der Band
 Unsere	Mitarbeiter=der Mitarbeiter	sind=sein	gut=gut	geschult=geschult
 Ein	geschultes=geschult	Auge=das Auge	erkennt=erkennen	den	Unterschied=der Unterschied	sofort=sofort
@@ -28391,7 +28391,7 @@ gegenseitig=gegenseitig
 das	Du=du	anbieten=anbieten
 einen	Vertrag=der Vertrag	unterschreiben=unterschreiben
 brutto=brutto
-berufstätig=berufstätig	sein=sein
+berufstätig=berufstätig sein	sein=berufstätig sein
 arbeiten=arbeiten als + N	als=als	N
 beitragen=beitragen zu + D	zu=zu	D
 sorgen=sorgen für + A	für=für	A
@@ -28439,7 +28439,7 @@ verbessern=verbessern
 meistens=meistens
 am	Ende=das Ende
 die	Karte=die Karte	sperren=sperren
-bar=bar	bezahlen=bezahlen
+bar=bar bezahlen	bezahlen=bar bezahlen
 die	PIN	eingeben=eingeben
 die	Karte=die Karte	einführen=einführen
 das	Fundbüro=das Fundbüro	Amt=das Amt
@@ -28450,7 +28450,7 @@ Bescheid=der Bescheid	sagen=sagen
 plötzlich=plötzlich
 rund=rund	um=um
 weh=weh	tun=tun
-versichert=versichert	sein=sein
+versichert=versichert sein	sein=versichert sein
 die	Behandlung=die Behandlung
 die	Operation=die Operation
 die	Forschung=die Forschung	Medizin=die Medizin
@@ -28545,7 +28545,7 @@ pünktlich=pünktlich
 Worüber=worüber	sprechen=sprechen	wir=wir
 Ich=ich	kann=können	lange=lange	schlafen=schlafen
 das	Ziel=das Ziel
-fit=fit	sein=sein
+fit=fit sein	sein=fit sein
 ins	Theater=das Theater	gehen=gehen
 Musik=die Musik	hören=hören
 im	Internet=das Internet	surfen=surfen
@@ -29304,7 +29304,7 @@ das	Schlafzimmer=das Schlafzimmer
 das	Wohnzimmer=das Wohnzimmer
 das	Taxi=das Taxi
 das	Paket=das Paket
-spazieren=spazieren	gehen=gehen
+spazieren=spazieren gehen	gehen=spazieren gehen
 zeigen=zeigen
 oben=oben
 unten=unten
@@ -30366,7 +30366,7 @@ Maßstäbe=der Maßstab	setzen=setzen
 sich=sich	abzeichnen=sich abzeichnen
 sich=sich	niederschlagen=sich niederschlagen
 sich=sich	bewähren=sich bewähren
-zugrunde	liegen=liegen
+zugrunde=zugrunde liegen	liegen=zugrunde liegen
 ins	Auge=das Auge	fassen=fassen
 ausschlaggebend=ausschlaggebend
 tiefgreifend=tiefgreifend
@@ -30448,7 +30448,7 @@ kulminieren=kulminieren
 eskalieren=eskalieren
 sich=sich	verselbstständigen=sich verselbstständigen
 ins	Wanken=wanken	geraten=geraten
-zutage	treten=treten
+zutage=zutage treten	treten=zutage treten
 Einzug=der Einzug	halten=halten
 Überhand~die Hand	nehmen=nehmen
 idiosynkratisch=idiosynkratisch
@@ -37717,7 +37717,7 @@ die	Begierde=die Begierde
 das	Höhlengleichnis=das Höhlengleichnis
 der	Richtungswechsel=der Richtungswechsel
 geradlinig=geradlinig
-schlüssig=schlüssig	darlegen=darlegen
+schlüssig=schlüssig darlegen	darlegen=schlüssig darlegen
 auf=auf	Biegen=biegen	und=und	Brechen=brechen
 im	Zweifel=der Zweifel
 vorwegnehmen=vorwegnehmen
@@ -37727,7 +37727,7 @@ zwischenmenschlich=zwischenmenschlich
 das	Bezugswort=das Bezugswort
 die	Hemmung=die Hemmung
 das	Ansehen=das Ansehen
-abgesehen=absehen	von=von
+abgesehen=abgesehen von	von=von
 rösten=rösten
 der	Stolperstein=der Stolperstein
 überrumpeln=überrumpeln
@@ -37735,7 +37735,7 @@ anhaften=anhaften
 beschnuppern=beschnuppern
 angehend=angehend
 raufen=raufen
-krachend=krachen	scheitern=scheitern
+krachend=krachend scheitern	scheitern=krachend scheitern
 das	Streben=das Streben
 der	die	Lernende=der/die Lernende
 die	Demut=die Demut

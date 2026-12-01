@@ -11,6 +11,137 @@ it is already built.
 
 ---
 
+### 2026-12-01 · The next ten: a second paper a level, Switzerland, and the entry's headroom back
+
+**Not deployed.** The work is uncommitted on `redesign/lexi-3`, and production is still
+`25f9502`. The pre-flight passed on this working tree: typecheck, 3,356 tests in 121
+files, the build, the budget and `corpus:validate --strict`, with `devseed` in 0 of 39
+chunks. The pass covers ten BACKLOG items: eight from *Two tones and the next ten* (all
+but item 7, the fluent German reader, which needs a person) and two from *Das Heft*
+(items 3 and 6).
+
+**The board, convened** (BOARD.md). These seats were Standard:
+- the Lexicographer, the Head of German, the Corpus Engineer and the Registrar, for three
+  merges, seven recards, two repairs and two Swiss cards;
+- the Lead Engineer and the QA Lead, for the reader and the worker;
+- the Assessment Lead, the Head of German, Legal & Licensing and the Learning Scientist,
+  for the second papers;
+- the Creative Director, the Product Designer, the Inclusion Lead and the Lesson Study
+  Lead, for the accessibility sizes and the design checks;
+- the Safeguarding Lead, for a region that is chosen and never inferred.
+
+The deploy and two VISION amendments are Reserved and were not taken. Both amendments
+are in BACKLOG.
+
+**The worker keeps a chapter through a deploy, on a phone** (item 1). Two builds of this
+tree, A then B, were served at 127.0.0.1:5197 to the SE simulator. The learner opened
+Kurs and the A1 chapter on A, B landed, and the server was stopped. Offline, Settings
+showed B's build, and the unit and *Hallo, ich bin Maya* opened. Their chunks had been
+renamed between the builds. This was a staged deploy; the same check against production
+waits for the next real one.
+
+**Three misreadings** (item 2, `lib/matcher.ts`, each with a test).
+- *Du hast recht* now reads *recht haben*. A two-word phrase card whose second word is a
+  verb (*recht haben*, *spazieren gehen*, *bar bezahlen*) pairs its first word with a
+  form of that verb. The verb either follows it directly or heads the clause the word
+  closes. Only a lowercase first word counts, so *Er hat das Recht* stays the noun. A verb
+  card that writes the pair as one word keeps it: *wehtun* owns *Das tut weh*.
+- *Abgesehen von* now reads the pattern card, not the participle of *absehen*.
+- Two nouns spelled alike are told apart by the nearest determiner, where its case leaves
+  only one of them. *Seinen Schild* is the shield, and so is *mit ihren Schilden*, because
+  a plural belongs to the noun that declares it.
+
+`corpus:inflections` now gives a noun only the Wiktionary tables of its own gender.
+Before, *der Schild* had taken the sign's *Schilder*, *die Band* the volumes' *Bände*,
+and *das Erbe* the heirs' *Erben*. In the re-recorded golden file, 55 sentences changed,
+and each was read. Every one now reads a two-word card where it read the parts
+(*spazieren gehen* 21 times, *versichert sein* 7), or *Bänden* as *der Band*.
+
+**One verb, carded twice** (item 3). *beitragen zu* was a B1 card with its case marker and
+a C1 card without one. `findFormCollisions` read only the marker, so it never saw the
+pair. It now reads all three ways the corpus writes a preposition into a headword
+(`headPrep`), and found two more: *rechnen mit* (B2, into B1) and *sich einsetzen für*
+(C1, into B1). Three merges and ten keeps are ruled in `form-rulings.ts`. Each retired id
+maps to its keeper in `idmap.ts`, and its word page redirects.
+
+**Seven reflexive verbs had been filed as phrases** (item 4). *sich gewöhnen an*, *sich
+entscheiden für*, *sich beteiligen an*, *sich abzeichnen*, *sich niederschlagen*, *sich
+bewähren* and *sich verselbstständigen* are verbs now, through `fix-authored`. *sich
+Sorgen machen* and *sich gezwungen sehen* stay phrases, because a noun or a participle
+stands between *sich* and the verb. `validate` now fails any reflexive verb filed as a
+phrase.
+
+**Two repairs** (item 5). *bevorzugen* is now /bəˈfoːɐ̯ˌt͡suːɡn̩/, as de.wiktionary
+writes it, with no stress on *bə-*. *Schlips*'s example is now «Nach der Sitzung lockerte
+er seinen Schlips.»
+
+The corpus went from 11,767 cards to 11,766: three merged and two added.
+`corpus:validate --strict` passes with 0 errors and 0 warnings (IPA 99.8%, examples 100%,
+noun plurals 99.2%).
+
+**At an accessibility size** (item 6, and a sweep of every door at 375pt).
+- The session's hint wraps instead of truncating, and the grade keys cap their type, so
+  *Still learning* fits its key.
+- Üben's switch and the session count are capped. At `ax` the count goes, as the tab
+  labels do, and the progress track carries the position.
+- A page title breaks a word that cannot fit its line instead of being cut off.
+- The room's title, the level keys and the level stamp are capped.
+- Fortschritt's charts and the exam room's short tests go one to a row from `lg`.
+- A connector's word takes its own line.
+- Wortbau's tiles and the paper's margins stop growing.
+
+Heute's own Kurs band was reached for the first time, with a new `?seed=empty` persona.
+It holds at AX3.
+
+**Switzerland** (item 8). A learner can pick Switzerland in Settings → Regional German,
+and Lexi says what de.wiktionary attests: *grüezi* (to people one calls *Sie*) and *salü*
+(informal: hello and goodbye). Both are new A2 cards, through `authoring:new`. No source
+consulted marks a Swiss way of telling the time, so the Swiss clock is the standard one,
+and never the south's *viertel drei*. `jetzt.test.ts` holds both points.
+
+**The entry chunk has its headroom back** (item 9). It is now 270.4 of 285 KB gzipped,
+down from 282.5 with this pass's other work in it.
+- Konnektoren loads when it is opened (1.8 KB).
+- The Jetzt and Wortbau slots load after first paint: JetztSlot 2.6 KB and its data
+  4.2 KB, WortbauSlot 5.6 KB. Until a slot arrives, its place holds as an empty page, so
+  the snap points never move. Offline after a deploy, the slot is left out.
+- The welcome's greeting moved to `data/gruss.ts` and `cardForTerm` to `data/byTerm.ts`,
+  so the entry carries neither the calendar nor the compounds.
+
+The stylesheet was at 16.1 of 16 KB with this pass's rules and is now at 15.9. Tailwind
+now scans `src/` and `index.html` only, which dropped sixteen selectors it had generated
+from the docs and the corpus (LESSONS). The retired worksheet printer's rules also went.
+
+**The design checks** (Das Heft item 6). Each was looked at on the phone first.
+- **The word map's treemap.** Its five steps run from near-white to Königsblau, with white
+  seams, and it does not read as one block. It is unchanged.
+- **The sky's ring labels.** On a 375pt phone the 500 and 1k pills touched, and at 360pt
+  they overlapped. A label that would touch one already placed now moves to its ring's 6
+  o'clock, or is left out; the legend under the sky names every ring (`ringLabelSides`).
+- **The exam room's squares** are in rem now, so they grow with the writing, one line to
+  a square, as in a Heft.
+- **telc B1 Lesen Teil 3's ads** are clippings (`.clipping`): cream, cut square, with an
+  inked edge. On the sunken grey, twelve ads had read as twelve more instruction boxes.
+
+**A second paper a level** (Das Heft item 3). Six new papers, *Übungstest 2* at every
+level: telc B1, and Goethe A1, A2, B2, C1 and C2.
+- Each is new in everything sat: the texts, the items, the keys, the writing task and its
+  three model answers. Each was written for Lexi and copied from no Modellsatz.
+- While Lexi is silent, its Hören is the first paper's, and the tests pin that.
+- The room shows both covers at each level. It shows the Sprechen sheet once, since the
+  two papers share it.
+- `exam.test.ts` takes its paper list from the registry. It checks each second paper
+  against its first: the same provider, level, blocks, scheme and part shapes, and no
+  `why`, rubric or letter repeated.
+- The papers load on demand, at 4.1–11.4 KB each.
+
+**For the owner.** Two VISION lines are out of date after this work. *The exam room
+returns* leaves open "more than one paper a level". *Regional German beside the
+standard* forbids Switzerland "until its forms are researched". The proposed wording for
+each is in BACKLOG; amending VISION is Reserved.
+
+---
+
 ### 2026-11-30 · The course's backlog, the next ten, and two tones
 
 **Live as `25f9502`** (2026-11-30, built 21:34:47Z). It was pushed to `main` on the

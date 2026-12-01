@@ -6,7 +6,7 @@
 // reads as a glow and not as a denser pattern of dots), the lit stars with their
 // halos, a hot core in the strongest ones, and the coverage rings. Everything is
 // grouped by colour and alpha so a frame is a few dozen fills, not thousands.
-import { ringAt, type Star } from '../lib/sky.ts';
+import { ringAt, ringLabelSides, type Star } from '../lib/sky.ts';
 
 export interface Look {
   lit: boolean;
@@ -190,10 +190,10 @@ export function paintSky(ctx: CanvasRenderingContext2D, s: Scene, lit: (i: numbe
     ctx.font = `600 9px ${token('--font-mono') || 'ui-monospace, monospace'}`;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
-    for (const k of s.rings) {
-      if (k >= n) continue;
-      const rr = ringAt(k, n) * R * p.scale;
-      if (rr > R + 2 || rr < 6) continue;
+    const drawn = s.rings.map((k) => ({ k, rr: ringAt(k, n) * R * p.scale }))
+      .filter(({ k, rr }) => k < n && rr <= R + 2 && rr >= 6);
+    const sides = ringLabelSides(drawn.map((d) => d.rr));
+    drawn.forEach(({ k, rr }, j) => {
       const cov = litUpTo[k] / k;
       ctx.lineWidth = 1;
       ctx.strokeStyle = line;
@@ -214,13 +214,15 @@ export function paintSky(ctx: CanvasRenderingContext2D, s: Scene, lit: (i: numbe
         ctx.beginPath(); ctx.arc(c, c, rr, a0, a1); ctx.stroke();
         ctx.globalAlpha = 1;
       }
+      if (!sides[j]) return;
+      const y = sides[j] === 'bottom' ? c + rr : c - rr;
       const label = `${k >= 1000 ? `${k / 1000}k` : k} · ${Math.floor(cov * 100)}%`;
       const w = ctx.measureText(label).width + 10;
       ctx.fillStyle = withAlpha(bg, 0.88);
-      ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(c - w / 2, c - rr - 7, w, 14, 7); else ctx.rect(c - w / 2, c - rr - 7, w, 14); ctx.fill();
+      ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(c - w / 2, y - 7, w, 14, 7); else ctx.rect(c - w / 2, y - 7, w, 14); ctx.fill();
       ctx.fillStyle = litUpTo[k] === k ? green : dim;
-      ctx.fillText(label, c, c - rr);
-    }
+      ctx.fillText(label, c, y);
+    });
   }
   ctx.restore();
 }
