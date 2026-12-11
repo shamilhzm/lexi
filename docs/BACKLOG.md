@@ -23,6 +23,40 @@
 >
 > ---
 >
+> ## The path to 50,000 cards — open work *(2026-12-11)*
+>
+> *Plan: `docs/PATH-50K.md`, on branch `docs/path-50k`. No cards landed.*
+>
+> 1. **Owner: the VISION amendment** (Reserved). *Two layers* says the corpus stops
+>    around 12,000. PATH-50K §8 proposes replacement wording: a library, not a
+>    syllabus, with opt-in registers on one receptive clock. Nothing below Phase 0
+>    starts without the owner's yes.
+> 2. **The hermitdave licence record.** ATTRIBUTIONS §1b and `scripts/corpus/config.ts`
+>    say MIT. The repository says "MIT License for code. CC-by-sa-4.0 for content."
+>    Relabel both. This adds no new obligation. · XS
+> 3. **Phase 0: chunk the boot pack.** `cards.pack.json` is 406.7 KB gz against a 480
+>    KB ceiling, which leaves about 2,100 cards of headroom. Build per-register packs,
+>    a persisted list of the packs a learner holds schedules in (never drop a row),
+>    `detail/` and `inflections` split by pack, and a `budget.ts` ceiling per pack.
+>    · L
+> 4. **Phase 0: a larger frequency base.** Leipzig's German downloads stop at 1M
+>    sentences each (CC BY), so stack the yearly News corpora, Wikipedia 2021 and
+>    Web-Public DE/AT/CH. Today's base is one year, 18,010,201 tokens. · M
+> 5. **Phase 0: commit the load model.** The FSRS simulation behind PATH-50K §6 is in
+>    the session notes folder. It imports ts-fsrs by absolute path; switch that to the
+>    package import, then commit it beside `scripts/corpus/path50k.ts`. · S
+> 6. **Phase 0: sample the de.wiktionary-only pool.** There are about 178,000
+>    open-class pages against en.wiktionary's 91,521 pairs. Measure the card-worthy
+>    rate before Phase 4 is planned in detail. · M
+> 7. **Phase 1's first batch:**
+>    - **Land it.** `scripts/authoring/batches/path50k-sample-2026-12-11.json` has 46
+>      cards that verified and were read. Land it through the full order (lexi-corpus-edit),
+>      and time the authoring, the reading and the landing. · M
+>    - **Two cards to keep.** *Präparation* and *Kommerz* have no de.wiktionary page.
+>      Each needs a `verify-rulings.tsv` row citing a source someone consulted. · XS
+>
+> ---
+>
 > ## The next ten, done — open work *(2026-12-01)*
 >
 > *Uncommitted on `redesign/lexi-3`; production is still `25f9502` (CHANGELOG

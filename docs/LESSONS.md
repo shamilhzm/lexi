@@ -3163,3 +3163,26 @@ mostly macOS's own daemons, the file took 901 s and one test hit its 5 s timeout
 it passed in about a second, and the whole suite then passed in 24 s. **Rule:** rerun a
 timed-out file alone before reading anything into it, then rerun the suite once the load
 drops. Never raise a timeout to make a loaded run pass.
+
+## A frequency summed over a lemma's forms counts what the forms share *(added 2026-12-11)*
+
+**Believed:** a lemma's frequency could be read by summing Leipzig counts over every
+form Wiktionary lists for it. **True:** four things inflated the sums.
+
+- The auxiliary (*haben*, *sein*) is listed among a verb's forms, so *aufblitzen*
+  read about 3,900 per million.
+- Wiktionary writes "-" for a missing comparative, and "-" is Leipzig rank 13.
+- Homographs credit a rare lemma with a common word: *fasten* got *fast*, *trotzen*
+  got *trotz*.
+- A poem title filed as a name zeroed *Bürgschaft*.
+
+**Rule:** count only letter forms. Never count a form that is another headword or one
+a card already owns. Hand-check the top of every band before trusting it
+(`scripts/corpus/path50k.ts`).
+
+## A repository's licence is its code's, not its data's *(added 2026-12-11)*
+
+**Believed:** the hermitdave subtitle list is MIT (ATTRIBUTIONS §1b, `config.ts`).
+**True:** its README says "MIT License for code. CC-by-sa-4.0 for content." The list is
+content. **Rule:** read a data source's licence where it names the data, not the badge
+on the repository.
