@@ -1,28 +1,54 @@
-# The path to 50,000 cards *(plan, 2026-12-11)*
+# The path to 50,000 words *(plan, 2026-12-11; revised the same day)*
 
-**Plan, nothing landed.** The owner asked for "a path to a total 50,000 cards, getting as
-close to the vocabulary that a PhD-level, intelligent and articulate German speaker, who is
-competent across many industries and life experience, can speak with." This plan answers
-eight questions. Every number below comes from a script or query run on 2026-12-11. The
-instruments are `scripts/corpus/path50k.ts` and the sample batch
-`scripts/authoring/batches/path50k-sample-2026-12-11.json`, plus the load model described
-in §6. The few figures from outside Lexi are cited.
+**The owner asked for this twice.**
 
-**The headline, before the detail.**
+1. "Define a path to a total 50,000 cards. Getting as close to the vocabulary that a
+   PhD-level intelligent and articulate German speaker who is competent across many
+   industries and life experience can speak with."
+2. After the first draft: "Expand our graded cards to what an incredibly well-read,
+   articulate and impressive adult can recognize and produce," and "why can't we
+   remove the cap or at least adjust it on desktop?"
 
-1. **50,000 is a native speaker's *receptive* size, at the top of the range.** It is not
-   a syllabus. No scheduler can carry it at Lexi's caps (§6).
-2. **The pool we can measure tops out at about 28,400 cards.** That pool is the 93,046
-   dictionary headwords from en.wiktionary. Getting from there to 50,000 needs sources
-   that have not been measured yet: de.wiktionary-only lemmas, multi-word expressions,
-   terminology and sense cards (§4).
-3. **The boot pack fills its ceiling about 2,100 cards from now.** Chunking comes before
-   any growth (§6, Phase 0).
-4. **VISION refuses this on the record:** "The corpus stops around 12,000; the lexicon
-   answers the rest." A proposed amendment is in §8, and the decision is the owner's.
+Every number below comes from a script or query run on 2026-12-11. The instruments
+are:
 
-The brief's 11,582 is stale. `path50k.ts` counts **11,656 word cards** (11,766 rows in
-`cards.json`, including the 110 filtered grammar cards).
+- `scripts/corpus/path50k.ts` (the pool);
+- `scripts/corpus/path50k-load.ts` (what a daily habit reaches);
+- the reach probe described in §1;
+- `scripts/authoring/batches/path50k-sample-2026-12-11.json`.
+
+Figures from outside Lexi are cited.
+
+## The answer
+
+1. **The target is about 30,000 cards, which is about 50,000 words recognised.**
+   - 50,000 is the right number for *words recognised*: that is the top 5% of educated
+     native speakers (§1).
+   - It is the wrong number for *cards*. Compounds and transparent derivations do the
+     rest: about 25,600 cards unlock about 50,900 of the dictionary's 78,605 lexical
+     headwords.
+   - Past about 30,000 cards, the dictionary has no words left that are both attested
+     in real text and impossible to work out from a card.
+2. **Produce the core, recognise the rest.**
+   - Production drills (gender, plural, typed recall) stay on the A1–C2 core, about
+     15,500 cards after Phase 1.
+   - Cards past the core are recognised by default. A learner who works in a field can
+     promote it to production.
+3. **The cap, not the corpus, is what stops a learner.**
+   - Today's default is one session of at most 40 items, about 7 minutes. A learner who
+     does exactly that every day reaches about **7,600 cards in ten years**, fewer than
+     the corpus already holds.
+   - At 30 minutes a day, the same learner reaches about 24,000 cards in five years and
+     35,000 in ten.
+   - The cap is a preference: the code says so, and it is hidden today. It should
+     become the learner's choice, with the cost shown (§6).
+4. **The boot pack fills its ceiling about 2,100 cards from now.** Chunking lands inside
+   Phase 1 (§7).
+5. **VISION needs one amendment, and the owner's explicit yes.** Its 12,000 line becomes
+   about 30,000. The wording is in §8 and VISION is not yet edited, because a VISION
+   change is Reserved.
+
+**Corpus now:** 11,701 word cards, after this plan's first batch of 45 (§5).
 
 ---
 
@@ -30,54 +56,79 @@ The brief's 11,582 is stale. `path50k.ts` counts **11,656 word cards** (11,766 r
 
 | Measure | Figure | Source |
 |---|---|---|
-| Lemmas known by the average 20-year-old native speaker (American English, proper nouns excluded) | **42,000** (range 27,000 to 52,000, 5th to 95th percentile) | Brysbaert, Stevens, Mandera & Keuleers (2016), *Frontiers in Psychology* 7:1116, doi:10.3389/fpsyg.2016.01116 |
-| Lemmas added between age 20 and 60 | about **6,000** | same |
+| Lemmas the average 20-year-old native speaker knows (American English) | **42,000** of the 61,800 tested; 27,000 for the lowest 5%, **52,000** for the highest 5% | Brysbaert, Stevens, Mandera & Keuleers (2016), *Frontiers in Psychology* 7:1116, doi:10.3389/fpsyg.2016.01116 |
+| Lemmas added between ages 20 and 60 | about **6,000** | same |
 | Non-transparent multi-word expressions | **4,200** | same |
-| Word families known by educated adult native speakers | about **17,000** | Goulden, Nation & Read (1990), *Applied Linguistics* 11(4):341–363. Read through secondary sources only. |
-| Word families needed for 98% coverage of written text | **8,000–9,000** (spoken: 6,000–7,000) | Nation (2006), *Canadian Modern Language Review* 63(1):59–82 |
+| How deep "knowing" goes in those counts | "as shallow as knowing that the word exists" | same |
+| Word families known by educated adult native speakers | about **17,000** | Goulden, Nation & Read (1990), *Applied Linguistics* 11(4):341–363 (read through secondary sources) |
+| Word families needed for 98% coverage of written text | **8,000–9,000** | Nation (2006), *Canadian Modern Language Review* 63(1):59–82 |
 | Headwords in the Rechtschreibduden, 29th edition (2024) | about **151,000** | duden.de, *Sprache in Zahlen* |
+| German base forms in the Duden corpus | **17.4 million**, and "die Zahl der deutschen Wörter [ist] sowieso unendlich" because word formation never stops | Kunkel-Razum, Goethe-Institut, *Sprechstunde* (2020), CC BY-SA 3.0 DE |
 
-**What this means for the brief.**
+**So count units, not word types.** German writes its compounds as one word, so any
+count of German "words" is dominated by words nobody has to learn. Lexi's unit is the
+**card**: a word that cannot be worked out from cards already held. The target is
+therefore set by measuring what a set of cards unlocks, against the dictionary Lexi
+already ships.
 
-- 50,000 lemmas is a well-read native speaker in mid-life, measured as **recognition**:
-  the tests above ask whether a word is known, not whether it can be produced. A
-  "PhD-level, articulate" speaker sits at the top of the range.
-- No German measurement of the same kind was verified this session. The often-quoted
-  Duden figures (12,000–16,000 active, 50,000 passive) were found only on secondary
-  sites, so this plan does not use them.
-- **Receptive versus productive is the distinction that decides the design.** Lexi's
-  drills (gender, plural, production) are productive. A 50,000-word target is
-  receptive, so most cards past the core must be *recognised*, not drilled (§2, §6).
-- **The Guidance Counsellor's line holds:** a card count is never shown as "you now
-  speak like …" (VISION, refusal *Saying "you can now …" from a word count*).
+**Reach.** A scratch probe built the app's matcher over Lexi's cards plus candidate
+lemmas. It then counted the dictionary's lexical headwords (78,605: lemmas, cards,
+compounds and variants) that are either a card or a noun compound of two cards. Only
+82% of compounds are counted, the transparent share measured on a hand-judged sample.
+
+| Card set | Lemmas in the set | Headwords carded | Compounds of two cards | Recognisable |
+|---|---:|---:|---:|---:|
+| Today | 11,656 | 14,495 | 14,815 | **26,643** |
+| + new lemmas ≥ 1 per million | 17,351 | 20,659 | 17,154 | **34,725** |
+| + new lemmas ≥ 0.1 per million | 32,139 | 35,675 | 18,553 | **50,888** |
+| + every new lemma met in Leipzig | 37,226 | 40,720 | 18,177 | **55,625** |
+
+- **What those sets hold.** They contain every lemma in a band, but only the
+  card-worthy share becomes cards (§4). In the ≥0.1 per million set that is about
+  12,400 of the 20,483 new lemmas, plus about 1,550 opaque compounds: **about 25,600
+  cards.**
+- **Why the rest still count.** Most of the remainder are transparent derivations,
+  participles and compounds the splitter missed. That transparency is why they are not
+  cards, and why the learner reads them anyway.
+- **The resulting target.** About 25,600 cards reach about 50,000 recognisable words.
+  About 30,000, adding idioms and the rarer attested words, reach about 55,000. That
+  is the highest 5% of Brysbaert's speakers, with mid-life's extra 6,000 on top.
+
+**Recognise versus produce.** The research above measures recognition, sometimes no
+deeper than "this is a word". No measure of native *productive* vocabulary was verified
+this session. Lexi's production drills each add a clock (§6), so production is set by
+what a learner can sustain:
+
+- **produced:** the A1–C2 core, which is the speech and writing an articulate adult
+  actually uses;
+- **recognised:** the wide middle and the registers;
+- **promoted:** any register the learner works in, on request.
+
+**The Guidance Counsellor's line holds.** No count is ever shown as "you now speak
+like …".
 
 ## 2. What a card is past C2
 
-- **CEFR stops at C2, and Lexi does not invent a C3.** The level path, the course (66
-  units) and `eligibleModes` stay as they are.
-- **Past the core, a card belongs to a register:** a domain deck the learner *opts
-  into* (Recht, Medizin, Finanzen …, §3). A register card has the same gate, the same
-  facts and the same two examples as any other card. It differs in two ways only:
-  - it is never woven into a session unasked;
-  - it has **one receptive clock** (recognise the meaning). Gender, plural and
-    production drills come only if the learner asks for them (Learning Scientist,
-    §6).
-- **What counts as a card.** The gate already decides what is true. These rules decide
-  what is worth teaching:
-  - *Transparent compounds are not cards.* 14,505 headwords split into two cards
-    (`path50k.ts`). A hand-judged sample found 82% of them transparent. Wortbau and
-    the matcher (`splitCompound`) already reach these, and a compound costs a learner
-    nothing a card would teach.
-  - *Opaque compounds are cards.* About 18% of the sample were opaque or split at the
-    wrong head: *Abteilungsleiter* → *die Leiter*, *Überzug* → *der Zug*, *Kreistag* →
-    *der Tag*. That matches LESSONS' Wortbau finding of "about one in six wrong".
-  - *Productive derivations are not cards* when the base is a card and the affix
-    regular (-lich, -isch, -los, -weise, nationality adjectives).
-  - *Lexicalised participles and opaque derivations are cards* (*heruntergekommen*,
+- **CEFR stops at C2, and Lexi invents no C3.**
+  - Phase 1's cards are core vocabulary, levelled C1 or C2 by frequency and woven like
+    today's.
+  - Past the core, a card belongs to a **register**: a domain deck in Themen (Recht,
+    Medizin, Finanzen …, §3). A learner can choose a register, and a chosen register's
+    cards come forward the way saved words do.
+- **A register card has one clock, recognition.** It has the same gate, facts and
+  examples as any card. Gender, plural and recall drills are added only if the learner
+  promotes the register.
+- **What becomes a card:**
+  - **Opaque compounds are cards.** About 18% of a hand-judged sample were opaque or
+    split at the wrong head (*Abteilungsleiter* → *die Leiter*, *Überzug* → *der Zug*).
+  - **Lexicalised participles and opaque derivations are cards** (*heruntergekommen*,
     *etwaig*).
-  - **Count.** The 50,000 counts cards only. A "reading vocabulary" number that adds
-    reachable compounds may be shown, but only as a separate figure, labelled as
-    such.
+  - **Idioms and fixed expressions are phrase cards** in Phase 4.
+- **What does not:**
+  - **Transparent compounds.** The reader explains them, and Wortbau practises the
+    skill.
+  - **Productive derivations of a carded base** (-lich, -isch, -los, -weise,
+    nationality adjectives).
 
 ## 3. The domain map
 
@@ -88,8 +139,8 @@ Wiktionary topical categories, mapped to 17 domains by `path50k.ts`:
 - **new met**: new lemmas seen at least once in Leipzig;
 - **compounds**: headwords that split into two cards.
 
-A word can sit in several domains. Only 33,898 of 93,076 glossed entries carry any
-topical category, and many of those are places. **Every count here is a floor.**
+Only 33,898 of 93,076 glossed entries carry any topical category, so **every count is
+a floor.**
 
 | Domain | Cards | New ≥0.1/M | New met | New, all | Compounds |
 |---|---:|---:|---:|---:|---:|
@@ -111,25 +162,22 @@ topical category, and many of those are places. **Every count here is a floor.**
 | Home, food & daily life | 214 | 419 | 535 | 880 | 377 |
 | People, family & feelings | 320 | 541 | 703 | 1,005 | 399 |
 
-**How it hangs off the course.**
+**How it hangs off the course:**
 
-- C1 stays **one line through Kern, Beruf and Hochschule**, with no switch
-  (`src/data/course.ts`, the owner's ruling).
+- C1 stays one line through Kern, Beruf and Hochschule, with no switch.
 - Registers start where those routes stop:
-  - Beruf leads into Finance, Law, State and Transport;
-  - Hochschule leads into Humanities, Sciences and Computing;
-  - the Kern leads into Home, People and Arts.
-- A register is a deck in Themen with no unit and no film. The course is not
-  lengthened.
+  - Beruf leads to Finance, Law, State and Transport;
+  - Hochschule leads to Humanities, Sciences and Computing;
+  - the Kern leads to Home, People and Arts.
+- The course homes the core. Registers are homed in Themen, not in units (§7, Phase 0).
 
 ## 4. Sources and licences
 
-**The candidate pool**, measured by `path50k.ts` over the en.wiktionary German extract:
+**The candidate pool,** from `path50k.ts` over the en.wiktionary German extract:
 
-- 91,521 distinct headword and part-of-speech pairs (1,525 entries repeat a pair).
-- Of these, 47,149 are new open-class lemmas, 14,681 are already cards and 14,505 are
+- 91,521 distinct headword and part-of-speech pairs;
+- of these, 47,149 are new open-class lemmas, 14,681 are already cards, and 14,505 are
   compounds of two cards.
-- The rest are names, affixes, variants, closed-class words and phrases.
 
 | New lemmas by Leipzig frequency | Lemmas | Card-worthy in a hand-judged sample | Expected cards |
 |---|---:|---:|---:|
@@ -140,128 +188,157 @@ topical category, and many of those are places. **Every count here is a floor.**
 | subtitles only | 338 | not sampled | — |
 | not met | 21,241 | 4/50 (8%) | ~1,700 |
 
-- **Pool total.** About 15,200 new lemmas, plus about 1,550 opaque compounds, gives
-  **about 28,400 cards in total.** Of the new lemmas, 648 are Austria-only and 319
-  Switzerland-only.
-- **The shortfall.** About 21,600 cards must come from beyond this pool.
-- **Why samples were rejected:** transparent compounds the splitter missed, productive
-  derivations, participles, demonyms and names, English loans, and rare chemical or
-  technical terms.
-
 **Beyond the pool.** de.wiktionary category sizes, from a MediaWiki API query on
 2026-12-11:
 
-- Substantiv 143,419 · Verb 14,609 · Adjektiv 18,346 · Adverb 1,605;
-- Redewendung 2,756 · Wortverbindung 3,697 · Sprichwort 196;
-- Toponym 12,109 · Nachname 7,284 · Vorname 1,626 · Abkürzung 5,166.
+- Substantiv 143,419, Verb 14,609, Adjektiv 18,346, Adverb 1,605;
+- Redewendung 2,756, Wortverbindung 3,697, Sprichwort 196.
 
-That is about 178,000 open-class pages, roughly twice the en.wiktionary pool. The
-surplus is probably mostly compounds, but that is **not measured**: sampling it is Phase
-0 work. The idiom and multi-word pages, about 6,650, line up with Brysbaert's 4,200
-multi-word expressions.
+That is about twice the en.wiktionary pool, probably mostly compounds, but the surplus
+is **not measured**.
 
 | Source | Terms | Verdict |
 |---|---|---|
 | de.wiktionary / en.wiktionary (kaikki) | CC BY-SA 4.0 + GFDL | **In**, already used |
-| Leipzig Corpora Collection, *downloaded* corpora | CC BY ("The text corpora offered for download are made available under … CC BY"); the portal and API are CC BY-NC | **In.** German downloads stop at 1M sentences a corpus, but News runs every year from 1995 to 2025. Stacking years and adding Wikipedia 2021 and Web-Public DE/AT/CH 2019 grows the 18,010,201-token base. |
+| Leipzig Corpora Collection, downloaded corpora | CC BY (the portal and API are CC BY-NC) | **In.** German downloads stop at 1M sentences each, but News runs every year from 1995 to 2025. Stacking years grows today's 18,010,201-token base. |
 | Kernwortschatz (basic-german.com) | CC BY-SA 4.0 | **In**, already used |
-| hermitdave FrequencyWords | Repository README: "MIT License for code. CC-by-sa-4.0 for content." | **In**, but ATTRIBUTIONS §1b and `config.ts` record it as MIT. Fix the label (BACKLOG). It adds no new obligation, since the corpus is CC BY-SA already. |
+| hermitdave FrequencyWords | "MIT License for code. CC-by-sa-4.0 for content." | **In**, but ATTRIBUTIONS §1b and `config.ts` say MIT. Relabel (BACKLOG). |
 | wordfreq | data CC BY-SA 4.0, code Apache; frozen in 2024 | Usable as a cross-check |
 | Wikidata lexemes | CC0 | In by policy; ATTRIBUTIONS still says "not yet verified" |
-| IATE (EU terminology) | reuse with acknowledgement for the download file; not API or widget data | Candidate for registers; terms to be read in full before use |
-| German statutes (§ 5 UrhG, official works) | public domain by statute | Candidate law frequency corpus; **not verified this session** |
-| DeReWo (IDS) | "commercial use … prohibited"; not freeware; must ship with its documentation | **Out** |
-| SUBTLEX-DE | CC BY-NC-ND per its OSF listing; elsewhere "free for educational purposes" | **Out** unless permission is given |
+| IATE (EU terminology) | download file reusable with acknowledgement | Candidate for registers; read the terms in full first |
+| German statutes (§ 5 UrhG) | official works, public domain by statute | Candidate law corpus; **not verified this session** |
+| DeReWo (IDS) | "commercial use … prohibited"; not freeware | **Out** |
+| SUBTLEX-DE | CC BY-NC-ND per its OSF listing | **Out** unless permission is given |
 | Duden, DWDS | not licensed for harvesting (ATTRIBUTIONS) | **Out** |
 
-## 5. Throughput through the gate
+## 5. Throughput through the gate, measured by landing a batch
 
-A sample of 48 cards was spread across the bands and run through `authoring:new --report`.
-Nothing was written.
+The first batch was the 48-candidate sample, spread across the frequency bands.
 
-- **First pass: 43 of 48 verified.** The five rejections:
-  - two were the matcher refusing correct German (*einweisen*, *einlagern*);
-  - two were missing de.wiktionary pages (*Präparation*, *Kommerz*); each needs a
-    `verify-rulings.tsv` row with a source someone consulted;
-  - one needed an explicit gender (*Sekret*).
-- **After the examples were rewritten: 46 of 48 verified.** All 46 were read: there
-  were **no fact errors**.
-- **Speed.** About 0.6 s of uncached fetching a card. Fetching is not the bottleneck;
-  writing and reading the cards is. This session did not time that work, so the first
-  Phase 1 batch must.
-- **Not measured.** Rehearsing the full landing (`--write`, split, freq, inflections,
-  `validate --strict`, ownership) in the worktree was blocked by the session's
-  permissions, so landing costs are also first measured by Phase 1.
-- **Workload.** 38,344 cards to go. At 50 cards a batch that is about 770 batches.
-- **The gate scales to the ~28,400 pool** as long as every batch is read, not just
-  counted (memory: *the gate copies the right field and can still answer the wrong
-  question*). VISION's warning, "the gate … does not survive being run that many
-  times", is answered here by size: about 770 batches, not the 148,000 it was written
-  against.
+**The gate.**
 
-## 6. The learner's side
+- 43 of 48 verified on the first pass.
+- 46 verified after two example rewrites and one stated gender. Reading all 46 found
+  no fact errors.
+- 2 wait for `verify-rulings.tsv` rows: *Präparation* and *Kommerz* have no
+  de.wiktionary page.
 
-**FSRS load**, from a seeded simulation using ts-fsrs defaults at retention 0.9:
+**The landing,** run end to end in the worktree:
 
-- Each new card is answered Good, or Again with the probability the model predicts.
-- *Items* are every answer in a day, learning steps included. *Reviews* are answers to
-  cards already graduated.
-- One clock per card. Drill clocks would multiply this.
+- `--write`, then split, freq and inflections.
+- `validate --strict` failed on three new nouns with no plural. These were
+  Singularetantum nouns the gate had written as null. `fetch-plurals.ts` read "nur
+  Singular" from de.wiktionary and `fix-authored` applied it.
+- `corpus:ownership` caught *angleichen* taking «Der Film fängt **gleich an**» from
+  *anfangen* and *gleich*. Per LESSONS, a card the matcher cannot tell apart waits:
+  *angleichen* waits for a matcher fix (BACKLOG).
+- Re-landed without it: **45 cards**, `validate --strict` PASS (0 errors, 0 warnings),
+  ownership 0 taken from an old card, `npm test` 121 files and 3,361 tests passing. The
+  course homed every new card without a change.
 
-| Cards | Pace (new/day) | Days to introduce | Reviews a day, year after | Reviews a day, three years after |
-|---:|---|---:|---:|---:|
-| 11,656 | steady (24) | 486 | 108 | 54 |
-| 50,000 | gentle (10) | 5,000 | 206 | 169 |
-| 50,000 | steady (24) | 2,084 | 295 | 213 |
-| 50,000 | intense (50) | 1,000 | 380 | 205 |
+**What this says about scale:**
 
-- **What decides the load:** it scales with cards *introduced*, not cards that exist.
-- **The ceiling:** steady caps due reviews at 60 a day, so Lexi's caps fit about
-  12,000 cards.
-- **The consequence:** 50,000 can only be a library the learner draws from, through
-  opt-in registers on one receptive clock. Making it a path every learner walks would
-  break the caps. The Learning Scientist's condition is that nothing past the core is
-  woven unasked.
+- Of 48 candidates, 45 landed (94%).
+- Each lost card cost a reading, not a rewrite.
+- The two tooling gaps (Singularetantum plurals, adverb-homograph particles) recur in
+  proportion to abstract nouns and separable verbs, so both are Phase 0 fixes.
+- About 18,300 cards to the target, at 50 a batch, is about 370 batches.
 
-**Bytes**, measured with `packCards` on the shipped files:
+## 6. The learner's side, and the cap
 
-| File | Now (gz) | Per card | At 50,000 (projection) | Ceiling (`scripts/budget.ts`) |
+**What the cap is.**
+
+- `PACE` in `store.ts`: gentle (10 new, 30 due), steady (24, 60), intense (50, 150).
+- `SESSION_CEILING` (40 items) bounds a session nobody asked to lengthen.
+- New words close for the day when the backlog passes two days of due serving.
+- The code's own comment says the pace "is a preference, not a scheduling parameter".
+  FSRS tolerates delay by design.
+- `FOCUS.tuning` is false, so **the pace and retention settings are hidden and every
+  learner is on steady at 90%**.
+- Lexi prices an item at about ten seconds (`SECONDS_PER_FLIP` 7, `SECONDS_PER_DRILL`
+  16), so the default day is about seven minutes.
+
+**What each daily habit reaches** (`path50k-load.ts`):
+
+- one FSRS clock per card, at 90% unless stated;
+- due cards served oldest first, then new cards while budget is left;
+- drill clocks are not modelled; they would add items.
+
+| Daily habit | Cards after 1 year | 2 | 3 | 5 | 10 | Items a day in year 10 |
+|---|---:|---:|---:|---:|---:|---:|
+| Today: one session (40 items, steady caps) | 1,975 | 3,138 | 3,861 | 5,365 | **7,591** | 40 |
+| Intense caps, if unhidden (50 new, 150 due) | 8,600 | 13,100 | 16,450 | 21,300 | 30,500 | 154 |
+| Open, 20 minutes (120 items) | 5,849 | 9,267 | 11,529 | 16,061 | 23,738 | 120 |
+| Open, 30 minutes (180 items) | 8,611 | 13,772 | 17,499 | 23,867 | 34,814 | 180 |
+| Open, 45 minutes (270 items) | 12,750 | 20,822 | 26,287 | 36,072 | 52,515 | 270 |
+| Open, 30 minutes, retention 80% | 12,298 | 19,395 | 24,574 | 34,158 | 50,308 | 180 |
+
+Mean recall in year 10 is 95% at 90% retention and 88% at 80%.
+
+**What it costs to hold a corpus** once every card is introduced (`--size`, third year
+after the last card, minutes at ten seconds an item):
+
+| Cards | At 90% | At 80% |
+|---:|---|---|
+| 11,656 | 45 items, 8 min | 31 items, 5 min |
+| 20,000 | 80 items, 13 min | 54 items, 9 min |
+| 25,000 | 104 items, 17 min | 75 items, 13 min |
+| 30,000 | 133 items, 22 min | 76 items, 13 min |
+| 50,000 | 199 items, 33 min | 123 items, 21 min |
+
+**So, to the owner's question: yes, remove it, as the learner's choice.**
+
+- **The cap is not what makes 30,000 hard; minutes are.** Removing the cap removes no
+  reviews. It lets a learner who has the time use it. Today nobody can: the setting is
+  hidden, and the default day reaches 7,600 cards in ten years.
+- **It belongs to the learner, not the device.** One learner has one schedule on the
+  phone and the desktop. A desktop with a keyboard makes a typed item faster, which
+  changes the minutes, not the count. Lexi's minutes are an estimate, so measuring the
+  learner's own pace on the device would make the price honest.
+- **Proposed (Phase 0):**
+  - unhide pace and retention;
+  - add an **Open** pace: 50 new a day, no due cap, sessions still 40 items each, so
+    more time means more sessions, not one endless sitting;
+  - make the Settings line say what each pace costs and reaches;
+  - default stays steady.
+- **The other levers are design, not settings:**
+  - recognition-only clocks past the core, one clock instead of up to four;
+  - 80% retention for register cards, about a third fewer items;
+  - frequency order, so the minutes go to the words met most.
+
+**Bytes**, measured before this batch with `packCards`:
+
+| File | Gzipped | Per card | At 30,000 (projection) | Ceiling (`budget.ts`) |
 |---|---:|---:|---:|---:|
-| `cards.pack.json` (boot) | 406.7 KB | 35.4 B | ~1,730 KB | 480 KB |
-| `detail/` (6 level files, lazy) | 1,196.7 KB | 104.1 B | ~5,080 KB | — |
-| `inflections.json` (after first paint) | 172.9 KB | 15.0 B | ~730 KB | — |
-| `lex/` (233 shards) | 4.15 MB | — | unchanged | — |
+| `cards.pack.json` (boot) | 406.7 KB | 35.4 B | ~1,040 KB | 480 KB |
+| `detail/` (6 level files, lazy) | 1,196.7 KB | 104.1 B | ~3,050 KB | — |
+| `inflections.json` | 172.9 KB | 15.0 B | ~440 KB | — |
 
-**The pack's headroom is 73.3 KB, about 2,100 cards.** Before any growth:
+The pack has **73.3 KB of headroom, about 2,100 cards**. Chunking needs:
 
-- **Per-register packs.** The core pack boots; a register pack loads only when its
-  deck is opened.
-- **A persisted list of the packs a learner holds schedules in**, so their cards load
-  at boot. If that list is lost, load every pack. **Never drop a schedule row**
-  (Registrar).
-- **`detail/` and `inflections` split by pack**, and `budget.ts` given a ceiling per
-  pack.
-- **Search** keeps one ranking (`lib/search.ts`) over a small headword index that
-  covers every pack.
+- the core pack boots and register packs load on demand;
+- a persisted list of the packs a learner holds schedules in (**never drop a row**:
+  Registrar);
+- `detail/` and inflections split by pack, with a `budget.ts` ceiling per pack;
+- one headword index for search.
 
 ## 7. Phases
 
-**No phase begins until the one before it has passed its exit check.**
+**No phase starts until the one before it passes its exit check.**
 
-| Phase | Total | What lands | Exit check |
-|---|---:|---|---|
-| **0: foundations** | 11,656 | No cards. Pack chunking (§6). Stack Leipzig yearly corpora (CC BY). Commit the load model. Relabel the hermitdave licence. The owner rules on VISION (§8). Sample the de.wiktionary-only pool. | A synthetic 50k corpus boots within every `budget.ts` ceiling. A learner with schedules in a register pack keeps every row across a reload. |
-| **1: frequent gaps** | ~15,000 | New lemmas ≥1/M (about 3,830 expected). Core vocabulary, CEFR-levelled B2–C2, woven as today. | `validate --strict` PASS, ownership read clean and tests green on every batch. Authoring and reading time per batch measured. Boot pack within ceiling. |
-| **2: the wide middle** | ~20,000 | The 0.1–1/M band, starting with the domain-free words. The first registers open: Law, Medicine, Finance, Computing. | Registers opt-in, one receptive clock, never woven unasked. `store-exposure` and session tests extended to prove it. |
-| **3: the pool's end** | ~28,400 | The rest of the 0.1–1/M band. The met-once and not-met bands at their measured rates. Opaque compounds. | The en.wiktionary pool is exhausted at its measured card-worthy rate. The next pool's rate is measured on a sample before Phase 4 begins. |
-| **4: beyond en.wiktionary** | ~40,000 | de.wiktionary-only lemmas. Idioms and multi-word expressions as phrase cards (Redewendung, Wortverbindung). Register terminology from IATE and statutes, once their terms are read. | Each source's licence recorded in ATTRIBUTIONS first. Card-worthy rate measured per source. |
-| **5: the last ten thousand** | ~50,000 | Sense cards for polysemous words (a second meaning gets its own card). Regional standard variants (Austria 648, Switzerland 319 in the pool). The tail of the registers. | A recognition sample, Brysbaert-style (words and non-words), run against the corpus and **not** shown to learners as a score. |
+| Phase | Cards | Words recognised | What lands | Exit check |
+|---|---:|---:|---|---|
+| **0: foundations**, alongside Phase 1 | — | — | The Open pace, with pace and retention unhidden (owner's call). Pack chunking before ~13,900 rows. The course homes the core and registers home in Themen, before Phase 2 (C2 has 254 cards and would gain thousands). The gate writes "nur Singular" itself. The matcher gives a particle to the clause's finite verb (*angleichen*). A stacked Leipzig base. | A synthetic 30k corpus boots within every ceiling. Schedules survive a reload across packs. Settings shows each pace's cost and reach. |
+| **1: frequent gaps** | ~15,500 | ~35,000 | New lemmas ≥1 per million (~3,830), levelled C1/C2, woven and drilled. **Started: 45 landed.** | Every batch: `validate --strict` PASS, ownership read, tests green. |
+| **2: the wide middle, first half** | ~20,000 | ~42,000 | The upper half of 0.1–1 per million. The first registers open: Law, Medicine, Finance, Computing. | Registers chosen, not imposed. One recognition clock past the core, proven by session tests. |
+| **3: the 0.1 line** | ~25,600 | **~50,000** | The rest of 0.1–1 per million, and opaque compounds. | Reach re-measured on the real cards, not a band. |
+| **4: the top 5%** | ~30,000 | ~55,000 | Met-once and not-met words at their measured rates. Idioms and fixed expressions as phrase cards (Redewendung, Wortverbindung). | Each source's card-worthy rate measured on a sample before its batches. |
+| **Beyond** | — | — | Only if the de.wiktionary-only sample finds opaque, attested words at a rate worth the gate. | — |
 
-**The honest caveat.** Phases 4 and 5 rest on pools nobody has measured yet. If their
-samples come back as thin as the "not met" band (8%), the path stops short of 50,000,
-and the plan should say so rather than lower the bar.
+The Phase 2 recognised figure is interpolated between measured rows. The others are
+measured.
 
-## 8. The board
+## 8. The board, and VISION
 
 **Convened:**
 
@@ -270,30 +347,52 @@ and the plan should say so rather than lower the bar.
 - Head of Year; Head of Curriculum; Guidance Counsellor; Registrar; Principal; the six
   link governors; the Inspectorate; the Chair.
 
-**Sizing.** The plan is a Standard matter. The VISION amendment is Reserved.
+**Sizing:**
 
-- **The Inspectorate:** this was argued before (VISION, *Two layers*, 2026-09-05). To
-  reopen it, the amendment must say what changed:
-  - the owner asked for it;
-  - the gate held 46 of 48 with no fact errors;
-  - the size is about 770 batches, not 148,000 cards.
-- **Learning Scientist and Timetabler:** conditions, not a veto. Registers are opt-in,
-  on one receptive clock, and never woven; the caps stay.
-- **Legal & Licensing:** DeReWo and SUBTLEX-DE are out; the hermitdave label is
-  corrected; IATE and the statutes are read before use.
+- the plan and the corpus batches are Standard;
+- the VISION change is Reserved: the owner's direction is on record, and the wording
+  waits for their yes;
+- the Open pace is a product ruling, waiting for the owner.
+
+**The Inspectorate.** This reopens the 2026-09-05 ruling on the record. What changed:
+
+- the owner asked;
+- the gate landed 45 of 48 with no fact errors;
+- the target is about 18,300 more cards, not 148,000;
+- the cap, not the corpus, was found to be what limits a learner.
+
+**The seats:**
+
+- **Learning Scientist and Timetabler:** past the core, one recognition clock, and
+  registers only when chosen. An Open pace is the learner's choice, and its cost is
+  shown.
 - **Lexicographer and Head of German:** every card passes the gate and every batch is
-  read. No dictionary entry becomes studiable without the gate.
-- **Registrar:** pack chunking never drops a schedule row.
+  read. *angleichen* waits rather than mis-gloss two sentences.
+- **Registrar:** chunking never drops a schedule row.
+- **Legal & Licensing:** DeReWo and SUBTLEX-DE are out; the hermitdave label gets
+  fixed.
 - **Guidance Counsellor:** no competence claim from a count.
 
-**Proposed amendment, for the owner (not applied).** In VISION, *Two layers*, replace
-"The corpus stops around 12,000; the lexicon answers the rest." with:
+**Proposed amendment, waiting for the owner's yes (VISION is not edited).** After "The
+corpus stops around 12,000; the lexicon answers the rest." in *Two layers*, add:
 
-> *Amended 2026-12-xx, at the owner's direction:* the corpus grows past 12,000 toward
-> 50,000 as a **library, not a syllabus**. The core (A1–C2) stays the path every learner
-> walks and the only thing the scheduler weaves. Cards beyond it are registers a learner
-> opts into, studied on one receptive clock. Every card still passes the gate, and
-> growing toward Duden's 148,000 is still refused. See `docs/PATH-50K.md`.
+> *Amended 2026-12-xx, at the owner's direction* ("expand our graded cards to what an
+> incredibly well-read articulate and impressive adult can recognize and produce"): the
+> corpus grows past 12,000 toward **about 30,000 cards**. That is the size at which a
+> learner recognises about 50,000 of the dictionary's words once compounds of two cards
+> are counted, the top of the measured range for educated native speakers
+> (`docs/PATH-50K.md`). Past about 30,000 the dictionary has no more words that are both
+> attested and impossible to work out from a card, so the refusal of 148,000 stands, and
+> for the same reason. Every card still passes the gate and every batch is read. The
+> core (A1–C2) is produced; the cards past it are recognised, on one clock, unless the
+> learner promotes them. The lexicon answers the rest.
 
-The refusal *Competing on content volume* stands. Add one line to it: "The 50,000 path is
-verified words a learner chooses, not units shipped."
+And to the refusal *Competing on content volume*, add: "*Squared 2026-12-xx with the
+30,000-card path:* that path is verified words in frequency order, which a learner
+reaches only with the time they choose to give. It is not units shipped."
+
+Once VISION says this, DICTIONARY's "Target ~12,000 cards" and the docs README's
+"stops around 12,000" each get a pointer here.
+
+**Until then, the batches stay inside the old line.** Phase 1's first ~300 cards keep
+the corpus under 12,000 word cards. Batches past that wait for the amendment.

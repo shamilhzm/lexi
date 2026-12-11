@@ -3186,3 +3186,32 @@ a card already owns. Hand-check the top of every band before trusting it
 **True:** its README says "MIT License for code. CC-by-sa-4.0 for content." The list is
 content. **Rule:** read a data source's licence where it names the data, not the badge
 on the repository.
+
+## A cap in a plan is modelled as the code applies it *(added 2026-12-11)*
+
+**Believed:** the first draft of PATH-50K said "no scheduler can carry" 50,000 cards
+"at Lexi's caps". It compared an *uncapped* review load with the cap numbers.
+
+**True:**
+
+- The caps are a preference. `store.ts` says so, and `FOCUS.tuning` hides them.
+- What a cap does is throttle intake. Modelled as `buildBriefing` and
+  `SESSION_CEILING` apply it, one default session a day reaches 7,591 cards in ten
+  years, fewer than the corpus already holds.
+- The owner asked the question that found it: "why can't we remove the cap?"
+
+**Rule:** when a plan cites a limit, simulate the limit as the code applies it, then
+say what lifting it costs. A limit compared with an unlimited load answers a question
+nobody asked.
+
+## A batch the gate passed can still fail --strict *(added 2026-12-11)*
+
+**Believed:** a batch that passes `authoring:new` lands clean.
+
+**True:** the gate writes a Singularetantum (*Anonymität*, *Knochenmark*, *Okzident*)
+with a null plural, and `validate --strict` counts a null plural as a warning. Also,
+`new-cards.ts` exits 1 whenever any candidate is rejected, even after a good write, so
+an `&&` chain stops there without a word.
+
+**Rule:** after `--write`, run `fetch-plurals.ts --all` and `fix-authored` before
+validating. Run the landing order as its own command, not chained to the write.

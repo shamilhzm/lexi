@@ -11,6 +11,41 @@ it is already built.
 
 ---
 
+### 2026-12-11 · The path to 50,000 words, and its first 45 cards *(branch `docs/path-50k`, not deployed)*
+
+**The plan** (`docs/PATH-50K.md`) answers the owner's ask for a "PhD-level, articulate"
+vocabulary. **The target is about 30,000 cards, enough to recognise about 50,000
+words**, not 50,000 cards.
+
+- **Why 30,000 cards reach 50,000 words.** A probe built the app's matcher over a
+  larger card set and counted what it unlocks. About 25,600 cards (the card-worthy
+  words at 0.1 per million or more) reach 50,888 of the dictionary's 78,605 lexical
+  headwords, once compounds of two cards are counted. Brysbaert et al. (2016) put the
+  highest 5% of educated native speakers at 52,000 lemmas.
+- **The cap, not the corpus, is what limits a learner.** `path50k-load.ts` simulates
+  the session as Lexi builds it. One default session a day (40 items, about 7 minutes)
+  reaches 7,591 cards after ten years. Thirty minutes a day reaches 23,867 after five.
+  The pace setting is hidden (`FOCUS.tuning`), so an Open pace waits for the owner.
+
+**The first batch.** The plan's 48-candidate sample: 46 verified and read, no fact
+errors, **45 landed**.
+
+- **Held back:**
+  - *angleichen* took «Der Film fängt gleich an» from *anfangen* and *gleich*
+    (`corpus:ownership`); it waits for a matcher fix;
+  - *Präparation* and *Kommerz* have no de.wiktionary page.
+- **Repaired:** *Anonymität*, *Knochenmark* and *Okzident* reached `vocab.json` with no
+  plural and failed `validate --strict`. They took "nur Singular" from de.wiktionary
+  through `fetch-plurals` and `fix-authored`.
+
+**Result:**
+
+- `validate --strict` PASS: 0 errors, 0 warnings.
+- Ownership: 7 tokens moved, 0 taken from an old card.
+- `npm test`: 121 files, 3,361 tests pass.
+- The course homed every new card unchanged.
+- 11,701 word cards.
+
 ### 2026-12-01 · The next ten: a second paper a level, Switzerland, and the entry's headroom back
 
 **Not deployed.** The work is uncommitted on `redesign/lexi-3`, and production is still

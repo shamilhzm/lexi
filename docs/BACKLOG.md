@@ -23,37 +23,40 @@
 >
 > ---
 >
-> ## The path to 50,000 cards — open work *(2026-12-11)*
+> ## The path to 50,000 words — open work *(2026-12-11)*
 >
-> *Plan: `docs/PATH-50K.md`, on branch `docs/path-50k`. No cards landed.*
+> *Plan: `docs/PATH-50K.md`, on branch `docs/path-50k`. The target is about 30,000
+> cards, enough to recognise about 50,000 words. Phase 1 has started: 45 cards landed
+> (11,701 word cards).*
 >
-> 1. **Owner: the VISION amendment** (Reserved). *Two layers* says the corpus stops
->    around 12,000. PATH-50K §8 proposes replacement wording: a library, not a
->    syllabus, with opt-in registers on one receptive clock. Nothing below Phase 0
->    starts without the owner's yes.
-> 2. **The hermitdave licence record.** ATTRIBUTIONS §1b and `scripts/corpus/config.ts`
->    say MIT. The repository says "MIT License for code. CC-by-sa-4.0 for content."
->    Relabel both. This adds no new obligation. · XS
-> 3. **Phase 0: chunk the boot pack.** `cards.pack.json` is 406.7 KB gz against a 480
->    KB ceiling, which leaves about 2,100 cards of headroom. Build per-register packs,
->    a persisted list of the packs a learner holds schedules in (never drop a row),
->    `detail/` and `inflections` split by pack, and a `budget.ts` ceiling per pack.
->    · L
-> 4. **Phase 0: a larger frequency base.** Leipzig's German downloads stop at 1M
->    sentences each (CC BY), so stack the yearly News corpora, Wikipedia 2021 and
->    Web-Public DE/AT/CH. Today's base is one year, 18,010,201 tokens. · M
-> 5. **Phase 0: commit the load model.** The FSRS simulation behind PATH-50K §6 is in
->    the session notes folder. It imports ts-fsrs by absolute path; switch that to the
->    package import, then commit it beside `scripts/corpus/path50k.ts`. · S
-> 6. **Phase 0: sample the de.wiktionary-only pool.** There are about 178,000
->    open-class pages against en.wiktionary's 91,521 pairs. Measure the card-worthy
->    rate before Phase 4 is planned in detail. · M
-> 7. **Phase 1's first batch:**
->    - **Land it.** `scripts/authoring/batches/path50k-sample-2026-12-11.json` has 46
->      cards that verified and were read. Land it through the full order (lexi-corpus-edit),
->      and time the authoring, the reading and the landing. · M
->    - **Two cards to keep.** *Präparation* and *Kommerz* have no de.wiktionary page.
->      Each needs a `verify-rulings.tsv` row citing a source someone consulted. · XS
+> 1. **Owner: the VISION amendment** (Reserved). The wording is in PATH-50K §8: 12,000
+>    becomes about 30,000, the core is produced, the rest recognised. Batches past
+>    12,000 word cards wait for it.
+> 2. **Owner: the Open pace** (a product ruling). Today `FOCUS.tuning` hides pace and
+>    retention, so every learner is on steady. On that default (one 40-item session,
+>    about 7 minutes) a daily learner reaches about 7,600 cards in ten years. Proposed:
+>    - unhide pace and retention;
+>    - add an Open pace (50 new, no due cap, sessions still 40 items);
+>    - make Settings say what each pace costs and reaches. · S
+> 3. **Phase 0: chunk the boot pack** before ~13,900 rows (406.7 of 480 KB gz). This
+>    means per-register packs, a persisted list of packs with schedules (never drop a
+>    row), `detail/` and inflections by pack, and a `budget.ts` ceiling per pack. · L
+> 4. **Phase 0: home registers in Themen, not units.** The course homes every card at
+>    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
+> 5. **The gate writes "nur Singular" itself.** It stores a Singularetantum as null and
+>    `validate --strict` fails. Batch 1 needed `fetch-plurals` for three nouns. · S
+> 6. **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
+>    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
+>    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
+> 7. **verify-rulings rows for *Präparation* and *Kommerz*** (no de.wiktionary page),
+>    each citing a source someone consulted. · XS
+> 8. **The hermitdave licence record.** ATTRIBUTIONS §1b and `config.ts` say MIT; the
+>    content is CC BY-SA 4.0. · XS
+> 9. **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
+>    de.wiktionary-only pool** before Phase 4. · M
+> 10. **Phase 1 batches:** ~3,800 more cards from the ≥1 per million band, about 75
+>     batches. Use the full landing order, with `fetch-plurals` after `--write`, and
+>     read every ownership line. · XL
 >
 > ---
 >
