@@ -622,6 +622,20 @@
       }
     ]
   },
+  "voc:C1:alleinig": {
+    "ex": [
+      {
+        "de": "Er ist der alleinige Erbe des Hauses.",
+        "en": "He is the sole heir to the house.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Firma trägt die alleinige Verantwortung für den Schaden.",
+        "en": "The company bears sole responsibility for the damage.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:allemal": {
     "ex": [
       {
@@ -3247,6 +3261,20 @@
       }
     ]
   },
+  "voc:C1:besprühen": {
+    "ex": [
+      {
+        "de": "Sie besprüht die Pflanzen jeden Morgen mit Wasser.",
+        "en": "She sprays the plants with water every morning.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Jemand hat die Wand mit Graffiti besprüht.",
+        "en": "Someone has sprayed graffiti on the wall.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:bestechen": {
     "def": "To dishonestly offer money to influence someone; also to impress greatly.",
     "ex": [
@@ -5546,6 +5574,20 @@
       {
         "de": "Das Klimaziel ist sehr ehrgeizig.",
         "en": "The climate target is very ambitious.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Knochenmark": {
+    "ex": [
+      {
+        "de": "Sie hat sich als Spenderin für Knochenmark registrieren lassen.",
+        "en": "She registered as a bone marrow donor.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Blutzellen werden im Knochenmark gebildet.",
+        "en": "Blood cells are formed in the bone marrow.",
         "lvl": "C1"
       }
     ]
@@ -14834,6 +14876,20 @@
       }
     ]
   },
+  "voc:C1:die Anonymität": {
+    "ex": [
+      {
+        "de": "Viele Menschen schätzen die Anonymität der Großstadt.",
+        "en": "Many people value the anonymity of the big city.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Zeuge bat um Anonymität.",
+        "en": "The witness asked for anonymity.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Anordnung": {
     "ex": [
       {
@@ -16573,6 +16629,20 @@
       {
         "de": "Die Bürgerbeteiligung blieb auf eine einzige Anhörung beschränkt.",
         "en": "Civic participation was limited to a single hearing.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Bürgschaft": {
+    "ex": [
+      {
+        "de": "Die Eltern übernahmen die Bürgschaft für den Kredit.",
+        "en": "The parents stood surety for the loan.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Staat gewährt dem Unternehmen eine Bürgschaft.",
+        "en": "The state grants the company a guarantee.",
         "lvl": "C1"
       }
     ]
@@ -19338,6 +19408,20 @@
       }
     ]
   },
+  "voc:C1:die Götterspeise": {
+    "ex": [
+      {
+        "de": "Zum Nachtisch gibt es grüne Götterspeise.",
+        "en": "For dessert there is green jelly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kinder lieben Götterspeise mit Vanillesoße.",
+        "en": "The children love jelly with custard.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Güte": {
     "ex": [
       {
@@ -20555,6 +20639,20 @@
       {
         "de": "Der Titel war die Krönung seiner Karriere.",
         "en": "The title was the crowning achievement of his career.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Kuppe": {
+    "ex": [
+      {
+        "de": "Hinter der Kuppe lag ein kleines Dorf.",
+        "en": "Beyond the crest lay a small village.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er drückte mit der Kuppe des Zeigefingers auf den Knopf.",
+        "en": "He pressed the button with the tip of his index finger.",
         "lvl": "C1"
       }
     ]
@@ -24229,6 +24327,20 @@
       }
     ]
   },
+  "voc:C1:die Tonart": {
+    "ex": [
+      {
+        "de": "Das Stück steht in der Tonart D-Dur.",
+        "en": "The piece is in the key of D major.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er schlug plötzlich eine schärfere Tonart an.",
+        "en": "He suddenly struck a sharper tone.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Tragweite": {
     "def": "The extent of something's importance or consequences.",
     "ex": [
@@ -27403,6 +27515,20 @@
       }
     ]
   },
+  "voc:C1:einlagern": {
+    "ex": [
+      {
+        "de": "Wir müssen die Möbel für ein paar Monate einlagern.",
+        "en": "We have to put the furniture into storage for a few months.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kann man Äpfel im Keller einlagern?",
+        "en": "Can you store apples in the cellar?",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:einlassen": {
     "def": "To allow to enter; also to get involved in something.",
     "ex": [
@@ -27599,6 +27725,20 @@
       {
         "de": "Du musst sie in den Plan einweihen.",
         "en": "You have to let her in on the plan.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:einweisen": {
+    "ex": [
+      {
+        "de": "Die Kollegin weist den neuen Praktikanten in seine Aufgaben ein.",
+        "en": "The colleague briefs the new intern on his tasks.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Ärztin will den Patienten ins Krankenhaus einweisen.",
+        "en": "The doctor wants to admit the patient to hospital.",
         "lvl": "C1"
       }
     ]
@@ -27812,6 +27952,20 @@
       {
         "de": "Darauf wusste er nichts zu entgegnen.",
         "en": "He didn't know what to say to that.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:entleeren": {
+    "ex": [
+      {
+        "de": "Bitte entleeren Sie den Papierkorb.",
+        "en": "Please empty the waste-paper basket.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Tank wird einmal im Monat entleert.",
+        "en": "The tank is emptied once a month.",
         "lvl": "C1"
       }
     ]
@@ -28390,6 +28544,20 @@
       {
         "de": "Die neuen Regeln erschweren die Einbürgerung.",
         "en": "The new rules make naturalisation harder.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:erschüttern": {
+    "ex": [
+      {
+        "de": "Ein Erdbeben erschütterte die Region.",
+        "en": "An earthquake shook the region.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Nachricht hat uns alle tief erschüttert.",
+        "en": "The news shocked us all deeply.",
         "lvl": "C1"
       }
     ]
@@ -30654,6 +30822,20 @@
       {
         "de": "Hier kann man sogar nachts herumlaufen.",
         "en": "You can even walk around here at night.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:heruntergekommen": {
+    "ex": [
+      {
+        "de": "Das Haus ist völlig heruntergekommen.",
+        "en": "The house is completely run-down.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie wohnten in einem heruntergekommenen Viertel.",
+        "en": "They lived in a run-down neighbourhood.",
         "lvl": "C1"
       }
     ]
@@ -32956,6 +33138,20 @@
       }
     ]
   },
+  "voc:C1:medial": {
+    "ex": [
+      {
+        "de": "Der Fall hat ein großes mediales Echo ausgelöst.",
+        "en": "The case caused a big response in the media.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Ministerin steht unter starkem medialem Druck.",
+        "en": "The minister is under strong media pressure.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:mehrstufig": {
     "ex": [
       {
@@ -33654,6 +33850,20 @@
       }
     ]
   },
+  "voc:C1:nachtaktiv": {
+    "ex": [
+      {
+        "de": "Eulen sind nachtaktiv.",
+        "en": "Owls are nocturnal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Wüstentiere sind nachtaktiv, weil es tagsüber zu heiß ist.",
+        "en": "Many desert animals are nocturnal because it is too hot during the day.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:nachteilig": {
     "ex": [
       {
@@ -34347,6 +34557,20 @@
       }
     ]
   },
+  "voc:C1:penibel": {
+    "ex": [
+      {
+        "de": "Sie führt penibel Buch über alle Ausgaben.",
+        "en": "She keeps meticulous accounts of all her expenses.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Unser Chef ist bei Formularen sehr penibel.",
+        "en": "Our boss is very fussy about forms.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:permanent": {
     "def": "Lasting or intended to last for a long time.",
     "ex": [
@@ -34456,6 +34680,20 @@
       {
         "de": "Die Firma ist seit gestern pleite.",
         "en": "The company has been bankrupt since yesterday.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:plädieren": {
+    "ex": [
+      {
+        "de": "Die Verteidigung plädierte auf Freispruch.",
+        "en": "The defence pleaded for an acquittal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Experten plädieren für eine Reform des Systems.",
+        "en": "Many experts argue for a reform of the system.",
         "lvl": "C1"
       }
     ]
@@ -34627,6 +34865,20 @@
       {
         "de": "Die finanzielle Lage des Vereins ist seit Jahren prekär.",
         "en": "The club's financial situation has been precarious for years.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:prickeln": {
+    "ex": [
+      {
+        "de": "Der Sekt prickelt auf der Zunge.",
+        "en": "The sparkling wine fizzes on the tongue.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Meine Finger prickeln vor Kälte.",
+        "en": "My fingers are tingling with cold.",
         "lvl": "C1"
       }
     ]
@@ -37058,6 +37310,20 @@
       }
     ]
   },
+  "voc:C1:systemrelevant": {
+    "ex": [
+      {
+        "de": "In der Pandemie galten Pflegekräfte als systemrelevant.",
+        "en": "During the pandemic, care workers were considered essential.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Bank war zu groß und zu systemrelevant, um sie pleitegehen zu lassen.",
+        "en": "The bank was too big and too systemically important to be allowed to fail.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:sämtlich": {
     "ex": [
       {
@@ -37435,6 +37701,20 @@
         "de": "Wer triftige Gründe hat, kann die Frist verlängern lassen.",
         "en": "Anyone with valid reasons can have the deadline extended.",
         "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C1:triumphieren": {
+    "ex": [
+      {
+        "de": "Am Ende triumphierte die Außenseiterin im Finale.",
+        "en": "In the end the underdog triumphed in the final.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Opposition triumphiert nach dem Wahlsieg.",
+        "en": "The opposition is triumphant after the election victory.",
+        "lvl": "C1"
       }
     ]
   },
@@ -39979,6 +40259,20 @@
       }
     ]
   },
+  "voc:C1:verhärten": {
+    "ex": [
+      {
+        "de": "Die Fronten zwischen den Parteien haben sich verhärtet.",
+        "en": "The fronts between the parties have hardened.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Kleber verhärtet in wenigen Minuten.",
+        "en": "The glue hardens in a few minutes.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:verkraften": {
     "def": "To manage to bear something difficult.",
     "ex": [
@@ -40203,6 +40497,20 @@
       {
         "de": "Ihr Lächeln war verräterisch.",
         "en": "Her smile gave her away.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:verschiffen": {
+    "ex": [
+      {
+        "de": "Die Autos werden von Bremerhaven nach Asien verschifft.",
+        "en": "The cars are shipped from Bremerhaven to Asia.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Firma verschifft ihre Waren in Containern.",
+        "en": "The company ships its goods in containers.",
         "lvl": "C1"
       }
     ]
@@ -42369,6 +42677,20 @@
       {
         "de": "Sie beschwerte sich über übergriffige Fragen.",
         "en": "She complained about intrusive questions.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:überhitzen": {
+    "ex": [
+      {
+        "de": "Der Motor überhitzt bei dieser Hitze schnell.",
+        "en": "The engine overheats quickly in this heat.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Experten warnen, dass der Immobilienmarkt überhitzt.",
+        "en": "Experts warn that the property market is overheating.",
         "lvl": "C1"
       }
     ]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "voc:C1:die Anonymität",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Anonymität"
+  },
+  {
+    "id": "voc:C1:das Knochenmark",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Knochenmark"
+  },
+  {
+    "id": "voc:C2:der Okzident",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Okzident"
+  }
+]

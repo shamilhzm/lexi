@@ -7713,6 +7713,20 @@
       }
     ]
   },
+  "voc:B2:der Feuerlöscher": {
+    "ex": [
+      {
+        "de": "In jeder Küche sollte ein Feuerlöscher hängen.",
+        "en": "There should be a fire extinguisher in every kitchen.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er griff zum Feuerlöscher und löschte die Flammen.",
+        "en": "He grabbed the fire extinguisher and put out the flames.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Finanzminister": {
     "def": "The government minister in charge of a country's money.",
     "ex": [
@@ -9903,6 +9917,20 @@
       {
         "de": "Die Raumfahrer sind sicher gelandet.",
         "en": "The astronauts landed safely.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Rechtshänder": {
+    "ex": [
+      {
+        "de": "Die meisten Menschen sind Rechtshänder.",
+        "en": "Most people are right-handed.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Als Rechtshänder schreibt er mit der rechten Hand.",
+        "en": "Being right-handed, he writes with his right hand.",
         "lvl": "B2"
       }
     ]
@@ -25578,6 +25606,20 @@
       }
     ]
   },
+  "voc:B2:legendär": {
+    "ex": [
+      {
+        "de": "Seine Partys sind legendär.",
+        "en": "His parties are legendary.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Konzert war ein legendärer Abend.",
+        "en": "The concert was a legendary evening.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:lehrreich": {
     "ex": [
       {
@@ -26912,6 +26954,20 @@
       }
     ]
   },
+  "voc:B2:radeln": {
+    "ex": [
+      {
+        "de": "Am Wochenende radeln wir an der Elbe entlang.",
+        "en": "At the weekend we cycle along the Elbe.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie ist heute zur Arbeit geradelt.",
+        "en": "She cycled to work today.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:radikal": {
     "ex": [
       {
@@ -27648,6 +27704,20 @@
       {
         "de": "Der Lärm hat mich aus dem Schlaf geschreckt.",
         "en": "The noise startled me awake.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:schrill": {
+    "ex": [
+      {
+        "de": "Plötzlich hörten wir einen schrillen Schrei.",
+        "en": "Suddenly we heard a shrill scream.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er trägt gern schrille Farben.",
+        "en": "He likes wearing loud colours.",
         "lvl": "B2"
       }
     ]
@@ -31934,6 +32004,20 @@
       {
         "de": "Tom wohnt vorübergehend hier.",
         "en": "Tom is living here temporarily.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:wackelig": {
+    "ex": [
+      {
+        "de": "Der Tisch ist ein bisschen wackelig.",
+        "en": "The table is a bit wobbly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach der Grippe war ich noch wackelig auf den Beinen.",
+        "en": "After the flu I was still shaky on my legs.",
         "lvl": "B2"
       }
     ]

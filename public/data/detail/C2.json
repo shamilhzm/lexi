@@ -59,6 +59,20 @@
       }
     ]
   },
+  "voc:C2:abklappern": {
+    "ex": [
+      {
+        "de": "Wir haben alle Geschäfte in der Stadt abgeklappert.",
+        "en": "We went round every shop in town.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Morgen klappere ich die Flohmärkte nach einer Lampe ab.",
+        "en": "Tomorrow I'll do the rounds of the flea markets looking for a lamp.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:absehen": {
     "def": "To predict something; also to choose not to do something.",
     "ex": [
@@ -115,6 +129,20 @@
       {
         "de": "Die Reaktionen auf den Vorschlag fielen ambivalent aus.",
         "en": "Reactions to the proposal were ambivalent.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:anfechtbar": {
+    "ex": [
+      {
+        "de": "Der Vertrag ist wegen eines Irrtums anfechtbar.",
+        "en": "The contract can be challenged on the grounds of a mistake.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Diese These halte ich für durchaus anfechtbar.",
+        "en": "I consider this thesis quite debatable.",
         "lvl": "C2"
       }
     ]
@@ -485,6 +513,20 @@
       }
     ]
   },
+  "voc:C2:das Sekret": {
+    "ex": [
+      {
+        "de": "Die Drüse produziert ein klebriges Sekret.",
+        "en": "The gland produces a sticky secretion.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Der Arzt untersucht das Sekret aus der Wunde.",
+        "en": "The doctor examines the discharge from the wound.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:das Sprichwort": {
     "def": "A short, well-known saying that states a general truth.",
     "ex": [
@@ -569,6 +611,20 @@
       {
         "de": "Ihre Analyse trifft den Nagel auf den Kopf.",
         "en": "Her analysis hits the nail on the head.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:der Anrainer": {
+    "ex": [
+      {
+        "de": "Die Anrainer beschweren sich über den Lärm der Baustelle.",
+        "en": "The local residents complain about the noise of the building site.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Die Straße ist nur für Anrainer freigegeben.",
+        "en": "The road is open to residents only.",
         "lvl": "C2"
       }
     ]
@@ -744,6 +800,20 @@
       {
         "de": "Meineid ist eine schwere Straftat.",
         "en": "Perjury is a serious offence.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:der Okzident": {
+    "ex": [
+      {
+        "de": "Das Buch vergleicht die Kulturen von Orient und Okzident.",
+        "en": "The book compares the cultures of the Orient and the Occident.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Im Mittelalter kamen viele Gewürze aus dem Orient in den Okzident.",
+        "en": "In the Middle Ages many spices came from the Orient to the West.",
         "lvl": "C2"
       }
     ]
@@ -1073,6 +1143,20 @@
       }
     ]
   },
+  "voc:C2:die Beckmesserei": {
+    "ex": [
+      {
+        "de": "Seine Kritik ist reine Beckmesserei.",
+        "en": "His criticism is pure nitpicking.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Ohne Beckmesserei: Der Bericht hat einige Fehler.",
+        "en": "Without nitpicking: the report has a few errors.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:die Beweisführung": {
     "def": "The way evidence is presented to prove a point.",
     "ex": [
@@ -1204,6 +1288,20 @@
       {
         "de": "Die Disruption traf den stationären Einzelhandel zuerst.",
         "en": "The disruption hit bricks-and-mortar retail first.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:die Dramaturgie": {
+    "ex": [
+      {
+        "de": "Die Dramaturgie des Films ist sorgfältig aufgebaut.",
+        "en": "The film's dramatic structure is carefully built.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Sie studiert Dramaturgie an der Theaterakademie.",
+        "en": "She studies dramaturgy at the theatre academy.",
         "lvl": "C2"
       }
     ]
@@ -2111,6 +2209,20 @@
       }
     ]
   },
+  "voc:C2:die Veranlassung": {
+    "ex": [
+      {
+        "de": "Es gibt keine Veranlassung zur Sorge.",
+        "en": "There is no reason for concern.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Die Untersuchung wurde auf Veranlassung des Ministers eingeleitet.",
+        "en": "The investigation was launched at the minister's instigation.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:die Vernunft": {
     "def": "The power of the mind to think logically and judge soundly.",
     "ex": [
@@ -2122,6 +2234,20 @@
       {
         "de": "Am Ende siegte die Vernunft über den Stolz.",
         "en": "In the end reason prevailed over pride.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:die Vorbemerkung": {
+    "ex": [
+      {
+        "de": "In einer kurzen Vorbemerkung erklärt die Autorin ihre Methode.",
+        "en": "In a short preliminary note the author explains her method.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Erlauben Sie mir eine Vorbemerkung.",
+        "en": "Allow me a preliminary remark.",
         "lvl": "C2"
       }
     ]
@@ -2151,6 +2277,20 @@
       {
         "de": "Der Planung fehlte es an Weitsicht, nicht an Geld.",
         "en": "The planning lacked foresight, not money.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:die Widrigkeit": {
+    "ex": [
+      {
+        "de": "Trotz aller Widrigkeiten hat sie ihr Studium beendet.",
+        "en": "Despite every adversity, she finished her degree.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Das Team kämpfte gegen die Widrigkeiten des Wetters.",
+        "en": "The team battled against the adversities of the weather.",
         "lvl": "C2"
       }
     ]
@@ -2361,6 +2501,20 @@
       }
     ]
   },
+  "voc:C2:etwaig": {
+    "ex": [
+      {
+        "de": "Etwaige Fragen beantworten wir gern per E-Mail.",
+        "en": "We are happy to answer any questions by email.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Bitte melden Sie etwaige Schäden sofort.",
+        "en": "Please report any damage immediately.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:exemplarisch": {
     "def": "Serving as a model or typical example.",
     "ex": [
@@ -2461,6 +2615,20 @@
       {
         "de": "Mit gravitätischen Schritten durchquerte er den Saal.",
         "en": "With solemn steps he crossed the hall.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:hartherzig": {
+    "ex": [
+      {
+        "de": "Wie kann man nur so hartherzig sein?",
+        "en": "How can anyone be so hard-hearted?",
+        "lvl": "C2"
+      },
+      {
+        "de": "Der hartherzige Vermieter kündigte der Familie.",
+        "en": "The hard-hearted landlord gave the family notice.",
         "lvl": "C2"
       }
     ]
@@ -2804,6 +2972,20 @@
       {
         "de": "Die Partei blieb im Parlament marginal.",
         "en": "The party remained marginal in parliament.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:missgönnen": {
+    "ex": [
+      {
+        "de": "Sie missgönnt ihrer Schwester den Erfolg.",
+        "en": "She begrudges her sister her success.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Ich missgönne dir den Urlaub nicht.",
+        "en": "I don't begrudge you the holiday.",
         "lvl": "C2"
       }
     ]
@@ -3267,6 +3449,34 @@
       }
     ]
   },
+  "voc:C2:unterprivilegiert": {
+    "ex": [
+      {
+        "de": "Das Projekt unterstützt Kinder aus unterprivilegierten Familien.",
+        "en": "The project supports children from underprivileged families.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Diese Gruppe ist in vielen Bereichen unterprivilegiert.",
+        "en": "This group is underprivileged in many areas.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:unverfroren": {
+    "ex": [
+      {
+        "de": "Das ist eine unverfrorene Lüge.",
+        "en": "That is a brazen lie.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Er hat mich ganz unverfroren nach meinem Gehalt gefragt.",
+        "en": "He brazenly asked me about my salary.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:urkundlich": {
     "ex": [
       {
@@ -3292,6 +3502,20 @@
       {
         "de": "Solche Kürzungen kann ich vor der Belegschaft nicht verantworten.",
         "en": "I cannot answer for such cuts before the workforce.",
+        "lvl": "C2"
+      }
+    ]
+  },
+  "voc:C2:vergelten": {
+    "ex": [
+      {
+        "de": "Wie kann ich dir das jemals vergelten?",
+        "en": "How can I ever repay you for that?",
+        "lvl": "C2"
+      },
+      {
+        "de": "Er wollte Gleiches mit Gleichem vergelten.",
+        "en": "He wanted to pay back like with like.",
         "lvl": "C2"
       }
     ]

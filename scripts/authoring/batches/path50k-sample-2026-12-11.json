@@ -34,23 +34,6 @@
     ]
   },
   {
-    "term": "angleichen",
-    "en": "to bring into line, to align",
-    "pos": "verb",
-    "level": "C1",
-    "field": "Economy & Markets",
-    "ex": [
-      {
-        "de": "Die Löhne im Osten wurden an das Niveau im Westen angeglichen.",
-        "en": "Wages in the east were brought into line with the level in the west."
-      },
-      {
-        "de": "Wir gleichen die Preise jedes Jahr an die Inflation an.",
-        "en": "We adjust the prices to inflation every year."
-      }
-    ]
-  },
-  {
     "term": "die Dramaturgie",
     "en": "dramaturgy, dramatic structure",
     "pos": "noun",

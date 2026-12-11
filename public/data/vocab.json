@@ -346371,5 +346371,1220 @@
     ],
     "field": "Greetings",
     "kind": "word"
+  },
+  {
+    "id": "voc:C1:besprühen",
+    "term": "besprühen",
+    "en": "to spray",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "bəˈʃpʁyːən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie besprüht die Pflanzen jeden Morgen mit Wasser.",
+        "en": "She sprays the plants with water every morning.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Jemand hat die Wand mit Graffiti besprüht.",
+        "en": "Someone has sprayed graffiti on the wall.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Home",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:verhärten",
+    "term": "verhärten",
+    "en": "to harden",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈhɛʁtn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Fronten zwischen den Parteien haben sich verhärtet.",
+        "en": "The fronts between the parties have hardened.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Kleber verhärtet in wenigen Minuten.",
+        "en": "The glue hardens in a few minutes.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:die Dramaturgie",
+    "term": "die Dramaturgie",
+    "en": "dramaturgy, dramatic structure",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "die",
+    "plural": "die Dramaturgien",
+    "ipa": "ˌdʁamatʊʁˈɡiː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Dramaturgie des Films ist sorgfältig aufgebaut.",
+        "en": "The film's dramatic structure is carefully built.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Sie studiert Dramaturgie an der Theaterakademie.",
+        "en": "She studies dramaturgy at the theatre academy.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Music & Theatre",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:der Feuerlöscher",
+    "term": "der Feuerlöscher",
+    "en": "fire extinguisher",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "der",
+    "plural": "die Feuerlöscher",
+    "ipa": "ˈfɔɪ̯ɐˌlœʃɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In jeder Küche sollte ein Feuerlöscher hängen.",
+        "en": "There should be a fire extinguisher in every kitchen.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er griff zum Feuerlöscher und löschte die Flammen.",
+        "en": "He grabbed the fire extinguisher and put out the flames.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Home",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:wackelig",
+    "term": "wackelig",
+    "en": "wobbly, shaky",
+    "pos": "adjective",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈvakəlɪç",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Tisch ist ein bisschen wackelig.",
+        "en": "The table is a bit wobbly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach der Grippe war ich noch wackelig auf den Beinen.",
+        "en": "After the flu I was still shaky on my legs.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Adjectives",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:verschiffen",
+    "term": "verschiffen",
+    "en": "to ship (by sea)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈʃɪfn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Autos werden von Bremerhaven nach Asien verschifft.",
+        "en": "The cars are shipped from Bremerhaven to Asia.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Firma verschifft ihre Waren in Containern.",
+        "en": "The company ships its goods in containers.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Transport & Mobility",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:nachtaktiv",
+    "term": "nachtaktiv",
+    "en": "nocturnal",
+    "pos": "adjective",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈnaxtʔakˌtiːf",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Eulen sind nachtaktiv.",
+        "en": "Owls are nocturnal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Wüstentiere sind nachtaktiv, weil es tagsüber zu heiß ist.",
+        "en": "Many desert animals are nocturnal because it is too hot during the day.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Animals",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:penibel",
+    "term": "penibel",
+    "en": "meticulous, fussy",
+    "pos": "adjective",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "peˈniːbəl",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie führt penibel Buch über alle Ausgaben.",
+        "en": "She keeps meticulous accounts of all her expenses.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Unser Chef ist bei Formularen sehr penibel.",
+        "en": "Our boss is very fussy about forms.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Adjectives",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:alleinig",
+    "term": "alleinig",
+    "en": "sole, exclusive",
+    "pos": "adjective",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "aˈlaɪ̯nɪç",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er ist der alleinige Erbe des Hauses.",
+        "en": "He is the sole heir to the house.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Firma trägt die alleinige Verantwortung für den Schaden.",
+        "en": "The company bears sole responsibility for the damage.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Adjectives",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:triumphieren",
+    "term": "triumphieren",
+    "en": "to triumph",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "tʁiʊmˈfiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Ende triumphierte die Außenseiterin im Finale.",
+        "en": "In the end the underdog triumphed in the final.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Opposition triumphiert nach dem Wahlsieg.",
+        "en": "The opposition is triumphant after the election victory.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Sport",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:systemrelevant",
+    "term": "systemrelevant",
+    "en": "essential, critical to the system",
+    "pos": "adjective",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "zʏsˈteːmʁeleˌvant",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In der Pandemie galten Pflegekräfte als systemrelevant.",
+        "en": "During the pandemic, care workers were considered essential.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Bank war zu groß und zu systemrelevant, um sie pleitegehen zu lassen.",
+        "en": "The bank was too big and too systemically important to be allowed to fail.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Society",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:einweisen",
+    "term": "einweisen",
+    "en": "to brief, to instruct; to admit (to hospital)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaɪ̯nˌvaɪ̯zn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Kollegin weist den neuen Praktikanten in seine Aufgaben ein.",
+        "en": "The colleague briefs the new intern on his tasks.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Ärztin will den Patienten ins Krankenhaus einweisen.",
+        "en": "The doctor wants to admit the patient to hospital.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Work",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:die Widrigkeit",
+    "term": "die Widrigkeit",
+    "en": "adversity",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "die",
+    "plural": "die Widrigkeiten",
+    "ipa": "ˈviːdʁɪçkaɪ̯t",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Trotz aller Widrigkeiten hat sie ihr Studium beendet.",
+        "en": "Despite every adversity, she finished her degree.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Das Team kämpfte gegen die Widrigkeiten des Wetters.",
+        "en": "The team battled against the adversities of the weather.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:entleeren",
+    "term": "entleeren",
+    "en": "to empty",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ɛntˈleːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Bitte entleeren Sie den Papierkorb.",
+        "en": "Please empty the waste-paper basket.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Tank wird einmal im Monat entleert.",
+        "en": "The tank is emptied once a month.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Home",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:radeln",
+    "term": "radeln",
+    "en": "to cycle, to bike (informal)",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʁaːdl̩n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am Wochenende radeln wir an der Elbe entlang.",
+        "en": "At the weekend we cycle along the Elbe.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie ist heute zur Arbeit geradelt.",
+        "en": "She cycled to work today.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Free time",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:der Anrainer",
+    "term": "der Anrainer",
+    "en": "local resident, neighbour (esp. Austria)",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "der",
+    "plural": "die Anrainer",
+    "ipa": "ˈanˌʁaɪ̯nɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Anrainer beschweren sich über den Lärm der Baustelle.",
+        "en": "The local residents complain about the noise of the building site.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Die Straße ist nur für Anrainer freigegeben.",
+        "en": "The road is open to residents only.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Urban life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:heruntergekommen",
+    "term": "heruntergekommen",
+    "en": "run-down, dilapidated",
+    "pos": "adjective",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "hɛˈʁʊntɐɡəˌkɔmən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Haus ist völlig heruntergekommen.",
+        "en": "The house is completely run-down.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie wohnten in einem heruntergekommenen Viertel.",
+        "en": "They lived in a run-down neighbourhood.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Urban life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Anonymität",
+    "term": "die Anonymität",
+    "en": "anonymity",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "nur Singular",
+    "ipa": "anonymiˈtɛːt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Viele Menschen schätzen die Anonymität der Großstadt.",
+        "en": "Many people value the anonymity of the big city.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Zeuge bat um Anonymität.",
+        "en": "The witness asked for anonymity.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Society",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:schrill",
+    "term": "schrill",
+    "en": "shrill; loud, garish",
+    "pos": "adjective",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ʃʁɪl",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Plötzlich hörten wir einen schrillen Schrei.",
+        "en": "Suddenly we heard a shrill scream.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er trägt gern schrille Farben.",
+        "en": "He likes wearing loud colours.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Adjectives",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Götterspeise",
+    "term": "die Götterspeise",
+    "en": "jelly (the dessert)",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Götterspeisen",
+    "ipa": "ˈɡœtɐˌʃpaɪ̯zə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Zum Nachtisch gibt es grüne Götterspeise.",
+        "en": "For dessert there is green jelly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kinder lieben Götterspeise mit Vanillesoße.",
+        "en": "The children love jelly with custard.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Food & drink",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:unterprivilegiert",
+    "term": "unterprivilegiert",
+    "en": "underprivileged",
+    "pos": "adjective",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʊntɐpʁivileˌɡiːɐ̯t",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Projekt unterstützt Kinder aus unterprivilegierten Familien.",
+        "en": "The project supports children from underprivileged families.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Diese Gruppe ist in vielen Bereichen unterprivilegiert.",
+        "en": "This group is underprivileged in many areas.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Society",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Tonart",
+    "term": "die Tonart",
+    "en": "key (in music); tone",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Tonarten",
+    "ipa": "ˈtoːnˌʔaːɐ̯t",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Stück steht in der Tonart D-Dur.",
+        "en": "The piece is in the key of D major.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er schlug plötzlich eine schärfere Tonart an.",
+        "en": "He suddenly struck a sharper tone.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Music & Theatre",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:einlagern",
+    "term": "einlagern",
+    "en": "to put into storage, to store",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaɪ̯nˌlaːɡɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir müssen die Möbel für ein paar Monate einlagern.",
+        "en": "We have to put the furniture into storage for a few months.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kann man Äpfel im Keller einlagern?",
+        "en": "Can you store apples in the cellar?",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Home",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:der Rechtshänder",
+    "term": "der Rechtshänder",
+    "en": "right-handed person",
+    "pos": "noun",
+    "level": "B2",
+    "gender": "der",
+    "plural": "die Rechtshänder",
+    "ipa": "ˈʁɛçt͡sˌhɛndɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die meisten Menschen sind Rechtshänder.",
+        "en": "Most people are right-handed.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Als Rechtshänder schreibt er mit der rechten Hand.",
+        "en": "Being right-handed, he writes with his right hand.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Body",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Knochenmark",
+    "term": "das Knochenmark",
+    "en": "bone marrow",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "ˈknɔxn̩ˌmaʁk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie hat sich als Spenderin für Knochenmark registrieren lassen.",
+        "en": "She registered as a bone marrow donor.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Blutzellen werden im Knochenmark gebildet.",
+        "en": "Blood cells are formed in the bone marrow.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Body & health",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Kuppe",
+    "term": "die Kuppe",
+    "en": "crest (of a hill); tip (of a finger)",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Kuppen",
+    "ipa": "ˈkʊpə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Hinter der Kuppe lag ein kleines Dorf.",
+        "en": "Beyond the crest lay a small village.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er drückte mit der Kuppe des Zeigefingers auf den Knopf.",
+        "en": "He pressed the button with the tip of his index finger.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Landscape & nature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:abklappern",
+    "term": "abklappern",
+    "en": "to go round (every place), to do the rounds of",
+    "pos": "verb",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈapˌklapɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir haben alle Geschäfte in der Stadt abgeklappert.",
+        "en": "We went round every shop in town.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Morgen klappere ich die Flohmärkte nach einer Lampe ab.",
+        "en": "Tomorrow I'll do the rounds of the flea markets looking for a lamp.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Everyday Life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:die Veranlassung",
+    "term": "die Veranlassung",
+    "en": "reason, cause; instigation",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "die",
+    "plural": "die Veranlassungen",
+    "ipa": "fɛɐ̯ˈʔanˌlasʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Es gibt keine Veranlassung zur Sorge.",
+        "en": "There is no reason for concern.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Die Untersuchung wurde auf Veranlassung des Ministers eingeleitet.",
+        "en": "The investigation was launched at the minister's instigation.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:das Sekret",
+    "term": "das Sekret",
+    "en": "secretion",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "das",
+    "plural": "die Sekrete",
+    "ipa": "zeˈkʁeːt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Drüse produziert ein klebriges Sekret.",
+        "en": "The gland produces a sticky secretion.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Der Arzt untersucht das Sekret aus der Wunde.",
+        "en": "The doctor examines the discharge from the wound.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Body & health",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:vergelten",
+    "term": "vergelten",
+    "en": "to repay, to pay back",
+    "pos": "verb",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈɡɛltn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wie kann ich dir das jemals vergelten?",
+        "en": "How can I ever repay you for that?",
+        "lvl": "C2"
+      },
+      {
+        "de": "Er wollte Gleiches mit Gleichem vergelten.",
+        "en": "He wanted to pay back like with like.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Values & Norms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:überhitzen",
+    "term": "überhitzen",
+    "en": "to overheat",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˌyːbɐˈhɪt͡sn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Motor überhitzt bei dieser Hitze schnell.",
+        "en": "The engine overheats quickly in this heat.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Experten warnen, dass der Immobilienmarkt überhitzt.",
+        "en": "Experts warn that the property market is overheating.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Technology",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:prickeln",
+    "term": "prickeln",
+    "en": "to tingle; to fizz",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈpʁɪkl̩n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Sekt prickelt auf der Zunge.",
+        "en": "The sparkling wine fizzes on the tongue.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Meine Finger prickeln vor Kälte.",
+        "en": "My fingers are tingling with cold.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Food & drink",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:plädieren",
+    "term": "plädieren",
+    "en": "to plead, to argue (for)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "plɛˈdiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Verteidigung plädierte auf Freispruch.",
+        "en": "The defence pleaded for an acquittal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Experten plädieren für eine Reform des Systems.",
+        "en": "Many experts argue for a reform of the system.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:etwaig",
+    "term": "etwaig",
+    "en": "any, possible (formal)",
+    "pos": "adjective",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈɛtvaɪ̯ç",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Etwaige Fragen beantworten wir gern per E-Mail.",
+        "en": "We are happy to answer any questions by email.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Bitte melden Sie etwaige Schäden sofort.",
+        "en": "Please report any damage immediately.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Administration",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:erschüttern",
+    "term": "erschüttern",
+    "en": "to shake; to shock deeply",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ɛɐ̯ˈʃʏtɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ein Erdbeben erschütterte die Region.",
+        "en": "An earthquake shook the region.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Nachricht hat uns alle tief erschüttert.",
+        "en": "The news shocked us all deeply.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:legendär",
+    "term": "legendär",
+    "en": "legendary",
+    "pos": "adjective",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "leɡɛnˈdɛːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Seine Partys sind legendär.",
+        "en": "His parties are legendary.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Konzert war ein legendärer Abend.",
+        "en": "The concert was a legendary evening.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Adjectives",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:medial",
+    "term": "medial",
+    "en": "in the media, media (as in media coverage)",
+    "pos": "adjective",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "meˈdi̯aːl",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Fall hat ein großes mediales Echo ausgelöst.",
+        "en": "The case caused a big response in the media.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Ministerin steht unter starkem medialem Druck.",
+        "en": "The minister is under strong media pressure.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "News Media",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:missgönnen",
+    "term": "missgönnen",
+    "en": "to begrudge",
+    "pos": "verb",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "mɪsˈɡœnən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie missgönnt ihrer Schwester den Erfolg.",
+        "en": "She begrudges her sister her success.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Ich missgönne dir den Urlaub nicht.",
+        "en": "I don't begrudge you the holiday.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:die Vorbemerkung",
+    "term": "die Vorbemerkung",
+    "en": "preliminary remark, preface",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "die",
+    "plural": "die Vorbemerkungen",
+    "ipa": "ˈfoːɐ̯bəˌmɛʁkʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In einer kurzen Vorbemerkung erklärt die Autorin ihre Methode.",
+        "en": "In a short preliminary note the author explains her method.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Erlauben Sie mir eine Vorbemerkung.",
+        "en": "Allow me a preliminary remark.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Academic Writing",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:anfechtbar",
+    "term": "anfechtbar",
+    "en": "contestable, open to challenge",
+    "pos": "adjective",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌfɛçtbaːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Vertrag ist wegen eines Irrtums anfechtbar.",
+        "en": "The contract can be challenged on the grounds of a mistake.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Diese These halte ich für durchaus anfechtbar.",
+        "en": "I consider this thesis quite debatable.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:der Okzident",
+    "term": "der Okzident",
+    "en": "the Occident, the West",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "der",
+    "plural": "nur Singular",
+    "ipa": "ˈɔkt͡sidɛnt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Buch vergleicht die Kulturen von Orient und Okzident.",
+        "en": "The book compares the cultures of the Orient and the Occident.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Im Mittelalter kamen viele Gewürze aus dem Orient in den Okzident.",
+        "en": "In the Middle Ages many spices came from the Orient to the West.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Cultural Identity",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:unverfroren",
+    "term": "unverfroren",
+    "en": "brazen, impudent",
+    "pos": "adjective",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʊnfɛɐ̯ˌfʁoːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das ist eine unverfrorene Lüge.",
+        "en": "That is a brazen lie.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Er hat mich ganz unverfroren nach meinem Gehalt gefragt.",
+        "en": "He brazenly asked me about my salary.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Adjectives",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:die Beckmesserei",
+    "term": "die Beckmesserei",
+    "en": "pedantic fault-finding, nitpicking",
+    "pos": "noun",
+    "level": "C2",
+    "gender": "die",
+    "plural": "die Beckmessereien",
+    "ipa": "bɛkmɛsəˈʁaɪ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Seine Kritik ist reine Beckmesserei.",
+        "en": "His criticism is pure nitpicking.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Ohne Beckmesserei: Der Bericht hat einige Fehler.",
+        "en": "Without nitpicking: the report has a few errors.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Rhetoric & Debate",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Bürgschaft",
+    "term": "die Bürgschaft",
+    "en": "guarantee, surety",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Bürgschaften",
+    "ipa": "ˈbʏʁkʃaft",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Eltern übernahmen die Bürgschaft für den Kredit.",
+        "en": "The parents stood surety for the loan.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Staat gewährt dem Unternehmen eine Bürgschaft.",
+        "en": "The state grants the company a guarantee.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Finance & Taxes",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C2:hartherzig",
+    "term": "hartherzig",
+    "en": "hard-hearted",
+    "pos": "adjective",
+    "level": "C2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈhaʁtˌhɛʁt͡sɪç",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wie kann man nur so hartherzig sein?",
+        "en": "How can anyone be so hard-hearted?",
+        "lvl": "C2"
+      },
+      {
+        "de": "Der hartherzige Vermieter kündigte der Familie.",
+        "en": "The hard-hearted landlord gave the family notice.",
+        "lvl": "C2"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
   }
 ]
