@@ -1,0 +1,14 @@
+[
+  {
+    "id": "voc:C1:bemängeln",
+    "expect": { "en": "to criticize, find fault with" },
+    "en": "to criticise, find fault with"
+  },
+  {
+    "id": "voc:C1:bemängeln",
+    "at": 0,
+    "expect": { "de": "Die Prüfer bemängelten die schlechte Organisation.", "en": "The inspectors criticized the poor organisation." },
+    "de": "Die Prüfer bemängelten die schlechte Organisation.",
+    "en": "The inspectors criticised the poor organisation."
+  }
+]

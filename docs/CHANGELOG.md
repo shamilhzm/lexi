@@ -46,6 +46,23 @@ errors, **45 landed**.
 - The course homed every new card unchanged.
 - 11,701 word cards.
 
+**The second batch**, the first from Phase 1's band (≥1 per million): 40 drafted, **39
+landed**.
+
+- Four examples were rewritten into forms the gate can prove. A draft verb has no
+  attested table, so *wies … zurück*, *zurückgewiesen*, *verhängte* and a split
+  *rückten … aus* went unproven.
+- *sich verbünden* waits: the gate sends a reflexive term down the phrase check.
+- *der/die Verbündete* took "die Verbündeten" from de.wiktionary.
+- Ownership moved 27 tokens. Both moves from an old card are corrections (*zurück*
+  and *die Weise* had held two sentences of *zurückweisen*).
+- The suite then failed twice, and both were fixed:
+  - the conjugator gave *verhängen* the intransitive *hing*/*gehangen* of *hängen*,
+    so it now has its own weak table, as *aufhängen* does;
+  - a gloss and a translation said *criticize*, now British *criticise*.
+- `npm test`: 121 files, 3,364 tests pass.
+- 11,740 word cards.
+
 ### 2026-12-01 · The next ten: a second paper a level, Switzerland, and the entry's headroom back
 
 **Not deployed.** The work is uncommitted on `redesign/lexi-3`, and production is still

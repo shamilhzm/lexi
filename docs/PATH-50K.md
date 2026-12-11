@@ -48,7 +48,7 @@ Figures from outside Lexi are cited.
    about 30,000. The wording is in §8 and VISION is not yet edited, because a VISION
    change is Reserved.
 
-**Corpus now:** 11,701 word cards, after this plan's first batch of 45 (§5).
+**Corpus now:** 11,740 word cards, after this plan's first two batches (45 and 39 cards, §5).
 
 ---
 
@@ -236,9 +236,30 @@ The first batch was the 48-candidate sample, spread across the frequency bands.
   ownership 0 taken from an old card, `npm test` 121 files and 3,361 tests passing. The
   course homed every new card without a change.
 
+**Batch 2** came from the top of the ≥1 per million band. Brands, demonyms, English
+loans, participles and nationality adjectives were left out by hand.
+
+- 40 drafted, 34 verified on the first pass.
+- Four rejections were the gate's own gap: a draft verb has no attested table, so the
+  matcher could not prove *wies … zurück*, *zurückgewiesen*, *verhängte* or a split
+  *rückten … aus*. Those examples were rewritten into forms it can prove.
+- Two glosses carried German, and were rewritten.
+- *sich verbünden* waits: the gate sends a reflexive term down the phrase check.
+- *der/die Verbündete* took "die Verbündeten" from de.wiktionary through `fix-authored`.
+- **39 landed.** `validate --strict` PASS. Ownership moved 27 tokens, and both moves
+  from an old card are corrections: «Er weist … zurück» and «Ich weise … zurück» had
+  read as *zurück* and *die Weise*.
+- **The suite caught two more:**
+  - `conjugate-check` found that *verhängen* had inherited *hängen*'s strong past, so
+    the conjugator now gives it its own weak table, as it gives *aufhängen*;
+  - `spelling.test` found a US *criticize*.
+
+  Expect both kinds at scale: a new verb whose base is strong, and American spelling
+  in authored English.
+
 **What this says about scale:**
 
-- Of 48 candidates, 45 landed (94%).
+- Of 88 candidates, 84 landed (95%).
 - Each lost card cost a reading, not a rewrite.
 - The two tooling gaps (Singularetantum plurals, adverb-homograph particles) recur in
   proportion to abstract nouns and separable verbs, so both are Phase 0 fixes.
@@ -329,7 +350,7 @@ The pack has **73.3 KB of headroom, about 2,100 cards**. Chunking needs:
 | Phase | Cards | Words recognised | What lands | Exit check |
 |---|---:|---:|---|---|
 | **0: foundations**, alongside Phase 1 | — | — | The Open pace, with pace and retention unhidden (owner's call). Pack chunking before ~13,900 rows. The course homes the core and registers home in Themen, before Phase 2 (C2 has 254 cards and would gain thousands). The gate writes "nur Singular" itself. The matcher gives a particle to the clause's finite verb (*angleichen*). A stacked Leipzig base. | A synthetic 30k corpus boots within every ceiling. Schedules survive a reload across packs. Settings shows each pace's cost and reach. |
-| **1: frequent gaps** | ~15,500 | ~35,000 | New lemmas ≥1 per million (~3,830), levelled C1/C2, woven and drilled. **Started: 45 landed.** | Every batch: `validate --strict` PASS, ownership read, tests green. |
+| **1: frequent gaps** | ~15,500 | ~35,000 | New lemmas ≥1 per million (~3,830), levelled B2–C2, woven and drilled. **Started: 84 landed.** | Every batch: `validate --strict` PASS, ownership read, tests green. |
 | **2: the wide middle, first half** | ~20,000 | ~42,000 | The upper half of 0.1–1 per million. The first registers open: Law, Medicine, Finance, Computing. | Registers chosen, not imposed. One recognition clock past the core, proven by session tests. |
 | **3: the 0.1 line** | ~25,600 | **~50,000** | The rest of 0.1–1 per million, and opaque compounds. | Reach re-measured on the real cards, not a band. |
 | **4: the top 5%** | ~30,000 | ~55,000 | Met-once and not-met words at their measured rates. Idioms and fixed expressions as phrase cards (Redewendung, Wortverbindung). | Each source's card-worthy rate measured on a sample before its batches. |

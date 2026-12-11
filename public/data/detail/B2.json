@@ -2074,6 +2074,20 @@
       }
     ]
   },
+  "voc:B2:befürworten": {
+    "ex": [
+      {
+        "de": "Die Mehrheit der Bürger befürwortet den Bau der neuen Brücke.",
+        "en": "Most citizens are in favour of building the new bridge.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Vorschlag wurde vom Ausschuss befürwortet.",
+        "en": "The proposal was endorsed by the committee.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:begabt": {
     "ex": [
       {
@@ -3516,6 +3530,20 @@
       {
         "de": "Die Zahlen stammen vom Bundesamt für Statistik.",
         "en": "The figures come from the Federal Statistical Office.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Bußgeld": {
+    "ex": [
+      {
+        "de": "Für zu schnelles Fahren muss er ein Bußgeld von 100 Euro zahlen.",
+        "en": "For speeding he has to pay a fine of 100 euros.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Bußgelder für Falschparker wurden erhöht.",
+        "en": "The fines for illegal parking have been raised.",
         "lvl": "B2"
       }
     ]
@@ -13919,6 +13947,20 @@
       }
     ]
   },
+  "voc:B2:die Blüte": {
+    "ex": [
+      {
+        "de": "Im April stehen die Kirschbäume in voller Blüte.",
+        "en": "In April the cherry trees are in full blossom.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Bienen fliegen von Blüte zu Blüte.",
+        "en": "The bees fly from flower to flower.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Bohrmaschine": {
     "def": "A power tool that bores holes.",
     "ex": [
@@ -23425,6 +23467,20 @@
       }
     ]
   },
+  "voc:B2:glänzen": {
+    "ex": [
+      {
+        "de": "Nach dem Regen glänzte die Straße im Licht der Laternen.",
+        "en": "After the rain the street gleamed in the light of the street lamps.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Finale glänzte die junge Torhüterin mit mehreren Paraden.",
+        "en": "In the final the young goalkeeper shone with several saves.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:gläubig": {
     "ex": [
       {
@@ -23834,6 +23890,20 @@
       }
     ]
   },
+  "voc:B2:herkömmlich": {
+    "ex": [
+      {
+        "de": "Im Vergleich zu herkömmlichen Glühbirnen sparen LED-Lampen viel Strom.",
+        "en": "Compared with conventional light bulbs, LED lamps save a lot of electricity.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Gemüse wurde auf herkömmliche Weise angebaut.",
+        "en": "The vegetables were grown in the traditional way.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:hervor": {
     "def": "forth (in the direction of the speaker)",
     "ex": [
@@ -24191,6 +24261,20 @@
       {
         "de": "Er ist homosexuell und lebt in Köln.",
         "en": "He's gay and lives in Cologne.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:humanitär": {
+    "ex": [
+      {
+        "de": "Die Organisation leistet humanitäre Hilfe in Krisengebieten.",
+        "en": "The organisation provides humanitarian aid in crisis areas.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die humanitäre Lage im Land hat sich verschlechtert.",
+        "en": "The humanitarian situation in the country has worsened.",
         "lvl": "B2"
       }
     ]
@@ -25478,6 +25562,20 @@
       }
     ]
   },
+  "voc:B2:langjährig": {
+    "ex": [
+      {
+        "de": "Sie ist eine langjährige Freundin der Familie.",
+        "en": "She is a long-standing friend of the family.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach langjähriger Erfahrung im Ausland kehrte er zurück.",
+        "en": "After many years of experience abroad, he came back.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:lateinamerikanisch": {
     "ex": [
       {
@@ -26525,6 +26623,20 @@
       {
         "de": "Ich war nüchtern.",
         "en": "I was sober.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:obdachlos": {
+    "ex": [
+      {
+        "de": "Nach dem Brand waren viele Familien obdachlos.",
+        "en": "After the fire many families were homeless.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Winter öffnet die Stadt Notunterkünfte für obdachlose Menschen.",
+        "en": "In winter the city opens emergency shelters for homeless people.",
         "lvl": "B2"
       }
     ]
@@ -32927,6 +33039,20 @@
       }
     ]
   },
+  "voc:B2:zurückweisen": {
+    "ex": [
+      {
+        "de": "Der Minister will alle Vorwürfe entschieden zurückweisen.",
+        "en": "The minister intends to firmly reject all the accusations.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Firma weist die Kritik als unbegründet zurück.",
+        "en": "The company rejects the criticism as unfounded.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:zurückziehen": {
     "def": "to pull back, to withdraw; to retreat",
     "ex": [
@@ -33109,6 +33235,20 @@
       {
         "de": "Marcus machte sich zügig von dannen.",
         "en": "Mark left quickly.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:ähneln": {
+    "ex": [
+      {
+        "de": "Sie ähnelt ihrer Mutter sehr.",
+        "en": "She looks a lot like her mother.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die beiden Fälle ähneln sich in vielen Punkten.",
+        "en": "The two cases are similar in many respects.",
         "lvl": "B2"
       }
     ]

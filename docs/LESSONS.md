@@ -3215,3 +3215,17 @@ an `&&` chain stops there without a word.
 
 **Rule:** after `--write`, run `fetch-plurals.ts --all` and `fix-authored` before
 validating. Run the landing order as its own command, not chained to the write.
+
+## A background run reports its last command's exit *(added 2026-12-11)*
+
+**Believed:** the notification "completed (exit code 0)" for `npm test > log; echo
+"exit $?" >> log; tail log` meant the suite passed.
+
+**True:** it reported `tail`'s exit. The log's own last line said `exit 1`: four tests
+in two files had failed (*verhängen*'s conjugation, a US spelling). Batch 2 was
+committed with "npm test passes" in its message, and was amended once the suite really
+passed.
+
+**Rule:** before a commit, read the runner's own summary line (`Test Files … passed`)
+or run it in the foreground. Never trust a wrapper's exit code. (Same class as *A pipe
+reports the last command's exit*.)

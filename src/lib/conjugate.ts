@@ -220,6 +220,10 @@ const TABLE: Record<string, Entry> = {
   unterhalten: { praesens: six('unterhalte','unterhältst','unterhält','unterhalten','unterhaltet','unterhalten'), praeteritum: six('unterhielt','unterhieltest','unterhielt','unterhielten','unterhieltt','unterhielten'), partizip: 'unterhalten', aux: 'haben' },
   unterliegen: { praesens: six('unterliege','unterliegst','unterliegt','unterliegen','unterliegt','unterliegen'), praeteritum: six('unterlag','unterlagst','unterlag','unterlagen','unterlagt','unterlagen'), partizip: 'unterlegen', aux: 'haben' },
   unterrichten: { praesens: six('unterrichte','unterrichtest','unterrichtet','unterrichten','unterrichtet','unterrichten'), praeteritum: six('unterrichtete','unterrichtetest','unterrichtete','unterrichteten','unterrichtetet','unterrichteten'), partizip: 'unterrichtet', aux: 'haben' },
+  // `verhängen` is transitive (*impose* a penalty, *cover* a window), so it is weak:
+  // verhängte, verhängt, as its table attests and nothing else. Through `hängen` it
+  // inherited the intransitive *hing*/*gehangen* (2026-12-11), as `aufhängen` did.
+  verhängen: { praesens: six('verhänge','verhängst','verhängt','verhängen','verhängt','verhängen'), praeteritum: six('verhängte','verhängtest','verhängte','verhängten','verhängtet','verhängten'), partizip: 'verhängt', aux: 'haben' },
   verschaffen: { praesens: six('verschaffe','verschaffst','verschafft','verschaffen','verschafft','verschaffen'), praeteritum: six('verschaffte','verschafftest','verschaffte','verschafften','verschafftet','verschafften'), partizip: 'verschafft', aux: 'haben' },
   verschieben: { praesens: six('verschiebe','verschiebst','verschiebt','verschieben','verschiebt','verschieben'), praeteritum: six('verschob','verschobst','verschob','verschoben','verschobt','verschoben'), partizip: 'verschoben', aux: 'haben' },
   verschwinden: { praesens: six('verschwinde','verschwindest','verschwindet','verschwinden','verschwindet','verschwinden'), praeteritum: six('verschwand','verschwandest','verschwand','verschwanden','verschwandt','verschwanden'), partizip: 'verschwunden', aux: 'sein' },

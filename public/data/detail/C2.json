@@ -644,6 +644,20 @@
       }
     ]
   },
+  "voc:C2:der Bube": {
+    "ex": [
+      {
+        "de": "Er spielte den Buben aus und gewann den Stich.",
+        "en": "He played the jack and won the trick.",
+        "lvl": "C2"
+      },
+      {
+        "de": "Der kleine Bube lief seiner Mutter hinterher.",
+        "en": "The little boy ran after his mother.",
+        "lvl": "C2"
+      }
+    ]
+  },
   "voc:C2:der Eiferer": {
     "ex": [
       {

@@ -26,8 +26,8 @@
 > ## The path to 50,000 words — open work *(2026-12-11)*
 >
 > *Plan: `docs/PATH-50K.md`, on branch `docs/path-50k`. The target is about 30,000
-> cards, enough to recognise about 50,000 words. Phase 1 has started: 45 cards landed
-> (11,701 word cards).*
+> cards, enough to recognise about 50,000 words. Phase 1 has started: 84 cards landed
+> in two batches (11,740 word cards).*
 >
 > 1. **Owner: the VISION amendment** (Reserved). The wording is in PATH-50K §8: 12,000
 >    becomes about 30,000, the core is produced, the rest recognised. Batches past
@@ -43,8 +43,12 @@
 >    row), `detail/` and inflections by pack, and a `budget.ts` ceiling per pack. · L
 > 4. **Phase 0: home registers in Themen, not units.** The course homes every card at
 >    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
-> 5. **The gate writes "nur Singular" itself.** It stores a Singularetantum as null and
->    `validate --strict` fails. Batch 1 needed `fetch-plurals` for three nouns. · S
+> 5. **Three gate gaps that cost time on every batch:**
+>    - It writes a Singularetantum's plural as null, and `validate --strict` fails
+>      (batch 1 needed `fetch-plurals` for three nouns).
+>    - It cannot prove a new verb's irregular past or participle (*wies*,
+>      *zurückgewiesen*, *verhängte*), because a draft has no attested table.
+>    - It sends a reflexive verb (*sich verbünden*) down the phrase check. · M
 > 6. **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
 >    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
 >    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
@@ -54,8 +58,8 @@
 >    content is CC BY-SA 4.0. · XS
 > 9. **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
 >    de.wiktionary-only pool** before Phase 4. · M
-> 10. **Phase 1 batches:** ~3,800 more cards from the ≥1 per million band, about 75
->     batches. Use the full landing order, with `fetch-plurals` after `--write`, and
+> 10. **Phase 1 batches:** ~3,750 more cards from the ≥1 per million band, about 75
+>     batches. The next candidates start below *Protagonist* in the sorted pool. Use the full landing order, with `fetch-plurals` after `--write`, and
 >     read every ownership line. · XL
 >
 > ---

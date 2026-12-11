@@ -2135,6 +2135,20 @@
       }
     ]
   },
+  "voc:C1:ausrücken": {
+    "ex": [
+      {
+        "de": "Die Feuerwehr musste in der Nacht dreimal ausrücken.",
+        "en": "The fire brigade had to turn out three times in the night.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Bei Glatteis müssen die Streudienste schon um vier Uhr ausrücken.",
+        "en": "When there is black ice, the gritting crews have to go out as early as four o'clock.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:aussagekräftig": {
     "ex": [
       {
@@ -2236,6 +2250,20 @@
       }
     ]
   },
+  "voc:C1:auswärtig": {
+    "ex": [
+      {
+        "de": "Das Auswärtige Amt warnt vor Reisen in die Region.",
+        "en": "The Federal Foreign Office warns against travel to the region.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele auswärtige Gäste übernachten im Hotel am Bahnhof.",
+        "en": "Many guests from out of town stay at the hotel by the station.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:auszeichnen": {
     "ex": [
       {
@@ -2303,6 +2331,20 @@
       {
         "de": "Ihre Arbeit über Zellalterung war bahnbrechend.",
         "en": "Her work on cell ageing was groundbreaking.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:baldig": {
+    "ex": [
+      {
+        "de": "Wir wünschen dir eine baldige Genesung!",
+        "en": "We wish you a speedy recovery!",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Firma hofft auf eine baldige Einigung mit der Gewerkschaft.",
+        "en": "The company hopes for an early agreement with the union.",
         "lvl": "C1"
       }
     ]
@@ -3002,6 +3044,20 @@
       {
         "de": "Die Zeit ist knapp bemessen.",
         "en": "Time is tight.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:bemängeln": {
+    "ex": [
+      {
+        "de": "Die Prüfer bemängelten die schlechte Organisation.",
+        "en": "The inspectors criticised the poor organisation.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kunden haben die lange Lieferzeit bemängelt.",
+        "en": "Customers have complained about the long delivery time.",
         "lvl": "C1"
       }
     ]
@@ -14197,6 +14253,20 @@
       }
     ]
   },
+  "voc:C1:der/die Verbündete": {
+    "ex": [
+      {
+        "de": "Frankreich ist ein enger Verbündeter Deutschlands.",
+        "en": "France is a close ally of Germany.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Regierung sucht neue Verbündete in Europa.",
+        "en": "The government is looking for new allies in Europe.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der/die Verstorbene": {
     "ex": [
       {
@@ -15142,6 +15212,20 @@
       {
         "de": "Die Aue steht im Frühjahr unter Wasser.",
         "en": "The meadow is under water in spring.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Aufarbeitung": {
+    "ex": [
+      {
+        "de": "Die Aufarbeitung der Vergangenheit dauert bis heute an.",
+        "en": "Coming to terms with the past continues to this day.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Eine Kommission soll die Aufarbeitung der Fehler übernehmen.",
+        "en": "A commission is to take on the review of the mistakes.",
         "lvl": "C1"
       }
     ]
@@ -27956,6 +28040,20 @@
       }
     ]
   },
+  "voc:C1:enthüllen": {
+    "ex": [
+      {
+        "de": "Die Zeitung enthüllte einen Skandal im Ministerium.",
+        "en": "The newspaper exposed a scandal in the ministry.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Am Sonntag wird auf dem Marktplatz ein Denkmal enthüllt.",
+        "en": "On Sunday a monument will be unveiled in the market square.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:entleeren": {
     "ex": [
       {
@@ -28944,6 +29042,20 @@
       }
     ]
   },
+  "voc:C1:fahrlässig": {
+    "ex": [
+      {
+        "de": "Wer bei Rot über die Ampel fährt, handelt grob fahrlässig.",
+        "en": "Anyone who drives through a red light is acting with gross negligence.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er wurde wegen fahrlässiger Tötung angeklagt.",
+        "en": "He was charged with negligent homicide.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:faktisch": {
     "ex": [
       {
@@ -29136,6 +29248,20 @@
       {
         "de": "Flussabwärts liegt Düsseldorf.",
         "en": "Düsseldorf is downstream.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:flächendeckend": {
+    "ex": [
+      {
+        "de": "Das Land will bis 2030 flächendeckend schnelles Internet anbieten.",
+        "en": "The state wants to offer fast internet everywhere by 2030.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Eine flächendeckende Versorgung mit Ärzten fehlt auf dem Land.",
+        "en": "Comprehensive access to doctors is lacking in the countryside.",
         "lvl": "C1"
       }
     ]
@@ -29603,6 +29729,20 @@
       {
         "de": "Ihr braucht nicht so förmlich zu sein.",
         "en": "You don't have to be so formal.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:fügen": {
+    "ex": [
+      {
+        "de": "Am Ende musste er sich dem Willen der Mehrheit fügen.",
+        "en": "In the end he had to submit to the will of the majority.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Steine sind ohne Mörtel ineinander gefügt.",
+        "en": "The stones are fitted into one another without mortar.",
         "lvl": "C1"
       }
     ]
@@ -31238,6 +31378,20 @@
       }
     ]
   },
+  "voc:C1:immens": {
+    "ex": [
+      {
+        "de": "Die Kosten für den Neubau sind immens gestiegen.",
+        "en": "The costs of the new building have risen enormously.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Projekt hat einen immensen Aufwand verursacht.",
+        "en": "The project caused an immense amount of work.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:implizit": {
     "def": "Suggested or understood without being directly stated.",
     "ex": [
@@ -31335,6 +31489,20 @@
       {
         "de": "Viele Nutzer sind inaktiv.",
         "en": "Many users are inactive.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:indigen": {
+    "ex": [
+      {
+        "de": "Die indigenen Völker Amazoniens kämpfen um ihr Land.",
+        "en": "The indigenous peoples of the Amazon are fighting for their land.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele indigene Sprachen sind vom Aussterben bedroht.",
+        "en": "Many indigenous languages are threatened with extinction.",
         "lvl": "C1"
       }
     ]
@@ -32508,6 +32676,20 @@
       }
     ]
   },
+  "voc:C1:kursieren": {
+    "ex": [
+      {
+        "de": "Im Internet kursieren seit Tagen falsche Gerüchte über den Unfall.",
+        "en": "False rumours about the accident have been circulating online for days.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Dokument hat schon lange in der Firma kursiert.",
+        "en": "The document has been circulating in the company for a long time.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:kurzerhand": {
     "ex": [
       {
@@ -33020,6 +33202,20 @@
       {
         "de": "Ein majestätischer Adler kreiste über uns.",
         "en": "A majestic eagle circled above us.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:mangelnd": {
+    "ex": [
+      {
+        "de": "Das Projekt scheiterte an mangelnder Finanzierung.",
+        "en": "The project failed for lack of funding.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Betriebe klagen über den mangelnden Nachwuchs.",
+        "en": "Many businesses complain about the shortage of young recruits.",
         "lvl": "C1"
       }
     ]
@@ -34102,6 +34298,20 @@
       {
         "de": "Leonid interessiert sich neuerdings für Rima.",
         "en": "Leonid has become interested in Rima.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:neuerlich": {
+    "ex": [
+      {
+        "de": "Nach einem neuerlichen Streit trennten sie sich.",
+        "en": "After another quarrel they split up.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Regierung reagierte auf die neuerliche Kritik.",
+        "en": "The government responded to the renewed criticism.",
         "lvl": "C1"
       }
     ]
@@ -35754,6 +35964,20 @@
       }
     ]
   },
+  "voc:C1:rüsten": {
+    "ex": [
+      {
+        "de": "Die Stadt rüstet sich für den Ansturm der Touristen.",
+        "en": "The city is preparing for the rush of tourists.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Heer war für einen langen Krieg schlecht gerüstet.",
+        "en": "The army was poorly equipped for a long war.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:rütteln": {
     "ex": [
       {
@@ -35932,6 +36156,20 @@
       {
         "de": "Sie hat laut geschluchzt.",
         "en": "She sobbed loudly.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:schlüpfen": {
+    "ex": [
+      {
+        "de": "Sie schlüpfte schnell in ihre Jacke und ging hinaus.",
+        "en": "She quickly slipped into her jacket and went out.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Gestern sind die Küken geschlüpft.",
+        "en": "The chicks hatched yesterday.",
         "lvl": "C1"
       }
     ]
@@ -36115,6 +36353,20 @@
       }
     ]
   },
+  "voc:C1:schwerwiegend": {
+    "ex": [
+      {
+        "de": "Das war ein schwerwiegender Fehler.",
+        "en": "That was a serious mistake.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Folgen der Entscheidung sind schwerwiegend.",
+        "en": "The consequences of the decision are grave.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:schwindelig": {
     "def": "Feeling as if everything is spinning; giddy.",
     "ex": [
@@ -36168,6 +36420,20 @@
       {
         "de": "Die schwächliche Pflanze braucht mehr Licht.",
         "en": "The sickly plant needs more light.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:schwärmen": {
+    "ex": [
+      {
+        "de": "Sie schwärmt von ihrem Urlaub in Portugal.",
+        "en": "She raves about her holiday in Portugal.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Als Teenager hat er für eine Sängerin geschwärmt.",
+        "en": "As a teenager he had a crush on a singer.",
         "lvl": "C1"
       }
     ]
@@ -39702,6 +39968,20 @@
       }
     ]
   },
+  "voc:C1:unzählig": {
+    "ex": [
+      {
+        "de": "Er hat das Lied unzählige Male gehört.",
+        "en": "He has heard the song countless times.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Unzählige Menschen warteten vor dem Stadion.",
+        "en": "Countless people were waiting outside the stadium.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:unähnlich": {
     "ex": [
       {
@@ -39941,6 +40221,20 @@
       {
         "de": "Der König ließ ihn verbannen.",
         "en": "The king had him banished.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:verbauen": {
+    "ex": [
+      {
+        "de": "Mit diesem Fehler hat er sich die Zukunft verbaut.",
+        "en": "With this mistake he has ruined his future.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das neue Hochhaus verbaut uns den Blick auf den See.",
+        "en": "The new high-rise blocks our view of the lake.",
         "lvl": "C1"
       }
     ]
@@ -40259,6 +40553,20 @@
       }
     ]
   },
+  "voc:C1:verhängen": {
+    "ex": [
+      {
+        "de": "Die EU hat neue Sanktionen gegen das Land verhängt.",
+        "en": "The EU has imposed new sanctions on the country.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Schiedsrichter hat einen Elfmeter verhängt.",
+        "en": "The referee has awarded a penalty.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:verhärten": {
     "ex": [
       {
@@ -40398,6 +40706,20 @@
       {
         "de": "Der vermeintliche Zeuge war nie am Tatort.",
         "en": "The supposed witness was never at the crime scene.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:vermelden": {
+    "ex": [
+      {
+        "de": "Die Polizei konnte am Abend einen ersten Erfolg vermelden.",
+        "en": "In the evening the police were able to report a first success.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Unternehmen vermeldet einen Rekordgewinn.",
+        "en": "The company is announcing a record profit.",
         "lvl": "C1"
       }
     ]
@@ -41103,6 +41425,20 @@
       {
         "de": "Die Helfer haben chaotische Zustände vorgefunden.",
         "en": "The helpers found chaotic conditions.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:vorführen": {
+    "ex": [
+      {
+        "de": "Der Verkäufer führte uns die neue Kaffeemaschine vor.",
+        "en": "The salesman demonstrated the new coffee machine to us.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Schüler haben ihr Theaterstück den Eltern vorgeführt.",
+        "en": "The pupils performed their play for the parents.",
         "lvl": "C1"
       }
     ]
@@ -41875,6 +42211,20 @@
       }
     ]
   },
+  "voc:C1:wüst": {
+    "ex": [
+      {
+        "de": "Nach der Party sah die Wohnung wüst aus.",
+        "en": "After the party the flat looked a total mess.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Netz wurde er wüst beschimpft.",
+        "en": "Online he was viciously insulted.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:zaghaft": {
     "ex": [
       {
@@ -42568,6 +42918,20 @@
       }
     ]
   },
+  "voc:C1:öffentlich-rechtlich": {
+    "ex": [
+      {
+        "de": "Die öffentlich-rechtlichen Sender werden über den Rundfunkbeitrag finanziert.",
+        "en": "The public broadcasters are funded by the broadcasting fee.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Stiftung ist eine öffentlich-rechtliche Einrichtung.",
+        "en": "The foundation is an institution under public law.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:ökonomisch": {
     "ex": [
       {
@@ -42738,6 +43102,20 @@
       }
     ]
   },
+  "voc:C1:überragend": {
+    "ex": [
+      {
+        "de": "Die Mannschaft zeigte eine überragende Leistung.",
+        "en": "The team gave an outstanding performance.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ihr Wissen auf diesem Gebiet ist überragend.",
+        "en": "Her knowledge in this field is outstanding.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:überrennen": {
     "ex": [
       {
@@ -42762,6 +43140,20 @@
       {
         "de": "Lass dich vom Verkäufer nicht überrumpeln.",
         "en": "Don't let the salesperson rush you.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:überschaubar": {
+    "ex": [
+      {
+        "de": "Die Zahl der Teilnehmer war überschaubar.",
+        "en": "The number of participants was modest.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Risiko ist überschaubar, wenn man gut plant.",
+        "en": "The risk is manageable if you plan well.",
         "lvl": "C1"
       }
     ]
