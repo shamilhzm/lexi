@@ -11,6 +11,26 @@ it is already built.
 
 ---
 
+### 2026-12-12 · The path to 30,000 is live, and Phase 1 batches land on `main`
+
+**Live as `640aa79`** (built 12:42:56Z). `docs/path-50k` was merged onto `main` over
+production's `c97f137`. The corpus files were not merged by hand: `main`'s copy was taken
+and the two committed batches replayed through `main`'s gate, with the same 84 cards and
+the same two rejects. CI's checks passed in order before the push: typecheck, 124 test
+files, build, budget (boot pack 409.9 of 480 KB) and `validate --strict`. The live card
+pack carries the new cards.
+
+Batches after the deploy (on `corpus/path-50k-main`, not deployed):
+
+- **Batch 3:** 53 drafted from the ≥1 per million band below *Protagonist*, **52 landed**.
+  - *im Nachhinein* was already a card.
+  - *das Kraut* needed its gender stated, because the page attests das and der.
+  - *der Andrang* took "nur Singular".
+  - The conjugator wrote *gelahmlegt*, because it doesn't know *lahm* as a particle.
+    *lahmlegen* now has its own table.
+  - Ownership moved 15 tokens, none taken from an old card.
+  - 11,791 word cards.
+
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
 **The owner said yes** to the amendment PATH-50K §8 proposed. *Two layers* now says

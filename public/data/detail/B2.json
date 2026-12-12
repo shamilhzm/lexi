@@ -4368,6 +4368,20 @@
       }
     ]
   },
+  "voc:B2:das Kraut": {
+    "ex": [
+      {
+        "de": "Dieses Kraut wächst wild am Wegesrand.",
+        "en": "This herb grows wild by the wayside.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Frische Kräuter machen die Soße erst richtig gut.",
+        "en": "Fresh herbs are what make the sauce really good.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Kriterium": {
     "def": "A standard against which something is judged or chosen.",
     "ex": [
@@ -5702,6 +5716,20 @@
       {
         "de": "Mein Konto wurde deaktiviert.",
         "en": "My account was deactivated.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:defensiv": {
+    "ex": [
+      {
+        "de": "Die Mannschaft spielte von Anfang an sehr defensiv.",
+        "en": "The team played very defensively from the start.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Eine defensive Fahrweise vermeidet Unfälle.",
+        "en": "A defensive driving style avoids accidents.",
         "lvl": "B2"
       }
     ]
@@ -9279,6 +9307,20 @@
       {
         "de": "Der Kurs hat für mich keinen Mehrwert.",
         "en": "The course brings me no benefit.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Milliardär": {
+    "ex": [
+      {
+        "de": "Der Milliardär hat die Zeitung gekauft.",
+        "en": "The billionaire bought the newspaper.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Zahl der Milliardäre ist weiter gestiegen.",
+        "en": "The number of billionaires has risen further.",
         "lvl": "B2"
       }
     ]
@@ -16442,6 +16484,20 @@
       {
         "de": "Der Speicher hat zehn Kilowattstunden.",
         "en": "The battery holds ten kilowatt-hours.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Kindertagesstätte": {
+    "ex": [
+      {
+        "de": "Unsere Tochter geht seit dem Sommer in eine Kindertagesstätte.",
+        "en": "Our daughter has been going to a day nursery since the summer.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Stadt baut zwei neue Kindertagesstätten.",
+        "en": "The city is building two new day nurseries.",
         "lvl": "B2"
       }
     ]
@@ -24195,6 +24251,20 @@
       }
     ]
   },
+  "voc:B2:hinzukommen": {
+    "ex": [
+      {
+        "de": "Zu den Mietkosten können noch Nebenkosten hinzukommen.",
+        "en": "Service charges may come on top of the rent.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Später ist noch ein Kollege hinzugekommen.",
+        "en": "A colleague joined later on.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:hitzig": {
     "ex": [
       {
@@ -25379,6 +25449,20 @@
       }
     ]
   },
+  "voc:B2:kostenpflichtig": {
+    "ex": [
+      {
+        "de": "Falsch geparkte Autos werden kostenpflichtig abgeschleppt.",
+        "en": "Illegally parked cars will be towed away at the owner's expense.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die App ist leider kostenpflichtig.",
+        "en": "Unfortunately the app is not free.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:krachen": {
     "ex": [
       {
@@ -26342,6 +26426,20 @@
       {
         "de": "Der mutmaßliche Dieb steht jetzt vor Gericht.",
         "en": "The accused thief is on trial now.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:mysteriös": {
+    "ex": [
+      {
+        "de": "Unter mysteriösen Umständen verschwand das Gemälde.",
+        "en": "The painting disappeared in mysterious circumstances.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die ganze Sache ist ziemlich mysteriös.",
+        "en": "The whole thing is rather mysterious.",
         "lvl": "B2"
       }
     ]
@@ -27975,6 +28073,20 @@
       }
     ]
   },
+  "voc:B2:sehenswert": {
+    "ex": [
+      {
+        "de": "Die Altstadt ist wirklich sehenswert.",
+        "en": "The old town is really worth seeing.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Museum läuft gerade eine sehenswerte Ausstellung.",
+        "en": "There is an exhibition worth seeing at the museum right now.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:sehnsüchtig": {
     "def": "Showing a strong wish for something or someone you miss.",
     "ex": [
@@ -28057,6 +28169,20 @@
       {
         "de": "Er reagiert sensibel auf Kritik.",
         "en": "He is sensitive to criticism.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:seriös": {
+    "ex": [
+      {
+        "de": "Das ist ein seriöses Angebot.",
+        "en": "That is a serious offer.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Firma wirkt nicht besonders seriös.",
+        "en": "The company does not seem particularly reputable.",
         "lvl": "B2"
       }
     ]

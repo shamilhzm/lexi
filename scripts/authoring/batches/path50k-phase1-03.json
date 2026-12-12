@@ -1,0 +1,887 @@
+[
+  {
+    "term": "der Protagonist",
+    "en": "protagonist, main character; leading figure",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Literature",
+    "ex": [
+      {
+        "de": "Der Protagonist des Romans ist ein junger Arzt.",
+        "en": "The novel's protagonist is a young doctor."
+      },
+      {
+        "de": "Die Protagonisten der Debatte saßen gemeinsam auf dem Podium.",
+        "en": "The leading figures in the debate sat together on the panel."
+      }
+    ]
+  },
+  {
+    "term": "kontern",
+    "en": "to counter, retort; to counter-attack",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Critique & Rebuttal",
+    "ex": [
+      {
+        "de": "Die Ministerin konterte die Kritik mit Zahlen.",
+        "en": "The minister countered the criticism with figures."
+      },
+      {
+        "de": "Nach dem Ballverlust kontert die Heimmannschaft blitzschnell.",
+        "en": "After losing the ball, the home side counter-attacks at lightning speed."
+      }
+    ]
+  },
+  {
+    "term": "vorwiegend",
+    "en": "predominantly, mainly, chiefly",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Adverbs",
+    "ex": [
+      {
+        "de": "Die Gäste kamen vorwiegend aus Österreich.",
+        "en": "The guests came mainly from Austria."
+      },
+      {
+        "de": "Im Winter ist es hier vorwiegend trocken.",
+        "en": "In winter it is mostly dry here."
+      }
+    ]
+  },
+  {
+    "term": "die Gruppierung",
+    "en": "group, faction, grouping",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & Society",
+    "ex": [
+      {
+        "de": "Die Gruppierung wird vom Verfassungsschutz beobachtet.",
+        "en": "The group is being monitored by the domestic intelligence service."
+      },
+      {
+        "de": "Innerhalb der Partei bildeten sich mehrere Gruppierungen.",
+        "en": "Several factions formed within the party."
+      }
+    ]
+  },
+  {
+    "term": "hinzukommen",
+    "en": "to be added; to come along, join",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Intermediate everyday verbs",
+    "ex": [
+      {
+        "de": "Zu den Mietkosten können noch Nebenkosten hinzukommen.",
+        "en": "Service charges may come on top of the rent."
+      },
+      {
+        "de": "Später ist noch ein Kollege hinzugekommen.",
+        "en": "A colleague joined later on."
+      }
+    ]
+  },
+  {
+    "term": "geopolitisch",
+    "en": "geopolitical",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die geopolitische Lage hat sich verschärft.",
+        "en": "The geopolitical situation has worsened."
+      },
+      {
+        "de": "Der Konflikt ist auch geopolitisch bedeutsam.",
+        "en": "The conflict is also geopolitically significant."
+      }
+    ]
+  },
+  {
+    "term": "woraufhin",
+    "en": "whereupon, after which",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Connectors",
+    "ex": [
+      {
+        "de": "Er beleidigte den Schiedsrichter, woraufhin er die Rote Karte sah.",
+        "en": "He insulted the referee, whereupon he was shown the red card."
+      },
+      {
+        "de": "Die Firma verlor den Auftrag, woraufhin hundert Stellen gestrichen wurden.",
+        "en": "The firm lost the contract, after which a hundred jobs were cut."
+      }
+    ]
+  },
+  {
+    "term": "berüchtigt",
+    "en": "notorious, infamous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Kreuzung ist für ihre Unfälle berüchtigt.",
+        "en": "The junction is notorious for its accidents."
+      },
+      {
+        "de": "Ein berüchtigter Hacker wurde gestern festgenommen.",
+        "en": "A notorious hacker was arrested yesterday."
+      }
+    ]
+  },
+  {
+    "term": "die Justizvollzugsanstalt",
+    "en": "prison, correctional facility (the official term)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Er verbüßt seine Strafe in der Justizvollzugsanstalt Tegel.",
+        "en": "He is serving his sentence in Tegel prison."
+      },
+      {
+        "de": "Die Justizvollzugsanstalt ist seit Jahren überbelegt.",
+        "en": "The prison has been overcrowded for years."
+      }
+    ]
+  },
+  {
+    "term": "skurril",
+    "en": "bizarre, odd, quirky",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Das Museum zeigt eine skurrile Sammlung alter Zahnbürsten.",
+        "en": "The museum shows a quirky collection of old toothbrushes."
+      },
+      {
+        "de": "Die Situation war so skurril, dass alle lachen mussten.",
+        "en": "The situation was so bizarre that everyone had to laugh."
+      }
+    ]
+  },
+  {
+    "term": "die Kindertagesstätte",
+    "en": "day nursery, childcare centre",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Family",
+    "ex": [
+      {
+        "de": "Unsere Tochter geht seit dem Sommer in eine Kindertagesstätte.",
+        "en": "Our daughter has been going to a day nursery since the summer."
+      },
+      {
+        "de": "Die Stadt baut zwei neue Kindertagesstätten.",
+        "en": "The city is building two new day nurseries."
+      }
+    ]
+  },
+  {
+    "term": "zelebrieren",
+    "en": "to celebrate (with ceremony); to make a show of",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Festivals & customs",
+    "ex": [
+      {
+        "de": "Der Priester zelebriert die Messe auf Latein.",
+        "en": "The priest celebrates Mass in Latin."
+      },
+      {
+        "de": "Die Fans zelebrierten den Sieg bis tief in die Nacht.",
+        "en": "The fans celebrated the win until late into the night."
+      }
+    ]
+  },
+  {
+    "term": "der Initiator",
+    "en": "initiator, instigator",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Civic Engagement",
+    "ex": [
+      {
+        "de": "Der Initiator der Petition hat über 50.000 Unterschriften gesammelt.",
+        "en": "The initiator of the petition has collected over 50,000 signatures."
+      },
+      {
+        "de": "Die Initiatoren des Projekts wollen die Altstadt beleben.",
+        "en": "The project's initiators want to bring the old town back to life."
+      }
+    ]
+  },
+  {
+    "term": "üppig",
+    "en": "lavish, opulent; lush; ample",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Nach der Hochzeit gab es ein üppiges Büfett.",
+        "en": "After the wedding there was a lavish buffet."
+      },
+      {
+        "de": "Die Vegetation am Fluss ist üppig.",
+        "en": "The vegetation by the river is lush."
+      }
+    ]
+  },
+  {
+    "term": "defensiv",
+    "en": "defensive",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Mannschaft spielte von Anfang an sehr defensiv.",
+        "en": "The team played very defensively from the start."
+      },
+      {
+        "de": "Eine defensive Fahrweise vermeidet Unfälle.",
+        "en": "A defensive driving style avoids accidents."
+      }
+    ]
+  },
+  {
+    "term": "seriös",
+    "en": "reputable, respectable, serious",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Das ist ein seriöses Angebot.",
+        "en": "That is a serious offer."
+      },
+      {
+        "de": "Die Firma wirkt nicht besonders seriös.",
+        "en": "The company does not seem particularly reputable."
+      }
+    ]
+  },
+  {
+    "term": "vormals",
+    "en": "formerly, previously",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Das Hotel war vormals ein Kloster.",
+        "en": "The hotel was formerly a monastery."
+      },
+      {
+        "de": "Die Firma, vormals ein Familienbetrieb, gehört jetzt einem Konzern.",
+        "en": "The company, formerly a family business, now belongs to a group."
+      }
+    ]
+  },
+  {
+    "term": "der Häftling",
+    "en": "prisoner, inmate",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Ein Häftling ist in der Nacht geflohen.",
+        "en": "A prisoner escaped during the night."
+      },
+      {
+        "de": "Die Häftlinge dürfen eine Stunde am Tag in den Hof.",
+        "en": "The inmates are allowed out into the yard for an hour a day."
+      }
+    ]
+  },
+  {
+    "term": "die Resonanz",
+    "en": "response, reaction; resonance",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Media",
+    "ex": [
+      {
+        "de": "Die Ausstellung stieß auf große Resonanz.",
+        "en": "The exhibition met with a great response."
+      },
+      {
+        "de": "Die Resonanz auf unseren Aufruf war überwältigend.",
+        "en": "The response to our appeal was overwhelming."
+      }
+    ]
+  },
+  {
+    "term": "schöpfen",
+    "en": "to scoop, draw (water); to gain (hope, strength)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Nach dem Gespräch schöpfte sie neue Hoffnung.",
+        "en": "After the conversation she took new hope."
+      },
+      {
+        "de": "Früher musste man das Wasser aus dem Brunnen schöpfen.",
+        "en": "In the past people had to draw water from the well."
+      }
+    ]
+  },
+  {
+    "term": "münden",
+    "en": "to flow into; to lead to, end in",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Die Elbe mündet bei Cuxhaven in die Nordsee.",
+        "en": "The Elbe flows into the North Sea at Cuxhaven."
+      },
+      {
+        "de": "Die Proteste mündeten in einen Generalstreik.",
+        "en": "The protests led to a general strike."
+      }
+    ]
+  },
+  {
+    "term": "bereinigen",
+    "en": "to settle, resolve; to clean up, adjust (figures)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Wir sollten das Missverständnis schnell bereinigen.",
+        "en": "We should clear up the misunderstanding quickly."
+      },
+      {
+        "de": "Die Zahlen wurden um Saisoneffekte bereinigt.",
+        "en": "The figures were adjusted for seasonal effects."
+      }
+    ]
+  },
+  {
+    "term": "der Milliardär",
+    "en": "billionaire",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Der Milliardär hat die Zeitung gekauft.",
+        "en": "The billionaire bought the newspaper."
+      },
+      {
+        "de": "Die Zahl der Milliardäre ist weiter gestiegen.",
+        "en": "The number of billionaires has risen further."
+      }
+    ]
+  },
+  {
+    "term": "verüben",
+    "en": "to commit (a crime, an attack)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Täter verübten den Anschlag in der Nacht.",
+        "en": "The perpetrators carried out the attack at night."
+      },
+      {
+        "de": "Wer hat das Verbrechen verübt?",
+        "en": "Who committed the crime?"
+      }
+    ]
+  },
+  {
+    "term": "bekunden",
+    "en": "to express, show, declare (interest, sympathy)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Communication",
+    "ex": [
+      {
+        "de": "Mehrere Firmen haben Interesse an dem Grundstück bekundet.",
+        "en": "Several companies have expressed interest in the plot."
+      },
+      {
+        "de": "Der Präsident bekundete den Angehörigen sein Beileid.",
+        "en": "The president expressed his condolences to the relatives."
+      }
+    ]
+  },
+  {
+    "term": "die Passage",
+    "en": "passage (of a text or piece of music); arcade",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Literature",
+    "ex": [
+      {
+        "de": "Diese Passage des Buches habe ich dreimal gelesen.",
+        "en": "I have read this passage of the book three times."
+      },
+      {
+        "de": "In der Passage gibt es kleine Läden und Cafés.",
+        "en": "There are small shops and cafés in the arcade."
+      }
+    ]
+  },
+  {
+    "term": "das Staatsoberhaupt",
+    "en": "head of state",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Staatsoberhaupt empfing die Delegation im Schloss.",
+        "en": "The head of state received the delegation at the palace."
+      },
+      {
+        "de": "Zahlreiche Staatsoberhäupter nahmen an der Trauerfeier teil.",
+        "en": "Numerous heads of state attended the memorial service."
+      }
+    ]
+  },
+  {
+    "term": "kämpferisch",
+    "en": "combative, fighting, militant",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Gewerkschaft gab sich kämpferisch.",
+        "en": "The union struck a combative tone."
+      },
+      {
+        "de": "Mit einer kämpferischen Rede eröffnete sie den Parteitag.",
+        "en": "She opened the party conference with a fighting speech."
+      }
+    ]
+  },
+  {
+    "term": "die Liegenschaft",
+    "en": "property, real estate (land and buildings)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Real Estate & Moving",
+    "ex": [
+      {
+        "de": "Die Stadt will die Liegenschaft an einen Investor verkaufen.",
+        "en": "The city wants to sell the property to an investor."
+      },
+      {
+        "de": "Der Bund besitzt zahlreiche Liegenschaften in der Region.",
+        "en": "The federal government owns numerous properties in the region."
+      }
+    ]
+  },
+  {
+    "term": "fortführen",
+    "en": "to continue, carry on (a tradition, talks, a business)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Work",
+    "ex": [
+      {
+        "de": "Die Tochter möchte den Betrieb des Vaters fortführen.",
+        "en": "The daughter would like to carry on her father's business."
+      },
+      {
+        "de": "Die Gespräche werden nächste Woche fortgeführt.",
+        "en": "The talks will be continued next week."
+      }
+    ]
+  },
+  {
+    "term": "kostenpflichtig",
+    "en": "subject to a charge, chargeable",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Money & shopping",
+    "ex": [
+      {
+        "de": "Falsch geparkte Autos werden kostenpflichtig abgeschleppt.",
+        "en": "Illegally parked cars will be towed away at the owner's expense."
+      },
+      {
+        "de": "Die App ist leider kostenpflichtig.",
+        "en": "Unfortunately the app is not free."
+      }
+    ]
+  },
+  {
+    "term": "die Neuwahl",
+    "en": "new election, fresh election",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Opposition fordert eine Neuwahl.",
+        "en": "The opposition is demanding a new election."
+      },
+      {
+        "de": "Nach dem Scheitern der Koalition gibt es Neuwahlen.",
+        "en": "After the coalition's collapse there will be fresh elections."
+      }
+    ]
+  },
+  {
+    "term": "psychiatrisch",
+    "en": "psychiatric",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Mental health concepts",
+    "ex": [
+      {
+        "de": "Er wurde in eine psychiatrische Klinik eingewiesen.",
+        "en": "He was admitted to a psychiatric hospital."
+      },
+      {
+        "de": "Das Gericht ordnete ein psychiatrisches Gutachten an.",
+        "en": "The court ordered a psychiatric assessment."
+      }
+    ]
+  },
+  {
+    "term": "das Ressort",
+    "en": "department, portfolio, area of responsibility",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Die Ministerin übernimmt das Ressort für Bildung.",
+        "en": "The minister is taking over the education portfolio."
+      },
+      {
+        "de": "Das ist nicht mein Ressort, fragen Sie die Kollegin.",
+        "en": "That's not my department, ask my colleague."
+      }
+    ]
+  },
+  {
+    "term": "bestaunen",
+    "en": "to marvel at, gaze at in wonder",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Sightseeing",
+    "ex": [
+      {
+        "de": "Die Touristen bestaunen den Dom.",
+        "en": "The tourists marvel at the cathedral."
+      },
+      {
+        "de": "Die Kinder bestaunten die Dinosaurier im Museum.",
+        "en": "The children gazed in wonder at the dinosaurs in the museum."
+      }
+    ]
+  },
+  {
+    "term": "marode",
+    "en": "dilapidated, run-down, ailing",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Urban Planning & Future",
+    "ex": [
+      {
+        "de": "Viele Brücken in der Region sind marode.",
+        "en": "Many bridges in the region are dilapidated."
+      },
+      {
+        "de": "Die marode Firma wurde an einen Konkurrenten verkauft.",
+        "en": "The ailing company was sold to a competitor."
+      }
+    ]
+  },
+  {
+    "term": "repräsentieren",
+    "en": "to represent",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Abgeordnete repräsentiert ihren Wahlkreis seit zehn Jahren.",
+        "en": "The MP has represented her constituency for ten years."
+      },
+      {
+        "de": "Wer soll die Firma auf der Messe repräsentieren?",
+        "en": "Who is to represent the company at the trade fair?"
+      }
+    ]
+  },
+  {
+    "term": "solidarisch",
+    "en": "showing solidarity, supportive",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Nachbarn zeigten sich solidarisch mit der Familie.",
+        "en": "The neighbours showed solidarity with the family."
+      },
+      {
+        "de": "Wir brauchen eine solidarische Gesellschaft.",
+        "en": "We need a society based on solidarity."
+      }
+    ]
+  },
+  {
+    "term": "einfließen",
+    "en": "to flow in; to be incorporated, feed into",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Ergebnisse der Umfrage sollen in den Bericht einfließen.",
+        "en": "The survey results are to feed into the report."
+      },
+      {
+        "de": "Ihre Erfahrungen sind in das neue Konzept eingeflossen.",
+        "en": "Their experience has been incorporated into the new concept."
+      }
+    ]
+  },
+  {
+    "term": "entzünden",
+    "en": "to light, ignite; to spark (a debate)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Ein Blitz hatte den trockenen Wald entzündet.",
+        "en": "A lightning strike had set the dry forest alight."
+      },
+      {
+        "de": "Die Äußerung entzündete eine heftige Debatte.",
+        "en": "The remark sparked a fierce debate."
+      }
+    ]
+  },
+  {
+    "term": "sehenswert",
+    "en": "worth seeing",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Sightseeing",
+    "ex": [
+      {
+        "de": "Die Altstadt ist wirklich sehenswert.",
+        "en": "The old town is really worth seeing."
+      },
+      {
+        "de": "Im Museum läuft gerade eine sehenswerte Ausstellung.",
+        "en": "There is an exhibition worth seeing at the museum right now."
+      }
+    ]
+  },
+  {
+    "term": "mysteriös",
+    "en": "mysterious",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Unter mysteriösen Umständen verschwand das Gemälde.",
+        "en": "The painting disappeared in mysterious circumstances."
+      },
+      {
+        "de": "Die ganze Sache ist ziemlich mysteriös.",
+        "en": "The whole thing is rather mysterious."
+      }
+    ]
+  },
+  {
+    "term": "ausschöpfen",
+    "en": "to exhaust, make full use of (options, resources)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Wir müssen alle rechtlichen Möglichkeiten ausschöpfen.",
+        "en": "We must exhaust all legal options."
+      },
+      {
+        "de": "Viele Familien können die Förderung gar nicht ausschöpfen.",
+        "en": "Many families cannot make full use of the funding at all."
+      }
+    ]
+  },
+  {
+    "term": "der Mitstreiter",
+    "en": "fellow campaigner, comrade-in-arms",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Civic Engagement",
+    "ex": [
+      {
+        "de": "Sie sucht noch Mitstreiter für ihre Kampagne.",
+        "en": "She is still looking for fellow campaigners for her campaign."
+      },
+      {
+        "de": "Ein alter Mitstreiter hielt die Rede am Grab.",
+        "en": "An old comrade-in-arms gave the speech at the graveside."
+      }
+    ]
+  },
+  {
+    "term": "bedürftig",
+    "en": "needy, in need",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Tafel verteilt Lebensmittel an bedürftige Familien.",
+        "en": "The food bank distributes food to needy families."
+      },
+      {
+        "de": "Wer gilt als bedürftig?",
+        "en": "Who counts as being in need?"
+      }
+    ]
+  },
+  {
+    "term": "lahmlegen",
+    "en": "to paralyse, bring to a standstill",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Der Streik könnte den gesamten Flugverkehr lahmlegen.",
+        "en": "The strike could bring all air traffic to a standstill."
+      },
+      {
+        "de": "Ein Cyberangriff kann das Netz einer ganzen Stadt lahmlegen.",
+        "en": "A cyber attack can paralyse a whole city's network."
+      }
+    ]
+  },
+  {
+    "term": "das Delikt",
+    "en": "offence, crime",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Diebstahl ist ein häufiges Delikt in Großstädten.",
+        "en": "Theft is a common offence in big cities."
+      },
+      {
+        "de": "Die Polizei registrierte weniger Delikte als im Vorjahr.",
+        "en": "The police recorded fewer offences than the previous year."
+      }
+    ]
+  },
+  {
+    "term": "das Kraut",
+    "en": "herb; (southern German) cabbage",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Dieses Kraut wächst wild am Wegesrand.",
+        "en": "This herb grows wild by the wayside."
+      },
+      {
+        "de": "Frische Kräuter machen die Soße erst richtig gut.",
+        "en": "Fresh herbs are what make the sauce really good."
+      }
+    ],
+    "gender": "das"
+  },
+  {
+    "term": "monieren",
+    "en": "to criticise, complain about, find fault with",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Critique & Rebuttal",
+    "ex": [
+      {
+        "de": "Der Rechnungshof moniert die hohen Kosten.",
+        "en": "The audit office criticises the high costs."
+      },
+      {
+        "de": "Kunden hatten die lange Lieferzeit moniert.",
+        "en": "Customers had complained about the long delivery time."
+      }
+    ]
+  },
+  {
+    "term": "prinzipiell",
+    "en": "in principle, fundamentally; on principle",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Opinion",
+    "ex": [
+      {
+        "de": "Prinzipiell habe ich nichts dagegen.",
+        "en": "In principle, I have nothing against it."
+      },
+      {
+        "de": "Das ist ein prinzipielles Problem.",
+        "en": "That is a fundamental problem."
+      }
+    ]
+  },
+  {
+    "term": "der Andrang",
+    "en": "rush, crush, crowd (of people wanting something)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Around Town",
+    "ex": [
+      {
+        "de": "Der Andrang vor dem neuen Laden war riesig.",
+        "en": "The crush outside the new shop was enormous."
+      },
+      {
+        "de": "Am ersten Tag gab es einen großen Andrang.",
+        "en": "There was a big rush on the first day."
+      }
+    ]
+  },
+  {
+    "term": "anfällig",
+    "en": "susceptible, prone, vulnerable",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Im Winter sind viele Menschen anfällig für Erkältungen.",
+        "en": "In winter many people are susceptible to colds."
+      },
+      {
+        "de": "Das System ist anfällig für Störungen.",
+        "en": "The system is prone to faults."
+      }
+    ]
+  }
+]

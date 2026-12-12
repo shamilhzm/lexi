@@ -179,6 +179,10 @@ const TABLE: Record<string, Entry> = {
   // Wiktionary tables list the regional form beside the standard one. Found by its
   // two-pasts gate (2026-11-21). *hieb* is *hauen* with a weapon, not the card's.
   hauen: { praesens: six('haue','haust','haut','hauen','haut','hauen'), praeteritum: six('haute','hautest','haute','hauten','hautet','hauten'), partizip: 'gehauen', aux: 'haben' },
+  // `lahm` is a separable particle the prefix list does not know, so the conjugator
+  // read `lahmlegen` as one weak verb and wrote *gelahmlegt* (2026-12-12). Its table
+  // attests *lahmgelegt*, *lahmzulegen* and the split present: legt … lahm.
+  lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },
   mahlen: { praesens: six('mahle','mahlst','mahlt','mahlen','mahlt','mahlen'), praeteritum: six('mahlte','mahltest','mahlte','mahlten','mahltet','mahlten'), partizip: 'gemahlen', aux: 'haben' },
   nachvollziehen: { praesens: six('vollziehe nach','vollziehst nach','vollzieht nach','vollziehen nach','vollzieht nach','vollziehen nach'), praeteritum: six('vollzog nach','vollzogst nach','vollzog nach','vollzogen nach','vollzogt nach','vollzogen nach'), partizip: 'nachvollzogen', aux: 'haben' },
   nachweisen: { praesens: six('weise nach','weist nach','weist nach','weisen nach','weist nach','weisen nach'), praeteritum: six('wies nach','wiesest nach','wies nach','wiesen nach','wiest nach','wiesen nach'), partizip: 'nachgewiesen', aux: 'haben' },
