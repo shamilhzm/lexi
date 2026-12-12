@@ -95,8 +95,8 @@ governor for the reminder, the Lexicographer for Spotlight):
   saved, due or known stays in the app.
 
 **Reserved, and held:** a Developer ID and notarisation (the US$99 programme above) before
-anyone but the owner installs it; the Mac App Store, which would need the app sandboxed;
-and any deploy.
+anyone but the owner installs it; and the Mac App Store, which would need the app
+sandboxed. The web build it wraps went live as `3a20f51` on 2026-12-12.
 
 ## What a store copy leaves out, and when it comes back
 

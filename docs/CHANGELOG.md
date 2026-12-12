@@ -13,14 +13,17 @@ it is already built.
 
 ### 2026-12-12 · Die Welt heute: a daily world brief replaces the news stories and the tutor
 
-**Built on `redesign/lexi-3`; not deployed.** At the owner's direction ("remove the news
+**Live as `3a20f51`** (2026-12-12, built 11:35:23Z). It was pushed to `main` on the
+owner's word after the pre-flight passed on a git clone of that commit (3,401 tests, the
+budget, `corpus:validate --strict` with no warnings). At the owner's direction ("remove the news
 module and the tutor, instead replace it with a daily world brief using an open and
 trusted news sources that translated into a german and teach a the user about an
 important topic"). Board: the Principal and all six governors, the Librarian, the
 Product Designer, Legal & Licensing, Safeguarding & DPO, the Security Officer, the
 Teaching Assistant, the Bursar, the Registrar, the Learning Scientist and the Clerk. The
 owner's message was the yes for the VISION amendment, the new licence obligation and the
-three new hosts; the deploy, and a store copy's age rating with the brief in, are held.
+three new hosts, and their later word the deploy; a store copy's age rating with the brief
+in is held.
 
 **The source.** German Wikipedia's *In den Nachrichten*, through the Wikimedia REST feed
 (`feed/featured/<date>`). It is written in German by its editors, under CC BY-SA 4.0, so
@@ -91,15 +94,26 @@ lazy chunks 6.0 and 1.4 KB. The bundle contains no `devseed`, `tagesschau`, `api
 or `anthropic`. Driven in the browser pane at 430×860 and in the Mac app, rebuilt and
 reinstalled, under the real CSP.
 
+**On production.** The header serves `connect-src` with the three Wikimedia hosts and
+Wiktionary, and `img-src 'self' data: blob:`; `/api/tutor` answers 404 where it answered
+405 before the deploy; the legal page names Wikipedia and no publisher. The entry chunk is
+`index-Blm-MP_c.js`, the name `VERCEL=1 npm run build` gave locally. On the SE simulator, a
+Safari copy that had loaded `eab98e1` two minutes earlier showed `3a20f51`'s Themen door
+on its next open, and the brief loaded live under the production header: 414 words, 335
+that Lexi can teach and 35 to look up, with *Autoritarismus* and its Wikidata name in the
+background.
+
 ---
 
 ### 2026-12-12 · Lexi for Mac, the wide desk, and five backlog items
 
-**Built on `redesign/lexi-3`; not deployed.** Board: the Principal ranked the work, the
+**Shipped with the world brief in `3a20f51`** (live 2026-12-12): the wide desk and the five
+backlog items are on the web, and the Mac app builds from `mac/` with `npm run mac`.
+Board: the Principal ranked the work, the
 Head of Trust and School held the shell to *the web is the product*, the commitment-3
 governor ruled on the reminder, and the Lexicographer and the Registrar on the corpus. The
-Reserved parts are held: notarisation and a Developer ID (money), the Mac App Store, the
-tutor's server, and any deploy.
+Reserved parts still held: notarisation and a Developer ID (money) and the Mac App Store.
+The tutor's server went with the tutor.
 
 **Lexi for Mac** (STORES.md, *macOS*). `npm run mac` builds the web for `/`, wraps it in a
 Swift `WKWebView` shell served from `lexi://app`, signs it ad hoc, installs it in

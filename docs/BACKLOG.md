@@ -26,19 +26,20 @@
 > ## Die Welt heute — open work *(2026-12-12)*
 >
 > *The daily world brief replaced the news stories and the tutor on `redesign/lexi-3`
-> (VISION, *Die Welt heute*; CHANGELOG 2026-12-12). Not deployed.*
+> (VISION, *Die Welt heute*; CHANGELOG 2026-12-12). Live as `3a20f51` on 2026-12-12.*
 >
-> 1. **Owner: deploy** (Reserved). Production still runs the stories and `api/tutor.ts`
->    until this branch is merged and deployed. After that deploy, delete the tutor's
+> 1. ~~**Owner: deploy**~~ Done 2026-12-12 (`3a20f51`). **Left for the owner:** delete the tutor's
 >    environment variables (`ANTHROPIC_API_KEY`, `TUTOR_ACCESS_CODE`, `TUTOR_MODEL`) from
 >    the Vercel project and revoke the key at the Anthropic Console. · XS
 > 2. **Owner: a store copy's age rating with the brief in** (Reserved). `briefAvailable()`
 >    keeps it out of store copies, because the 4+ / Everyone estimate assumed no news.
 >    Answer the questionnaires with it in, then change that one function. · S
-> 3. **Drive the brief on the iPhone simulator.** Seen in the browser pane at 430×860 (the
->    slot's invitation, a live edition, a word saved, *In English*, *Done reading*, the
->    Settings card, the Themen door) and in the Mac app under the real CSP. Not yet: the
->    slot's dwell and scroll on a phone, the offline and stale-edition states. · S
+> 3. **Drive the rest of the brief on the iPhone simulator.** Seen in the browser pane at
+>    430×860 (the slot's invitation, a live edition, a word saved, *In English*, *Done
+>    reading*, the Settings card, the Themen door), in the Mac app under the real CSP, and
+>    against production on the SE simulator (the Themen door, a live edition, the meter,
+>    the background with its Wikidata name). Not yet: the slot's dwell and scroll on a
+>    phone, the offline and stale-edition states. · S
 > 4. **A day without a news box.** The featured feed has `news` only for the current
 >    day; a fetch just after midnight UTC, before the box is current, may find none.
 >    `latestKept` then shows the last edition with a stale note. Watch for it in use. · XS
@@ -53,7 +54,8 @@
 >
 > ## The Mac app and the wide screen — open work *(2026-12-12)*
 >
-> *Built on `redesign/lexi-3`, not deployed, not merged (CHANGELOG 2026-12-12).*
+> *Live with the world brief as `3a20f51` (2026-12-12); the Mac app itself is built on the
+> owner's machine (CHANGELOG 2026-12-12).*
 >
 > 1. **Owner: a Developer ID and notarisation** (Reserved, money: the US$99 programme in
 >    STORES.md) before anyone but you installs the Mac app. It is signed ad hoc for this
@@ -478,9 +480,9 @@
 >
 > ## ~~The tutor's owner setup — after 2026-10-04~~
 >
-> *Moot since 2026-12-12: the tutor and `api/tutor.ts` are gone. After the deploy that
-> removes them, delete the environment variables named below from the Vercel project
-> and revoke the key; step 4 still stands.*
+> *Moot since 2026-12-12: the tutor and `api/tutor.ts` are gone, and the deploy that removed
+> them went out the same day (`3a20f51`). Delete the environment variables named below from
+> the Vercel project and revoke the key; step 4 still stands.*
 >
 > The tutor now runs through `api/tutor.ts`. Until these are done it answers "not set
 > up on this server", and everything else in Lexi works.
