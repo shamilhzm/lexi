@@ -47,7 +47,9 @@ Figures from outside Lexi are cited.
 5. **VISION is amended** *(2026-12-12, the owner's yes)*. Its 12,000 line is now about
    30,000, in *Two layers*. The wording is in §8.
 
-**Corpus now:** 11,740 word cards, after this plan's first two batches (45 and 39 cards, §5).
+**Corpus now:** 11,739 word cards, after this plan's first two batches (45 and 39 cards, §5)
+were replayed onto `main` on 2026-12-12. Main then had 11,655: its own merges had taken one
+out since the branch's 11,656.
 
 ---
 

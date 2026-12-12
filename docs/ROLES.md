@@ -231,8 +231,9 @@ research ethics committee.
 disclosed, consented to, and listed on the legal page. This is also the research-ethics
 seat for anything that measures learners.
 
-**Owns.** `public/legal.json` with `lib/legal-page.test.ts`. `AiConsent.tsx` and the
-consent gates for the tutor and for speech. The `?ref=` rule (read only in the host's
+**Owns.** `public/legal.json` with `lib/legal-page.test.ts`. The gates that keep a fetch
+unasked: the brief fetches nothing before the learner first opens it (`lib/brief/`), and
+speech asks first. (The tutor's consent, `AiConsent.tsx`, went with it on 2026-12-12.) The `?ref=` rule (read only in the host's
 logs). The privacy half of BACKEND, which is a proposal.
 
 **Veto.** A new flow of learner data off the device without consent. Telemetry (VISION:
@@ -424,8 +425,8 @@ whether it works offline, and whether it fits the size budget.
 **Duty.** Owns the CSP, the keys, the attack surface of the tutor's server, and the
 supply chain.
 
-**Owns.** `lib/csp.test.ts`. `api/tutor.ts` (with the Teaching Assistant) and
-`lib/tutor-server.test.ts`.
+**Owns.** `lib/csp.test.ts`, which since 2026-12-12 checks the allow-list both ways: no
+host the code does not fetch from. (`api/tutor.ts` and its test went with the tutor.)
 
 **Before you act.**
 - Does the CSP still hold?
@@ -678,17 +679,18 @@ sound back (BACKLOG).
 
 *Real world:* a school librarian and media specialist, who also handles acquisitions.
 
-**Duty.** Owns what the learner reads: stories that the learner's own browser fetches
-from publishers, the dictionary layer, the text scanner, and search. Handles acquisitions
+**Duty.** Owns what the learner reads: *Die Welt heute*, which the learner's own browser
+fetches from Wikimedia, the dictionary layer, the text scanner, and search. Handles acquisitions
 with Legal & Licensing.
 
-**Owns.** `lib/news/`, `components/reader/ArticleLayer.tsx`, `lib/lexicon.ts`,
+**Owns.** `lib/brief/`, `components/brief/`, `lib/reader/`, `lib/lexicon.ts`,
 `views/TextGaps.tsx`, `lib/search.ts`, `lib/coverage.ts`.
 
 **Before you act.**
 - Is the text shipped by Lexi, or fetched by the learner? Lexi ships no one's text.
-- Is the publisher's rate limit respected?
-- Does a story slot carry no `data-word`?
+- Is the source openly licensed and credited (the brief: CC BY-SA), and its rate limit
+  respected?
+- Does a feed slot carry no `data-word`?
 - Is a word Lexi lacks *noted*, and never made up?
 
 ### Classroom Teacher
@@ -709,6 +711,10 @@ this word at this level.
 - Would they know why this word was put in front of them?
 
 ### Teaching Assistant: the optional tutor
+
+*Vacant since 2026-12-12.* The tutor and every file below went when *Die Welt heute*
+replaced it (VISION). A tutor returns only as an open model on the device
+(`docs/LOCAL-AI.md`), and the seat with it. What follows is the record.
 
 *Real world:* a teaching assistant, who supports learning under a teacher's direction
 and never assesses.

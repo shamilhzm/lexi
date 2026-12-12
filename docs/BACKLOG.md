@@ -78,9 +78,10 @@
 >
 > ## The path to 50,000 words — open work *(2026-12-11)*
 >
-> *Plan: `docs/PATH-50K.md`, on branch `docs/path-50k`. The target is about 30,000
+> *Plan: `docs/PATH-50K.md`, merged into `main` 2026-12-12. The target is about 30,000
 > cards, enough to recognise about 50,000 words (VISION, amended 2026-12-12). Phase 1
-> has started: 84 cards landed in two batches (11,740 word cards).*
+> has started: 84 cards landed in two batches, 11,739 word cards once merged into `main`
+> (2026-12-12).*
 >
 > 1. **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
 >    batches). Today `FOCUS.tuning` hides pace and retention, so every learner is on
@@ -96,9 +97,10 @@
 >    what binds a session, and nothing counts a day's reviews. The cost Settings shows
 >    must therefore be per session a day (one, two, three), generated from
 >    `path50k-load.ts`, never typed in. · M
-> 2. **Phase 0: chunk the boot pack** before ~13,900 rows (406.7 of 480 KB gz). This
->    means per-register packs, a persisted list of packs with schedules (never drop a
->    row), `detail/` and inflections by pack, and a `budget.ts` ceiling per pack. · L
+> 2. **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
+>    merge, 2026-12-12). This means per-register packs, a persisted list of packs with
+>    schedules (never drop a row), `detail/` and inflections by pack, and a `budget.ts`
+>    ceiling per pack. · L
 > 3. **Phase 0: home registers in Themen, not units.** The course homes every card at
 >    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
 > 4. **Three gate gaps that cost time on every batch:**

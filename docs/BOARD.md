@@ -89,7 +89,7 @@ Proprietor & Chair of the Board ····· the owner            charter: VISION.
    │  │  ├─ Speech & Listening Teacher
    │  │  ├─ Librarian
    │  │  ├─ Classroom Teacher
-   │  │  └─ Teaching Assistant (the optional tutor)
+   │  │  └─ Teaching Assistant (vacant since the tutor went, 2026-12-12)
    │  └─ Deputy Principal, Pastoral
    │     ├─ Head of Year
    │     ├─ Guidance Counsellor
@@ -158,10 +158,10 @@ A seat in **bold** holds a veto on that row.
 | The scheduler or a session (`session.ts`, FSRS, `buildBriefing`, the budgets) | Timetabler · **Learning Scientist** · Head of Year | — |
 | The feed (`views/Feed.tsx`, `lib/feedSlots.ts`, exposures) | Principal · **Learning Scientist** · Product Designer | — |
 | The course or a film (`data/course.ts`, `src/films/`, `Kurs.tsx`) | Head of Curriculum · Film Director · **Head of German** | skill `lexi-film-authoring` |
-| Stories, the dictionary layer, search, the text scanner | Librarian · Product Designer · **Legal & Licensing** | — |
+| Die Welt heute (`lib/brief/`, `components/brief/`), the dictionary layer, search, the text scanner | Librarian · Product Designer · **Legal & Licensing** | VISION, *Die Welt heute* |
 | Audio, IPA, speech — Lexi is silent since 2026-11-26, so any sound is a VISION change | Speech & Listening Teacher · **Safeguarding & DPO** · Legal & Licensing | VISION, refusal *A closed voice* |
 | The exam room (`views/Exam.tsx`, `views/exam/`, `lib/exam.ts`, `lib/quiz.ts`, `data/exams/`) | **Assessment Lead** · Head of German · Legal & Licensing · Learning Scientist | VISION, *The exam room returns* |
-| The tutor (`lib/ai.ts`, `api/tutor.ts`) | Teaching Assistant · **Safeguarding & DPO** · Security Officer · Bursar | — |
+| A model that reads a learner's text (the tutor and its files went on 2026-12-12; a model returns only on the device) | **Safeguarding & DPO** · Security Officer · Bursar | `docs/LOCAL-AI.md` |
 | Any words a learner reads in the interface | UX Writer · Classroom Teacher · **Clerk** if it states a number or a competence | — |
 | Anything visual: layout, motion, gesture | Creative Director · **Product Designer** · Inclusion Lead · Lesson Study Lead | skill `lexi-persona-drive` |
 | Placement, levels, progress, the streak, reminders | Guidance Counsellor · Head of Year · Learning Scientist | — |

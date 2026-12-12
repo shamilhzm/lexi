@@ -3344,3 +3344,24 @@ owner said yes, `vercel env ls` found no variables in any environment: the tutor
 set up on production. Nothing was harmed, but the to-do sent the owner after something
 that was not there. **Rule:** before a doc gives the owner a step about a live system (a
 variable, a key, a domain, a store record), read that system and write what it holds.
+
+## A repair can already be inside the batch it repairs *(added 2026-12-12)*
+
+Replaying `docs/path-50k`'s batches onto `main`, I told the owner that the branch's merge
+notes skipped a step, the spelling repair `path50k-spelling-02.json`. Its dry run was refused:
+"expect no longer matches the corpus (already fixed, or a stale batch)". The branch had
+corrected the card batch itself after writing it, so the replayed cards already said
+*criticise*. The notes were right and I was wrong. Nothing was harmed, because the
+expect-guard is what refused it. **Rule:** before calling a replay step missing, dry-run it.
+A refusal as already fixed means the batch it repairs was corrected too.
+
+## Another session can merge the branch first *(added 2026-12-12)*
+
+Asked to merge `docs/path-50k`, I replayed its batches onto my branch and committed the
+merge (`9c64ca1`) without fetching. `origin/main` already held `640aa79`: the path's own
+session had merged the same branch, the same way, and deployed it minutes earlier. Both
+merges had the same corpus and code; only four docs differed. Mine was never pushed. It was
+dropped, and my two docs commits were replayed onto `640aa79`. **Rule:** several sessions
+share this repository and its refs. Run `git fetch origin` and read `origin/main` before
+starting a merge, not only before a push.
+
