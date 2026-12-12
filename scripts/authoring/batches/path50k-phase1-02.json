@@ -1,0 +1,665 @@
+[
+  {
+    "term": "fügen",
+    "en": "to fit together, join; to comply, submit (reflexive)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Am Ende musste er sich dem Willen der Mehrheit fügen.",
+        "en": "In the end he had to submit to the will of the majority."
+      },
+      {
+        "de": "Die Steine sind ohne Mörtel ineinander gefügt.",
+        "en": "The stones are fitted into one another without mortar."
+      }
+    ]
+  },
+  {
+    "term": "langjährig",
+    "en": "long-standing, of many years",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Sie ist eine langjährige Freundin der Familie.",
+        "en": "She is a long-standing friend of the family."
+      },
+      {
+        "de": "Nach langjähriger Erfahrung im Ausland kehrte er zurück.",
+        "en": "After many years of experience abroad, he came back."
+      }
+    ]
+  },
+  {
+    "term": "humanitär",
+    "en": "humanitarian",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Global Challenges",
+    "ex": [
+      {
+        "de": "Die Organisation leistet humanitäre Hilfe in Krisengebieten.",
+        "en": "The organisation provides humanitarian aid in crisis areas."
+      },
+      {
+        "de": "Die humanitäre Lage im Land hat sich verschlechtert.",
+        "en": "The humanitarian situation in the country has worsened."
+      }
+    ]
+  },
+  {
+    "term": "unzählig",
+    "en": "countless, innumerable",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Er hat das Lied unzählige Male gehört.",
+        "en": "He has heard the song countless times."
+      },
+      {
+        "de": "Unzählige Menschen warteten vor dem Stadion.",
+        "en": "Countless people were waiting outside the stadium."
+      }
+    ]
+  },
+  {
+    "term": "schwärmen",
+    "en": "to rave (about), have a crush (on); to swarm",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Sie schwärmt von ihrem Urlaub in Portugal.",
+        "en": "She raves about her holiday in Portugal."
+      },
+      {
+        "de": "Als Teenager hat er für eine Sängerin geschwärmt.",
+        "en": "As a teenager he had a crush on a singer."
+      }
+    ]
+  },
+  {
+    "term": "verbauen",
+    "en": "to block, obstruct (by building); to spoil (one's chances)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Urban Planning & Future",
+    "ex": [
+      {
+        "de": "Mit diesem Fehler hat er sich die Zukunft verbaut.",
+        "en": "With this mistake he has ruined his future."
+      },
+      {
+        "de": "Das neue Hochhaus verbaut uns den Blick auf den See.",
+        "en": "The new high-rise blocks our view of the lake."
+      }
+    ]
+  },
+  {
+    "term": "der/die Verbündete",
+    "en": "ally",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Frankreich ist ein enger Verbündeter Deutschlands.",
+        "en": "France is a close ally of Germany."
+      },
+      {
+        "de": "Die Regierung sucht neue Verbündete in Europa.",
+        "en": "The government is looking for new allies in Europe."
+      }
+    ]
+  },
+  {
+    "term": "auswärtig",
+    "en": "foreign, external; from out of town",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Auswärtige Amt warnt vor Reisen in die Region.",
+        "en": "The Federal Foreign Office warns against travel to the region."
+      },
+      {
+        "de": "Viele auswärtige Gäste übernachten im Hotel am Bahnhof.",
+        "en": "Many guests from out of town stay at the hotel by the station."
+      }
+    ]
+  },
+  {
+    "term": "herkömmlich",
+    "en": "conventional, traditional",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Im Vergleich zu herkömmlichen Glühbirnen sparen LED-Lampen viel Strom.",
+        "en": "Compared with conventional light bulbs, LED lamps save a lot of electricity."
+      },
+      {
+        "de": "Das Gemüse wurde auf herkömmliche Weise angebaut.",
+        "en": "The vegetables were grown in the traditional way."
+      }
+    ]
+  },
+  {
+    "term": "ausrücken",
+    "en": "to turn out, be called out (fire brigade, police)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Luck & Accidents",
+    "ex": [
+      {
+        "de": "Die Feuerwehr musste in der Nacht dreimal ausrücken.",
+        "en": "The fire brigade had to turn out three times in the night."
+      },
+      {
+        "de": "Bei Glatteis müssen die Streudienste schon um vier Uhr ausrücken.",
+        "en": "When there is black ice, the gritting crews have to go out as early as four o'clock."
+      }
+    ]
+  },
+  {
+    "term": "glänzen",
+    "en": "to shine, gleam; to excel",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Aesthetic Concepts",
+    "ex": [
+      {
+        "de": "Nach dem Regen glänzte die Straße im Licht der Laternen.",
+        "en": "After the rain the street gleamed in the light of the street lamps."
+      },
+      {
+        "de": "Im Finale glänzte die junge Torhüterin mit mehreren Paraden.",
+        "en": "In the final the young goalkeeper shone with several saves."
+      }
+    ]
+  },
+  {
+    "term": "zurückweisen",
+    "en": "to reject (an accusation, a claim), turn away",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Critique & Rebuttal",
+    "ex": [
+      {
+        "de": "Der Minister will alle Vorwürfe entschieden zurückweisen.",
+        "en": "The minister intends to firmly reject all the accusations."
+      },
+      {
+        "de": "Die Firma weist die Kritik als unbegründet zurück.",
+        "en": "The company rejects the criticism as unfounded."
+      }
+    ]
+  },
+  {
+    "term": "wüst",
+    "en": "wild, chaotic; crude; desolate",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Nach der Party sah die Wohnung wüst aus.",
+        "en": "After the party the flat looked a total mess."
+      },
+      {
+        "de": "Im Netz wurde er wüst beschimpft.",
+        "en": "Online he was viciously insulted."
+      }
+    ]
+  },
+  {
+    "term": "kursieren",
+    "en": "to circulate (rumours, documents)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Im Internet kursieren seit Tagen falsche Gerüchte über den Unfall.",
+        "en": "False rumours about the accident have been circulating online for days."
+      },
+      {
+        "de": "Das Dokument hat schon lange in der Firma kursiert.",
+        "en": "The document has been circulating in the company for a long time."
+      }
+    ]
+  },
+  {
+    "term": "öffentlich-rechtlich",
+    "en": "public-law; public (broadcasting)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Die öffentlich-rechtlichen Sender werden über den Rundfunkbeitrag finanziert.",
+        "en": "The public broadcasters are funded by the broadcasting fee."
+      },
+      {
+        "de": "Die Stiftung ist eine öffentlich-rechtliche Einrichtung.",
+        "en": "The foundation is an institution under public law."
+      }
+    ]
+  },
+  {
+    "term": "flächendeckend",
+    "en": "comprehensive, area-wide, across the whole country",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Das Land will bis 2030 flächendeckend schnelles Internet anbieten.",
+        "en": "The state wants to offer fast internet everywhere by 2030."
+      },
+      {
+        "de": "Eine flächendeckende Versorgung mit Ärzten fehlt auf dem Land.",
+        "en": "Comprehensive access to doctors is lacking in the countryside."
+      }
+    ]
+  },
+  {
+    "term": "immens",
+    "en": "immense, enormous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Kosten für den Neubau sind immens gestiegen.",
+        "en": "The costs of the new building have risen enormously."
+      },
+      {
+        "de": "Das Projekt hat einen immensen Aufwand verursacht.",
+        "en": "The project caused an immense amount of work."
+      }
+    ]
+  },
+  {
+    "term": "fahrlässig",
+    "en": "negligent, careless",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Wer bei Rot über die Ampel fährt, handelt grob fahrlässig.",
+        "en": "Anyone who drives through a red light is acting with gross negligence."
+      },
+      {
+        "de": "Er wurde wegen fahrlässiger Tötung angeklagt.",
+        "en": "He was charged with negligent homicide."
+      }
+    ]
+  },
+  {
+    "term": "enthüllen",
+    "en": "to reveal, expose; to unveil",
+    "pos": "verb",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Die Zeitung enthüllte einen Skandal im Ministerium.",
+        "en": "The newspaper exposed a scandal in the ministry."
+      },
+      {
+        "de": "Am Sonntag wird auf dem Marktplatz ein Denkmal enthüllt.",
+        "en": "On Sunday a monument will be unveiled in the market square."
+      }
+    ]
+  },
+  {
+    "term": "vorführen",
+    "en": "to demonstrate, show, present",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Oral Presentation",
+    "ex": [
+      {
+        "de": "Der Verkäufer führte uns die neue Kaffeemaschine vor.",
+        "en": "The salesman demonstrated the new coffee machine to us."
+      },
+      {
+        "de": "Die Schüler haben ihr Theaterstück den Eltern vorgeführt.",
+        "en": "The pupils performed their play for the parents."
+      }
+    ]
+  },
+  {
+    "term": "rüsten",
+    "en": "to arm; to prepare oneself (for)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Military concepts",
+    "ex": [
+      {
+        "de": "Die Stadt rüstet sich für den Ansturm der Touristen.",
+        "en": "The city is preparing for the rush of tourists."
+      },
+      {
+        "de": "Das Heer war für einen langen Krieg schlecht gerüstet.",
+        "en": "The army was poorly equipped for a long war."
+      }
+    ]
+  },
+  {
+    "term": "das Bußgeld",
+    "en": "fine (for a minor offence, e.g. speeding)",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Für zu schnelles Fahren muss er ein Bußgeld von 100 Euro zahlen.",
+        "en": "For speeding he has to pay a fine of 100 euros."
+      },
+      {
+        "de": "Die Bußgelder für Falschparker wurden erhöht.",
+        "en": "The fines for illegal parking have been raised."
+      }
+    ]
+  },
+  {
+    "term": "vermelden",
+    "en": "to announce, report",
+    "pos": "verb",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Die Polizei konnte am Abend einen ersten Erfolg vermelden.",
+        "en": "In the evening the police were able to report a first success."
+      },
+      {
+        "de": "Das Unternehmen vermeldet einen Rekordgewinn.",
+        "en": "The company is announcing a record profit."
+      }
+    ]
+  },
+  {
+    "term": "schwerwiegend",
+    "en": "serious, grave",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Das war ein schwerwiegender Fehler.",
+        "en": "That was a serious mistake."
+      },
+      {
+        "de": "Die Folgen der Entscheidung sind schwerwiegend.",
+        "en": "The consequences of the decision are grave."
+      }
+    ]
+  },
+  {
+    "term": "der Bube",
+    "en": "jack, knave (in cards); boy (southern German)",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Games",
+    "ex": [
+      {
+        "de": "Er spielte den Buben aus und gewann den Stich.",
+        "en": "He played the jack and won the trick."
+      },
+      {
+        "de": "Der kleine Bube lief seiner Mutter hinterher.",
+        "en": "The little boy ran after his mother."
+      }
+    ]
+  },
+  {
+    "term": "die Blüte",
+    "en": "blossom, flower; heyday",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Im April stehen die Kirschbäume in voller Blüte.",
+        "en": "In April the cherry trees are in full blossom."
+      },
+      {
+        "de": "Die Bienen fliegen von Blüte zu Blüte.",
+        "en": "The bees fly from flower to flower."
+      }
+    ]
+  },
+  {
+    "term": "indigen",
+    "en": "indigenous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Cultural Identity",
+    "ex": [
+      {
+        "de": "Die indigenen Völker Amazoniens kämpfen um ihr Land.",
+        "en": "The indigenous peoples of the Amazon are fighting for their land."
+      },
+      {
+        "de": "Viele indigene Sprachen sind vom Aussterben bedroht.",
+        "en": "Many indigenous languages are threatened with extinction."
+      }
+    ]
+  },
+  {
+    "term": "baldig",
+    "en": "speedy, early (soon to come)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Wir wünschen dir eine baldige Genesung!",
+        "en": "We wish you a speedy recovery!"
+      },
+      {
+        "de": "Die Firma hofft auf eine baldige Einigung mit der Gewerkschaft.",
+        "en": "The company hopes for an early agreement with the union."
+      }
+    ]
+  },
+  {
+    "term": "schlüpfen",
+    "en": "to slip (into, out of); to hatch",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Clothing",
+    "ex": [
+      {
+        "de": "Sie schlüpfte schnell in ihre Jacke und ging hinaus.",
+        "en": "She quickly slipped into her jacket and went out."
+      },
+      {
+        "de": "Gestern sind die Küken geschlüpft.",
+        "en": "The chicks hatched yesterday."
+      }
+    ]
+  },
+  {
+    "term": "die Aufarbeitung",
+    "en": "coming to terms with (the past); review, working through",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Die Aufarbeitung der Vergangenheit dauert bis heute an.",
+        "en": "Coming to terms with the past continues to this day."
+      },
+      {
+        "de": "Eine Kommission soll die Aufarbeitung der Fehler übernehmen.",
+        "en": "A commission is to take on the review of the mistakes."
+      }
+    ]
+  },
+  {
+    "term": "obdachlos",
+    "en": "homeless",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Nach dem Brand waren viele Familien obdachlos.",
+        "en": "After the fire many families were homeless."
+      },
+      {
+        "de": "Im Winter öffnet die Stadt Notunterkünfte für obdachlose Menschen.",
+        "en": "In winter the city opens emergency shelters for homeless people."
+      }
+    ]
+  },
+  {
+    "term": "überschaubar",
+    "en": "manageable, limited; easy to keep track of",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Zahl der Teilnehmer war überschaubar.",
+        "en": "The number of participants was modest."
+      },
+      {
+        "de": "Das Risiko ist überschaubar, wenn man gut plant.",
+        "en": "The risk is manageable if you plan well."
+      }
+    ]
+  },
+  {
+    "term": "befürworten",
+    "en": "to support, advocate, be in favour of",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Opinion",
+    "ex": [
+      {
+        "de": "Die Mehrheit der Bürger befürwortet den Bau der neuen Brücke.",
+        "en": "Most citizens are in favour of building the new bridge."
+      },
+      {
+        "de": "Der Vorschlag wurde vom Ausschuss befürwortet.",
+        "en": "The proposal was endorsed by the committee."
+      }
+    ]
+  },
+  {
+    "term": "neuerlich",
+    "en": "renewed, further, another",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Nach einem neuerlichen Streit trennten sie sich.",
+        "en": "After another quarrel they split up."
+      },
+      {
+        "de": "Die Regierung reagierte auf die neuerliche Kritik.",
+        "en": "The government responded to the renewed criticism."
+      }
+    ]
+  },
+  {
+    "term": "bemängeln",
+    "en": "to criticise, find fault with",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Critique & Rebuttal",
+    "ex": [
+      {
+        "de": "Die Prüfer bemängelten die schlechte Organisation.",
+        "en": "The inspectors criticised the poor organisation."
+      },
+      {
+        "de": "Kunden haben die lange Lieferzeit bemängelt.",
+        "en": "Customers have complained about the long delivery time."
+      }
+    ]
+  },
+  {
+    "term": "ähneln",
+    "en": "to resemble, be similar to",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Intermediate everyday verbs",
+    "ex": [
+      {
+        "de": "Sie ähnelt ihrer Mutter sehr.",
+        "en": "She looks a lot like her mother."
+      },
+      {
+        "de": "Die beiden Fälle ähneln sich in vielen Punkten.",
+        "en": "The two cases are similar in many respects."
+      }
+    ]
+  },
+  {
+    "term": "mangelnd",
+    "en": "lacking, insufficient",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Das Projekt scheiterte an mangelnder Finanzierung.",
+        "en": "The project failed for lack of funding."
+      },
+      {
+        "de": "Viele Betriebe klagen über den mangelnden Nachwuchs.",
+        "en": "Many businesses complain about the shortage of young recruits."
+      }
+    ]
+  },
+  {
+    "term": "überragend",
+    "en": "outstanding, superb",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Die Mannschaft zeigte eine überragende Leistung.",
+        "en": "The team gave an outstanding performance."
+      },
+      {
+        "de": "Ihr Wissen auf diesem Gebiet ist überragend.",
+        "en": "Her knowledge in this field is outstanding."
+      }
+    ]
+  },
+  {
+    "term": "verhängen",
+    "en": "to impose (a penalty, sanctions); to cover (with a cloth)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die EU hat neue Sanktionen gegen das Land verhängt.",
+        "en": "The EU has imposed new sanctions on the country."
+      },
+      {
+        "de": "Der Schiedsrichter hat einen Elfmeter verhängt.",
+        "en": "The referee has awarded a penalty."
+      }
+    ]
+  }
+]

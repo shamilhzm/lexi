@@ -3247,3 +3247,84 @@ else. When the news stories went, the five publisher hosts would have stayed ope
 every test green. **Rule:** a list of permissions is tested both ways, *everything used
 is allowed* and *everything allowed is used* (`allows no host the code does not fetch
 from`).
+
+## A frequency summed over a lemma's forms counts what the forms share *(added 2026-12-11)*
+
+**Believed:** a lemma's frequency could be read by summing Leipzig counts over every
+form Wiktionary lists for it. **True:** four things inflated the sums.
+
+- The auxiliary (*haben*, *sein*) is listed among a verb's forms, so *aufblitzen*
+  read about 3,900 per million.
+- Wiktionary writes "-" for a missing comparative, and "-" is Leipzig rank 13.
+- Homographs credit a rare lemma with a common word: *fasten* got *fast*, *trotzen*
+  got *trotz*.
+- A poem title filed as a name zeroed *Bürgschaft*.
+
+**Rule:** count only letter forms. Never count a form that is another headword or one
+a card already owns. Hand-check the top of every band before trusting it
+(`scripts/corpus/path50k.ts`).
+
+## A repository's licence is its code's, not its data's *(added 2026-12-11)*
+
+**Believed:** the hermitdave subtitle list is MIT (ATTRIBUTIONS §1b, `config.ts`).
+**True:** its README says "MIT License for code. CC-by-sa-4.0 for content." The list is
+content. **Rule:** read a data source's licence where it names the data, not the badge
+on the repository.
+
+## A cap in a plan is modelled as the code applies it *(added 2026-12-11)*
+
+**Believed:** the first draft of PATH-50K said "no scheduler can carry" 50,000 cards
+"at Lexi's caps". It compared an *uncapped* review load with the cap numbers.
+
+**True:**
+
+- The caps are a preference. `store.ts` says so, and `FOCUS.tuning` hides them.
+- What a cap does is throttle intake. Modelled as `buildBriefing` and
+  `SESSION_CEILING` apply it, one default session a day reaches 7,591 cards in ten
+  years, fewer than the corpus already holds.
+- The owner asked the question that found it: "why can't we remove the cap?"
+
+**Rule:** when a plan cites a limit, simulate the limit as the code applies it, then
+say what lifting it costs. A limit compared with an unlimited load answers a question
+nobody asked.
+
+## A batch the gate passed can still fail --strict *(added 2026-12-11)*
+
+**Believed:** a batch that passes `authoring:new` lands clean.
+
+**True:** the gate writes a Singularetantum (*Anonymität*, *Knochenmark*, *Okzident*)
+with a null plural, and `validate --strict` counts a null plural as a warning. Also,
+`new-cards.ts` exits 1 whenever any candidate is rejected, even after a good write, so
+an `&&` chain stops there without a word.
+
+**Rule:** after `--write`, run `fetch-plurals.ts --all` and `fix-authored` before
+validating. Run the landing order as its own command, not chained to the write.
+
+## A background run reports its last command's exit *(added 2026-12-11)*
+
+**Believed:** the notification "completed (exit code 0)" for `npm test > log; echo
+"exit $?" >> log; tail log` meant the suite passed.
+
+**True:** it reported `tail`'s exit. The log's own last line said `exit 1`: four tests
+in two files had failed (*verhängen*'s conjugation, a US spelling). Batch 2 was
+committed with "npm test passes" in its message, and was amended once the suite really
+passed.
+
+**Rule:** before a commit, read the runner's own summary line (`Test Files … passed`)
+or run it in the foreground. Never trust a wrapper's exit code. (Same class as *A pipe
+reports the last command's exit*.)
+
+## A worktree that borrows `node_modules` runs the main checkout's dependencies *(added 2026-12-12)*
+
+**Believed:** the suite passed at 23:57 and failed at 12:35, after a docs-only change,
+so the change broke it.
+
+**True:** this worktree's `node_modules` is a symlink into the main checkout. In
+between, the main line (3a20f51) removed the tutor and `@anthropic-ai/sdk` with it, so
+`tutor-server.test.ts`, still on this branch, could no longer load (`Failed to load url
+@anthropic-ai/sdk`). Nothing in the diff touched it, and a merge onto the main line
+deletes the file.
+
+**Rule:** when a worktree's suite fails on an import, compare its `package.json` with
+the main checkout's before blaming the diff. Report the file that could not load, not
+just the pass count.

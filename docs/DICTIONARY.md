@@ -14,7 +14,7 @@ Lexi should end up as two things that share a search box:
 
 | | What it is | Gate | Size |
 |---|---|---|---|
-| **The corpus** | words Lexi *teaches* — FSRS cards, levels, examples, drills | machine-verified, hard | 6,520 → **~12,000** |
+| **The corpus** | words Lexi *teaches* — FSRS cards, levels, examples, drills | machine-verified, hard | 6,520 → ~12,000; **~30,000** since 2026-12-12 ([PATH-50K](PATH-50K.md)) |
 | **The lexicon** | words Lexi can *look up* — gloss and inflections, nothing else | machine-imported, light | 0 → **~150,000** |
 
 That is the Duden replacement, and it is roughly two days of work rather than
@@ -179,7 +179,9 @@ section, different affordance, different words on screen.
 > matcher rejects a separable verb split across its clause, so several sentences get
 > rewritten per batch. That is the bottleneck.
 
-Target **~12,000 cards**, not 148,000. Two ranked inputs, both already computable:
+Target **~12,000 cards**, not 148,000. *Raised on 2026-12-12, at the owner's direction,
+to about 30,000, and still not 148,000: see [PATH-50K.md](PATH-50K.md) and VISION,
+Two layers.* Two ranked inputs, both already computable:
 
 1. **The 1,511 forms holding half the dark mass** (`corpus:tokencov` prints
    them). Filter out the subtitle noise the current list is full of — `oh, hey,

@@ -1,0 +1,802 @@
+[
+  {
+    "term": "besprühen",
+    "en": "to spray",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Sie besprüht die Pflanzen jeden Morgen mit Wasser.",
+        "en": "She sprays the plants with water every morning."
+      },
+      {
+        "de": "Jemand hat die Wand mit Graffiti besprüht.",
+        "en": "Someone has sprayed graffiti on the wall."
+      }
+    ]
+  },
+  {
+    "term": "verhärten",
+    "en": "to harden",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Fronten zwischen den Parteien haben sich verhärtet.",
+        "en": "The fronts between the parties have hardened."
+      },
+      {
+        "de": "Der Kleber verhärtet in wenigen Minuten.",
+        "en": "The glue hardens in a few minutes."
+      }
+    ]
+  },
+  {
+    "term": "die Dramaturgie",
+    "en": "dramaturgy, dramatic structure",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Die Dramaturgie des Films ist sorgfältig aufgebaut.",
+        "en": "The film's dramatic structure is carefully built."
+      },
+      {
+        "de": "Sie studiert Dramaturgie an der Theaterakademie.",
+        "en": "She studies dramaturgy at the theatre academy."
+      }
+    ]
+  },
+  {
+    "term": "der Feuerlöscher",
+    "en": "fire extinguisher",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "In jeder Küche sollte ein Feuerlöscher hängen.",
+        "en": "There should be a fire extinguisher in every kitchen."
+      },
+      {
+        "de": "Er griff zum Feuerlöscher und löschte die Flammen.",
+        "en": "He grabbed the fire extinguisher and put out the flames."
+      }
+    ]
+  },
+  {
+    "term": "wackelig",
+    "en": "wobbly, shaky",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Der Tisch ist ein bisschen wackelig.",
+        "en": "The table is a bit wobbly."
+      },
+      {
+        "de": "Nach der Grippe war ich noch wackelig auf den Beinen.",
+        "en": "After the flu I was still shaky on my legs."
+      }
+    ]
+  },
+  {
+    "term": "verschiffen",
+    "en": "to ship (by sea)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Die Autos werden von Bremerhaven nach Asien verschifft.",
+        "en": "The cars are shipped from Bremerhaven to Asia."
+      },
+      {
+        "de": "Die Firma verschifft ihre Waren in Containern.",
+        "en": "The company ships its goods in containers."
+      }
+    ]
+  },
+  {
+    "term": "nachtaktiv",
+    "en": "nocturnal",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Eulen sind nachtaktiv.",
+        "en": "Owls are nocturnal."
+      },
+      {
+        "de": "Viele Wüstentiere sind nachtaktiv, weil es tagsüber zu heiß ist.",
+        "en": "Many desert animals are nocturnal because it is too hot during the day."
+      }
+    ]
+  },
+  {
+    "term": "penibel",
+    "en": "meticulous, fussy",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Sie führt penibel Buch über alle Ausgaben.",
+        "en": "She keeps meticulous accounts of all her expenses."
+      },
+      {
+        "de": "Unser Chef ist bei Formularen sehr penibel.",
+        "en": "Our boss is very fussy about forms."
+      }
+    ]
+  },
+  {
+    "term": "alleinig",
+    "en": "sole, exclusive",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Er ist der alleinige Erbe des Hauses.",
+        "en": "He is the sole heir to the house."
+      },
+      {
+        "de": "Die Firma trägt die alleinige Verantwortung für den Schaden.",
+        "en": "The company bears sole responsibility for the damage."
+      }
+    ]
+  },
+  {
+    "term": "triumphieren",
+    "en": "to triumph",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Am Ende triumphierte die Außenseiterin im Finale.",
+        "en": "In the end the underdog triumphed in the final."
+      },
+      {
+        "de": "Die Opposition triumphiert nach dem Wahlsieg.",
+        "en": "The opposition is triumphant after the election victory."
+      }
+    ]
+  },
+  {
+    "term": "systemrelevant",
+    "en": "essential, critical to the system",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "In der Pandemie galten Pflegekräfte als systemrelevant.",
+        "en": "During the pandemic, care workers were considered essential."
+      },
+      {
+        "de": "Die Bank war zu groß und zu systemrelevant, um sie pleitegehen zu lassen.",
+        "en": "The bank was too big and too systemically important to be allowed to fail."
+      }
+    ]
+  },
+  {
+    "term": "einweisen",
+    "en": "to brief, to instruct; to admit (to hospital)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Work",
+    "ex": [
+      {
+        "de": "Die Kollegin weist den neuen Praktikanten in seine Aufgaben ein.",
+        "en": "The colleague briefs the new intern on his tasks."
+      },
+      {
+        "de": "Die Ärztin will den Patienten ins Krankenhaus einweisen.",
+        "en": "The doctor wants to admit the patient to hospital."
+      }
+    ]
+  },
+  {
+    "term": "die Widrigkeit",
+    "en": "adversity",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Trotz aller Widrigkeiten hat sie ihr Studium beendet.",
+        "en": "Despite every adversity, she finished her degree."
+      },
+      {
+        "de": "Das Team kämpfte gegen die Widrigkeiten des Wetters.",
+        "en": "The team battled against the adversities of the weather."
+      }
+    ]
+  },
+  {
+    "term": "entleeren",
+    "en": "to empty",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Bitte entleeren Sie den Papierkorb.",
+        "en": "Please empty the waste-paper basket."
+      },
+      {
+        "de": "Der Tank wird einmal im Monat entleert.",
+        "en": "The tank is emptied once a month."
+      }
+    ]
+  },
+  {
+    "term": "radeln",
+    "en": "to cycle, to bike (informal)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Free time",
+    "ex": [
+      {
+        "de": "Am Wochenende radeln wir an der Elbe entlang.",
+        "en": "At the weekend we cycle along the Elbe."
+      },
+      {
+        "de": "Sie ist heute zur Arbeit geradelt.",
+        "en": "She cycled to work today."
+      }
+    ]
+  },
+  {
+    "term": "der Anrainer",
+    "en": "local resident, neighbour (esp. Austria)",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Urban life",
+    "ex": [
+      {
+        "de": "Die Anrainer beschweren sich über den Lärm der Baustelle.",
+        "en": "The local residents complain about the noise of the building site."
+      },
+      {
+        "de": "Die Straße ist nur für Anrainer freigegeben.",
+        "en": "The road is open to residents only."
+      }
+    ]
+  },
+  {
+    "term": "heruntergekommen",
+    "en": "run-down, dilapidated",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Urban life",
+    "ex": [
+      {
+        "de": "Das Haus ist völlig heruntergekommen.",
+        "en": "The house is completely run-down."
+      },
+      {
+        "de": "Sie wohnten in einem heruntergekommenen Viertel.",
+        "en": "They lived in a run-down neighbourhood."
+      }
+    ]
+  },
+  {
+    "term": "die Anonymität",
+    "en": "anonymity",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Viele Menschen schätzen die Anonymität der Großstadt.",
+        "en": "Many people value the anonymity of the big city."
+      },
+      {
+        "de": "Der Zeuge bat um Anonymität.",
+        "en": "The witness asked for anonymity."
+      }
+    ]
+  },
+  {
+    "term": "schrill",
+    "en": "shrill; loud, garish",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Plötzlich hörten wir einen schrillen Schrei.",
+        "en": "Suddenly we heard a shrill scream."
+      },
+      {
+        "de": "Er trägt gern schrille Farben.",
+        "en": "He likes wearing loud colours."
+      }
+    ]
+  },
+  {
+    "term": "die Götterspeise",
+    "en": "jelly (the dessert)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Zum Nachtisch gibt es grüne Götterspeise.",
+        "en": "For dessert there is green jelly."
+      },
+      {
+        "de": "Die Kinder lieben Götterspeise mit Vanillesoße.",
+        "en": "The children love jelly with custard."
+      }
+    ]
+  },
+  {
+    "term": "die Präparation",
+    "en": "preparation (of a specimen), dissection",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Science concepts",
+    "ex": [
+      {
+        "de": "Die Präparation des Gewebes dauert mehrere Stunden.",
+        "en": "Preparing the tissue takes several hours."
+      },
+      {
+        "de": "Im Anatomiekurs üben die Studierenden die Präparation.",
+        "en": "In the anatomy course the students practise dissection."
+      }
+    ]
+  },
+  {
+    "term": "unterprivilegiert",
+    "en": "underprivileged",
+    "pos": "adjective",
+    "level": "C2",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Das Projekt unterstützt Kinder aus unterprivilegierten Familien.",
+        "en": "The project supports children from underprivileged families."
+      },
+      {
+        "de": "Diese Gruppe ist in vielen Bereichen unterprivilegiert.",
+        "en": "This group is underprivileged in many areas."
+      }
+    ]
+  },
+  {
+    "term": "die Tonart",
+    "en": "key (in music); tone",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Das Stück steht in der Tonart D-Dur.",
+        "en": "The piece is in the key of D major."
+      },
+      {
+        "de": "Er schlug plötzlich eine schärfere Tonart an.",
+        "en": "He suddenly struck a sharper tone."
+      }
+    ]
+  },
+  {
+    "term": "einlagern",
+    "en": "to put into storage, to store",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Wir müssen die Möbel für ein paar Monate einlagern.",
+        "en": "We have to put the furniture into storage for a few months."
+      },
+      {
+        "de": "Kann man Äpfel im Keller einlagern?",
+        "en": "Can you store apples in the cellar?"
+      }
+    ]
+  },
+  {
+    "term": "der Kommerz",
+    "en": "commercialism, commerce",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Viele Fans kritisieren den Kommerz im Profifußball.",
+        "en": "Many fans criticise the commercialism of professional football."
+      },
+      {
+        "de": "Weihnachten ist für ihn nur noch Kommerz.",
+        "en": "To him Christmas is nothing but commercialism now."
+      }
+    ]
+  },
+  {
+    "term": "der Rechtshänder",
+    "en": "right-handed person",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Body",
+    "ex": [
+      {
+        "de": "Die meisten Menschen sind Rechtshänder.",
+        "en": "Most people are right-handed."
+      },
+      {
+        "de": "Als Rechtshänder schreibt er mit der rechten Hand.",
+        "en": "Being right-handed, he writes with his right hand."
+      }
+    ]
+  },
+  {
+    "term": "das Knochenmark",
+    "en": "bone marrow",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Body & health",
+    "ex": [
+      {
+        "de": "Sie hat sich als Spenderin für Knochenmark registrieren lassen.",
+        "en": "She registered as a bone marrow donor."
+      },
+      {
+        "de": "Blutzellen werden im Knochenmark gebildet.",
+        "en": "Blood cells are formed in the bone marrow."
+      }
+    ]
+  },
+  {
+    "term": "die Kuppe",
+    "en": "crest (of a hill); tip (of a finger)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Hinter der Kuppe lag ein kleines Dorf.",
+        "en": "Beyond the crest lay a small village."
+      },
+      {
+        "de": "Er drückte mit der Kuppe des Zeigefingers auf den Knopf.",
+        "en": "He pressed the button with the tip of his index finger."
+      }
+    ]
+  },
+  {
+    "term": "abklappern",
+    "en": "to go round (every place), to do the rounds of",
+    "pos": "verb",
+    "level": "C2",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Wir haben alle Geschäfte in der Stadt abgeklappert.",
+        "en": "We went round every shop in town."
+      },
+      {
+        "de": "Morgen klappere ich die Flohmärkte nach einer Lampe ab.",
+        "en": "Tomorrow I'll do the rounds of the flea markets looking for a lamp."
+      }
+    ]
+  },
+  {
+    "term": "die Veranlassung",
+    "en": "reason, cause; instigation",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Es gibt keine Veranlassung zur Sorge.",
+        "en": "There is no reason for concern."
+      },
+      {
+        "de": "Die Untersuchung wurde auf Veranlassung des Ministers eingeleitet.",
+        "en": "The investigation was launched at the minister's instigation."
+      }
+    ]
+  },
+  {
+    "term": "das Sekret",
+    "en": "secretion",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Body & health",
+    "ex": [
+      {
+        "de": "Die Drüse produziert ein klebriges Sekret.",
+        "en": "The gland produces a sticky secretion."
+      },
+      {
+        "de": "Der Arzt untersucht das Sekret aus der Wunde.",
+        "en": "The doctor examines the discharge from the wound."
+      }
+    ],
+    "gender": "das"
+  },
+  {
+    "term": "vergelten",
+    "en": "to repay, to pay back",
+    "pos": "verb",
+    "level": "C2",
+    "field": "Values & Norms",
+    "ex": [
+      {
+        "de": "Wie kann ich dir das jemals vergelten?",
+        "en": "How can I ever repay you for that?"
+      },
+      {
+        "de": "Er wollte Gleiches mit Gleichem vergelten.",
+        "en": "He wanted to pay back like with like."
+      }
+    ]
+  },
+  {
+    "term": "überhitzen",
+    "en": "to overheat",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Technology",
+    "ex": [
+      {
+        "de": "Der Motor überhitzt bei dieser Hitze schnell.",
+        "en": "The engine overheats quickly in this heat."
+      },
+      {
+        "de": "Experten warnen, dass der Immobilienmarkt überhitzt.",
+        "en": "Experts warn that the property market is overheating."
+      }
+    ]
+  },
+  {
+    "term": "prickeln",
+    "en": "to tingle; to fizz",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Der Sekt prickelt auf der Zunge.",
+        "en": "The sparkling wine fizzes on the tongue."
+      },
+      {
+        "de": "Meine Finger prickeln vor Kälte.",
+        "en": "My fingers are tingling with cold."
+      }
+    ]
+  },
+  {
+    "term": "plädieren",
+    "en": "to plead, to argue (for)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Verteidigung plädierte auf Freispruch.",
+        "en": "The defence pleaded for an acquittal."
+      },
+      {
+        "de": "Viele Experten plädieren für eine Reform des Systems.",
+        "en": "Many experts argue for a reform of the system."
+      }
+    ]
+  },
+  {
+    "term": "etwaig",
+    "en": "any, possible (formal)",
+    "pos": "adjective",
+    "level": "C2",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Etwaige Fragen beantworten wir gern per E-Mail.",
+        "en": "We are happy to answer any questions by email."
+      },
+      {
+        "de": "Bitte melden Sie etwaige Schäden sofort.",
+        "en": "Please report any damage immediately."
+      }
+    ]
+  },
+  {
+    "term": "erschüttern",
+    "en": "to shake; to shock deeply",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Ein Erdbeben erschütterte die Region.",
+        "en": "An earthquake shook the region."
+      },
+      {
+        "de": "Die Nachricht hat uns alle tief erschüttert.",
+        "en": "The news shocked us all deeply."
+      }
+    ]
+  },
+  {
+    "term": "legendär",
+    "en": "legendary",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Seine Partys sind legendär.",
+        "en": "His parties are legendary."
+      },
+      {
+        "de": "Das Konzert war ein legendärer Abend.",
+        "en": "The concert was a legendary evening."
+      }
+    ]
+  },
+  {
+    "term": "medial",
+    "en": "in the media, media (as in media coverage)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Der Fall hat ein großes mediales Echo ausgelöst.",
+        "en": "The case caused a big response in the media."
+      },
+      {
+        "de": "Die Ministerin steht unter starkem medialem Druck.",
+        "en": "The minister is under strong media pressure."
+      }
+    ]
+  },
+  {
+    "term": "missgönnen",
+    "en": "to begrudge",
+    "pos": "verb",
+    "level": "C2",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Sie missgönnt ihrer Schwester den Erfolg.",
+        "en": "She begrudges her sister her success."
+      },
+      {
+        "de": "Ich missgönne dir den Urlaub nicht.",
+        "en": "I don't begrudge you the holiday."
+      }
+    ]
+  },
+  {
+    "term": "die Vorbemerkung",
+    "en": "preliminary remark, preface",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Academic Writing",
+    "ex": [
+      {
+        "de": "In einer kurzen Vorbemerkung erklärt die Autorin ihre Methode.",
+        "en": "In a short preliminary note the author explains her method."
+      },
+      {
+        "de": "Erlauben Sie mir eine Vorbemerkung.",
+        "en": "Allow me a preliminary remark."
+      }
+    ]
+  },
+  {
+    "term": "anfechtbar",
+    "en": "contestable, open to challenge",
+    "pos": "adjective",
+    "level": "C2",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Der Vertrag ist wegen eines Irrtums anfechtbar.",
+        "en": "The contract can be challenged on the grounds of a mistake."
+      },
+      {
+        "de": "Diese These halte ich für durchaus anfechtbar.",
+        "en": "I consider this thesis quite debatable."
+      }
+    ]
+  },
+  {
+    "term": "der Okzident",
+    "en": "the Occident, the West",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Cultural Identity",
+    "ex": [
+      {
+        "de": "Das Buch vergleicht die Kulturen von Orient und Okzident.",
+        "en": "The book compares the cultures of the Orient and the Occident."
+      },
+      {
+        "de": "Im Mittelalter kamen viele Gewürze aus dem Orient in den Okzident.",
+        "en": "In the Middle Ages many spices came from the Orient to the West."
+      }
+    ]
+  },
+  {
+    "term": "unverfroren",
+    "en": "brazen, impudent",
+    "pos": "adjective",
+    "level": "C2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Das ist eine unverfrorene Lüge.",
+        "en": "That is a brazen lie."
+      },
+      {
+        "de": "Er hat mich ganz unverfroren nach meinem Gehalt gefragt.",
+        "en": "He brazenly asked me about my salary."
+      }
+    ]
+  },
+  {
+    "term": "die Beckmesserei",
+    "en": "pedantic fault-finding, nitpicking",
+    "pos": "noun",
+    "level": "C2",
+    "field": "Rhetoric & Debate",
+    "ex": [
+      {
+        "de": "Seine Kritik ist reine Beckmesserei.",
+        "en": "His criticism is pure nitpicking."
+      },
+      {
+        "de": "Ohne Beckmesserei: Der Bericht hat einige Fehler.",
+        "en": "Without nitpicking: the report has a few errors."
+      }
+    ]
+  },
+  {
+    "term": "die Bürgschaft",
+    "en": "guarantee, surety",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Finance & Taxes",
+    "ex": [
+      {
+        "de": "Die Eltern übernahmen die Bürgschaft für den Kredit.",
+        "en": "The parents stood surety for the loan."
+      },
+      {
+        "de": "Der Staat gewährt dem Unternehmen eine Bürgschaft.",
+        "en": "The state grants the company a guarantee."
+      }
+    ]
+  },
+  {
+    "term": "hartherzig",
+    "en": "hard-hearted",
+    "pos": "adjective",
+    "level": "C2",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Wie kann man nur so hartherzig sein?",
+        "en": "How can anyone be so hard-hearted?"
+      },
+      {
+        "de": "Der hartherzige Vermieter kündigte der Familie.",
+        "en": "The hard-hearted landlord gave the family notice."
+      }
+    ]
+  }
+]

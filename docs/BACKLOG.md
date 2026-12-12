@@ -75,6 +75,53 @@
 >
 > ---
 >
+> ## The path to 50,000 words — open work *(2026-12-11)*
+>
+> *Plan: `docs/PATH-50K.md`, on branch `docs/path-50k`. The target is about 30,000
+> cards, enough to recognise about 50,000 words (VISION, amended 2026-12-12). Phase 1
+> has started: 84 cards landed in two batches (11,740 word cards).*
+>
+> 1. **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
+>    batches). Today `FOCUS.tuning` hides pace and retention, so every learner is on
+>    steady. The plan:
+>    - unhide pace and retention (`focus.test.ts` pins `tuning: false`; VISION *Focus*
+>      gets a dated line);
+>    - add an Open pace: 50 new a day, no backlog closure in `freshBudget`, no slice in
+>      `buildBriefing`, sessions still 40 items;
+>    - make Settings say what each pace costs and reaches.
+>
+>    **Found while reading the code:** `PACE.due` slices each *briefing*, not each day.
+>    Opening Üben again serves the next oldest-due slice, so `SESSION_CEILING` (40) is
+>    what binds a session, and nothing counts a day's reviews. The cost Settings shows
+>    must therefore be per session a day (one, two, three), generated from
+>    `path50k-load.ts`, never typed in. · M
+> 2. **Phase 0: chunk the boot pack** before ~13,900 rows (406.7 of 480 KB gz). This
+>    means per-register packs, a persisted list of packs with schedules (never drop a
+>    row), `detail/` and inflections by pack, and a `budget.ts` ceiling per pack. · L
+> 3. **Phase 0: home registers in Themen, not units.** The course homes every card at
+>    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
+> 4. **Three gate gaps that cost time on every batch:**
+>    - It writes a Singularetantum's plural as null, and `validate --strict` fails
+>      (batch 1 needed `fetch-plurals` for three nouns).
+>    - It cannot prove a new verb's irregular past or participle (*wies*,
+>      *zurückgewiesen*, *verhängte*), because a draft has no attested table.
+>    - It sends a reflexive verb (*sich verbünden*) down the phrase check. · M
+> 5. **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
+>    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
+>    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
+> 6. **verify-rulings rows for *Präparation* and *Kommerz*** (no de.wiktionary page),
+>    each citing a source someone consulted. · XS
+> 7. **The hermitdave licence record.** ATTRIBUTIONS §1b and `config.ts` say MIT; the
+>    content is CC BY-SA 4.0. · XS
+> 8. **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
+>    de.wiktionary-only pool** before Phase 4. · M
+> 9. **Phase 1 batches:** ~3,750 more cards from the ≥1 per million band, about 75
+>    batches, now free to pass 12,000 word cards. The next candidates start below
+>    *Protagonist* in the sorted pool. Use the full landing order, with `fetch-plurals`
+>    after `--write`, and read every ownership line. · XL
+>
+> ---
+>
 > ## The next ten, done — open work *(2026-12-01)*
 >
 > *Live as `eab98e1` (2026-12-02; CHANGELOG 2026-12-01).*

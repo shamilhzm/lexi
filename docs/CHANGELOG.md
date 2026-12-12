@@ -11,6 +11,81 @@ it is already built.
 
 ---
 
+### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
+
+**The owner said yes** to the amendment PATH-50K §8 proposed. *Two layers* now says
+the corpus grows past 12,000 toward **about 30,000 cards**, enough to recognise about
+50,000 words once compounds of two cards are counted.
+
+- **The refusal of 148,000 stands, on two grounds now:** nobody could review it, and
+  past about 30,000 a card adds little but itself.
+- **The rules that made 12,000 safe still hold:** every card passes the gate, every
+  batch is read before it lands, the A1–C2 core is produced, and the cards past it are
+  recognised on one clock unless the learner promotes them.
+- *Competing on content volume* is squared with it. The path is verified words in
+  frequency order, reached only with the time a learner gives. It is not units shipped.
+- **One claim was softened.** The proposal said no attested word was left past 30,000.
+  The reach probe counts about 5,100 more lemmas met in Leipzig, each below 0.1 per
+  million, so VISION says "rare" instead.
+- DICTIONARY, the docs README and CLAUDE.md point to PATH-50K.
+- **Batches may now pass 12,000 word cards.** The next limit is the boot pack, which
+  needs chunking before about 13,900 rows.
+- **Still the owner's:** the Open pace (BACKLOG, the 2026-12-11 section, item 1).
+
+### 2026-12-11 · The path to 50,000 words, and its first 84 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
+
+**The plan** (`docs/PATH-50K.md`) answers the owner's ask for a "PhD-level, articulate"
+vocabulary. **The target is about 30,000 cards, enough to recognise about 50,000
+words**, not 50,000 cards.
+
+- **Why 30,000 cards reach 50,000 words.** A probe built the app's matcher over a
+  larger card set and counted what it unlocks. About 25,600 cards (the card-worthy
+  words at 0.1 per million or more) reach 50,888 of the dictionary's 78,605 lexical
+  headwords, once compounds of two cards are counted. Brysbaert et al. (2016) put the
+  highest 5% of educated native speakers at 52,000 lemmas.
+- **The cap, not the corpus, is what limits a learner.** `path50k-load.ts` simulates
+  the session as Lexi builds it. One default session a day (40 items, about 7 minutes)
+  reaches 7,591 cards after ten years. Thirty minutes a day reaches 23,867 after five.
+  The pace setting is hidden (`FOCUS.tuning`), so an Open pace waits for the owner.
+
+**The first batch.** The plan's 48-candidate sample: 46 verified and read, no fact
+errors, **45 landed**.
+
+- **Held back:**
+  - *angleichen* took «Der Film fängt gleich an» from *anfangen* and *gleich*
+    (`corpus:ownership`); it waits for a matcher fix;
+  - *Präparation* and *Kommerz* have no de.wiktionary page.
+- **Repaired:** *Anonymität*, *Knochenmark* and *Okzident* reached `vocab.json` with no
+  plural and failed `validate --strict`. They took "nur Singular" from de.wiktionary
+  through `fetch-plurals` and `fix-authored`.
+
+**Result:**
+
+- `validate --strict` PASS: 0 errors, 0 warnings.
+- Ownership: 7 tokens moved, 0 taken from an old card.
+- `npm test`: 121 files, 3,361 tests pass.
+- The course homed every new card unchanged.
+- 11,701 word cards.
+
+**The second batch**, the first from Phase 1's band (≥1 per million): 40 drafted, **39
+landed**.
+
+- Four examples were rewritten into forms the gate can prove. A draft verb has no
+  attested table, so *wies … zurück*, *zurückgewiesen*, *verhängte* and a split
+  *rückten … aus* went unproven.
+- *sich verbünden* waits: the gate sends a reflexive term down the phrase check.
+- *der/die Verbündete* took "die Verbündeten" from de.wiktionary.
+- Ownership moved 27 tokens. Both moves from an old card are corrections (*zurück*
+  and *die Weise* had held two sentences of *zurückweisen*).
+- The suite then failed twice, and both were fixed:
+  - the conjugator gave *verhängen* the intransitive *hing*/*gehangen* of *hängen*,
+    so it now has its own weak table, as *aufhängen* does;
+  - a gloss and a translation said *criticize*, now British *criticise*.
+- `npm test`: 121 files, 3,364 tests pass.
+- 11,740 word cards.
+
+---
+
 ### 2026-12-12 · Die Welt heute: a daily world brief replaces the news stories and the tutor
 
 **Live as `3a20f51`** (2026-12-12, built 11:35:23Z). It was pushed to `main` on the
