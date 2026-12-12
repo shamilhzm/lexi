@@ -1,0 +1,10 @@
+[
+  {
+    "id": "voc:C1:die Normalität",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Normalität"
+  }
+]

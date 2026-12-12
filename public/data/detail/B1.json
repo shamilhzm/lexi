@@ -8215,6 +8215,20 @@
       }
     ]
   },
+  "voc:B1:das Schnäppchen": {
+    "ex": [
+      {
+        "de": "Diese Jacke war ein echtes Schnäppchen.",
+        "en": "This jacket was a real bargain.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Schlussverkauf kann man viele Schnäppchen machen.",
+        "en": "You can pick up lots of bargains in the sales.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Schreiben": {
     "def": "A formal written message or document.",
     "ex": [
@@ -17778,6 +17792,20 @@
         "de": "Der Sozialstaat steht und fällt mit der Solidarität seiner Bürger.",
         "en": "The welfare state stands or falls with the solidarity of its citizens.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:der Spargel": {
+    "ex": [
+      {
+        "de": "Im Mai gibt es frischen Spargel.",
+        "en": "In May there is fresh asparagus.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Weißer Spargel ist in Deutschland sehr beliebt.",
+        "en": "White asparagus is very popular in Germany.",
+        "lvl": "B1"
       }
     ]
   },

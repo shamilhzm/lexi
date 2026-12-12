@@ -1,0 +1,1178 @@
+[
+  {
+    "term": "übergreifen",
+    "en": "to spread (to) (of fire, unrest or a crisis)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Das Feuer könnte auf die Nachbarhäuser übergreifen.",
+        "en": "The fire could spread to the neighbouring houses."
+      },
+      {
+        "de": "Experten befürchten, dass die Krise auf andere Länder übergreifen wird.",
+        "en": "Experts fear that the crisis will spread to other countries."
+      }
+    ],
+    "ipa": "ˈyːbɐˌɡʁaɪ̯fn̩"
+  },
+  {
+    "term": "viral",
+    "en": "viral (caused by a virus; spreading fast online)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Social Networks",
+    "ex": [
+      {
+        "de": "Das Video ging innerhalb weniger Stunden viral.",
+        "en": "The video went viral within a few hours."
+      },
+      {
+        "de": "Der Arzt vermutet eine virale Infektion.",
+        "en": "The doctor suspects a viral infection."
+      }
+    ]
+  },
+  {
+    "term": "die Vorrunde",
+    "en": "preliminary round, group stage",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Die Mannschaft ist schon in der Vorrunde ausgeschieden.",
+        "en": "The team was knocked out in the group stage."
+      },
+      {
+        "de": "In der Vorrunde spielen vier Teams in jeder Gruppe.",
+        "en": "In the preliminary round, four teams play in each group."
+      }
+    ]
+  },
+  {
+    "term": "zurückblicken",
+    "en": "to look back (on)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Life Stages",
+    "ex": [
+      {
+        "de": "Der Verein kann auf eine lange Geschichte zurückblicken.",
+        "en": "The club can look back on a long history."
+      },
+      {
+        "de": "Im Alter möchte man zufrieden auf sein Leben zurückblicken.",
+        "en": "In old age you want to be able to look back on your life with contentment."
+      }
+    ]
+  },
+  {
+    "term": "dual",
+    "en": "two-track, combining two systems (e.g. work and college)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "School & Education System",
+    "ex": [
+      {
+        "de": "Sie macht eine duale Ausbildung bei einer Bank.",
+        "en": "She is doing a work-and-college apprenticeship at a bank."
+      },
+      {
+        "de": "Das duale Studium verbindet Hochschule und Praxis.",
+        "en": "A dual degree combines university study with work experience."
+      }
+    ]
+  },
+  {
+    "term": "die Einlage",
+    "en": "deposit; insole; interlude, extra act",
+    "pos": "noun",
+    "level": "C1",
+    "field": "At the bank",
+    "ex": [
+      {
+        "de": "Die Einlagen der Sparer sind bis 100.000 Euro gesichert.",
+        "en": "Savers' deposits are protected up to 100,000 euros."
+      },
+      {
+        "de": "Der Clown sorgte in der Pause für eine lustige Einlage.",
+        "en": "The clown provided a funny interlude during the break."
+      }
+    ]
+  },
+  {
+    "term": "der Einmarsch",
+    "en": "invasion; entry, march-in",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Military concepts",
+    "ex": [
+      {
+        "de": "Der Einmarsch der Truppen begann im Morgengrauen.",
+        "en": "The invasion by the troops began at dawn."
+      },
+      {
+        "de": "Beim Einmarsch der Mannschaften jubelten die Fans.",
+        "en": "The fans cheered as the teams walked out."
+      }
+    ]
+  },
+  {
+    "term": "glänzend",
+    "en": "shining, glossy; brilliant, excellent",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Er hat eine glänzende Rede gehalten.",
+        "en": "He gave a brilliant speech."
+      },
+      {
+        "de": "Das Pferd hat ein glänzendes schwarzes Fell.",
+        "en": "The horse has a glossy black coat."
+      }
+    ]
+  },
+  {
+    "term": "nachlegen",
+    "en": "to put more on (a fire); to follow up, up the ante",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Intermediate everyday verbs",
+    "ex": [
+      {
+        "de": "Kannst du bitte noch etwas Holz nachlegen?",
+        "en": "Could you put some more wood on, please?"
+      },
+      {
+        "de": "Die Konkurrenz hat mit einem günstigeren Angebot nachgelegt.",
+        "en": "The competition has followed up with a cheaper offer."
+      }
+    ]
+  },
+  {
+    "term": "schlichtweg",
+    "en": "simply, quite simply, downright",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Adverbs",
+    "ex": [
+      {
+        "de": "Das ist schlichtweg falsch.",
+        "en": "That is simply wrong."
+      },
+      {
+        "de": "Uns fehlt schlichtweg die Zeit.",
+        "en": "We quite simply don't have the time."
+      }
+    ]
+  },
+  {
+    "term": "abwickeln",
+    "en": "to handle, process (a transaction); to wind up (a company)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Die Bank soll die Zahlung bis Freitag abwickeln.",
+        "en": "The bank is to process the payment by Friday."
+      },
+      {
+        "de": "Der Insolvenzverwalter wird die Firma abwickeln.",
+        "en": "The administrator will wind up the company."
+      }
+    ]
+  },
+  {
+    "term": "entsenden",
+    "en": "to send, dispatch (delegates, troops)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die UN will Beobachter in die Region entsenden.",
+        "en": "The UN wants to send observers to the region."
+      },
+      {
+        "de": "Jedes Land entsendet zwei Vertreter in den Ausschuss.",
+        "en": "Each country sends two representatives to the committee."
+      }
+    ]
+  },
+  {
+    "term": "das Gefährt",
+    "en": "vehicle, contraption (often an unusual one)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Mit diesem alten Gefährt fährt er jeden Tag zur Arbeit.",
+        "en": "He drives to work every day in this old contraption."
+      },
+      {
+        "de": "Beim Umzug fuhren die seltsamsten Gefährte durch die Stadt.",
+        "en": "The strangest vehicles drove through the town in the parade."
+      }
+    ]
+  },
+  {
+    "term": "das Geschehnis",
+    "en": "event, occurrence",
+    "pos": "noun",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Die Polizei rekonstruiert die Geschehnisse der Nacht.",
+        "en": "The police are reconstructing the events of the night."
+      },
+      {
+        "de": "Das Buch erzählt von den Geschehnissen des Krieges.",
+        "en": "The book tells of the events of the war."
+      }
+    ]
+  },
+  {
+    "term": "die Normalität",
+    "en": "normality",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Viele Menschen sehnen sich nach Normalität.",
+        "en": "Many people long for normality."
+      },
+      {
+        "de": "Langsam kehrt in der Stadt wieder Normalität ein.",
+        "en": "Normality is slowly returning to the city."
+      }
+    ]
+  },
+  {
+    "term": "planmäßig",
+    "en": "scheduled; according to plan, on schedule",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Travel & Transport",
+    "ex": [
+      {
+        "de": "Der Zug fährt planmäßig um 9:15 Uhr ab.",
+        "en": "The train is scheduled to leave at 9.15."
+      },
+      {
+        "de": "Die Bauarbeiten verlaufen planmäßig.",
+        "en": "The building work is going according to plan."
+      }
+    ]
+  },
+  {
+    "term": "die Verlegung",
+    "en": "transfer, relocation; postponement; laying (of cables)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Eine Verlegung des Termins ist leider nicht möglich.",
+        "en": "Unfortunately it isn't possible to move the appointment."
+      },
+      {
+        "de": "Die Verlegung der Patienten in ein anderes Krankenhaus dauerte Stunden.",
+        "en": "Transferring the patients to another hospital took hours."
+      }
+    ]
+  },
+  {
+    "term": "durchwachsen",
+    "en": "mixed, so-so; streaky (of bacon)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Das Wetter war im Urlaub eher durchwachsen.",
+        "en": "The weather on holiday was rather mixed."
+      },
+      {
+        "de": "Die Bilanz der Saison fällt durchwachsen aus.",
+        "en": "The season's record is mixed."
+      }
+    ]
+  },
+  {
+    "term": "die Exekutive",
+    "en": "the executive (branch of government)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Democratic Structures",
+    "ex": [
+      {
+        "de": "Die Exekutive setzt die Gesetze um.",
+        "en": "The executive implements the laws."
+      },
+      {
+        "de": "Legislative, Exekutive und Judikative sind voneinander getrennt.",
+        "en": "The legislature, the executive and the judiciary are separate from one another."
+      }
+    ]
+  },
+  {
+    "term": "der Amtsantritt",
+    "en": "taking office, start of a term of office",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Kurz nach seinem Amtsantritt reiste der Präsident nach Paris.",
+        "en": "Shortly after taking office, the president travelled to Paris."
+      },
+      {
+        "de": "Seit ihrem Amtsantritt hat sich vieles verändert.",
+        "en": "A lot has changed since she took office."
+      }
+    ]
+  },
+  {
+    "term": "klarmachen",
+    "en": "to make clear, get across (to someone); to arrange, sort out (informal)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Communication",
+    "ex": [
+      {
+        "de": "Ich habe ihm klargemacht, dass das so nicht geht.",
+        "en": "I made it clear to him that this won't do."
+      },
+      {
+        "de": "Das musst du ihr unbedingt klarmachen.",
+        "en": "You absolutely have to make that clear to her."
+      }
+    ]
+  },
+  {
+    "term": "attestieren",
+    "en": "to certify (in writing); to credit (someone with)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Doctor & patient",
+    "ex": [
+      {
+        "de": "Der Arzt attestierte ihr eine Grippe.",
+        "en": "The doctor certified that she had flu."
+      },
+      {
+        "de": "Experten attestieren dem Projekt großes Potenzial.",
+        "en": "Experts credit the project with great potential."
+      }
+    ]
+  },
+  {
+    "term": "rasten",
+    "en": "to rest, take a break (on a journey or hike)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Travel",
+    "ex": [
+      {
+        "de": "Nach drei Stunden Wanderung rasteten wir an einem See.",
+        "en": "After a three-hour hike we rested by a lake."
+      },
+      {
+        "de": "Wer rastet, der rostet.",
+        "en": "If you rest, you rust."
+      }
+    ]
+  },
+  {
+    "term": "das Schnäppchen",
+    "en": "bargain",
+    "pos": "noun",
+    "level": "B1",
+    "field": "Money & shopping",
+    "ex": [
+      {
+        "de": "Diese Jacke war ein echtes Schnäppchen.",
+        "en": "This jacket was a real bargain."
+      },
+      {
+        "de": "Im Schlussverkauf kann man viele Schnäppchen machen.",
+        "en": "You can pick up lots of bargains in the sales."
+      }
+    ]
+  },
+  {
+    "term": "schwanken",
+    "en": "to sway; to fluctuate; to waver",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Die Preise für Gemüse schwanken stark.",
+        "en": "Vegetable prices fluctuate a great deal."
+      },
+      {
+        "de": "Er schwankt noch zwischen zwei Angeboten.",
+        "en": "He is still wavering between two offers."
+      }
+    ]
+  },
+  {
+    "term": "dazugehörig",
+    "en": "associated, accompanying, that goes with it",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Das Handy und das dazugehörige Ladekabel liegen auf dem Tisch.",
+        "en": "The phone and the charging cable that goes with it are on the table."
+      },
+      {
+        "de": "Bitte schicken Sie den Antrag mit den dazugehörigen Unterlagen.",
+        "en": "Please send the application with the accompanying documents."
+      }
+    ]
+  },
+  {
+    "term": "die Diktatur",
+    "en": "dictatorship",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Das Land war jahrzehntelang eine Diktatur.",
+        "en": "The country was a dictatorship for decades."
+      },
+      {
+        "de": "Viele Menschen flohen vor der Diktatur.",
+        "en": "Many people fled the dictatorship."
+      }
+    ]
+  },
+  {
+    "term": "die Legislaturperiode",
+    "en": "legislative period, parliamentary term",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Democratic Structures",
+    "ex": [
+      {
+        "de": "Eine Legislaturperiode dauert in Deutschland vier Jahre.",
+        "en": "In Germany a parliamentary term lasts four years."
+      },
+      {
+        "de": "Das Gesetz soll noch in dieser Legislaturperiode kommen.",
+        "en": "The law is to come in during this parliamentary term."
+      }
+    ]
+  },
+  {
+    "term": "mittendrin",
+    "en": "right in the middle (of it)",
+    "pos": "adverb",
+    "level": "B2",
+    "field": "Adverbs",
+    "ex": [
+      {
+        "de": "Wir waren mittendrin im Geschehen.",
+        "en": "We were right in the middle of the action."
+      },
+      {
+        "de": "Er hörte mittendrin auf zu lesen.",
+        "en": "He stopped reading halfway through."
+      }
+    ]
+  },
+  {
+    "term": "einläuten",
+    "en": "to ring in; to herald, usher in",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Festivals & customs",
+    "ex": [
+      {
+        "de": "Die Kirchenglocken werden das Fest um zehn Uhr einläuten.",
+        "en": "The church bells will ring in the festival at ten o'clock."
+      },
+      {
+        "de": "Diese Entscheidung könnte eine neue Ära einläuten.",
+        "en": "This decision could herald a new era."
+      }
+    ]
+  },
+  {
+    "term": "massenhaft",
+    "en": "masses of, in huge numbers",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Im Sommer gibt es hier massenhaft Mücken.",
+        "en": "In summer there are masses of mosquitoes here."
+      },
+      {
+        "de": "Nach dem Sturm lagen massenhaft Äste auf der Straße.",
+        "en": "After the storm there were branches all over the road."
+      }
+    ]
+  },
+  {
+    "term": "mehrjährig",
+    "en": "of several years, lasting several years; perennial",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Sie hat mehrjährige Berufserfahrung im Ausland.",
+        "en": "She has several years' professional experience abroad."
+      },
+      {
+        "de": "Lavendel ist eine mehrjährige Pflanze.",
+        "en": "Lavender is a perennial plant."
+      }
+    ]
+  },
+  {
+    "term": "die Nötigung",
+    "en": "coercion, duress",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Er wurde wegen Nötigung angezeigt.",
+        "en": "He was reported to the police for coercion."
+      },
+      {
+        "de": "Dichtes Auffahren kann als Nötigung gelten.",
+        "en": "Tailgating can count as coercion."
+      }
+    ]
+  },
+  {
+    "term": "ratsam",
+    "en": "advisable",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Opinion",
+    "ex": [
+      {
+        "de": "Es ist ratsam, früh zu buchen.",
+        "en": "It is advisable to book early."
+      },
+      {
+        "de": "Bei hohem Fieber ist es ratsam, zum Arzt zu gehen.",
+        "en": "With a high temperature, it is advisable to see a doctor."
+      }
+    ]
+  },
+  {
+    "term": "der Rückhalt",
+    "en": "backing, support",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & Society",
+    "ex": [
+      {
+        "de": "Die Kanzlerin hat breiten Rückhalt in der Partei.",
+        "en": "The chancellor has broad backing in the party."
+      },
+      {
+        "de": "Ihre Familie gibt ihr großen Rückhalt.",
+        "en": "Her family gives her a lot of support."
+      }
+    ]
+  },
+  {
+    "term": "schreiten",
+    "en": "to stride, walk (solemnly); to proceed (to)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Intermediate everyday verbs",
+    "ex": [
+      {
+        "de": "Jetzt müssen wir zur Tat schreiten.",
+        "en": "Now we must take action."
+      },
+      {
+        "de": "Langsam schreiten die Gäste über den roten Teppich.",
+        "en": "The guests walk slowly along the red carpet."
+      }
+    ]
+  },
+  {
+    "term": "der Spargel",
+    "en": "asparagus",
+    "pos": "noun",
+    "level": "B1",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Im Mai gibt es frischen Spargel.",
+        "en": "In May there is fresh asparagus."
+      },
+      {
+        "de": "Weißer Spargel ist in Deutschland sehr beliebt.",
+        "en": "White asparagus is very popular in Germany."
+      }
+    ],
+    "gender": "der"
+  },
+  {
+    "term": "verlosen",
+    "en": "to raffle, give away in a prize draw",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Leisure",
+    "ex": [
+      {
+        "de": "Wir verlosen drei Karten für das Konzert.",
+        "en": "We are giving away three tickets for the concert in a prize draw."
+      },
+      {
+        "de": "Unter allen Teilnehmern wird ein Fahrrad verlost.",
+        "en": "A bicycle will be raffled among all participants."
+      }
+    ]
+  },
+  {
+    "term": "der Vorreiter",
+    "en": "pioneer, trailblazer, front runner",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sustainability Policy",
+    "ex": [
+      {
+        "de": "Dänemark gilt als Vorreiter bei der Windenergie.",
+        "en": "Denmark is seen as a pioneer in wind energy."
+      },
+      {
+        "de": "Das Unternehmen war ein Vorreiter der Digitalisierung.",
+        "en": "The company was a trailblazer in digitalisation."
+      }
+    ]
+  },
+  {
+    "term": "das Heizöl",
+    "en": "heating oil",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "Der Preis für Heizöl ist stark gestiegen.",
+        "en": "The price of heating oil has risen sharply."
+      },
+      {
+        "de": "Wir heizen unser Haus noch mit Heizöl.",
+        "en": "We still heat our house with oil."
+      }
+    ]
+  },
+  {
+    "term": "materiell",
+    "en": "material; financial",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Values & Norms",
+    "ex": [
+      {
+        "de": "Materielle Dinge sind ihm nicht wichtig.",
+        "en": "Material things aren't important to him."
+      },
+      {
+        "de": "Der materielle Schaden ist groß.",
+        "en": "The material damage is considerable."
+      }
+    ]
+  },
+  {
+    "term": "nachlesen",
+    "en": "to look up, read up on",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Learning Languages",
+    "ex": [
+      {
+        "de": "Die Regeln kann man auf der Website nachlesen.",
+        "en": "You can read up on the rules on the website."
+      },
+      {
+        "de": "Er liest jedes unbekannte Wort im Wörterbuch nach.",
+        "en": "He looks up every unfamiliar word in the dictionary."
+      }
+    ]
+  },
+  {
+    "term": "der Putsch",
+    "en": "coup (d'état), putsch",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Military concepts",
+    "ex": [
+      {
+        "de": "Das Militär hat einen Putsch versucht.",
+        "en": "The military attempted a coup."
+      },
+      {
+        "de": "Nach dem Putsch wurde der Präsident verhaftet.",
+        "en": "After the coup the president was arrested."
+      }
+    ]
+  },
+  {
+    "term": "der Straftäter",
+    "en": "offender, criminal",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Der Straftäter wurde zu fünf Jahren Haft verurteilt.",
+        "en": "The offender was sentenced to five years in prison."
+      },
+      {
+        "de": "Jugendliche Straftäter sollen eine zweite Chance bekommen.",
+        "en": "Young offenders should get a second chance."
+      }
+    ]
+  },
+  {
+    "term": "beschmieren",
+    "en": "to smear; to daub, deface (with graffiti)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Living & City Life",
+    "ex": [
+      {
+        "de": "Unbekannte haben die Wand mit Parolen beschmiert.",
+        "en": "Persons unknown have daubed slogans on the wall."
+      },
+      {
+        "de": "Das Kind hat sich das Gesicht mit Schokolade beschmiert.",
+        "en": "The child has smeared chocolate all over its face."
+      }
+    ]
+  },
+  {
+    "term": "fünfstellig",
+    "en": "five-figure",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Numbers",
+    "ex": [
+      {
+        "de": "Der Schaden liegt im fünfstelligen Bereich.",
+        "en": "The damage runs to five figures."
+      },
+      {
+        "de": "Das Auto hat einen fünfstelligen Betrag gekostet.",
+        "en": "The car cost a five-figure sum."
+      }
+    ]
+  },
+  {
+    "term": "der Monarch",
+    "en": "monarch",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Der Monarch hat kaum politische Macht.",
+        "en": "The monarch has hardly any political power."
+      },
+      {
+        "de": "Viele Monarchen Europas kamen zur Hochzeit.",
+        "en": "Many of Europe's monarchs came to the wedding."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "sachverständig",
+    "en": "expert, competent",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Das Gericht holte ein sachverständiges Gutachten ein.",
+        "en": "The court obtained an expert opinion."
+      },
+      {
+        "de": "Wir brauchen eine sachverständige Beratung.",
+        "en": "We need expert advice."
+      }
+    ]
+  },
+  {
+    "term": "der Verbund",
+    "en": "association, network, alliance",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Die Kliniken arbeiten im Verbund.",
+        "en": "The hospitals work together as a network."
+      },
+      {
+        "de": "Mehrere Schulen bilden einen Verbund.",
+        "en": "Several schools form an association."
+      }
+    ]
+  },
+  {
+    "term": "begutachten",
+    "en": "to assess, examine, appraise",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Real Estate & Moving",
+    "ex": [
+      {
+        "de": "Ein Experte begutachtet den Schaden.",
+        "en": "An expert is assessing the damage."
+      },
+      {
+        "de": "Die Wohnung wurde vor dem Kauf genau begutachtet.",
+        "en": "The flat was carefully examined before it was bought."
+      }
+    ]
+  },
+  {
+    "term": "einhergehen",
+    "en": "to go hand in hand (with), be accompanied (by)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Academic Writing",
+    "ex": [
+      {
+        "de": "Steigende Preise können mit sinkender Kaufkraft einhergehen.",
+        "en": "Rising prices can go hand in hand with falling purchasing power."
+      },
+      {
+        "de": "Diese Krankheit kann mit hohem Fieber einhergehen.",
+        "en": "This illness can be accompanied by a high temperature."
+      }
+    ]
+  },
+  {
+    "term": "errechnen",
+    "en": "to calculate, work out",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Numbers",
+    "ex": [
+      {
+        "de": "Die Forscher errechneten einen Anstieg von fünf Prozent.",
+        "en": "The researchers calculated an increase of five per cent."
+      },
+      {
+        "de": "Die Kosten lassen sich leicht errechnen.",
+        "en": "The costs are easy to work out."
+      }
+    ]
+  },
+  {
+    "term": "feministisch",
+    "en": "feminist",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Sie schreibt für eine feministische Zeitschrift.",
+        "en": "She writes for a feminist magazine."
+      },
+      {
+        "de": "Die Regierung verfolgt eine feministische Außenpolitik.",
+        "en": "The government pursues a feminist foreign policy."
+      }
+    ]
+  },
+  {
+    "term": "der Hauptdarsteller",
+    "en": "lead actor, star",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Literature & Film",
+    "ex": [
+      {
+        "de": "Der Hauptdarsteller hat einen Preis gewonnen.",
+        "en": "The lead actor has won an award."
+      },
+      {
+        "de": "Die beiden Hauptdarsteller sind privat ein Paar.",
+        "en": "The two stars are a couple in real life."
+      }
+    ]
+  },
+  {
+    "term": "hauseigen",
+    "en": "in-house, (its) own",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Das Hotel hat einen hauseigenen Strand.",
+        "en": "The hotel has its own beach."
+      },
+      {
+        "de": "Die Firma nutzt eine hauseigene Software.",
+        "en": "The company uses in-house software."
+      }
+    ]
+  },
+  {
+    "term": "hinschauen",
+    "en": "to look (closely), pay attention",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Civic Courage",
+    "ex": [
+      {
+        "de": "Wir müssen genauer hinschauen.",
+        "en": "We need to look more closely."
+      },
+      {
+        "de": "Bei Gewalt darf man nicht wegsehen, man muss hinschauen.",
+        "en": "When there is violence, you mustn't look away; you have to pay attention."
+      }
+    ]
+  },
+  {
+    "term": "das Novum",
+    "en": "novelty, first (something never seen before)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Eine Frau an der Spitze der Partei ist ein Novum.",
+        "en": "A woman at the head of the party is a first."
+      },
+      {
+        "de": "Das ist ein Novum in der Geschichte des Vereins.",
+        "en": "That is unprecedented in the club's history."
+      }
+    ]
+  },
+  {
+    "term": "diskriminieren",
+    "en": "to discriminate (against)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Niemand darf wegen seiner Herkunft diskriminiert werden.",
+        "en": "No one may be discriminated against because of their origins."
+      },
+      {
+        "de": "Die neue Regel diskriminiert ältere Bewerber.",
+        "en": "The new rule discriminates against older applicants."
+      }
+    ]
+  },
+  {
+    "term": "der Europameister",
+    "en": "European champion",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Spanien wurde 2024 Europameister.",
+        "en": "Spain became European champions in 2024."
+      },
+      {
+        "de": "Die Europameister wurden in Madrid gefeiert.",
+        "en": "The European champions were celebrated in Madrid."
+      }
+    ]
+  },
+  {
+    "term": "human",
+    "en": "humane",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Ethical Concepts",
+    "ex": [
+      {
+        "de": "Die Geflüchteten müssen human behandelt werden.",
+        "en": "The refugees must be treated humanely."
+      },
+      {
+        "de": "Die Gewerkschaft fordert humane Arbeitsbedingungen.",
+        "en": "The union is demanding humane working conditions."
+      }
+    ]
+  },
+  {
+    "term": "innenpolitisch",
+    "en": "domestic political, in domestic politics",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Regierung steht innenpolitisch unter Druck.",
+        "en": "The government is under pressure at home."
+      },
+      {
+        "de": "Das ist vor allem eine innenpolitische Frage.",
+        "en": "That is above all a question of domestic politics."
+      }
+    ]
+  },
+  {
+    "term": "die Annäherung",
+    "en": "rapprochement; convergence, coming closer",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Zwischen den beiden Ländern gibt es eine vorsichtige Annäherung.",
+        "en": "There is a cautious rapprochement between the two countries."
+      },
+      {
+        "de": "Die Gespräche brachten keine Annäherung der Standpunkte.",
+        "en": "The talks brought the positions no closer."
+      }
+    ]
+  },
+  {
+    "term": "das Unverständnis",
+    "en": "incomprehension, lack of understanding",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Die Entscheidung stieß auf großes Unverständnis.",
+        "en": "The decision met with widespread incomprehension."
+      },
+      {
+        "de": "Viele Bürger reagierten mit Unverständnis.",
+        "en": "Many citizens reacted with incomprehension."
+      }
+    ]
+  },
+  {
+    "term": "verweilen",
+    "en": "to linger, stay (a while)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Leisure",
+    "ex": [
+      {
+        "de": "Wir verweilten noch eine Stunde am Strand.",
+        "en": "We lingered on the beach for another hour."
+      },
+      {
+        "de": "Lassen Sie uns kurz bei diesem Gedanken verweilen.",
+        "en": "Let us dwell on this thought for a moment."
+      }
+    ]
+  },
+  {
+    "term": "kostspielig",
+    "en": "costly, expensive",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Money & shopping",
+    "ex": [
+      {
+        "de": "Die Reparatur wäre zu kostspielig.",
+        "en": "The repair would be too costly."
+      },
+      {
+        "de": "Der Umbau war ein kostspieliges Projekt.",
+        "en": "The conversion was an expensive project."
+      }
+    ]
+  },
+  {
+    "term": "schätzungsweise",
+    "en": "an estimated, approximately",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Numbers",
+    "ex": [
+      {
+        "de": "Schätzungsweise 10.000 Menschen kamen zur Demonstration.",
+        "en": "An estimated 10,000 people came to the demonstration."
+      },
+      {
+        "de": "Die Reparatur kostet schätzungsweise 500 Euro.",
+        "en": "The repair will cost approximately 500 euros."
+      }
+    ]
+  },
+  {
+    "term": "die Sicherheitsvorkehrung",
+    "en": "safety precaution, security measure",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Everyday Luck & Accidents",
+    "ex": [
+      {
+        "de": "Für das Spiel gelten besondere Sicherheitsvorkehrungen.",
+        "en": "Special security measures apply for the match."
+      },
+      {
+        "de": "Die Sicherheitsvorkehrungen am Flughafen wurden verschärft.",
+        "en": "Security precautions at the airport have been tightened."
+      }
+    ]
+  },
+  {
+    "term": "abweichen",
+    "en": "to deviate, differ (from)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Academic Writing",
+    "ex": [
+      {
+        "de": "Die Ergebnisse weichen stark voneinander ab.",
+        "en": "The results differ greatly from one another."
+      },
+      {
+        "de": "Wir sollten nicht vom Plan abweichen.",
+        "en": "We shouldn't deviate from the plan."
+      }
+    ]
+  },
+  {
+    "term": "ebnen",
+    "en": "to level; to pave (the way)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Der Erfolg ebnete ihr den Weg in die Politik.",
+        "en": "The success paved her way into politics."
+      },
+      {
+        "de": "Das Abkommen soll den Weg für Frieden ebnen.",
+        "en": "The agreement is meant to pave the way for peace."
+      }
+    ]
+  }
+]

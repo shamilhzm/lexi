@@ -43,6 +43,22 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 17 tokens. Four were taken from old cards, all correctly: *blieb
     aus* and *blieben aus* are *ausbleiben*'s, and *Wahllokale* is *das Wahllokal*'s.
   - 11,844 word cards. The card pack is 414.0 of 480 KB.
+- **Batch 5:** 70 drafted from *übergreifen* down, **69 landed**.
+  - *die Auslastung* was dropped: de.wiktionary has no page for it.
+  - *der Spargel* needed its gender stated, because the page attests der and die. It
+    took the page's plurals, *die Spargel / die Spargeln*.
+  - *der Monarch* is the same word in English (`sameAsGerman`).
+  - *übergreifen* takes the separable stress, /ˈyːbɐˌɡʁaɪ̯fn̩/.
+  - *Normalität* took "nur Singular".
+  - The conjugator built *entsenden* on *senden*'s weak table and wrote *entsendete*.
+    de.wiktionary attests only *entsandte* and *entsandt*, so *entsenden* now has
+    its own table.
+  - Ownership moved 33 tokens. Nine were taken from old cards, all correctly:
+    - split forms of *abweichen*, *abwickeln* and *zurückblicken*;
+    - an attributive *glänzend*;
+    - *Termine klarmachen*, which added "to arrange, sort out (informal)" to
+      *klarmachen*'s gloss.
+  - 11,913 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

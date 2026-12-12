@@ -4108,6 +4108,20 @@
       }
     ]
   },
+  "voc:B2:das Heizöl": {
+    "ex": [
+      {
+        "de": "Der Preis für Heizöl ist stark gestiegen.",
+        "en": "The price of heating oil has risen sharply.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir heizen unser Haus noch mit Heizöl.",
+        "en": "We still heat our house with oil.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Hektar": {
     "ex": [
       {
@@ -7695,6 +7709,20 @@
       }
     ]
   },
+  "voc:B2:der Europameister": {
+    "ex": [
+      {
+        "de": "Spanien wurde 2024 Europameister.",
+        "en": "Spain became European champions in 2024.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Europameister wurden in Madrid gefeiert.",
+        "en": "The European champions were celebrated in Madrid.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Fachkräftemangel": {
     "def": "skills shortage",
     "ex": [
@@ -8266,6 +8294,20 @@
       {
         "de": "Experten warnen vor einem Handelskrieg.",
         "en": "Experts warn of a trade war.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Hauptdarsteller": {
+    "ex": [
+      {
+        "de": "Der Hauptdarsteller hat einen Preis gewonnen.",
+        "en": "The lead actor has won an award.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die beiden Hauptdarsteller sind privat ein Paar.",
+        "en": "The two stars are a couple in real life.",
         "lvl": "B2"
       }
     ]
@@ -14347,6 +14389,20 @@
       }
     ]
   },
+  "voc:B2:die Diktatur": {
+    "ex": [
+      {
+        "de": "Das Land war jahrzehntelang eine Diktatur.",
+        "en": "The country was a dictatorship for decades.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Viele Menschen flohen vor der Diktatur.",
+        "en": "Many people fled the dictatorship.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Dimension": {
     "ex": [
       {
@@ -20258,6 +20314,20 @@
       }
     ]
   },
+  "voc:B2:die Vorrunde": {
+    "ex": [
+      {
+        "de": "Die Mannschaft ist schon in der Vorrunde ausgeschieden.",
+        "en": "The team was knocked out in the group stage.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Vorrunde spielen vier Teams in jeder Gruppe.",
+        "en": "In the preliminary round, four teams play in each group.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Vorschau": {
     "ex": [
       {
@@ -23607,6 +23677,20 @@
       }
     ]
   },
+  "voc:B2:glänzend": {
+    "ex": [
+      {
+        "de": "Er hat eine glänzende Rede gehalten.",
+        "en": "He gave a brilliant speech.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Pferd hat ein glänzendes schwarzes Fell.",
+        "en": "The horse has a glossy black coat.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:gläubig": {
     "ex": [
       {
@@ -24277,6 +24361,20 @@
       {
         "de": "Das kann ich nicht hinnehmen.",
         "en": "I can't accept this.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:hinschauen": {
+    "ex": [
+      {
+        "de": "Wir müssen genauer hinschauen.",
+        "en": "We need to look more closely.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bei Gewalt darf man nicht wegsehen, man muss hinschauen.",
+        "en": "When there is violence, you mustn't look away; you have to pay attention.",
         "lvl": "B2"
       }
     ]
@@ -25168,6 +25266,20 @@
       {
         "de": "Mir klappern vor Kälte die Zähne.",
         "en": "My teeth are chattering with cold.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:klarmachen": {
+    "ex": [
+      {
+        "de": "Ich habe ihm klargemacht, dass das so nicht geht.",
+        "en": "I made it clear to him that this won't do.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das musst du ihr unbedingt klarmachen.",
+        "en": "You absolutely have to make that clear to her.",
         "lvl": "B2"
       }
     ]
@@ -26457,6 +26569,20 @@
       }
     ]
   },
+  "voc:B2:mittendrin": {
+    "ex": [
+      {
+        "de": "Wir waren mittendrin im Geschehen.",
+        "en": "We were right in the middle of the action.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er hörte mittendrin auf zu lesen.",
+        "en": "He stopped reading halfway through.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:modernisieren": {
     "ex": [
       {
@@ -26609,6 +26735,20 @@
       {
         "de": "Der Regen hat endlich nachgelassen.",
         "en": "The rain has finally let up.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:nachlesen": {
+    "ex": [
+      {
+        "de": "Die Regeln kann man auf der Website nachlesen.",
+        "en": "You can read up on the rules on the website.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er liest jedes unbekannte Wort im Wörterbuch nach.",
+        "en": "He looks up every unfamiliar word in the dictionary.",
         "lvl": "B2"
       }
     ]
@@ -27051,6 +27191,20 @@
       }
     ]
   },
+  "voc:B2:planmäßig": {
+    "ex": [
+      {
+        "de": "Der Zug fährt planmäßig um 9:15 Uhr ab.",
+        "en": "The train is scheduled to leave at 9.15.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Bauarbeiten verlaufen planmäßig.",
+        "en": "The building work is going according to plan.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:plaudern": {
     "def": "To talk in a light, friendly way.",
     "ex": [
@@ -27346,6 +27500,20 @@
       }
     ]
   },
+  "voc:B2:rasten": {
+    "ex": [
+      {
+        "de": "Nach drei Stunden Wanderung rasteten wir an einem See.",
+        "en": "After a three-hour hike we rested by a lake.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wer rastet, der rostet.",
+        "en": "If you rest, you rust.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:ratlos": {
     "ex": [
       {
@@ -27356,6 +27524,20 @@
       {
         "de": "Er sah mich ratlos an.",
         "en": "He looked at me helplessly.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:ratsam": {
+    "ex": [
+      {
+        "de": "Es ist ratsam, früh zu buchen.",
+        "en": "It is advisable to book early.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bei hohem Fieber ist es ratsam, zum Arzt zu gehen.",
+        "en": "With a high temperature, it is advisable to see a doctor.",
         "lvl": "B2"
       }
     ]
@@ -28125,6 +28307,20 @@
       {
         "de": "Sie hat schulische Probleme.",
         "en": "She has problems at school.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:schwanken": {
+    "ex": [
+      {
+        "de": "Die Preise für Gemüse schwanken stark.",
+        "en": "Vegetable prices fluctuate a great deal.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er schwankt noch zwischen zwei Angeboten.",
+        "en": "He is still wavering between two offers.",
         "lvl": "B2"
       }
     ]
@@ -31530,6 +31726,20 @@
       }
     ]
   },
+  "voc:B2:verlosen": {
+    "ex": [
+      {
+        "de": "Wir verlosen drei Karten für das Konzert.",
+        "en": "We are giving away three tickets for the concert in a prize draw.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Unter allen Teilnehmern wird ein Fahrrad verlost.",
+        "en": "A bicycle will be raffled among all participants.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:vermischen": {
     "ex": [
       {
@@ -33156,6 +33366,20 @@
       {
         "de": "Die Kosten kann man keinem Projekt zuordnen.",
         "en": "The costs cannot be assigned to any project.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zurückblicken": {
+    "ex": [
+      {
+        "de": "Der Verein kann auf eine lange Geschichte zurückblicken.",
+        "en": "The club can look back on a long history.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Alter möchte man zufrieden auf sein Leben zurückblicken.",
+        "en": "In old age you want to be able to look back on your life with contentment.",
         "lvl": "B2"
       }
     ]
