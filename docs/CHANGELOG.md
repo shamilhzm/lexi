@@ -30,6 +30,19 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     *lahmlegen* now has its own table.
   - Ownership moved 15 tokens, none taken from an old card.
   - 11,791 word cards.
+- **Batch 4:** 53 drafted from *hochkarätig* down, **53 landed**.
+  - *das Podest* needed its gender stated. Its page has one plural for both genders,
+    *die Podeste*, which `fetch-plurals` cannot take, so it was a cited row.
+  - *bilateral* is the same word in English (`sameAsGerman`).
+  - *überfluten* takes the inseparable stress, /ˌyːbɐˈfluːtn̩/, stated by hand
+    because its page holds both verbs.
+  - *Relevanz*, *Ambiente* and *Photovoltaik* took "nur Singular".
+  - *vorweisen* was filed under *Application & CV*, a field that no C1 unit claims,
+    so `course.test.ts` caught it as a stray. It moved to *Applying for Jobs*
+    (*Karriere und Verhandlung*), and the batch was replayed from the commit.
+  - Ownership moved 17 tokens. Four were taken from old cards, all correctly: *blieb
+    aus* and *blieben aus* are *ausbleiben*'s, and *Wahllokale* is *das Wahllokal*'s.
+  - 11,844 word cards. The card pack is 414.0 of 480 KB.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

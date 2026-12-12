@@ -1,0 +1,906 @@
+[
+  {
+    "term": "hochkarätig",
+    "en": "top-class, high-calibre",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Das Festival hat ein hochkarätiges Programm.",
+        "en": "The festival has a top-class programme."
+      },
+      {
+        "de": "Die Konferenz war hochkarätig besetzt.",
+        "en": "The conference had a high-calibre line-up."
+      }
+    ]
+  },
+  {
+    "term": "inwieweit",
+    "en": "to what extent, how far",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Question words",
+    "ex": [
+      {
+        "de": "Es ist unklar, inwieweit die Maßnahmen wirken.",
+        "en": "It is unclear to what extent the measures are working."
+      },
+      {
+        "de": "Wir prüfen, inwieweit sich der Plan umsetzen lässt.",
+        "en": "We are checking how far the plan can be put into practice."
+      }
+    ]
+  },
+  {
+    "term": "der Schützling",
+    "en": "protégé, charge (someone in one's care)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Die Trainerin ist stolz auf ihren Schützling.",
+        "en": "The coach is proud of her protégé."
+      },
+      {
+        "de": "Die Erzieherin kennt jeden ihrer Schützlinge.",
+        "en": "The nursery teacher knows each of her charges."
+      }
+    ]
+  },
+  {
+    "term": "überfluten",
+    "en": "to flood, inundate",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Weather",
+    "ex": [
+      {
+        "de": "Das Hochwasser hat die Altstadt überflutet.",
+        "en": "The flood has inundated the old town."
+      },
+      {
+        "de": "Nach dem Gewitter überfluteten die Wassermassen mehrere Keller.",
+        "en": "After the storm, the torrents flooded several cellars."
+      }
+    ],
+    "ipa": "ˌyːbɐˈfluːtn̩"
+  },
+  {
+    "term": "befeuern",
+    "en": "to fuel, stoke (demand, a debate)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Niedrige Zinsen befeuern die Nachfrage nach Immobilien.",
+        "en": "Low interest rates are fuelling demand for property."
+      },
+      {
+        "de": "Der Skandal hat die Debatte zusätzlich befeuert.",
+        "en": "The scandal has further stoked the debate."
+      }
+    ]
+  },
+  {
+    "term": "ideologisch",
+    "en": "ideological",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Debatte ist stark ideologisch aufgeladen.",
+        "en": "The debate is highly ideologically charged."
+      },
+      {
+        "de": "Es gibt große ideologische Unterschiede zwischen den Parteien.",
+        "en": "There are big ideological differences between the parties."
+      }
+    ]
+  },
+  {
+    "term": "oppositionell",
+    "en": "oppositional; of the opposition",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Mehrere oppositionelle Politiker wurden verhaftet.",
+        "en": "Several opposition politicians were arrested."
+      },
+      {
+        "de": "Die Zeitung gilt als oppositionell.",
+        "en": "The newspaper is regarded as close to the opposition."
+      }
+    ]
+  },
+  {
+    "term": "ausbleiben",
+    "en": "to fail to happen, not materialise; to stay away",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Der erhoffte Erfolg ist bisher ausgeblieben.",
+        "en": "The hoped-for success has so far failed to materialise."
+      },
+      {
+        "de": "Wenn Kunden ausbleiben, muss das Café schließen.",
+        "en": "If customers stay away, the café will have to close."
+      }
+    ]
+  },
+  {
+    "term": "das Podest",
+    "en": "podium, platform",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Die Läuferin stand zum ersten Mal auf dem Podest.",
+        "en": "The runner stood on the podium for the first time."
+      },
+      {
+        "de": "Der Redner stieg auf ein kleines Podest.",
+        "en": "The speaker stepped up onto a small platform."
+      }
+    ],
+    "gender": "das"
+  },
+  {
+    "term": "die Relevanz",
+    "en": "relevance",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Academic Writing",
+    "ex": [
+      {
+        "de": "Die Studie hat große Relevanz für die Praxis.",
+        "en": "The study is highly relevant to practice."
+      },
+      {
+        "de": "Diese Frage ist ohne Relevanz für den Fall.",
+        "en": "This question is of no relevance to the case."
+      }
+    ]
+  },
+  {
+    "term": "sensibilisieren",
+    "en": "to raise awareness (among), sensitise",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Social Engagement",
+    "ex": [
+      {
+        "de": "Die Kampagne soll junge Menschen für das Thema sensibilisieren.",
+        "en": "The campaign is intended to raise young people's awareness of the issue."
+      },
+      {
+        "de": "Die Mitarbeiter wurden für Datenschutz sensibilisiert.",
+        "en": "Staff were made aware of data protection issues."
+      }
+    ]
+  },
+  {
+    "term": "der Gesetzgeber",
+    "en": "legislator, the legislature",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Hier ist der Gesetzgeber gefordert.",
+        "en": "This is a matter for the legislature."
+      },
+      {
+        "de": "Der Gesetzgeber hat die Frist verlängert.",
+        "en": "The legislator has extended the deadline."
+      }
+    ]
+  },
+  {
+    "term": "das Präsidium",
+    "en": "executive board, presiding committee; police headquarters",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Präsidium des Vereins tritt geschlossen zurück.",
+        "en": "The club's executive board is resigning en bloc."
+      },
+      {
+        "de": "Der Verdächtige wurde ins Präsidium gebracht.",
+        "en": "The suspect was taken to police headquarters."
+      }
+    ]
+  },
+  {
+    "term": "die Trophäe",
+    "en": "trophy",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Der Kapitän hob die Trophäe in die Höhe.",
+        "en": "The captain raised the trophy aloft."
+      },
+      {
+        "de": "In der Vitrine stehen viele Trophäen.",
+        "en": "There are many trophies in the display cabinet."
+      }
+    ]
+  },
+  {
+    "term": "das Votum",
+    "en": "vote, verdict, decision (formal)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Votum der Mitglieder war eindeutig.",
+        "en": "The members' vote was clear."
+      },
+      {
+        "de": "Die Kommission gab ein positives Votum ab.",
+        "en": "The commission gave a positive verdict."
+      }
+    ]
+  },
+  {
+    "term": "dementieren",
+    "en": "to deny (officially)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Die Regierung dementiert die Berichte.",
+        "en": "The government denies the reports."
+      },
+      {
+        "de": "Ein Sprecher hat das Gerücht dementiert.",
+        "en": "A spokesperson has denied the rumour."
+      }
+    ]
+  },
+  {
+    "term": "die Neutralität",
+    "en": "neutrality",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Schweiz ist für ihre Neutralität bekannt.",
+        "en": "Switzerland is known for its neutrality."
+      },
+      {
+        "de": "Die Neutralität des Schiedsrichters wurde infrage gestellt.",
+        "en": "The referee's neutrality was called into question."
+      }
+    ]
+  },
+  {
+    "term": "besorgniserregend",
+    "en": "alarming, worrying",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Lage auf den Intensivstationen ist besorgniserregend.",
+        "en": "The situation in the intensive care units is alarming."
+      },
+      {
+        "de": "Experten warnen vor einem besorgniserregenden Trend.",
+        "en": "Experts warn of a worrying trend."
+      }
+    ]
+  },
+  {
+    "term": "einsammeln",
+    "en": "to collect, gather (up)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Die Lehrerin will die Hefte am Ende der Stunde einsammeln.",
+        "en": "The teacher wants to collect the exercise books at the end of the lesson."
+      },
+      {
+        "de": "Wir müssen noch das Geld für das Geschenk einsammeln.",
+        "en": "We still have to collect the money for the present."
+      }
+    ]
+  },
+  {
+    "term": "irregulär",
+    "en": "irregular",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Die Wahl verlief nach Angaben von Beobachtern irregulär.",
+        "en": "According to observers, the election was conducted irregularly."
+      },
+      {
+        "de": "Viele Menschen kommen auf irregulären Wegen ins Land.",
+        "en": "Many people enter the country by irregular routes."
+      }
+    ]
+  },
+  {
+    "term": "die Euphorie",
+    "en": "euphoria",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Nach dem Sieg herrschte im Stadion Euphorie.",
+        "en": "After the win there was euphoria in the stadium."
+      },
+      {
+        "de": "Die erste Euphorie ist inzwischen verflogen.",
+        "en": "The initial euphoria has since faded."
+      }
+    ]
+  },
+  {
+    "term": "die Gedenkstätte",
+    "en": "memorial (site)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Die Klasse besucht die Gedenkstätte des ehemaligen Lagers.",
+        "en": "The class is visiting the memorial at the former camp."
+      },
+      {
+        "de": "In der Stadt gibt es mehrere Gedenkstätten.",
+        "en": "There are several memorials in the city."
+      }
+    ]
+  },
+  {
+    "term": "ordnungsgemäß",
+    "en": "proper, in due form, duly",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Der Antrag wurde ordnungsgemäß eingereicht.",
+        "en": "The application was duly submitted."
+      },
+      {
+        "de": "Für eine ordnungsgemäße Entsorgung ist der Vermieter zuständig.",
+        "en": "The landlord is responsible for proper disposal."
+      }
+    ]
+  },
+  {
+    "term": "das Wahllokal",
+    "en": "polling station",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Wahllokal öffnet um acht Uhr.",
+        "en": "The polling station opens at eight o'clock."
+      },
+      {
+        "de": "Alle Wahllokale schließen um 18 Uhr.",
+        "en": "All polling stations close at 6 p.m."
+      }
+    ]
+  },
+  {
+    "term": "das Weingut",
+    "en": "winery, wine estate",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Wir haben ein kleines Weingut an der Mosel besucht.",
+        "en": "We visited a small winery on the Moselle."
+      },
+      {
+        "de": "Das Weingut ist seit drei Generationen in Familienbesitz.",
+        "en": "The wine estate has been in the family for three generations."
+      }
+    ]
+  },
+  {
+    "term": "langwierig",
+    "en": "lengthy, protracted",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Die Verhandlungen waren langwierig.",
+        "en": "The negotiations were protracted."
+      },
+      {
+        "de": "Ihm steht eine langwierige Behandlung bevor.",
+        "en": "A lengthy course of treatment lies ahead of him."
+      }
+    ]
+  },
+  {
+    "term": "namentlich",
+    "en": "by name; namely, in particular",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Die Spender werden namentlich genannt.",
+        "en": "The donors are mentioned by name."
+      },
+      {
+        "de": "Mehrere Länder, namentlich Frankreich und Italien, lehnten den Plan ab.",
+        "en": "Several countries, namely France and Italy, rejected the plan."
+      }
+    ]
+  },
+  {
+    "term": "die Provokation",
+    "en": "provocation",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & Society",
+    "ex": [
+      {
+        "de": "Die Rede wurde als gezielte Provokation verstanden.",
+        "en": "The speech was seen as a deliberate provocation."
+      },
+      {
+        "de": "Er ließ sich von den Provokationen nicht beeindrucken.",
+        "en": "He was not fazed by the provocations."
+      }
+    ]
+  },
+  {
+    "term": "verfassungswidrig",
+    "en": "unconstitutional",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Das Gericht erklärte das Gesetz für verfassungswidrig.",
+        "en": "The court declared the law unconstitutional."
+      },
+      {
+        "de": "Ein verfassungswidriges Verbot hätte keinen Bestand.",
+        "en": "An unconstitutional ban would not stand."
+      }
+    ]
+  },
+  {
+    "term": "zäh",
+    "en": "tough, chewy; tenacious; sluggish",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Adjectives",
+    "ex": [
+      {
+        "de": "Das Fleisch war leider ziemlich zäh.",
+        "en": "Unfortunately the meat was rather tough."
+      },
+      {
+        "de": "Die Verhandlungen kommen nur zäh voran.",
+        "en": "The negotiations are making only sluggish progress."
+      }
+    ]
+  },
+  {
+    "term": "der Abpfiff",
+    "en": "final whistle",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Kurz vor dem Abpfiff fiel das Siegtor.",
+        "en": "The winning goal came shortly before the final whistle."
+      },
+      {
+        "de": "Nach dem Abpfiff feierten die Fans auf dem Rasen.",
+        "en": "After the final whistle the fans celebrated on the pitch."
+      }
+    ]
+  },
+  {
+    "term": "das Ambiente",
+    "en": "ambience, atmosphere, setting",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Restaurant & Dining",
+    "ex": [
+      {
+        "de": "Das Restaurant bietet gutes Essen in elegantem Ambiente.",
+        "en": "The restaurant offers good food in an elegant setting."
+      },
+      {
+        "de": "Das Ambiente des alten Bahnhofs ist einzigartig.",
+        "en": "The atmosphere of the old station is unique."
+      }
+    ]
+  },
+  {
+    "term": "halbieren",
+    "en": "to halve, cut in half",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Shopping & Quantities",
+    "ex": [
+      {
+        "de": "Die Tomaten halbieren und in die Pfanne geben.",
+        "en": "Halve the tomatoes and put them in the pan."
+      },
+      {
+        "de": "Die Firma hat ihre Emissionen halbiert.",
+        "en": "The company has halved its emissions."
+      }
+    ]
+  },
+  {
+    "term": "minderjährig",
+    "en": "underage, minor",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die minderjährigen Flüchtlinge werden vom Jugendamt betreut.",
+        "en": "The underage refugees are looked after by the youth welfare office."
+      },
+      {
+        "de": "Sie war damals noch minderjährig.",
+        "en": "She was still a minor at the time."
+      }
+    ]
+  },
+  {
+    "term": "rügen",
+    "en": "to reprimand, rebuke, censure",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Critique & Rebuttal",
+    "ex": [
+      {
+        "de": "Der Präsident rügte den Abgeordneten für seine Wortwahl.",
+        "en": "The president reprimanded the MP for his choice of words."
+      },
+      {
+        "de": "Der Rechnungshof rügt die Verschwendung von Steuergeld.",
+        "en": "The audit office censures the waste of taxpayers' money."
+      }
+    ]
+  },
+  {
+    "term": "schüren",
+    "en": "to stoke, fan (fears, hatred, a fire)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Politics & Society",
+    "ex": [
+      {
+        "de": "Populisten schüren gezielt Ängste vor der Zukunft.",
+        "en": "Populists deliberately stoke fears about the future."
+      },
+      {
+        "de": "Die Gerüchte haben das Misstrauen weiter geschürt.",
+        "en": "The rumours have further fuelled mistrust."
+      }
+    ]
+  },
+  {
+    "term": "der Krawall",
+    "en": "riot, disturbance; racket, din",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & Society",
+    "ex": [
+      {
+        "de": "Nach dem Spiel gab es schwere Krawalle in der Innenstadt.",
+        "en": "After the match there was serious rioting in the city centre."
+      },
+      {
+        "de": "Die Nachbarn machen jede Nacht Krawall.",
+        "en": "The neighbours make a racket every night."
+      }
+    ]
+  },
+  {
+    "term": "der Pegel",
+    "en": "level (of water, noise); gauge",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Weather",
+    "ex": [
+      {
+        "de": "Der Pegel des Rheins steigt weiter.",
+        "en": "The level of the Rhine is still rising."
+      },
+      {
+        "de": "Der Pegel in Köln zeigte am Morgen acht Meter.",
+        "en": "The Cologne gauge showed eight metres in the morning."
+      }
+    ]
+  },
+  {
+    "term": "die Photovoltaik",
+    "en": "photovoltaics, solar power",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "Immer mehr Hausbesitzer setzen auf Photovoltaik.",
+        "en": "More and more homeowners are going for solar power."
+      },
+      {
+        "de": "Der Ausbau der Photovoltaik kommt gut voran.",
+        "en": "The expansion of solar power is making good progress."
+      }
+    ]
+  },
+  {
+    "term": "autoritär",
+    "en": "authoritarian",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Land wird zunehmend autoritär regiert.",
+        "en": "The country is being governed in an increasingly authoritarian way."
+      },
+      {
+        "de": "Viele autoritäre Regime unterdrücken die Presse.",
+        "en": "Many authoritarian regimes suppress the press."
+      }
+    ]
+  },
+  {
+    "term": "bilateral",
+    "en": "bilateral",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die beiden Länder unterzeichneten ein bilaterales Abkommen.",
+        "en": "The two countries signed a bilateral agreement."
+      },
+      {
+        "de": "Die Frage soll bilateral geklärt werden.",
+        "en": "The question is to be resolved bilaterally."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "der Funktionär",
+    "en": "official, functionary (of a party, union or club)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & Society",
+    "ex": [
+      {
+        "de": "Ein hoher Funktionär der Partei ist zurückgetreten.",
+        "en": "A senior party official has resigned."
+      },
+      {
+        "de": "Die Funktionäre des Verbands trafen sich in Zürich.",
+        "en": "The association's officials met in Zurich."
+      }
+    ]
+  },
+  {
+    "term": "ihrerseits",
+    "en": "for her or their part, in turn",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Adverbs",
+    "ex": [
+      {
+        "de": "Die Mieter beschwerten sich, und die Vermieterin drohte ihrerseits mit einer Klage.",
+        "en": "The tenants complained, and the landlady for her part threatened legal action."
+      },
+      {
+        "de": "Die Gewerkschaften haben ihrerseits Vorschläge gemacht.",
+        "en": "The unions, for their part, have made proposals."
+      }
+    ]
+  },
+  {
+    "term": "die Konstruktion",
+    "en": "construction, design, structure",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science & Technology",
+    "ex": [
+      {
+        "de": "Die Konstruktion der Brücke gilt als Meisterwerk.",
+        "en": "The bridge's design is considered a masterpiece."
+      },
+      {
+        "de": "Das Dach ist eine leichte Konstruktion aus Holz und Glas.",
+        "en": "The roof is a light structure of wood and glass."
+      }
+    ]
+  },
+  {
+    "term": "zusammenbringen",
+    "en": "to bring together; to raise (money)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Intermediate everyday verbs",
+    "ex": [
+      {
+        "de": "Das Fest soll Alt und Jung zusammenbringen.",
+        "en": "The festival is meant to bring young and old together."
+      },
+      {
+        "de": "Die Initiative hat schon 10.000 Euro zusammengebracht.",
+        "en": "The initiative has already raised 10,000 euros."
+      }
+    ]
+  },
+  {
+    "term": "der Coup",
+    "en": "coup, masterstroke",
+    "pos": "noun",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Mit der Verpflichtung des Stars ist dem Verein ein Coup gelungen.",
+        "en": "Signing the star was a real coup for the club."
+      },
+      {
+        "de": "Der Coup der Diebe war perfekt geplant.",
+        "en": "The thieves' coup was perfectly planned."
+      }
+    ]
+  },
+  {
+    "term": "publizieren",
+    "en": "to publish",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Academic Writing",
+    "ex": [
+      {
+        "de": "Die Forscherin publiziert regelmäßig in Fachzeitschriften.",
+        "en": "The researcher publishes regularly in academic journals."
+      },
+      {
+        "de": "Die Ergebnisse wurden im Frühjahr publiziert.",
+        "en": "The results were published in the spring."
+      }
+    ]
+  },
+  {
+    "term": "tendenziell",
+    "en": "tending to, on the whole, as a general trend",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Academic Writing",
+    "ex": [
+      {
+        "de": "Die Preise steigen tendenziell weiter.",
+        "en": "On the whole, prices are continuing to rise."
+      },
+      {
+        "de": "Junge Leute sind tendenziell offener für Neues.",
+        "en": "Young people tend to be more open to new things."
+      }
+    ]
+  },
+  {
+    "term": "hadern",
+    "en": "to struggle (with), be at odds (with), quarrel",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Er hadert noch immer mit seinem Schicksal.",
+        "en": "He is still struggling to come to terms with his fate."
+      },
+      {
+        "de": "Viele Wähler haderten mit der Entscheidung der Partei.",
+        "en": "Many voters were unhappy with the party's decision."
+      }
+    ]
+  },
+  {
+    "term": "kostengünstig",
+    "en": "inexpensive, cost-effective",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Money & shopping",
+    "ex": [
+      {
+        "de": "Wir suchen eine kostengünstige Unterkunft.",
+        "en": "We are looking for inexpensive accommodation."
+      },
+      {
+        "de": "Die neue Anlage arbeitet besonders kostengünstig.",
+        "en": "The new plant runs particularly cost-effectively."
+      }
+    ]
+  },
+  {
+    "term": "vorweisen",
+    "en": "to show, produce (documents); to have to one's name",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Applying for Jobs",
+    "ex": [
+      {
+        "de": "Bewerber müssen ein Führungszeugnis vorweisen.",
+        "en": "Applicants must produce a certificate of good conduct."
+      },
+      {
+        "de": "Die Kandidatin kann viel Erfahrung vorweisen.",
+        "en": "The candidate has a lot of experience to show."
+      }
+    ]
+  },
+  {
+    "term": "pflegebedürftig",
+    "en": "in need of care, dependent",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Healthcare System",
+    "ex": [
+      {
+        "de": "Ihr Vater ist seit dem Schlaganfall pflegebedürftig.",
+        "en": "Her father has needed care since his stroke."
+      },
+      {
+        "de": "Immer mehr pflegebedürftige Menschen werden zu Hause versorgt.",
+        "en": "More and more people in need of care are looked after at home."
+      }
+    ]
+  },
+  {
+    "term": "sich verbünden",
+    "en": "to ally (oneself), join forces",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die kleinen Parteien wollen sich verbünden.",
+        "en": "The small parties want to join forces."
+      },
+      {
+        "de": "Um gehört zu werden, müssen die Länder sich verbünden.",
+        "en": "To be heard, the countries must form an alliance."
+      }
+    ]
+  }
+]

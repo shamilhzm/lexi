@@ -1,0 +1,34 @@
+[
+  {
+    "id": "voc:C1:die Relevanz",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Relevanz"
+  },
+  {
+    "id": "voc:C1:das Ambiente",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Ambiente"
+  },
+  {
+    "id": "voc:C1:die Photovoltaik",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Photovoltaik"
+  },
+  {
+    "id": "voc:C1:das Podest",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Podeste",
+    "src": "de.wiktionary.org/wiki/Podest (Substantiv, n, m: das Podest / der Podest, Nominativ Plural: die Podeste)"
+  }
+]

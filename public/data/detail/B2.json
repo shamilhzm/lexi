@@ -5521,6 +5521,20 @@
       }
     ]
   },
+  "voc:B2:das Wahllokal": {
+    "ex": [
+      {
+        "de": "Das Wahllokal öffnet um acht Uhr.",
+        "en": "The polling station opens at eight o'clock.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Alle Wahllokale schließen um 18 Uhr.",
+        "en": "All polling stations close at 6 p.m.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Wappen": {
     "ex": [
       {
@@ -5545,6 +5559,20 @@
       {
         "de": "Unser Kaninchen ist ein Weibchen.",
         "en": "Our rabbit is a female.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Weingut": {
+    "ex": [
+      {
+        "de": "Wir haben ein kleines Weingut an der Mosel besucht.",
+        "en": "We visited a small winery on the Moselle.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Weingut ist seit drei Generationen in Familienbesitz.",
+        "en": "The wine estate has been in the family for three generations.",
         "lvl": "B2"
       }
     ]
@@ -5862,6 +5890,20 @@
       {
         "de": "Jeder Abonnent bekommt das Heft zuerst.",
         "en": "Every subscriber gets the magazine first.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Abpfiff": {
+    "ex": [
+      {
+        "de": "Kurz vor dem Abpfiff fiel das Siegtor.",
+        "en": "The winning goal came shortly before the final whistle.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Abpfiff feierten die Fans auf dem Rasen.",
+        "en": "After the final whistle the fans celebrated on the pitch.",
         "lvl": "B2"
       }
     ]
@@ -19435,6 +19477,20 @@
       }
     ]
   },
+  "voc:B2:die Trophäe": {
+    "ex": [
+      {
+        "de": "Der Kapitän hob die Trophäe in die Höhe.",
+        "en": "The captain raised the trophy aloft.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Vitrine stehen viele Trophäen.",
+        "en": "There are many trophies in the display cabinet.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Turbulenz": {
     "ex": [
       {
@@ -21521,6 +21577,20 @@
       {
         "de": "Hast du die Kosten eingeplant?",
         "en": "Have you factored in the costs?",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:einsammeln": {
+    "ex": [
+      {
+        "de": "Die Lehrerin will die Hefte am Ende der Stunde einsammeln.",
+        "en": "The teacher wants to collect the exercise books at the end of the lesson.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir müssen noch das Geld für das Geschenk einsammeln.",
+        "en": "We still have to collect the money for the present.",
         "lvl": "B2"
       }
     ]
@@ -23777,6 +23847,20 @@
       }
     ]
   },
+  "voc:B2:halbieren": {
+    "ex": [
+      {
+        "de": "Die Tomaten halbieren und in die Pfanne geben.",
+        "en": "Halve the tomatoes and put them in the pan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Firma hat ihre Emissionen halbiert.",
+        "en": "The company has halved its emissions.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:halbwegs": {
     "ex": [
       {
@@ -25449,6 +25533,20 @@
       }
     ]
   },
+  "voc:B2:kostengünstig": {
+    "ex": [
+      {
+        "de": "Wir suchen eine kostengünstige Unterkunft.",
+        "en": "We are looking for inexpensive accommodation.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die neue Anlage arbeitet besonders kostengünstig.",
+        "en": "The new plant runs particularly cost-effectively.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:kostenpflichtig": {
     "ex": [
       {
@@ -26269,6 +26367,20 @@
       {
         "de": "Man hörte ein metallisches Geräusch.",
         "en": "A metallic noise could be heard.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:minderjährig": {
+    "ex": [
+      {
+        "de": "Die minderjährigen Flüchtlinge werden vom Jugendamt betreut.",
+        "en": "The underage refugees are looked after by the youth welfare office.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie war damals noch minderjährig.",
+        "en": "She was still a minor at the time.",
         "lvl": "B2"
       }
     ]
@@ -33208,6 +33320,20 @@
       }
     ]
   },
+  "voc:B2:zusammenbringen": {
+    "ex": [
+      {
+        "de": "Das Fest soll Alt und Jung zusammenbringen.",
+        "en": "The festival is meant to bring young and old together.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Initiative hat schon 10.000 Euro zusammengebracht.",
+        "en": "The initiative has already raised 10,000 euros.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:zusammenkommen": {
     "ex": [
       {
@@ -33303,6 +33429,20 @@
       {
         "de": "Die Teilnahme ist zwingend erforderlich.",
         "en": "Attendance is strictly required.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zäh": {
+    "ex": [
+      {
+        "de": "Das Fleisch war leider ziemlich zäh.",
+        "en": "Unfortunately the meat was rather tough.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Verhandlungen kommen nur zäh voran.",
+        "en": "The negotiations are making only sluggish progress.",
         "lvl": "B2"
       }
     ]
@@ -33507,6 +33647,20 @@
       {
         "de": "In diesem Punkt stimmen wir überein.",
         "en": "On this point we agree.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:überfluten": {
+    "ex": [
+      {
+        "de": "Das Hochwasser hat die Altstadt überflutet.",
+        "en": "The flood has inundated the old town.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Gewitter überfluteten die Wassermassen mehrere Keller.",
+        "en": "After the storm, the torrents flooded several cellars.",
         "lvl": "B2"
       }
     ]
