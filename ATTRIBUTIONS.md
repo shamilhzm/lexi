@@ -240,31 +240,38 @@ imaging data is involved, and the surface says so in a standing caption.
 Per-region citations live in `src/lib/brain/atlas.ts` and are shown to the learner
 alongside a confidence tier. Primary sources are listed in `docs/BRAIN.md`.
 
-## Read at runtime by the learner's browser — never shipped *(added 2026-09-24)*
+## Read at runtime by the learner's browser — never shipped *(added 2026-09-24; rewritten 2026-12-12)*
 
-Stories in the feed are fetched **from the learner's own browser, for that learner's
-private reading**, and cached only on their device. None of the text is in the
-repository, the build, the test fixtures or any server (Lexi runs none). Each source was
-chosen because its endpoints allow a browser to read them (CORS open, verified
-2026-09-24); every story links to its original and credits its photograph when the
-publisher gives a credit.
+**Die Welt heute**, the daily world brief, is fetched **from the learner's own browser,
+for that learner's reading**, the first time they open it and then once a day while it
+is on, and cached only on their device (the last fourteen editions). None of its text is
+in the repository, the build, the test fixtures or any server (Lexi runs none). Unlike
+the news stories it replaced, it is openly licensed, so it is the same in every copy of
+Lexi, store builds included.
 
-> **CORS is not a licence** *(added 2026-09-25, panel review)*. An open CORS header
-> says a browser *may* read the response; it says nothing about what the publisher
-> permits — the same point the DWDS entry above makes about an API that answers. Only
-> tagesschau's terms are quoted below. SRF's, DW's and heise's rows describe what Lexi
-> *does*, not what those publishers *allow*. **Open for the operator:** quote each
-> one's terms with a date, or ask for permission ("a reader for language learners") —
-> and ship no store build with stories on until that is done (App Store 5.2.2 asks for
-> the permission itself, on request).
+**Obligations, and where each is met.** German and English Wikipedia text is CC BY-SA
+4.0: the brief names Wikipedia and the licence with a link, links every story and topic
+to its article (whose history lists its authors, Wikipedia's own way of attributing),
+and says what Lexi changed (formatting removed, a long opening cut at a sentence). It is
+shown, not redistributed as a file, and nothing derived from it is shipped. Wikidata is
+CC0 and asks for nothing; it is credited anyway. Both are in the brief's footer and on
+[`public/legal.html`](public/legal.html#credits).
+
+*Until 2026-12-12* stories came from tagesschau, SRF, DW and heise under each
+publisher's terms, which for three of them were never quoted (*CORS is not a licence*,
+2026-09-25, below the table), and no store build carried them. Those rows are struck
+through below, as the record.
 
 | Source | What is read | Terms, as they bear on this use |
 |---|---|---|
-| **tagesschau** (ARD-aktuell) — `tagesschau.de/api2u` | lists, article text, teaser images | "Die Nutzung der Inhalte für den privaten, nicht-kommerziellen Gebrauch ist gestattet, die Veröffentlichung hingegen nicht" (bundesAPI/tagesschau-api README); max 60 requests/hour — enforced client-side at 45 (`lib/news/feed.ts`). **Re-read before Lexi ever charges money.** |
-| **SRF** — public RSS + article pages | lists, article text, images | Public feeds and pages, read in place for private reading and linked back; not republished. |
-| **DW** — *Langsam gesprochene Nachrichten* | transcript, image | DW's free learner programme; read in place, linked back; not republished. The mp3 has not been played since 2026-11-26 (Lexi is silent). |
-| **heise online** — public Atom feed | headlines, teasers, images | The full article stays on heise.de; the reader links to it. |
-| **de.wiktionary** — MediaWiki API, `prop=categories` | whether a capitalised word is a name | Category membership only; CC BY-SA 4.0 content is not stored or shown. Word *meanings* come from the shipped offline lexicon (source 2). |
+| **German Wikipedia** — REST `feed/featured/<date>` (`de.wikipedia.org`) | *In den Nachrichten* and the summary of each article it links (title, description, opening) | CC BY-SA 4.0; met as above. One request a day. |
+| **Wikidata** — `wbgetentities` (`www.wikidata.org`) | each linked topic's English label and description, and its English Wikipedia title | CC0 1.0. One request a day. |
+| **English Wikipedia** — REST `page/summary` (`en.wikipedia.org`) | one topic's English opening, only when the learner taps *In English* | CC BY-SA 4.0; shown with its title and a link, labelled as written separately, not a translation. |
+| ~~**tagesschau** (ARD-aktuell) — `tagesschau.de/api2u`~~ | *retired 2026-12-12* | "Die Nutzung der Inhalte für den privaten, nicht-kommerziellen Gebrauch ist gestattet, die Veröffentlichung hingegen nicht" (bundesAPI/tagesschau-api README). Read until the brief replaced the stories. |
+| ~~**SRF** — public RSS + article pages~~ | *retired 2026-12-12* | Read in place for private reading and linked back; never republished. |
+| ~~**DW** — *Langsam gesprochene Nachrichten*~~ | *retired 2026-12-12* | Read in place, linked back; never republished. |
+| ~~**heise online** — public Atom feed~~ | *retired 2026-12-12* | Headlines and teasers only; linked back. |
+| **de.wiktionary** — MediaWiki API, `prop=categories` | whether a capitalised word in the brief is a name | Category membership only; CC BY-SA 4.0 content is not stored or shown. Word *meanings* come from the shipped offline lexicon (source 2). |
 | ~~**Tatoeba** — `tatoeba.org/audio/download/<id>`~~ | *retired 2026-11-26* | Nothing is fetched since Lexi went silent (source 3b). |
 | ~~**The HD voice** — jsDelivr, cdnjs, Hugging Face~~ | *retired 2026-11-26* | The Piper engine and voice are no longer loaded; the CSP no longer needs the three hosts. |
 | ~~**Speech recognition** — the browser's own~~ | *retired 2026-11-26* | Lexi never opens the microphone. |
@@ -273,22 +280,17 @@ Every one of these is named, with what it sends, on the learner-facing page
 [`public/legal.html`](public/legal.html); `src/lib/legal-page.test.ts` fails when a
 network host appears in `src/` that the page does not name.
 
-Parser test fixtures (`src/lib/news/parse.test.ts`) are hand-written in each source's
-*shape*; no publisher text is committed.
+Parser test fixtures (`src/lib/brief/brief.test.ts`) are hand-written in the feed's
+*shape*; no Wikipedia text is committed. (The publishers' fixtures went with
+`src/lib/news/` on 2026-12-12; they too held only shapes.)
 
-## Optional AI at runtime *(added 2026-09-24)*
+## ~~Optional AI at runtime~~ *(added 2026-09-24; removed 2026-12-12)*
 
-The optional tutor (`src/lib/ai.ts`) runs **only with the learner's own API key**,
-entered in Settings, stored in their browser, sent only to the provider they choose
-(Anthropic or OpenRouter), and **never included in the backup export**. It sends the
-sentence being read, or the learner's own write-back, with the article's title; what
-comes back is shown to the learner and kept in their local journal. It never writes a
-card field, and Lexi ships none of its output, so it adds no licensing obligation.
-
-**Nothing is sent before a yes** *(2026-09-25)*: the first request to a provider shows
-what will be sent and to whom (`aiDisclosure`) and waits for the learner's OK; the gate
-is in the transport, so no caller can skip it, and it is asked again when the provider
-changes. The output is labelled as AI wherever it is shown.
+The optional tutor explained a sentence the learner was reading and commented on what
+they wrote back, first on the learner's own key and from 2026-10-04 through Lexi's one
+server function. It went with the news stories on 2026-12-12 (VISION, *Die Welt
+heute*): Lexi now runs no model at runtime and has no server. A journal entry the tutor
+commented on before that keeps the comment, labelled as AI, on the learner's device.
 
 ## Written with AI *(added 2026-09-25)*
 
@@ -351,8 +353,8 @@ including the layer that decided the CEFR level (`reference` | `frequency` |
 ## Offline LLM use (build time)
 
 The optional leveling/sector layer calls an OpenAI-compatible API (OpenRouter by
-default) **at build time only** — separate from the learner-keyed runtime tutor above,
-which never sees this key. The key is read from
+default) **at build time only**, on a maintainer's machine; the app has no model at
+runtime (the tutor above went on 2026-12-12). The key is read from
 `openrouter.key.local` (git-ignored via `*.local`) or the `OPENROUTER_KEY` env
 var, is **never committed**, and is **never `VITE_`-embedded** (which would leak
 it into the client bundle). The LLM contributes level/sector *judgements*, not

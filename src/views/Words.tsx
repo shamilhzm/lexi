@@ -27,8 +27,9 @@
 // thing — the same rule Progress won when it absorbed Explore's hand-rolled
 // back-stack. Decks and Wortkarte are unchanged; they moved house, they were not
 // rewritten.
-import { lazy, Suspense, useMemo } from 'react';
-import { ArrowLeft, ChevronRight, FileText, Link2 } from 'lucide-react';
+import { lazy, Suspense, useMemo, useState } from 'react';
+import { AnimatePresence } from 'motion/react';
+import { ArrowLeft, ChevronRight, FileText, Link2, Newspaper } from 'lucide-react';
 import { WORDS, GROUPS, GROUP_SECTORS, WORDS_BY_SECTOR } from '../data/index.ts';
 import { groupStats, levels } from '../store.ts';
 import { useStore } from '../useStore.ts';
@@ -39,12 +40,15 @@ import Wortkarte from './Wortkarte.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
 import Tour, { type TourStep } from '../components/Tour.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
+import { briefAvailable } from '../lib/platform.ts';
 import type { WordsRoute } from '../route.ts';
 import type { Target } from '../types.ts';
 
 // Konnektoren is a page of its own, opened from a row here: it loads when opened
 // (2026-12-01), not with the entry chunk.
 const Konnektoren = lazy(() => import('./Konnektoren.tsx'));
+// The world brief's reader, the same lazy chunk the feed opens.
+const BriefLayer = lazy(() => import('../components/brief/BriefLayer.tsx'));
 
 export default function Words({ route, onNavigate, onStudy, onText }: {
   route: WordsRoute;
@@ -102,6 +106,7 @@ function Index({ onOpenGroup, onText, onConnectors }: {
   // stable string of it rather than on the Set identity.
   const lvKey = [...levels()].sort().join('');
   const inScope = useMemo(() => WORDS.filter((w) => levels().has(w.level)).length, [lvKey]);
+  const [briefOpen, setBriefOpen] = useState(false);
 
   return (
     <div className="w-full max-w-[1000px] mx-auto">
@@ -167,6 +172,31 @@ function Index({ onOpenGroup, onText, onConnectors }: {
         </span>
         <ChevronRight size={18} className="text-dim flex-shrink-0" />
       </button>
+
+      {/* The world brief (2026-12-12), on any day. The feed offers it once a learner
+          knows enough of the words to read it (BRIEF_KNOWN_FLOOR in lib/feedSlots);
+          this door is for the learner who wants to try sooner, or to read today's
+          edition again. Opening it is the first-open consent, as in the feed. */}
+      {briefAvailable() && <button onClick={() => setBriefOpen(true)}
+        className="-mx-3 sm:-mx-5 w-[calc(100%+1.5rem)] sm:w-[calc(100%+2.5rem)] border-b border-line
+          flex items-center gap-3.5 px-3 sm:px-5 py-4 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
+        <span className="grid place-items-center w-[44px] h-[44px] rounded-md flex-shrink-0 text-accent"
+          style={{ background: 'color-mix(in srgb, var(--color-accent) 12%, transparent)' }}>
+          <Newspaper size={20} />
+        </span>
+        <span className="flex-1 min-w-0">
+          <span lang="de" translate="no" className="block text-lg font-semibold leading-tight">Die Welt heute</span>
+          <span className="block text-xs text-dim mt-1">
+            Today’s news as German Wikipedia’s editors write it, with the background and the words it turns on.
+          </span>
+        </span>
+        <ChevronRight size={18} className="text-dim flex-shrink-0" />
+      </button>}
+      <Suspense fallback={null}>
+        <AnimatePresence>
+          {briefOpen && <BriefLayer key="brief" back="Themen" onClose={() => setBriefOpen(false)} />}
+        </AnimatePresence>
+      </Suspense>
 
       {/* *Sag es*, the pronunciation game, stood here until 2026-11-26. It needed
           the device's speech recogniser, a closed model, so it went with every other

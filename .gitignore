@@ -43,3 +43,6 @@ scripts/authoring/batches/inputs/
 
 # Corpus releases (npm run corpus:release). Published as release assets, never committed.
 /release/
+
+# The Mac app (npm run mac:build). A build product, like dist/.
+/build/

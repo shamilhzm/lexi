@@ -11,7 +11,7 @@ import { ENGINES } from './registry.ts';
 import { missing, type Capabilities } from './probe.ts';
 import type { Engine, EngineKind, EngineSpec } from './types.ts';
 
-export type { Engine, EngineKind, EngineSpec, Voice, Ears, Tutor } from './types.ts';
+export type { Engine, EngineKind, EngineSpec, Voice, Ears } from './types.ts';
 export { admissible } from './policy.ts';
 export { probe, missing, type Capabilities } from './probe.ts';
 export { ENGINES, enginesFor } from './registry.ts';

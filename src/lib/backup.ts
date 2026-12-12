@@ -5,7 +5,8 @@
 // `exportBackup` (store.ts) is async because it reads the review ledger out of
 // IndexedDB. The download itself is the same anchor-and-blob that Settings has
 // always used; iOS Safari hands it to the Files sheet.
-import { exportBackup } from '../store.ts';
+import { exportBackup, importData } from '../store.ts';
+import { macBackups } from './platform.ts';
 
 export async function downloadBackup(): Promise<void> {
   let json: string;
@@ -20,4 +21,15 @@ export async function downloadBackup(): Promise<void> {
   // Revoked on the next tick, not synchronously: WebKit can still be reading the
   // blob when `click()` returns, and a revoked URL downloads an empty file.
   setTimeout(() => URL.revokeObjectURL(url), 0);
+}
+
+/** Restore a backup file the learner chose. The caller has already asked them.
+ *
+ *  **Inside the Mac app, what is here is copied to disk first** (2026-12-11), so a
+ *  restore of the wrong file is one more restore away from undone, not a year
+ *  lost. On the web there is no disk to copy to; the confirm is all there is, as
+ *  before. Throws `importData`'s message on a bad file; nothing has changed then. */
+export async function restoreBackup(json: string): Promise<void> {
+  await macBackups(true);
+  await importData(json);
 }

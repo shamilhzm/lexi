@@ -38,7 +38,6 @@ const LINK_ONLY: Record<string, string> = {
 
 /** Requests made by code Lexi loads rather than code it contains. */
 const INDIRECT = [
-  'Anthropic', // where Lexi's server sends a tutor request (api/tutor.ts) — not the browser
   'Vercel', // the host itself
 ];
 
@@ -52,7 +51,7 @@ describe('legal.html', () => {
 
   it('finds the hosts it is meant to police', () => {
     // A broken walker would pass everything below vacuously.
-    expect([...hosts].map(domain)).toEqual(expect.arrayContaining(['tagesschau.de', 'tatoeba.org', 'wiktionary.org']));
+    expect([...hosts].map(domain)).toEqual(expect.arrayContaining(['wikipedia.org', 'wikidata.org', 'tatoeba.org', 'wiktionary.org']));
   });
 
   it('names every network destination in the source', () => {
@@ -65,7 +64,12 @@ describe('legal.html', () => {
   });
 
   it('has the anchors the app links to', () => {
-    for (const id of ['tutor', 'impressum', 'privacy', 'credits']) expect(PAGE).toContain(`id="${id}"`);
+    for (const id of ['brief', 'impressum', 'privacy', 'credits']) expect(PAGE).toContain(`id="${id}"`);
+  });
+
+  it('names no feature that is gone (the stories and the tutor, 2026-12-12)', () => {
+    const shipped = PAGE.replace(/<!--[\s\S]*?-->/g, '');
+    expect(shipped).not.toMatch(/tagesschau|srf\.ch|heise|Deutsche Welle|Anthropic/i);
   });
 });
 

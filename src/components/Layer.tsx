@@ -125,11 +125,14 @@ const BESIDE = {
 } as const;
 const BESIDE_W = 'min-[1280px]:w-[clamp(340px,calc((100vw-600px)/2),480px)] min-[1280px]:border-line';
 
-export default function Layer({ children, side, label, back = 'Wort', onClose, footer, arrowBack = false, beside = false }: {
+export default function Layer({ children, side, label, back = 'Wort', onClose, footer, arrowBack = false, beside = false, wide = false }: {
   children: React.ReactNode;
   /** Opened from a word that stays on screen (the feed's): at a wide viewport the
    *  panel sits beside that word rather than over it. See `BESIDE`. */
   beside?: boolean;
+  /** At a wide viewport the column widens for a text and what sits beside it (the
+   *  readers, `reader/Desk.tsx`). The rule is in `desk.css`, which loads with them. */
+  wide?: boolean;
   /** The arrow key pointing back at the word closes the panel (→ for a panel on
    *  the left), the keyboard's version of the opposite drag. Opt-in, because a
    *  film uses both arrows to move between its beats. */
@@ -265,7 +268,7 @@ export default function Layer({ children, side, label, back = 'Wort', onClose, f
       <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain
         pt-[var(--bar-t)] pb-[var(--bar-b)]"
         style={{ scrollPaddingTop: 'var(--bar-t)', scrollPaddingBottom: footer ? 'calc(var(--bar-b) + 4.75rem)' : 'var(--bar-b)' }}>
-        <div className="mx-auto w-full max-w-[620px] px-5 pt-3">
+        <div className={`mx-auto w-full max-w-[620px] px-5 pt-3${wide ? ' desk-frame' : ''}`}>
           {/* **An arrow at the word, not an ×.** A cross says "destroy this";
               nothing is being destroyed, you are moving one step along a strip.
               It points at where the word actually is — right from the entry,

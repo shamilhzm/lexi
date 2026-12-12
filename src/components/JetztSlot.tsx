@@ -112,7 +112,7 @@ export default function JetztSlot({ onOpen, onSaved, onAnnounce }: {
   const [placed] = useState(() => momentOf(new Date(), tz));
   const [compact] = useState(shortScreen);
   const reg = region();
-  const [words] = useState(() => pickForMoment(placed, compact ? 4 : 6, festtagFor(new Date())?.term, reg));
+  const [words] = useState(() => pickForMoment(placed, compact ? 4 : 6, festtagFor(new Date(), reg)?.term, reg));
   const chips = useRef<(HTMLButtonElement | null)[]>([]);
 
   const time = uhrzeit(mo.h, mo.m);
@@ -120,7 +120,7 @@ export default function JetztSlot({ onOpen, onSaved, onAnnounce }: {
   const dat = datum(mo, reg);
   const viertel = viertelFor(mo.h, mo.m, reg);
   const jaenner = reg === 'at' && mo.month === 0;
-  const fest = festtagFor(now);
+  const fest = festtagFor(now, reg);
   const hhmm = `${String(mo.h).padStart(2, '0')}:${String(mo.m).padStart(2, '0')}`;
   const unsaved = useMemo(() => words.filter((w) => !isSaved(w.id)), [words, v]);
 

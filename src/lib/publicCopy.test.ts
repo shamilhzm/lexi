@@ -94,7 +94,7 @@ describe('index.html — the public copy', () => {
   });
 
   it('never makes the promise that is not true of the whole app', () => {
-    // Stories, the tutor and dictionary lookups reach the network; progress does not.
+    // The world brief reaches the network (Wikimedia); progress does not.
     // Comments stripped: the head explains the old claim, and must be allowed to.
     const shipped = head.replace(/<!--[\s\S]*?-->/g, '');
     expect(shipped).not.toMatch(/(never|nothing) leaves (your|this) device/i);

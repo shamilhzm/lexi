@@ -24498,21 +24498,6 @@
       }
     ]
   },
-  "voc:A2:gerade aus": {
-    "def": "Continuing forward without turning.",
-    "ex": [
-      {
-        "de": "Gehen Sie gerade aus bis zur Kreuzung.",
-        "en": "Go straight ahead up to the crossroads.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Fahren Sie gerade aus und dann links.",
-        "en": "Go straight ahead and then left.",
-        "lvl": "A2"
-      }
-    ]
-  },
   "voc:A2:gesamt": {
     "ex": [
       {
@@ -31569,26 +31554,6 @@
         "de": "Tut’s weh?",
         "en": "Does it hurt?",
         "lvl": "A2"
-      }
-    ]
-  },
-  "voc:A2:wehtun": {
-    "def": "separable: es tut … weh",
-    "ex": [
-      {
-        "de": "Mein Kopf tut weh.",
-        "en": "My head hurts.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Nach dem Sport tun mir die Beine weh.",
-        "en": "After exercising my legs hurt.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Seine unüberlegten Worte haben ihr mehr wehgetan, als er ahnte.",
-        "en": "His thoughtless words hurt her more than he realised.",
-        "lvl": "B2"
       }
     ]
   },

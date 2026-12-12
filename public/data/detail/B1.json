@@ -5498,21 +5498,6 @@
       }
     ]
   },
-  "voc:B1:das Fitnessstudio": {
-    "def": "fitness centre; health club; gym (large, usually commercial, sporting facility for lifting weights and exercise)",
-    "ex": [
-      {
-        "de": "Dreimal die Woche geht er ins Fitnessstudio.",
-        "en": "Three times a week he goes to the gym.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Im Fitnessstudio gibt es viele neue Geräte.",
-        "en": "In the gym there are many new machines.",
-        "lvl": "B1"
-      }
-    ]
-  },
   "voc:B1:das Forum": {
     "def": "A place or meeting for public discussion; also an online board.",
     "ex": [
@@ -8715,6 +8700,21 @@
       }
     ]
   },
+  "voc:B1:das Tausend": {
+    "def": "a quantity of a thousand; in the plural, Tausende, a great many",
+    "ex": [
+      {
+        "de": "Tausende von Menschen kamen zum Konzert.",
+        "en": "Thousands of people came to the concert.",
+        "lvl": "A1"
+      },
+      {
+        "de": "Im Saal saßen mehrere Tausend Menschen.",
+        "en": "Several thousand people were sitting in the hall.",
+        "lvl": "A1"
+      }
+    ]
+  },
   "voc:B1:das Telefonat": {
     "ex": [
       {
@@ -11257,6 +11257,20 @@
         "de": "Die Aufgabenverteilung zwischen Bund und Ländern ist oft umstritten.",
         "en": "The division of tasks between federation and states is often contested.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:der Bundesfeiertag": {
+    "ex": [
+      {
+        "de": "Am 1. August ist in der Schweiz Bundesfeiertag.",
+        "en": "On 1 August it is National Day in Switzerland.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am Bundesfeiertag sieht man überall Fahnen und Feuerwerk.",
+        "en": "On National Day you see flags and fireworks everywhere.",
+        "lvl": "B1"
       }
     ]
   },
@@ -21350,6 +21364,25 @@
       {
         "de": "Die neue Achterbahn ist eine Attraktion.",
         "en": "The new roller coaster is an attraction.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Auffahrt": {
+    "ex": [
+      {
+        "de": "Ein Lieferwagen steht in unserer Auffahrt.",
+        "en": "A van is standing in our driveway.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Nimm die nächste Auffahrt auf die Autobahn.",
+        "en": "Take the next slip road onto the motorway.",
+        "lvl": "B1"
+      },
+      {
+        "de": "An Auffahrt haben in der Schweiz die meisten frei.",
+        "en": "On Ascension Day most people in Switzerland have the day off.",
         "lvl": "B1"
       }
     ]
@@ -32313,21 +32346,6 @@
         "de": "Die weiße Taube ist ein Symbol des Friedens.",
         "en": "The white dove is a symbol of peace.",
         "lvl": "B1"
-      }
-    ]
-  },
-  "voc:B1:die Tausend": {
-    "def": "thousand (the number)",
-    "ex": [
-      {
-        "de": "Er zählte langsam bis Tausend.",
-        "en": "He slowly counted to a thousand.",
-        "lvl": "A1"
-      },
-      {
-        "de": "Im Saal saßen mehrere Tausend Menschen.",
-        "en": "Several thousand people were sitting in the hall.",
-        "lvl": "A1"
       }
     ]
   },

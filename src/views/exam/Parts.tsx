@@ -318,9 +318,12 @@ function AdsView({ part, responses, onAnswer, reveal, locked }: PartProps & { pa
 
 function ClozeView({ part, responses, onAnswer, reveal, locked }: PartProps & { part: ClozePart }) {
   const segs = clozeSegments(part.body);
-  const bankUsed = new Set(Object.entries(responses)
-    .filter(([n]) => part.items.some((i) => i.n === Number(n)))
-    .map(([, k]) => k).filter(Boolean));
+  // How often each word in the box is in a gap. Where the rubric lets a word be used
+  // twice, a used word is counted, not struck through: it is not spent (`reuse`).
+  const bankUses = new Map<string, number>();
+  for (const [n, k] of Object.entries(responses)) {
+    if (k && part.items.some((i) => i.n === Number(n))) bankUses.set(k, (bankUses.get(k) ?? 0) + 1);
+  }
   const wordFor = (k?: string) => part.bank?.find((b) => b.k === k)?.text;
 
   return (
@@ -329,11 +332,17 @@ function ClozeView({ part, responses, onAnswer, reveal, locked }: PartProps & { 
         <Card pad="sm" className="mb-4">
           <Kicker tone="accent" className="block mb-2">Der Kasten</Kicker>
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-4 gap-y-1">
-            {part.bank.map((b) => (
-              <span key={b.k} className={`font-mono text-xs ${bankUsed.has(b.k) ? 'text-dim line-through' : ''}`}>
-                <span className="text-dim">{b.k})</span> {b.text}
-              </span>
-            ))}
+            {part.bank.map((b) => {
+              const uses = bankUses.get(b.k) ?? 0;
+              return (
+                <span key={b.k} className={`font-mono text-xs ${uses && !part.reuse ? 'text-dim line-through' : ''}`}>
+                  <span className="text-dim">{b.k})</span> {b.text}
+                  {part.reuse && uses > 0 && (
+                    <span className="text-accent" aria-label={`used ${uses === 1 ? 'once' : `${uses} times`}`}> ×{uses}</span>
+                  )}
+                </span>
+              );
+            })}
           </div>
         </Card>
       )}

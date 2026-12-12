@@ -15,8 +15,7 @@
 //      phonemiser (espeak-ng) may run on a maintainer's machine to render clips, and
 //      the clips may ship. The program itself may not travel with Lexi.
 //   4. **Nothing in the cloud.** `Where` has no cloud value, so a hosted model cannot
-//      be expressed as an engine at all. The settled tutor is a separate thing with
-//      its own consent (`lib/ai.ts`).
+//      be expressed as an engine at all.
 //
 // The device's own speech synthesis (`speechSynthesis`) and recognition are closed
 // models too, and there is no spec for them to fail with: they are refused by not

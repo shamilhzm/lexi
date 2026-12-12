@@ -2,7 +2,7 @@
 // never promises more than the session it opens, never moves under a thumb, and
 // the news offer waits for a reader — are pinned without a DOM.
 import { describe, it, expect } from 'vitest';
-import { readyFrom, nextReadyAt, topicAskAllowed, READY_AT, TOPIC_KNOWN_FLOOR } from './feedSlots.ts';
+import { readyFrom, nextReadyAt, briefAskAllowed, READY_AT, BRIEF_KNOWN_FLOOR } from './feedSlots.ts';
 
 const isNew = (fresh: string[]) => (id: string) => fresh.includes(id);
 
@@ -53,12 +53,12 @@ describe('nextReadyAt', () => {
   });
 });
 
-describe('topicAskAllowed', () => {
+describe('briefAskAllowed', () => {
   it('waits for a reader: A2 placement or a real vocabulary', () => {
-    expect(topicAskAllowed(null, 0)).toBe(false);
-    expect(topicAskAllowed('A1', 50)).toBe(false);
-    expect(topicAskAllowed('A2', 0)).toBe(true);
-    expect(topicAskAllowed('B1', 0)).toBe(true);
-    expect(topicAskAllowed(null, TOPIC_KNOWN_FLOOR)).toBe(true);
+    expect(briefAskAllowed(null, 0)).toBe(false);
+    expect(briefAskAllowed('A1', 50)).toBe(false);
+    expect(briefAskAllowed('A2', 0)).toBe(true);
+    expect(briefAskAllowed('B1', 0)).toBe(true);
+    expect(briefAskAllowed(null, BRIEF_KNOWN_FLOOR)).toBe(true);
   });
 });

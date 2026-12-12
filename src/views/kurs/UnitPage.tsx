@@ -26,7 +26,7 @@ import WriteLayer from './WriteLayer.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { buildQuiz, type QuizPreset } from '../../lib/quiz.ts';
 import { quizResults } from '../../lib/exam-store.ts';
-import { journal } from '../../lib/news/library.ts';
+import { journal } from '../../lib/reader/library.ts';
 import { chapterRead, testKey, useKurs, writingId } from '../../lib/kurs-store.ts';
 import { estimateMinutes } from '../../session.ts';
 import { loadDetailFor } from '../../data/detail.ts';
@@ -77,12 +77,11 @@ export function nextStep(unit: Unit, seen = filmsSeen()): Step | null {
   return after ? { kind: 'next', unit: after } : null;
 }
 
-export default function UnitPage({ unit, onBack, onUnit, onStudy, onSettings }: {
+export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
   unit: Unit;
   onBack: () => void;
   onUnit: (id: string) => void;
   onStudy: (t: Target) => void;
-  onSettings: () => void;
 }) {
   useStore();
   useKurs();
@@ -268,7 +267,7 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy, onSettings }: 
         )}
         {layer === 'write' && text && (
           <WriteLayer key="write" story={text} unitTitle={unit.title} back={unit.title}
-            onClose={() => setLayer(null)} onSettings={onSettings} />
+            onClose={() => setLayer(null)} />
         )}
       </AnimatePresence>
     </div>

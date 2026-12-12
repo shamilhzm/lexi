@@ -11,14 +11,187 @@ it is already built.
 
 ---
 
+### 2026-12-12 · Die Welt heute: a daily world brief replaces the news stories and the tutor
+
+**Built on `redesign/lexi-3`; not deployed.** At the owner's direction ("remove the news
+module and the tutor, instead replace it with a daily world brief using an open and
+trusted news sources that translated into a german and teach a the user about an
+important topic"). Board: the Principal and all six governors, the Librarian, the
+Product Designer, Legal & Licensing, Safeguarding & DPO, the Security Officer, the
+Teaching Assistant, the Bursar, the Registrar, the Learning Scientist and the Clerk. The
+owner's message was the yes for the VISION amendment, the new licence obligation and the
+three new hosts; the deploy, and a store copy's age rating with the brief in, are held.
+
+**The source.** German Wikipedia's *In den Nachrichten*, through the Wikimedia REST feed
+(`feed/featured/<date>`). It is written in German by its editors, under CC BY-SA 4.0, so
+"translated into German" is met by not translating: no model stands between the learner
+and the German (VISION, *Die Welt heute*, says why that matters). Wikidata (CC0) gives
+each topic its English name; English Wikipedia's own opening comes only on request,
+labelled as written separately and not a translation. All three endpoints were checked
+live with `curl` this session: open CORS, and the `news` box present for the current day
+only.
+
+**What a learner gets** (`lib/brief/`, `components/brief/`):
+- **A slot in the feed** once a day, offered past `BRIEF_KNOWN_FLOOR` known words, with
+  an invitation before the first open: nothing is fetched until then. A **door in
+  Themen** for anyone, on any day. One switch in Settings, with the words read in the
+  last seven days.
+- **The reader.** A masthead and the German date; a coverage meter; *die Wörter von
+  heute*, up to six cards to save before reading; the stories, the first as *das Thema
+  des Tages* with its background open; *Hintergrund* chips that open each linked
+  article's opening, with its English name, its German description, *In English* and a
+  link to the article. Every word taps to a card or an entry, a save records the
+  sentence and the article it came from, a saved word wears the highlighter in the text,
+  and *Done reading* goes to the reading log. At 1280 px the glossary sits beside it, as
+  in every reader.
+- **Privacy.** `credentials: 'omit'`, no referrer, an 8 s timeout, and only the three
+  Wikimedia hosts (`brief.test.ts` asserts it). The last fourteen editions stay in
+  IndexedDB; they are not in a backup, and `lexi.brief.v1` is.
+
+**Removed.** `lib/news/` (the four publishers, the feed, the parser), `ArticleLayer`,
+`StorySlot`, the topic picker, `lib/ai.ts`, `AiSettings`, `AiConsent`, `api/tutor.ts` and
+its test, the `Tutor` engine contract, `@anthropic-ai/sdk`, the story CSS, and the
+`onSettings` chain that only led to the tutor's settings. The reader's shared parts moved
+to `lib/reader/` (`text`, `names`, `library`, and `html`, split out of the old parser).
+`Respond` is journal-only: the course's writing task still saves to the journal. Kept on
+the device and in backups, inert: `lexi.news.topics.v1`, and old journal entries with the
+tutor's corrections. **Lexi again ships no LLM code and runs no server.**
+
+**The security header.** `connect-src` lost tagesschau, SRF, DW (two hosts) and heise and
+gained `de.wikipedia.org`, `www.wikidata.org` and `en.wikipedia.org`; `img-src` lost
+`https:`, since nothing shows an image from another host now; `vercel.json` lost its one
+function. `csp.test.ts` now checks the list both ways: the old test would have passed
+with all five publisher hosts still allowed (LESSONS, *An allow-list is checked in both
+directions*). The legal page names the brief's hosts and its licence, drops the
+publishers and the tutor, and says what an older install may still hold.
+
+**Caught while driving it.**
+- *The words of the day were the words of every day.* The first build ranked them as the
+  text scanner ranks a text's words, by recurrence × commonness, and offered the owner's
+  beginner state in the Mac app *sein, werden, sie, haben*. They are now ranked by keyness
+  (recurrence here × the log of the frequency rank), nouns, verbs and adjectives only,
+  outside the commonest 200 forms, within two levels first (`words.test.ts`). The same
+  edition then offered an A1 seed *Dezember, Regierung, Landesregierung, Landtag, Wahl,
+  Partei* (LESSONS, *A ranking answers the question it was built for*).
+- *Background chips cut names.* A fixed-height flex chip centred a wrapped name, then a
+  percentage cap truncated even short ones (*Ulrich Sieg…*). The chips are inline text
+  now and wrap like a sentence.
+- *Store copies would have shown the news under a 4+ rating.* The licence settles
+  Guideline 5.2.2, but the listing's estimate assumed no news. `briefAvailable()` keeps
+  the brief out of store copies until the owner answers the questionnaires with it in;
+  the web and the Mac app carry it.
+
+**Measured this session.** `npm run corpus:news -- --live` now reads the brief: the
+2026-12-12 edition had three stories and sixteen texts, and a learner who knows every
+card to B1 knows 63.0% of its words on average, 79.3% to C2 (names counted). In the
+reader, the `b1` seed knew 40% (166 of 414 words) and the `a1` seed 24% (99 of 414),
+names not counted. 3,410 tests in 124 files pass; lint has no errors; the entry chunk is
+264.2 KB of 285, the CSS 15.7 KB of 16, the boot set 718.2 KB of 860, and the brief's two
+lazy chunks 6.0 and 1.4 KB. The bundle contains no `devseed`, `tagesschau`, `api/tutor`
+or `anthropic`. Driven in the browser pane at 430×860 and in the Mac app, rebuilt and
+reinstalled, under the real CSP.
+
+---
+
+### 2026-12-12 · Lexi for Mac, the wide desk, and five backlog items
+
+**Built on `redesign/lexi-3`; not deployed.** Board: the Principal ranked the work, the
+Head of Trust and School held the shell to *the web is the product*, the commitment-3
+governor ruled on the reminder, and the Lexicographer and the Registrar on the corpus. The
+Reserved parts are held: notarisation and a Developer ID (money), the Mac App Store, the
+tutor's server, and any deploy.
+
+**Lexi for Mac** (STORES.md, *macOS*). `npm run mac` builds the web for `/`, wraps it in a
+Swift `WKWebView` shell served from `lexi://app`, signs it ad hoc, installs it in
+`/Applications` (83 MB) and opens it. The page talks to the shell only through
+`lib/shell.ts`. What the Mac adds:
+- **Backups on disk** every 15 minutes and on quit, kept two days whole, then the newest
+  a day for ninety days and the newest a month after that. An empty store offers the
+  newest back; nothing is restored unasked.
+- **The OS's doors.** *Look Up in Lexi* and *Scan Text with Lexi* in every app's Services
+  menu, ⌃⌥L from anywhere, files dropped on the window or the Dock, and **Spotlight**: on
+  launch the shell indexed 11,655 cards. Cards only, never the dictionary's entries, and
+  nothing about what the learner saved or knows.
+- **Two widgets** (`mac/Widget`, macOS 14). *Wort der Stunde* shows a word an hour, saved
+  words first. *der, die, das?* asks an article. It never grades: whether a door's
+  answer writes FSRS is still the owner's open decision, and the widget cannot reach the
+  page's store, so it opens the word in Lexi instead.
+- **The learner's reminder with Lexi closed.** The reminder card asks macOS once. The
+  shell then schedules the chosen time a week ahead: seven times, or six once the day's
+  reviews are done (checked in a harness on `Reminders.moments`). Banners only, no sound,
+  and silence after the week until Lexi is opened again. VISION already lets a wrapper add
+  "a notification that fires with no server". What it leaves undecided is a server's
+  push (LESSONS, *Undecided named the server's push*).
+- **The tutor says it is not there.** `/api/tutor` answers 404 inside the app, which has
+  no server, so Settings explains that instead of taking a code. All four story sources
+  answer 200 from the app.
+
+**The wide desk** (LEARNING-WEB §3), for the Mac and any browser at 1280 px or wider. A
+news story or a course chapter reads beside the word you picked and *New to you in this
+text*, the words Lexi teaches that you have not met, in reading order. The word map
+shows the picked word's full entry beside the map. Its CSS is a lazy `desk.css`, so the
+boot stylesheet did not grow.
+
+**Five backlog items.**
+- **The bank cloze** (*The next ten*, 5). Where the rubric lets a word be used twice (both
+  C1 papers' Lesen Teil 1), the box counts it, *sondern ×2*, instead of striking it out.
+  `exam.test.ts` holds `reuse` to the rubric on every paper.
+- **Three merges** (6). A sixth collision shape, one word written apart and together,
+  found *weh tun* and *wehtun*, *gerade aus* and *geradeaus*, and *Fitness-Studio* and
+  *Fitnessstudio*. Each keeper went to A1, and five ids map forward in `idmap.ts`. The
+  retired word pages redirect. *gerade aus*'s two sentences stayed behind because they
+  taught the misspelling, and the gym's three were respelled.
+- **Two repairs** (6). *das Plastik* has no plural, as de.wiktionary has it, and lost the
+  sculpture's synonym. *die Tausend* became *das Tausend*, pl. *die Tausende*: the reader
+  already gave it «Tausende von Menschen», under the wrong article.
+- **Switzerland's days** (7). *die Auffahrt* and *der Bundesfeiertag* are cards. The
+  second's facts come from Wikidata L932503, and its IPA is composed from *Bundes* and
+  *Feiertag*. Jetzt says *Heute ist Auffahrt* and *Heute ist Bundesfeiertag* to a learner
+  who chose Switzerland. Germany's days stay as they are.
+- **The gate reads attested forms** (frequency-gap list, 2). `corpus:inflections`'
+  extraction moved to `attested.ts`, and its output is byte-identical. The authoring gate
+  now reads the draft's forms from it, plus the shipped `inflections.json`. *gescholten*,
+  *droschen*, *gor* and *bargen* pass where they were refused. *schalt* is still refused,
+  rightly, because the app reads it as *schalten*.
+
+The corpus went from 11,766 cards to 11,765: three merged, two added.
+`corpus:validate --strict` passes with 0 errors and 0 warnings (IPA 99.8%, examples 100%,
+noun plurals 99.2%).
+
+**Checks.** Typecheck passes. 3,452 tests pass in 126 files. Lint shows 0 errors. The
+`VERCEL=1` build passes the budget: entry 271.8 of 285 KB, CSS 15.8 of 16 KB, pack 406.7
+of 480 KB, boot set 725.9 of 860 KB. `devseed` appears in 0 of 40 chunks.
+`scripts/budget.ts` now reads a page built for `/` (LESSONS).
+
+**Not done.** BACKLOG *The Mac app and the wide screen* lists what is left: a reminder seen
+arriving, the Reserved four, and the stylesheet's room, which this work did not use.
+
+---
+
 ### 2026-12-01 · The next ten: a second paper a level, Switzerland, and the entry's headroom back
 
-**Not deployed.** The work is uncommitted on `redesign/lexi-3`, and production is still
-`25f9502`. The pre-flight passed on this working tree: typecheck, 3,356 tests in 121
-files, the build, the budget and `corpus:validate --strict`, with `devseed` in 0 of 39
-chunks. The pass covers ten BACKLOG items: eight from *Two tones and the next ten* (all
-but item 7, the fluent German reader, which needs a person) and two from *Das Heft*
-(items 3 and 6).
+**Live as `eab98e1`** (2026-12-02, built 11:59:59Z). It was pushed to `main` on the
+owner's word after the pre-flight passed on a git clone of that commit: typecheck, 3,347
+tests in 121 files, the build, the budget and `corpus:validate --strict`, with `devseed`
+in 0 of 39 chunks. Vercel served it about 3.5 minutes after the push. The pass covers ten
+BACKLOG items: eight from *Two tones and the next ten* (all but item 7, the fluent German
+reader, which needs a person) and two from *Das Heft* (items 3 and 6).
+
+**What the first launch showed on production.**
+- **The pane.** Its production profile had opened Kurs and the A1 chapter under
+  `25f9502`. One launch reloaded onto `eab98e1`, and the cached shell carries the new sha.
+  The worker replaced the renamed `Kurs` chunk (`CbNEqzky` → `DHdEAB0x`) and kept `a1` and
+  `films`, whose names did not change.
+- **The SE simulator.** It had held the chapter under `25f9502`. After one reload,
+  Settings shows commit `eab98e1` and *Switzerland* under Regional German. The exam room
+  shows *Übungstest 1* and *2* at a level, with the Sprechen sheet once.
+- **The six new paper chunks** all return 200.
+- **Offline on production** was not tried, since the simulator cannot go offline alone
+  (BACKLOG).
+
+Production's entry is 270.4 KB gzipped and its CSS 15.9 KB, the same as the local
+build. The file names differ only because a local build's base is `/lexi/` and
+Vercel's is `/`.
 
 **The board, convened** (BOARD.md). These seats were Standard:
 - the Lexicographer, the Head of German, the Corpus Engineer and the Registrar, for three
@@ -30,15 +203,16 @@ but item 7, the fluent German reader, which needs a person) and two from *Das He
   Lead, for the accessibility sizes and the design checks;
 - the Safeguarding Lead, for a region that is chosen and never inferred.
 
-The deploy and two VISION amendments are Reserved and were not taken. Both amendments
+Reserved: the deploy, taken on the owner's yes on 2026-12-02 (the Site Reliability Lead,
+the Principal and the Chair), and two VISION amendments, not yet taken. Both amendments
 are in BACKLOG.
 
 **The worker keeps a chapter through a deploy, on a phone** (item 1). Two builds of this
 tree, A then B, were served at 127.0.0.1:5197 to the SE simulator. The learner opened
 Kurs and the A1 chapter on A, B landed, and the server was stopped. Offline, Settings
 showed B's build, and the unit and *Hallo, ich bin Maya* opened. Their chunks had been
-renamed between the builds. This was a staged deploy; the same check against production
-waits for the next real one.
+renamed between the builds. That was a staged deploy. On production, the worker's half
+is proven (above), and only opening the chapter offline is still unchecked.
 
 **Three misreadings** (item 2, `lib/matcher.ts`, each with a test).
 - *Du hast recht* now reads *recht haben*. A two-word phrase card whose second word is a

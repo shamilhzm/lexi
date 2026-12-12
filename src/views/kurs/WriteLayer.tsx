@@ -2,27 +2,27 @@
 //
 // Set the way a course book sets one: a situation, what to write, the phrases to
 // build it from (Redemittel) and the unit's words worth using. The learner's text
-// goes to the journal under `kurs:<unit>`, beside what they wrote back to articles,
-// and with a tutor key set it can be corrected. Nothing here scores: no FSRS write,
-// no number anywhere in the app moves because something was written.
+// goes to the journal under `kurs:<unit>`. Nothing marks it: no FSRS write, no
+// number anywhere in the app moves because something was written, and since
+// 2026-12-12 nothing sends it anywhere either (the tutor that could correct it was
+// removed with the stories, VISION *Die Welt heute*).
 import { useMemo } from 'react';
 import Layer from '../../components/Layer.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import Respond from '../../components/reader/Respond.tsx';
-import { journal } from '../../lib/news/library.ts';
+import { journal } from '../../lib/reader/library.ts';
 import { writingId } from '../../lib/kurs-store.ts';
 import type { WritingTask } from '../../data/stories/types.ts';
 import type { CEFR } from '../../types.ts';
 
 const bare = (t: string) => t.replace(/^(der|die|das)\s+/i, '');
 
-export default function WriteLayer({ story, unitTitle, back, onClose, onSettings }: {
+export default function WriteLayer({ story, unitTitle, back, onClose }: {
   /** A chapter or its index: the task is all this sheet needs. */
   story: { unit: string; level: CEFR; task: WritingTask };
   unitTitle: string;
   back: string;
   onClose: () => void;
-  onSettings: () => void;
 }) {
   const t = story.task;
   const before = useMemo(() => journal().filter((e) => e.articleId === writingId(story.unit)), [story.unit]);
@@ -52,9 +52,8 @@ export default function WriteLayer({ story, unitTitle, back, onClose, onSettings
         <Respond articleId={writingId(story.unit)} title={`${unitTitle} — ${t.de}`}
           targets={t.use.map(bare)} limit={8} rows={7}
           kicker="Your turn" heading="Dein Text"
-          intro={<p className="text-sm text-dim mt-1">Write it in German. It goes to your journal; with a tutor key set, Lexi can correct it.</p>}
-          placeholder={t.phrases[0]?.de.replace(/…$/, '') ?? ''}
-          onSettings={onSettings} />
+          intro={<p className="text-sm text-dim mt-1">Write it in German. It goes to your journal on this device; read it back against the Redemittel above.</p>}
+          placeholder={t.phrases[0]?.de.replace(/…$/, '') ?? ''} />
 
         {before.length > 0 && (
           <details className="mt-8 border-t border-line pt-4">

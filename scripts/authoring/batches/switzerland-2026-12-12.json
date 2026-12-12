@@ -1,0 +1,25 @@
+[
+ {
+  "term": "die Auffahrt",
+  "en": "driveway; slip road; Ascension Day (Switzerland)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Town & travel",
+  "ex": [
+   { "de": "Ein Lieferwagen steht in unserer Auffahrt.", "en": "A van is standing in our driveway." },
+   { "de": "Nimm die nächste Auffahrt auf die Autobahn.", "en": "Take the next slip road onto the motorway." },
+   { "de": "An Auffahrt haben in der Schweiz die meisten frei.", "en": "On Ascension Day most people in Switzerland have the day off." }
+  ]
+ },
+ {
+  "term": "der Bundesfeiertag",
+  "en": "Swiss National Day (1 August)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Festivals & customs",
+  "ex": [
+   { "de": "Am 1. August ist in der Schweiz Bundesfeiertag.", "en": "On 1 August it is National Day in Switzerland." },
+   { "de": "Am Bundesfeiertag sieht man überall Fahnen und Feuerwerk.", "en": "On National Day you see flags and fireworks everywhere." }
+  ]
+ }
+]

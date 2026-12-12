@@ -352,7 +352,7 @@
     "fieldSource": "llm"
   },
   {
-    "id": "voc:B1:die Tausend",
+    "id": "voc:B1:das Tausend",
     "lemma": "Tausend",
     "level": "B1",
     "levelSource": "reference",

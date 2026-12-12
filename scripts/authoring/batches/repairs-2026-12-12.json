@@ -1,0 +1,21 @@
+{ "rows": [
+  { "id": "voc:A2:das Plastik", "expect": { "plural": "die Plastiken" }, "plural": "—",
+    "src": "de.wiktionary, Plastik (read 2026-12-12): das Plastik, the material, has no plural (Nominativ Plural —); die Plastiken is the plural of die Plastik, a sculpture" },
+  { "id": "voc:A2:das Plastik", "expect": { "en": "plastic", "syn": ["Skulptur"] }, "syn": [],
+    "src": "de.wiktionary, Plastik (read 2026-12-12): Skulptur is a synonym of die Plastik, the sculpture, not of das Plastik, the material" },
+  { "id": "voc:B1:das Tausend", "expect": { "en": "thousand" }, "en": "a thousand; Tausende: thousands" },
+  { "id": "voc:B1:das Tausend", "expect": { "def": "thousand (the number)" },
+    "def": "a quantity of a thousand; in the plural, Tausende, a great many" },
+  { "id": "voc:B1:das Tausend", "at": 0,
+    "expect": { "de": "Er zählte langsam bis Tausend.", "en": "He slowly counted to a thousand." },
+    "de": "Tausende von Menschen kamen zum Konzert.", "en": "Thousands of people came to the concert." },
+  { "id": "voc:A1:das Fitnessstudio", "at": 2,
+    "expect": { "de": "Ich gehe ins Fitness-Studio.", "en": "I’m going to the gym." },
+    "de": "Ich gehe ins Fitnessstudio.", "en": "I’m going to the gym." },
+  { "id": "voc:A1:das Fitnessstudio", "at": 3,
+    "expect": { "de": "Das Fitness-Studio hat bis spät geöffnet.", "en": "The gym is open until late." },
+    "de": "Das Fitnessstudio hat bis spät geöffnet.", "en": "The gym is open until late." },
+  { "id": "voc:A1:das Fitnessstudio", "at": 4,
+    "expect": { "de": "Viele melden sich im Januar im Fitness-Studio an.", "en": "Many people sign up at the gym in January." },
+    "de": "Viele melden sich im Januar im Fitnessstudio an.", "en": "Many people sign up at the gym in January." }
+] }

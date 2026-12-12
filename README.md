@@ -26,8 +26,10 @@ starting from zero, use it beside a course, not instead of one.
 - **Nothing to pass.** Lexi opens on a German word, not a quiz: one word per screen,
   with its article highlighted, its meaning and an example, and nothing is graded until
   you ask.
-  Every few words there is a German news story on topics you choose (tagesschau, SRF,
-  DW, heise), fetched by your own browser. Tap any word in it to save it.
+  Once a day there is **Die Welt heute**: the day's news as German Wikipedia's editors
+  write it, the background to its main topic, and the words it turns on. It is written
+  in German, so nothing is translated, and your own browser fetches it. Tap any word in
+  it to save it.
 - **You choose what you learn.** Save a word and **Üben** (practice) brings it back
   just before you would forget it, using FSRS spaced repetition. Cards say *why* they are in
   front of you, and recognising a word and producing it (typed, article included) are
@@ -48,8 +50,7 @@ starting from zero, use it beside a course, not instead of one.
   centre, and the ones you know are lit as brightly as you would recall them today.
   Share it, and the picture carries the link.
 - **Yours.** No account, no tracking, no ads. Progress lives in your browser's storage
-  (back it up from Settings). An optional tutor explains sentences on *your own* AI key,
-  and is off until you add one. The code is MIT; the corpus is CC BY-SA, every source
+  (back it up from Settings). Lexi runs no AI model and has no server of its own. The code is MIT; the corpus is CC BY-SA, every source
   recorded in [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md).
 
 ## How it compares
@@ -197,6 +198,8 @@ public/data/    the shipped corpus: cards.json, detail.json, sectors.json, freq.
                 provenance.json (vocab.json is canonical, not deployed)
 scripts/corpus/     build-time ingestion, audits and one-shot corpus fixes (npm run corpus:*)
 scripts/authoring/  the verified card-authoring loop: batch in, machine-gated, audit trail
+mac/            Lexi for Mac: the Swift shell around the web build, and its widgets
+scripts/mac/    builds, signs and installs it (npm run mac)
 docs/           VISION (the anchor) · BACKLOG (open) · CHANGELOG (shipped, with reasoning)
 design/         logo sources · mascot/ (Gans, the goose, and her rules)
 ```
@@ -224,6 +227,15 @@ Lexi ships a web app manifest and a service worker, so it installs on phone and 
 runs full-screen and works offline after the first load. `navigator.storage.persist()`
 runs at boot — without it Safari evicts IndexedDB after about a week of not opening the
 app, which for a local-first tool is total data loss.
+
+## Lexi for Mac
+
+`npm run mac` builds the web for the app, wraps it in a native window, installs it in
+`/Applications` and opens it. Same page, same store; what the Mac adds is what a browser
+cannot: backups on disk, *Look Up in Lexi* in every app's Services menu, ⌃⌥L from
+anywhere, every card in Spotlight, two desktop widgets and your reminder with Lexi closed.
+It is signed for this Mac only until it is notarised. See [STORES.md](docs/STORES.md),
+*macOS*.
 
 ## Licence
 

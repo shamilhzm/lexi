@@ -18,14 +18,14 @@ import { ALL_LEVELS, type CEFR } from '../types.ts';
 
 /** Where the ready slot sits when there is something ready at the moment the feed
  *  opens: after the seventh word. Late enough that the first screens are German
- *  rather than a to-do list, and clear of the story slot after the fifth. */
+ *  rather than a to-do list. */
 export const READY_AT = 6;
 
 /** A known-word count past which the news is a reasonable offer even without a
  *  placement. A judgement, not a measurement: it is roughly where a learner has
- *  met the commonest A1 nouns and verbs, below which a Tagesschau paragraph is
- *  mostly words they cannot look past. */
-export const TOPIC_KNOWN_FLOOR = 300;
+ *  met the commonest A1 nouns and verbs, below which a news paragraph is mostly
+ *  words they cannot look past. */
+export const BRIEF_KNOWN_FLOOR = 300;
 
 export interface Ready {
   /** The session the slot starts — saved words first, then due reviews. */
@@ -74,14 +74,15 @@ export function nextReadyAt(current: number | null, reached: number, storyEvery:
   return at;
 }
 
-/** Whether the feed may ask a learner to pick news topics.
+/** Whether the feed may offer the world brief to a learner who has not opened one.
  *
- *  The question used to arrive at the fourth screen for everybody, including a
- *  visitor on their fourth German word — "Today's news, in German" is the right
- *  offer for a B1 reader and a promise the app cannot keep at A0. A placement at
- *  A2 or above, or a real vocabulary, earns it. Anyone can still choose topics in
- *  Profile; this only gates the unasked offer. */
-export function topicAskAllowed(placed: CEFR | null, known: number): boolean {
+ *  The news topics question once arrived at the fourth screen for everybody,
+ *  including a visitor on their fourth German word — "Today's news, in German" is
+ *  the right offer for a B1 reader and a promise the app cannot keep at A0. The
+ *  brief inherits the rule (2026-12-12): a placement at A2 or above, or a real
+ *  vocabulary, earns the unasked offer. Anyone can open it from Themen; and once
+ *  a learner has opened it, the feed carries it daily whatever this says. */
+export function briefAskAllowed(placed: CEFR | null, known: number): boolean {
   if (placed && ALL_LEVELS.indexOf(placed) >= ALL_LEVELS.indexOf('A2')) return true;
-  return known >= TOPIC_KNOWN_FLOOR;
+  return known >= BRIEF_KNOWN_FLOOR;
 }

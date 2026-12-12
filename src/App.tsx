@@ -70,6 +70,7 @@ import { recordVisit, recordSnapshot, setOnboarded, firstRunIds, buildBriefing, 
 import { useStore } from './useStore.ts';
 import { startReminderWatch } from './lib/reminder.ts';
 import { parseGateHash } from './lib/tuer.ts';
+import { inMacApp } from './lib/platform.ts';
 import { parseHash, parseWordHash, toHash, hashWrite, knownRoute, type Route, type WordsRoute } from './route.ts';
 import { GROUPS, SECTORS, BY_ID } from './data/index.ts';
 import { ID_MAP } from './data/idmap.ts';
@@ -136,6 +137,11 @@ export default function App() {
     const t = setTimeout(() => { void loadSearch(); }, 4000);
     return () => clearTimeout(t);
   }, []);
+  // What the Mac app's doors open (lib/shell.ts): a lookup sent from another app,
+  // ⌘F, or a text to scan. Not routes, like `searching`: each is asked from
+  // wherever the learner already is.
+  const [searchSeed, setSearchSeed] = useState<string | undefined>();
+  const [scan, setScan] = useState<{ text: string; n: number } | null>(null);
   const [showSaved, setShowSaved] = useState(false);
   // **Where a scoped session was opened from**, so its Back arrow can go there.
   // It always went to Themen — labelled "Back to Wortschatz", a surface renamed
@@ -384,6 +390,28 @@ export default function App() {
   // with no home screen was, for a new learner, somewhere they had not yet been.
   const endGuided = () => { setOnboarded(); setGuided(false); go('feed'); };
 
+  // **The Mac app's doors** (lib/shell.ts, 2026-12-11). A menu command, the look-up
+  // hotkey, or a word sent from another app arrives here and does what a tap does:
+  // `go()` for a place, the search sheet for a word, the scanner for a text. Nothing
+  // it opens grades. A ref, because the shell connects once and `go` is rebuilt
+  // every render.
+  const goRef = useRef(go);
+  goRef.current = go;
+  useEffect(() => {
+    if (!inMacApp()) return;
+    let off = () => {};
+    let gone = false;
+    void import('./lib/shell.ts').then(({ connectShell }) => {
+      if (gone) return;
+      off = connectShell({
+        go: (v) => goRef.current(v),
+        search: (text) => { setLink(null); setSearchSeed(text || undefined); setSearching(true); },
+        scan: (text) => { goRef.current('text'); setScan({ text, n: Date.now() }); },
+      });
+    });
+    return () => { gone = true; off(); };
+  }, []);
+
   return (
     // **`reducedMotion="user"`** *(2026-09-25 panel)*: every `motion` transform and
     // layout animation follows the OS setting, including the files that never
@@ -478,7 +506,7 @@ export default function App() {
                 {drill
                   ? <Drill mode={drill} onExit={() => setDrill(null)} />
                   : <>
-                    {view === 'feed' && <Feed onStartFirstRun={startFirstRun} onSettings={() => go('settings')}
+                    {view === 'feed' && <Feed onStartFirstRun={startFirstRun}
                       onStudy={study} />}
                     {view === 'session' && (
                       <Review
@@ -507,7 +535,7 @@ export default function App() {
                         <Kurs level={course ?? studyLevel()} unit={unit}
                           onLevel={(l) => { setCourse(l); setUnit(undefined); }}
                           onUnit={(u) => { setCourse((c) => c ?? studyLevel()); setUnit(u); }}
-                          onStudy={study} onToday={() => go('session')} onSettings={() => go('settings')} />
+                          onStudy={study} onToday={() => go('session')} />
                       </Suspense>
                     )}
                     {view === 'words' && <Words route={words} onNavigate={setWords} onStudy={study} onText={() => go('text')} />}
@@ -527,7 +555,7 @@ export default function App() {
                     )}
                     {view === 'text' && (
                       <Suspense fallback={<div className="grid place-items-center min-h-[240px] text-dim">Loading…</div>}>
-                        <TextGaps onStudy={study} onExit={() => go('words')} />
+                        <TextGaps key={scan?.n ?? 0} seed={scan?.text} onStudy={study} onExit={() => go('words')} />
                       </Suspense>
                     )}
                     {view === 'placement' && <Placement onDone={() => { if (guided) setView('interests'); else go('session'); }} />}
@@ -553,8 +581,9 @@ export default function App() {
 
       {(searching || link) && (
         <Suspense fallback={null}>
-          <SearchSheet key={link?.word?.id ?? link?.seed ?? 'search'}
-            onClose={() => { setSearching(false); setLink(null); }} linked={link?.word} seed={link?.seed} />
+          <SearchSheet key={link?.word?.id ?? link?.seed ?? `search:${searchSeed ?? ''}`}
+            onClose={() => { setSearching(false); setLink(null); setSearchSeed(undefined); }}
+            linked={link?.word} seed={link?.seed ?? searchSeed} />
         </Suspense>
       )}
       <AnimatePresence>

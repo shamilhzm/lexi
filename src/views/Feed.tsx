@@ -46,7 +46,7 @@ import {
   savedWords, savedToday, DAILY_SAVE_GOAL, placementLevel, totals,
 } from '../store.ts';
 import { SESSION_CEILING, estimateMinutes } from '../session.ts';
-import { readyFrom, nextReadyAt, topicAskAllowed, READY_AT, type Ready } from '../lib/feedSlots.ts';
+import { readyFrom, nextReadyAt, briefAskAllowed, READY_AT, type Ready } from '../lib/feedSlots.ts';
 import { useStore } from '../useStore.ts';
 import { byFrequency } from '../lib/freq.ts';
 import { haptic, fmt, LEVEL_INK } from '../lib/ui.ts';
@@ -61,16 +61,13 @@ import Button from '../components/ui/Button.tsx';
 import WordDetail from '../components/WordDetail.tsx';
 import { topLayer } from '../components/Layer.tsx';
 import WordDrill from '../components/WordDrill.tsx';
-import { StorySlot, TopicSlot } from '../components/reader/StorySlot.tsx';
-import { loadTopics, type FeedArticle } from '../lib/news/feed.ts';
-import { newsTopics, isRead } from '../lib/news/library.ts';
-import { primaryTopic } from '../lib/news/sources.ts';
-import { storiesAvailable } from '../lib/platform.ts';
+import { briefSetting } from '../lib/brief/brief.ts';
+import { briefAvailable } from '../lib/platform.ts';
 import type { Target, Word } from '../types.ts';
 
-// The reader proper — the word sheet, the write-back, the AI client — is opened
-// deliberately and is most of the stories' code, so it loads on first use.
-const ArticleLayer = lazy(() => import('../components/reader/ArticleLayer.tsx'));
+// The world brief's reader — the word sheet, the backgrounds, the English leads —
+// is opened deliberately, so it loads on first use (2026-12-12).
+const BriefLayer = lazy(() => import('../components/brief/BriefLayer.tsx'));
 
 // Jetzt and Wortbau are a slot each, several screens down, with their own data (the
 // named days, the regions, the compounds). They load after first paint rather than
@@ -79,6 +76,7 @@ const ArticleLayer = lazy(() => import('../components/reader/ArticleLayer.tsx'))
 // cannot arrive (offline after a deploy) the slot is left out.
 const JetztSlot = lazy(() => import('../components/JetztSlot.tsx'));
 const WortbauSlot = lazy(() => import('../components/WortbauSlot.tsx'));
+const BriefSlot = lazy(() => import('../components/brief/BriefSlot.tsx'));
 function LazySlot({ id, children }: { id: string; children: ReactNode }) {
   return (
     <ErrorBoundary resetKey={id} fallback={null}>
@@ -89,15 +87,12 @@ function LazySlot({ id, children }: { id: string; children: ReactNode }) {
   );
 }
 
-/** A story after every this-many words. Enough words between stories that the
- *  feed is still a word feed; few enough that a story arrives before the learner
- *  has decided the feed is all words. */
-const STORY_EVERY = 5;
-/** Where the one-time topic question sits, for a learner who has not answered it. */
-const TOPIC_SLOT_AT = 3;
+/** The spacing the ready slot keeps when it moves (lib/feedSlots.ts). It was the
+ *  story interval while the feed carried stories, and kept its value when they
+ *  went (2026-12-12). */
+const READY_STEP = 5;
 /** Wortbau *(2026-11-27)*: a compound to put together, after the ninth word and
- *  then after every twelfth. Rare enough to stay a surprise; offset from the
- *  stories, which come every fifth, so the two seldom arrive together. */
+ *  then after every twelfth. Rare enough to stay a surprise. */
 const WORTBAU_FIRST = 8;
 const WORTBAU_EVERY = 12;
 /** Which Wortbau slot follows word `i`, if one does. */
@@ -116,24 +111,13 @@ function jetztSlotAt(resumeAt: number): number {
   return jetztPlaced.at;
 }
 
-/** Stories in the order the feed will show them: unread first, and round-robin
- *  across the learner's topics so three stories about one war do not arrive in a
- *  row just because they were published in the same hour. */
-export function storyOrder(articles: FeedArticle[], topics: string[]): FeedArticle[] {
-  const pool = articles.filter((a) => a.fullText || a.teaser).sort((a, b) => Number(isRead(a.id)) - Number(isRead(b.id)));
-  const lanes = topics.map((t) => pool.filter((a) => primaryTopic(a.topics) === t));
-  const out: FeedArticle[] = [];
-  const seen = new Set<string>();
-  for (let round = 0; out.length < pool.length && round < 200; round++) {
-    let added = false;
-    for (const lane of lanes) {
-      const a = lane[round];
-      if (a && !seen.has(a.id)) { out.push(a); seen.add(a.id); added = true; }
-    }
-    if (!added) break;
-  }
-  for (const a of pool) if (!seen.has(a.id)) out.push(a);
-  return out;
+/** Where the world brief sits *(2026-12-12)*: two screens after Jetzt, once a
+ *  day, placed for the page's life like Jetzt, so it never moves under a thumb. */
+let briefPlaced: { key: string; at: number } | null = null;
+function briefSlotAt(resumeAt: number): number {
+  const key = new Date().toDateString();
+  if (!briefPlaced || briefPlaced.key !== key) briefPlaced = { key, at: Math.max(0, resumeAt) + 2 };
+  return briefPlaced.at;
 }
 
 /** How many slots exist at once. The feed is unbounded in feel and bounded in
@@ -283,8 +267,8 @@ function shuffle<T>(a: T[], from = 0, to = a.length): void {
   }
 }
 
-export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
-  onStartFirstRun: () => void; onSettings: () => void;
+export default function Feed({ onStartFirstRun, onStudy }: {
+  onStartFirstRun: () => void;
   /** Start a session — the ready slot's one action. */
   onStudy: (t: Target) => void;
 }) {
@@ -313,26 +297,18 @@ export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
   const [drill, setDrill] = useState<Word | null>(null);
   const scroller = useRef<HTMLDivElement>(null);
 
-  // ---- stories ------------------------------------------------------------
-  // Loaded once per visit (the feed caches lists for twenty minutes), and never
-  // re-ordered under a thumb: a story you are about to reach does not move.
-  const [topicsKey, setTopicsKey] = useState(() => (newsTopics() ?? []).join(','));
-  const [stories, setStories] = useState<FeedArticle[]>([]);
-  const [reading, setReading] = useState<FeedArticle | null>(null);
-  useEffect(() => {
-    const topics = topicsKey ? topicsKey.split(',') : [];
-    // A store copy carries no stories until a publisher says it may (lib/platform.ts).
-    if (!topics.length || !storiesAvailable()) return;
-    let live = true;
-    loadTopics(topics as Parameters<typeof loadTopics>[0])
-      .then((f) => { if (live) setStories(storyOrder(f.articles, topics)); })
-      .catch(() => { /* offline and nothing cached: a word feed, as before */ });
-    return () => { live = false; };
-  }, [topicsKey]);
-  // Measured once per mount: `totals()` walks the in-scope lexicon, and the feed
-  // re-renders on every dwell.
-  const [topicsEarned] = useState(() => topicAskAllowed(placementLevel(), totals().known));
-  const askTopics = storiesAvailable() && newsTopics() === null && topicsEarned;
+  // ---- the world brief *(2026-12-12)* ---------------------------------------
+  // One slot a day. Offered unasked only to a learner the news is a fair offer for
+  // (`briefAskAllowed`), carried daily once they have opened one, and gone when
+  // they switch it off. Measured once per mount: `totals()` walks the in-scope
+  // lexicon, and the feed re-renders on every dwell.
+  const [briefAt] = useState(() => briefSlotAt(resumeAt));
+  const [briefShown] = useState(() => {
+    const s = briefSetting();
+    if (!briefAvailable()) return false;
+    return s === 'on' || (s === null && briefAskAllowed(placementLevel(), totals().known));
+  });
+  const [briefOpen, setBriefOpen] = useState(false);
 
   // ---- the ready slot -------------------------------------------------------
   // See `lib/feedSlots.ts` for why the feed carries one. Placed at `READY_AT` when
@@ -345,7 +321,7 @@ export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
     const r = readyNow();
     setReady(r);
     if (r.ids.length && savedToday() >= DAILY_SAVE_GOAL) {
-      setReadyAt((at) => nextReadyAt(at, reachedRef.current, STORY_EVERY));
+      setReadyAt((at) => nextReadyAt(at, reachedRef.current, READY_STEP));
     }
   }, []);
 
@@ -582,17 +558,13 @@ export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
       {cold && <Welcome onStart={onStartFirstRun} onOpen={setDetail} />}
       <Tour id="feed" ready={tourSlot !== null} steps={feedTour(tourSlot ?? 0)} />
       {slots.map((w, i) => {
-        const story = (i + 1) % STORY_EVERY === 0 ? stories[(i + 1) / STORY_EVERY - 1] : undefined;
         return (
           <Fragment key={w.id}>
             <Slot word={w} at={i} version={v} watch={watch} onAnnounce={announce} onSaved={onSaved}
               onInfo={() => setDetail(w)} onDrill={() => setDrill(w)} />
             {i === jetztAt && <LazySlot id="jetzt"><JetztSlot onOpen={setDetail} onSaved={onSaved} onAnnounce={announce} /></LazySlot>}
-            {i === TOPIC_SLOT_AT && askTopics && (
-              <TopicSlot onChosen={() => setTopicsKey((newsTopics() ?? []).join(','))} />
-            )}
+            {i === briefAt && briefShown && <LazySlot id="brief"><BriefSlot onOpen={() => setBriefOpen(true)} /></LazySlot>}
             {wortbauAt(i) !== null && <LazySlot id={`wortbau-${i}`}><WortbauSlot k={wortbauAt(i)!} onOpen={setDetail} onSaved={onSaved} onAnnounce={announce} /></LazySlot>}
-            {story && <StorySlot story={story} onOpen={setReading} />}
             {i === readyAt && (
               <ReadySlot ready={ready}
                 onStart={() => onStudy({ kind: 'custom', name: 'Ready now', ids: ready.ids })} />
@@ -624,7 +596,7 @@ export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
       </AnimatePresence>
       <Suspense fallback={null}>
         <AnimatePresence>
-          {reading && <ArticleLayer key={reading.id} article={reading} onClose={() => setReading(null)} onSettings={onSettings} />}
+          {briefOpen && <BriefLayer key="brief" onClose={() => setBriefOpen(false)} />}
         </AnimatePresence>
       </Suspense>
     </div>
@@ -639,7 +611,7 @@ export default function Feed({ onStartFirstRun, onSettings, onStudy }: {
  *  zero would pull every slot below it up by a screen — re-ordering under the
  *  thumb, the one thing the feed must not do. So an emptied slot says so instead.
  *
- *  No `data-word`: like a story it is invisible to the dwell observer, records no
+ *  No `data-word`: like the brief it is invisible to the dwell observer, records no
  *  exposure and grades nothing. The session it starts is an ordinary scoped one,
  *  whose Back arrow returns here (App keeps the origin; the feed keeps its place). */
 function ReadySlot({ ready, onStart }: { ready: Ready; onStart: () => void }) {

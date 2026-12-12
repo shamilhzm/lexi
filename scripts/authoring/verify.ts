@@ -384,7 +384,8 @@ const POS_MAP: Record<string, string> = {
  *  in Lexi: a real inflection resolves to this card. A substring test would pass
  *  *"Meine Tochter möchte gern reiten lernen"* for `das Pferd` — which is exactly
  *  how ~71 such cards shipped. */
-export function exampleTeachesWord(card: Word, de: string, corpus: Word[] = []): boolean {
+export function exampleTeachesWord(card: Word, de: string, corpus: Word[] = [],
+                                   attested: Record<string, string[]> | null = null): boolean {
   // Built over the **shipped corpus plus the draft**, not over the draft alone.
   //
   // A lexicon of one gives the conjugator less knowledge than the app has, and it
@@ -406,7 +407,12 @@ export function exampleTeachesWord(card: Word, de: string, corpus: Word[] = []):
   // Word cards only — the app filters `kind: 'grammar'` at load, so a matcher that
   // keeps them answers a question the app never asks: *perfekt* resolved to the
   // hidden tense card *Perfekt* and every example for the adjective was refused.
-  const m = buildMatcher([...corpus.filter((w) => w.kind !== 'grammar'), card]);
+  //
+  // `attested` *(2026-12-12)* is what the app's matcher is built with too: the forms
+  // Wiktionary attests, the shipped cards' from `inflections.json` and the draft's
+  // read for this batch (`new-cards.ts`, `attested.ts`). Without it a form the rules
+  // cannot generate (*gekniffen*, *errang*) refused a correct sentence.
+  const m = buildMatcher([...corpus.filter((w) => w.kind !== 'grammar'), card], attested);
   return headwordEvidence(m, card, de).ok;
 }
 
@@ -482,7 +488,7 @@ async function verifyPhrase(c: Candidate, reasons: string[], notes: string[], ru
 
 /** Verify one candidate against the dictionary and the matcher. */
 export async function verify(c: Candidate, existing: Set<string>, corpus: Word[] = [],
-                             rulings: Ruling[] = []): Promise<Verdict> {
+                             rulings: Ruling[] = [], inflected: Record<string, string[]> | null = null): Promise<Verdict> {
   const reasons: string[] = [];
   const notes: string[] = [];
   // Facts taken from `verify-rulings.tsv`. Collected separately from `notes` and
@@ -684,7 +690,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
   for (const [i, e] of (c.ex ?? []).entries()) {
     if (!e.de?.trim() || !e.en?.trim()) { reasons.push(`example ${i + 1} is incomplete`); continue; }
     if (!/[.!?]$/.test(e.de.trim())) reasons.push(`example ${i + 1} has no sentence-final punctuation`);
-    if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus)) {
+    if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus, inflected)) {
       reasons.push(`example ${i + 1} does not contain "${head}"${multi ? ' verbatim' : ''} — "${e.de}"`);
     }
     // Umlauts inside a capitalised word are a name — "Mr Müller", "Köln" — and a
@@ -701,7 +707,8 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
 /** Verify a batch, sequentially and with a pause between uncached lookups so a
  *  hundred-card batch does not read as a scraper to Wikimedia. */
 export async function verifyAll(cands: Candidate[], existing: Set<string>,
-                                corpus: Word[] = [], rulings = loadRulings()): Promise<Verdict[]> {
+                                corpus: Word[] = [], rulings = loadRulings(),
+                                inflected: Record<string, string[]> | null = null): Promise<Verdict[]> {
   // The sectors that actually exist. A card filed under a name nobody uses is not
   // a linguistic error, so none of the dictionary checks below can see it — and on
   // 2026-08-15 a batch invented three ("Restaurant & Ordering", "Feelings &
@@ -712,7 +719,7 @@ export async function verifyAll(cands: Candidate[], existing: Set<string>,
   const out: Verdict[] = [];
   for (const c of cands) {
     const cached = existsSync(cacheFile(stripArticle(c.term)));
-    const v = await verify(c, existing, corpus, rulings);
+    const v = await verify(c, existing, corpus, rulings, inflected);
     if (sectors.size && !sectors.has(c.field)) {
       const near = [...sectors].filter((s2) => s2.toLowerCase().includes(c.field.split(/[&,]/)[0].trim().toLowerCase()));
       v.ok = false;

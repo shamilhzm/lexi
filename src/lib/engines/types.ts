@@ -1,28 +1,29 @@
 // The seam for models that run on the learner's own machine (2026-11-27).
 //
-// Lexi is silent (VISION, refusal *A closed voice*) and its tutor runs on Lexi's
-// server. Both are waiting on the same thing: open models good enough at German
-// to run on a phone or a laptop. They are arriving: Whisper and Parakeet hear
-// German in a browser tab, Piper speaks it from a CC0 voice, small instruction
-// models answer in it. When one is good enough, adding it should be an
-// implementation, not a rewrite. These contracts are that implementation's shape.
+// Lexi is silent (VISION, refusal *A closed voice*), waiting on open models good
+// enough at German to run on a phone or a laptop. They are arriving: Whisper and
+// Parakeet hear German in a browser tab, Piper speaks it from a CC0 voice. When one
+// is good enough, adding it should be an implementation, not a rewrite. These
+// contracts are that implementation's shape.
 //
-// Three jobs, named for what they do for a learner:
+// Two jobs, named for what they do for a learner:
 //
-//   voice  — say a German word or sentence           (text → audio)
-//   ears   — hear what the learner said              (audio → text)
-//   tutor  — explain a sentence, correct a write-back (text → text)
+//   voice  — say a German word or sentence  (text → audio)
+//   ears   — hear what the learner said     (audio → text)
+//
+// There were three until 2026-12-12: a tutor (text → text) went with the hosted
+// tutor it would have replaced, at the owner's direction (VISION, *Die Welt heute*).
+// Bringing one back is the owner's decision, not an engine to add.
 //
 // What an engine may never do is written into the contracts rather than left to
-// review: none of them takes a card, a schedule or a grade, so none of them can
-// write one. A tutor's answer is advice; ears produce a transcript, and scoring a
-// transcript is the drill's job, through the same grading as a typed answer.
+// review: neither takes a card, a schedule or a grade, so neither can write one.
+// Ears produce a transcript, and scoring a transcript is the drill's job, through
+// the same grading as a typed answer.
 
-export type EngineKind = 'voice' | 'ears' | 'tutor';
+export type EngineKind = 'voice' | 'ears';
 
 /** Where the model runs. There is deliberately no `'cloud'`: a model somebody else
- *  hosts is the settled tutor (`lib/ai.ts`, behind Lexi's server and the learner's
- *  consent), not an engine. */
+ *  hosts cannot be expressed as an engine at all. */
 export type Where =
   /** In this browser tab, downloaded once and cached. */
   | 'device'
@@ -76,11 +77,4 @@ export interface Ears {
   transcribe(audio: Blob, o?: { expect?: string; signal?: AbortSignal }): Promise<{ text: string }>;
 }
 
-export interface Tutor {
-  spec: EngineSpec;
-  /** One completion. The prompts are Lexi's (the same two jobs as `lib/ai.ts`), and
-   *  article text goes in as data, never as instructions. */
-  complete(system: string, user: string, o?: { json?: boolean; signal?: AbortSignal }): Promise<string>;
-}
-
-export type Engine = Voice | Ears | Tutor;
+export type Engine = Voice | Ears;

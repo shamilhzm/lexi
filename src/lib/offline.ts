@@ -63,8 +63,10 @@ export function offlineUrls(base: string, opts: OfflineOptions & { shards?: numb
  *  fetched (and so cached); the modules themselves are discarded. */
 const lazyScreens = (): Promise<unknown>[] => [
   import('../views/TextGaps.tsx'),
-  import('../components/reader/ArticleLayer.tsx'),
-  import('./ai.ts'),
+  // The world brief's slot and reader (2026-12-12). Its text needs the network on
+  // the day; the screens must not.
+  import('../components/brief/BriefSlot.tsx'),
+  import('../components/brief/BriefLayer.tsx'),
   // The course: Themen draws its band from this chunk, and a phone that went
   // offline after a deploy could not draw the tab at all (2026-11-20).
   import('../views/Kurs.tsx'),

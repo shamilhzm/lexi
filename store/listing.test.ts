@@ -53,7 +53,7 @@ describe('store listing — limits', () => {
     for (const t of texts()) expect(t.value, `${t.where}.${t.field}`).not.toMatch(banned);
   });
 
-  it('says nothing about stories or the tutor, which store copies do not carry', () => {
+  it('says nothing about news, stories or a tutor: no copy has a tutor, and a store copy has no news until the brief is rated in (docs/STORES.md)', () => {
     // lib/platform.ts turns both off in a store copy until the publishers agree.
     for (const t of texts()) expect(t.value, `${t.where}.${t.field}`).not.toMatch(/\bnews\b|\bstor(y|ies)\b|\bAI\b|tutor/i);
   });

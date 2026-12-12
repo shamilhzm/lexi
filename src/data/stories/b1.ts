@@ -148,7 +148,7 @@ export const B1: Story[] = [
     unit: 'b1-gesund', level: 'B1', title: 'Gesund leben', en: 'Living well',
     setup: 'February. Jonas runs his ward now. He sleeps badly, and Maya is worried.',
     names: ['Maya', 'Jonas'],
-    teaches: ['sich Sorgen machen', 'sich entspannen', 'der Rat', 'die Pflege', 'die Bewegung', 'das Knie', 'das Fitnessstudio', 'die Ernährung',
+    teaches: ['sich Sorgen machen', 'sich entspannen', 'der Rat', 'die Pflege', 'die Bewegung', 'das Knie', 'die Ernährung',
       'das Fett', 'atmen', 'beruhigen', 'das Gehirn', 'das Gedächtnis', 'der Schlaf', 'der Druck', 'psychisch'],
     parts: [
       { genre: 'Dialog', head: 'Am Abend', lines: [

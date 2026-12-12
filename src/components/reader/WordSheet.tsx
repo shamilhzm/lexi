@@ -5,8 +5,8 @@
 // two must never look alike.*
 //
 //   a **card** — its gloss and status, and the three things the feed already
-//   offers a card: save it (Üben teaches it next, and will say which article it
-//   came from), practise it now, or open the full entry;
+//   offers a card: save it (Üben teaches it next, and will say which brief or
+//   chapter it came from), practise it now, or open the full entry;
 //
 //   a **compound** the matcher could only decompose — *Wahltag* resolving to
 //   *der Tag* — which is not a card for *Tag* and must not wear its gloss; it is
@@ -16,14 +16,13 @@
 //   one action: *note this word*, which now keeps the sentence it was met in for
 //   whoever authors it.
 //
-// The sentence can be heard, and — with a key set — explained.
+// The sentence it came from is shown with the word marked, and can be sent to a
+// translator in a new tab, which is the learner's choice and leaves Lexi.
 import { useEffect, useState } from 'react';
-import { X, Bookmark, BookmarkCheck, GraduationCap, Info, Plus, Check, Sparkles, ExternalLink, Loader2 } from 'lucide-react';
+import { X, Bookmark, BookmarkCheck, GraduationCap, Info, Plus, Check, ExternalLink, Loader2 } from 'lucide-react';
 import { lookupLex, type LexEntry } from '../../lib/lexicon.ts';
-import { saveFromArticle } from '../../lib/news/library.ts';
-import { explainSentence, aiReady, aiConsented, AiError, type Explanation } from '../../lib/ai.ts';
-import AiConsent from '../AiConsent.tsx';
-import { statusOf, isSaved, toggleSaved, isWanted, noteWanted, studyLevel } from '../../store.ts';
+import { saveFromArticle } from '../../lib/reader/library.ts';
+import { statusOf, isSaved, toggleSaved, isWanted, noteWanted } from '../../store.ts';
 import { genderColor, haptic } from '../../lib/ui.ts';
 import { GenderTerm } from '../Reveal.tsx';
 import type { Word } from '../../types.ts';
@@ -50,10 +49,9 @@ export default function WordSheet({ picked, article, onPractise, onEntry, onClos
   onEntry: (w: Word) => void;
   onClose: () => void;
 }) {
-  const { surface, word, compound, sentence, paragraph } = picked;
+  const { surface, word, compound, sentence } = picked;
   const card = compound ? null : word;
   const [lex, setLex] = useState<{ entries: LexEntry[]; via?: string } | 'loading'>(card ? { entries: [] } : 'loading');
-  const [explain, setExplain] = useState<Explanation | 'loading' | string | null>(null);
   const [, bump] = useState(0);
 
   // Only a word that is not a card is looked up. The sheet is keyed by the tapped
@@ -64,18 +62,6 @@ export default function WordSheet({ picked, article, onPractise, onEntry, onClos
     lookupLex(surface).then((r) => { if (live) setLex(r); }).catch(() => { if (live) setLex({ entries: [] }); });
     return () => { live = false; };
   }, [surface, card]);
-
-  // The first request to a provider waits for a yes (lib/ai.ts, *consent*).
-  const [asking, setAsking] = useState(false);
-  const runExplain = async () => {
-    if (!aiConsented()) { setAsking(true); return; }
-    setExplain('loading');
-    try {
-      setExplain(await explainSentence({ sentence, paragraph, title: article.title, level: studyLevel() }));
-    } catch (e) {
-      setExplain(e instanceof AiError ? e.message : 'Could not explain this one.');
-    }
-  };
 
   const saved = card ? isSaved(card.id) : false;
   const status = card ? statusOf(card.id) : null;
@@ -196,38 +182,10 @@ export default function WordSheet({ picked, article, onPractise, onEntry, onClos
           </p>
         </div>
         <div className="mt-2">
-          {aiReady() ? (
-            asking ? (
-              <AiConsent onAllow={() => { setAsking(false); runExplain(); }} onCancel={() => setAsking(false)} />
-            ) : explain === null ? (
-              <button onClick={runExplain} className={`${pill} glass text-sm`}>
-                <Sparkles size={14} className="text-accent" /> Explain this sentence
-              </button>
-            ) : explain === 'loading' ? (
-              <p className="flex items-center gap-2 text-xs text-dim h-10"><Loader2 size={12} className="animate-spin" /> Reading the sentence…</p>
-            ) : typeof explain === 'string' ? (
-              <p className="text-xs text-red-txt">{explain}</p>
-            ) : (
-              <div className="rounded-lg bg-panel2 px-3 py-2.5">
-                <p className="text-sm">{explain.translation}</p>
-                {explain.points.length > 0 && (
-                  <ul className="mt-2 flex flex-col gap-1.5">
-                    {explain.points.map((p, i) => (
-                      <li key={i} className="text-xs leading-relaxed">
-                        <span lang="de" translate="no" className="font-semibold">{p.de}</span>: <span className="text-dim">{p.note}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-                <p className="mt-2 text-2xs text-dim">Explained by AI. Usually right, not always, and nothing here changes your cards.</p>
-              </div>
-            )
-          ) : (
-            <a href={`https://www.deepl.com/translator#de/en/${encodeURIComponent(sentence)}`} target="_blank" rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-xs text-dim underline decoration-dotted hover:text-accent">
-              Translate this sentence on DeepL <ExternalLink size={11} />
-            </a>
-          )}
+          <a href={`https://www.deepl.com/translator#de/en/${encodeURIComponent(sentence)}`} target="_blank" rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-xs text-dim underline decoration-dotted hover:text-accent">
+            Translate this sentence on DeepL <ExternalLink size={11} />
+          </a>
         </div>
       </div>
     </div>

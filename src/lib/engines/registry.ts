@@ -5,7 +5,6 @@
 // Checked 2026-11-27. Licences move (Piper's did in 2025), so `engines.test.ts`
 // holds every verdict to `policy.ts`, and docs/LOCAL-AI.md says what would promote
 // a `watch` to a `candidate`.
-import { LEARNER_SUPPLIED } from './policy.ts';
 import type { EngineKind, EngineSpec } from './types.ts';
 
 export const ENGINES: readonly EngineSpec[] = [
@@ -65,35 +64,6 @@ export const ENGINES: readonly EngineSpec[] = [
     german: '25 European languages including German. Its model card says CC-BY-4.0 and one NVIDIA page names another licence, so it waits for that to agree.',
     source: 'https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3',
     status: 'watch',
-  },
-
-  // ---- tutor -------------------------------------------------------------------
-  {
-    id: 'local-openai', kind: 'tutor', name: 'Your own model server', by: 'the learner',
-    where: 'local-server', ships: 'external',
-    licence: { code: LEARNER_SUPPLIED, weights: LEARNER_SUPPLIED },
-    needs: ['local-server'],
-    german: 'As good as the model the learner runs: Ollama, LM Studio and llama.cpp all speak the same OpenAI-style API.',
-    source: 'https://github.com/ollama/ollama/blob/main/docs/openai.md',
-    status: 'candidate',
-  },
-  {
-    id: 'webllm-qwen', kind: 'tutor', name: 'Qwen2.5 1.5B Instruct, through WebLLM', by: 'Alibaba Qwen; MLC',
-    where: 'device', ships: 'download',
-    licence: { code: 'Apache-2.0', weights: 'Apache-2.0' },
-    needs: ['webgpu', 'storage-1gb'],
-    german: 'Answers in German, but a model this small explains grammar unreliably. It waits until one this size passes the tutor’s checks.',
-    source: 'https://github.com/mlc-ai/web-llm',
-    status: 'watch',
-  },
-  {
-    id: 'webllm-llama', kind: 'tutor', name: 'Llama, through WebLLM', by: 'Meta; MLC',
-    where: 'device', ships: 'download',
-    licence: { code: 'Apache-2.0', weights: 'LicenseRef-Llama-Community' },
-    needs: ['webgpu', 'storage-1gb'],
-    german: 'Capable in German, under a licence with use restrictions and a user cap.',
-    source: 'https://github.com/mlc-ai/web-llm',
-    status: 'refused',
   },
 ];
 

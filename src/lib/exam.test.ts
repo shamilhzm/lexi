@@ -353,6 +353,17 @@ describe.each(EVERY.map((p) => [p.id, p] as const))('%s — structural integrity
     }
   });
 
+  it('lets a bank word be used twice exactly where its rubric says so', () => {
+    for (const p of paper.parts) {
+      if (p.kind !== 'cloze' || p.mode !== 'bank') continue;
+      expect(!!p.reuse, `${p.id}: reuse vs the rubric`).toBe(/mehrmals/.test(p.rubric));
+      if (!p.reuse) {
+        const used = p.items.map((i) => i.answer);
+        expect(new Set(used).size, `${p.id} uses a word twice`).toBe(used.length);
+      }
+    }
+  });
+
   it('carries a stimulus for every part — heard, read, or per-question', () => {
     for (const p of paper.parts) {
       if (p.kind === 'mc') {

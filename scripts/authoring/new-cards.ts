@@ -16,10 +16,12 @@
 //
 //   node scripts/authoring/new-cards.ts <batch.json>            report
 //   node scripts/authoring/new-cards.ts <batch.json> --write    apply
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { PATHS } from '../corpus/config.ts';
 import { loadCorpus, writeJSON } from '../corpus/lib.ts';
-import { verifyAll, type Candidate } from './verify.ts';
+import { attestedForms, KAIKKI } from '../corpus/attested.ts';
+import { verifyAll, loadRulings, type Candidate } from './verify.ts';
 import type { Word } from '../../src/types.ts';
 
 const [batchPath, ...rest] = process.argv.slice(2);
@@ -46,7 +48,25 @@ if (dupes.length) {
   process.exit(1);
 }
 
-const verdicts = await verifyAll(cands, existing, corpus);
+// The forms Wiktionary attests, as the app's matcher has them *(2026-12-12)*: the
+// shipped cards' from `inflections.json`, and the drafts' read from the download now.
+// The rules alone refused «Er hat sich in den Finger gekniffen» for want of a form.
+const INFL = join(PATHS.repoRoot, 'public', 'data', 'inflections.json');
+const attested: Record<string, string[]> = existsSync(INFL) ? JSON.parse(readFileSync(INFL, 'utf8')) : {};
+const ARTICLE: Record<string, 'der' | 'die' | 'das'> = { der: 'der', die: 'die', das: 'das' };
+const drafts = cands.map((c) => ({
+  id: `voc:${c.level}:${c.term}`, term: c.term, pos: c.pos, kind: 'word',
+  gender: c.pos === 'noun' ? ARTICLE[c.term.split(/\s+/)[0].toLowerCase()] ?? null : null,
+}) as unknown as Word);
+if (existsSync(KAIKKI)) {
+  const { forms } = await attestedForms([...corpus.filter((w) => w.kind === 'word'), ...drafts], new Set(drafts.map((d) => d.id)));
+  for (const [id, set] of forms) attested[id] = [...set].sort();
+  console.log(`attested forms read for ${forms.size} of ${drafts.length} draft(s)`);
+} else {
+  console.log(`${KAIKKI} is absent: the drafts' forms are the rules' alone`);
+}
+
+const verdicts = await verifyAll(cands, existing, corpus, loadRulings(), attested);
 const ok = verdicts.filter((v) => v.ok);
 const bad = verdicts.filter((v) => !v.ok);
 

@@ -81,6 +81,7 @@ export const PAPER: ExamPaper = {
       pointsPerItem: PER,
       kind: 'cloze',
       mode: 'bank',
+      reuse: true,
       intro: 'Die Saatgutbank',
       body: 'In einem Kellergewölbe am Rand der Stadt lagern rund zwölftausend Sorten Getreide, '
         + 'Gemüse und Hülsenfrüchte — die meisten davon [[1]] man im Handel längst nicht mehr. '

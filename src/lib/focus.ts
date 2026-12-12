@@ -20,8 +20,9 @@ export const FOCUS: Readonly<Focus> = {
   grammar: false,
   /** *Sag es*, the pronunciation game. Speech, not vocabulary. */
   speaking: false,
-  /** Writing back to a story, with the tutor's corrections. The tutor's
-   *  *explain this sentence* stays: it helps you read the words you are saving. */
+  /** Writing as a practice of its own. The course's writing task is a part of
+   *  every unit and is not behind this; what this hid was the write-back under a
+   *  news story, which went with the stories on 2026-12-12. */
   writing: false,
   /** Daily pace and review intensity. Hidden means the defaults apply. */
   tuning: false,

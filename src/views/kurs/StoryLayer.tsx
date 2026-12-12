@@ -2,24 +2,25 @@
 //
 // The course's input strand: a text written for the unit, at its level, in its
 // situation, out of words the course teaches (stories.test.ts holds every chapter to
-// that). It reads like the news layer and uses the same renderer, so a word's colour
+// that). It reads like the world brief and uses the same renderer, so a word's colour
 // means one thing everywhere: tap any word for its card, or its dictionary entry.
 //
 // It never grades. Having read a chapter is recorded (`lexi.kurs.v1`) so the unit
 // page can say so, and that is all. The English is there for a line you need it for,
 // hidden by default, because reading German is the point.
-import { useMemo, useState, type KeyboardEvent, type MouseEvent } from 'react';
+import { useMemo, useRef, useState, type KeyboardEvent, type MouseEvent } from 'react';
 import { AnimatePresence } from 'motion/react';
 import { Check, GraduationCap, Languages, PenLine } from 'lucide-react';
 import Layer from '../../components/Layer.tsx';
 import WordSheet, { type Picked } from '../../components/reader/WordSheet.tsx';
 import { renderTokens } from '../../components/reader/Tokens.tsx';
+import { DeskAside, glossary, pickInText, useDesk } from '../../components/reader/Desk.tsx';
 import WordDetail from '../../components/WordDetail.tsx';
 import WordDrill from '../../components/WordDrill.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { coverageOf, type Coverage } from '../../lib/coverage.ts';
 import { stateOf } from '../../lib/learnerState.ts';
-import { sentenceSpanAt } from '../../lib/news/text.ts';
+import { sentenceSpanAt } from '../../lib/reader/text.ts';
 import { cleanPaste } from '../../lib/matcher.ts';
 import { chapterRead, markChapterRead, useKurs } from '../../lib/kurs-store.ts';
 import { useStore } from '../../useStore.ts';
@@ -48,12 +49,14 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
   const [picked, setPicked] = useState<(Picked & { key: string }) | null>(null);
   const [entry, setEntry] = useState<Word | null>(null);
   const [drill, setDrill] = useState<Word | null>(null);
+  const desk = useDesk();
+  const textEl = useRef<HTMLDivElement>(null);
   const read = chapterRead(story.unit);
   const names = useMemo(() => storyNames(story), [story]);
   const declared = useMemo(() => storyDeclared(story), [story]);
 
-  // One flat list of lines, so a token's address is `line:token`, as the news
-  // layer's is `paragraph:token`.
+  // One flat list of lines, so a token's address is `line:token`, as the brief
+  // brief's is `paragraph:token`.
   const lines = useMemo(() => story.parts.flatMap((p, pi) => p.lines.map((l, li) => ({ ...l, part: pi, first: li === 0 }))), [story]);
   const covs: Coverage[] = useMemo(
     () => lines.map((l) => coverageOf(l.de, { stateOf, names, declared })),
@@ -82,6 +85,11 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
     const el = (e.target as HTMLElement).closest('[data-t]') as HTMLElement | null;
     if (el) pickEl(el);
   };
+  const gloss = useMemo(() => (desk ? glossary(covs) : []), [desk, covs]);
+  const sheet = picked && (
+    <WordSheet key={picked.key} picked={picked} article={from}
+      onPractise={setDrill} onEntry={setEntry} onClose={() => setPicked(null)} />
+  );
   const onKeys = (e: KeyboardEvent<HTMLElement>) => {
     const el = (e.target as HTMLElement).closest('[data-t]') as HTMLElement | null;
     if (!el) return;
@@ -95,8 +103,9 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
 
   return (
     <>
-      <Layer side="right" label={story.title} back={back} onClose={onClose}>
-        <article className="pb-6">
+      <Layer side="right" label={story.title} back={back} onClose={onClose} wide={desk}>
+        <div className={desk ? 'desk' : undefined}>
+        <article className="pb-6 min-w-0">
           <Kicker className="block">Kapitel {n} · {story.level}</Kicker>
           <h2 lang="de" translate="no" className="display text-3xl sm:text-4xl leading-tight mt-1">{story.title}</h2>
           <p className="text-sm text-dim mt-1">{story.en}</p>
@@ -119,10 +128,10 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
             </button>
           </div>
 
-          {/* A delegation target, as in the news layer: the word spans are the
+          {/* A delegation target, as in the world brief: the word spans are the
               interactive elements (role="button", roving tabindex). */}
           {/* eslint-disable-next-line jsx-a11y/no-noninteractive-element-interactions */}
-          <div lang="de" translate="no" role="group" aria-label="Chapter text" onClick={onWord} onKeyDown={onKeys}
+          <div ref={textEl} lang="de" translate="no" role="group" aria-label="Chapter text" onClick={onWord} onKeyDown={onKeys}
             className="mt-6 flex flex-col">
             {story.parts.map((part, pi) => {
               const msg = MESSAGE.has(part.genre);
@@ -151,11 +160,8 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
             })}
           </div>
 
-          {picked && (
-            <div className="sticky z-10 mt-2" style={{ bottom: '0.5rem' }}>
-              <WordSheet key={picked.key} picked={picked} article={from}
-                onPractise={setDrill} onEntry={setEntry} onClose={() => setPicked(null)} />
-            </div>
+          {sheet && !desk && (
+            <div className="sticky z-10 mt-2" style={{ bottom: '0.5rem' }}>{sheet}</div>
           )}
 
           {teaches.length > 0 && (
@@ -196,6 +202,11 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
             Written for Lexi. Reading never changes your schedule: only Üben grades.
           </p>
         </article>
+        {desk && (
+          <DeskAside sheet={sheet} sheetKey={picked?.key} rows={gloss} current={picked?.word?.id}
+            onPick={(r) => pickInText(textEl.current, r, pickEl)} />
+        )}
+        </div>
       </Layer>
       <AnimatePresence>
         {entry && <WordDetail key="entry" word={entry} onClose={() => setEntry(null)} />}

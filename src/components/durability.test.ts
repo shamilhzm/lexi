@@ -26,3 +26,26 @@ describe('durabilityCopy', () => {
     expect(durabilityCopy({ persisted: null, installed: false, lastBackup: null }).body).toMatch(/No backup yet/);
   });
 });
+
+describe('durabilityCopy in the Mac app (2026-12-11)', () => {
+  it('says kept on this Mac only once a copy exists on disk', () => {
+    const none = durabilityCopy({ persisted: true, installed: true, lastBackup: null, mac: { count: 0 } });
+    expect(none.safe).toBe(false);
+    expect(none.head).toBe('No copy on this Mac yet');
+    const one = durabilityCopy({ persisted: null, installed: true, lastBackup: null, mac: { count: 1, latest: '2026-12-11T13:15:12Z' } });
+    expect(one.safe).toBe(true);
+    expect(one.head).toBe('Kept on this Mac');
+    expect(one.body).toContain('one copy');
+    expect(one.body).toContain('2026');
+  });
+
+  it('counts the copies it names', () => {
+    const c = durabilityCopy({ persisted: null, installed: true, lastBackup: null, mac: { count: 3, latest: '2026-12-11T13:15:12Z' } });
+    expect(c.body).toContain('3 copies');
+  });
+
+  it('is the browser copy when the app has not answered', () => {
+    const c = durabilityCopy({ persisted: false, installed: false, lastBackup: null, mac: null });
+    expect(c.head).toBe('Not protected on this device');
+  });
+});

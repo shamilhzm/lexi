@@ -16,7 +16,7 @@
 import type { Word, Target } from './types.ts';
 import { buildSession, cardOf, wordsFor, dueGymIds, missStats, practisedModes, modeEnabled, isSaved, dweltRepeatedly, localDayKey } from './store.ts';
 import { BY_ID } from './data/index.ts';
-import { savedFrom } from './lib/news/library.ts';
+import { savedFrom } from './lib/reader/library.ts';
 import { isDue, State, Rating, type Grade } from './srs.ts';
 import { eligibleModes, canAsk, gymId, MODE_TAG, type Mode } from './views/drills.tsx';
 import { inflections } from './lib/inflections.ts';

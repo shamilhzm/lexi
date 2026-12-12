@@ -78,7 +78,7 @@
   },
   {
     "name": "Free time",
-    "count": 95,
+    "count": 94,
     "levels": [
       "A1",
       "A2",
@@ -890,9 +890,8 @@
   },
   {
     "name": "Ailments",
-    "count": 12,
+    "count": 11,
     "levels": [
-      "A1",
       "A2",
       "B1",
       "B2",
@@ -1370,7 +1369,7 @@
   },
   {
     "name": "Greetings",
-    "count": 25,
+    "count": 27,
     "levels": [
       "A1",
       "A2",
@@ -1419,7 +1418,7 @@
   },
   {
     "name": "Spatial relations",
-    "count": 85,
+    "count": 84,
     "levels": [
       "A1",
       "A2",

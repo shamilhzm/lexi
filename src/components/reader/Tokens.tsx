@@ -1,4 +1,4 @@
-// A text as tappable words — the reader's one renderer, shared by the news layer
+// A text as tappable words — the reader's one renderer, shared by the world brief
 // and the course's chapters, so "known", "learning" and "new" look the same in both.
 import type { Coverage, CoverageToken } from '../../lib/coverage.ts';
 
@@ -17,8 +17,13 @@ export function firstTappable(c: Coverage): number {
 
 /** A paragraph's tokens as spans. One click handler reads the data attributes — a
  *  button per word would put hundreds of tab stops in a keyboard user's way, and
- *  the text reads as plain prose to a screen reader. */
-export function renderTokens(c: Coverage | undefined, pi: number, pickedKey: string | undefined) {
+ *  the text reads as plain prose to a screen reader.
+ *
+ *  `saved`, when given, draws the yellow swash across every token of a saved card
+ *  (2026-12-12, the world brief): the Heft's yellow already means *saved*, and a
+ *  word saved from the list above the text should be findable in it. */
+export function renderTokens(c: Coverage | undefined, pi: number, pickedKey: string | undefined,
+  saved?: (id: string) => boolean) {
   if (!c) return null;
   const first = pi === 0 ? firstTappable(c) : -1;
   let offset = 0;
@@ -28,7 +33,7 @@ export function renderTokens(c: Coverage | undefined, pi: number, pickedKey: str
     if (!t.isWord) return <span key={ti}>{t.text}</span>;
     const tappable = t.text.length >= 3 || !!t.word;
     const isPicked = pickedKey === `${pi}:${ti}`;
-    const tint = t.counted && t.state ? TINT[t.state] ?? '' : '';
+    const tint = t.word && saved?.(t.word.id) ? 'swash' : t.counted && t.state ? TINT[t.state] ?? '' : '';
     return (
       <span key={ti}
         data-p={tappable ? pi : undefined} data-t={tappable ? ti : undefined} data-o={tappable ? o : undefined}

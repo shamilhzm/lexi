@@ -5,10 +5,10 @@
 import { useState, useRef, type ChangeEvent } from 'react';
 import { Check, Loader2, Download, Upload, Archive, X, Palette, Sun, Moon, Monitor, Gauge, Type, DoorOpen, CalendarClock, List, Layers, RefreshCw, Info, History, ArrowLeft, MapPin, Volume2, Play } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
-import { retention, setRetentionTarget, importData, textScale, setTextScale, pace, setPace, PACE, statusOf, mutedModes, toggleDrillMode, setAllDrillModes, region, setRegion, chimeOn, setChimeOn, type Pace } from '../store.ts';
+import { retention, setRetentionTarget, textScale, setTextScale, pace, setPace, PACE, statusOf, mutedModes, toggleDrillMode, setAllDrillModes, region, setRegion, chimeOn, setChimeOn, type Pace } from '../store.ts';
 import { chime } from '../lib/sound.ts';
 import { REGIONS } from '../data/jetzt.ts';
-import { downloadBackup } from '../lib/backup.ts';
+import { downloadBackup, restoreBackup } from '../lib/backup.ts';
 import { MODE_TAG, MODES, type Mode } from './drills.tsx';
 import { FOCUS } from '../lib/focus.ts';
 import { WORDS } from '../data/index.ts';
@@ -18,9 +18,8 @@ import { BUILD, PREVIOUS_BUILD, buildLabel, checkForUpdate, updateNow, type Upda
 import Card from '../components/ui/Card.tsx';
 import Button, { buttonClass } from '../components/ui/Button.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
-import AiSettings from '../components/AiSettings.tsx';
-import NewsTopicsSettings from '../components/reader/NewsTopicsSettings.tsx';
-import { storiesAvailable } from '../lib/platform.ts';
+import BriefSettings from '../components/brief/BriefSettings.tsx';
+import { briefAvailable } from '../lib/platform.ts';
 import { resetTours } from '../lib/hints.ts';
 import OfflinePack from '../components/OfflinePack.tsx';
 import OnThisDevice from '../components/OnThisDevice.tsx';
@@ -101,7 +100,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
     if (!confirm('Restore this backup? It replaces the cards, streak, and progress on this device.')) return;
     setRestoreErr('');
     try {
-      await importData(await file.text());
+      await restoreBackup(await file.text());
       location.reload(); // re-hydrate cleanly from the restored data
     } catch (err: any) {
       setRestoreErr(err?.message || 'Could not read that backup file.');
@@ -216,10 +215,8 @@ export default function Settings({ onExit }: { onExit: () => void }) {
         </div>
       </Card>}
 
-      {/* Stories and the tutor that only serves them are absent from a store copy
-          (lib/platform.ts). */}
-      {storiesAvailable() && <NewsTopicsSettings />}
-      {storiesAvailable() && <AiSettings />}
+      {/* The world brief (2026-12-12), which replaced the stories and the tutor. */}
+      {briefAvailable() && <BriefSettings />}
 
       <OfflinePack />
 
@@ -234,7 +231,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
           on this device, so export first if unsure.
         </p>
         {/* The one page that lists every exception to "lives on this device" —
-            stories and the tutor — with credits and the
+            the world brief and dictionary lookups — with credits and the
             Impressum. Static, so it opens without this bundle (public/legal.html). */}
         <p className="text-dim text-xs mb-3">
           <a href="./legal.html" target="_blank" rel="noopener" className="underline decoration-dotted hover:text-accent">

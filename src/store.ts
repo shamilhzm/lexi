@@ -197,6 +197,11 @@ function flushCards() {
   writeCards();
 }
 
+/** Write any debounced grade now. The Mac app calls this before it quits: quitting
+ *  an app fires neither `visibilitychange` nor `pagehide`, so the last 400 ms of
+ *  grades would otherwise die with the window (lib/shell.ts). */
+export function flushProgress(): void { flushCards(); }
+
 function persistCards() {
   if (persistTimer !== null) clearTimeout(persistTimer);
   persistTimer = setTimeout(() => { persistTimer = null; writeCards(); }, PERSIST_DEBOUNCE_MS);
@@ -2332,14 +2337,28 @@ const SETTING_KEYS = [
   // class-pack word lives here, so a restore brought back those cards' FSRS state
   // and dropped the cards (LESSONS, Class 11).
   'lexi.userwords.v1',
-  // The reader's own state (lib/news/library.ts, lib/ai.ts). Literal keys, not
-  // imports: library.ts imports this file.
+  // The reader's own state (lib/reader/library.ts). Literal keys, not imports:
+  // library.ts imports this file. 'lexi.news.topics.v1' is the topics a learner
+  // chose while Lexi carried news stories (until 2026-12-12): inert now, and still
+  // carried, because a backup round trip must not lose a learner's setting.
   'lexi.news.topics.v1', 'lexi.reading.v1', 'lexi.savedfrom.v1', 'lexi.journal.v1',
-  // Deliberately NOT 'lexi.tutor.code.v1' (the tutor's access code) or the old
-  // 'lexi.ai.key.v1'. A backup file is meant to be carried around and handed over;
-  // a credential in it would be a secret in plain text. 'lexi.ai.v1' (provider and
-  // model) went with bring-your-own-key on 2026-10-04: the server chooses now.
+  // Whether the world brief is in the feed (lib/brief/brief.ts, 2026-12-12).
+  'lexi.brief.v1',
+  // Deliberately NOT 'lexi.tutor.code.v1' (the removed tutor's access code, which
+  // an older install may still hold) or the old 'lexi.ai.key.v1'. A backup file is
+  // meant to be carried around and handed over; a credential in it would be a
+  // secret in plain text.
 ];
+
+/** Whether stored progress has loaded. Before it has, an export is refused. */
+export function isHydrated(): boolean { return hydrated; }
+
+/** Whether this device holds anything the learner made: a schedule, a saved or
+ *  noted word, a pasted text. The Mac app writes no automatic backup of nothing, so
+ *  an app opened on empty storage can never rotate a real backup away (lib/shell.ts). */
+export function hasLearnerWork(): boolean {
+  return live.size > 0 || savedWords().length > 0 || wantedWords().length > 0 || savedTexts().length > 0;
+}
 
 /** Serialize all progress + non-secret settings to a JSON backup string. */
 // Local-first means a cleared cache is unrecoverable, and the export has always

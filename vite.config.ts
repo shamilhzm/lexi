@@ -115,12 +115,10 @@ const cardsPack = (() => {
  *    URL in the build has to resolve against the page it sits in.
  *  - **`import.meta.env.VITE_STORE_BUILD`** reaches the app (Vite exposes any
  *    `VITE_` variable), where `lib/platform.ts` turns off what a store listing may
- *    not carry yet: news stories without the publishers' written permission
- *    (Guideline 5.2.2), and a support link that reads as a donation ask (3.1.1).
- *    It is a literal after the build, so nothing at launch can switch stories back
- *    on in a store bundle. The story *code* still ships in it — the checks are
- *    function calls the minifier does not inline (measured: a store build's main
- *    chunk still contains the tagesschau endpoint) — it is simply never reached. */
+ *    not carry: a support link that reads as a donation ask (Guideline 3.1.1).
+ *    Until 2026-12-12 it also turned off the news stories, which had no
+ *    publisher's permission (5.2.2). The world brief that replaced them is
+ *    Wikipedia's text under CC BY-SA, so it is the same in every copy. */
 const storeBuild = process.env.VITE_STORE_BUILD === '1';
 
 export default defineConfig({

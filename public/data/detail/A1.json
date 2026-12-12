@@ -3580,21 +3580,31 @@
       }
     ]
   },
-  "voc:A1:das Fitness-Studio": {
+  "voc:A1:das Fitnessstudio": {
     "def": "A place with equipment for exercising and working out.",
     "ex": [
       {
-        "de": "Ich gehe ins Fitness-Studio.",
+        "de": "Dreimal die Woche geht er ins Fitnessstudio.",
+        "en": "Three times a week he goes to the gym.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Fitnessstudio gibt es viele neue Geräte.",
+        "en": "In the gym there are many new machines.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich gehe ins Fitnessstudio.",
         "en": "I’m going to the gym.",
         "lvl": "A1"
       },
       {
-        "de": "Das Fitness-Studio hat bis spät geöffnet.",
+        "de": "Das Fitnessstudio hat bis spät geöffnet.",
         "en": "The gym is open until late.",
         "lvl": "A2"
       },
       {
-        "de": "Viele melden sich im Januar im Fitness-Studio an.",
+        "de": "Viele melden sich im Januar im Fitnessstudio an.",
         "en": "Many people sign up at the gym in January.",
         "lvl": "B1"
       }
@@ -26673,9 +26683,24 @@
       }
     ]
   },
-  "voc:A1:weh tun": {
-    "def": "To cause pain, or to feel pain.",
+  "voc:A1:wehtun": {
+    "def": "separable: es tut … weh",
     "ex": [
+      {
+        "de": "Mein Kopf tut weh.",
+        "en": "My head hurts.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Nach dem Sport tun mir die Beine weh.",
+        "en": "After exercising my legs hurt.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Seine unüberlegten Worte haben ihr mehr wehgetan, als er ahnte.",
+        "en": "His thoughtless words hurt her more than he realised.",
+        "lvl": "B2"
+      },
       {
         "de": "Mein Rücken tut weh.",
         "en": "My back hurts.",

@@ -83,6 +83,10 @@ const SEGMENTS: Record<string, string[]> = {
   // 2026-11-30, the backlog batch: DWDS attests the gender (verify-rulings.tsv), no
   // dictionary has a page, and both parts are transcribed.
   'voc:A2:die Paketstation':      ['Paket', 'Station'],
+  // 2026-12-12, Switzerland's named days: Wikidata L932503 attests the noun and has no
+  // pronunciation; de.wiktionary transcribes *Bundes* (the genitive of *Bund*) and
+  // *Feiertag*.
+  'voc:B1:der Bundesfeiertag':   ['Bundes', 'Feiertag'],
 };
 
 const arg = (n: string): string | undefined => {

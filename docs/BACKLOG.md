@@ -23,12 +23,62 @@
 >
 > ---
 >
+> ## Die Welt heute — open work *(2026-12-12)*
+>
+> *The daily world brief replaced the news stories and the tutor on `redesign/lexi-3`
+> (VISION, *Die Welt heute*; CHANGELOG 2026-12-12). Not deployed.*
+>
+> 1. **Owner: deploy** (Reserved). Production still runs the stories and `api/tutor.ts`
+>    until this branch is merged and deployed. After that deploy, delete the tutor's
+>    environment variables (`ANTHROPIC_API_KEY`, `TUTOR_ACCESS_CODE`, `TUTOR_MODEL`) from
+>    the Vercel project and revoke the key at the Anthropic Console. · XS
+> 2. **Owner: a store copy's age rating with the brief in** (Reserved). `briefAvailable()`
+>    keeps it out of store copies, because the 4+ / Everyone estimate assumed no news.
+>    Answer the questionnaires with it in, then change that one function. · S
+> 3. **Drive the brief on the iPhone simulator.** Seen in the browser pane at 430×860 (the
+>    slot's invitation, a live edition, a word saved, *In English*, *Done reading*, the
+>    Settings card, the Themen door) and in the Mac app under the real CSP. Not yet: the
+>    slot's dwell and scroll on a phone, the offline and stale-edition states. · S
+> 4. **A day without a news box.** The featured feed has `news` only for the current
+>    day; a fetch just after midnight UTC, before the box is current, may find none.
+>    `latestKept` then shows the last edition with a stale note. Watch for it in use. · XS
+> 5. **Topics across days.** A topic that leads several editions (an election, a war)
+>    could carry its words of the day forward, so a learner meets them again on the next
+>    day's story: the spaced re-encounter the course gets from its serial. A proposal;
+>    the Learning Scientist's seat first. · M
+> 6. **A second language pair.** The same brief in French or Spanish depends on that
+>    Wikipedia's featured feed carrying a news box: check before promising it. · S
+> 7. **`FOCUS.writing` hides nothing now** (the write-back went with the stories). Retire
+>    it or give it the course's writing task; `focus.test.ts` pins it. · XS
+>
+> ## The Mac app and the wide screen — open work *(2026-12-12)*
+>
+> *Built on `redesign/lexi-3`, not deployed, not merged (CHANGELOG 2026-12-12).*
+>
+> 1. **Owner: a Developer ID and notarisation** (Reserved, money: the US$99 programme in
+>    STORES.md) before anyone but you installs the Mac app. It is signed ad hoc for this
+>    Mac. · S
+> 2. **Owner: the Mac App Store or not** (Reserved). It would need the app itself
+>    sandboxed; the widgets already are. Direct download with notarisation needs neither. · M
+> 3. ~~**The tutor in the Mac app**~~ Closed 2026-12-12: the tutor is gone from every
+>    copy (VISION, *Die Welt heute*), so the app lacks nothing the web has.
+> 4. **The quiz widget follows the Türsteher's open decision.** It asks and never grades,
+>    because whether a door's answer writes FSRS is one of the five open decisions below
+>    (*Der Türsteher, Moment mal and the widgets*). If the answer is yes, it grades through
+>    the page's store, never a copy of its own. · S
+> 5. **See a Mac reminder arrive with Lexi closed.** Checked: the week of times (seven
+>    ahead, six once the day's reviews are done) and nothing scheduled while no reminder
+>    is set. Not yet seen: the system's permission prompt and a banner, which need a
+>    learner to allow notifications on the reminder card. · XS · 💻
+>
+> ---
+>
 > ## The next ten, done — open work *(2026-12-01)*
 >
-> *Uncommitted on `redesign/lexi-3`; production is still `25f9502` (CHANGELOG
-> 2026-12-01). The pre-flight passed on the working tree.*
+> *Live as `eab98e1` (2026-12-02; CHANGELOG 2026-12-01).*
 >
-> 1. **Owner: ship or hold.** A push to `main` is a deploy (Reserved).
+> 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-12-02 as `eab98e1`, on the owner's word,
+>    after the pre-flight on a git clone of that commit.
 > 2. **Owner: two VISION lines this work puts out of date** (Reserved). Proposed wording:
 >    - *The exam room returns*: "*Leaves open:* which open German voice to wait for
 >      (BACKLOG). *Settled 2026-12-01:* two papers a level, the second new in everything
@@ -38,26 +88,32 @@
 >      attests, and the south's forms in Switzerland"; "*Leaves open:* Switzerland"
 >      becomes "*Settled 2026-12-01:* Switzerland says what de.wiktionary attests,
 >      *grüezi* and *salü*, and tells the time in the standard, since no source consulted
->      marks a Swiss way of telling it."
+>      marks a Swiss way of telling it. *Added 2026-12-12:* it names its own days,
+>      *Auffahrt* and *Bundesfeiertag*, beside Germany's."
 > 3. **The offline chapter against production.** It passed on a staged deploy on the SE
->    simulator. After the next real deploy, open a chapter offline on production. · XS · 📱
+>    simulator. On production through `eab98e1`, the worker fetched the renamed Kurs and
+>    kept the A1 chapter in the pane's profile, and the SE reloaded onto the new build.
+>    Opening the chapter offline on production is unchecked: the simulator shares the
+>    Mac's network. It needs a real phone in flight mode. · XS · 📱
 > 4. **Paper 2's Hören** is paper 1's while Lexi is silent. Once an open voice exists,
 >    each second paper needs Hören scripts of its own (Das Heft, item 2). · M
-> 5. **A bank cloze strikes a used word through but keeps it selectable.** Where a bank
->    allows a word twice (Goethe C1 Lesen Teil 1, *hängt*), the strike-through tells the
->    learner the word is spent when it is not. Pre-existing, `views/exam/Parts.tsx`. · S
+> 5. ~~**A bank cloze strikes a used word through but keeps it selectable.**~~ ✅ 2026-12-12:
+>    where the rubric says a word may be used twice (both C1 papers' Lesen Teil 1), the box
+>    counts its uses (*sondern ×2*) instead of striking it; `exam.test.ts` holds `reuse` to
+>    the rubric on every paper.
 > 6. **Corpus, for the Lexicographer and the Registrar:**
->    - *weh tun* (A1, phrase) and *wehtun* (A2, verb) are one word carded twice, both
->      "to hurt". A merge is a schedule migration (`idmap.ts`). · XS
->    - *das Plastik* (plastic) carries *die Plastiken*, the plural of *die Plastik*, a
->      sculpture. Read de.wiktionary, then repair through `fix-authored`. · XS
->    - *die Tausend* (B1) is the numeral as a noun, plural *die Tausenden*. *Tausende* in
->      «Tausende von Menschen» is the plural of *das Tausend*, which is not a card. Check
->      what the reader does with it first. · S
-> 7. **Switzerland, next.** *Auffahrt* (Ascension Day) and the *Bundesfeiertag* (1 August)
->    for Jetzt's named days, each a card first. And whether Swiss Standard German says
->    *Viertel ab* for :15: no source consulted marks it, so the clock stays standard until
->    one does. · S
+>    - ~~*weh tun* and *wehtun*~~ ✅ 2026-12-12: merged into *wehtun* at A1, found by a
+>      sixth collision shape (one word written apart and together), which also merged
+>      *gerade aus* into *geradeaus* and *Fitness-Studio* into *Fitnessstudio*.
+>    - ~~*das Plastik*'s plural~~ ✅ 2026-12-12: no plural, as de.wiktionary has it, and
+>      the sculpture's synonym *Skulptur* is gone.
+>    - ~~*die Tausend*~~ ✅ 2026-12-12: the reader gave *Tausende* to it, under the wrong
+>      article and plural. The card is *das Tausend*, pl. *die Tausende*, with «Tausende
+>      von Menschen kamen zum Konzert.»
+> 7. ~~**Switzerland, next.**~~ ✅ 2026-12-12: *die Auffahrt* and *der Bundesfeiertag* are
+>    cards, and Jetzt says *Heute ist Auffahrt* and *Heute ist Bundesfeiertag* to a learner
+>    who chose Switzerland. Still open: whether Swiss Standard German says *Viertel ab*
+>    for :15; no source consulted marks it, so the clock stays standard. · S
 > 8. **Left from the accessibility sweep**, to look at on the phone at an accessibility
 >    size before changing anything:
 >    - the interests chips;
@@ -77,7 +133,8 @@
 > ## Two tones and the next ten — open work *(2026-11-30)*
 >
 > *Live as `25f9502` (2026-11-30; CHANGELOG 2026-11-30). Items 1–6, 8 and 9 were done on
-> 2026-12-01 and are not yet deployed (CHANGELOG 2026-12-01). Item 7 is open.*
+> 2026-12-01 and have been live as `eab98e1` since 2026-12-02 (CHANGELOG 2026-12-01).
+> Item 7 is open.*
 >
 > 1. ✅ *Passed 2026-12-01 on a staged deploy on the SE simulator; production waits for the
 >    next deploy (above, item 3).* **A chapter opened offline after a deploy, on the
@@ -204,9 +261,9 @@
 >    and *Back to Kurs* after a unit's session.~~ ✅ Driven 2026-11-30: at an
 >    accessibility size the recap ran off both edges and the readout crushed its labels,
 >    both fixed; *Back to Kurs* returns from mid-session and from the recap (CHANGELOG).
-> 3. **The three local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
->    by Piper in the CC0 Thorsten voice; Whisper on the device; a learner's own model
->    server as the tutor. Each reopens *A closed voice*, changes the CSP, or changes
+> 3. **The local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
+>    by Piper in the CC0 Thorsten voice; Whisper on the device. (A learner's own model
+>    server as the tutor closed on 2026-12-12, with the tutor.) Each reopens *A closed voice*, changes the CSP, or changes
 >    what leaves the device.
 > 4. ✅ *Done 2026-11-30: a vowel-initial part after the first takes ʔ, and six cards
 >    were recomposed (CHANGELOG).* **Composed IPA has no glottal stop.** `compose-ipa.ts` joins its segments without
@@ -270,8 +327,9 @@
 >    voice with open weights and an open licence, running on the device or on a host Lexi
 >    controls (VISION, refusal *A closed voice*). The exam room's first step back is one
 >    line, `SILENT` in `lib/exam.ts`. Sittings already saved keep the score they got.
-> 3. ✅ *Done 2026-12-01, not yet deployed: six* Übungstest 2 *papers, new in everything
->    sat, with the first paper's Hören while Lexi is silent (CHANGELOG 2026-12-01).*
+> 3. ✅ *Done 2026-12-01, live as `eab98e1` since 2026-12-02: six* Übungstest 2 *papers,
+>    new in everything sat, with the first paper's Hören while Lexi is silent (CHANGELOG
+>    2026-12-01).*
 >    **A second paper per level.** Each level has one practice paper (Goethe A1, A2, B2,
 >    C1 and C2, telc B1) and a Sprechen sheet. A second paper per level would make a
 >    retake a new paper instead of the same one. It is written for Lexi, never copied
@@ -367,11 +425,11 @@
 >    A card costs about 34 bytes in the pack, so the 78 KB of room holds roughly 2,300
 >    more cards. **What trips next is the entry chunk, at 284.1 of 285 KB.** That is code,
 >    not cards, and lazy-loading Hören is the way back (*The course* below).
-> 2. **The gate cannot see attested forms of a draft.** `exampleTeachesWord` builds
->    its matcher without `inflections.json`, so a form the rules cannot generate is
->    refused (13 false rejects in one batch: *gekniffen*, *errang*, *aufgehängt*…).
->    Look the draft up in `kaikki-de.jsonl` the way `corpus:inflections` does, and
->    pass those forms in. · M
+> 2. ~~**The gate cannot see attested forms of a draft.**~~ ✅ 2026-12-12: the gate's
+>    matcher is built with `inflections.json` and the drafts' own forms, read by
+>    `attested.ts`, which `corpus:inflections` now shares (its output byte-identical).
+>    *gescholten*, *droschen*, *gor* and *bargen* pass; *schalt* is still refused,
+>    rightly, because the app reads it as *schalten*.
 > 3. **A clause-final adverb or circumposition read as a separable particle.** *von zu
 >    Hause aus* resolved to *ausarbeiten* and *mach's gut* to *gutmachen*, so both
 >    cards were held back. Not decidable by the particle alone: *von X aus* is
@@ -418,7 +476,11 @@
 >
 > ---
 >
-> ## The tutor's owner setup — after 2026-10-04
+> ## ~~The tutor's owner setup — after 2026-10-04~~
+>
+> *Moot since 2026-12-12: the tutor and `api/tutor.ts` are gone. After the deploy that
+> removes them, delete the environment variables named below from the Vercel project
+> and revoke the key; step 4 still stands.*
 >
 > The tutor now runs through `api/tutor.ts`. Until these are done it answers "not set
 > up on this server", and everything else in Lexi works.
@@ -636,8 +698,8 @@
 >    behind export/import. Check the trademark registers first.
 > 3. **Impressum.** Fill `public/legal.json`; the page says "pending" until then. A lawyer
 >    should read `public/legal.html` once.
-> 4. **Stories' permissions.** Ask SRF, DW and heise in writing (DW is the likeliest yes);
->    store builds keep stories off until then (`VITE_STORE_BUILD`).
+> 4. ~~**Stories' permissions.**~~ Moot since 2026-12-12: the stories went, and the
+>    brief that replaced them is CC BY-SA.
 > 5. **GitHub:** create the labels `card` and `word request` (the report forms use them);
 >    fill `.github/FUNDING.yml` if Sponsors is wanted.
 > 6. **Prototype Fund:** applications 1 Oct – 30 Nov 2026 (`docs/COSTS.md`).
@@ -656,7 +718,7 @@
 > 3. **Walk mode, after the device test:** show which voices are already cached before the
 >    download; a stall timer on voice downloads; UI/UX's proposal that locked-screen grades
 >    be confirmed on next unlock, if the device test shows accidental presses. · S–M
-> 4. **The tutor should keep `usage`** so it can show tokens per call. · XS, `lib/ai.ts`
+> 4. ~~**The tutor should keep `usage`**~~ Closed 2026-12-12: the tutor is gone.
 > 5. **Tatoeba links for 2,725 matched sentences** that ship without one. · S
 > 6. **Drills the Germanist asked for:** principal parts of strong verbs, verb +
 >    preposition + case, and a redraw of `degree` and `cloze`. · M each
@@ -667,6 +729,10 @@
 > ---
 >
 > ## What is open after 2026-09-24 — stories in the feed
+>
+> *Superseded 2026-12-12: the stories and the tutor went, and the world brief replaced
+> them (open work above). Read the items below as the record; the ones about the
+> tutor, the publishers or topic picks are closed.*
 >
 > *Stories joined the feed on 2026-09-24 (CHANGELOG). Ranked by how much each serves the
 > learner it was built for: B1, bored by German as a subject, interested in economy,

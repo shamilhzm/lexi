@@ -73,6 +73,8 @@
     "deploy": "vercel --prod --yes --build-env LEXI_BUILD_SHA=$(git rev-parse --short HEAD)",
     "measure": "node scripts/serve-measured.ts",
     "icons": "node scripts/icons/build.ts",
+    "mac": "node scripts/mac/build.ts --install --open",
+    "mac:build": "node scripts/mac/build.ts",
     "corpus:homograph": "node scripts/corpus/homograph.ts",
     "corpus:spelling": "node scripts/corpus/spelling.ts",
     "golden:record": "node scripts/golden/record.ts",
@@ -98,7 +100,6 @@
     "vitest": "^2.1.9"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.128.0",
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
     "react": "^19.0.1",

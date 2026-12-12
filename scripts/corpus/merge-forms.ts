@@ -122,7 +122,7 @@ const rows: string[] = [];
 let relevelled = 0;
 
 for (const { ruling, form, lemma } of pending) {
-  const gained = absorb(lemma, [form], { syn: !ruling.dropSyn });
+  const gained = absorb(lemma, [ruling.dropEx ? { ...form, ex: [] } : form], { syn: !ruling.dropSyn });
   // Deliberately *not* `unionGloss`. merge-dupes can union because its groups are
   // one headword twice, so a second gloss is a second sense. Here the retired card
   // is the keeper's plural, so its gloss is the same sense in another number and

@@ -60,10 +60,15 @@ const BAND_COPY = {
   frustrational: { label: 'Too many gaps to read comfortably yet', tone: 'text-dim' },
 } as const;
 
-export default function TextGaps({ onStudy, onExit }: { onStudy: (t: Target) => void; onExit: () => void }) {
+export default function TextGaps({ onStudy, onExit, seed }: {
+  onStudy: (t: Target) => void; onExit: () => void;
+  /** A text sent in from elsewhere (the Mac app's *Scan with Lexi* service), read
+   *  at once as if it had been pasted and submitted. */
+  seed?: string;
+}) {
   const v = useStore();
-  const [text, setText] = useState('');
-  const [submitted, setSubmitted] = useState('');
+  const [text, setText] = useState(seed ?? '');
+  const [submitted, setSubmitted] = useState(seed ?? '');
   const [selected, setSelected] = useState<Word | null>(null);
   // The token that was clicked, when it is a compound the matcher decomposed. The
   // *card* is the head; the *word on the page* is this. Keeping them apart is the

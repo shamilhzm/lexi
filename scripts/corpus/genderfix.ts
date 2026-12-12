@@ -253,6 +253,20 @@ const FIXES: Fix[] = [
       + 'generically („der Einzelne und die Gesellschaft“), so the rename is a judgement the '
       + 'plural fix does not need to wait on.',
   },
+  // 2026-12-12 (BACKLOG, *The next ten*, item 6). Three nouns share the headword
+  // *Tausend* on de.wiktionary (read 2026-12-12): *die Tausend*, the number written
+  // as a noun (pl. *Tausenden*, «Die Tausend hat drei Nullen»); *das Tausend*, a
+  // quantity of a thousand; and *der Tausend*, an old word for the devil. The card
+  // was *die*, and every sentence it carried was the quantity («mehrere Tausend
+  // Menschen»), as is the word a learner meets in the news: «Tausende von Menschen»,
+  // the plural de.wiktionary's page *Tausende* files under *Tausend*. The reader
+  // already gave that word to this card, under the wrong article and plural.
+  {
+    id: 'voc:B1:die Tausend',
+    expect: { gender: 'die', plural: 'die Tausenden' },
+    set: { gender: 'das', plural: 'die Tausende' },
+    why: 'The card teaches the quantity (das Tausend, pl. Tausende), not the number written as a noun.',
+  },
 ];
 
 const write = process.argv.includes('--write');

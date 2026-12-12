@@ -39,7 +39,7 @@ describes between reminders and "no backend".
 | One mark. Every PNG is rendered from `public/icon.svg` by `npm run icons`: full-bleed opaque apple-touch-icon (180), `any` 192/512, maskable 192/512, and an opaque 1024 App Store icon | `scripts/icons/`, `public/icon-*.png`, `public/icons/` | `scripts/icons/raster.test.ts`: pixels match a fresh render; maskable mark inside the 80% safe zone; 1024 has no alpha |
 | A complete manifest: `id` pinned to the identity existing installs already have, `purpose` on every icon, three labelled narrow screenshots (720×1298), and a **Start a walk** shortcut to `/?walk` | `public/manifest.webmanifest`, `public/screenshots/` | `scripts/icons/manifest.test.ts` |
 | A store-build switch: `VITE_STORE_BUILD=1 npm run build` uses relative asset URLs for a native shell and turns off what store copies may not carry yet. A Play TWA is recognised at runtime by its `android-app://` referrer | `vite.config.ts`, `src/lib/platform.ts` | `src/lib/platform.test.ts` |
-| Listing text for both stores | `store/listing.json` | `store/listing.test.ts`: limits, keywords, banned names, no stories/tutor, no "offline" on Play, every number ≤ the corpus |
+| Listing text for both stores | `store/listing.json` | `store/listing.test.ts`: limits, keywords, banned names, no news/stories/tutor, no "offline" on Play, every number ≤ the corpus |
 
 **Measured today.** The corpus in this tree teaches **10,078** words (`cards.json`
 without the `kind: 'grammar'` rows) and answers **93,046** dictionary entries (232
@@ -54,21 +54,66 @@ change.
 
 ---
 
+## macOS: the desktop app *(2026-12-12)*
+
+**Built and running on the owner's Mac; not notarised, not in any store.** The web build,
+wrapped and never forked: `mac/Sources` is a Swift shell around a `WKWebView` that serves
+`dist/` from `lexi://app`, so the page is the same page and the store is the same store
+(`lib/shell.ts` is the bridge). Build and install it with:
+
+```bash
+npm run mac
+```
+
+It builds the web for `/`, compiles the shell and both widgets, signs them, installs the
+app in `/Applications`, registers the widgets and opens it. `npm run mac:build` builds
+without installing; `--skip-web` reuses a `dist/` built for `/`; `--widget-preview` renders
+the widgets' faces to PNGs in `build/mac/widget-preview`. The app is 83 MB, signed ad hoc for this Mac, bundle id `app.lexi.desktop`, and runs
+on macOS 13.3 or later (the widgets need 14).
+
+**What the desktop gives a local-first app**, each a door into the same app:
+
+| | What | Where |
+|---|---|---|
+| Storage nothing evicts | The app's own web storage, plus a backup file every 15 minutes and on quit, in `~/Library/Application Support/Lexi/Backups` (two days of every copy, the newest a day for ninety days, the newest a month after that). An empty store offers the newest one back. | `Backups.swift` |
+| The OS's own surfaces | *Look Up in Lexi* and *Scan Text with Lexi* in every app's Services menu; ⌃⌥L from anywhere; text files dropped on the window or the Dock; every card in Spotlight, choosing one opens the word. | `AppDelegate.swift`, `HotKey.swift`, `Spotlight.swift` |
+| Two widgets | *Wort der Stunde*, a word an hour from the ones not yet met, saved words first; *der, die, das?*, an article to pick. | `mac/Widget` |
+| The learner's reminder, with Lexi closed | The time set on the reminder card, as a silent notification, a week ahead at most, skipped once the day's reviews are done. | `Reminders.swift` |
+| The wide screen | At 1280 px and wider, a story or chapter reads beside the word you picked and the words new to you in it; the word map shows the picked word's full entry beside the map. The web gets the same at that width. | `components/reader/Desk.tsx`, `views/Wortkarte.tsx` |
+
+**The board's rulings** (Head of Trust and School for the store, the commitment-3
+governor for the reminder, the Lexicographer for Spotlight):
+- **The quiz widget does not grade.** Whether a door's answer may write FSRS is one of the
+  five open Türsteher decisions (BACKLOG). The widget cannot reach the page's store, and
+  VISION allows no second one, so it asks, shows the answer, and opens the word in Lexi.
+- **The reminder is the learner's own and stops by itself.** VISION lets a wrapper add "a
+  notification that fires with no server". It fires only at the time the learner chose,
+  only after they allowed it on the reminder card, with no sound (Lexi is silent), and no
+  more than a week past the last time Lexi was opened. Push from a server stays undecided.
+- **Spotlight holds cards, never dictionary entries, and nothing about the learner.** An
+  entry is an unverified gloss and must not look like a card (DICTIONARY.md). What is
+  saved, due or known stays in the app.
+
+**Reserved, and held:** a Developer ID and notarisation (the US$99 programme above) before
+anyone but the owner installs it; the Mac App Store, which would need the app sandboxed;
+and any deploy.
+
 ## What a store copy leaves out, and when it comes back
 
-`lib/platform.ts` decides this, at three entry points: the feed's story loader and
-topic question, the topics and tutor sections of Settings, and Profile's support link.
-The web app loses nothing, and nothing touches a learner's stored choices.
+`lib/platform.ts` decides this: `briefAvailable()` at the brief's three doors (the
+feed's slot, the Themen row and the Settings card) and `supportLinkShown()` at
+Profile's support link. The web app and the Mac app lose nothing, and nothing touches a
+learner's stored choices.
 
 | Off in store copies | Why | Comes back when |
 |---|---|---|
-| **Stories** (feed slots, topic picker, reader) | App Store 5.2.2 requires permission to display third-party content, with proof on request. Today Lexi has only the learner's private fetch (VISION, *Stories join the feed*) | A publisher grants it in writing. The legal panelist rates DW, a learning broadcaster, the likeliest yes. Record the grant in `ATTRIBUTIONS.md` and re-enable per source |
-| **The tutor** | Its only job is explaining what the learner reads, so it has no surface without stories. If it ever returns, 5.1.2(i) requires naming the provider and asking consent before the first send (the consent step exists) | Stories return |
+| **Die Welt heute**, the daily world brief *(2026-12-12)* | Not a permission question: its text is Wikipedia's under CC BY-SA, which is the permission 5.2.2 asks for. A rating question: it carries the day's news, wars and deaths included, and the 4+ / Everyone estimate below assumed a store copy carries no news | The owner answers the App Store and IARC questionnaires with the brief in (expect a rating above 4+, and re-read Play's news declaration), then changes `briefAvailable()` |
+| ~~**Stories**~~ and ~~**the tutor**~~ | *Removed from every copy on 2026-12-12* (VISION, *Die Welt heute*). Stories were out of store copies for 5.2.2, publishers' text without written permission, and the tutor with them | — |
 | **"Support Lexi's development"** | A heart asking for support reads as a donation ask outside in-app purchase (3.1.1) | A non-store copy only, or a US-storefront-only build if external links are wanted |
 
 In a bundled build, `VITE_STORE_BUILD` is a literal, so no launch-time signal can turn
-stories back on. The story *code* still ships in that bundle, unreachable, because the
-checks are function calls the minifier does not inline (LESSONS, 2026-09-26).
+the brief on. Its *code* still ships in that bundle, unreachable, because the checks
+are function calls the minifier does not inline (LESSONS, 2026-09-26).
 
 ---
 
@@ -93,7 +138,9 @@ The text lives in `store/listing.json`; the test there holds it to the limits.
 - **Locales first:** en-US and en-GB, then en-AU and en-CA as further keyword fields.
   No de-DE listing: German-locale users are not the audience.
 - **Age rating** (estimate): 4+ / IARC Everyone, because store copies carry no news
-  and no AI-written text. **Answer the questionnaires; don't copy this.**
+  (the brief is off in them, `briefAvailable`) and no AI-written text. Turning the
+  brief on in a store copy changes the answer. **Answer the questionnaires; don't copy
+  this.**
 
 ### Screenshot storyboard — six frames
 
@@ -119,8 +166,9 @@ No story frames, because store copies carry none. No publisher mastheads anywher
 ## Privacy labels (store copies)
 
 - **Expected: "Data Not Collected"** on the App Store, and "no data collected or
-  shared" on Play. With stories and the tutor off, a store copy sends nothing a
-  learner writes anywhere. Two things to confirm at submission:
+  shared" on Play. A store copy sends nothing a learner writes anywhere; there is no
+  tutor in any copy since 2026-12-12. With the brief on, a copy would also fetch the
+  day's news from Wikimedia, which sees an IP address and nothing about the learner. Two things to confirm at submission:
   - *Sag es* speech recognition: in a browser it runs on Apple's or Google's
     servers, and it is disclosed in the app before the mic opens.
   - Tatoeba recordings, fetched on first play: these expose an IP address to
@@ -128,8 +176,8 @@ No story frames, because store copies carry none. No publisher mastheads anywher
 - **Privacy-policy URL:** `<origin>/legal.html`, the static page that loads without
   JavaScript (from the legal panelist). It goes in `store/listing.json` once the
   origin is final.
-- If the tutor ever ships in a store copy: *User Content → Other User Content, App
-  Functionality, not linked to you*.
+- ~~If the tutor ever ships in a store copy~~: moot since 2026-12-12, when the tutor
+  went from every copy.
 
 ---
 
@@ -149,7 +197,8 @@ No story frames, because store copies carry none. No publisher mastheads anywher
    - Data safety (above).
    - Content rating.
    - Target audience 13+, not Families.
-   - News declaration: **no**, because the TWA shows no stories.
+   - News declaration: **no**, because the TWA shows no news (the brief is off in a
+     store copy, `briefAvailable`). Re-read it if the brief is turned on.
 6. Afterwards, optionally add `related_applications` to the manifest, keeping
    `prefer_related_applications: false` so the web install prompt still shows.
 

@@ -48,7 +48,7 @@
 <main>
   <a class="back" href="./">← Back to Lexi</a>
   <h1>Privacy, credits and legal notice</h1>
-  <p class="dim">Last updated <span id="updated">2026-09-25</span>. Lexi is a free, open-source German vocabulary app. It runs in your browser, has no accounts and no server of its own, and does not track you.</p>
+  <p class="dim">Last updated <span id="updated">2026-12-12</span>. Lexi is a free, open-source German vocabulary app. It runs in your browser, has no accounts and no server of its own, and does not track you.</p>
 
   <nav aria-label="On this page">
     <ul>
@@ -56,7 +56,7 @@
       <li><a href="#impressum">Impressum (legal notice)</a></li>
       <li><a href="#privacy">Privacy notice (Datenschutzerklärung)</a></li>
       <li><a href="#flows">Features that contact a third party</a></li>
-      <li><a href="#tutor">The optional AI tutor</a></li>
+      <li><a href="#brief">Die Welt heute, the daily brief</a></li>
       <li><a href="#rights">Your rights</a></li>
       <li><a href="#credits">Credits and licences</a></li>
       <li><a href="#ai-content">Content written with AI</a></li>
@@ -67,7 +67,7 @@
   <ul>
     <li><strong>Your progress stays on your device.</strong> Cards, schedule, saved words, journal and settings live in this browser’s storage. Nobody else, including whoever runs Lexi, can see them.</li>
     <li><strong>No account, no analytics, no ads, no tracking cookies.</strong> That is why there is no cookie banner: nothing here needs your consent to be stored.</li>
-    <li><strong>Some features fetch things from other websites</strong> (news stories, the AI tutor). Each is listed below with what it sends. Those websites see your IP address, as they would if you visited them.</li>
+    <li><strong>Some features fetch things from other websites</strong> (the daily world brief, from Wikipedia and Wikidata, which also asks Wiktionary which of its words are names). Each is listed below with what it sends. Those websites see your IP address, as they would if you visited them.</li>
   </ul>
 
   <h2 id="impressum">Impressum <span class="dim">(legal notice)</span></h2>
@@ -81,7 +81,8 @@
   <p>The operator named in the <a href="#impressum">Impressum</a> is the controller under the GDPR for the processing described here.</p>
 
   <h3>What stays on your device</h3>
-  <p>Lexi keeps its data in your browser (IndexedDB and localStorage). That includes your cards and review history, saved and noted words, your reading journal and the tutor’s feedback, cached stories, your exam practice, your settings and, if you enter one, the tutor’s access code. This storage is strictly necessary to provide what you asked for (§ 25(2) no. 2 TDDDG). It is never sent to the operator. To delete it, clear this site’s data in your browser or remove the installed app. To keep a copy, use <em>Settings → Your data → Export backup</em>. The backup never contains the tutor’s access code.</p>
+  <p>Lexi keeps its data in your browser (IndexedDB and localStorage). That includes your cards and review history, saved and noted words, your reading journal, the last fourteen editions of the daily brief, your exam practice and your settings. This storage is strictly necessary to provide what you asked for (§ 25(2) no. 2 TDDDG). It is never sent to the operator. To delete it, clear this site’s data in your browser or remove the installed app. To keep a copy, use <em>Settings → Your data → Export backup</em>.</p>
+  <p>Until 12 December 2026 Lexi had news stories from four publishers and an optional AI tutor. Both are gone. If you entered the tutor’s access code then, it stays in this browser’s storage until you clear it: Lexi no longer reads it, and a backup never contains it. Your journal keeps any correction the tutor wrote, because it is yours.</p>
 
   <h3>Hosting</h3>
   <p>The app’s files are served by Vercel Inc. (USA). As with any website, Vercel’s servers log requests (your IP address, the time, the file requested and your browser’s user agent) to deliver the files and keep the service secure. The legal basis is Art. 6(1)(f) GDPR: a website cannot be delivered without it. Vercel processes this as the operator’s processor. The safeguards for the transfer to the USA are set out in <a href="https://vercel.com/legal/dpa">Vercel’s Data Processing Addendum</a>. Aggregate request counts (how often a file was fetched) may be read to see whether Lexi is used. No identifiers are added for that, and nothing in the app measures you.</p>
@@ -91,29 +92,25 @@
   <table>
     <thead><tr><th>Feature</th><th>Who it contacts</th><th>What is sent</th></tr></thead>
     <tbody>
-      <tr><td>Stories in the feed <span class="dim">(off until you pick topics)</span></td>
-        <td>tagesschau.de (ARD), srf.ch (SRF), dw.com (Deutsche Welle), heise.de, and the image servers they link</td>
-        <td>A request for the story list, the article you open and its photo</td></tr>
-      <tr><td>Telling names from words in a story</td>
+      <tr><td>Die Welt heute, the daily brief <span class="dim">(nothing is fetched until you first open it; off in Settings)</span></td>
+        <td>de.wikipedia.org and www.wikidata.org (Wikimedia Foundation, USA)</td>
+        <td>A request for the day’s <i lang="de">In den Nachrichten</i> box, and one for the English names of the topics it links. See <a href="#brief">the next section</a></td></tr>
+      <tr><td>A topic’s English opening <span class="dim">(only when you tap <em>In English</em>)</span></td>
+        <td>en.wikipedia.org (Wikimedia Foundation, USA)</td>
+        <td>The title of that one article</td></tr>
+      <tr><td>Telling names from words in the brief</td>
         <td>de.wiktionary.org (Wikimedia Foundation, USA)</td>
-        <td>The capitalised words of the article you open, to check which are names</td></tr>
-      <tr><td>AI tutor <span class="dim">(off until you enter an access code)</span></td>
-        <td>Lexi’s own server (this site, hosted by Vercel, USA), which forwards to Anthropic (USA)</td>
-        <td>See <a href="#tutor">the next section</a></td></tr>
+        <td>The capitalised words of the edition you open, to check which are names</td></tr>
       <tr><td>Links you open</td>
-        <td>The publisher’s article, DeepL, a Tatoeba sentence page, GitHub</td>
+        <td>A Wikipedia article, DeepL, a Tatoeba sentence page, GitHub</td>
         <td>Ordinary browsing. Lexi adds nothing to the address.</td></tr>
     </tbody>
   </table>
   <p><strong>Lexi is silent.</strong> Since 26 November 2026 it plays no audio, uses no voice and never opens the microphone, so nothing you say is recorded or sent anywhere. Audio returns only with an open-source German voice that runs on your device.</p>
 
-  <h2 id="tutor">The optional AI tutor</h2>
-  <p>The tutor runs through <strong>Lexi’s own server</strong>, which holds the AI key and passes your request to Anthropic (Claude). No AI key is stored in your browser — only an access code that works for Lexi’s tutor and nothing else. The server writes the instructions to the AI itself, treats the article and your text as material to analyse, and keeps none of it. Before the first request, Lexi shows what will be sent and waits for your OK.</p>
-  <ul>
-    <li><strong>Explain a sentence</strong> sends the sentence, its paragraph, the article’s title and your level.</li>
-    <li><strong>Check my German</strong> sends what you wrote, the article’s title, the words you were trying to use and your level.</li>
-  </ul>
-  <p>Anthropic’s terms and privacy policy apply to what it receives, including any minimum age. Leave out personal details you would not put in an email. The answer is shown to you and kept in your journal on this device. It is labelled as AI, can be wrong, and never changes your cards, your schedule or any number in Lexi.</p>
+  <h2 id="brief">Die Welt heute, the daily brief</h2>
+  <p>Once a day the feed can carry the news as German Wikipedia’s editors write it on their main page, in the box <i lang="de">In den Nachrichten</i>, with the opening of each article it links as background. It is written in German by people, so nothing is machine-translated. The English names beside the topics come from Wikidata. An English opening, when you ask for one, is English Wikipedia’s own article, written separately; Lexi labels it as not a translation.</p>
+  <p>Your browser asks Wikipedia for the day’s box the first time you open the brief, and then once a day while it stays on. The request carries no account, no cookie and no referrer, and nothing about your learning. Wikimedia sees your IP address, as it would if you visited Wikipedia, and <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">its privacy policy</a> applies. Lexi keeps the last fourteen editions on this device, so one you have opened stays readable offline. Nothing in the brief grades you or changes your schedule: saving a word from it is the one thing it records.</p>
 
   <h2 id="rights">Your rights</h2>
   <p>Under the GDPR you have the right to access, rectification, erasure, restriction, data portability and objection (Arts. 15–21), and the right to complain to a data protection supervisory authority. Lexi’s operator holds no data about you except the hosting logs above, so a request will usually be answered with “we hold nothing that identifies you”. For the services in the table, ask the company named. Your learning data is on your device, under your control.</p>
@@ -130,12 +127,12 @@
     <li>Pictograms: original line drawings made for Lexi by an AI model, checked by a validator and by a second AI model asked to name each one without seeing the word. <strong>AI-drawn</strong>; dedicated to the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>).</li>
   </ul>
 
-  <h3>News stories</h3>
-  <p>Story text and photos are © their publishers (tagesschau/ARD, SRF, Deutsche Welle, heise online). Your browser loads them from the publisher for your own reading, and they are kept only on your device. Every story links to its original. Lexi does not republish them.</p>
+  <h3>The daily brief</h3>
+  <p>Text from German Wikipedia (the <i lang="de">In den Nachrichten</i> box and the opening of each article it links), by Wikipedia’s contributors, under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Every story and topic links to its article, whose history lists its authors. Lexi removes the formatting and cuts a long opening at a sentence. English names and descriptions: <a href="https://www.wikidata.org">Wikidata</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. English openings: English Wikipedia’s contributors, CC BY-SA 4.0. Your browser loads all of it from Wikimedia for your own reading.</p>
 
   <h2 id="ai-content">Content written with AI</h2>
   <p>Many of Lexi’s English glosses and German example sentences were written with an AI model and then checked by machine. The <strong>facts</strong> about each word (gender, plural, part of speech, pronunciation) are looked up in Wiktionary and never generated. Every example must contain a real form of its word. Text written only by a machine carries no copyright of its own. It is shared here under the same licence as the rest of the word data so that the set stays one thing.</p>
-  <p>The tutor’s explanations and corrections are AI output and are labelled as such where you see them. Lexi labels AI-generated images where you meet them.</p>
+  <p>Lexi labels AI-generated images where you meet them. The brief is not AI-written: its German is Wikipedia’s editors’, and nothing in it is generated or translated by a machine.</p>
 </main>
 <script src="./legal.js" defer></script>
 </body>

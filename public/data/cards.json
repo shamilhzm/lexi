@@ -8644,22 +8644,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A1:das Fitness-Studio",
-    "term": "das Fitness-Studio",
-    "en": "gym",
-    "pos": "noun",
-    "level": "A1",
-    "gender": "das",
-    "plural": "die Fitness-Studios",
-    "ipa": "ˈfɪtnɛsˌʃtuːdi̯o",
-    "syn": [
-      "Fitnesscenter"
-    ],
-    "ant": [],
-    "field": "Free time",
-    "kind": "word"
-  },
-  {
     "id": "voc:A1:das Spiel",
     "term": "das Spiel",
     "en": "game, match",
@@ -11139,11 +11123,11 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:wehtun",
+    "id": "voc:A1:wehtun",
     "term": "wehtun",
     "en": "to hurt",
     "pos": "verb",
-    "level": "A2",
+    "level": "A1",
     "gender": null,
     "plural": null,
     "ipa": "ˈveːˌtuːn",
@@ -32193,20 +32177,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A1:weh tun",
-    "term": "weh tun",
-    "en": "to hurt",
-    "pos": "phrase",
-    "level": "A1",
-    "gender": null,
-    "plural": null,
-    "ipa": "veː tuːn",
-    "syn": [],
-    "ant": [],
-    "field": "Ailments",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:versichert sein",
     "term": "versichert sein",
     "en": "to be insured",
@@ -46050,20 +46020,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:gerade aus",
-    "term": "gerade aus",
-    "en": "straight ahead",
-    "pos": "phrase",
-    "level": "A2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ɡəˈʁaːdə ˈʔaʊ̯s",
-    "syn": [],
-    "ant": [],
-    "field": "Spatial relations",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:in der Mitte",
     "term": "in der Mitte",
     "en": "in the middle",
@@ -56156,17 +56112,18 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:das Fitnessstudio",
+    "id": "voc:A1:das Fitnessstudio",
     "term": "das Fitnessstudio",
     "en": "gym",
     "pos": "noun",
-    "level": "B1",
+    "level": "A1",
     "gender": "das",
     "plural": "die Fitnessstudios",
     "ipa": "ˈfɪtnɛsʃtuːdi̯o",
     "syn": [
       "Muckibude",
-      "Gym"
+      "Gym",
+      "Fitnesscenter"
     ],
     "ant": [],
     "field": "Fitness and training",
@@ -76190,13 +76147,13 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:die Tausend",
-    "term": "die Tausend",
-    "en": "thousand",
+    "id": "voc:B1:das Tausend",
+    "term": "das Tausend",
+    "en": "a thousand; Tausende: thousands",
     "pos": "noun",
     "level": "B1",
-    "gender": "die",
-    "plural": "die Tausenden",
+    "gender": "das",
+    "plural": "die Tausende",
     "ipa": "ˈtaʊ̯zənt",
     "syn": [],
     "ant": [],
@@ -96182,11 +96139,9 @@
     "pos": "noun",
     "level": "A2",
     "gender": "das",
-    "plural": "die Plastiken",
+    "plural": "—",
     "ipa": "ˈplastɪk",
-    "syn": [
-      "Skulptur"
-    ],
+    "syn": [],
     "ant": [],
     "field": "Objects & Materials",
     "kind": "word"
@@ -174269,6 +174224,34 @@
     "syn": [],
     "ant": [],
     "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Auffahrt",
+    "term": "die Auffahrt",
+    "en": "driveway; slip road; Ascension Day (Switzerland)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "die Auffahrten",
+    "ipa": "ˈaʊ̯fˌfaːɐ̯t",
+    "syn": [],
+    "ant": [],
+    "field": "Town & travel",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Bundesfeiertag",
+    "term": "der Bundesfeiertag",
+    "en": "Swiss National Day (1 August)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Bundesfeiertage",
+    "ipa": "ˈbʊndəsˌfaɪ̯ɐtaːk",
+    "syn": [],
+    "ant": [],
+    "field": "Festivals & customs",
     "kind": "word"
   }
 ]

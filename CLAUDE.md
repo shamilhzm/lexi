@@ -72,14 +72,19 @@ honest signal, and it is an instruction — `buildBriefing` serves saved words f
 
 > **browse freely (Wörter) → save what catches you → Üben teaches you what you chose.**
 
-**Stories in the feed** *(2026-09-24)*. Every fifth slot in the feed can be a German
-news story on the learner's chosen topics (tagesschau, SRF, DW, heise — fetched by the
-learner's browser, never shipped; `lib/news/`). Tapping it opens `ArticleLayer` over the
-feed: tap any word → a **card** (save with provenance / practise / entry) or an **entry**
-(*note this word*, with the sentence it was met in). Stories never grade and carry no
-`data-word`. An optional bring-your-own-key tutor (`lib/ai.ts`) explains sentences and
-corrects write-backs; it never scores and never writes a card field. See VISION,
-*Stories join the feed* and *An optional tutor*.
+**Die Welt heute, the daily world brief** *(2026-12-12)*. Once a day the feed can carry
+German Wikipedia's *In den Nachrichten* (CC BY-SA, written in German by its editors, so
+nothing is translated), fetched by the learner's browser from the Wikimedia REST feed
+the first time they open it (`lib/brief/`, `components/brief/`; off in Settings, a door
+in Themen). The lead story is *das Thema des Tages*, with each linked article's opening
+as background, Wikidata's English names (CC0) and, on request, English Wikipedia's own
+opening, labelled as not a translation. *Die Wörter von heute* pre-teach up to six
+cards ranked by keyness (`lib/brief/words.ts`). Tap any word → a **card** (save with
+provenance / practise / entry) or an **entry** (*note this word*). It never grades and
+carries no `data-word`. **It replaced the news stories and the tutor**: `lib/news/`,
+`lib/ai.ts` and `api/tutor.ts` are gone, Lexi ships no LLM code and runs no server, and
+a model returns only as an open one on the device. Never machine-translate the German or
+add a source that is not openly licensed (VISION, *Die Welt heute*).
 
 **Jetzt and Wortbau** *(2026-11-27)*. Two more feed slots that never grade. **Jetzt**
 (`components/JetztSlot.tsx`, `data/jetzt.ts`) tells the time as a German says it, once
@@ -92,7 +97,7 @@ each to the cards: never feed it the compound splitter's output, which was about
 six wrong (LESSONS, *A generator is sampled before it is shown*).
 
 **Built for open models** *(2026-11-27)*. `src/lib/engines/` is the seam for a local
-voice, ears and tutor, and `docs/LOCAL-AI.md` is its policy: open weights, a permissive
+voice and ears (the tutor contract went with the tutor, 2026-12-12), and `docs/LOCAL-AI.md` is its policy: open weights, a permissive
 runtime, no GPL in the bundle, nothing in the cloud. Nothing is installed. Switching an
 engine on is a Reserved matter, and its download host is named in the CSP and on the
 legal page first.
@@ -101,6 +106,14 @@ legal page first.
 the web build and never forks it: any door it adds (a widget, the gate) grades through
 the same drills and store. The web's open work is in VISION and
 `docs/PAGES.md`.
+
+**Lexi for Mac** *(2026-12-12)*. `mac/` wraps the web build in a Swift shell and never
+forks it (`npm run mac` builds, installs and opens it; STORES.md, *macOS*): backups on
+disk, Services and ⌃⌥L, Spotlight over the cards (never dictionary entries), two widgets
+in `mac/Widget` that never grade, and the learner's own reminder with the app closed. The
+page talks to it only through `lib/shell.ts`, and `scripts/mac/mac.test.ts` pins the
+bridge. At 1280 px and wider the readers and the word map lay out flat
+(`components/reader/Desk.tsx`); its CSS is a lazy `desk.css`, never the boot sheet.
 
 **Before you deploy:** read what production is running (`vercel inspect <prod-url>
 --logs`) and confirm your tree contains it. A stale `main` was deployed over this line on

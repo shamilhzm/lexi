@@ -16,7 +16,10 @@ import { statusOf } from '../store.ts';
 import { useStore } from '../useStore.ts';
 import { conceptForSector, conceptPaths, SHOW_ILLUSTRATIONS } from '../lib/illustration.tsx';
 import Card from '../components/ui/Card.tsx';
-import { useIsNarrow } from '../lib/useMedia.ts';
+import { useDesk, useIsNarrow } from '../lib/useMedia.ts';
+import { WordEntry } from '../components/WordDetail.tsx';
+import WordDrill from '../components/WordDrill.tsx';
+import { AnimatePresence } from 'motion/react';
 import { shownTerm } from '../lib/focus.ts';
 import type { Target, Word } from '../types.ts';
 
@@ -78,9 +81,16 @@ export default function Wortkarte({ initialSector, onStudy }: { initialSector: s
   const sorted = useMemo(() => SECTORS.filter((s) => s.count > 0).sort((a, b) => b.count - a.count), []);
   const [sel, setSel] = useState<string>(initialSector ?? sorted[0].name);
   const [active, setActive] = useState<string | null>(null);
+  const [drill, setDrill] = useState<Word | null>(null);
 
   // The layout has to know the real breakpoint, not guess from the viewBox.
   const narrow = useIsNarrow();
+  // **The word map with the word open** (LEARNING-WEB §3): from 1280px the word you
+  // pick opens in full beside the map, the way the feed's entry opens beside the
+  // word, instead of as one line under it. Inline styles, because the grid is only
+  // ever drawn here and the stylesheet's budget is spoken for.
+  const desk = useDesk();
+  const activeWord = useMemo(() => (active ? (WORDS_BY_SECTOR.get(sel) ?? []).find((w) => w.id === active) ?? null : null), [active, sel]);
   const L = narrow ? NARROW : WIDE;
 
   const { nodes, links, hub, box, total } = useMemo(() => {
@@ -176,6 +186,7 @@ export default function Wortkarte({ initialSector, onStudy }: { initialSector: s
         </span>
       </div>
 
+      <div style={desk ? { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) 420px', alignItems: 'start' } : undefined}>
       <svg viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} className="w-full block mx-auto my-3"
         style={{ aspectRatio: `${box.w} / ${box.h}`, maxHeight: narrow ? 'min(62vh, 560px)' : 'min(60vh, 560px)' }}
         role="img" aria-label={`Word map of ${sel}: ${nodes.length} of ${total} words, on rings by word class`}>
@@ -212,10 +223,24 @@ export default function Wortkarte({ initialSector, onStudy }: { initialSector: s
           );
         })}
       </svg>
-
-      <div className="px-4 py-2.5 border-t border-line text-2xs text-dim flex items-center gap-2" role="status" aria-live="polite">
-        {active ? <ActiveInfo id={active} /> : <span>Node = word · line to centre = sector · line between nodes = synonym. Tap a node to see it.</span>}
+      {desk && (
+        <section aria-label="The word you picked" className="border-l border-line px-5 pt-5 self-stretch"
+          style={{ maxHeight: 'min(72vh, 680px)', overflowY: 'auto' }}>
+          {activeWord
+            ? <WordEntry key={activeWord.id} word={activeWord} onPractise={() => setDrill(activeWord)} stack />
+            : <p className="text-sm text-dim">Pick a word on the map and it opens here, in full.</p>}
+        </section>
+      )}
       </div>
+
+      {!desk && (
+        <div className="px-4 py-2.5 border-t border-line text-2xs text-dim flex items-center gap-2" role="status" aria-live="polite">
+          {active ? <ActiveInfo id={active} /> : <span>Node = word · line to centre = sector · line between nodes = synonym. Tap a node to see it.</span>}
+        </div>
+      )}
+      <AnimatePresence>
+        {drill && <WordDrill key="drill" word={drill} onClose={() => setDrill(null)} />}
+      </AnimatePresence>
     </Card>
   );
 }

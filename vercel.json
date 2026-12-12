@@ -3,25 +3,37 @@
   "outputDirectory": "dist",
   "installCommand": "npm install",
   "framework": "vite",
-  "functions": {
-    "api/tutor.ts": { "maxDuration": 60 }
-  },
   "rewrites": [
-    { "source": "/wort/:slug", "destination": "/wort/:slug.html" },
-    { "source": "/about", "destination": "/about.html" }
+    {
+      "source": "/wort/:slug",
+      "destination": "/wort/:slug.html"
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'sha256-Qz+tGfNmQbuO/zpURPA/Q3li7AWs0/ztKNC0HiDkBxE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; media-src 'none'; font-src 'self'; connect-src 'self' https://www.tagesschau.de https://www.srf.ch https://rss.dw.com https://learngerman.dw.com https://www.heise.de https://de.wiktionary.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'" },
-        { "key": "X-Content-Type-Options", "value": "nosniff" }
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'sha256-Qz+tGfNmQbuO/zpURPA/Q3li7AWs0/ztKNC0HiDkBxE='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'none'; font-src 'self'; connect-src 'self' https://de.wikipedia.org https://www.wikidata.org https://en.wikipedia.org https://de.wiktionary.org; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        }
       ]
     }
   ]

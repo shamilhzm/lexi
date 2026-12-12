@@ -145,6 +145,10 @@ export interface ClozePart extends PartBase {
   options?: Record<number, Opt[]>;
   /** bank only — the fifteen words, printed in the box as the paper prints them. */
   bank?: Opt[];
+  /** bank only — the rubric lets a word be used more than once (Goethe C1 Lesen Teil 1:
+   *  „ein Wort kann mehrmals gebraucht werden“). The box then counts a word's uses
+   *  instead of striking it through, because it is not spent (2026-12-11). */
+  reuse?: boolean;
 }
 
 /** Richtig/Falsch. Heard when `audio` is present — no recording ships, so the

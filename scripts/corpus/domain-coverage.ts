@@ -139,8 +139,9 @@ export const DOMAINS: { name: string; who: string; words: string[] }[] = [
   // ---- the world as it is (2026-11-27) ---------------------------------------
   // The seven above are the places a newcomer has to survive. These are the
   // conversations anybody living in German has to follow at the end of 2026: the
-  // tagesschau, the Kantine, the family chat. Each word is one a reader of the feed's
-  // own stories (lib/news/) meets in a month. Ephemera stay out: a word earns a probe
+  // tagesschau, the Kantine, the family chat. Each word is one a reader of the news
+  // meets in a month (the feed's own news since 2026-12-12: the world brief,
+  // lib/brief/). Ephemera stay out: a word earns a probe
   // when it names a thing that will still be argued about in 2030, which is why
   // *Klimakleber* is absent and *Kipppunkt* is here.
   {

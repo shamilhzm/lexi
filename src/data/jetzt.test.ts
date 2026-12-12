@@ -219,6 +219,27 @@ describe('the calendar', () => {
 
   it('says nothing on a plain day', () => expect(on('2026-07-15')).toBeNull());
 
+  // Switzerland's own (2026-12-12): only for the learner who chose it, and Germany's
+  // days stay, because they are still true where they are kept.
+  const onCh = (s: string) => { const [y, m, d] = s.split('-').map(Number); return festtagFor(new Date(y, m - 1, d), 'ch'); };
+  it.each([
+    ['2026-08-01', 'Heute ist Bundesfeiertag.'],
+    ['2026-07-31', 'Morgen ist Bundesfeiertag.'],
+    ['2026-05-14', 'Heute ist Auffahrt.'],
+    ['2027-05-06', 'Heute ist Auffahrt.'],
+    ['2026-10-03', 'Heute ist der Tag der Deutschen Einheit.'],
+    ['2026-12-06', 'Heute ist Nikolaus.'],
+  ])('in Switzerland, %s: %s', (d, want) => expect(onCh(d)?.de).toBe(want));
+
+  it('names Germany’s Ascension beside Switzerland’s, and Switzerland’s days nowhere else', () => {
+    expect(onCh('2026-05-14')?.line).toMatch(/Christi Himmelfahrt/);
+    expect(on('2026-08-01')).toBeNull();
+    expect(on('2026-05-14')?.term).toBe('der Vatertag');
+    for (const r of ['nord', 'sued', 'ost', 'at'] as const) {
+      expect(festtagFor(new Date(2026, 7, 1), r), r).toBeNull();
+    }
+  });
+
   it('puts every Advent Sunday on a Sunday, the fourth before Christmas', () => {
     for (const y of [2022, 2023, 2024, 2025, 2026, 2027]) {
       const sundays = festtage(y).filter((f) => f.tag.term === 'der Advent').map((f) => f.date);

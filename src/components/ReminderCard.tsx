@@ -6,11 +6,12 @@
 // pretending otherwise would just teach the learner to distrust the app:
 // a calendar event reaches you with Lexi closed; a notification only fires
 // while it’s open or installed.
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Bell, CalendarPlus, Check, Clock } from 'lucide-react';
 import { reminderTime, setReminderTime } from '../store.ts';
 import { useStore } from '../useStore.ts';
-import { downloadReminderIcs, notifyState, requestNotify } from '../lib/reminder.ts';
+import { downloadReminderIcs, notifyState, refreshMacNotify, requestNotify } from '../lib/reminder.ts';
+import { inMacApp } from '../lib/platform.ts';
 import Card from './ui/Card.tsx';
 import Button from './ui/Button.tsx';
 
@@ -40,6 +41,8 @@ export default function ReminderCard() {
   const saved = reminderTime();
   const [time, setTime] = useState(saved ?? '19:00');
   const [perm, setPerm] = useState(notifyState());
+  // The Mac app's answer comes from the system, a moment after the card is drawn.
+  useEffect(() => { if (inMacApp()) void refreshMacNotify().then(setPerm); }, []);
   const dirty = saved !== time;
   /** The one state where the row is advice rather than a control. */
   const iosInstall = perm === 'unsupported' && isIosSafari();
@@ -121,9 +124,14 @@ export default function ReminderCard() {
                 : 'Enable notifications'}
             </span>
             <span className="block text-2xs text-dim">
-              {perm === 'granted' ? 'Fires at your study time, unless you have already reviewed.'
-                : perm === 'denied' ? 'Re-allow Lexi in your browser settings to use this.'
+              {perm === 'granted' ? (inMacApp()
+                ? 'Fires at your study time, with Lexi closed too, unless you have already reviewed.'
+                : 'Fires at your study time, unless you have already reviewed.')
+                : perm === 'denied' ? (inMacApp()
+                  ? 'Allow Lexi in System Settings ▸ Notifications to use this.'
+                  : 'Re-allow Lexi in your browser settings to use this.')
                 : perm === 'unsupported' ? 'This browser has no notification support.'
+                : inMacApp() ? 'Your Mac asks you once. It fires with Lexi closed.'
                 : 'Only while Lexi is open or installed to your home screen.'}
             </span>
           </span>

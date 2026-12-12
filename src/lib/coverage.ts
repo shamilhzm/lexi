@@ -283,7 +283,7 @@ export interface CoverageOptions {
   /** Tokens shorter than this are skipped, matching the corpus scripts. */
   minLength?: number;
   /** Surface forms known to be proper names — looked up, not guessed (see
-   *  `lib/news/names.ts`). Excluded like the structural entities above, but only
+   *  `lib/reader/names.ts`). Excluded like the structural entities above, but only
    *  when the corpus does not resolve the token: a name that is also a word the
    *  learner has (*Koch*) stays counted. The capitalised-and-unresolvable rule was
    *  rejected for sweeping up nouns; a dictionary saying "Nachname" is evidence, a
@@ -358,8 +358,10 @@ export function coverageOf(text: string, opts: CoverageOptions): Coverage {
   // is what makes a word worth learning *for this text*, and general frequency
   // breaks ties toward words that will pay off in the next one too. An unranked
   // word scores on recurrence alone rather than being pushed to the bottom — 73%
-  // of cards are unranked (BACKLOG Phase 0), so treating unranked as rarest would
-  // sort most of the corpus by an accident of which cards predate the freq log.
+  // of cards were unranked when this was written (BACKLOG Phase 0), so treating
+  // unranked as rarest would have sorted most of the corpus by an accident of
+  // which cards predate the freq log. (461 of 11,765 are unranked on 2026-12-12;
+  // the brief's words of the day, lib/brief/words.ts, do treat them as rarest.)
   const unlocks: Unlock[] = [...occurrences.values()]
     .map(({ word, n }) => {
       const rank = freqRankOf(word.id);

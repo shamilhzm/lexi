@@ -41,6 +41,7 @@ export const PAPER: ExamPaper = {
       pointsPerItem: PER,
       kind: 'cloze',
       mode: 'bank',
+      reuse: true,
       intro: 'Der Baum vor der Tür',
       body: 'Wer an einem heißen Augusttag durch eine Innenstadt geht, merkt schnell, wo Bäume stehen '
         + 'und wo nicht. Unter einer ausgewachsenen Linde ist es oft um mehrere Grad kühler als auf dem '

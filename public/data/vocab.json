@@ -20770,40 +20770,6 @@
     "defDe": "intensive körperliche und/oder geistige Betätigung mit Leistungsanspruch"
   },
   {
-    "id": "voc:A1:das Fitness-Studio",
-    "term": "das Fitness-Studio",
-    "en": "gym",
-    "pos": "noun",
-    "level": "A1",
-    "gender": "das",
-    "plural": "die Fitness-Studios",
-    "ipa": "ˈfɪtnɛsˌʃtuːdi̯o",
-    "def": "A place with equipment for exercising and working out.",
-    "syn": [
-      "Fitnesscenter"
-    ],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Ich gehe ins Fitness-Studio.",
-        "en": "I’m going to the gym.",
-        "lvl": "A1"
-      },
-      {
-        "de": "Das Fitness-Studio hat bis spät geöffnet.",
-        "en": "The gym is open until late.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Viele melden sich im Januar im Fitness-Studio an.",
-        "en": "Many people sign up at the gym in January.",
-        "lvl": "B1"
-      }
-    ],
-    "field": "Free time",
-    "kind": "word"
-  },
-  {
     "id": "voc:A1:das Spiel",
     "term": "das Spiel",
     "en": "game, match",
@@ -26433,11 +26399,11 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:wehtun",
+    "id": "voc:A1:wehtun",
     "term": "wehtun",
     "en": "to hurt",
     "pos": "verb",
-    "level": "A2",
+    "level": "A1",
     "gender": null,
     "plural": null,
     "ipa": "ˈveːˌtuːn",
@@ -26462,6 +26428,16 @@
         "de": "Seine unüberlegten Worte haben ihr mehr wehgetan, als er ahnte.",
         "en": "His thoughtless words hurt her more than he realised.",
         "lvl": "B2"
+      },
+      {
+        "de": "Mein Rücken tut weh.",
+        "en": "My back hurts.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Meine Füße tun nach dem Wandern weh.",
+        "en": "My feet hurt after the hike.",
+        "lvl": "A2"
       }
     ],
     "field": "Health",
@@ -75091,33 +75067,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A1:weh tun",
-    "term": "weh tun",
-    "en": "to hurt",
-    "pos": "phrase",
-    "level": "A1",
-    "gender": null,
-    "plural": null,
-    "ipa": "veː tuːn",
-    "def": "To cause pain, or to feel pain.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Mein Rücken tut weh.",
-        "en": "My back hurts.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Meine Füße tun nach dem Wandern weh.",
-        "en": "My feet hurt after the hike.",
-        "lvl": "A2"
-      }
-    ],
-    "field": "Ailments",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:versichert sein",
     "term": "versichert sein",
     "en": "to be insured",
@@ -102073,33 +102022,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:gerade aus",
-    "term": "gerade aus",
-    "en": "straight ahead",
-    "pos": "phrase",
-    "level": "A2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ɡəˈʁaːdə ˈʔaʊ̯s",
-    "def": "Continuing forward without turning.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Gehen Sie gerade aus bis zur Kreuzung.",
-        "en": "Go straight ahead up to the crossroads.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Fahren Sie gerade aus und dann links.",
-        "en": "Go straight ahead and then left.",
-        "lvl": "A2"
-      }
-    ],
-    "field": "Spatial relations",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:in der Mitte",
     "term": "in der Mitte",
     "en": "in the middle",
@@ -121395,18 +121317,19 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:das Fitnessstudio",
+    "id": "voc:A1:das Fitnessstudio",
     "term": "das Fitnessstudio",
     "en": "gym",
     "pos": "noun",
-    "level": "B1",
+    "level": "A1",
     "gender": "das",
     "plural": "die Fitnessstudios",
     "ipa": "ˈfɪtnɛsʃtuːdi̯o",
-    "def": "fitness centre; health club; gym (large, usually commercial, sporting facility for lifting weights and exercise)",
+    "def": "A place with equipment for exercising and working out.",
     "syn": [
       "Muckibude",
-      "Gym"
+      "Gym",
+      "Fitnesscenter"
     ],
     "ant": [],
     "ex": [
@@ -121418,6 +121341,21 @@
       {
         "de": "Im Fitnessstudio gibt es viele neue Geräte.",
         "en": "In the gym there are many new machines.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich gehe ins Fitnessstudio.",
+        "en": "I’m going to the gym.",
+        "lvl": "A1"
+      },
+      {
+        "de": "Das Fitnessstudio hat bis spät geöffnet.",
+        "en": "The gym is open until late.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Viele melden sich im Januar im Fitnessstudio an.",
+        "en": "Many people sign up at the gym in January.",
         "lvl": "B1"
       }
     ],
@@ -158138,21 +158076,21 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:die Tausend",
-    "term": "die Tausend",
-    "en": "thousand",
+    "id": "voc:B1:das Tausend",
+    "term": "das Tausend",
+    "en": "a thousand; Tausende: thousands",
     "pos": "noun",
     "level": "B1",
-    "gender": "die",
-    "plural": "die Tausenden",
+    "gender": "das",
+    "plural": "die Tausende",
     "ipa": "ˈtaʊ̯zənt",
-    "def": "thousand (the number)",
+    "def": "a quantity of a thousand; in the plural, Tausende, a great many",
     "syn": [],
     "ant": [],
     "ex": [
       {
-        "de": "Er zählte langsam bis Tausend.",
-        "en": "He slowly counted to a thousand.",
+        "de": "Tausende von Menschen kamen zum Konzert.",
+        "en": "Thousands of people came to the concert.",
         "lvl": "A1"
       },
       {
@@ -195755,12 +195693,10 @@
     "pos": "noun",
     "level": "A2",
     "gender": "das",
-    "plural": "die Plastiken",
+    "plural": "—",
     "ipa": "ˈplastɪk",
     "def": "a light artificial material",
-    "syn": [
-      "Skulptur"
-    ],
+    "syn": [],
     "ant": [],
     "ex": [
       {
@@ -346370,6 +346306,65 @@
       }
     ],
     "field": "Greetings",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Auffahrt",
+    "term": "die Auffahrt",
+    "en": "driveway; slip road; Ascension Day (Switzerland)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "die Auffahrten",
+    "ipa": "ˈaʊ̯fˌfaːɐ̯t",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ein Lieferwagen steht in unserer Auffahrt.",
+        "en": "A van is standing in our driveway.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Nimm die nächste Auffahrt auf die Autobahn.",
+        "en": "Take the next slip road onto the motorway.",
+        "lvl": "B1"
+      },
+      {
+        "de": "An Auffahrt haben in der Schweiz die meisten frei.",
+        "en": "On Ascension Day most people in Switzerland have the day off.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Town & travel",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:der Bundesfeiertag",
+    "term": "der Bundesfeiertag",
+    "en": "Swiss National Day (1 August)",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "der",
+    "plural": "die Bundesfeiertage",
+    "ipa": "ˈbʊndəsˌfaɪ̯ɐtaːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Am 1. August ist in der Schweiz Bundesfeiertag.",
+        "en": "On 1 August it is National Day in Switzerland.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am Bundesfeiertag sieht man überall Fahnen und Feuerwerk.",
+        "en": "On National Day you see flags and fireworks everywhere.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Festivals & customs",
     "kind": "word"
   }
 ]

@@ -44,7 +44,7 @@ export interface FormCollision {
    *  (`der`/`die Stiefel`) *and* where a gender variant does (`der`/`das Joghurt`).
    *  Telling those apart is a judgement, so it is the ruling's job, not this
    *  function's. */
-  shape: 'plural' | 'article' | 'reflexive' | 'governed' | 'spelling';
+  shape: 'plural' | 'article' | 'reflexive' | 'governed' | 'spelling' | 'apart';
 }
 
 /** Order-insensitive key for a collision, so a ruling matches however the pair was
@@ -169,6 +169,34 @@ export function findFormCollisions(cards: Word[]): FormCollision[] {
     }
   }
 
+  // ---- shape 6: one word, written apart and together -----------------------
+  //
+  // Added 2026-12-12 (BACKLOG, *The next ten*, item 6). *weh tun* (A1, a phrase) and
+  // *wehtun* (A2, a verb) are one verb carded twice, both "to hurt", and no shape
+  // above could see them: they differ by a space, and by the part of speech the
+  // space made somebody choose. This key drops spaces and hyphens as well as ß.
+  //
+  // Both nouns or neither. A noun and a phrase that differ by a space are two
+  // words: a verb and its nominalisation (*Rad fahren*, *das Radfahren*), an
+  // adverbial phrase and the noun it became (*zu Hause*, *das Zuhause*).
+  const apartKey = (w: Word) => spellKey(w).replace(/[\s-]+/g, '');
+  const byApart = new Map<string, Word[]>();
+  for (const w of cards) {
+    if (w.kind !== 'word') continue;
+    const k = apartKey(w);
+    (byApart.get(k) ?? byApart.set(k, []).get(k)!).push(w);
+  }
+  for (const group of byApart.values()) {
+    for (let i = 0; i < group.length; i++) {
+      for (let j = i + 1; j < group.length; j++) {
+        const [a, b] = [group[i], group[j]];
+        if (spellKey(a) === spellKey(b)) continue; // not apart and together: another shape's
+        if ((a.pos === 'noun') !== (b.pos === 'noun')) continue;
+        add(a, b, 'apart');
+      }
+    }
+  }
+
   // `government()` reads only the authored marker (`+ A`), so a verb carded once
   // as `beitragen zu + D` and again as `beitragen zu` never met itself here: one
   // verb, one preposition, two notations, two schedules (2026-12-01). `headPrep`
@@ -218,6 +246,10 @@ export interface FormRuling {
   /** merge only. Leave the retired card's synonyms behind — they describe a word
    *  the keeper is not. */
   dropSyn?: true;
+  /** merge only. Leave the retired card's examples behind — they spell the word in
+   *  a way the keeper does not, and a sentence is where a learner copies a spelling
+   *  from (*gerade aus*, 2026-12-12). */
+  dropEx?: true;
   /** A `keep` that a *later* pass overrode, with the reason it no longer holds.
    *
    *  A keep is only meaningful while both cards exist, so `merge-forms` treats a
@@ -766,5 +798,21 @@ export const FORM_RULINGS: FormRuling[] = [
     why: 'Same defect: Schweiss for Schweiß. Here the misspelled card is the *lower* one, '
       + 'so the correct spelling takes B1 — a merge never takes a word away from the learner '
       + 'who had it.',
+  },
+
+  // Ruled 2026-12-12, when the detector learned shape 6, one word written apart and
+  // together. **3 merges.** de.wiktionary files each spelled-apart form under the
+  // other's lemma, and each keeper ends at the lower level, A1.
+  {
+    rule: 'merge', form: 'voc:A1:weh tun', lemma: 'voc:A2:wehtun', level: 'A1',
+    why: 'One verb, "to hurt" on both cards. de.wiktionary lists *weh tun* as the other spelling and points its lemma at *wehtun* (read 2026-12-12). The A1 card\'s two sentences are the verb\'s own forms («Mein Rücken tut weh»), so the keeper takes them.',
+  },
+  {
+    rule: 'merge', form: 'voc:A2:gerade aus', lemma: 'voc:A1:geradeaus', level: 'A1', dropEx: true,
+    why: 'The direction is one word, *geradeaus*; de.wiktionary has no page for *gerade aus* (read 2026-12-12), which reads as *gerade* + *aus*, "just off". The A2 card taught the misspelling in both its sentences, so they stay behind; the A1 card already says «Fahren Sie geradeaus bis zur Kreuzung».',
+  },
+  {
+    rule: 'merge', form: 'voc:A1:das Fitness-Studio', lemma: 'voc:B1:das Fitnessstudio', level: 'A1', takeDef: true,
+    why: 'One gym, two spellings. de.wiktionary points *Fitness-Studio* at the lemma *Fitnessstudio* (read 2026-12-12); the hyphen is allowed where three s meet, and the lemma is what a learner reads most. The A1 card\'s definition is the plainer one, so the keeper takes it; its three sentences are respelled in the same pass (`repairs-2026-12-12.json`).',
   },
 ];

@@ -56,7 +56,7 @@ const known = (x: Unit) => {
   return ws.length ? ws.filter((w) => statusOf(w.id) === 'known').length / ws.length : 0;
 };
 
-export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy, onSettings }: {
+export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }: {
   level: CEFR;
   /** The unit open, by id; unknown ids show the level. */
   unit?: string;
@@ -65,7 +65,6 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy, o
   /** The other half of Üben: the day's session. */
   onToday: () => void;
   onStudy: (t: Target) => void;
-  onSettings: () => void;
 }) {
   useStore();
   useKurs();
@@ -85,7 +84,7 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy, o
   }, []);
   const open = unit ? UNIT_BY_ID.get(unit) : undefined;
   if (open) {
-    return <UnitPage key={open.id} unit={open} onBack={() => onUnit(undefined)} onUnit={onUnit} onStudy={onStudy} onSettings={onSettings} />;
+    return <UnitPage key={open.id} unit={open} onBack={() => onUnit(undefined)} onUnit={onUnit} onStudy={onStudy} />;
   }
 
   const main = unitsFor(level);

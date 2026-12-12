@@ -33,11 +33,11 @@ describe('the licence policy', () => {
   });
   it('treats the learner’s own server as theirs, and only that', () => {
     const own = { code: LEARNER_SUPPLIED, weights: LEARNER_SUPPLIED };
-    expect(admissible(spec({ kind: 'tutor', where: 'local-server', ships: 'external', licence: own })).ok).toBe(true);
+    expect(admissible(spec({ kind: 'ears', where: 'local-server', ships: 'external', licence: own })).ok).toBe(true);
     // A model Lexi would download is Lexi's to vet, whoever chose it.
-    expect(admissible(spec({ kind: 'tutor', licence: own })).ok).toBe(false);
+    expect(admissible(spec({ kind: 'ears', licence: own })).ok).toBe(false);
     // And a "local server" Lexi shipped would be Lexi's software.
-    expect(admissible(spec({ kind: 'tutor', where: 'local-server', ships: 'download', licence: own })).ok).toBe(false);
+    expect(admissible(spec({ kind: 'ears', where: 'local-server', ships: 'download', licence: own })).ok).toBe(false);
   });
 });
 

@@ -74,7 +74,7 @@ describe('exportData', () => {
     }
   });
 
-  it('never carries the AI key, or the tutor’s access code', async () => {
+  it('never carries the old AI key, or the removed tutor’s access code', async () => {
     localStorage.setItem('lexi.ai.key.v1', 'sk-secret-do-not-export');
     localStorage.setItem('lexi.tutor.code.v1', 'access-code-do-not-export');
     const store = await import('./store.ts');

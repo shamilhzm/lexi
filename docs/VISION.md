@@ -257,10 +257,10 @@ changed.
 | Refusal | Why |
 |---|---|
 | **Drilling grammar** | *Narrowed 2026-11-19 — it was "Teaching grammar".* The drills still test properties of words and nothing else; the vocabulary ruling above governs every exercise and the scheduler. What changed is that grammar may now be **explained** — in the course's films, which never grade. See Settled decisions, *The course returns, as films*. A rule drill (Kasus, word order, tense transforms) is still refused, for the reason the ruling gives. |
-| **AI conversation tutor** | Commoditizing category, needs a backend and keys, breaks the privacy-by-architecture story, six better-funded competitors already there. **Reopened 2026-09-09 against the GPT-6 Astra release and unchanged** — frontier inference got 2.5× *more* expensive, so the wrapper tutors move further from the frontier, not closer. Corrected while checking: this row said `lib/ai.ts` survives for build-time enrichment. **It does not exist. Lexi ships no LLM code**; the generator is a Claude session and the repo commits only the prompt, the batch and `verify.ts`. See BACKLOG's parked entry. **Narrowed 2026-09-24, at the owner's direction:** a *chatbot* is still refused; an optional, bring-your-own-key tutor that explains a sentence the learner is reading and corrects what they wrote back is built — see Settled decisions for what changed. |
+| **AI conversation tutor** | Commoditizing category, needs a backend and keys, breaks the privacy-by-architecture story, six better-funded competitors already there. **Reopened 2026-09-09 against the GPT-6 Astra release and unchanged** — frontier inference got 2.5× *more* expensive, so the wrapper tutors move further from the frontier, not closer. Corrected while checking: this row said `lib/ai.ts` survives for build-time enrichment. **It does not exist. Lexi ships no LLM code**; the generator is a Claude session and the repo commits only the prompt, the batch and `verify.ts`. See BACKLOG's parked entry. **Narrowed 2026-09-24, at the owner's direction:** a *chatbot* is still refused; an optional, bring-your-own-key tutor that explains a sentence the learner is reading and corrects what they wrote back is built — see Settled decisions for what changed. **Closed again 2026-12-12, at the owner's direction:** the tutor went with the news stories it served. Lexi again ships no LLM code and runs no server code; a model returns only as an open one on the learner's device (`lib/engines/`, [LOCAL-AI.md](LOCAL-AI.md)). See Settled decisions, *Die Welt heute*. |
 | **Competing on content volume** | Duolingo shipped 20,500 units in a quarter. You lose. Do not enter. |
 | **Leagues, streak-shaming, social pressure** | Four of six teachers and three of six learners in [PEDAGOGY.md](PEDAGOGY.md) named the absence as the reason they would recommend it. |
-| **Machine-marked writing and speaking** | A drill that marks correct German wrong is worse than no drill. *Still refused as marking (2026-09-24):* the optional tutor's feedback on a write-back carries no score, no grade, and never touches FSRS or any number. |
+| **Machine-marked writing and speaking** | A drill that marks correct German wrong is worse than no drill. *Still refused as marking (2026-09-24):* the optional tutor's feedback on a write-back carried no score, no grade, and never touched FSRS or any number. Since 2026-12-12 there is no tutor: what a learner writes goes to their journal and is read back against the Redemittel. |
 | **Speech-recognition pronunciation scoring** | Consumer ASR marks accented-but-correct German wrong, punishing exactly the learner who most needs encouragement. Minimal-pair *listening* is the honest version. |
 | **A teacher dashboard** | Needs accounts, which every teacher persona named as the thing they would lose. |
 | **Saying "you can now …" from a word count** | It would be the most dishonest sentence in the app. |
@@ -291,7 +291,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   wrong answer, distractors unchanged, typed production only, dwell named to the
   learner, and *am I ready* answered by saying plainly that it is not.
 - **Stories join the feed** *(2026-09-24, narrowing the refocus's cut of the reading
-  room; settles open decision 3)*. **What changed:** the owner — the app's first and
+  room; settles open decision 3)*. **Superseded 2026-12-12 by *Die Welt heute*, below;
+  kept as the record of why reading came back.** **What changed:** the owner — the app's first and
   most committed learner — reached B1 and stopped opening it. A feed of single words,
   however well ordered, is German *as a subject*; everything the owner actually cares
   about (economy, tech, politics, immigration, motorsport, games, art, a career that
@@ -313,7 +314,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   use at 60 requests an hour, which the client enforces at 45. **If Lexi ever charges
   money, this is re-read first.**
 - **An optional tutor, bring-your-own-key** *(2026-09-24, reversing the 2026-09-09
-  re-ruling above at the owner's direction)*. The 09-09 argument was about Lexi as a
+  re-ruling above at the owner's direction)*. **Superseded 2026-12-12: the tutor went
+  (*Die Welt heute*, below).** The 09-09 argument was about Lexi as a
   *tutor product* — frontier inference got dearer, so wrapper tutors fall further
   behind — and it still holds against building one. What is built is not that: two
   jobs about language the learner has already met — **explain** a sentence they are
@@ -324,7 +326,9 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   **What it may never do:** score, grade, write a card field, or touch FSRS. Its advice
   is shown once, labelled as AI and fallible, and kept in the learner's journal.
 - **The tutor moves behind Lexi's server** *(2026-10-04, at the owner's direction,
-  amending the bring-your-own-key decision above)*. The learner's provider key sat in
+  amending the bring-your-own-key decision above)*. **Superseded 2026-12-12:
+  `api/tutor.ts` is deleted, and with it Lexi's only server code (*Die Welt heute*).**
+  The learner's provider key sat in
   localStorage, and the browser called the provider through the SDK's
   `dangerouslyAllowBrowser` switch; article text went into the prompt unmarked. Both
   went. `api/tutor.ts` — **Lexi's first server code** — holds the owner's key in its
@@ -345,7 +349,9 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
     **Gender and plural stay** — in German they are part of knowing a noun.
   - `speaking` hides *Sag es*; `writing` hides story write-back (the tutor's
     *explain* stays, because it helps a reader with the words they are saving);
-    `tuning` hides daily pace and review intensity.
+    `tuning` hides daily pace and review intensity. *(2026-12-12: the write-back and
+    the tutor went with the stories, so `writing` hides nothing today; the flag stays
+    pinned, as the record of what this ruling chose.)*
 
   **Hidden means the defaults apply and nothing stored is touched**: every visible
   drill is on, pace is *steady*, retention is 90%, and the stored mutes, pace and
@@ -676,7 +682,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
 - **Built for open models, with none switched on** *(2026-11-27, at the owner's
   direction: "make sure Lexi is built to grow into that open-source and local-run
   future")*. **What it settles.** A seam, `src/lib/engines/`, with three contracts: a
-  voice (text → audio), ears (audio → transcript) and a tutor (text → text). None of
+  voice (text → audio), ears (audio → transcript) and a tutor (text → text). *(Two since
+  2026-12-12: the tutor contract went with the tutor.)* None of
   them takes a card, a schedule or a grade. `admissible()` turns the licence rules into
   a function, and a registry lists every engine looked at, each with its verdict. A
   probe reads what the device could run (WebGPU, WebAssembly, free storage) without a
@@ -702,7 +709,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   matter; a download from a host that the CSP and the legal page do not name; a cloud
   engine; non-commercial or use-restricted weights. *Leaves open:* the three decisions
   in LOCAL-AI.md: clips rendered by Piper in the CC0 Thorsten voice, Whisper on the
-  device, and a learner's own local model server as the tutor.
+  device, and a learner's own local model server as the tutor (the third closed
+  2026-12-12, with the tutor).
 - **The course becomes a place to stay** *(2026-11-28, at the owner's direction: "develop
   a Kurs into something a user can truely sit with for 3hrs a day and work on their
   german … every card that exist should be tied back to a story, example, or what you
@@ -801,6 +809,60 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   device's language or location (the learner says, and nothing leaves the device);
   Switzerland until its forms are researched, because they are not the south's.
   *Leaves open:* Switzerland (BACKLOG).
+- **Die Welt heute: a daily world brief replaces the stories and the tutor**
+  *(2026-12-12, at the owner's direction: "remove the news module and the tutor,
+  instead replace it with a daily world brief using an open and trusted news sources
+  that translated into a german and teach a the user about an important topic")*.
+  **What it settles.** Once a day the feed can carry German Wikipedia's *In den
+  Nachrichten*, the box of the day's news its editors keep on the main page, fetched by
+  the learner's browser from the Wikimedia REST feed (`lib/brief/`). Each story links
+  its articles, and their openings are the background; Wikidata gives each topic its
+  English name, and English Wikipedia's own opening comes on request, labelled as not
+  a translation. The first story is *das Thema des Tages*, and its background is open
+  from the start, so each day teaches one important topic. Above the stories, *die
+  Wörter von heute*: up to six cards the learner has not studied, ranked by keyness
+  (how much more often a word occurs here than in German at large), to save before
+  reading. The reader is the stories' reader: a coverage meter, any word tapped to a
+  card or an entry, provenance on save, the reading log, the last fourteen editions
+  kept on the device. Themen has a door to it on any day.
+
+  *Why this source.* The owner asked for open, trusted news in German. A machine
+  translation of English news would have put an unverified model between the learner
+  and the German, which is the objection that silenced Lexi (refusal *A closed
+  voice*). Wikipedia's news box is written in German by people, edited in the open with
+  its sources cited, under CC BY-SA 4.0; Wikidata is CC0. So the German is original,
+  the licence is open, and nothing is translated: the English beside it is a label and
+  a separately written article. The publishers' stories were none of that: their text
+  belonged to the publisher, read privately under each one's terms, kept out of every
+  store build (Guideline 5.2.2), and five hosts in the Content-Security-Policy.
+
+  *Why the tutor went with them.* Its two jobs were about the stories: explain a
+  sentence, correct a write-back. It was also Lexi's only server code, its only model
+  and its only cost that grew with use. The brief needs none of that: the words are
+  cards, and the background is the encyclopedia. Lexi again ships no LLM code and runs
+  no server. A model may come back only as an open one on the learner's device
+  (`lib/engines/`, [LOCAL-AI.md](LOCAL-AI.md)).
+
+  *The rules it keeps.* The feed never grades: the slot carries no `data-word`, nothing
+  in the brief writes FSRS, and a saved word is a bookmark with the story as its reason.
+  Nothing is fetched until the learner first opens a brief; one switch turns it off
+  (`lexi.brief.v1`); a request carries no cookie, no referrer and nothing about the
+  learner. The feed offers the slot only past `BRIEF_KNOWN_FLOOR` known words, because
+  encyclopedic German is hard; the Themen door is for anyone who wants to try sooner.
+  The attribution (the licence, the authors through each article's history, the
+  changes: formatting removed, a long opening cut at a sentence) is in the brief and on
+  the legal page. A learner's chosen news topics (`lexi.news.topics.v1`) and journal
+  entries with the tutor's corrections stay on the device and in backups, inert.
+
+  *Forbids:* machine-translating the German; a source that is not openly licensed; a
+  server or relay to reach one; a model-written summary of the news; grading or
+  quizzing the learner on the brief. *Leaves open:* the same brief for a second
+  language pair, which depends on that Wikipedia's feed carrying a news box; topics a
+  learner could follow across days. *Measured (2026-12-12, `npm run corpus:news --
+  --live`):* that day's edition, three stories and sixteen texts. A learner who knows
+  every card to B1 knows 63.0% of its words on average, and to C2 79.3% (names
+  counted, as the script always has; the app leaves out the ones de.wiktionary
+  confirms).
 
 ---
 
@@ -1041,16 +1103,20 @@ audit** that never ships — "does Lexi's own frequency order agree with a publi
 ### 3. ~~Bundled reading content~~ — settled 2026-09-24
 
 Lexi ships no one's text; the learner's browser fetches it. See Settled decisions,
-*Stories join the feed*. What remains open is the next question down:
+*Stories join the feed*. Since 2026-12-12 the text is Wikipedia's, under CC BY-SA, and
+still fetched by the learner's browser (*Die Welt heute*). What was open next:
 
-### 3b. A relay for the sources a browser cannot read
+### 3b. ~~A relay for the sources a browser cannot read~~ — moot 2026-12-12
+
+The stories went, and the brief's source serves its feed to any browser. A relay would
+now be a server for no reader. The question as it stood:
 
 Spiegel, Zeit, FAZ, Handelsblatt, t3n, golem, GameStar and the specialist motorsport
 sites serve their feeds without CORS, so stories cannot come from them. A stateless,
 allow-listed fetch relay on the Vercel deploy would reach them — it stores nothing and
 sees no learner data, but it is a server, and "no backend" has so far meant *none*.
 Motorsport and games are exactly the owner's interests and are thin without it (SRF's
-motorsport news; games only by keyword). **Undecided.**
+motorsport news; games only by keyword). ~~Undecided.~~
 
 ### 3c. Trails — Trailhead's shape for vocabulary *(proposal, 2026-10-02; partly superseded 2026-11-19)*
 

@@ -8,6 +8,7 @@ import { X, ArrowDownToLine, Share } from 'lucide-react';
 import Card from './ui/Card.tsx';
 import Button from './ui/Button.tsx';
 import IconButton from './ui/IconButton.tsx';
+import { installedApp } from '../lib/platform.ts';
 
 const DISMISS_KEY = 'lexi.installnudge.v1';
 
@@ -21,9 +22,8 @@ if (typeof window !== 'undefined') {
   });
 }
 
-const isStandalone = () =>
-  (typeof matchMedia !== 'undefined' && matchMedia('(display-mode: standalone)').matches)
-  || (navigator as unknown as { standalone?: boolean }).standalone === true;
+// A Home Screen install or the Mac app (lib/platform.ts): either way, already an app.
+const isStandalone = installedApp;
 // iPadOS 13+ reports itself as a Mac; a Mac with a touch screen is an iPad.
 const isIOS = () => /iP(hone|ad|od)/.test(navigator.userAgent)
   || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);

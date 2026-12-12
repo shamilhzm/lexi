@@ -10,7 +10,6 @@ import { probe, readiness, type Capabilities } from '../lib/engines/index.ts';
 const ROWS = [
   { kind: 'voice', label: 'Voice', job: 'say a word aloud' },
   { kind: 'ears', label: 'Listening', job: 'hear you say it' },
-  { kind: 'tutor', label: 'Tutor', job: 'explain a sentence' },
 ] as const;
 
 export default function OnThisDevice() {
@@ -21,7 +20,7 @@ export default function OnThisDevice() {
       <div className="flex items-center gap-2 mb-1"><Cpu size={16} className="text-accent" /><h2 className="text-base font-semibold">Open models on this device</h2></div>
       <p className="text-dim text-xs mb-3 max-w-[60ch]">
         Lexi speaks no German until it can through an open German voice; its only sounds are
-        two tones when an answer is checked. When an open voice, listener or tutor is good
+        two tones when an answer is checked. When an open voice or listener is good
         enough, it will run on this device, and what you say will stay here. Nothing is
         installed today.
       </p>

@@ -21,11 +21,11 @@ the owner, the learner, and a few free public services — and this page names e
 | Hosting the app and its data | the owner | **$0.** Vercel Hobby, a static deploy with no functions | `vercel.json` |
 | A domain | nobody yet | **$0.** `lexi-eosin.vercel.app` is a free subdomain. Decide before any public launch: IndexedDB is scoped to the origin, so in a local-first app **the address is the account**, and moving later strands everyone's progress behind an export and import | owner |
 | Writing and checking cards | the owner | the owner's Claude plan and time — the generator is a Claude session and the repo commits only the prompt, the batch and the gate (VISION, *AI conversation tutor*). Not itemised here | `scripts/authoring/` |
-| The tutor | **the learner** | the learner's own key, billed per request by Anthropic or OpenRouter. Lexi has no server, never sees the bill and takes no margin | `lib/ai.ts` |
+| ~~The tutor~~ | nobody | **Removed 2026-12-12** with the news stories (VISION, *Die Welt heute*). It was Lexi's only server function and only cost that grew with use; there is no model and no server to pay for now | — |
 | The HD voice (opt-in) | **the learner's data plan**; served by jsDelivr, cdnjs and Hugging Face | **74.6 MB once**: the Thorsten model is 63.2 MB, and the runtime — phonemizer, ONNX and their scripts — 11.4 MB | `lib/tts.ts` |
 | Walk mode's audio | **the learner's phone**, and its data plan once | rendered on the device (`lib/walkAudio.ts`): Lexi hosts no audio. The first walk also fetches the English voice, **63.5 MB** — **138.1 MB** for a learner who has neither voice yet | `lib/walkAudio.ts` |
-| Stories | the learner's browser, from each publisher | Lexi ships and hosts no text. tagesschau's API terms allow private, non-commercial use | `lib/news/sources.ts` |
-| Name lookups in stories · the human recordings | Wikimedia (the de.wiktionary API) · Tatoeba | free public services, both run by non-profits | `lib/wiktionary.ts` · `lib/audio.ts` |
+| Die Welt heute, the daily brief | the learner's browser, from Wikimedia (de.wikipedia and www.wikidata once a day; en.wikipedia only on request) | **$0.** Free public services run by a non-profit. The text is CC BY-SA 4.0 and the labels CC0, so nobody's permission or fee is needed, now or if Lexi ever charges (attribution is the price) | `lib/brief/brief.ts` |
+| Name lookups in the brief | Wikimedia (the de.wiktionary API) | a free public service run by a non-profit | `lib/wiktionary.ts` |
 
 ## What a learner downloads
 
@@ -92,14 +92,14 @@ a one-time voice download (above) and a minute of "preparing" before a walk.
   Vercel's fair-use guidelines restrict Hobby to "non-commercial personal use only", and
   "any method of requesting or processing payment from visitors of the site" is
   commercial; that needs Pro, **$20 a month per seat** when checked. The same page says
-  "Asking for Donations **does not** fall under commercial usage". Charging also means
-  re-reading tagesschau's terms first (VISION, *Stories join the feed*).
+  "Asking for Donations **does not** fall under commercial usage". Until 2026-12-12
+  charging also meant re-reading tagesschau's terms; the brief that replaced the stories
+  is CC BY-SA, which allows commercial use with attribution.
 - **Accounts and sync** (`BACKEND.md`, a proposal). A database, sign-in email, an EU
   region, and the duties of a data controller. The storage is cheap; the responsibility
   is not, and the no-account promise is printed in the app.
-- **A relay for publishers without open CORS** (VISION, open decision 3b). A server
-  function — Hobby includes 1,000,000 invocations a month — but the question that decides
-  it is the publishers' terms, not the bill.
+- ~~**A relay for publishers without open CORS**~~ (VISION, open decision 3b): moot
+  since 2026-12-12, when the stories went. The brief's source serves any browser.
 - **Hosting audio or images.** Not in the deploy (above). If it ever happens: a separate
   store that does not charge for downloads, content-hashed names, fetched when needed and
   never precached.
@@ -142,8 +142,9 @@ Sources: [vercel.com/docs/limits/fair-use-guidelines](https://vercel.com/docs/li
 *Not legal or tax advice; a lawyer and a Steuerberater decide.*
 
 1. **The host.** Donations are allowed on Hobby; anything a visitor pays for is not.
-2. **The news.** tagesschau permits private, non-commercial use. A paid build, or any
-   store build, leaves stories out until each publisher has said yes.
+2. **The news.** The brief is Wikipedia's text under CC BY-SA 4.0, which allows
+   commercial use with attribution, and Wikidata's labels are CC0: there is nobody to
+   ask. (Until 2026-12-12 the stories' publishers would each have had to say yes.)
 3. **The legal page.** Per the panel's legal review, the Impressum and privacy notice are
    owed already, while Lexi is free (`public/legal.html`); taking money adds the business
    items.
@@ -157,10 +158,7 @@ Sources: [vercel.com/docs/limits/fair-use-guidelines](https://vercel.com/docs/li
 
 ## Known gaps
 
-- **The tutor shows no cost.** `ai.ts` drops the provider's `usage` field. Showing tokens
-  per request would make the cost visible without Lexi guessing a price; until then the
-  settings line points at the provider's own usage page, and it no longer promises
-  "cents".
+- ~~**The tutor shows no cost.**~~ Closed 2026-12-12: the tutor is gone.
 - **The HD voice's five-minute download timeout** (`useHdVoice.ts`) needs about 2 Mbit/s
   at the measured 74.6 MB. A stall timer that resets on progress would not fail a slow,
   working download.

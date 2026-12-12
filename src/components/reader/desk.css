@@ -1,0 +1,24 @@
+/* The reader laid flat (Desk.tsx, 2026-12-11). Plain CSS in the readers' own chunk:
+   it loads with a story or a chapter, never before first paint, so a phone pays
+   nothing for a layout it never shows. Unlayered, so it wins over the utilities
+   (Tailwind's live in `@layer utilities`) without `!important`. */
+@media (min-width: 1280px) {
+  .desk-frame { max-width: 1120px; }
+  .desk {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 360px;
+    column-gap: 3rem;
+    align-items: start;
+  }
+  /* Sticky under the top bar, and as tall as the space between the bars: the
+     glossary scrolls inside it, the text scrolls beside it. */
+  .desk-aside {
+    position: sticky;
+    top: calc(var(--bar-t) + 0.75rem);
+    max-height: calc(100dvh - var(--bar-t) - var(--bar-b, 0px) - 1.5rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border-left: 1px solid var(--color-line);
+    padding: 0.25rem 0 1rem 1.5rem;
+  }
+}

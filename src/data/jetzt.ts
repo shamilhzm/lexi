@@ -339,8 +339,15 @@ export function ostersonntag(y: number): Date {
 }
 
 /** A year's named days. Where two fall together the earlier entry wins:
- *  *Nikolaus* over the second Advent, *Heiligabend* over the fourth. */
-export function festtage(y: number): { date: Date; tag: Festtag }[] {
+ *  *Nikolaus* over the second Advent, *Heiligabend* over the fourth.
+ *
+ *  **Switzerland's own** *(2026-12-12)*, for a learner who chose it in Settings.
+ *  Ascension is *Auffahrt* there (de.wiktionary, *Auffahrt* [5]: "schweizerisch für
+ *  Christi Himmelfahrt"), and 1 August is *Bundesfeiertag*, said bare as the Federal
+ *  Constitution says it: "Der 1. August ist Bundesfeiertag" (Art. 110). Germany's
+ *  custom on Ascension, *Vatertag*, is not Switzerland's, so there the Swiss name
+ *  comes first and Germany's name for the day stands beside it in the line. */
+export function festtage(y: number, r: Region | null = null): { date: Date; tag: Festtag }[] {
   const e = ostersonntag(y);
   const easter = (n: number) => at(y, e.getMonth(), e.getDate() + n);
   // The fourth Advent is the last Sunday before the 25th; the others step back a week.
@@ -350,7 +357,12 @@ export function festtage(y: number): { date: Date; tag: Festtag }[] {
     tag: { term: 'der Advent', name: `der ${word} Advent`, en: `the ${['first', 'second', 'third', 'fourth'][k - 1]} Sunday of Advent` },
   });
   const firstMaySunday = 1 + ((7 - at(y, 4, 1).getDay()) % 7);
+  const swiss = r !== 'ch' ? [] : [
+    { date: at(y, 7, 1), tag: { term: 'der Bundesfeiertag', name: 'Bundesfeiertag', en: 'Swiss National Day' } },
+    { date: easter(39), tag: { term: 'die Auffahrt', name: 'Auffahrt', en: 'Ascension Day, Christi Himmelfahrt in Germany' } },
+  ];
   return [
+    ...swiss,
     { date: at(y, 0, 1), tag: { term: 'das Neujahr', name: 'Neujahr', en: 'New Year’s Day' } },
     { date: at(y, 1, 14), tag: { term: 'der Valentinstag', name: 'Valentinstag', en: 'Valentine’s Day' } },
     { date: at(y, 4, 1), tag: { term: 'der Tag der Arbeit', name: 'der Tag der Arbeit', en: 'Labour Day' } },
@@ -375,10 +387,10 @@ export function festtage(y: number): { date: Date; tag: Festtag }[] {
 }
 
 /** Today's named day, or else tomorrow's: *Heute ist Nikolaus.* / *Morgen ist Nikolaus.* */
-export function festtagFor(d: Date): (Festtag & { de: string; line: string }) | null {
+export function festtagFor(d: Date, r: Region | null = null): (Festtag & { de: string; line: string }) | null {
   const tomorrow = at(d.getFullYear(), d.getMonth(), d.getDate() + 1);
   for (const [day, when, en] of [[d, 'Heute', 'Today'], [tomorrow, 'Morgen', 'Tomorrow']] as const) {
-    const hit = festtage(day.getFullYear()).find((f) => sameDay(f.date, day));
+    const hit = festtage(day.getFullYear(), r).find((f) => sameDay(f.date, day));
     if (hit) return { ...hit.tag, de: `${when} ist ${hit.tag.name}.`, line: `${en} is ${hit.tag.en}.` };
   }
   return null;
@@ -389,7 +401,7 @@ export function festtagFor(d: Date): (Festtag & { de: string; line: string }) | 
  *  holds each to a card. */
 export function allJetztTerms(): string[] {
   return [...new Set([
-    ...festtage(2026).map((f) => f.tag.term),
+    ...festtage(2026, 'ch').map((f) => f.tag.term),
     ...Object.values(REGION_GRUSS).flat(), 'der Jänner',
     ...Object.values(FOR_NOW).flat(),
     ...Object.values(WEEKEND).flatMap((x) => x ?? []),

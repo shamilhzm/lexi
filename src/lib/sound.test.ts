@@ -35,12 +35,13 @@ class FakeContext {
 }
 
 let last: FakeContext | null = null;
+const track = (c: FakeContext) => { last = c; };
 beforeEach(() => {
   localStorage.clear();
   vi.resetModules();
   FakeContext.made = 0;
   last = null;
-  vi.stubGlobal('AudioContext', class extends FakeContext { constructor() { super(); last = this; } });
+  vi.stubGlobal('AudioContext', class extends FakeContext { constructor() { super(); track(this); } });
 });
 
 describe('chime', () => {

@@ -3163,3 +3163,87 @@ mostly macOS's own daemons, the file took 901 s and one test hit its 5 s timeout
 it passed in about a second, and the whole suite then passed in 24 s. **Rule:** rerun a
 timed-out file alone before reading anything into it, then rerun the suite once the load
 drops. Never raise a timeout to make a loaded run pass.
+
+## A local build and production differ in every file name *(added 2026-12-02)*
+
+**Believed:** a local build of the deployed commit would reproduce production's chunk
+names, so they could be compared by name. **True:** `vite.config.ts` builds at the base
+`/lexi/` locally and at `/` on Vercel. The base is written into the entry's preload map,
+so `eab98e1` built as `index-CS6rdaEX.js` locally and `index-DwPdu5WY.js` on production.
+Every chunk that imports another got a new hash, while the gzipped sizes matched (270.4 KB
+and 15.9 KB). **Rule:** to compare a build with production by name, build with `VERCEL=1 npx vite
+build`. For `eab98e1` that reproduced every name production serves. Otherwise compare
+sizes and the shell's `lexi-build` stamp, and never conclude from a file name that
+production runs something else.
+
+## A hook that fires on the page's *ready* fires after every reload *(added 2026-12-11)*
+
+**Believed:** the Mac shell's debug hook, `LEXI_EVAL`, ran once, when the page first
+connected. **True:** it ran on every `ready`, and a restore reloads the page, so a restore
+passed to it restored, reloaded and restored again until the process was stopped. The data
+was the same each time, so nothing was lost. **Rule:** anything keyed to a page's ready
+signal runs again after every reload. A one-shot needs its own flag (`evaluated` in
+`MainWindow.swift`).
+
+## The budget could not read production's own page *(added 2026-12-11)*
+
+**Believed:** the 2026-12-02 rule, build with `VERCEL=1` to match production's names,
+also gave a build `scripts/budget.ts` could measure. **True:** at the base `/` the page
+links `/assets/index-….js`, and the budget's pattern wanted at least one character before
+`/assets/`, so it found no entry and no stylesheet. It said so and failed, which is how
+it was caught, but it had only ever measured the `/lexi/` build. **Rule:** a check that
+reads a built page is run against the build that ships. The pattern takes an empty
+prefix now, and both bases pass.
+
+## A web view gives the page none of the browser's dialogs *(added 2026-12-12)*
+
+**Believed:** a page that works in Safari works in a `WKWebView`, because it is the same
+engine. **True:** the browser's chrome is not the engine. A web view's `confirm()` answers
+no and `alert()` shows nothing, `<input type="file">` opens no picker, and `<a download>`
+saves nothing, until the host implements each one (`WKUIDelegate`, `WKDownloadDelegate`).
+Lexi uses all four: Settings' confirmations and backup import, a failed backup's alert,
+and the downloads (the calendar event, the noted words, the flagged cards, a share card). **Rule:** a native shell lists each browser service the page uses, and
+implements it or replaces it with a bridge call, before the first run is believed
+(`MainWindow.swift` implements the four).
+
+## A widget builds, signs and still is not there *(added 2026-12-12)*
+
+**Believed:** an app extension that compiles, signs and sits in `Contents/PlugIns` is a
+widget the system offers. **True:** two steps were missing. The App Intents metadata
+processor needs the linker's dependency info (`-Xlinker -dependency_info`), which
+`swiftc` writes only when asked. And the installed widget was not in PlugInKit's list
+until `pluginkit -a` registered it. **Rule:** `--install` registers the extension, and a
+widget is checked in PlugInKit and the gallery, not by its build log.
+
+## *Undecided* named the server's push, not the learner's reminder *(added 2026-12-12)*
+
+**Believed:** native notifications in the Mac app were the owner's open decision, since
+VISION says "push notifications are still undecided", and the app said it sent none.
+**True:** the same section lets a wrapper add "a notification that fires with no
+server", and the web already notifies at the learner's own time while it is open. What is
+undecided is a server sending pushes. A reminder the learner set, scheduled on the device,
+was never the open question. **Rule:** before routing a feature to the owner as
+undecided, read the clause that names it, and the clause next to it.
+
+## A ranking answers the question it was built for *(added 2026-12-12)*
+
+**Believed:** the world brief's *words of the day* could reuse the text scanner's
+ranking of the words a text unlocks (recurrence here × how common the word is), since
+both pick words from a text to learn. **True:** the scanner asks *what should I learn to
+read texts like this one*, and common words win it. The brief asks *what is this text
+about*, and common words lose it. For the owner's beginner state in the Mac app the
+first build offered *sein, werden, sie, haben* as the words of a news day; the `b1` seed
+had shown *Ministerpräsident, Kabinett*, so the defect was invisible to the learner it
+was tested on. **Rule:** when a ranking is reused, write down the new question it must
+answer, and read the top of its list for the lowest-level learner it will meet before
+believing it. (`lib/brief/words.ts` now ranks by keyness, content words only, outside
+the commonest 200 forms; `words.test.ts` holds it.)
+
+## An allow-list is checked in both directions *(added 2026-12-12)*
+
+**Believed:** `csp.test.ts` kept the Content-Security-Policy honest. **True:** it checked
+that `connect-src` allows every host the code fetches, and never that it allows nothing
+else. When the news stories went, the five publisher hosts would have stayed open with
+every test green. **Rule:** a list of permissions is tested both ways, *everything used
+is allowed* and *everything allowed is used* (`allows no host the code does not fetch
+from`).

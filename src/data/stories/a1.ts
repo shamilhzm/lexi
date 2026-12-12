@@ -335,7 +335,7 @@ export const A1: Story[] = [
     unit: 'a1-koerper', level: 'A1', title: 'Maya ist krank', en: 'Maya is ill',
     setup: 'A cold morning in November. Maya wakes up with a headache.',
     names: ['Maya', 'Collins', 'Hoffmann', 'Jonas'],
-    teaches: ['krank', 'der Termin', 'das Fieber', 'der Kopf', 'weh tun', 'der Hals', 'die Ärztin', 'der Mund', 'der Rücken',
+    teaches: ['krank', 'der Termin', 'das Fieber', 'der Kopf', 'wehtun', 'der Hals', 'die Ärztin', 'der Mund', 'der Rücken',
       'gesund', 'der Patient', 'der Bauch', 'die Hand', 'das Auge'],
     parts: [
       { genre: 'Dialog', head: 'Am Telefon', lines: [
@@ -368,7 +368,7 @@ export const A1: Story[] = [
         { de: 'Ich habe heute einen Termin bei der Ärztin.', en: 'I have an appointment with the doctor today.' },
         { de: 'Ich bleibe … Tage zu Hause.', en: 'I’ll stay at home for … days.' },
       ],
-      use: ['krank', 'weh tun', 'das Fieber', 'der Termin', 'gesund', 'der Kopf'],
+      use: ['krank', 'wehtun', 'das Fieber', 'der Termin', 'gesund', 'der Kopf'],
     },
   },
   {

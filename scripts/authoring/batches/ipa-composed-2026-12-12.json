@@ -1,0 +1,10 @@
+[
+  {
+    "id": "voc:B1:der Bundesfeiertag",
+    "expect": {
+      "ipa": null
+    },
+    "ipa": "ˈbʊndəsˌfaɪ̯ɐtaːk",
+    "src": "Bundes /ˈbʊndəs/ + Feiertag /ˈfaɪ̯ɐˌtaːk/"
+  }
+]

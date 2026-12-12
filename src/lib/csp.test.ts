@@ -1,26 +1,27 @@
 // The Content-Security-Policy in vercel.json, held to the code it has to allow.
 //
-// Why there is one at all *(panel review, 2026-09-25)*: the tutor's key lives in
-// localStorage (`lib/ai.ts`) and the HD voice was a runtime import from jsDelivr.
-// Production sent no CSP, so any injected script — or any
-// compromise of a CDN package — could read the key and post it anywhere. The
-// policy pins scripts to this origin, the one inline block in index.html (by
-// hash), and pins `connect-src` to the hosts the app actually talks to. Since
-// 2026-11-26 Lexi is silent (VISION): the voice, its two CDNs, WebAssembly and every
-// media source went, and the policy says so — `media-src 'none'`.
+// Why there is one at all *(panel review, 2026-09-25)*: the tutor's key lived in
+// localStorage and the HD voice was a runtime import from jsDelivr. Production
+// sent no CSP, so any injected script — or any compromise of a CDN package —
+// could read the key and post it anywhere. The policy pins scripts to this
+// origin, the one inline block in index.html (by hash), and pins `connect-src` to
+// the hosts the app actually talks to. Since 2026-11-26 Lexi is silent (VISION):
+// the voice, its two CDNs, WebAssembly and every media source went, and the policy
+// says so — `media-src 'none'`. Since 2026-12-12 the tutor and the news stories
+// are gone too: the page talks to Wikimedia (the world brief, `lib/brief/`, and
+// Wiktionary) and to nothing else, and it shows no image from another host.
 //
 // Why it is tested: a CSP fails *silently in production* — the theme script stops
-// running, a story source stops loading, the voice hangs — and none of that shows
+// running, the brief stops loading, a lookup hangs — and none of that shows
 // in a dev server, which sends no such header. So the two ways it drifts are
 // checked here, against the files themselves:
 //
 //   1. an edit to the inline `<script>` in index.html changes its hash;
 //   2. a new network destination in the code is not on the list.
 //
-// Verified in a browser under the real header on 2026-09-26: the app boots with no
-// violation, the Piper voice downloads and speaks (jsDelivr + cdnjs + huggingface →
-// *.hf.co), the news and Wiktionary fetches pass, and a fetch to an unlisted host
-// and an import from an unlisted CDN are both refused.
+// Verified in a browser under the real header on 2026-09-26 (then: the voice, the
+// news and Wiktionary passed; an unlisted host and an unlisted CDN were refused).
+// The 2026-12-12 policy is driven under the Mac shell, which sends this header.
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -73,24 +74,35 @@ describe('the Content-Security-Policy', () => {
     expect(directive('object-src')).toEqual(["'none'"]);
   });
 
+  // The files that hold the app's network destinations. Link-only hosts (DeepL,
+  // GitHub, the classic build, an article's own page) are navigations, which
+  // connect-src does not govern.
+  const FETCHERS = ['src/lib/brief/brief.ts', 'src/lib/wiktionary.ts'];
+
   it('lets the app reach every host its code fetches from', () => {
-    // The files that hold the app's network destinations. Link-only hosts (DeepL,
-    // GitHub, the classic build) are navigations, which connect-src does not govern.
-    const files = ['src/lib/news/sources.ts', 'src/lib/wiktionary.ts', 'src/lib/ai.ts'];
     const connect = directive('connect-src');
-    for (const origin of new Set(files.flatMap(originsIn))) {
-      expect(allows(connect, origin), `connect-src does not allow ${origin}`).toBe(true);
-    }
-    // Implicit: the DW articles an RSS item links to.
-    for (const origin of ['https://learngerman.dw.com']) {
+    for (const origin of new Set(FETCHERS.flatMap(originsIn))) {
       expect(allows(connect, origin), `connect-src does not allow ${origin}`).toBe(true);
     }
   });
 
-  it('never lets the page talk to a model provider — the tutor goes through api/tutor.ts', () => {
-    // 2026-10-04: the browser held a provider key and called the provider itself.
-    // The key now lives on the server, so the page has no reason to reach one, and
-    // a CSP that still allowed it would let injected script spend a stolen key.
+  it('allows no host the code does not fetch from', () => {
+    // The other half: a host left on the list after its feature went is a door
+    // left open. Five news hosts stayed allowed for a day on 2026-12-12 until this.
+    const used = new Set(FETCHERS.flatMap(originsIn));
+    const extra = directive('connect-src').filter((s) => s !== "'self'" && !used.has(s));
+    expect(extra).toEqual([]);
+  });
+
+  it('shows no image from another host (the story photos went on 2026-12-12)', () => {
+    expect(directive('img-src')).toEqual(["'self'", 'data:', 'blob:']);
+  });
+
+  it('never lets the page talk to a model provider', () => {
+    // 2026-10-04: the browser held a provider key and called the provider itself;
+    // then the key moved to Lexi's server; on 2026-12-12 the tutor went. A model
+    // runs on the device or not at all (docs/LOCAL-AI.md), and a CSP that allowed a
+    // provider would let injected script spend a stolen key.
     const connect = directive('connect-src');
     for (const origin of ['https://api.anthropic.com', 'https://openrouter.ai']) {
       expect(allows(connect, origin), `connect-src still allows ${origin}`).toBe(false);

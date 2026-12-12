@@ -16,6 +16,7 @@ import { ShieldCheck, ShieldAlert } from 'lucide-react';
 import { lastBackup } from '../store.ts';
 import { useStore } from '../useStore.ts';
 import { downloadBackup } from '../lib/backup.ts';
+import { inMacApp, installedApp, macBackups, revealMacBackups, type MacBackups } from '../lib/platform.ts';
 import { Section } from './ui/Band.tsx';
 import Button from './ui/Button.tsx';
 
@@ -25,11 +26,39 @@ export interface DurabilityState {
   persisted: Persisted;
   installed: boolean;
   lastBackup: string | null;
+  /** The Mac app's copies on disk (lib/shell.ts), when this page runs inside it. */
+  mac?: { count: number; latest?: string } | null;
+}
+
+/** "11 Dec 2026, 14:05" — day first, as `buildLabel` writes a date. */
+function when(iso: string): string {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleString('en-GB', {
+    day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit',
+  });
 }
 
 /** What to tell the learner. Pure, so the claims can be tested: the copy must
  *  never say *protected* on a browser that has not said so. */
 export function durabilityCopy(s: DurabilityState): { safe: boolean; head: string; body: string } {
+  // **The Mac app** (2026-12-11). Its storage belongs to the app, not to a browser
+  // that clears sites, and the app copies it to a folder on the Mac when something
+  // changes. *Safe* only once a copy exists: an app holding the only copy is the
+  // browser's problem again, one level down.
+  if (s.mac) {
+    const copies = s.mac.count === 1 ? 'one copy' : `${s.mac.count} copies`;
+    return s.mac.count > 0 && s.mac.latest
+      ? {
+        safe: true,
+        head: 'Kept on this Mac',
+        body: `The Lexi app keeps your progress in its own storage, which no browser clears, and copies it to a folder on this Mac whenever it changes: ${copies}, the newest from ${when(s.mac.latest)}. A copy you keep somewhere else survives anything.`,
+      }
+      : {
+        safe: false,
+        head: 'No copy on this Mac yet',
+        body: 'The Lexi app keeps your progress in its own storage, which no browser clears. It copies it to a folder on this Mac once there is something to keep: a saved word or a first answer.',
+      };
+  }
   const backup = s.lastBackup
     ? `Last backup: ${s.lastBackup}.`
     : 'No backup yet. A backup is the one copy that survives anything.';
@@ -57,10 +86,6 @@ export function durabilityCopy(s: DurabilityState): { safe: boolean; head: strin
   };
 }
 
-const standalone = () =>
-  (typeof matchMedia !== 'undefined' && matchMedia('(display-mode: standalone)').matches)
-  || (navigator as unknown as { standalone?: boolean }).standalone === true;
-
 async function readPersisted(): Promise<Persisted> {
   try { return (await navigator.storage?.persisted?.()) ?? null; } catch { return null; }
 }
@@ -70,8 +95,17 @@ export default function DurabilityNote() {
   const [persisted, setPersisted] = useState<Persisted>(null);
   useEffect(() => { let live = true; void readPersisted().then((p) => { if (live) setPersisted(p); }); return () => { live = false; }; }, []);
 
-  const copy = durabilityCopy({ persisted, installed: standalone(), lastBackup: lastBackup() });
-  const canAsk = persisted === false && typeof navigator.storage?.persist === 'function';
+  // Inside the Mac app, the copies on disk are the answer (lib/shell.ts).
+  const [mac, setMac] = useState<MacBackups | null>(null);
+  useEffect(() => {
+    if (!inMacApp()) return;
+    let live = true;
+    void macBackups().then((m) => { if (live) setMac(m); });
+    return () => { live = false; };
+  }, []);
+
+  const copy = durabilityCopy({ persisted, installed: installedApp(), lastBackup: lastBackup(), mac });
+  const canAsk = !mac && persisted === false && typeof navigator.storage?.persist === 'function';
   const Icon = copy.safe ? ShieldCheck : ShieldAlert;
 
   return (
@@ -82,7 +116,15 @@ export default function DurabilityNote() {
           <p className="text-base font-semibold">{copy.head}</p>
           <p className="text-xs text-dim mt-0.5 max-w-[60ch]">{copy.body}</p>
           <div className="flex gap-2 mt-3 flex-wrap">
-            <Button size="sm" onClick={() => { void downloadBackup(); }}>Save a backup</Button>
+            {mac ? (
+              <>
+                <Button size="sm" onClick={() => { void macBackups(true).then((m) => { if (m) setMac(m); }); }}>Back up now</Button>
+                <Button size="sm" variant="quiet" onClick={revealMacBackups}>Show in Finder</Button>
+                <Button size="sm" variant="quiet" onClick={() => { void downloadBackup(); }}>Save a copy…</Button>
+              </>
+            ) : (
+              <Button size="sm" onClick={() => { void downloadBackup(); }}>Save a backup</Button>
+            )}
             {canAsk && (
               <Button size="sm" variant="quiet"
                 onClick={async () => {

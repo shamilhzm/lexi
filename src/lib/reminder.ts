@@ -14,8 +14,10 @@
 // Real Web Push (VAPID + a serverless endpoint) is deliberately out of scope
 // here — see the backlog. It would be the third leg, not a replacement.
 import { reminderTime, reviewedToday, localDayKey } from '../store.ts';
+import { inMacApp, macShell } from './platform.ts';
 
-const TITLE = 'Deutsch lernen mit Lexi';
+export const TITLE = 'Deutsch lernen mit Lexi';
+export const BODY = 'Ten minutes of German. Your reviews are waiting.';
 
 // ---- calendar ------------------------------------------------------------
 
@@ -83,14 +85,37 @@ export function downloadReminderIcs(time: string) {
 
 export type NotifyState = 'unsupported' | 'default' | 'granted' | 'denied';
 
+/** **The Mac app** *(2026-12-11)*. Its web view has the API and no way to grant it,
+ *  so the app asks the system instead and schedules the reminder itself, with Lexi
+ *  closed (mac/Sources/Reminders.swift). This is the system's last answer, read when
+ *  the page connects (`refreshMacNotify`). */
+let macNotify: NotifyState = 'default';
+
 export function notifyState(): NotifyState {
+  if (inMacApp()) return macNotify;
   if (typeof Notification === 'undefined') return 'unsupported';
   return Notification.permission as NotifyState;
+}
+
+const asNotify = (x: unknown): NotifyState =>
+  x === 'granted' || x === 'denied' || x === 'default' ? x : 'default';
+
+/** Read the Mac's answer. Resolves to it, and `notifyState()` says it from then on. */
+export async function refreshMacNotify(): Promise<NotifyState> {
+  const shell = macShell();
+  if (!shell) return notifyState();
+  try { macNotify = asNotify(await shell.post({ kind: 'notifyState' })); } catch { /* keep the last answer */ }
+  return macNotify;
 }
 
 /** Ask for permission. Only ever call this from a real user gesture — a prompt
  *  on page load is the reason most people have notifications blocked. */
 export async function requestNotify(): Promise<NotifyState> {
+  const shell = macShell();
+  if (shell) {
+    try { macNotify = asNotify(await shell.post({ kind: 'notifyRequest' })); } catch { /* keep the last answer */ }
+    return macNotify;
+  }
   if (typeof Notification === 'undefined') return 'unsupported';
   try { return (await Notification.requestPermission()) as NotifyState; }
   catch { return notifyState(); }
@@ -103,7 +128,7 @@ const FIRED_KEY = 'lexi.reminder.fired.v1';
 const today = () => localDayKey();
 
 async function show() {
-  const body = 'Ten minutes of German. Your reviews are waiting.';
+  const body = BODY;
   try {
     const reg = await navigator.serviceWorker?.getRegistration();
     // showNotification via the SW registration is the only form Android Chrome
@@ -116,6 +141,8 @@ async function show() {
 /** Fire once today if the chosen time has passed and nothing has been reviewed.
  *  Returns true if a notification was shown. */
 export async function maybeNotify(): Promise<boolean> {
+  // The Mac app schedules its own, with the app closed too (Reminders.swift).
+  if (inMacApp()) return false;
   const time = reminderTime();
   if (!time || notifyState() !== 'granted') return false;
   if (localStorage.getItem(FIRED_KEY) === today()) return false;

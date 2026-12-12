@@ -64,8 +64,10 @@ if (!existsSync(join(DIST, 'index.html'))) {
 
 const html = readFileSync(join(DIST, 'index.html'), 'utf8');
 const named = (re: RegExp) => [...html.matchAll(re)].map((m) => m[1].split('/assets/')[1]).filter(Boolean);
-const entry = named(/<script[^>]+src="([^"]+\/assets\/[^"]+\.js)"/g);
-const styles = named(/<link[^>]+href="([^"]+\/assets\/[^"]+\.css)"/g);
+// `[^"]*`: a Vercel build serves from the root (`base: '/'`), so nothing precedes
+// `/assets/`, and `+` found no entry in production's own page (2026-12-11).
+const entry = named(/<script[^>]+src="([^"]*\/assets\/[^"]+\.js)"/g);
+const styles = named(/<link[^>]+href="([^"]*\/assets\/[^"]+\.css)"/g);
 const assets = readdirSync(join(DIST, 'assets'));
 
 const rows: { what: string; size: number; limit: number }[] = [];
