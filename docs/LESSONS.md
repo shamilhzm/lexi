@@ -2930,6 +2930,12 @@ fault, not the code's: `git archive` makes a tree with no `.git`, and
 3,107. **Rule:** run a pre-flight step unpiped, as `lexi-deploy` writes the chain, and
 make the clean copy a clone of the commit, which is what CI checks out.
 
+*Again on 2026-12-12, on a push.* `git push … | tail -1 && git fetch …` was refused by the
+remote, and `tail` printed only "failed to push some refs" and exited 0. The chain went
+on, and the reason was lost. Nothing was harmed, since a refused push changes nothing and
+the log showed `main` unmoved. A retry fast-forwarded. **The rule covers a push too:**
+run `git push` unpiped and read all of its output.
+
 ## A navigate to the URL you are on is not a reload *(added 2026-11-30)*
 
 **Believed:** navigating the pane to `…/#/kurs/a1` while it showed `…/#/kurs/a1` reloaded
