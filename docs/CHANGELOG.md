@@ -11,7 +11,28 @@ it is already built.
 
 ---
 
-### 2026-12-11 · The path to 50,000 words, and its first 45 cards *(branch `docs/path-50k`, not deployed)*
+### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, not deployed)*
+
+**The owner said yes** to the amendment PATH-50K §8 proposed. *Two layers* now says
+the corpus grows past 12,000 toward **about 30,000 cards**, enough to recognise about
+50,000 words once compounds of two cards are counted.
+
+- **The refusal of 148,000 stands, on two grounds now:** nobody could review it, and
+  past about 30,000 a card adds little but itself.
+- **The rules that made 12,000 safe still hold:** every card passes the gate, every
+  batch is read before it lands, the A1–C2 core is produced, and the cards past it are
+  recognised on one clock unless the learner promotes them.
+- *Competing on content volume* is squared with it. The path is verified words in
+  frequency order, reached only with the time a learner gives. It is not units shipped.
+- **One claim was softened.** The proposal said no attested word was left past 30,000.
+  The reach probe counts about 5,100 more lemmas met in Leipzig, each below 0.1 per
+  million, so VISION says "rare" instead.
+- DICTIONARY, the docs README and CLAUDE.md point to PATH-50K.
+- **Batches may now pass 12,000 word cards.** The next limit is the boot pack, which
+  needs chunking before about 13,900 rows.
+- **Still the owner's:** the Open pace (BACKLOG, the 2026-12-11 section, item 1).
+
+### 2026-12-11 · The path to 50,000 words, and its first 84 cards *(branch `docs/path-50k`, not deployed)*
 
 **The plan** (`docs/PATH-50K.md`) answers the owner's ask for a "PhD-level, articulate"
 vocabulary. **The target is about 30,000 cards, enough to recognise about 50,000

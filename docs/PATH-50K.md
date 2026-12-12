@@ -1,4 +1,4 @@
-# The path to 50,000 words *(plan, 2026-12-11; revised the same day)*
+# The path to 50,000 words *(plan, 2026-12-11; revised the same day; VISION amended 2026-12-12)*
 
 **The owner asked for this twice.**
 
@@ -27,8 +27,8 @@ Figures from outside Lexi are cited.
    - It is the wrong number for *cards*. Compounds and transparent derivations do the
      rest: about 25,600 cards unlock about 50,900 of the dictionary's 78,605 lexical
      headwords.
-   - Past about 30,000 cards, the dictionary has no words left that are both attested
-     in real text and impossible to work out from a card.
+   - Past about 30,000 cards, a card adds little but itself: the words left are rare
+     in running text, or can be worked out from cards already held (§1).
 2. **Produce the core, recognise the rest.**
    - Production drills (gender, plural, typed recall) stay on the A1–C2 core, about
      15,500 cards after Phase 1.
@@ -44,9 +44,8 @@ Figures from outside Lexi are cited.
      become the learner's choice, with the cost shown (§6).
 4. **The boot pack fills its ceiling about 2,100 cards from now.** Chunking lands inside
    Phase 1 (§7).
-5. **VISION needs one amendment, and the owner's explicit yes.** Its 12,000 line becomes
-   about 30,000. The wording is in §8 and VISION is not yet edited, because a VISION
-   change is Reserved.
+5. **VISION is amended** *(2026-12-12, the owner's yes)*. Its 12,000 line is now about
+   30,000, in *Two layers*. The wording is in §8.
 
 **Corpus now:** 11,740 word cards, after this plan's first two batches (45 and 39 cards, §5).
 
@@ -371,14 +370,13 @@ measured.
 **Sizing:**
 
 - the plan and the corpus batches are Standard;
-- the VISION change is Reserved: the owner's direction is on record, and the wording
-  waits for their yes;
+- the VISION change is Reserved, and the owner said yes on 2026-12-12;
 - the Open pace is a product ruling, waiting for the owner.
 
 **The Inspectorate.** This reopens the 2026-09-05 ruling on the record. What changed:
 
 - the owner asked;
-- the gate landed 45 of 48 with no fact errors;
+- the gate landed 84 of 88, in two batches, with no fact errors;
 - the target is about 18,300 more cards, not 148,000;
 - the cap, not the corpus, was found to be what limits a learner.
 
@@ -394,26 +392,32 @@ measured.
   fixed.
 - **Guidance Counsellor:** no competence claim from a count.
 
-**Proposed amendment, waiting for the owner's yes (VISION is not edited).** After "The
-corpus stops around 12,000; the lexicon answers the rest." in *Two layers*, add:
+**The amendment, made 2026-12-12 at the owner's yes.** After "The corpus stops around
+12,000; the lexicon answers the rest." in *Two layers*, VISION now reads:
 
-> *Amended 2026-12-xx, at the owner's direction* ("expand our graded cards to what an
+> *Amended 2026-12-12, at the owner's direction* ("expand our graded cards to what an
 > incredibly well-read articulate and impressive adult can recognize and produce"): the
-> corpus grows past 12,000 toward **about 30,000 cards**. That is the size at which a
-> learner recognises about 50,000 of the dictionary's words once compounds of two cards
-> are counted, the top of the measured range for educated native speakers
-> (`docs/PATH-50K.md`). Past about 30,000 the dictionary has no more words that are both
-> attested and impossible to work out from a card, so the refusal of 148,000 stands, and
-> for the same reason. Every card still passes the gate and every batch is read. The
-> core (A1–C2) is produced; the cards past it are recognised, on one clock, unless the
-> learner promotes them. The lexicon answers the rest.
+> corpus grows past 12,000 toward **about 30,000 cards**. At that size a learner
+> recognises about 50,000 of the dictionary's words once compounds of two cards are
+> counted, the top of the measured range for educated native speakers
+> (`docs/PATH-50K.md`). Past about 30,000 a card adds little but itself: the words left
+> are rare in running text, or can be worked out from cards the learner already has. So
+> the refusal of 148,000 stands, on two grounds now: nobody could review it, and almost
+> nothing past 30,000 earns a card. Every card still passes the gate, and every batch is
+> read before it lands. The core (A1–C2) is produced; the cards past it are recognised,
+> on one clock, unless the learner promotes them. The lexicon answers the rest.
 
-And to the refusal *Competing on content volume*, add: "*Squared 2026-12-xx with the
-30,000-card path:* that path is verified words in frequency order, which a learner
-reaches only with the time they choose to give. It is not units shipped."
+The refusal *Competing on content volume* now ends: "*Squared 2026-12-12 with the
+30,000-card path (Two layers):* that path is verified words in frequency order, which a
+learner reaches only with the time they choose to give. It is not units shipped."
 
-Once VISION says this, DICTIONARY's "Target ~12,000 cards" and the docs README's
-"stops around 12,000" each get a pointer here.
+**One claim was softened on the way in.** The proposal said that past 30,000 the
+dictionary had no words left that were both attested and impossible to work out. The
+reach probe (§1) does not support "none": about 5,100 more lemmas are met in Leipzig,
+each below 0.1 per million. VISION says "rare in running text" instead.
 
-**Until then, the batches stay inside the old line.** Phase 1's first ~300 cards keep
-the corpus under 12,000 word cards. Batches past that wait for the amendment.
+DICTIONARY's "Target ~12,000 cards", the docs README's "stops around 12,000" and
+CLAUDE.md's *Two layers* each point here.
+
+**The old line is lifted.** Batches continue past 12,000 word cards. The next limit is
+the boot pack: Phase 0's chunking lands before about 13,900 rows (§7).

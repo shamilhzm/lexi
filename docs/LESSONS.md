@@ -3229,3 +3229,18 @@ passed.
 **Rule:** before a commit, read the runner's own summary line (`Test Files … passed`)
 or run it in the foreground. Never trust a wrapper's exit code. (Same class as *A pipe
 reports the last command's exit*.)
+
+## A worktree that borrows `node_modules` runs the main checkout's dependencies *(added 2026-12-12)*
+
+**Believed:** the suite passed at 23:57 and failed at 12:35, after a docs-only change,
+so the change broke it.
+
+**True:** this worktree's `node_modules` is a symlink into the main checkout. In
+between, the main line (3a20f51) removed the tutor and `@anthropic-ai/sdk` with it, so
+`tutor-server.test.ts`, still on this branch, could no longer load (`Failed to load url
+@anthropic-ai/sdk`). Nothing in the diff touched it, and a merge onto the main line
+deletes the file.
+
+**Rule:** when a worktree's suite fails on an import, compare its `package.json` with
+the main checkout's before blaming the diff. Report the file that could not load, not
+just the pass count.

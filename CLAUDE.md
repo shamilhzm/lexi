@@ -58,7 +58,10 @@ The look before it is the tag `classic-2026-11-26`.
 **answers** 93,046 dictionary headwords. They are different things and must never
 wear the same chrome: a card is machine-verified and studiable, an entry is an
 unverified Wiktionary gloss with one action — *note this word*. See
-`docs/DICTIONARY.md`.
+`docs/DICTIONARY.md`. **The corpus grows toward about 30,000 cards** *(2026-12-12, the
+owner)*, enough to recognise about 50,000 words once compounds of two cards count: every
+card still passes the gate, the A1–C2 core is produced, and the cards past it are
+recognised (VISION *Two layers*, `docs/PATH-50K.md`). The refusal of 148,000 stands.
 
 **The ruling, because it decides most arguments:** *a drill earns its place if it tests a
 property of the word; it goes if it tests a rule of the language.* Gender, plural and

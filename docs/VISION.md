@@ -258,7 +258,7 @@ changed.
 |---|---|
 | **Drilling grammar** | *Narrowed 2026-11-19 — it was "Teaching grammar".* The drills still test properties of words and nothing else; the vocabulary ruling above governs every exercise and the scheduler. What changed is that grammar may now be **explained** — in the course's films, which never grade. See Settled decisions, *The course returns, as films*. A rule drill (Kasus, word order, tense transforms) is still refused, for the reason the ruling gives. |
 | **AI conversation tutor** | Commoditizing category, needs a backend and keys, breaks the privacy-by-architecture story, six better-funded competitors already there. **Reopened 2026-09-09 against the GPT-6 Astra release and unchanged** — frontier inference got 2.5× *more* expensive, so the wrapper tutors move further from the frontier, not closer. Corrected while checking: this row said `lib/ai.ts` survives for build-time enrichment. **It does not exist. Lexi ships no LLM code**; the generator is a Claude session and the repo commits only the prompt, the batch and `verify.ts`. See BACKLOG's parked entry. **Narrowed 2026-09-24, at the owner's direction:** a *chatbot* is still refused; an optional, bring-your-own-key tutor that explains a sentence the learner is reading and corrects what they wrote back is built — see Settled decisions for what changed. |
-| **Competing on content volume** | Duolingo shipped 20,500 units in a quarter. You lose. Do not enter. |
+| **Competing on content volume** | Duolingo shipped 20,500 units in a quarter. You lose. Do not enter. *Squared 2026-12-12 with the 30,000-card path (Two layers):* that path is verified words in frequency order, which a learner reaches only with the time they choose to give. It is not units shipped. |
 | **Leagues, streak-shaming, social pressure** | Four of six teachers and three of six learners in [PEDAGOGY.md](PEDAGOGY.md) named the absence as the reason they would recommend it. |
 | **Machine-marked writing and speaking** | A drill that marks correct German wrong is worse than no drill. *Still refused as marking (2026-09-24):* the optional tutor's feedback on a write-back carries no score, no grade, and never touches FSRS or any number. |
 | **Speech-recognition pronunciation scoring** | Consumer ASR marks accented-but-correct German wrong, punishing exactly the learner who most needs encouragement. Minimal-pair *listening* is the honest version. |
@@ -1131,6 +1131,18 @@ things a dictionary should hold and a trainer should never teach.
 Nobody can review 148,000 cards — at 30 new a day that is 13.5 years — and the gate
 that makes the corpus trustworthy does not survive being run that many times. The
 corpus stops around 12,000; the lexicon answers the rest.
+
+*Amended 2026-12-12, at the owner's direction* ("expand our graded cards to what an
+incredibly well-read articulate and impressive adult can recognize and produce"): the
+corpus grows past 12,000 toward **about 30,000 cards**. At that size a learner
+recognises about 50,000 of the dictionary's words once compounds of two cards are
+counted, the top of the measured range for educated native speakers
+(`docs/PATH-50K.md`). Past about 30,000 a card adds little but itself: the words left
+are rare in running text, or can be worked out from cards the learner already has. So
+the refusal of 148,000 stands, on two grounds now: nobody could review it, and almost
+nothing past 30,000 earns a card. Every card still passes the gate, and every batch is
+read before it lands. The core (A1–C2) is produced; the cards past it are recognised,
+on one clock, unless the learner promotes them. The lexicon answers the rest.
 
 ## The gesture grammar *(2026-09-06)*
 
