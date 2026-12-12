@@ -29,12 +29,20 @@
 > cards, enough to recognise about 50,000 words (VISION, amended 2026-12-12). Phase 1
 > has started: 84 cards landed in two batches (11,740 word cards).*
 >
-> 1. **Owner: the Open pace** (a product ruling). Today `FOCUS.tuning` hides pace and
->    retention, so every learner is on steady. On that default (one 40-item session,
->    about 7 minutes) a daily learner reaches about 7,600 cards in ten years. Proposed:
->    - unhide pace and retention;
->    - add an Open pace (50 new, no due cap, sessions still 40 items);
->    - make Settings say what each pace costs and reaches. · S
+> 1. **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
+>    batches). Today `FOCUS.tuning` hides pace and retention, so every learner is on
+>    steady. The plan:
+>    - unhide pace and retention (`focus.test.ts` pins `tuning: false`; VISION *Focus*
+>      gets a dated line);
+>    - add an Open pace: 50 new a day, no backlog closure in `freshBudget`, no slice in
+>      `buildBriefing`, sessions still 40 items;
+>    - make Settings say what each pace costs and reaches.
+>
+>    **Found while reading the code:** `PACE.due` slices each *briefing*, not each day.
+>    Opening Üben again serves the next oldest-due slice, so `SESSION_CEILING` (40) is
+>    what binds a session, and nothing counts a day's reviews. The cost Settings shows
+>    must therefore be per session a day (one, two, three), generated from
+>    `path50k-load.ts`, never typed in. · M
 > 2. **Phase 0: chunk the boot pack** before ~13,900 rows (406.7 of 480 KB gz). This
 >    means per-register packs, a persisted list of packs with schedules (never drop a
 >    row), `detail/` and inflections by pack, and a `budget.ts` ceiling per pack. · L
