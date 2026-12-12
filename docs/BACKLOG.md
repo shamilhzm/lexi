@@ -28,9 +28,10 @@
 > *The daily world brief replaced the news stories and the tutor on `redesign/lexi-3`
 > (VISION, *Die Welt heute*; CHANGELOG 2026-12-12). Live as `3a20f51` on 2026-12-12.*
 >
-> 1. ~~**Owner: deploy**~~ Done 2026-12-12 (`3a20f51`). **Left for the owner:** delete the tutor's
->    environment variables (`ANTHROPIC_API_KEY`, `TUTOR_ACCESS_CODE`, `TUTOR_MODEL`) from
->    the Vercel project and revoke the key at the Anthropic Console. · XS
+> 1. ~~**Owner: deploy**~~ Done 2026-12-12 (`3a20f51`). The Vercel project holds no
+>    environment variables (`vercel env ls`, all three environments, 2026-12-12): the
+>    tutor's were never set, so nothing is left on the server. **Left for the owner:**
+>    revoke an Anthropic key at the Console only if one was ever made for the tutor. · XS
 > 2. **Owner: a store copy's age rating with the brief in** (Reserved). `briefAvailable()`
 >    keeps it out of store copies, because the 4+ / Everyone estimate assumed no news.
 >    Answer the questionnaires with it in, then change that one function. · S
@@ -528,8 +529,8 @@
 > ## ~~The tutor's owner setup — after 2026-10-04~~
 >
 > *Moot since 2026-12-12: the tutor and `api/tutor.ts` are gone, and the deploy that removed
-> them went out the same day (`3a20f51`). Delete the environment variables named below from
-> the Vercel project and revoke the key; step 4 still stands.*
+> them went out the same day (`3a20f51`). Steps 1–3 were never done: the Vercel project has
+> no environment variables (checked 2026-12-12). Step 4 still stands.*
 >
 > The tutor now runs through `api/tutor.ts`. Until these are done it answers "not set
 > up on this server", and everything else in Lexi works.

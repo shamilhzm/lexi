@@ -3334,3 +3334,13 @@ deletes the file.
 **Rule:** when a worktree's suite fails on an import, compare its `package.json` with
 the main checkout's before blaming the diff. Report the file that could not load, not
 just the pass count.
+
+## An owner's step about a live system is read from it first *(added 2026-12-12)*
+
+The world brief's BACKLOG item and the project memory told the owner to delete the tutor's
+three variables from the Vercel project once the deploy was out. The step came from the
+tutor's setup instructions, which said how to *set* them, not from the project. When the
+owner said yes, `vercel env ls` found no variables in any environment: the tutor was never
+set up on production. Nothing was harmed, but the to-do sent the owner after something
+that was not there. **Rule:** before a doc gives the owner a step about a live system (a
+variable, a key, a domain, a store record), read that system and write what it holds.
