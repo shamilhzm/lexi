@@ -1673,6 +1673,20 @@
       }
     ]
   },
+  "voc:B2:aushelfen": {
+    "ex": [
+      {
+        "de": "Am Wochenende hilft sie im Café aus.",
+        "en": "At the weekend she helps out in the café.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Kannst du mir mit zehn Euro aushelfen?",
+        "en": "Can you help me out with ten euros?",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:auslassen": {
     "ex": [
       {
@@ -2257,6 +2271,20 @@
       }
     ]
   },
+  "voc:B2:beieinander": {
+    "ex": [
+      {
+        "de": "Die Häuser stehen dicht beieinander.",
+        "en": "The houses stand close together.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir saßen gemütlich beieinander.",
+        "en": "We sat together cosily.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:beinhalten": {
     "ex": [
       {
@@ -2540,6 +2568,20 @@
       {
         "de": "Die Firma muss uns neue Laptops bereitstellen.",
         "en": "The company has to provide us with new laptops.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:bergab": {
+    "ex": [
+      {
+        "de": "Mit dem Fahrrad geht es jetzt bergab.",
+        "en": "From here it's downhill on the bike.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Seit der Krise geht es mit der Firma bergab.",
+        "en": "Since the crisis the company has been going downhill.",
         "lvl": "B2"
       }
     ]
@@ -4847,6 +4889,20 @@
       {
         "de": "Die Polizei fand im Auto ein Kilo Marihuana.",
         "en": "The police found a kilo of marijuana in the car.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Maskottchen": {
+    "ex": [
+      {
+        "de": "Das Maskottchen der Mannschaft ist ein Bär.",
+        "en": "The team's mascot is a bear.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Maskottchen begrüßt die Kinder am Eingang.",
+        "en": "The mascot greets the children at the entrance.",
         "lvl": "B2"
       }
     ]
@@ -8861,6 +8917,20 @@
       }
     ]
   },
+  "voc:B2:der Infekt": {
+    "ex": [
+      {
+        "de": "Sie hat einen grippalen Infekt.",
+        "en": "She has a flu-like infection.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Infekt hat mich eine Woche ins Bett gebracht.",
+        "en": "The bug put me in bed for a week.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Innenminister": {
     "ex": [
       {
@@ -11160,6 +11230,20 @@
       {
         "de": "Die Autos stecken im Schlamm fest.",
         "en": "The cars are stuck in the mud.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Schlauch": {
+    "ex": [
+      {
+        "de": "Er goss die Blumen mit dem Schlauch.",
+        "en": "He watered the flowers with the hose.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mein Fahrrad hat ein Loch im Schlauch.",
+        "en": "My bike has a hole in the inner tube.",
         "lvl": "B2"
       }
     ]
@@ -16757,6 +16841,20 @@
       }
     ]
   },
+  "voc:B2:die Hymne": {
+    "ex": [
+      {
+        "de": "Vor dem Spiel wird die Hymne gespielt.",
+        "en": "The anthem is played before the match.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Lied wurde zur Hymne einer ganzen Generation.",
+        "en": "The song became the anthem of a whole generation.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Härte": {
     "ex": [
       {
@@ -19027,6 +19125,20 @@
       {
         "de": "Für die Registrierung brauchen Sie eine E-Mail-Adresse.",
         "en": "You need an email address to register.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Reha": {
+    "ex": [
+      {
+        "de": "Nach der Operation muss er drei Wochen in die Reha.",
+        "en": "After the operation he has to go to rehab for three weeks.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Reha lernt sie wieder laufen.",
+        "en": "In rehab she is learning to walk again.",
         "lvl": "B2"
       }
     ]
@@ -23476,6 +23588,20 @@
       }
     ]
   },
+  "voc:B2:fasten": {
+    "ex": [
+      {
+        "de": "Viele Muslime fasten im Ramadan.",
+        "en": "Many Muslims fast during Ramadan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie fastet jedes Jahr vor Ostern.",
+        "en": "She fasts every year before Easter.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:faszinieren": {
     "ex": [
       {
@@ -25367,6 +25493,20 @@
       {
         "de": "Die humanitäre Lage im Land hat sich verschlechtert.",
         "en": "The humanitarian situation in the country has worsened.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:hundertprozentig": {
+    "ex": [
+      {
+        "de": "Ich bin mir hundertprozentig sicher.",
+        "en": "I'm absolutely sure.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das ist eine hundertprozentige Tochter des Konzerns.",
+        "en": "It is a wholly owned subsidiary of the group.",
         "lvl": "B2"
       }
     ]
@@ -33105,6 +33245,20 @@
       {
         "de": "Kein Fortschritt war zu verzeichnen.",
         "en": "No progress was made.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:verzieren": {
+    "ex": [
+      {
+        "de": "Sie verziert den Kuchen mit Sahne.",
+        "en": "She decorates the cake with cream.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Fassade ist mit Ornamenten verziert.",
+        "en": "The façade is adorned with ornaments.",
         "lvl": "B2"
       }
     ]

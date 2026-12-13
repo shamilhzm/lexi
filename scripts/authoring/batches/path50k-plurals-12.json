@@ -1,0 +1,18 @@
+[
+  {
+    "id": "voc:C1:der Schlagabtausch",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Schlagabtausch"
+  },
+  {
+    "id": "voc:C1:die Spionage",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Spionage"
+  }
+]

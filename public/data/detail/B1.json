@@ -29305,6 +29305,20 @@
       }
     ]
   },
+  "voc:B1:die Mücke": {
+    "ex": [
+      {
+        "de": "Am See gibt es im Sommer viele Mücken.",
+        "en": "There are lots of mosquitoes at the lake in summer.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mich hat eine Mücke gestochen.",
+        "en": "I've been bitten by a mosquito.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Mühe": {
     "def": "The hard work or difficulty involved in doing something.",
     "ex": [

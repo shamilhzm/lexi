@@ -158,6 +158,20 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 16 tokens. Four were taken from old cards, all correctly: split
     forms of *freimachen* and *annähern*.
   - 12,368 word cards.
+- **Batch 12:** 80 drafted from the same draw. **77 landed.**
+  - *ausbrennen*, *landeseigen* and *unbestritten* were dropped: none has a
+    de.wiktionary page.
+  - *Patriot* needed `sameAsGerman`.
+  - *einbetten*, *mitmischen* and *zurückdrängen* keep infinitive-only examples,
+    because the conjugator does not know them.
+  - Ownership moved 29 tokens. Four were taken from old cards, all correctly: split
+    forms of *zusetzen* and *zurückdrängen*.
+  - *vielerlei* now links to the c1-argument chapter's «In vielerlei Hinsicht».
+  - The width test's browser count was measured again: 2,105 at 59.5px. That is 1,975
+    of production's 11,739 headwords and 130 of the branch's new ones. The estimate's
+    2,821 is 1.34× it, the same ratio as at 11,981, so growth alone had tripped the
+    1.4× ceiling.
+  - 12,445 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
