@@ -185,6 +185,12 @@ const TABLE: Record<string, Entry> = {
   // `ent` + *senden* took *senden*'s weak table and wrote *entsendete* (2026-12-12).
   // de.wiktionary attests only the mixed forms: entsandte, entsandt.
   entsenden: { praesens: six('entsende','entsendest','entsendet','entsenden','entsendet','entsenden'), praeteritum: six('entsandte','entsandtest','entsandte','entsandten','entsandtet','entsandten'), partizip: 'entsandt', aux: 'haben' },
+  // `offen` is a particle the prefix list does not know (2026-12-12): *geoffenlegt*.
+  offenlegen: { praesens: six('lege offen','legst offen','legt offen','legen offen','legt offen','legen offen'), praeteritum: six('legte offen','legtest offen','legte offen','legten offen','legtet offen','legten offen'), partizip: 'offengelegt', aux: 'haben' },
+  // A native verb in -ieren takes ge-, unlike the borrowed ones the rule is for: the
+  // conjugator gave *ziert* for *geziert*, and the test could not see it, because
+  // *ziert* is also the present tense (2026-12-12).
+  zieren: { praesens: six('ziere','zierst','ziert','zieren','ziert','zieren'), praeteritum: six('zierte','ziertest','zierte','zierten','ziertet','zierten'), partizip: 'geziert', aux: 'haben' },
   lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },
   mahlen: { praesens: six('mahle','mahlst','mahlt','mahlen','mahlt','mahlen'), praeteritum: six('mahlte','mahltest','mahlte','mahlten','mahltet','mahlten'), partizip: 'gemahlen', aux: 'haben' },
   nachvollziehen: { praesens: six('vollziehe nach','vollziehst nach','vollzieht nach','vollziehen nach','vollzieht nach','vollziehen nach'), praeteritum: six('vollzog nach','vollzogst nach','vollzog nach','vollzogen nach','vollzogt nach','vollzogen nach'), partizip: 'nachvollzogen', aux: 'haben' },

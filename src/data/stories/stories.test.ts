@@ -122,7 +122,7 @@ describe('every chapter', () => {
   // chapter declares a card-word only when the text means somebody by it, and this
   // list is where that is decided.
   it('declares a word as a name only where the text means a name', () => {
-    const NAMES_THAT_ARE_WORDS = ['a2-beruf: Lange', 'b2-kultur: Faust', 'c2-stil: Dorn'];
+    const NAMES_THAT_ARE_WORDS = ['a1-wohnen: Krause', 'a2-beruf: Lange', 'b1-gesellschaft: Krause', 'b2-kultur: Faust', 'c2-stil: Dorn'];
     const hits = new Set<string>();
     for (const s of STORIES) {
       const declared = storyDeclared(s);

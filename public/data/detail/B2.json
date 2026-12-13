@@ -201,6 +201,20 @@
       }
     ]
   },
+  "voc:B2:ablesen": {
+    "ex": [
+      {
+        "de": "Die Temperatur kann man direkt am Display ablesen.",
+        "en": "You can read the temperature straight off the display.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Man konnte ihr die Freude vom Gesicht ablesen.",
+        "en": "You could see the joy on her face.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:abreißen": {
     "ex": [
       {
@@ -3135,6 +3149,20 @@
       }
     ]
   },
+  "voc:B2:das Abwasser": {
+    "ex": [
+      {
+        "de": "Das Abwasser wird in einer Kläranlage gereinigt.",
+        "en": "The waste water is cleaned in a treatment plant.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Fabrik leitete giftige Abwässer in den Fluss.",
+        "en": "The factory discharged toxic effluent into the river.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das All": {
     "ex": [
       {
@@ -4334,6 +4362,20 @@
       {
         "de": "Sie bringt viel Know-how aus dem Bankwesen mit.",
         "en": "She brings a lot of know-how from banking.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Kohlendioxid": {
+    "ex": [
+      {
+        "de": "Bäume nehmen Kohlendioxid aus der Luft auf.",
+        "en": "Trees absorb carbon dioxide from the air.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Ausstoß von Kohlendioxid muss sinken.",
+        "en": "Carbon dioxide emissions must fall.",
         "lvl": "B2"
       }
     ]
@@ -9763,6 +9805,20 @@
       }
     ]
   },
+  "voc:B2:der Olympiasieger": {
+    "ex": [
+      {
+        "de": "Der Olympiasieger wurde in seiner Heimatstadt gefeiert.",
+        "en": "The Olympic champion was celebrated in his home town.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Drei Olympiasieger nahmen an dem Rennen teil.",
+        "en": "Three Olympic champions took part in the race.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Optimismus": {
     "ex": [
       {
@@ -12434,6 +12490,20 @@
       }
     ]
   },
+  "voc:B2:der Ölpreis": {
+    "ex": [
+      {
+        "de": "Der Ölpreis ist wieder gestiegen.",
+        "en": "The price of oil has risen again.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Steigende Ölpreise machen das Heizen teurer.",
+        "en": "Rising oil prices make heating more expensive.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Übergang": {
     "ex": [
       {
@@ -12950,6 +13020,20 @@
       {
         "de": "Das Wort gehört zur Alltagssprache.",
         "en": "The word is part of everyday language.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Alm": {
+    "ex": [
+      {
+        "de": "Im Sommer weiden die Kühe auf der Alm.",
+        "en": "In summer the cows graze on the alpine pasture.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir wanderten zu einer Alm und aßen Käse.",
+        "en": "We hiked up to an alpine pasture and ate cheese.",
         "lvl": "B2"
       }
     ]
@@ -22977,6 +23061,20 @@
       }
     ]
   },
+  "voc:B2:flott": {
+    "ex": [
+      {
+        "de": "Die Arbeit ging flott voran.",
+        "en": "The work progressed briskly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er trug einen flotten Anzug.",
+        "en": "He was wearing a smart suit.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:fluchen": {
     "ex": [
       {
@@ -26648,6 +26746,20 @@
       {
         "de": "Die Altstadt ist noch ganz mittelalterlich.",
         "en": "The old town is still completely medieval.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:mittelgroß": {
+    "ex": [
+      {
+        "de": "Wir suchen eine mittelgroße Wohnung.",
+        "en": "We are looking for a medium-sized flat.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Hund ist mittelgroß und sehr freundlich.",
+        "en": "The dog is medium-sized and very friendly.",
         "lvl": "B2"
       }
     ]
@@ -31766,6 +31878,20 @@
       }
     ]
   },
+  "voc:B2:verkleinern": {
+    "ex": [
+      {
+        "de": "Die Firma will ihr Büro verkleinern.",
+        "en": "The company wants to downsize its office.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Kannst du das Bild etwas verkleinern?",
+        "en": "Can you make the picture a bit smaller?",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:verlagern": {
     "def": "To move an activity from one place to another.",
     "ex": [
@@ -33523,6 +33649,20 @@
       {
         "de": "Lass uns zurückgehen.",
         "en": "Let's turn back.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zurückhalten": {
+    "ex": [
+      {
+        "de": "Sie konnte ihre Tränen nicht zurückhalten.",
+        "en": "She couldn't hold back her tears.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er hält sich mit Kritik zurück.",
+        "en": "He is holding back on criticism.",
         "lvl": "B2"
       }
     ]

@@ -81,6 +81,25 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - The stories' course index was regenerated, because new cards now match words in
     the chapters.
   - 11,981 word cards.
+- **Batch 7:** 70 drafted, the 30 left from the last draw and 40 from below 5.108 per
+  million. **68 landed.**
+  - *Wertschöpfung* and *Drittstaat* were dropped: neither has a de.wiktionary page.
+  - The conjugator gets two more tables:
+    - *offenlegen*: `offen` is a particle it does not know, and it wrote
+      *geoffenlegt*.
+    - *zieren*: a native verb in *-ieren* takes ge-, and it gave *ziert* for
+      *geziert*. The test could not see that one, because *ziert* is also the present
+      tense.
+  - *ablesen*'s first gloss and example said *meter*. The spelling normaliser rewrites
+    every *meter* to *metre*, so the card now reads a display instead.
+  - *Augenmerk* took "nur Singular".
+  - Ownership moved 40 tokens. Eleven were taken from old cards, all correctly: split
+    forms of *zurückhalten*, *abschrecken*, *offenlegen* and *aufatmen*.
+  - The adjective *kraus* reads the caretaker *Herr Krause* in two story chapters. The
+    stories test's reviewed list of names that are also words now carries both.
+  - The README's count is now 12,000+.
+  - The course index was regenerated.
+  - 12,049 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
