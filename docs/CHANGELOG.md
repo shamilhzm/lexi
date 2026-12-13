@@ -146,6 +146,18 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 23 tokens. Eleven were taken from old cards, all correctly: split
     forms of *standhalten*, *mittragen*, *mitreden*, *abräumen* and *abbremsen*.
   - 12,293 word cards.
+- **Batch 11:** 77 drafted from the next draw, below 3.942 per million. **75 landed.**
+  - *herausbringen* and *vornherein* were dropped: neither has a de.wiktionary page.
+  - *unterbreiten* states its IPA. Its page holds the separable and the inseparable
+    verb, and the card is the inseparable one.
+  - The gate gave *Moos* both plurals. The page's own note gives *Möser* only to the
+    bog sense, so a cited row leaves *die Moose*.
+  - *Tatverdacht* takes "nur Singular" (the page's plural is –). *Güterverkehr* takes
+    the page's *die Güterverkehre*.
+  - The conjugator gets a table for *wiederwählen*, which batch 12 uses.
+  - Ownership moved 16 tokens. Four were taken from old cards, all correctly: split
+    forms of *freimachen* and *annähern*.
+  - 12,368 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

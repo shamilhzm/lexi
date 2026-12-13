@@ -1,0 +1,50 @@
+[
+  {
+    "id": "voc:C1:der Vandalismus",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vandalismus"
+  },
+  {
+    "id": "voc:B2:das Aluminium",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Aluminium"
+  },
+  {
+    "id": "voc:B2:der Neuschnee",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Neuschnee"
+  },
+  {
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Tatverdacht (Substantiv, m, Nominativ Plural: –)",
+    "id": "voc:C1:der Tatverdacht"
+  },
+  {
+    "id": "voc:C1:der Güterverkehr",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Güterverkehre",
+    "src": "de.wiktionary.org/wiki/Güterverkehr (Substantiv, m, Nominativ Plural: Güterverkehre)"
+  },
+  {
+    "id": "voc:B2:das Moos",
+    "expect": {
+      "plural": "die Moose / die Möser"
+    },
+    "plural": "die Moose",
+    "src": "de.wiktionary.org/wiki/Moos (Anmerkung zu den Pluralformen: sense [1], the plant, takes only Moose; Möser belongs to sense [3], a bog, which this card does not teach)"
+  }
+]

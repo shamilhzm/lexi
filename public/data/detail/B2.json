@@ -1531,6 +1531,20 @@
       }
     ]
   },
+  "voc:B2:ausgebucht": {
+    "ex": [
+      {
+        "de": "Das Hotel ist leider ausgebucht.",
+        "en": "Unfortunately the hotel is fully booked.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Kurs ist schon seit Wochen ausgebucht.",
+        "en": "The course has been fully booked for weeks.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:ausgeglichen": {
     "def": "balanced",
     "ex": [
@@ -2398,6 +2412,20 @@
       {
         "de": "Die Firma darf die Kunden nicht belügen.",
         "en": "The company mustn't lie to its customers.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:bemalen": {
+    "ex": [
+      {
+        "de": "Die Kinder bemalen Ostereier.",
+        "en": "The children are painting Easter eggs.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Wände sind bunt bemalt.",
+        "en": "The walls are painted in bright colours.",
         "lvl": "B2"
       }
     ]
@@ -3299,6 +3327,20 @@
       {
         "de": "Das Alltagsleben hat sich stark verändert.",
         "en": "Everyday life has changed a lot.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Aluminium": {
+    "ex": [
+      {
+        "de": "Die Dose ist aus Aluminium.",
+        "en": "The can is made of aluminium.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Aluminium lässt sich gut recyceln.",
+        "en": "Aluminium is easy to recycle.",
         "lvl": "B2"
       }
     ]
@@ -4464,6 +4506,20 @@
       }
     ]
   },
+  "voc:B2:das Kalb": {
+    "ex": [
+      {
+        "de": "Die Kuh hat ein Kalb bekommen.",
+        "en": "The cow has had a calf.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Kälber stehen im Stall.",
+        "en": "The calves are in the barn.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Kapital": {
     "ex": [
       {
@@ -4932,6 +4988,20 @@
       {
         "de": "Sie hat früher als Model gearbeitet.",
         "en": "She used to work as a model.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Moos": {
+    "ex": [
+      {
+        "de": "Die Steine sind mit Moos bewachsen.",
+        "en": "The stones are overgrown with moss.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Für die Reise fehlt mir das nötige Moos.",
+        "en": "I don't have the cash for the trip.",
         "lvl": "B2"
       }
     ]
@@ -9274,6 +9344,20 @@
       }
     ]
   },
+  "voc:B2:der Kranz": {
+    "ex": [
+      {
+        "de": "Sie legten einen Kranz am Grab nieder.",
+        "en": "They laid a wreath at the grave.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Advent hängt ein Kranz an der Tür.",
+        "en": "In Advent there is a wreath on the door.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Kreisel": {
     "ex": [
       {
@@ -9939,6 +10023,20 @@
       {
         "de": "Der Neuling fährt schon ganz vorne mit.",
         "en": "The rookie is already running at the front.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Neuschnee": {
+    "ex": [
+      {
+        "de": "In der Nacht fielen 30 Zentimeter Neuschnee.",
+        "en": "30 centimetres of fresh snow fell overnight.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Neuschnee ist die Lawinengefahr hoch.",
+        "en": "After the fresh snow the avalanche risk is high.",
         "lvl": "B2"
       }
     ]
@@ -15947,6 +16045,20 @@
       {
         "de": "Jeden Tag kommt eine Flut von E-Mails.",
         "en": "A flood of emails arrives every day.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Folie": {
+    "ex": [
+      {
+        "de": "Decken Sie die Schüssel mit Folie ab.",
+        "en": "Cover the bowl with cling film.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Auf der nächsten Folie sehen Sie die Zahlen.",
+        "en": "You can see the figures on the next slide.",
         "lvl": "B2"
       }
     ]
@@ -26126,6 +26238,20 @@
       }
     ]
   },
+  "voc:B2:knusprig": {
+    "ex": [
+      {
+        "de": "Das Brot ist frisch und knusprig.",
+        "en": "The bread is fresh and crusty.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Pommes waren schön knusprig.",
+        "en": "The chips were nice and crispy.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:knüpfen": {
     "def": "To form a connection with people, or to tie something into a knot.",
     "ex": [
@@ -32804,6 +32930,20 @@
       {
         "de": "Sie hat mich gestern versetzt.",
         "en": "She stood me up yesterday.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:versperren": {
+    "ex": [
+      {
+        "de": "Ein Lkw versperrt die Einfahrt.",
+        "en": "A lorry is blocking the entrance.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Bäume versperren uns die Sicht.",
+        "en": "The trees block our view.",
         "lvl": "B2"
       }
     ]
