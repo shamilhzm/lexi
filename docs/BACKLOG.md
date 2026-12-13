@@ -122,6 +122,14 @@
 >    batches, now free to pass 12,000 word cards. The next candidates start below
 >    *Protagonist* in the sorted pool. Use the full landing order, with `fetch-plurals`
 >    after `--write`, and read every ownership line. · XL
+> 10. **Three shipped cards carry another word's IPA:**
+>     - *umgehen mit + D* has /ˈzuːdl̩n/, which is *sudeln*'s;
+>     - *seit Langem* has /lɛŋst/, which is *längst*'s;
+>     - *die Klimagerechtigkeit* has /ˌt͡suˈɡuːtə/, which is *zugute*'s.
+>
+>     Look each one up and repair it with an IPA row in `fix-authored`. Then find how
+>     they got there. The gate's `{{IPA}}`-line fix (LESSONS, 2026-12-12) reads no
+>     cached page differently, so the cause lies elsewhere. · S
 >
 > ---
 >

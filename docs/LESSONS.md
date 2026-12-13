@@ -3365,3 +3365,21 @@ dropped, and my two docs commits were replayed onto `640aa79`. **Rule:** several
 share this repository and its refs. Run `git fetch origin` and read `origin/main` before
 starting a merge, not only before a push.
 
+
+## The first transcription on a page can be a note's *(added 2026-12-12)*
+
+The gate gave *das Lithium* the IPA /i/. `parseFacts` took the first `{{Lautschrift}}` in
+the German section, and on that page it sits in an `{{Anmerkung}}` above the
+pronunciation. It belongs to a historical note about the word's short *i*. The page's own
+line reads "IPA: meist [ˈliːt͡si̯ʊm]". The pass count said nothing; reading every card in
+the report caught it.
+
+I then checked the corpus for IPAs far shorter than their words. Three shipped cards carry
+another word's transcription:
+
+- *umgehen mit* has /ˈzuːdl̩n/, which is *sudeln*'s;
+- *seit Langem* has /lɛŋst/, which is *längst*'s;
+- *Klimagerechtigkeit* has /ˌt͡suˈɡuːtə/, which is *zugute*'s.
+
+**Rule:** a fact is the page's only where the page says it is about the word. Read the IPA
+from the `{{IPA}}` line, and treat a transcription far shorter than its word as unread.

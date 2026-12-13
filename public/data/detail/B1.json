@@ -5215,6 +5215,20 @@
       }
     ]
   },
+  "voc:B1:das Eishockey": {
+    "ex": [
+      {
+        "de": "In Kanada ist Eishockey sehr beliebt.",
+        "en": "Ice hockey is very popular in Canada.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Er spielt seit seiner Kindheit Eishockey.",
+        "en": "He has played ice hockey since childhood.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Eiweiß": {
     "def": "albumen, egg white",
     "ex": [
@@ -41186,6 +41200,20 @@
       {
         "de": "Wir reden miteinander.",
         "en": "We're on speaking terms.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:mithelfen": {
+    "ex": [
+      {
+        "de": "Alle Kinder helfen im Haushalt mit.",
+        "en": "All the children help out with the housework.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kannst du beim Aufräumen mithelfen?",
+        "en": "Can you help with the tidying up?",
         "lvl": "B1"
       }
     ]

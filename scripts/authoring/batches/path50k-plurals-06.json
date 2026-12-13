@@ -1,0 +1,26 @@
+[
+  {
+    "id": "voc:C1:die Attraktivität",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Attraktivität"
+  },
+  {
+    "id": "voc:C1:das Lithium",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Lithium"
+  },
+  {
+    "id": "voc:B1:das Eishockey",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Eishockey"
+  }
+]

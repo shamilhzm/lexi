@@ -157,12 +157,22 @@ const lemmaOf = (t: string) => stripArticle(t)
 
 const GENUS: Record<string, 'der' | 'die' | 'das'> = { m: 'der', f: 'die', n: 'das' };
 
+/** The word's own transcription: the first `{{Lautschrift}}` on the `{{IPA}}` line, and
+ *  only on a page without one, the first anywhere. A page can quote a sound before its
+ *  pronunciation: *Lithium*'s `{{Anmerkung}}` on its short `{{Lautschrift|i}}` stands
+ *  above the `{{IPA}}` line, and the first template gave the card /i/ (2026-12-12). */
+function ownIpa(text: string): string | null {
+  const m = text.match(/\{\{IPA\}\}[^\n]*?\{\{Lautschrift\|([^}|]+)\}\}/)
+    ?? text.match(/\{\{Lautschrift\|([^}|]+)\}\}/);
+  return m?.[1]?.trim() || null;
+}
+
 /** The distinct IPA of each verb section on a page — more than one means the page
  *  holds a separable and an inseparable verb with different stress. */
 function sectionIpas(wt: string): string[] {
   const out = new Set<string>();
   for (const sec of wt.split(/^=== \{\{Wortart\|Verb\|Deutsch\}\}/m).slice(1)) {
-    const ipa = sec.match(/\{\{Lautschrift\|([^}|]+)\}\}/)?.[1]?.trim();
+    const ipa = ownIpa(sec);
     if (ipa) out.add(ipa);
   }
   return [...out];
@@ -265,12 +275,12 @@ export function parseFacts(wt: string): Facts {
     if (pl && pl !== '—' && pl !== '-' && !plurals.includes(pl)) plurals.push(pl);
   }
 
-  const ipa = de.match(/\{\{Lautschrift\|([^}|]+)\}\}/);
+  const ipa = ownIpa(de);
 
   const pos = new Set<string>();
   for (const m of de.matchAll(/\{\{Wortart\|([^|}]+)\|Deutsch\}\}/g)) pos.add(m[1].trim());
 
-  return { genders, plurals, ipa: ipa?.[1]?.trim() || null, pos };
+  return { genders, plurals, ipa, pos };
 }
 
 // ---- the plurals a learner is taught ---------------------------------------

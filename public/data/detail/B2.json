@@ -5748,6 +5748,20 @@
       }
     ]
   },
+  "voc:B2:dazukommen": {
+    "ex": [
+      {
+        "de": "Später kommen noch zwei Freunde dazu.",
+        "en": "Two friends will join us later.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Zu den Kosten kommt noch die Mehrwertsteuer dazu.",
+        "en": "VAT is added to the cost.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:deaktivieren": {
     "ex": [
       {
@@ -6246,6 +6260,20 @@
       {
         "de": "Viele Araber leben in dieser Straße.",
         "en": "Many Arabs live on this street.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Archäologe": {
+    "ex": [
+      {
+        "de": "Archäologen haben ein römisches Grab entdeckt.",
+        "en": "Archaeologists have discovered a Roman grave.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Archäologe zeigte uns die Funde.",
+        "en": "The archaeologist showed us the finds.",
         "lvl": "B2"
       }
     ]
@@ -7056,6 +7084,20 @@
       {
         "de": "Nach dem Burnout stellte er sein Leben um.",
         "en": "After the burnout he changed his life.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Böller": {
+    "ex": [
+      {
+        "de": "An Silvester knallen überall Böller.",
+        "en": "On New Year's Eve, bangers go off everywhere.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Verkauf von Böllern ist nur kurz vor Silvester erlaubt.",
+        "en": "Firecrackers may only be sold shortly before New Year's Eve.",
         "lvl": "B2"
       }
     ]
@@ -8166,6 +8208,20 @@
       {
         "de": "Wir haben eine Wanderung zum Gletscher gemacht.",
         "en": "We went on a hike to the glacier.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Globus": {
+    "ex": [
+      {
+        "de": "Auf dem Schreibtisch steht ein alter Globus.",
+        "en": "There's an old globe on the desk.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er drehte den Globus und zeigte auf Brasilien.",
+        "en": "He spun the globe and pointed to Brazil.",
         "lvl": "B2"
       }
     ]
@@ -10909,6 +10965,20 @@
       {
         "de": "Der Sparplan läuft jeden Monat automatisch.",
         "en": "The savings plan runs automatically every month.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Spaziergänger": {
+    "ex": [
+      {
+        "de": "Ein Spaziergänger fand den Hund im Wald.",
+        "en": "A walker found the dog in the woods.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Am Sonntag ist der Park voller Spaziergänger.",
+        "en": "On Sundays the park is full of people out for a walk.",
         "lvl": "B2"
       }
     ]
@@ -21812,6 +21882,20 @@
       }
     ]
   },
+  "voc:B2:eintauchen": {
+    "ex": [
+      {
+        "de": "Mit diesem Buch kann man in eine andere Welt eintauchen.",
+        "en": "With this book you can immerse yourself in another world.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vor dem Braten muss man das Fleisch in das Ei eintauchen.",
+        "en": "Before frying, you have to dip the meat in the egg.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:eintreffen": {
     "def": "to arrive; to come true",
     "ex": [
@@ -24025,6 +24109,20 @@
       {
         "de": "Die heimische Wirtschaft leidet unter den Zöllen.",
         "en": "The domestic economy is suffering from the tariffs.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:hektisch": {
+    "ex": [
+      {
+        "de": "Vor Weihnachten ist es im Büro immer hektisch.",
+        "en": "It's always hectic at the office before Christmas.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er suchte hektisch nach seinem Schlüssel.",
+        "en": "He searched frantically for his key.",
         "lvl": "B2"
       }
     ]

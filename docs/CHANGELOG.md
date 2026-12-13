@@ -59,6 +59,28 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     - *Termine klarmachen*, which added "to arrange, sort out (informal)" to
       *klarmachen*'s gloss.
   - 11,913 word cards.
+- **Batch 6:** 70 drafted from *die Vorarbeit* down, **68 landed**.
+  - Two were dropped. *der Veranstaltungsort* has no de.wiktionary page. *der
+    Eckball*'s page currently says *das Eckball*, and the gate refused the article.
+  - The gate gave *das Lithium* the IPA /i/. The first `{{Lautschrift}}` on its page
+    belongs to a note above the pronunciation. `parseFacts` now reads the `{{IPA}}`
+    line first, with a test (LESSONS, *The first transcription on a page can be a
+    note's*). It reads none of the 2,262 shipped cards with a cached page
+    differently. Three shipped cards carry another word's IPA (BACKLOG).
+  - *hinausgehen*'s first gloss held *über* and was refused as German. It also gained
+    "to face (onto)" from an old card's example, *Mein Zimmer geht nach hinten
+    hinaus*.
+  - *Attraktivität*, *Lithium* and *Eishockey* took "nur Singular".
+  - Ownership moved 44 tokens. Fourteen were taken from old cards, all correctly:
+    split forms of *hinausgehen*, *ausräumen*, *hindeuten*, *mithelfen* and
+    *dazukommen*.
+  - `fit.test.ts` failed on growth alone. Its ceiling was 1.4 × the 1,920 headwords
+    the browser found too wide for the feed on 2026-11-26. Measured again at 59.5px:
+    production's 11,739 cards have 1,975 and the 242 new ones have 39, so 2,014. The
+    estimate counts 2,703 (1.34×).
+  - The stories' course index was regenerated, because new cards now match words in
+    the chapters.
+  - 11,981 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
