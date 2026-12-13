@@ -242,6 +242,15 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     The estimate is still 1.34× the browser.
   - Ownership moved 22 tokens, none of them from an old card.
   - 12,898 word cards.
+- **Batch 18:** 89 drafted, the rest of the same draw: its adjectives and adverbs,
+  and its nouns from 2.610 down to 2.554 per million. **88 landed.**
+  - *Turbo* was dropped: it has no de.wiktionary page.
+  - *Schwan* keeps only *die Schwäne*: its page calls *Schwanen* obsolete and wholly
+    out of use. *Kalkül* states its gender, because the page attests *das* and *der*,
+    and takes *die Kalküle* from the one table the page gives both.
+  - Ownership moved 18 tokens, none of them from an old card.
+  - The build passes the budget. The card pack is 454.7 of 480 KB.
+  - 12,986 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

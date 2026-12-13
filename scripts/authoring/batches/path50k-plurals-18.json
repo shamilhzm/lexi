@@ -1,0 +1,50 @@
+[
+  {
+    "id": "voc:C1:die Sorgfalt",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Sorgfalt"
+  },
+  {
+    "id": "voc:C1:die Wehmut",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Wehmut"
+  },
+  {
+    "id": "voc:C1:das Hockey",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Hockey"
+  },
+  {
+    "id": "voc:C1:das Neuland",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Neuland"
+  },
+  {
+    "id": "voc:B2:der Schwan",
+    "expect": {
+      "plural": "die Schwäne / die Schwanen"
+    },
+    "plural": "die Schwäne",
+    "src": "de.wiktionary.org/wiki/Schwan (Anmerkung: the plural Schwanen is obsolete and wholly out of use today)"
+  },
+  {
+    "id": "voc:C1:das Kalkül",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Kalküle",
+    "src": "de.wiktionary.org/wiki/Kalkül (one inflection table for both genders, Genus 1=n and Genus 2=m: Nominativ Plural Kalküle)"
+  }
+]

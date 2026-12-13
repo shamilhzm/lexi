@@ -653,6 +653,20 @@
       }
     ]
   },
+  "voc:B2:amüsant": {
+    "ex": [
+      {
+        "de": "Der Abend war sehr amüsant.",
+        "en": "The evening was very amusing.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er erzählte eine amüsante Geschichte.",
+        "en": "He told an amusing story.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:anbauen": {
     "ex": [
       {
@@ -4817,6 +4831,20 @@
       {
         "de": "Im Kühlhaus ist es sehr kalt.",
         "en": "It's very cold in the cold store.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Küken": {
+    "ex": [
+      {
+        "de": "Die Henne hat zehn Küken.",
+        "en": "The hen has ten chicks.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Küken ist gerade geschlüpft.",
+        "en": "The chick has just hatched.",
         "lvl": "B2"
       }
     ]
@@ -11566,6 +11594,20 @@
       {
         "de": "Er redet nur Schwachsinn.",
         "en": "He's only talking nonsense.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Schwan": {
+    "ex": [
+      {
+        "de": "Auf dem See schwimmen zwei Schwäne.",
+        "en": "Two swans are swimming on the lake.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ein Schwan landete auf dem Wasser.",
+        "en": "A swan landed on the water.",
         "lvl": "B2"
       }
     ]
@@ -29284,6 +29326,20 @@
       }
     ]
   },
+  "voc:B2:rutschig": {
+    "ex": [
+      {
+        "de": "Die Straßen sind heute sehr rutschig.",
+        "en": "The roads are very slippery today.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vorsicht, der Boden ist rutschig!",
+        "en": "Careful, the floor is slippery!",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:rächen": {
     "def": "to revenge; to avenge; to take revenge; to avenge oneself",
     "ex": [
@@ -30837,6 +30893,20 @@
       {
         "de": "Der Text ist gut strukturiert.",
         "en": "The text is well structured.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:stumpf": {
+    "ex": [
+      {
+        "de": "Das Messer ist stumpf.",
+        "en": "The knife is blunt.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ihr Haar wirkt stumpf.",
+        "en": "Her hair looks dull.",
         "lvl": "B2"
       }
     ]
