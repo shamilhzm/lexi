@@ -1,0 +1,42 @@
+[
+  {
+    "id": "voc:C1:die Anteilnahme",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Anteilnahme"
+  },
+  {
+    "id": "voc:C1:das Kopfschütteln",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Kopfschütteln"
+  },
+  {
+    "id": "voc:C1:der Kosmos",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Kosmos"
+  },
+  {
+    "id": "voc:C1:das Methan",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Methan"
+  },
+  {
+    "id": "voc:B2:die Leichtathletik",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Leichtathletik"
+  }
+]

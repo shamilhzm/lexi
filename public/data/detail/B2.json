@@ -8928,6 +8928,20 @@
       }
     ]
   },
+  "voc:B2:der Hering": {
+    "ex": [
+      {
+        "de": "Zum Frühstück gab es Hering.",
+        "en": "There was herring for breakfast.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir haben die Heringe für das Zelt vergessen.",
+        "en": "We forgot the tent pegs.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Herzinfarkt": {
     "def": "myocardial infarction (necrosis of heart muscle), heart attack",
     "ex": [
@@ -11412,6 +11426,20 @@
       {
         "de": "Das Produkt ist ein echter Schlager.",
         "en": "The product is a real hit.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Schlagzeuger": {
+    "ex": [
+      {
+        "de": "Der Schlagzeuger der Band ist erst sechzehn.",
+        "en": "The band's drummer is only sixteen.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie sucht einen neuen Schlagzeuger.",
+        "en": "She is looking for a new drummer.",
         "lvl": "B2"
       }
     ]
@@ -18128,6 +18156,20 @@
       {
         "de": "Verbrennt die Leiche.",
         "en": "Burn the body.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Leichtathletik": {
+    "ex": [
+      {
+        "de": "Leichtathletik ist ihre große Leidenschaft.",
+        "en": "Athletics is her great passion.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bei der Weltmeisterschaft in der Leichtathletik gewann sie Gold.",
+        "en": "She won gold at the World Athletics Championships.",
         "lvl": "B2"
       }
     ]
@@ -35094,6 +35136,20 @@
       {
         "de": "Es ist viel Geld zusammengekommen.",
         "en": "A lot of money has been raised.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zusammenpassen": {
+    "ex": [
+      {
+        "de": "Die Farben passen gut zusammen.",
+        "en": "The colours go well together.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die beiden passen einfach nicht zusammen.",
+        "en": "The two of them just aren't right for each other.",
         "lvl": "B2"
       }
     ]

@@ -23723,6 +23723,20 @@
       }
     ]
   },
+  "voc:B1:die Eingangstür": {
+    "ex": [
+      {
+        "de": "Die Eingangstür ist abgeschlossen.",
+        "en": "The front door is locked.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir treffen uns vor der Eingangstür.",
+        "en": "We'll meet in front of the entrance.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Einheit": {
     "def": "A single complete thing; also a group within an army.",
     "ex": [

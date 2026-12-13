@@ -213,6 +213,20 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 21 tokens. Four were taken from old cards, all correctly: split
     forms of *hergeben* and *auffliegen*.
   - 12,724 word cards.
+- **Batch 16:** 82 drafted: the same draw's adjectives and adverbs, and its tail
+  down to 2.776 per million. **81 landed.**
+  - Each candidate was first checked against the current matcher. The check flags a
+    headword that already resolves to a card (*Gefährte*), and a verb whose stem is
+    a carded adjective or the reverse (*schrillen*/*schrill*). Nothing collided.
+  - *Sportstätte* was dropped: it has no de.wiktionary page.
+  - *Kosmos* and *Magnet* lost `sameAsGerman`. *Leichtathletik*'s example had used a
+    hyphenated compound.
+  - The conjugator gets tables for three verbs it reported reliable and got wrong.
+    *stilllegen* and *umkippen* are separable but came out inseparable
+    (*gestilllegt*, *umkippt*). *misslingen* is strong but came out weak.
+  - Ownership moved 14 tokens. Three were taken from old cards, all correctly: split
+    forms of *zusammenpassen*.
+  - 12,805 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
