@@ -227,6 +227,21 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 14 tokens. Three were taken from old cards, all correctly: split
     forms of *zusammenpassen*.
   - 12,805 word cards.
+- **Batch 17:** 96 drafted from the next draw (2.776 down to 2.554 per million): most
+  of its verbs, and its nouns down to 2.610. **93 landed.**
+  - *Notierung* and *Endstand* were dropped: neither has a de.wiktionary page.
+  - *ausarbeiten* was drafted again and held again. Ownership showed it taking
+    *arbeiten* in «von zu Hause aus», as it did on 2026-11-23 (BACKLOG). The candidate
+    check now also flags a term that LESSONS or CHANGELOG names.
+  - The gate read *brüten*'s gloss as German because of "with 'über'". *durchtrennen*
+    states the inseparable verb's IPA, because its page has both.
+  - The conjugator gets tables for four verbs it reported reliable and got wrong.
+    *aufweichen* is weak but took *weichen*'s *wich*. *trügen* is strong but came out
+    weak. *näherbringen* and *daherkommen* are separable but came out inseparable.
+  - The width test's browser count was measured again: 2,198 over 12,898 word cards.
+    The estimate is still 1.34× the browser.
+  - Ownership moved 22 tokens, none of them from an old card.
+  - 12,898 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

@@ -66,17 +66,18 @@ describe('the table against the corpus', () => {
 
   it('finds the long words it exists for', () => {
     // At the feed's 59.5px (text-6xl at a 17px root, 2026-11-26) on a 342pt
-    // measure, a run over 5.75em does not fit. The browser counted 2,105 (the probe's
-    // measure at 59.5px, 2026-12-13, over 12,445 word cards: production's 11,739 and the
-    // 529 new headwords the estimate puts within 70% of the line; 2,014 on 2026-12-12
-    // over 11,981; 1,920 on 2026-11-26, and Fraunces at 46.75px was 758). The estimate
-    // errs wide by design, and at this size by more than it did: one table serves
-    // 24–60px, MARGIN is set for the widest end (24px, +3%), and at 60px the face draws
-    // 6% under the table — so the estimate counts 2,821, and a word near the line is
-    // set up to ~9% smaller than it could be. Never fewer than the browser, and under
-    // 1.4× of it (1.34× both times). The browser's count grows with the corpus: when
-    // this fails on growth alone, measure it again.
-    const BROWSER = 2105;
+    // measure, a run over 5.75em does not fit. The browser counted 2,198 (the probe's
+    // measure at 59.5px, 2026-12-13, over 12,898 word cards: production's 11,739 and the
+    // new headwords the estimate puts within 70% of the line, 529 measured at 12,445 and
+    // 323 since; 2,105 at 12,445; 2,014 on 2026-12-12 over 11,981; 1,920 on 2026-11-26,
+    // and Fraunces at 46.75px was 758). The estimate errs wide by design, and at this
+    // size by more than it did: one table serves 24–60px, MARGIN is set for the widest
+    // end (24px, +3%), and at 60px the face draws 6% under the table — so the estimate
+    // counts 2,949, and a word near the line is set up to ~9% smaller than it could be.
+    // Never fewer than the browser, and under 1.4× of it (1.34× each time). The
+    // browser's count grows with the corpus: when this fails on growth alone, measure
+    // it again.
+    const BROWSER = 2198;
     const over = terms.filter((t) => widestRun(t) > 342 / 59.5).length;
     expect(over).toBeGreaterThanOrEqual(BROWSER);
     expect(over).toBeLessThan(BROWSER * 1.4);

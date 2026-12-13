@@ -7597,6 +7597,20 @@
       }
     ]
   },
+  "voc:B1:das Osterei": {
+    "ex": [
+      {
+        "de": "Die Kinder suchen Ostereier im Garten.",
+        "en": "The children are looking for Easter eggs in the garden.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir bemalen Ostereier.",
+        "en": "We're painting Easter eggs.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Outfit": {
     "def": "outfit (set of clothing)",
     "ex": [
@@ -12262,6 +12276,20 @@
         "de": "Der Trainer hat großen Einfluss auf die jungen Spieler.",
         "en": "The coach has a great influence on the young players.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:der Einkaufswagen": {
+    "ex": [
+      {
+        "de": "Ich hole schnell einen Einkaufswagen.",
+        "en": "I'll just get a shopping trolley.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Einkaufswagen ist schon voll.",
+        "en": "The trolley is already full.",
+        "lvl": "B1"
       }
     ]
   },

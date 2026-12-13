@@ -1,0 +1,18 @@
+[
+  {
+    "id": "voc:C1:die Influenza",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Influenza"
+  },
+  {
+    "id": "voc:C1:das Strafrecht",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Strafrecht"
+  }
+]
