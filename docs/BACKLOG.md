@@ -120,7 +120,10 @@
 >    de.wiktionary-only pool** before Phase 4. · M
 > 9. **Phase 1 batches:** ~3,750 more cards from the ≥1 per million band, about 75
 >    batches, now free to pass 12,000 word cards. The next candidates start below
->    *Protagonist* in the sorted pool. Use the full landing order, with `fetch-plurals`
+>    3.942 per million in the sorted pool, after *Schleuser* (batch 10, 2026-12-13).
+>    What remains above that line was passed over on purpose: English loans,
+>    demonyms, regional adjectives, participles, adjectival nouns, and words with no
+>    de.wiktionary page. Use the full landing order, with `fetch-plurals`
 >    after `--write`, and read every ownership line. · XL
 > 10. **Three shipped cards carry another word's IPA:**
 >     - *umgehen mit + D* has /ˈzuːdl̩n/, which is *sudeln*'s;
