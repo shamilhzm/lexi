@@ -985,6 +985,20 @@
       }
     ]
   },
+  "voc:B1:abmelden": {
+    "ex": [
+      {
+        "de": "Ich muss mein Auto abmelden.",
+        "en": "I have to deregister my car.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie meldete sich vom Kurs ab.",
+        "en": "She withdrew from the course.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:abnehmen": {
     "def": "separable: ich nehme … ab",
     "ex": [
@@ -50215,6 +50229,20 @@
         "de": "Allein kommt sie nicht mehr zurecht.",
         "en": "She can no longer manage on her own.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:zurückbekommen": {
+    "ex": [
+      {
+        "de": "Ich habe mein Geld zurückbekommen.",
+        "en": "I got my money back.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wann bekomme ich das Buch zurück?",
+        "en": "When will I get the book back?",
+        "lvl": "B1"
       }
     ]
   },

@@ -222,6 +222,8 @@ const TABLE: Record<string, Entry> = {
   // separable and came out unsplit.
   erlöschen: { praesens: six('erlösche','erlischst','erlischt','erlöschen','erlöscht','erlöschen'), praeteritum: six('erlosch','erloschst','erlosch','erloschen','erloscht','erloschen'), partizip: 'erloschen', aux: 'sein' },
   gleichsetzen: { praesens: six('setze gleich','setzt gleich','setzt gleich','setzen gleich','setzt gleich','setzen gleich'), praeteritum: six('setzte gleich','setztest gleich','setzte gleich','setzten gleich','setztet gleich','setzten gleich'), partizip: 'gleichgesetzt', aux: 'haben' },
+  // *kundtun* is separable *tun* and came out as a weak, unsplit verb (*kundtute*).
+  kundtun: { praesens: six('tue kund','tust kund','tut kund','tun kund','tut kund','tun kund'), praeteritum: six('tat kund','tatest kund','tat kund','taten kund','tatet kund','taten kund'), partizip: 'kundgetan', aux: 'haben' },
   wiederwählen: { praesens: six('wähle wieder','wählst wieder','wählt wieder','wählen wieder','wählt wieder','wählen wieder'), praeteritum: six('wählte wieder','wähltest wieder','wählte wieder','wählten wieder','wähltet wieder','wählten wieder'), partizip: 'wiedergewählt', aux: 'haben' },
   standhalten: { praesens: six('halte stand','hältst stand','hält stand','halten stand','haltet stand','halten stand'), praeteritum: six('hielt stand','hieltst stand','hielt stand','hielten stand','hieltet stand','hielten stand'), partizip: 'standgehalten', aux: 'haben' },
   lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },

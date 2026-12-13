@@ -1,0 +1,66 @@
+[
+  {
+    "id": "voc:C1:das Unwesen",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Unwesen"
+  },
+  {
+    "id": "voc:C1:der Elan",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Elan"
+  },
+  {
+    "id": "voc:C1:der Ökostrom",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Ökostrom"
+  },
+  {
+    "id": "voc:C1:das Innenleben",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Innenleben"
+  },
+  {
+    "id": "voc:C1:der Hohn",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Hohn"
+  },
+  {
+    "id": "voc:C1:die Schlucht",
+    "expect": {
+      "plural": "die Schluchten / die Schlüchte"
+    },
+    "plural": "die Schluchten",
+    "src": "de.wiktionary.org/wiki/Schlucht (Anmerkung: Plural 2, Schlüchte, ist dichterisch)"
+  },
+  {
+    "id": "voc:C1:das Einzelteil",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Einzelteile",
+    "src": "de.wiktionary.org/wiki/Einzelteil (Nominativ Plural: Einzelteile; the page attests das and der, and the card is das)"
+  },
+  {
+    "id": "voc:C1:das Gros",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Gros",
+    "src": "de.wiktionary.org/wiki/Gros (the entry for der große Teil einer Anzahl, /ɡʁoː/: Nominativ Plural Gros; Grosse belongs to the homograph zwölf Dutzend)"
+  }
+]

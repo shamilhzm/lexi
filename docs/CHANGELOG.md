@@ -282,6 +282,24 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     another card's form.
   - Ownership moved 6 tokens, none of them from an old card.
   - 13,138 word cards.
+- **Batch 21:** 92 drafted from the next draw (2.332 down to 2.165 per million): its
+  verbs and the first of its nouns. **87 landed.**
+  - *anpfeifen*, *anraten*, *hinauslaufen* and *Blickfang* were dropped: none has a
+    de.wiktionary page. *Allerheiligen* was dropped because its page states no gender.
+  - Some candidates were left out before drafting. *anheuern* and *angelangen* have
+    base stems that are other words' forms (*heuer*, *gelang*). *verweben*'s strong
+    past would need a ruling of its own.
+  - *Gros* states its IPA, /ɡʁoː/. The gate had copied /ɡʁɔs/ from the homograph
+    *zwölf Dutzend* on the same page. Its plural, *die Gros*, is cited from its own
+    entry.
+  - *Einzelteil* and *Gros* state their gender. *Populist* sets `sameAsGerman`.
+    *überführen* states the inseparable verb's IPA. *Schlucht* keeps only *die
+    Schluchten*, because its page calls *Schlüchte* poetic.
+  - The conjugator gets a table for *kundtun*. It is separable *tun* and came out
+    weak and unsplit.
+  - Ownership moved 34 tokens. Eight came from old cards, all correctly: split forms
+    of *zurückbekommen*, *zurückbleiben* and *vorbringen*.
+  - 13,225 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

@@ -386407,5 +386407,2354 @@
     ],
     "field": "Politics",
     "kind": "word"
+  },
+  {
+    "id": "voc:C1:auslesen",
+    "term": "auslesen",
+    "en": "to read out (data); to finish reading (a book)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌleːzn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Programm liest die Daten aus.",
+        "en": "The software reads out the data.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Hast du das Buch schon ausgelesen?",
+        "en": "Have you finished the book yet?",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Digital World & Technology",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:überstellen",
+    "term": "überstellen",
+    "en": "to transfer, hand over (a prisoner)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "yːbɐˈʃtɛlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Behörden wollen den Verdächtigen an die USA überstellen.",
+        "en": "The authorities want to hand the suspect over to the US.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Man wird ihn morgen in ein anderes Gefängnis überstellen.",
+        "en": "He will be transferred to another prison tomorrow.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:verzweifeln",
+    "term": "verzweifeln",
+    "en": "to despair",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈt͡svaɪ̯fl̩n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie verzweifelte an der Bürokratie.",
+        "en": "She despaired of the bureaucracy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Man könnte an dieser Welt verzweifeln.",
+        "en": "This world could drive you to despair.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:zurückbekommen",
+    "term": "zurückbekommen",
+    "en": "to get back",
+    "pos": "verb",
+    "level": "B1",
+    "gender": null,
+    "plural": null,
+    "ipa": "t͡suˈʁʏkbəˌkɔmən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ich habe mein Geld zurückbekommen.",
+        "en": "I got my money back.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wann bekomme ich das Buch zurück?",
+        "en": "When will I get the book back?",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Shopping & Quantities",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:brummen",
+    "term": "brummen",
+    "en": "to hum, buzz, growl; (of the economy) to boom",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈbʁʊmən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Kühlschrank brummt laut.",
+        "en": "The fridge is humming loudly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Wirtschaft brummt.",
+        "en": "The economy is booming.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Economy & Markets",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:einhauchen",
+    "term": "einhauchen",
+    "en": "to breathe (life) into",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaɪ̯nˌhaʊ̯xn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der neue Trainer soll der Mannschaft neues Leben einhauchen.",
+        "en": "The new coach is supposed to breathe new life into the team.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Renovierung wird dem alten Haus neues Leben einhauchen.",
+        "en": "The renovation will breathe new life into the old house.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Idioms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:erachten",
+    "term": "erachten",
+    "en": "to consider, deem",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ɛɐ̯ˈʔaxtn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir erachten diese Maßnahme als notwendig.",
+        "en": "We consider this measure necessary.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Gericht erachtete die Klage für unbegründet.",
+        "en": "The court deemed the claim unfounded.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Opinion",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:abbringen",
+    "term": "abbringen",
+    "en": "to dissuade (from), put off",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈapˌbʁɪŋən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Niemand konnte ihn von seinem Plan abbringen.",
+        "en": "No one could talk him out of his plan.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Lass dich nicht vom Weg abbringen!",
+        "en": "Don't let yourself be put off course!",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:quittieren",
+    "term": "quittieren",
+    "en": "to sign for, give a receipt for; to respond to (with)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "kvɪˈtiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Bitte quittieren Sie den Empfang.",
+        "en": "Please sign for receipt.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Publikum quittierte die Rede mit Applaus.",
+        "en": "The audience responded to the speech with applause.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Administration",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:überführen",
+    "term": "überführen",
+    "en": "to prove guilty, convict",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˌyːbɐˈfyːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Polizei konnte den Täter überführen.",
+        "en": "The police were able to prove the culprit guilty.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Eine Speichelprobe soll den Mörder überführen.",
+        "en": "A saliva sample is meant to convict the murderer.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:veräußern",
+    "term": "veräußern",
+    "en": "to sell, dispose of",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈʔɔɪ̯sɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Firma will ihre Immobilien veräußern.",
+        "en": "The company wants to sell off its property.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Anteile wurden an einen Investor veräußert.",
+        "en": "The shares were sold to an investor.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Economy & Markets",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:verewigen",
+    "term": "verewigen",
+    "en": "to immortalise; (reflexive) to leave one's mark",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "fɛɐ̯ˈʔeːvɪɡn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Künstler verewigte die Stadt in seinen Bildern.",
+        "en": "The artist immortalised the town in his paintings.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Am Ende verewigten sich die Spieler im Gästebuch.",
+        "en": "At the end the players left their names in the guest book.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Visual Arts",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:vorbringen",
+    "term": "vorbringen",
+    "en": "to put forward, raise (an argument)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈfoːɐ̯ˌbʁɪŋən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er brachte gute Argumente vor.",
+        "en": "He put forward good arguments.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Verteidigung hat neue Beweise vorgebracht.",
+        "en": "The defence has put forward new evidence.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:zurückbleiben",
+    "term": "zurückbleiben",
+    "en": "to stay behind; to fall short (of)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "t͡suˈʁʏkˌblaɪ̯bn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Kinder blieben zu Hause zurück.",
+        "en": "The children stayed behind at home.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Zahlen bleiben hinter den Erwartungen zurück.",
+        "en": "The figures are falling short of expectations.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:dagegenhalten",
+    "term": "dagegenhalten",
+    "en": "to counter, push back",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "daˈɡeːɡn̩ˌhaltn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Man muss entschieden dagegenhalten.",
+        "en": "You have to push back firmly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Opposition will dagegenhalten.",
+        "en": "The opposition wants to fight back.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Political Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:einwenden",
+    "term": "einwenden",
+    "en": "to object",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaɪ̯nˌvɛndn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Dagegen kann man nichts einwenden.",
+        "en": "No one can object to that.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Man könnte einwenden, dass es zu teuer ist.",
+        "en": "One could object that it's too expensive.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:anfreunden",
+    "term": "anfreunden",
+    "en": "(reflexive) to make friends; to warm (to an idea)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌfʁɔɪ̯ndn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mit dem Gedanken kann ich mich nicht anfreunden.",
+        "en": "I can't warm to the idea.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kinder werden sich schnell anfreunden.",
+        "en": "The children will soon make friends.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Social life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:imitieren",
+    "term": "imitieren",
+    "en": "to imitate",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "imiˈtiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er imitiert gern seinen Lehrer.",
+        "en": "He likes imitating his teacher.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Vogel kann Stimmen imitieren.",
+        "en": "The bird can imitate voices.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Music & Theatre",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:legitimieren",
+    "term": "legitimieren",
+    "en": "to legitimise; to justify",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "leɡitiˈmiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Wahl legitimiert die neue Regierung.",
+        "en": "The election legitimises the new government.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Gewalt lässt sich dadurch nicht legitimieren.",
+        "en": "Violence can't be justified like that.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Political Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:mitdenken",
+    "term": "mitdenken",
+    "en": "to think for oneself, think ahead",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈmɪtˌdɛŋkn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Unsere Mitarbeiter denken mit.",
+        "en": "Our staff think for themselves.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Danke, dass du mitgedacht hast!",
+        "en": "Thanks for thinking ahead!",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Working Life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:munkeln",
+    "term": "munkeln",
+    "en": "to rumour, whisper",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈmʊŋkl̩n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Man munkelt, dass er zurücktritt.",
+        "en": "Rumour has it that he's resigning.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Dorf wurde schon lange gemunkelt.",
+        "en": "There had long been rumours in the village.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:umschalten",
+    "term": "umschalten",
+    "en": "to switch (over)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʊmˌʃaltn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Kannst du bitte auf den anderen Sender umschalten?",
+        "en": "Can you switch over to the other channel, please?",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Ampel wird gleich auf Grün umschalten.",
+        "en": "The lights are about to change to green.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Digital World & Technology",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:abgrenzen",
+    "term": "abgrenzen",
+    "en": "to mark off; (reflexive) to distance oneself",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈapˌɡʁɛnt͡sn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Partei grenzt sich klar von Extremisten ab.",
+        "en": "The party distances itself clearly from extremists.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ein Zaun grenzt das Grundstück ab.",
+        "en": "A fence marks off the property.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Political Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:besingen",
+    "term": "besingen",
+    "en": "to sing of, celebrate in song",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "bəˈzɪŋən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Viele Dichter haben den Rhein besungen.",
+        "en": "Many poets have sung of the Rhine.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Lied besingt die Liebe.",
+        "en": "The song celebrates love.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Literature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:bezichtigen",
+    "term": "bezichtigen",
+    "en": "to accuse (of)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "bəˈt͡sɪçtɪɡn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Man bezichtigte ihn des Diebstahls.",
+        "en": "He was accused of theft.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie bezichtigt ihren Chef der Lüge.",
+        "en": "She accuses her boss of lying.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:duellieren",
+    "term": "duellieren",
+    "en": "(reflexive) to fight a duel; to go head to head",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "duɛˈliːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Früher duellierten sich Adlige mit Degen.",
+        "en": "Nobles used to fight duels with swords.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die beiden Kandidaten duellierten sich im Fernsehen.",
+        "en": "The two candidates went head to head on TV.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Sport",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:exponieren",
+    "term": "exponieren",
+    "en": "to expose; (reflexive) to stick one's neck out",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ɛkspoˈniːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mit dieser Aussage hat er sich stark exponiert.",
+        "en": "He really stuck his neck out with that statement.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Hütte liegt sehr exponiert auf dem Berg.",
+        "en": "The hut is very exposed on the mountain.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:funkeln",
+    "term": "funkeln",
+    "en": "to sparkle, twinkle",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈfʊŋkl̩n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Sterne funkeln am Himmel.",
+        "en": "The stars are twinkling in the sky.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ihre Augen funkelten vor Freude.",
+        "en": "Her eyes sparkled with joy.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Landscape & nature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:kundtun",
+    "term": "kundtun",
+    "en": "to make known, express",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈkʊnttuːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er tat seine Meinung offen kund.",
+        "en": "He made his opinion known openly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Regierung will ihre Pläne bald kundtun.",
+        "en": "The government wants to announce its plans soon.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:lackieren",
+    "term": "lackieren",
+    "en": "to paint, varnish (a car, nails)",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "laˈkiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie lackiert sich die Nägel.",
+        "en": "She's painting her nails.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Auto wurde neu lackiert.",
+        "en": "The car has been resprayed.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Everyday Life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:manifestieren",
+    "term": "manifestieren",
+    "en": "(reflexive) to manifest itself, show",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "manifɛsˈtiːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Krankheit manifestiert sich erst im Alter.",
+        "en": "The disease only manifests itself in old age.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Protest manifestierte sich auf der Straße.",
+        "en": "The protest took to the streets.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:nachempfinden",
+    "term": "nachempfinden",
+    "en": "to understand, empathise with; to model on",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈnaːxʔɛmˌp͡fɪndn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ich kann deine Enttäuschung gut nachempfinden.",
+        "en": "I can well understand your disappointment.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Saal ist einem antiken Tempel nachempfunden.",
+        "en": "The hall is modelled on an ancient temple.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:nachstellen",
+    "term": "nachstellen",
+    "en": "to reconstruct, re-enact; to stalk",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈnaːxˌʃtɛlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Polizei stellte den Unfall nach.",
+        "en": "The police reconstructed the accident.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er stellt ihr seit Monaten nach.",
+        "en": "He has been stalking her for months.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:sponsern",
+    "term": "sponsern",
+    "en": "to sponsor",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʃpɔnzɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Eine Bank sponsert das Turnier.",
+        "en": "A bank is sponsoring the tournament.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Verein wird von lokalen Firmen gesponsert.",
+        "en": "The club is sponsored by local firms.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Sport",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:sprinten",
+    "term": "sprinten",
+    "en": "to sprint",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈʃpʁɪntn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er sprintete zum Bus.",
+        "en": "He sprinted to the bus.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie sprintet die hundert Meter in elf Sekunden.",
+        "en": "She runs the hundred metres in eleven seconds.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Sport",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B1:abmelden",
+    "term": "abmelden",
+    "en": "to deregister, cancel; (reflexive) to sign out, withdraw",
+    "pos": "verb",
+    "level": "B1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈapˌmɛldn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ich muss mein Auto abmelden.",
+        "en": "I have to deregister my car.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie meldete sich vom Kurs ab.",
+        "en": "She withdrew from the course.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Administration",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:zusammenrücken",
+    "term": "zusammenrücken",
+    "en": "to move closer together; to pull together",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "t͡suˈzamənˌʁʏkn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Können wir ein bisschen zusammenrücken?",
+        "en": "Can we move up a bit?",
+        "lvl": "C1"
+      },
+      {
+        "de": "In der Krise muss die Gesellschaft zusammenrücken.",
+        "en": "In the crisis society has to pull together.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Social life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:belächeln",
+    "term": "belächeln",
+    "en": "to smile at (condescendingly), scoff at",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "bəˈlɛçl̩n",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Anfangs wurde seine Idee belächelt.",
+        "en": "At first people smiled at his idea.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Experten belächeln den Plan.",
+        "en": "The experts scoff at the plan.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Opinion",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:aufkochen",
+    "term": "aufkochen",
+    "en": "to bring to the boil; to come to the boil",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯fˌkɔxn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Milch kurz aufkochen lassen.",
+        "en": "Bring the milk briefly to the boil.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Suppe kocht gleich auf.",
+        "en": "The soup is about to come to the boil.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Food & drink",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Theologe",
+    "term": "der Theologe",
+    "en": "theologian",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Theologen",
+    "ipa": "teoˈloːɡə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Theologe schrieb über den Glauben.",
+        "en": "The theologian wrote about faith.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Theologen streiten über die Auslegung.",
+        "en": "Theologians argue about the interpretation.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Religion",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Unwesen",
+    "term": "das Unwesen",
+    "en": "(of criminals) mischief, menace",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "ˈʊnˌveːzn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In der Stadt treibt ein Dieb sein Unwesen.",
+        "en": "A thief is up to no good in the town.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Betrüger treiben im Internet ihr Unwesen.",
+        "en": "Fraudsters are making mischief online.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Idioms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Verlosung",
+    "term": "die Verlosung",
+    "en": "draw, raffle",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Verlosungen",
+    "ipa": "fɛɐ̯ˈloːzʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Bei der Verlosung gewann er ein Fahrrad.",
+        "en": "He won a bike in the draw.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Verlosung findet am Freitag statt.",
+        "en": "The draw takes place on Friday.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Free time",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Wasserwerfer",
+    "term": "der Wasserwerfer",
+    "en": "water cannon",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Wasserwerfer",
+    "ipa": "ˈvasɐˌvɛʁfɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Polizei setzte Wasserwerfer ein.",
+        "en": "The police used water cannon.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ein Wasserwerfer fuhr vor dem Parlament auf.",
+        "en": "A water cannon took up position in front of parliament.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Wiedergutmachung",
+    "term": "die Wiedergutmachung",
+    "en": "reparation, compensation, amends",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Wiedergutmachungen",
+    "ipa": "ˌviːdɐˈɡuːtˌmaxʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Opfer fordern Wiedergutmachung.",
+        "en": "The victims are demanding reparation.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Als Wiedergutmachung lud er sie zum Essen ein.",
+        "en": "To make amends he invited her to dinner.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Zöllner",
+    "term": "der Zöllner",
+    "en": "customs officer",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Zöllner",
+    "ipa": "ˈt͡sœlnɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Zöllner kontrollierte das Gepäck.",
+        "en": "The customs officer checked the luggage.",
+        "lvl": "C1"
+      },
+      {
+        "de": "An der Grenze warteten zwei Zöllner.",
+        "en": "Two customs officers were waiting at the border.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Travel",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Abschreckung",
+    "term": "die Abschreckung",
+    "en": "deterrence, deterrent",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Abschreckungen",
+    "ipa": "ˈapˌʃʁɛkʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Atomwaffen dienen der Abschreckung.",
+        "en": "The nuclear weapons serve as a deterrent.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Hohe Strafen sollen zur Abschreckung dienen.",
+        "en": "Heavy penalties are meant to act as a deterrent.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Military concepts",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Biologe",
+    "term": "der Biologe",
+    "en": "biologist",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Biologen",
+    "ipa": "bioˈloːɡə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Biologen untersuchen das Verhalten der Wölfe.",
+        "en": "The biologists are studying the wolves' behaviour.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er arbeitet als Biologe im Nationalpark.",
+        "en": "He works as a biologist in the national park.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Science",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Blindgänger",
+    "term": "der Blindgänger",
+    "en": "unexploded bomb, dud",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Blindgänger",
+    "ipa": "ˈblɪntˌɡɛŋɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "In der Baugrube wurde ein Blindgänger gefunden.",
+        "en": "An unexploded bomb was found in the excavation.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Blindgänger aus dem Zweiten Weltkrieg wurde entschärft.",
+        "en": "The unexploded Second World War bomb was defused.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Military concepts",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Bösewicht",
+    "term": "der Bösewicht",
+    "en": "villain, baddie",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Bösewichte / die Bösewichter",
+    "ipa": "ˈbøːzəˌvɪçt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Film spielt er den Bösewicht.",
+        "en": "He plays the villain in the film.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Am Ende wird der Bösewicht gefasst.",
+        "en": "In the end the villain is caught.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Literature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Einzelteil",
+    "term": "das Einzelteil",
+    "en": "component, (individual) part",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Einzelteile",
+    "ipa": "ˈaɪ̯nt͡sl̩ˌtaɪ̯l",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er nahm den Motor in seine Einzelteile auseinander.",
+        "en": "He took the engine apart.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Einzelteile werden in China hergestellt.",
+        "en": "The parts are made in China.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Technology",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Elan",
+    "term": "der Elan",
+    "en": "verve, energy",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "nur Singular",
+    "ipa": "eˈlaːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie ging mit viel Elan an die Arbeit.",
+        "en": "She set to work with great energy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Nach der Pause fehlte der Elan.",
+        "en": "After the break the energy was missing.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Gros",
+    "term": "das Gros",
+    "en": "the bulk, the majority",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Gros",
+    "ipa": "ɡʁoː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Gros der Bevölkerung ist dafür.",
+        "en": "The bulk of the population is in favour.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Gros der Arbeit ist erledigt.",
+        "en": "Most of the work is done.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Abstract",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Hirte",
+    "term": "der Hirte",
+    "en": "shepherd, herdsman",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Hirten",
+    "ipa": "ˈhɪʁtə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Hirte zog mit seinen Schafen über die Wiese.",
+        "en": "The shepherd moved across the meadow with his sheep.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ein Hirte bewacht die Herde.",
+        "en": "A shepherd watches over the flock.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Farm",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Intrige",
+    "term": "die Intrige",
+    "en": "intrigue, scheme",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Intrigen",
+    "ipa": "ɪnˈtʁiːɡə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er wurde Opfer einer Intrige.",
+        "en": "He fell victim to a scheme.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Am Hof gab es ständig Intrigen.",
+        "en": "There was constant intrigue at court.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Politics",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Mitgründer",
+    "term": "der Mitgründer",
+    "en": "co-founder",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Mitgründer",
+    "ipa": "ˈmɪtˌɡʁʏndɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er ist Mitgründer der Firma.",
+        "en": "He is the co-founder of the company.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Mitgründer verkauften ihre Anteile.",
+        "en": "The co-founders sold their shares.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Business & Workplace",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Ökostrom",
+    "term": "der Ökostrom",
+    "en": "green electricity",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "nur Singular",
+    "ipa": "ˈøːkoˌʃtʁoːm",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir beziehen nur Ökostrom.",
+        "en": "We only buy green electricity.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Anteil von Ökostrom steigt.",
+        "en": "The share of green electricity is rising.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Energy & Resources",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Populist",
+    "term": "der Populist",
+    "en": "populist",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Populisten",
+    "ipa": "popuˈlɪst",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Populisten haben einfache Antworten.",
+        "en": "Populists have simple answers.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Populist gewann die Wahl.",
+        "en": "The populist won the election.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Political Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Referenz",
+    "term": "die Referenz",
+    "en": "reference; homage",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Referenzen",
+    "ipa": "ʁefəˈʁɛnt͡s",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Haben Sie Referenzen von früheren Arbeitgebern?",
+        "en": "Do you have references from previous employers?",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Film ist eine Referenz an die Siebzigerjahre.",
+        "en": "The film is a homage to the seventies.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Working Life",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Tücke",
+    "term": "die Tücke",
+    "en": "malice; snag, pitfall",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Tücken",
+    "ipa": "ˈtʏkə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das ist die Tücke des Objekts.",
+        "en": "That's the perversity of inanimate objects.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Strecke hat ihre Tücken.",
+        "en": "The course has its pitfalls.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Idioms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Verfechter",
+    "term": "der Verfechter",
+    "en": "advocate, champion",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Verfechter",
+    "ipa": "fɛɐ̯ˈfɛçtɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er ist ein Verfechter der Pressefreiheit.",
+        "en": "He is a champion of press freedom.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Verfechter der Reform sehen darin eine Chance.",
+        "en": "Advocates of the reform see it as an opportunity.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Political Language",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Benziner",
+    "term": "der Benziner",
+    "en": "petrol car",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Benziner",
+    "ipa": "bɛnˈt͡siːnɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir fahren einen Benziner.",
+        "en": "We drive a petrol car.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Neue Benziner dürfen bald nicht mehr verkauft werden.",
+        "en": "New petrol cars will soon no longer be allowed on sale.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Transport & Mobility",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Aggressivität",
+    "term": "die Aggressivität",
+    "en": "aggressiveness, aggression",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Aggressivitäten",
+    "ipa": "aɡʁɛsiviˈtɛːt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Aggressivität im Straßenverkehr nimmt zu.",
+        "en": "Aggression on the roads is increasing.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Hund zeigte keine Aggressivität.",
+        "en": "The dog showed no aggression.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Endeffekt",
+    "term": "der Endeffekt",
+    "en": "end result; in the end (in a set phrase)",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Endeffekte",
+    "ipa": "ˈɛntʔɛˌfɛkt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Im Endeffekt hat es sich gelohnt.",
+        "en": "In the end it was worth it.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Endeffekt zahlt der Kunde.",
+        "en": "In the end the customer pays.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Idioms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Geflügel",
+    "term": "das Geflügel",
+    "en": "poultry",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Geflügel",
+    "ipa": "ɡəˈflyːɡl̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir essen kein Geflügel.",
+        "en": "We don't eat poultry.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Geflügel wird im Stall gehalten.",
+        "en": "The poultry is kept in the shed.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Food & drink",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Genugtuung",
+    "term": "die Genugtuung",
+    "en": "satisfaction",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Genugtuungen",
+    "ipa": "ɡəˈnuːkˌtuːʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mit Genugtuung nahm sie das Urteil auf.",
+        "en": "She received the verdict with satisfaction.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Sieg war eine späte Genugtuung.",
+        "en": "The win was a belated satisfaction.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Androhung",
+    "term": "die Androhung",
+    "en": "threat",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Androhungen",
+    "ipa": "ˈanˌdʁoːʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Unter Androhung von Gewalt erpresste er Geld.",
+        "en": "He extorted money under threat of violence.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Androhung einer Strafe zeigte Wirkung.",
+        "en": "The threat of a penalty had an effect.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Innenleben",
+    "term": "das Innenleben",
+    "en": "inner life; inner workings",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "nur Singular",
+    "ipa": "ˈɪnənˌleːbn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Roman beschreibt das Innenleben einer Frau.",
+        "en": "The novel describes a woman's inner life.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Innenleben des Computers ist kompliziert.",
+        "en": "The computer's inner workings are complicated.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Emotions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Katalysator",
+    "term": "der Katalysator",
+    "en": "catalyst; catalytic converter",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Katalysatoren",
+    "ipa": "katalyˈzaːtoːɐ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Krise wirkte als Katalysator für Reformen.",
+        "en": "The crisis acted as a catalyst for reform.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Auto hat einen Katalysator.",
+        "en": "The car has a catalytic converter.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Science",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:das Kollegium",
+    "term": "das Kollegium",
+    "en": "staff (of teachers), board",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "das",
+    "plural": "die Kollegien",
+    "ipa": "kɔˈleːɡi̯ʊm",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Kollegium traf sich zur Konferenz.",
+        "en": "The teaching staff met for a conference.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie ist neu im Kollegium.",
+        "en": "She is new on the staff.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Education",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Krug",
+    "term": "der Krug",
+    "en": "jug, pitcher; tankard",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Krüge",
+    "ipa": "kʁuːk",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Auf dem Tisch steht ein Krug Wasser.",
+        "en": "There's a jug of water on the table.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er trank einen Krug Bier.",
+        "en": "He drank a tankard of beer.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Food & drink",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Anziehungskraft",
+    "term": "die Anziehungskraft",
+    "en": "attraction, appeal; gravity",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Anziehungskräfte",
+    "ipa": "ˈant͡siːʊŋsˌkʁaft",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Stadt hat eine große Anziehungskraft auf Touristen.",
+        "en": "The city has a strong appeal for tourists.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Anziehungskraft des Mondes bewirkt die Gezeiten.",
+        "en": "The moon's gravity causes the tides.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Science",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Matsch",
+    "term": "der Matsch",
+    "en": "mud, slush",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Matsche",
+    "ipa": "mat͡ʃ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Kinder spielen im Matsch.",
+        "en": "The children are playing in the mud.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Schnee ist zu Matsch geworden.",
+        "en": "The snow has turned to slush.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Weather conditions",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Mittäter",
+    "term": "der Mittäter",
+    "en": "accomplice",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Mittäter",
+    "ipa": "ˈmɪtˌtɛːtɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Polizei sucht nach einem Mittäter.",
+        "en": "The police are looking for an accomplice.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Zwei Mittäter wurden ebenfalls verurteilt.",
+        "en": "Two accomplices were also convicted.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Legal Terms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Pfeiler",
+    "term": "der Pfeiler",
+    "en": "pillar, pier",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Pfeiler",
+    "ipa": "ˈp͡faɪ̯lɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Brücke ruht auf vier Pfeilern.",
+        "en": "The bridge rests on four piers.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Bildung ist ein Pfeiler der Demokratie.",
+        "en": "Education is a pillar of democracy.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "The Building",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Politologe",
+    "term": "der Politologe",
+    "en": "political scientist",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Politologen",
+    "ipa": "politoˈloːɡə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Politologe analysierte das Wahlergebnis.",
+        "en": "The political scientist analysed the election result.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Politologen erwarten eine knappe Wahl.",
+        "en": "Political scientists expect a close election.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Politics",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Promotion",
+    "term": "die Promotion",
+    "en": "doctorate, PhD",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Promotionen",
+    "ipa": "ˌpʁomoˈt͡si̯oːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Nach der Promotion ging sie in die Forschung.",
+        "en": "After her doctorate she went into research.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er schreibt an seiner Promotion.",
+        "en": "He is writing his doctoral thesis.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Lifelong Learning",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Raupe",
+    "term": "die Raupe",
+    "en": "caterpillar",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Raupen",
+    "ipa": "ˈʁaʊ̯pə",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Aus der Raupe wird ein Schmetterling.",
+        "en": "The caterpillar turns into a butterfly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Raupen fressen die Blätter.",
+        "en": "The caterpillars eat the leaves.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Animals",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Schlucht",
+    "term": "die Schlucht",
+    "en": "gorge, ravine",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Schluchten",
+    "ipa": "ʃlʊxt",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Der Weg führt durch eine tiefe Schlucht.",
+        "en": "The path leads through a deep gorge.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Fluss hat eine Schlucht in den Fels gegraben.",
+        "en": "The river has cut a gorge into the rock.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Landscape & nature",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Aufschrei",
+    "term": "der Aufschrei",
+    "en": "outcry",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Aufschreie",
+    "ipa": "ˈaʊ̯fˌʃʁaɪ̯",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Urteil löste einen Aufschrei aus.",
+        "en": "The verdict caused an outcry.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Aufschrei in den sozialen Medien war groß.",
+        "en": "The outcry on social media was huge.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "News Media",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Spieß",
+    "term": "der Spieß",
+    "en": "spit, skewer; spear",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Spieße",
+    "ipa": "ʃpiːs",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Das Fleisch wird am Spieß gegrillt.",
+        "en": "The meat is grilled on a spit.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Jetzt drehen wir den Spieß um.",
+        "en": "Now we turn the tables.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Idioms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Utopie",
+    "term": "die Utopie",
+    "en": "utopia; pipe dream",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Utopien",
+    "ipa": "utoˈpiː",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Eine Welt ohne Krieg ist eine Utopie.",
+        "en": "A world without war is a pipe dream.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Roman beschreibt eine Utopie.",
+        "en": "The novel describes a utopia.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Politics",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Zerschlagung",
+    "term": "die Zerschlagung",
+    "en": "breaking up, smashing",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Zerschlagungen",
+    "ipa": "t͡sɛɐ̯ˈʃlaːɡʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Opposition fordert die Zerschlagung des Konzerns.",
+        "en": "The opposition is calling for the group to be broken up.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Polizei gelang die Zerschlagung des Netzwerks.",
+        "en": "The police succeeded in smashing the network.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Economy & Markets",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Zuwanderer",
+    "term": "der Zuwanderer",
+    "en": "immigrant",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Zuwanderer",
+    "ipa": "ˈt͡suːˌvandəʁɐ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Stadt hat viele Zuwanderer aufgenommen.",
+        "en": "The town has taken in many immigrants.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Zuwanderer brauchen Sprachkurse.",
+        "en": "Immigrants need language courses.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Society",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Bewässerung",
+    "term": "die Bewässerung",
+    "en": "irrigation, watering",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Bewässerungen",
+    "ipa": "bəˈvɛsəʁʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Ohne Bewässerung wächst hier nichts.",
+        "en": "Without irrigation nothing grows here.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Bewässerung des Gartens kostet viel Wasser.",
+        "en": "Watering the garden uses a lot of water.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Farm",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Erdboden",
+    "term": "der Erdboden",
+    "en": "ground, earth",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "die Erdböden",
+    "ipa": "ˈeːɐ̯tˌboːdn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Stadt wurde dem Erdboden gleichgemacht.",
+        "en": "The town was razed to the ground.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er war wie vom Erdboden verschluckt.",
+        "en": "He had vanished into thin air.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Idioms",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:die Essstörung",
+    "term": "die Essstörung",
+    "en": "eating disorder",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "die",
+    "plural": "die Essstörungen",
+    "ipa": "ˈɛsˌʃtøːʁʊŋ",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Viele Jugendliche leiden an einer Essstörung.",
+        "en": "Many young people suffer from an eating disorder.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Klinik behandelt Essstörungen.",
+        "en": "The clinic treats eating disorders.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Mental health concepts",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:der Hohn",
+    "term": "der Hohn",
+    "en": "scorn, mockery",
+    "pos": "noun",
+    "level": "C1",
+    "gender": "der",
+    "plural": "nur Singular",
+    "ipa": "hoːn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er erntete nur Spott und Hohn.",
+        "en": "He was met with nothing but scorn and derision.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das ist der reinste Hohn!",
+        "en": "That's a complete mockery!",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Moral Judgements",
+    "kind": "word"
   }
 ]
