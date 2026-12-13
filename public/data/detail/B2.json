@@ -5061,6 +5061,20 @@
       }
     ]
   },
+  "voc:B2:das Mindesthaltbarkeitsdatum": {
+    "ex": [
+      {
+        "de": "Das Mindesthaltbarkeitsdatum ist abgelaufen.",
+        "en": "The best-before date has passed.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Achten Sie auf das Mindesthaltbarkeitsdatum.",
+        "en": "Check the best-before date.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Minimum": {
     "ex": [
       {
@@ -6620,6 +6634,20 @@
         "de": "„Insbesondere beruhen die meisten modernen Algorithmen auf mathematischen Strukturen.“",
         "en": "„In particular, most modern algorithms are based on mathematical structures.“",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B2:der Allergiker": {
+    "ex": [
+      {
+        "de": "Für Allergiker ist der Frühling schwierig.",
+        "en": "Spring is difficult for allergy sufferers.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Produkt ist auch für Allergiker geeignet.",
+        "en": "The product is also suitable for people with allergies.",
+        "lvl": "B2"
       }
     ]
   },
@@ -9707,6 +9735,20 @@
       {
         "de": "Tom zog einen Köder auf den Haken.",
         "en": "Tom put bait on the hook.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Lachs": {
+    "ex": [
+      {
+        "de": "Zum Abendessen gibt es Lachs.",
+        "en": "There's salmon for dinner.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Lachse schwimmen flussaufwärts.",
+        "en": "The salmon swim upstream.",
         "lvl": "B2"
       }
     ]
@@ -18527,6 +18569,20 @@
       }
     ]
   },
+  "voc:B2:die Meinungsverschiedenheit": {
+    "ex": [
+      {
+        "de": "Wir hatten eine kleine Meinungsverschiedenheit.",
+        "en": "We had a small disagreement.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Es gibt Meinungsverschiedenheiten über den Plan.",
+        "en": "There are differences of opinion about the plan.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Messung": {
     "ex": [
       {
@@ -20330,6 +20386,20 @@
       {
         "de": "Mit dem Fahrrad ist die Steigung anstrengend.",
         "en": "The incline is tiring on a bike.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Sternschnuppe": {
+    "ex": [
+      {
+        "de": "Wir sahen eine Sternschnuppe.",
+        "en": "We saw a shooting star.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wenn man eine Sternschnuppe sieht, darf man sich etwas wünschen.",
+        "en": "When you see a shooting star, you can make a wish.",
         "lvl": "B2"
       }
     ]

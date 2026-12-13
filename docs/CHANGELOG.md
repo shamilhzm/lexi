@@ -251,6 +251,27 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 18 tokens, none of them from an old card.
   - The build passes the budget. The card pack is 454.7 of 480 KB.
   - 12,986 word cards.
+- **Batch 19:** 98 drafted from the next draw (2.554 down to 2.332 per million): its
+  verbs and nouns. **92 landed.**
+  - *freikommen*, *Zukauf*, *Beschilderung*, *Fortbestand* and *Hintertreffen* were
+    dropped: none has a de.wiktionary page.
+  - Some candidates were left out before drafting. *queren* and *garen* have stems
+    that are cards (*quer*, *gar*). Three *Haupt-* compounds are two cards already.
+  - *anspielen* was held. Ownership showed it taking «spielte von Anfang an», where
+    *an* closes *von … an* (LESSONS).
+  - *Lachs* states its gender, because the page attests *der* and *das*. *Zander*
+    lost `sameAsGerman`. *durchwühlen* states the inseparable verb's IPA.
+    *vorhalten*'s gloss gained *hold up*, the sense of the sentence it took.
+  - Two cited plurals: *die Tierquälereien*, rare but in use, and *Beisammensein*,
+    which has none.
+  - The conjugator gets tables for two verbs it reported reliable and got wrong.
+    *erlöschen* is strong but came out weak. *gleichsetzen* is separable but came out
+    unsplit. *erlöschen*'s attested table holds two pasts. The ruling keeps *erlosch*
+    (*go out, expire*), because *erlöschte* is the old transitive.
+  - The README says 13,000+, as `publicCopy.test` requires once the count crosses it.
+  - Ownership moved 21 tokens. Six came from old cards, all correctly: split forms of
+    *fernbleiben*, *vorhalten* and *ausheben*.
+  - 13,078 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

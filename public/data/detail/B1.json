@@ -23917,6 +23917,20 @@
       }
     ]
   },
+  "voc:B1:die Eisdiele": {
+    "ex": [
+      {
+        "de": "Wir gehen in die Eisdiele.",
+        "en": "We're going to the ice-cream parlour.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Eisdiele hat im Winter geschlossen.",
+        "en": "The ice-cream parlour is closed in winter.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Eisenbahn": {
     "ex": [
       {
@@ -41568,6 +41582,20 @@
       }
     ]
   },
+  "voc:B1:mitgeben": {
+    "ex": [
+      {
+        "de": "Meine Mutter gab mir Brote für die Reise mit.",
+        "en": "My mother gave me sandwiches for the journey.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kannst du ihm den Schlüssel mitgeben?",
+        "en": "Can you give him the key to take with him?",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:mithelfen": {
     "ex": [
       {
@@ -47918,6 +47946,20 @@
       }
     ]
   },
+  "voc:B1:verschlafen": {
+    "ex": [
+      {
+        "de": "Ich habe heute verschlafen.",
+        "en": "I overslept today.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Firma hat die Digitalisierung verschlafen.",
+        "en": "The company missed the boat on digitalisation.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:verschmutzen": {
     "ex": [
       {
@@ -50207,6 +50249,20 @@
         "de": "Wer einmal fortgegangen ist, kehrt nie ganz als derselbe zurück.",
         "en": "Those who once left never return entirely the same.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:zurückschicken": {
+    "ex": [
+      {
+        "de": "Ich schicke das Paket zurück.",
+        "en": "I'm sending the parcel back.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Schuhe habe ich zurückgeschickt.",
+        "en": "I sent the shoes back.",
+        "lvl": "B1"
       }
     ]
   },

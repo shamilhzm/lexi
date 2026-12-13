@@ -46,6 +46,7 @@ export const TWO_PASTS: Record<string, string> = {
   wiegen: 'wog: *weigh*; wiegte is *rock* (a cradle)',
   weichen: 'wich: *give way*; weichte is *soften, soak*',
   schmelzen: 'schmolz: *melt*; schmelzte is the old transitive',
+  erlöschen: 'erlosch: *go out, expire*, the card\'s sense; erlöschte is the old transitive *extinguish*',
   schalten: 'schaltete: *switch*; geschalten is regional',
   falten: 'faltete: *fold*; gefalten is regional',
 };

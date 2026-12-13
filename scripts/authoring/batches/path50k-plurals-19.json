@@ -1,0 +1,58 @@
+[
+  {
+    "id": "voc:C1:die Prostitution",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Prostitution"
+  },
+  {
+    "id": "voc:C1:die Trunkenheit",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Trunkenheit"
+  },
+  {
+    "id": "voc:C1:der Trab",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Trab"
+  },
+  {
+    "id": "voc:C1:der Zugzwang",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Zugzwang"
+  },
+  {
+    "id": "voc:C1:der Judenhass",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Judenhass"
+  },
+  {
+    "id": "voc:C1:die Tierquälerei",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Tierquälereien",
+    "src": "de.wiktionary.org/wiki/Tierquälerei (Nominativ Plural: Tierquälereien; the Worttrennung marks the plural selten, rare but in use)"
+  },
+  {
+    "id": "voc:C1:das Beisammensein",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Beisammensein (Nominativ Plural: –; Worttrennung: kein Plural)"
+  }
+]

@@ -2464,8 +2464,9 @@ cannot see is a gap in the gate, not in the sentence.
 Menschen von zu Hause aus» and *machen* in «Tschüss, mach's gut!». The matcher reads any
 clause-final particle as the verb's, and *aus* closing *von … aus* or adverbial *gut*
 look exactly like one. Telling them apart is not decidable from the particle: «Ich gehe
-von einem Erfolg aus» really is *ausgehen*. **Rule:** read every "taken from an old card"
-line. When one is wrong and the matcher cannot tell, the new card waits, because two
+von einem Erfolg aus» really is *ausgehen*. *von … an* is the same trap: on 2026-12-13
+*anspielen* took «Der Neuzugang spielte von Anfang an». **Rule:** read every "taken
+from an old card" line. When one is wrong and the matcher cannot tell, the new card waits, because two
 wrong glosses in other cards' sentences cost more than one missing card.
 
 ## A theme variable Tailwind never saw is not in the CSS *(added 2026-11-26)*
