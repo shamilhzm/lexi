@@ -1,0 +1,34 @@
+[
+  {
+    "id": "voc:C1:das Uran",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Uran"
+  },
+  {
+    "id": "voc:C1:die Wiederkehr",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Wiederkehr"
+  },
+  {
+    "id": "voc:C1:das Augenzwinkern",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Augenzwinkern (Substantiv, n, Nominativ Plural: –)"
+  },
+  {
+    "id": "voc:B2:das Kupfer",
+    "expect": {
+      "plural": "die Kupfer"
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Kupfer (sense [1], the metal, is marked kPl.; the plural Kupfer belongs to [2], a copper object, and [3], a copperplate, which this card does not teach)"
+  }
+]

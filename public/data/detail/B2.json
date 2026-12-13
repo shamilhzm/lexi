@@ -911,6 +911,20 @@
       }
     ]
   },
+  "voc:B2:anpacken": {
+    "ex": [
+      {
+        "de": "Wir müssen das Problem endlich anpacken.",
+        "en": "We finally have to tackle the problem.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die neue Regierung packt die Reformen an.",
+        "en": "The new government is tackling the reforms.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:anregen": {
     "ex": [
       {
@@ -3074,6 +3088,20 @@
       }
     ]
   },
+  "voc:B2:blitzschnell": {
+    "ex": [
+      {
+        "de": "Er reagierte blitzschnell.",
+        "en": "He reacted in a flash.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Nachricht verbreitete sich blitzschnell.",
+        "en": "The news spread like wildfire.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:blocken": {
     "ex": [
       {
@@ -4750,6 +4778,20 @@
       }
     ]
   },
+  "voc:B2:das Kupfer": {
+    "ex": [
+      {
+        "de": "Die Kabel sind aus Kupfer.",
+        "en": "The cables are made of copper.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Preis für Kupfer ist gestiegen.",
+        "en": "The price of copper has risen.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Königreich": {
     "def": "A country ruled by a king or queen.",
     "ex": [
@@ -4803,6 +4845,20 @@
       {
         "de": "Das alte Lagerhaus ist jetzt ein Club.",
         "en": "The old warehouse is now a club.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Lamm": {
+    "ex": [
+      {
+        "de": "Im Frühling werden die Lämmer geboren.",
+        "en": "The lambs are born in spring.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Zu Ostern gibt es bei uns Lamm.",
+        "en": "We have lamb at Easter.",
         "lvl": "B2"
       }
     ]
@@ -11244,6 +11300,20 @@
       {
         "de": "Die Firma hat mir einen Scheck geschickt.",
         "en": "The company sent me a cheque.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Schimmel": {
+    "ex": [
+      {
+        "de": "An der Wand im Bad ist Schimmel.",
+        "en": "There is mould on the bathroom wall.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Prinz ritt auf einem Schimmel.",
+        "en": "The prince rode a white horse.",
         "lvl": "B2"
       }
     ]
@@ -29539,6 +29609,20 @@
       {
         "de": "Er hat beim Alter ein bisschen geschwindelt.",
         "en": "He fibbed a little about his age.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:schälen": {
+    "ex": [
+      {
+        "de": "Ich schäle die Kartoffeln.",
+        "en": "I'm peeling the potatoes.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Sonnenbrand schält sich meine Haut.",
+        "en": "My skin is peeling after the sunburn.",
         "lvl": "B2"
       }
     ]

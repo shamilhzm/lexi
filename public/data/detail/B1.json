@@ -12110,6 +12110,20 @@
       }
     ]
   },
+  "voc:B1:der Döner": {
+    "ex": [
+      {
+        "de": "Ich hole mir schnell einen Döner.",
+        "en": "I'm just getting a doner kebab.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Döner ist in Deutschland sehr beliebt.",
+        "en": "Doner kebabs are very popular in Germany.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Dünger": {
     "def": "fertilizer",
     "ex": [
@@ -34583,6 +34597,20 @@
       {
         "de": "Nach langer Wohnungssuche haben wir etwas gefunden.",
         "en": "After a long flat search we found something.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Wohnungstür": {
+    "ex": [
+      {
+        "de": "Er schloss die Wohnungstür ab.",
+        "en": "He locked the front door.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Vor der Wohnungstür stand ein Paket.",
+        "en": "There was a parcel outside the door.",
         "lvl": "B1"
       }
     ]

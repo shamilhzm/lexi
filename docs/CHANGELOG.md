@@ -186,6 +186,16 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 34 tokens. Four were taken from old cards, all correctly: split
     forms of *vorbeischauen* and *beilegen*.
   - 12,532 word cards.
+- **Batch 14:** 101 drafted from the rest of that draw. **98 landed.**
+  - *ausklingen*, *Kontingent* and *Verwerfung* were dropped: de.wiktionary's API
+    reports all three pages missing.
+  - *Idol* and *universal* needed `sameAsGerman`.
+  - The gate gave *Kupfer* the plural *die Kupfer*. The page marks the metal sense
+    kPl. and gives that plural to a copper object, so a cited row makes it
+    "nur Singular". *Augenzwinkern* takes "nur Singular" from the page's –.
+  - Ownership moved 34 tokens. Nine were taken from old cards, all correctly: split
+    forms of *voranschreiten*, *zurückliegen*, *bereitstehen* and *anpacken*.
+  - 12,630 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

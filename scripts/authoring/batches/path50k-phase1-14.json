@@ -1,0 +1,1671 @@
+[
+  {
+    "term": "debütieren",
+    "en": "to make one's debut",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Arts and culture",
+    "ex": [
+      {
+        "de": "Sie debütierte mit 17 an der Oper.",
+        "en": "She made her debut at the opera at 17."
+      },
+      {
+        "de": "Der junge Spieler debütiert am Samstag in der Bundesliga.",
+        "en": "The young player makes his Bundesliga debut on Saturday."
+      }
+    ]
+  },
+  {
+    "term": "einfinden",
+    "en": "(reflexive) to turn up, arrive, gather",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Social life",
+    "ex": [
+      {
+        "de": "Bitte finden Sie sich um neun Uhr im Foyer ein.",
+        "en": "Please be in the foyer at nine o'clock."
+      },
+      {
+        "de": "Zahlreiche Gäste hatten sich eingefunden.",
+        "en": "Numerous guests had gathered."
+      }
+    ]
+  },
+  {
+    "term": "erklimmen",
+    "en": "to climb, scale",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Wir erklommen den Gipfel in vier Stunden.",
+        "en": "We climbed to the summit in four hours."
+      },
+      {
+        "de": "Die Band erklimmt die Spitze der Charts.",
+        "en": "The band is climbing to the top of the charts."
+      }
+    ]
+  },
+  {
+    "term": "propagieren",
+    "en": "to advocate, promote",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Die Partei propagiert einen starken Staat.",
+        "en": "The party advocates a strong state."
+      },
+      {
+        "de": "Er propagierte eine vegane Ernährung.",
+        "en": "He promoted a vegan diet."
+      }
+    ]
+  },
+  {
+    "term": "werkeln",
+    "en": "to potter about, tinker",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Hobbies & leisure",
+    "ex": [
+      {
+        "de": "Er werkelt am Wochenende in seiner Garage.",
+        "en": "At the weekend he potters about in his garage."
+      },
+      {
+        "de": "Sie werkelt schon den ganzen Tag im Garten.",
+        "en": "She has been pottering about in the garden all day."
+      }
+    ]
+  },
+  {
+    "term": "bereitstehen",
+    "en": "to be ready, be available",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Am Bahnhof steht ein Bus für Sie bereit.",
+        "en": "A bus is waiting for you at the station."
+      },
+      {
+        "de": "Für die Gäste standen Getränke bereit.",
+        "en": "Drinks were ready for the guests."
+      }
+    ]
+  },
+  {
+    "term": "entgleisen",
+    "en": "to derail, come off the rails; to get out of hand",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Ein Güterzug ist bei Hamburg entgleist.",
+        "en": "A freight train has derailed near Hamburg."
+      },
+      {
+        "de": "Die Diskussion entgleiste völlig.",
+        "en": "The discussion got completely out of hand."
+      }
+    ]
+  },
+  {
+    "term": "ermuntern",
+    "en": "to encourage",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Persuasion & Impact",
+    "ex": [
+      {
+        "de": "Sie ermunterte ihn, sich zu bewerben.",
+        "en": "She encouraged him to apply."
+      },
+      {
+        "de": "Die Lehrerin ermuntert die Kinder zum Lesen.",
+        "en": "The teacher encourages the children to read."
+      }
+    ]
+  },
+  {
+    "term": "anpacken",
+    "en": "to tackle; to lend a hand",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Work & Colleagues",
+    "ex": [
+      {
+        "de": "Wir müssen das Problem endlich anpacken.",
+        "en": "We finally have to tackle the problem."
+      },
+      {
+        "de": "Die neue Regierung packt die Reformen an.",
+        "en": "The new government is tackling the reforms."
+      }
+    ]
+  },
+  {
+    "term": "schälen",
+    "en": "to peel; (reflexive) to peel (of skin)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Ich schäle die Kartoffeln.",
+        "en": "I'm peeling the potatoes."
+      },
+      {
+        "de": "Nach dem Sonnenbrand schält sich meine Haut.",
+        "en": "My skin is peeling after the sunburn."
+      }
+    ]
+  },
+  {
+    "term": "ausleben",
+    "en": "to live out, give free rein to",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Hobbies & leisure",
+    "ex": [
+      {
+        "de": "Im Urlaub kann er seine Leidenschaft fürs Kochen ausleben.",
+        "en": "On holiday he can indulge his passion for cooking."
+      },
+      {
+        "de": "Sie lebt ihre Kreativität in der Musik aus.",
+        "en": "She expresses her creativity in music."
+      }
+    ]
+  },
+  {
+    "term": "überbrücken",
+    "en": "to bridge (a gap); to fill (time)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Mit einem Nebenjob überbrückt sie die Zeit bis zum Studium.",
+        "en": "She is bridging the time until university with a part-time job."
+      },
+      {
+        "de": "Mit Kartenspielen überbrückten wir die Wartezeit.",
+        "en": "We passed the wait playing cards."
+      }
+    ]
+  },
+  {
+    "term": "verschanzen",
+    "en": "(reflexive) to entrench oneself; to hide (behind)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Military concepts",
+    "ex": [
+      {
+        "de": "Die Soldaten verschanzten sich im Wald.",
+        "en": "The soldiers dug in in the forest."
+      },
+      {
+        "de": "Er verschanzt sich hinter Paragrafen.",
+        "en": "He hides behind the small print."
+      }
+    ]
+  },
+  {
+    "term": "weihen",
+    "en": "to consecrate, ordain; (with dative) to dedicate to",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Religion",
+    "ex": [
+      {
+        "de": "Der Bischof weihte die neue Kirche.",
+        "en": "The bishop consecrated the new church."
+      },
+      {
+        "de": "Das Projekt war von Anfang an dem Untergang geweiht.",
+        "en": "The project was doomed from the start."
+      }
+    ]
+  },
+  {
+    "term": "voranschreiten",
+    "en": "to progress, advance",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Arbeiten sollen zügig voranschreiten.",
+        "en": "The work is to progress quickly."
+      },
+      {
+        "de": "Der Klimawandel wird weiter voranschreiten.",
+        "en": "Climate change will continue to advance."
+      }
+    ]
+  },
+  {
+    "term": "zurückliegen",
+    "en": "to be behind (in a game); to be (a time) ago",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Die Mannschaft liegt mit zwei Toren zurück.",
+        "en": "The team is two goals behind."
+      },
+      {
+        "de": "Der Unfall liegt schon zehn Jahre zurück.",
+        "en": "The accident was ten years ago."
+      }
+    ]
+  },
+  {
+    "term": "bewahrheiten",
+    "en": "(reflexive) to prove true, come true",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Knowledge & Truth",
+    "ex": [
+      {
+        "de": "Unsere Befürchtungen haben sich bewahrheitet.",
+        "en": "Our fears have proved true."
+      },
+      {
+        "de": "Das Gerücht bewahrheitete sich nicht.",
+        "en": "The rumour turned out to be false."
+      }
+    ]
+  },
+  {
+    "term": "abverlangen",
+    "en": "to demand (of someone)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Das Spiel wird den Spielern alles abverlangen.",
+        "en": "The match will demand everything of the players."
+      },
+      {
+        "de": "Die Aufgabe kann einem viel Geduld abverlangen.",
+        "en": "The task can demand a lot of patience."
+      }
+    ]
+  },
+  {
+    "term": "durchspielen",
+    "en": "to play through; to go through (scenarios)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Decisions",
+    "ex": [
+      {
+        "de": "Wir sollten alle Möglichkeiten durchspielen.",
+        "en": "We should go through all the possibilities."
+      },
+      {
+        "de": "Die Feuerwehr will den Ernstfall durchspielen.",
+        "en": "The fire brigade wants to rehearse an emergency."
+      }
+    ]
+  },
+  {
+    "term": "liebäugeln",
+    "en": "to toy with the idea (of), have one's eye on",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Decisions",
+    "ex": [
+      {
+        "de": "Er liebäugelt mit einem neuen Auto.",
+        "en": "He has his eye on a new car."
+      },
+      {
+        "de": "Die Partei liebäugelt mit einer Koalition.",
+        "en": "The party is toying with the idea of a coalition."
+      }
+    ]
+  },
+  {
+    "term": "verschlagen",
+    "en": "to take (one's breath, speech) away; to land (someone somewhere)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Idioms",
+    "ex": [
+      {
+        "de": "Das hat mir die Sprache verschlagen.",
+        "en": "That left me speechless."
+      },
+      {
+        "de": "Der Zufall hat ihn nach Berlin verschlagen.",
+        "en": "Chance landed him in Berlin."
+      }
+    ]
+  },
+  {
+    "term": "der Klimaschützer",
+    "en": "climate activist",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Climate Change",
+    "ex": [
+      {
+        "de": "Klimaschützer blockierten die Straße.",
+        "en": "Climate activists blocked the road."
+      },
+      {
+        "de": "Die Klimaschützer fordern einen schnelleren Kohleausstieg.",
+        "en": "The climate activists are calling for a faster exit from coal."
+      }
+    ]
+  },
+  {
+    "term": "das Kultusministerium",
+    "en": "ministry of education (of a German state)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "School & Education System",
+    "ex": [
+      {
+        "de": "Das Kultusministerium hat neue Lehrpläne vorgestellt.",
+        "en": "The ministry of education has presented new curricula."
+      },
+      {
+        "de": "Die Schulen warten auf eine Entscheidung des Kultusministeriums.",
+        "en": "Schools are waiting for a decision from the education ministry."
+      }
+    ]
+  },
+  {
+    "term": "das Kupfer",
+    "en": "copper",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Materials",
+    "ex": [
+      {
+        "de": "Die Kabel sind aus Kupfer.",
+        "en": "The cables are made of copper."
+      },
+      {
+        "de": "Der Preis für Kupfer ist gestiegen.",
+        "en": "The price of copper has risen."
+      }
+    ]
+  },
+  {
+    "term": "die Lilie",
+    "en": "lily",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Im Garten blühen weiße Lilien.",
+        "en": "White lilies are flowering in the garden."
+      },
+      {
+        "de": "Die Lilie ist das Wappen von Florenz.",
+        "en": "The lily is the emblem of Florence."
+      }
+    ]
+  },
+  {
+    "term": "der Pate",
+    "en": "godfather, godparent; (with 'stehen') model, inspiration",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Family",
+    "ex": [
+      {
+        "de": "Mein Onkel ist mein Pate.",
+        "en": "My uncle is my godfather."
+      },
+      {
+        "de": "Für das Gebäude stand ein Schloss Pate.",
+        "en": "A palace served as the model for the building."
+      }
+    ]
+  },
+  {
+    "term": "die Pfarrei",
+    "en": "parish",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Religion",
+    "ex": [
+      {
+        "de": "Die Pfarrei feiert ihr hundertjähriges Bestehen.",
+        "en": "The parish is celebrating its centenary."
+      },
+      {
+        "de": "Zur Pfarrei gehören drei Dörfer.",
+        "en": "Three villages belong to the parish."
+      }
+    ]
+  },
+  {
+    "term": "das Augenzwinkern",
+    "en": "wink; (with) tongue in cheek",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Communication",
+    "ex": [
+      {
+        "de": "Er sagte das mit einem Augenzwinkern.",
+        "en": "He said it with a wink."
+      },
+      {
+        "de": "Der Film erzählt die Geschichte mit Augenzwinkern.",
+        "en": "The film tells the story with tongue in cheek."
+      }
+    ]
+  },
+  {
+    "term": "der Schwarm",
+    "en": "swarm, flock, shoal; heart-throb",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Ein Schwarm Vögel flog über das Feld.",
+        "en": "A flock of birds flew over the field."
+      },
+      {
+        "de": "Er war der Schwarm aller Mädchen.",
+        "en": "All the girls had a crush on him."
+      }
+    ]
+  },
+  {
+    "term": "die Steuerhinterziehung",
+    "en": "tax evasion",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Finance & Taxes",
+    "ex": [
+      {
+        "de": "Er wurde wegen Steuerhinterziehung verurteilt.",
+        "en": "He was convicted of tax evasion."
+      },
+      {
+        "de": "Durch Steuerhinterziehung entgehen dem Staat Milliarden.",
+        "en": "Tax evasion costs the state billions."
+      }
+    ]
+  },
+  {
+    "term": "die Turbine",
+    "en": "turbine; (jet) engine",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science & Technology",
+    "ex": [
+      {
+        "de": "Der Wind treibt die Turbine an.",
+        "en": "The wind drives the turbine."
+      },
+      {
+        "de": "Das Flugzeug hat zwei Turbinen.",
+        "en": "The plane has two jet engines."
+      }
+    ]
+  },
+  {
+    "term": "die Besorgnis",
+    "en": "concern, worry",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Die Lage gibt Anlass zur Besorgnis.",
+        "en": "The situation gives cause for concern."
+      },
+      {
+        "de": "Die Ärzte äußerten ihre Besorgnis.",
+        "en": "The doctors expressed their concern."
+      }
+    ]
+  },
+  {
+    "term": "die Brutalität",
+    "en": "brutality",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Brutalität des Angriffs schockierte alle.",
+        "en": "The brutality of the attack shocked everyone."
+      },
+      {
+        "de": "Der Film zeigt die Brutalität des Krieges.",
+        "en": "The film shows the brutality of war."
+      }
+    ]
+  },
+  {
+    "term": "die Abwanderung",
+    "en": "migration (away), exodus",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Demographic Change",
+    "ex": [
+      {
+        "de": "Die Abwanderung junger Menschen ist ein großes Problem.",
+        "en": "Young people moving away is a big problem."
+      },
+      {
+        "de": "Die Firma fürchtet die Abwanderung von Fachkräften.",
+        "en": "The company fears an exodus of skilled workers."
+      }
+    ]
+  },
+  {
+    "term": "das Gestein",
+    "en": "rock",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Das Gestein ist Millionen Jahre alt.",
+        "en": "The rock is millions of years old."
+      },
+      {
+        "de": "Die Forscher untersuchen das vulkanische Gestein.",
+        "en": "The researchers are examining the volcanic rock."
+      }
+    ]
+  },
+  {
+    "term": "die Gräueltat",
+    "en": "atrocity",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Die Soldaten verübten schreckliche Gräueltaten.",
+        "en": "The soldiers committed terrible atrocities."
+      },
+      {
+        "de": "Die Gräueltaten wurden vor Gericht verhandelt.",
+        "en": "The atrocities were tried in court."
+      }
+    ]
+  },
+  {
+    "term": "die Anfeindung",
+    "en": "hostility, (verbal) attack",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Politikerin ist ständigen Anfeindungen ausgesetzt.",
+        "en": "The politician is exposed to constant hostility."
+      },
+      {
+        "de": "Trotz aller Anfeindungen machte er weiter.",
+        "en": "Despite all the hostility he carried on."
+      }
+    ]
+  },
+  {
+    "term": "das Hormon",
+    "en": "hormone",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Body & health",
+    "ex": [
+      {
+        "de": "Das Hormon regelt den Schlaf.",
+        "en": "The hormone regulates sleep."
+      },
+      {
+        "de": "In der Pubertät spielen die Hormone verrückt.",
+        "en": "In puberty the hormones go haywire."
+      }
+    ]
+  },
+  {
+    "term": "das Mahnmal",
+    "en": "memorial (as a warning to later generations)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Das Mahnmal erinnert an die Opfer des Krieges.",
+        "en": "The memorial commemorates the victims of the war."
+      },
+      {
+        "de": "Die Ruine der Kirche dient heute als Mahnmal.",
+        "en": "The ruined church now serves as a memorial."
+      }
+    ]
+  },
+  {
+    "term": "die Neuregelung",
+    "en": "new rules, revision (of a regulation)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Neuregelung tritt im Januar in Kraft.",
+        "en": "The new rules come into force in January."
+      },
+      {
+        "de": "Viele Verbände kritisieren die Neuregelung.",
+        "en": "Many associations criticise the new regulation."
+      }
+    ]
+  },
+  {
+    "term": "das Pendant",
+    "en": "counterpart, equivalent",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Der Bundestag ist das deutsche Pendant zum britischen Unterhaus.",
+        "en": "The Bundestag is the German counterpart of the House of Commons."
+      },
+      {
+        "de": "Zu diesem Wort gibt es kein englisches Pendant.",
+        "en": "There is no English equivalent of this word."
+      }
+    ]
+  },
+  {
+    "term": "das Plenum",
+    "en": "plenary session; full assembly",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Democratic Structures",
+    "ex": [
+      {
+        "de": "Das Gesetz wird morgen im Plenum beraten.",
+        "en": "The bill will be debated in plenary tomorrow."
+      },
+      {
+        "de": "Im Plenum waren viele Plätze leer.",
+        "en": "Many seats in the chamber were empty."
+      }
+    ]
+  },
+  {
+    "term": "der Rückkehrer",
+    "en": "returnee",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emigration & immigration",
+    "ex": [
+      {
+        "de": "Viele Rückkehrer finden keine Arbeit.",
+        "en": "Many returnees cannot find work."
+      },
+      {
+        "de": "Für Rückkehrer aus Risikogebieten galt eine Quarantäne.",
+        "en": "Quarantine applied to people returning from risk areas."
+      }
+    ]
+  },
+  {
+    "term": "der Schimmel",
+    "en": "mould; white horse",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "An der Wand im Bad ist Schimmel.",
+        "en": "There is mould on the bathroom wall."
+      },
+      {
+        "de": "Der Prinz ritt auf einem Schimmel.",
+        "en": "The prince rode a white horse."
+      }
+    ]
+  },
+  {
+    "term": "die Ausbeute",
+    "en": "yield, haul, return",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Die Ausbeute der Expedition war gering.",
+        "en": "The expedition's haul was small."
+      },
+      {
+        "de": "Die Ausbeute an Gold war enorm.",
+        "en": "The yield of gold was enormous."
+      }
+    ]
+  },
+  {
+    "term": "das Uran",
+    "en": "uranium",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "Das Land reichert Uran an.",
+        "en": "The country is enriching uranium."
+      },
+      {
+        "de": "Uran ist radioaktiv.",
+        "en": "Uranium is radioactive."
+      }
+    ]
+  },
+  {
+    "term": "die Verwüstung",
+    "en": "devastation, destruction",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Weather & nature",
+    "ex": [
+      {
+        "de": "Der Sturm hinterließ eine Spur der Verwüstung.",
+        "en": "The storm left a trail of devastation."
+      },
+      {
+        "de": "Die Verwüstungen in der Stadt sind enorm.",
+        "en": "The destruction in the town is enormous."
+      }
+    ]
+  },
+  {
+    "term": "der Abstecher",
+    "en": "detour, side trip; brief excursion (into)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Travel",
+    "ex": [
+      {
+        "de": "Auf dem Weg nach Rom machten wir einen Abstecher nach Florenz.",
+        "en": "On the way to Rome we made a detour to Florence."
+      },
+      {
+        "de": "Nach einem kurzen Abstecher in die Politik wurde er wieder Lehrer.",
+        "en": "After a brief foray into politics he became a teacher again."
+      }
+    ]
+  },
+  {
+    "term": "die Bluttat",
+    "en": "bloody crime, killing",
+    "pos": "noun",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Die Bluttat erschütterte das ganze Dorf.",
+        "en": "The killing shook the whole village."
+      },
+      {
+        "de": "Nach der Bluttat stellte sich der Täter der Polizei.",
+        "en": "After the killing, the perpetrator turned himself in."
+      }
+    ]
+  },
+  {
+    "term": "die Enteignung",
+    "en": "expropriation",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Initiative fordert die Enteignung großer Wohnungskonzerne.",
+        "en": "The campaign calls for the expropriation of large housing companies."
+      },
+      {
+        "de": "Nach der Revolution kam es zu Enteignungen.",
+        "en": "After the revolution there were expropriations."
+      }
+    ]
+  },
+  {
+    "term": "der Entscheidungsträger",
+    "en": "decision-maker",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Power & Authority",
+    "ex": [
+      {
+        "de": "Die Studie richtet sich an politische Entscheidungsträger.",
+        "en": "The study is aimed at political decision-makers."
+      },
+      {
+        "de": "Die wichtigsten Entscheidungsträger saßen am Tisch.",
+        "en": "The key decision-makers were at the table."
+      }
+    ]
+  },
+  {
+    "term": "das Idol",
+    "en": "idol",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Entertainment & Media",
+    "ex": [
+      {
+        "de": "Der Sänger war das Idol einer ganzen Generation.",
+        "en": "The singer was the idol of a whole generation."
+      },
+      {
+        "de": "Sie traf endlich ihr großes Idol.",
+        "en": "She finally met her great idol."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "das Lamm",
+    "en": "lamb",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Farm",
+    "ex": [
+      {
+        "de": "Im Frühling werden die Lämmer geboren.",
+        "en": "The lambs are born in spring."
+      },
+      {
+        "de": "Zu Ostern gibt es bei uns Lamm.",
+        "en": "We have lamb at Easter."
+      }
+    ]
+  },
+  {
+    "term": "der Paukenschlag",
+    "en": "bombshell; drumbeat",
+    "pos": "noun",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Der Rücktritt war ein Paukenschlag.",
+        "en": "The resignation was a bombshell."
+      },
+      {
+        "de": "Mit einem Paukenschlag eröffnete das Orchester das Konzert.",
+        "en": "The orchestra opened the concert with a drumroll."
+      }
+    ]
+  },
+  {
+    "term": "die Aufwendung",
+    "en": "expenditure, expense (usually plural)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Finance & Taxes",
+    "ex": [
+      {
+        "de": "Die Aufwendungen für die Reise können Sie von der Steuer absetzen.",
+        "en": "You can deduct the travel expenses from your tax."
+      },
+      {
+        "de": "Die Aufwendungen für Forschung sind gestiegen.",
+        "en": "Spending on research has risen."
+      }
+    ]
+  },
+  {
+    "term": "die Umwandlung",
+    "en": "conversion, transformation",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Die Umwandlung der Fabrik in Wohnungen dauert zwei Jahre.",
+        "en": "Converting the factory into flats takes two years."
+      },
+      {
+        "de": "Bei der Umwandlung von Energie geht Wärme verloren.",
+        "en": "Heat is lost when energy is converted."
+      }
+    ]
+  },
+  {
+    "term": "die Wiederkehr",
+    "en": "return, recurrence",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Man feiert die Wiederkehr des Frühlings.",
+        "en": "People celebrate the return of spring."
+      },
+      {
+        "de": "Viele fürchten eine Wiederkehr der Inflation.",
+        "en": "Many fear a return of inflation."
+      }
+    ]
+  },
+  {
+    "term": "die Wohnungstür",
+    "en": "front door (of a flat)",
+    "pos": "noun",
+    "level": "B1",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Er schloss die Wohnungstür ab.",
+        "en": "He locked the front door."
+      },
+      {
+        "de": "Vor der Wohnungstür stand ein Paket.",
+        "en": "There was a parcel outside the door."
+      }
+    ]
+  },
+  {
+    "term": "die Bestrebung",
+    "en": "effort, endeavour (usually plural)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Es gibt Bestrebungen, das Gesetz zu ändern.",
+        "en": "There are efforts to change the law."
+      },
+      {
+        "de": "Die Bestrebungen der Regierung blieben erfolglos.",
+        "en": "The government's efforts were unsuccessful."
+      }
+    ]
+  },
+  {
+    "term": "der Endspurt",
+    "en": "final spurt; home straight",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Im Endspurt überholte sie alle.",
+        "en": "She overtook everyone in the final sprint."
+      },
+      {
+        "de": "Der Wahlkampf geht in den Endspurt.",
+        "en": "The election campaign is entering the home straight."
+      }
+    ]
+  },
+  {
+    "term": "der Gewerkschafter",
+    "en": "trade unionist",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Working Life",
+    "ex": [
+      {
+        "de": "Die Gewerkschafter fordern mehr Lohn.",
+        "en": "The trade unionists are demanding higher pay."
+      },
+      {
+        "de": "Er ist seit dreißig Jahren Gewerkschafter.",
+        "en": "He has been a trade unionist for thirty years."
+      }
+    ]
+  },
+  {
+    "term": "die Promenade",
+    "en": "promenade, seafront",
+    "pos": "noun",
+    "level": "C1",
+    "field": "City sightseeing",
+    "ex": [
+      {
+        "de": "Wir spazierten über die Promenade am Meer.",
+        "en": "We strolled along the seafront."
+      },
+      {
+        "de": "An der Promenade gibt es viele Cafés.",
+        "en": "There are lots of cafés on the promenade."
+      }
+    ]
+  },
+  {
+    "term": "der Döner",
+    "en": "doner kebab",
+    "pos": "noun",
+    "level": "B1",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Ich hole mir schnell einen Döner.",
+        "en": "I'm just getting a doner kebab."
+      },
+      {
+        "de": "Der Döner ist in Deutschland sehr beliebt.",
+        "en": "Doner kebabs are very popular in Germany."
+      }
+    ]
+  },
+  {
+    "term": "restriktiv",
+    "en": "restrictive",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Das Land hat ein sehr restriktives Waffenrecht.",
+        "en": "The country has very restrictive gun laws."
+      },
+      {
+        "de": "Die Behörden gehen restriktiv vor.",
+        "en": "The authorities take a restrictive approach."
+      }
+    ]
+  },
+  {
+    "term": "überglücklich",
+    "en": "overjoyed",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Sie war überglücklich über die Nachricht.",
+        "en": "She was overjoyed at the news."
+      },
+      {
+        "de": "Die überglücklichen Eltern zeigten uns das Baby.",
+        "en": "The overjoyed parents showed us the baby."
+      }
+    ]
+  },
+  {
+    "term": "vakant",
+    "en": "vacant",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Working Life",
+    "ex": [
+      {
+        "de": "Die Stelle ist seit Monaten vakant.",
+        "en": "The post has been vacant for months."
+      },
+      {
+        "de": "Der Posten des Trainers ist noch vakant.",
+        "en": "The coaching job is still vacant."
+      }
+    ]
+  },
+  {
+    "term": "vertrauensvoll",
+    "en": "trusting; based on trust",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Relationships",
+    "ex": [
+      {
+        "de": "Wir arbeiten vertrauensvoll zusammen.",
+        "en": "We work together on the basis of trust."
+      },
+      {
+        "de": "Sie wandte sich vertrauensvoll an ihre Lehrerin.",
+        "en": "She turned to her teacher, trusting her."
+      }
+    ]
+  },
+  {
+    "term": "vorweg",
+    "en": "first, beforehand; ahead",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Adverbs",
+    "ex": [
+      {
+        "de": "Vorweg möchte ich mich bei allen bedanken.",
+        "en": "First of all I would like to thank everyone."
+      },
+      {
+        "de": "Die Kinder liefen vorweg.",
+        "en": "The children ran on ahead."
+      }
+    ]
+  },
+  {
+    "term": "invasiv",
+    "en": "invasive",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Medical Treatment",
+    "ex": [
+      {
+        "de": "Der Eingriff ist kaum invasiv.",
+        "en": "The procedure is minimally invasive."
+      },
+      {
+        "de": "Invasive Arten verdrängen heimische Pflanzen.",
+        "en": "Invasive species are displacing native plants."
+      }
+    ]
+  },
+  {
+    "term": "lebenswichtig",
+    "en": "vital, essential to life",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Wasser ist lebenswichtig.",
+        "en": "Water is essential to life."
+      },
+      {
+        "de": "Die Leber ist ein lebenswichtiges Organ.",
+        "en": "The liver is a vital organ."
+      }
+    ]
+  },
+  {
+    "term": "nordöstlich",
+    "en": "north-eastern; north-east (of)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Spatial relations",
+    "ex": [
+      {
+        "de": "Das Dorf liegt nordöstlich von München.",
+        "en": "The village lies north-east of Munich."
+      },
+      {
+        "de": "Im nordöstlichen Teil des Landes regnet es.",
+        "en": "It is raining in the north-east of the country."
+      }
+    ]
+  },
+  {
+    "term": "punktuell",
+    "en": "selective(ly), here and there, isolated",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Es gibt nur punktuelle Verbesserungen.",
+        "en": "There are only isolated improvements."
+      },
+      {
+        "de": "Die Polizei kontrolliert punktuell.",
+        "en": "The police carry out spot checks."
+      }
+    ]
+  },
+  {
+    "term": "rhetorisch",
+    "en": "rhetorical",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Rhetoric & Debate",
+    "ex": [
+      {
+        "de": "Das war eine rhetorische Frage.",
+        "en": "That was a rhetorical question."
+      },
+      {
+        "de": "Er ist rhetorisch sehr begabt.",
+        "en": "He is a very gifted speaker."
+      }
+    ]
+  },
+  {
+    "term": "zynisch",
+    "en": "cynical",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Seine Bemerkung war ziemlich zynisch.",
+        "en": "His remark was rather cynical."
+      },
+      {
+        "de": "Sie lächelte zynisch.",
+        "en": "She smiled cynically."
+      }
+    ]
+  },
+  {
+    "term": "beherzt",
+    "en": "courageous(ly), bold(ly)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Civic Courage",
+    "ex": [
+      {
+        "de": "Ein beherzter Passant hielt den Dieb fest.",
+        "en": "A courageous passer-by held on to the thief."
+      },
+      {
+        "de": "Sie griff beherzt ein.",
+        "en": "She stepped in boldly."
+      }
+    ]
+  },
+  {
+    "term": "einstweilig",
+    "en": "temporary, interim (in law)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Das Gericht erließ eine einstweilige Verfügung.",
+        "en": "The court issued an injunction."
+      },
+      {
+        "de": "Die einstweilige Anordnung gilt bis zum Urteil.",
+        "en": "The interim order applies until the judgment."
+      }
+    ]
+  },
+  {
+    "term": "familienfreundlich",
+    "en": "family-friendly",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Family",
+    "ex": [
+      {
+        "de": "Das Hotel ist sehr familienfreundlich.",
+        "en": "The hotel is very family-friendly."
+      },
+      {
+        "de": "Die Firma bietet familienfreundliche Arbeitszeiten.",
+        "en": "The company offers family-friendly working hours."
+      }
+    ]
+  },
+  {
+    "term": "unbemannt",
+    "en": "unmanned, uncrewed",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Science & Technology",
+    "ex": [
+      {
+        "de": "Die unbemannte Sonde landete auf dem Mars.",
+        "en": "The uncrewed probe landed on Mars."
+      },
+      {
+        "de": "Der Bahnübergang ist unbemannt.",
+        "en": "The level crossing is unmanned."
+      }
+    ]
+  },
+  {
+    "term": "universal",
+    "en": "universal",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Musik ist eine universale Sprache.",
+        "en": "Music is a universal language."
+      },
+      {
+        "de": "Das Werkzeug ist universal einsetzbar.",
+        "en": "The tool can be used for everything."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "vollends",
+    "en": "completely, entirely",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Adverbs",
+    "ex": [
+      {
+        "de": "Jetzt ist er vollends verrückt geworden.",
+        "en": "Now he has gone completely mad."
+      },
+      {
+        "de": "Damit war das Chaos vollends perfekt.",
+        "en": "That made the chaos complete."
+      }
+    ]
+  },
+  {
+    "term": "weltbekannt",
+    "en": "world-famous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Art & Sights",
+    "ex": [
+      {
+        "de": "Der Kölner Dom ist weltbekannt.",
+        "en": "Cologne Cathedral is world-famous."
+      },
+      {
+        "de": "Sie ist eine weltbekannte Pianistin.",
+        "en": "She is a world-famous pianist."
+      }
+    ]
+  },
+  {
+    "term": "blitzschnell",
+    "en": "lightning-fast, in a flash",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Er reagierte blitzschnell.",
+        "en": "He reacted in a flash."
+      },
+      {
+        "de": "Die Nachricht verbreitete sich blitzschnell.",
+        "en": "The news spread like wildfire."
+      }
+    ]
+  },
+  {
+    "term": "desaströs",
+    "en": "disastrous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Opinion",
+    "ex": [
+      {
+        "de": "Die Bilanz ist desaströs.",
+        "en": "The results are disastrous."
+      },
+      {
+        "de": "Das Spiel endete mit einer desaströsen Niederlage.",
+        "en": "The match ended in a disastrous defeat."
+      }
+    ]
+  },
+  {
+    "term": "fruchtbar",
+    "en": "fertile; fruitful",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Farm",
+    "ex": [
+      {
+        "de": "Der Boden hier ist sehr fruchtbar.",
+        "en": "The soil here is very fertile."
+      },
+      {
+        "de": "Es war eine fruchtbare Zusammenarbeit.",
+        "en": "It was a fruitful collaboration."
+      }
+    ]
+  },
+  {
+    "term": "geldpolitisch",
+    "en": "monetary (policy)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Financial Markets",
+    "ex": [
+      {
+        "de": "Die Zentralbank trifft heute geldpolitische Entscheidungen.",
+        "en": "The central bank is making monetary policy decisions today."
+      },
+      {
+        "de": "Geldpolitisch bleibt alles beim Alten.",
+        "en": "On monetary policy, nothing changes."
+      }
+    ]
+  },
+  {
+    "term": "menschenverachtend",
+    "en": "inhuman, showing contempt for human life",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Die Äußerungen sind menschenverachtend.",
+        "en": "The remarks are inhuman."
+      },
+      {
+        "de": "Das Regime verfolgte eine menschenverachtende Politik.",
+        "en": "The regime pursued inhuman policies."
+      }
+    ]
+  },
+  {
+    "term": "rational",
+    "en": "rational",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Knowledge & Truth",
+    "ex": [
+      {
+        "de": "Wir müssen rational entscheiden.",
+        "en": "We have to decide rationally."
+      },
+      {
+        "de": "Es gibt dafür keine rationale Erklärung.",
+        "en": "There is no rational explanation for it."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "rigoros",
+    "en": "strict(ly), uncompromising(ly)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Rules & Etiquette",
+    "ex": [
+      {
+        "de": "Die Stadt geht rigoros gegen Falschparker vor.",
+        "en": "The city takes a hard line on illegal parking."
+      },
+      {
+        "de": "Er lehnte den Vorschlag rigoros ab.",
+        "en": "He flatly rejected the proposal."
+      }
+    ]
+  },
+  {
+    "term": "spärlich",
+    "en": "sparse, scant; dim(ly)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Shopping & Quantities",
+    "ex": [
+      {
+        "de": "Die Informationen sind spärlich.",
+        "en": "Information is scarce."
+      },
+      {
+        "de": "Der Raum war spärlich beleuchtet.",
+        "en": "The room was dimly lit."
+      }
+    ]
+  },
+  {
+    "term": "zweifelsfrei",
+    "en": "beyond doubt, unequivocal(ly)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Sources & Evidence",
+    "ex": [
+      {
+        "de": "Die Identität des Toten ist zweifelsfrei geklärt.",
+        "en": "The dead man's identity has been established beyond doubt."
+      },
+      {
+        "de": "Es steht zweifelsfrei fest, dass er gelogen hat.",
+        "en": "It is beyond doubt that he lied."
+      }
+    ]
+  },
+  {
+    "term": "einhellig",
+    "en": "unanimous(ly)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Decisions",
+    "ex": [
+      {
+        "de": "Die Kritik war einhellig positiv.",
+        "en": "The reviews were unanimously positive."
+      },
+      {
+        "de": "Der Vorschlag fand einhellige Zustimmung.",
+        "en": "The proposal met with unanimous approval."
+      }
+    ]
+  },
+  {
+    "term": "einspurig",
+    "en": "single-lane; single-track",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Die Straße ist wegen Bauarbeiten nur einspurig befahrbar.",
+        "en": "Because of roadworks only one lane of the road is open."
+      },
+      {
+        "de": "Die Bahnstrecke ist einspurig.",
+        "en": "The railway line is single-track."
+      }
+    ]
+  },
+  {
+    "term": "englischsprachig",
+    "en": "English-language; English-speaking",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Languages & Multilingualism",
+    "ex": [
+      {
+        "de": "Sie liest gern englischsprachige Romane.",
+        "en": "She likes reading novels in English."
+      },
+      {
+        "de": "Die Konferenz ist englischsprachig.",
+        "en": "The conference is held in English."
+      }
+    ]
+  },
+  {
+    "term": "alleinstehend",
+    "en": "single, living alone; detached (building)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Family",
+    "ex": [
+      {
+        "de": "Er ist alleinstehend und hat keine Kinder.",
+        "en": "He is single and has no children."
+      },
+      {
+        "de": "Viele alleinstehende Rentner sind einsam.",
+        "en": "Many pensioners who live alone are lonely."
+      }
+    ]
+  },
+  {
+    "term": "frühlingshaft",
+    "en": "springlike",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Weather",
+    "ex": [
+      {
+        "de": "Heute ist es frühlingshaft warm.",
+        "en": "Today it is warm and springlike."
+      },
+      {
+        "de": "Die Temperaturen sind fast frühlingshaft.",
+        "en": "The temperatures are almost springlike."
+      }
+    ]
+  },
+  {
+    "term": "hochklassig",
+    "en": "top-class, high-quality",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Es war ein hochklassiges Spiel.",
+        "en": "It was a top-class match."
+      },
+      {
+        "de": "Das Festival bietet hochklassige Konzerte.",
+        "en": "The festival offers high-quality concerts."
+      }
+    ]
+  },
+  {
+    "term": "mitverantwortlich",
+    "en": "jointly responsible, partly to blame",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Responsibility & Guilt",
+    "ex": [
+      {
+        "de": "Er ist für den Unfall mitverantwortlich.",
+        "en": "He is partly to blame for the accident."
+      },
+      {
+        "de": "Die Regierung ist mitverantwortlich für die Krise.",
+        "en": "The government shares responsibility for the crisis."
+      }
+    ]
+  },
+  {
+    "term": "pikant",
+    "en": "spicy, piquant; (of a detail) delicate, risqué",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Die Soße schmeckt pikant.",
+        "en": "The sauce tastes spicy."
+      },
+      {
+        "de": "Das ist ein pikantes Detail.",
+        "en": "That is a delicate detail."
+      }
+    ]
+  }
+]
