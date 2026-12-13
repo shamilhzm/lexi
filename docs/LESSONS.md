@@ -3398,3 +3398,13 @@ Across 28,600 examples, the fix changed those two tokens and nothing else.
 
 **Rule:** lowercasing a German token throws away the one letter that says it is a noun.
 Before comparing lowercased German, ask whether the capital was the evidence.
+
+## A page with two entries of the same gender gave the first one's IPA *(added 2026-12-13)*
+
+The gate gave *das Gros* ("the bulk") the IPA /ɡʁɔs/. The page has two neuter entries:
+*Gros* /ɡʁɔs/, twelve dozen, comes first, and *Gros* /ɡʁoː/, the bulk, comes second.
+Gender could not tell them apart, so the gate took the first. It flags two verbs on one
+page and withholds their IPA, but it has no such check for nouns. `fetch-plurals` caught
+it: it refused the plural because "homographs on one page disagree (Grosse vs Gros)".
+**Rule:** when the plural lookup reports disagreeing homographs, the IPA came from the
+same mixed page. State the IPA from the card's own entry.
