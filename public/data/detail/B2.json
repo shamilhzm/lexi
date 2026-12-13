@@ -17579,6 +17579,20 @@
       }
     ]
   },
+  "voc:B2:die Kapuze": {
+    "ex": [
+      {
+        "de": "Zieh die Kapuze auf, es regnet!",
+        "en": "Put your hood up, it's raining!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Jacke hat eine Kapuze.",
+        "en": "The jacket has a hood.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Karre": {
     "ex": [
       {

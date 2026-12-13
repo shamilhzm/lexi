@@ -902,6 +902,20 @@
       }
     ]
   },
+  "voc:C1:adaptiv": {
+    "ex": [
+      {
+        "de": "Das System lernt adaptiv.",
+        "en": "The system learns adaptively.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Tempomat ist adaptiv.",
+        "en": "The cruise control is adaptive.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:adlig": {
     "ex": [
       {
@@ -1320,6 +1334,20 @@
       {
         "de": "Die Mieten sind hier höher als andernorts.",
         "en": "Rents are higher here than elsewhere.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:andersherum": {
+    "ex": [
+      {
+        "de": "Dreh das Bild andersherum.",
+        "en": "Turn the picture the other way round.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Es war genau andersherum.",
+        "en": "It was exactly the other way round.",
         "lvl": "C1"
       }
     ]
@@ -3552,6 +3580,20 @@
       }
     ]
   },
+  "voc:C1:autofrei": {
+    "ex": [
+      {
+        "de": "Die Innenstadt soll autofrei werden.",
+        "en": "The city centre is to become car-free.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Am Sonntag ist ein autofreier Tag.",
+        "en": "Sunday is a car-free day.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:autonom": {
     "ex": [
       {
@@ -3590,6 +3632,20 @@
       {
         "de": "Außenpolitisch ist das Land isoliert.",
         "en": "In terms of foreign policy, the country is isolated.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:außerirdisch": {
+    "ex": [
+      {
+        "de": "Gibt es außerirdisches Leben?",
+        "en": "Is there extraterrestrial life?",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Film handelt von außerirdischen Besuchern.",
+        "en": "The film is about visitors from outer space.",
         "lvl": "C1"
       }
     ]
@@ -3651,6 +3707,20 @@
       }
     ]
   },
+  "voc:C1:ballistisch": {
+    "ex": [
+      {
+        "de": "Das Land testete eine ballistische Rakete.",
+        "en": "The country tested a ballistic missile.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die ballistische Untersuchung bestätigte den Verdacht.",
+        "en": "The ballistics investigation confirmed the suspicion.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:banal": {
     "def": "So ordinary and obvious that it carries no interest.",
     "ex": [
@@ -3676,6 +3746,20 @@
       {
         "de": "Die Zuschauer warteten in banger Stille.",
         "en": "The spectators waited in anxious silence.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:barbarisch": {
+    "ex": [
+      {
+        "de": "Das war ein barbarischer Akt.",
+        "en": "That was a barbaric act.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Strafe ist barbarisch.",
+        "en": "The punishment is barbaric.",
         "lvl": "C1"
       }
     ]
@@ -5067,6 +5151,20 @@
       }
     ]
   },
+  "voc:C1:besonnen": {
+    "ex": [
+      {
+        "de": "Die Polizei reagierte besonnen.",
+        "en": "The police reacted calmly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wir brauchen eine besonnene Politik.",
+        "en": "We need level-headed politics.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:besorgniserregend": {
     "ex": [
       {
@@ -5954,6 +6052,20 @@
       {
         "de": "Der Mann ist bärenstark.",
         "en": "The man is as strong as an ox.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:bäuerlich": {
+    "ex": [
+      {
+        "de": "Die bäuerliche Landwirtschaft ist bedroht.",
+        "en": "Small-scale family farming is under threat.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Dorf hat seinen bäuerlichen Charakter bewahrt.",
+        "en": "The village has kept its rural character.",
         "lvl": "C1"
       }
     ]
@@ -10121,6 +10233,20 @@
       }
     ]
   },
+  "voc:C1:das Teleskop": {
+    "ex": [
+      {
+        "de": "Mit dem Teleskop sieht man die Ringe des Saturn.",
+        "en": "With the telescope you can see Saturn's rings.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das neue Teleskop liefert scharfe Bilder.",
+        "en": "The new telescope delivers sharp images.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:das Terrain": {
     "ex": [
       {
@@ -10131,6 +10257,20 @@
       {
         "de": "Die Partei will auf dem Land Terrain gewinnen.",
         "en": "The party wants to gain ground in the countryside.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Thermostat": {
+    "ex": [
+      {
+        "de": "Stell das Thermostat auf 20 Grad.",
+        "en": "Set the thermostat to 20 degrees.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Thermostat ist kaputt.",
+        "en": "The thermostat is broken.",
         "lvl": "C1"
       }
     ]
@@ -10258,6 +10398,20 @@
       {
         "de": "Das Ungleichgewicht im Handel wächst.",
         "en": "The trade imbalance is growing.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Unikat": {
+    "ex": [
+      {
+        "de": "Jede Vase ist ein Unikat.",
+        "en": "Every vase is one of a kind.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Wagen ist ein Unikat.",
+        "en": "The car is a one-off.",
         "lvl": "C1"
       }
     ]
@@ -10609,6 +10763,20 @@
       {
         "de": "Die Kommission gab ein positives Votum ab.",
         "en": "The commission gave a positive verdict.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Wattenmeer": {
+    "ex": [
+      {
+        "de": "Das Wattenmeer ist ein Weltnaturerbe.",
+        "en": "The Wadden Sea is a natural World Heritage Site.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Bei Ebbe kann man im Wattenmeer wandern.",
+        "en": "At low tide you can walk on the mudflats.",
         "lvl": "C1"
       }
     ]
@@ -14043,6 +14211,20 @@
       }
     ]
   },
+  "voc:C1:der Geologe": {
+    "ex": [
+      {
+        "de": "Der Geologe untersuchte das Gestein.",
+        "en": "The geologist examined the rock.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Geologen warnen vor weiteren Erdrutschen.",
+        "en": "Geologists warn of further landslides.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Gerichtshof": {
     "ex": [
       {
@@ -14209,6 +14391,20 @@
       {
         "de": "Der gemessene Wert liegt knapp unter dem gesetzlichen Grenzwert.",
         "en": "The measured value is just below the statutory limit.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Grenzübertritt": {
+    "ex": [
+      {
+        "de": "Beim Grenzübertritt wurden die Pässe kontrolliert.",
+        "en": "Passports were checked at the border.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der illegale Grenzübertritt ist strafbar.",
+        "en": "Crossing the border illegally is a criminal offence.",
         "lvl": "C1"
       }
     ]
@@ -14531,6 +14727,20 @@
       {
         "de": "Das ist der reinste Hohn!",
         "en": "That's a complete mockery!",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Hotelier": {
+    "ex": [
+      {
+        "de": "Der Hotelier begrüßte die Gäste.",
+        "en": "The hotelier welcomed the guests.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Hoteliers klagen über weniger Buchungen.",
+        "en": "Hoteliers are complaining about fewer bookings.",
         "lvl": "C1"
       }
     ]
@@ -15406,6 +15616,20 @@
       }
     ]
   },
+  "voc:C1:der Konvoi": {
+    "ex": [
+      {
+        "de": "Ein Konvoi mit Hilfsgütern erreichte die Stadt.",
+        "en": "A convoy carrying aid reached the city.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Lastwagen fuhren im Konvoi.",
+        "en": "The lorries drove in convoy.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Koran": {
     "ex": [
       {
@@ -15416,6 +15640,20 @@
       {
         "de": "Er liest jeden Tag im Koran.",
         "en": "He reads the Koran every day.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Korrespondent": {
+    "ex": [
+      {
+        "de": "Unser Korrespondent berichtet aus Washington.",
+        "en": "Our correspondent reports from Washington.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Korrespondenten der großen Zeitungen waren vor Ort.",
+        "en": "The correspondents of the major newspapers were on the scene.",
         "lvl": "C1"
       }
     ]
@@ -16446,6 +16684,20 @@
       }
     ]
   },
+  "voc:C1:der Neuankömmling": {
+    "ex": [
+      {
+        "de": "Die Neuankömmlinge wurden herzlich begrüßt.",
+        "en": "The newcomers were warmly welcomed.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Neuankömmling kannte noch niemanden.",
+        "en": "The new arrival didn't know anyone yet.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Neuzugang": {
     "ex": [
       {
@@ -16485,6 +16737,20 @@
       {
         "de": "Der Wind kommt heute aus dem Nordwesten.",
         "en": "The wind is coming from the northwest today.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Notdienst": {
+    "ex": [
+      {
+        "de": "Am Wochenende hat die Apotheke Notdienst.",
+        "en": "The pharmacy is open for emergencies at the weekend.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wir riefen den ärztlichen Notdienst an.",
+        "en": "We called the out-of-hours doctor.",
         "lvl": "C1"
       }
     ]
@@ -16939,6 +17205,20 @@
       }
     ]
   },
+  "voc:C1:der Pollen": {
+    "ex": [
+      {
+        "de": "Im Frühling fliegen die Pollen.",
+        "en": "In spring the pollen is in the air.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Menschen reagieren allergisch auf Pollen.",
+        "en": "Many people are allergic to pollen.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Populismus": {
     "def": "A political style that claims to speak for ordinary people against elites.",
     "ex": [
@@ -17133,6 +17413,20 @@
       {
         "de": "Für diesen Fall gibt es keinen Präzedenzfall.",
         "en": "There's no precedent for this case.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Psychotherapeut": {
+    "ex": [
+      {
+        "de": "Er geht seit einem Jahr zu einem Psychotherapeuten.",
+        "en": "He has been seeing a psychotherapist for a year.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Psychotherapeuten haben lange Wartelisten.",
+        "en": "Psychotherapists have long waiting lists.",
         "lvl": "C1"
       }
     ]
@@ -18289,6 +18583,20 @@
       }
     ]
   },
+  "voc:C1:der Skorpion": {
+    "ex": [
+      {
+        "de": "In der Wüste leben Skorpione.",
+        "en": "Scorpions live in the desert.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie ist Skorpion.",
+        "en": "She is a Scorpio.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Sockel": {
     "ex": [
       {
@@ -18661,6 +18969,20 @@
       }
     ]
   },
+  "voc:C1:der Steuerberater": {
+    "ex": [
+      {
+        "de": "Mein Steuerberater macht die Steuererklärung.",
+        "en": "My tax adviser does my tax return.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ohne Steuerberater verstehe ich das nicht.",
+        "en": "Without a tax adviser I can't understand it.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Steuersatz": {
     "ex": [
       {
@@ -18718,6 +19040,20 @@
       }
     ]
   },
+  "voc:C1:der Strafprozess": {
+    "ex": [
+      {
+        "de": "Der Strafprozess beginnt im März.",
+        "en": "The criminal trial begins in March.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Strafprozess sagte sie als Zeugin aus.",
+        "en": "She testified as a witness in the criminal trial.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Strafstoß": {
     "ex": [
       {
@@ -18728,6 +19064,20 @@
       {
         "de": "Er verwandelte den Strafstoß zum 1:0.",
         "en": "He converted the penalty to make it 1–0.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Straftatbestand": {
+    "ex": [
+      {
+        "de": "Stalking ist ein eigener Straftatbestand.",
+        "en": "Stalking is a criminal offence in its own right.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Regierung will einen neuen Straftatbestand schaffen.",
+        "en": "The government wants to create a new criminal offence.",
         "lvl": "C1"
       }
     ]
@@ -18871,6 +19221,20 @@
       {
         "de": "Er hat das Thema mit viel Takt angesprochen.",
         "en": "He raised the subject with a lot of tact.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Tanker": {
+    "ex": [
+      {
+        "de": "Ein Tanker liegt im Hafen.",
+        "en": "A tanker is lying in the harbour.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Tanker verlor Öl.",
+        "en": "The tanker leaked oil.",
         "lvl": "C1"
       }
     ]
@@ -21045,6 +21409,20 @@
       }
     ]
   },
+  "voc:C1:die Ablösung": {
+    "ex": [
+      {
+        "de": "Die Ablösung des Trainers ist beschlossen.",
+        "en": "The decision to replace the coach has been made.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Um sechs Uhr kommt die Ablösung.",
+        "en": "The relief arrives at six o'clock.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Abmahnung": {
     "ex": [
       {
@@ -21055,6 +21433,20 @@
       {
         "de": "Wegen des Fotos bekam er eine Abmahnung vom Anwalt.",
         "en": "He got a cease-and-desist letter from a lawyer over the photo.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Abordnung": {
+    "ex": [
+      {
+        "de": "Eine Abordnung der Gewerkschaft traf den Minister.",
+        "en": "A union delegation met the minister.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Stadt schickte eine Abordnung zur Feier.",
+        "en": "The town sent a delegation to the celebration.",
         "lvl": "C1"
       }
     ]
@@ -22828,6 +23220,20 @@
       }
     ]
   },
+  "voc:C1:die Begehung": {
+    "ex": [
+      {
+        "de": "Bei der Begehung des Geländes fanden die Experten Mängel.",
+        "en": "On inspecting the site the experts found defects.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er wurde bei der Begehung der Tat gefilmt.",
+        "en": "He was filmed committing the crime.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Begierde": {
     "ex": [
       {
@@ -23007,6 +23413,20 @@
       {
         "de": "Die Marke hat eine hohe Bekanntheit.",
         "en": "The brand is very well known.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Belebung": {
+    "ex": [
+      {
+        "de": "Die Regierung plant Maßnahmen zur Belebung der Wirtschaft.",
+        "en": "The government is planning measures to stimulate the economy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Markt sorgt für eine Belebung der Innenstadt.",
+        "en": "The market brings life to the town centre.",
         "lvl": "C1"
       }
     ]
@@ -23463,6 +23883,20 @@
       }
     ]
   },
+  "voc:C1:die Bestürzung": {
+    "ex": [
+      {
+        "de": "Die Nachricht löste große Bestürzung aus.",
+        "en": "The news caused great dismay.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mit Bestürzung haben wir vom Tod erfahren.",
+        "en": "We learned of the death with dismay.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Betrachtung": {
     "ex": [
       {
@@ -23600,6 +24034,20 @@
       {
         "de": "Hecken fördern die Biodiversität in der Landwirtschaft.",
         "en": "Hedges promote biodiversity on farmland.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Biomasse": {
+    "ex": [
+      {
+        "de": "Das Kraftwerk verbrennt Biomasse.",
+        "en": "The power station burns biomass.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Strom aus Biomasse ist umstritten.",
+        "en": "Electricity from biomass is controversial.",
         "lvl": "C1"
       }
     ]
@@ -26760,6 +27208,20 @@
       }
     ]
   },
+  "voc:C1:die Gerätschaft": {
+    "ex": [
+      {
+        "de": "Die Feuerwehr brachte schwere Gerätschaften.",
+        "en": "The fire brigade brought heavy equipment.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Keller stehen alte Gerätschaften.",
+        "en": "There's old equipment in the cellar.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Gesamtheit": {
     "ex": [
       {
@@ -27188,6 +27650,20 @@
       {
         "de": "Sie nutzte die Gunst der Stunde.",
         "en": "She seized the moment.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Gärtnerei": {
+    "ex": [
+      {
+        "de": "Wir kaufen die Pflanzen in der Gärtnerei.",
+        "en": "We buy the plants at the garden centre.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Gärtnerei züchtet Rosen.",
+        "en": "The nursery grows roses.",
         "lvl": "C1"
       }
     ]
@@ -28016,6 +28492,20 @@
       }
     ]
   },
+  "voc:C1:die Karikatur": {
+    "ex": [
+      {
+        "de": "Die Zeitung druckte eine Karikatur des Kanzlers.",
+        "en": "The newspaper printed a cartoon of the chancellor.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Seine Rede war eine Karikatur der Demokratie.",
+        "en": "His speech was a travesty of democracy.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Karosserie": {
     "ex": [
       {
@@ -28548,6 +29038,20 @@
       {
         "de": "Er bricht gern mit jeder Konvention.",
         "en": "He likes breaking every convention.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Konzeption": {
+    "ex": [
+      {
+        "de": "Die Konzeption des Museums ist modern.",
+        "en": "The museum's design is modern.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie ist für die Konzeption der Kampagne verantwortlich.",
+        "en": "She is responsible for designing the campaign.",
         "lvl": "C1"
       }
     ]
@@ -30328,6 +30832,20 @@
       }
     ]
   },
+  "voc:C1:die Passion": {
+    "ex": [
+      {
+        "de": "Die Passion Christi wird in Oberammergau aufgeführt.",
+        "en": "The Passion of Christ is performed in Oberammergau.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kochen ist seine große Passion.",
+        "en": "Cooking is his great passion.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Pauschale": {
     "ex": [
       {
@@ -31700,6 +32218,20 @@
       }
     ]
   },
+  "voc:C1:die Riege": {
+    "ex": [
+      {
+        "de": "Sie turnt in der ersten Riege.",
+        "en": "She does gymnastics in the first squad.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er gehört zur alten Riege der Partei.",
+        "en": "He belongs to the party's old guard.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Rivalität": {
     "ex": [
       {
@@ -31738,6 +32270,20 @@
       {
         "de": "Bei Kerzenlicht kommt Romantik auf.",
         "en": "Candlelight creates a romantic mood.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Romanze": {
+    "ex": [
+      {
+        "de": "Die beiden hatten eine kurze Romanze.",
+        "en": "The two had a brief romance.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Film ist eine klassische Romanze.",
+        "en": "The film is a classic romance.",
         "lvl": "C1"
       }
     ]
@@ -31795,6 +32341,20 @@
       {
         "de": "Die Räumung des Lagers dauert zwei Tage.",
         "en": "Clearing the warehouse takes two days.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Rückeroberung": {
+    "ex": [
+      {
+        "de": "Die Armee begann mit der Rückeroberung der Stadt.",
+        "en": "The army began to recapture the city.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Rückeroberung des Titels ist das Ziel.",
+        "en": "Winning back the title is the goal.",
         "lvl": "C1"
       }
     ]
@@ -31991,6 +32551,20 @@
       {
         "de": "Der Techniker prüft die elektrische Schaltung.",
         "en": "The technician is checking the electrical circuit.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Schanze": {
+    "ex": [
+      {
+        "de": "Der Springer flog weit über die Schanze hinaus.",
+        "en": "The jumper flew far beyond the ski jump.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Schanze in Oberstdorf ist berühmt.",
+        "en": "The ski jump in Oberstdorf is famous.",
         "lvl": "C1"
       }
     ]
@@ -32406,6 +32980,20 @@
       }
     ]
   },
+  "voc:C1:die Sequenz": {
+    "ex": [
+      {
+        "de": "Die erste Sequenz des Films ist spektakulär.",
+        "en": "The film's opening sequence is spectacular.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Sequenz des Erbguts wurde entschlüsselt.",
+        "en": "The sequence of the genome was decoded.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Sexualität": {
     "ex": [
       {
@@ -32585,6 +33173,20 @@
       {
         "de": "Der Stadtrat beruft eine Sondersitzung ein.",
         "en": "The town council is calling an extraordinary meeting.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Sonneneinstrahlung": {
+    "ex": [
+      {
+        "de": "Die Sonneneinstrahlung ist im Sommer am stärksten.",
+        "en": "Solar radiation is strongest in summer.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Bei starker Sonneneinstrahlung sollte man Sonnencreme benutzen.",
+        "en": "In strong sunshine you should use sun cream.",
         "lvl": "C1"
       }
     ]
@@ -33257,6 +33859,20 @@
       }
     ]
   },
+  "voc:C1:die Symbolik": {
+    "ex": [
+      {
+        "de": "Die Symbolik des Films ist eindeutig.",
+        "en": "The film's symbolism is clear.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Farben haben eine starke Symbolik.",
+        "en": "The colours carry strong symbolism.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Synergie": {
     "ex": [
       {
@@ -33589,6 +34205,20 @@
       {
         "de": "Woher die Trainingsdaten stammen, bleibt oft unklar.",
         "en": "Where the training data comes from often remains unclear.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Tranche": {
+    "ex": [
+      {
+        "de": "Die erste Tranche der Hilfe wurde ausgezahlt.",
+        "en": "The first tranche of the aid was paid out.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Geld wird in drei Tranchen überwiesen.",
+        "en": "The money is transferred in three instalments.",
         "lvl": "C1"
       }
     ]
@@ -35107,6 +35737,20 @@
       }
     ]
   },
+  "voc:C1:die Verwechslung": {
+    "ex": [
+      {
+        "de": "Es handelt sich um eine Verwechslung.",
+        "en": "It's a case of mistaken identity.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Durch eine Verwechslung bekam er das falsche Medikament.",
+        "en": "Because of a mix-up he got the wrong medicine.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Verweigerung": {
     "ex": [
       {
@@ -35203,6 +35847,20 @@
       {
         "de": "Ohne Vision bleibt Politik reine Verwaltung.",
         "en": "Without vision, politics remains mere administration.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Visualisierung": {
+    "ex": [
+      {
+        "de": "Die Visualisierung der Daten hilft beim Verstehen.",
+        "en": "Visualising the data helps understanding.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Architekt zeigte eine Visualisierung des Gebäudes.",
+        "en": "The architect showed a visualisation of the building.",
         "lvl": "C1"
       }
     ]
@@ -37609,6 +38267,20 @@
       }
     ]
   },
+  "voc:C1:einkommensschwach": {
+    "ex": [
+      {
+        "de": "Der Staat unterstützt einkommensschwache Familien.",
+        "en": "The state supports low-income families.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Reform entlastet vor allem einkommensschwache Haushalte.",
+        "en": "The reform mainly helps low-income households.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:einlagern": {
     "ex": [
       {
@@ -39019,6 +39691,20 @@
       }
     ]
   },
+  "voc:C1:ernstzunehmend": {
+    "ex": [
+      {
+        "de": "Das ist eine ernstzunehmende Gefahr.",
+        "en": "That is a danger to be taken seriously.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Partei ist ein ernstzunehmender Gegner.",
+        "en": "The party is a serious opponent.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:ernüchternd": {
     "def": "Bringing you down to a more realistic view than you had hoped for.",
     "ex": [
@@ -39762,6 +40448,34 @@
       {
         "de": "Er wurde wegen extremistischer Äußerungen entlassen.",
         "en": "He was dismissed for extremist remarks.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:facettenreich": {
+    "ex": [
+      {
+        "de": "Sie ist eine facettenreiche Schauspielerin.",
+        "en": "She is a multifaceted actress.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Thema ist sehr facettenreich.",
+        "en": "The subject is very multifaceted.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:fachkundig": {
+    "ex": [
+      {
+        "de": "Wir wurden fachkundig beraten.",
+        "en": "We received expert advice.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Eine fachkundige Jury bewertet die Beiträge.",
+        "en": "An expert jury judges the entries.",
         "lvl": "C1"
       }
     ]
@@ -41584,6 +42298,20 @@
       }
     ]
   },
+  "voc:C1:gewaltbereit": {
+    "ex": [
+      {
+        "de": "Die Polizei rechnet mit gewaltbereiten Fans.",
+        "en": "The police are expecting violent fans.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Szene ist gewaltbereit.",
+        "en": "The scene is prone to violence.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:gewaltsam": {
     "ex": [
       {
@@ -41720,6 +42448,20 @@
       {
         "de": "Ihr Leben wirkt glamourös.",
         "en": "Her life seems glamorous.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:glasklar": {
+    "ex": [
+      {
+        "de": "Das Wasser im See ist glasklar.",
+        "en": "The water in the lake is crystal-clear.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Botschaft war glasklar.",
+        "en": "The message was crystal-clear.",
         "lvl": "C1"
       }
     ]
@@ -42057,6 +42799,20 @@
       {
         "de": "Grinst ihr?",
         "en": "Are you grinning?",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:grotesk": {
+    "ex": [
+      {
+        "de": "Die Situation ist grotesk.",
+        "en": "The situation is absurd.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er trug eine groteske Maske.",
+        "en": "He wore a grotesque mask.",
         "lvl": "C1"
       }
     ]
@@ -44551,6 +45307,20 @@
       }
     ]
   },
+  "voc:C1:kolonial": {
+    "ex": [
+      {
+        "de": "Das Museum zeigt Objekte aus der kolonialen Vergangenheit.",
+        "en": "The museum shows objects from the colonial past.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Stadt hat koloniale Architektur.",
+        "en": "The city has colonial architecture.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:kombinieren": {
     "def": "To join two or more things into one.",
     "ex": [
@@ -44908,6 +45678,20 @@
       {
         "de": "Der Eingriff war rein kosmetisch.",
         "en": "The procedure was purely cosmetic.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:kosmisch": {
+    "ex": [
+      {
+        "de": "Die kosmische Strahlung ist messbar.",
+        "en": "Cosmic radiation can be measured.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Ereignis hatte kosmische Ausmaße.",
+        "en": "The event was of cosmic proportions.",
         "lvl": "C1"
       }
     ]
@@ -48728,6 +49512,20 @@
       }
     ]
   },
+  "voc:C1:praktikabel": {
+    "ex": [
+      {
+        "de": "Die Lösung ist nicht praktikabel.",
+        "en": "The solution is not workable.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wir suchen einen praktikablen Weg.",
+        "en": "We're looking for a workable way.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:praktizieren": {
     "ex": [
       {
@@ -49797,6 +50595,20 @@
       }
     ]
   },
+  "voc:C1:reihenweise": {
+    "ex": [
+      {
+        "de": "Die Firmen gehen reihenweise pleite.",
+        "en": "Companies are going bust in droves.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Zuschauer verließen reihenweise den Saal.",
+        "en": "Spectators left the hall one after another.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:reinlich": {
     "ex": [
       {
@@ -50254,6 +51066,20 @@
       {
         "de": "Das Haus wurde rundum renoviert.",
         "en": "The house has been completely renovated.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:rustikal": {
+    "ex": [
+      {
+        "de": "Das Restaurant ist rustikal eingerichtet.",
+        "en": "The restaurant has rustic furnishings.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Es gab ein rustikales Abendessen.",
+        "en": "There was a rustic supper.",
         "lvl": "C1"
       }
     ]
@@ -51778,6 +52604,20 @@
       }
     ]
   },
+  "voc:C1:sicherheitshalber": {
+    "ex": [
+      {
+        "de": "Ich nehme sicherheitshalber einen Schirm mit.",
+        "en": "I'm taking an umbrella to be on the safe side.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wir haben sicherheitshalber nachgefragt.",
+        "en": "We checked, just to be safe.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:siedeln": {
     "ex": [
       {
@@ -52609,6 +53449,20 @@
       }
     ]
   },
+  "voc:C1:straffrei": {
+    "ex": [
+      {
+        "de": "Der Täter blieb straffrei.",
+        "en": "The perpetrator went unpunished.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kleine Mengen sind straffrei.",
+        "en": "Small amounts are not punishable.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:strafrechtlich": {
     "ex": [
       {
@@ -52830,6 +53684,20 @@
       {
         "de": "Die Kosten summierten sich auf eine Million Euro.",
         "en": "The costs added up to a million euros.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:superreich": {
+    "ex": [
+      {
+        "de": "Er stammt aus einer superreichen Familie.",
+        "en": "He comes from a super-rich family.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ein superreicher Investor kaufte den Club.",
+        "en": "A super-rich investor bought the club.",
         "lvl": "C1"
       }
     ]
@@ -53849,6 +54717,20 @@
       }
     ]
   },
+  "voc:C1:umtriebig": {
+    "ex": [
+      {
+        "de": "Der umtriebige Unternehmer gründete drei Firmen.",
+        "en": "The enterprising businessman founded three companies.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie ist sehr umtriebig.",
+        "en": "She is always on the go.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:umverteilen": {
     "ex": [
       {
@@ -54270,6 +55152,20 @@
       }
     ]
   },
+  "voc:C1:undurchsichtig": {
+    "ex": [
+      {
+        "de": "Die Finanzierung der Partei ist undurchsichtig.",
+        "en": "The party's funding is murky.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Glas ist undurchsichtig.",
+        "en": "The glass is opaque.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:unehelich": {
     "ex": [
       {
@@ -54322,6 +55218,20 @@
       {
         "de": "Sie arbeitet unentgeltlich für den Verein.",
         "en": "She works for the association without pay.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:unerfahren": {
+    "ex": [
+      {
+        "de": "Der junge Arzt ist noch unerfahren.",
+        "en": "The young doctor is still inexperienced.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Mannschaft ist sehr unerfahren.",
+        "en": "The team is very inexperienced.",
         "lvl": "C1"
       }
     ]
@@ -54505,6 +55415,20 @@
       {
         "de": "Ungeachtet der hohen Kosten hielt die Stadt am Projekt fest.",
         "en": "Regardless of the high costs the city stuck with the project.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:ungeahnt": {
+    "ex": [
+      {
+        "de": "Das Internet bietet ungeahnte Möglichkeiten.",
+        "en": "The internet offers undreamt-of possibilities.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie entdeckte ungeahnte Talente.",
+        "en": "She discovered talents she never knew she had.",
         "lvl": "C1"
       }
     ]
@@ -54719,6 +55643,20 @@
       }
     ]
   },
+  "voc:C1:ungestört": {
+    "ex": [
+      {
+        "de": "Hier können wir ungestört reden.",
+        "en": "We can talk undisturbed here.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ich brauche ein paar Stunden ungestörte Ruhe.",
+        "en": "I need a few hours of undisturbed peace.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:ungeteilt": {
     "ex": [
       {
@@ -54899,6 +55837,20 @@
       {
         "de": "Kunst ist nie ganz unpolitisch.",
         "en": "Art is never entirely apolitical.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:unrechtmäßig": {
+    "ex": [
+      {
+        "de": "Die Kündigung war unrechtmäßig.",
+        "en": "The dismissal was unlawful.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er muss das unrechtmäßig erworbene Geld zurückzahlen.",
+        "en": "He has to pay back the money he obtained unlawfully.",
         "lvl": "C1"
       }
     ]
@@ -55479,6 +56431,20 @@
       }
     ]
   },
+  "voc:C1:unverkennbar": {
+    "ex": [
+      {
+        "de": "Ihr Akzent ist unverkennbar.",
+        "en": "Her accent is unmistakable.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Einfluss der Gotik ist unverkennbar.",
+        "en": "The Gothic influence is unmistakable.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:unvermittelt": {
     "ex": [
       {
@@ -55942,6 +56908,20 @@
       }
     ]
   },
+  "voc:C1:utopisch": {
+    "ex": [
+      {
+        "de": "Das Ziel ist völlig utopisch.",
+        "en": "The target is completely unrealistic.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Roman entwirft eine utopische Gesellschaft.",
+        "en": "The novel sketches a utopian society.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:vakant": {
     "ex": [
       {
@@ -56097,6 +57077,20 @@
       {
         "de": "Ein einfaches Modell veranschaulicht die Bewegung der Planeten.",
         "en": "A simple model illustrates the movement of the planets.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:verantwortungsbewusst": {
+    "ex": [
+      {
+        "de": "Sie ist eine sehr verantwortungsbewusste Mitarbeiterin.",
+        "en": "She is a very responsible employee.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wir müssen verantwortungsbewusst mit Ressourcen umgehen.",
+        "en": "We have to use resources responsibly.",
         "lvl": "C1"
       }
     ]
@@ -57016,6 +58010,20 @@
       {
         "de": "Bitte vermerken Sie die Nummer auf der Überweisung.",
         "en": "Please note the number on the transfer.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:vermessen": {
+    "ex": [
+      {
+        "de": "Es wäre vermessen, jetzt schon vom Titel zu reden.",
+        "en": "It would be presumptuous to talk about the title already.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das ist ein vermessener Plan.",
+        "en": "That is a presumptuous plan.",
         "lvl": "C1"
       }
     ]
@@ -58029,6 +59037,20 @@
       {
         "de": "Der Arzt vermutet eine virale Infektion.",
         "en": "The doctor suspects a viral infection.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:virtuos": {
+    "ex": [
+      {
+        "de": "Sie spielte das Konzert virtuos.",
+        "en": "She played the concerto brilliantly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er ist ein virtuoser Gitarrist.",
+        "en": "He is a virtuoso guitarist.",
         "lvl": "C1"
       }
     ]
@@ -59305,6 +60327,20 @@
       }
     ]
   },
+  "voc:C1:witterungsbedingt": {
+    "ex": [
+      {
+        "de": "Das Spiel wurde witterungsbedingt abgesagt.",
+        "en": "The match was called off due to the weather.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Es kam zu witterungsbedingten Verspätungen.",
+        "en": "There were weather-related delays.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:witzeln": {
     "ex": [
       {
@@ -59950,6 +60986,20 @@
       {
         "de": "Du solltest dir nicht zu viel zumuten.",
         "en": "You shouldn't take on too much.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:zunichte": {
+    "ex": [
+      {
+        "de": "Alle Hoffnungen waren zunichte.",
+        "en": "All hopes were dashed.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Damit ist unser Plan zunichte.",
+        "en": "That puts paid to our plan.",
         "lvl": "C1"
       }
     ]

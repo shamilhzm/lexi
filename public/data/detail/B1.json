@@ -26993,6 +26993,20 @@
       }
     ]
   },
+  "voc:B1:die Jogginghose": {
+    "ex": [
+      {
+        "de": "Zu Hause trage ich gern eine Jogginghose.",
+        "en": "At home I like wearing jogging bottoms.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Er kam in Jogginghose zur Arbeit.",
+        "en": "He came to work in tracksuit bottoms.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Jugend": {
     "def": "youth (quality or state of being young; part of life following childhood); youth (young people collectively)",
     "ex": [

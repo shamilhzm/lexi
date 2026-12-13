@@ -1,0 +1,26 @@
+[
+  {
+    "id": "voc:C1:die Bestürzung",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Bestürzung"
+  },
+  {
+    "id": "voc:C1:die Biomasse",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Biomasse"
+  },
+  {
+    "id": "voc:C1:das Thermostat",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Thermostate",
+    "src": "de.wiktionary.org/wiki/Thermostat (Genus 1=n: Nominativ Plural Thermostate; Thermostaten is given only for the masculine)"
+  }
+]

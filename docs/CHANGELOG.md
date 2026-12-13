@@ -300,6 +300,15 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 34 tokens. Eight came from old cards, all correctly: split forms
     of *zurückbekommen*, *zurückbleiben* and *vorbringen*.
   - 13,225 word cards.
+- **Batch 22:** 79 drafted from the rest of the same draw: its adjectives, four adverbs
+  and the remaining nouns. **77 landed.**
+  - *schwerkrank* and *Rückschluss* were dropped: neither has a de.wiktionary page.
+    *Rastplatz* was left out before drafting as a transparent compound of two cards.
+  - *Thermostat* states its gender. Its plural, *die Thermostate*, is cited from the
+    neuter row; *Thermostaten* is given only for the masculine. *Tanker*, *Thermostat*
+    and *Pollen* set `sameAsGerman`.
+  - Ownership moved 13 tokens, none of them from an old card.
+  - 13,302 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
