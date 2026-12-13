@@ -1,0 +1,1608 @@
+[
+  {
+    "term": "die Psychotherapie",
+    "en": "psychotherapy",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Medical Treatment",
+    "ex": [
+      {
+        "de": "Sie macht seit einem Jahr eine Psychotherapie.",
+        "en": "She has been in psychotherapy for a year."
+      },
+      {
+        "de": "Die Kasse übernimmt die Kosten der Psychotherapie.",
+        "en": "Health insurance covers the cost of the psychotherapy."
+      }
+    ]
+  },
+  {
+    "term": "der Rabe",
+    "en": "raven",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Ein Rabe saß auf dem Zaun.",
+        "en": "A raven was sitting on the fence."
+      },
+      {
+        "de": "Die Raben krächzten im Baum.",
+        "en": "The ravens were cawing in the tree."
+      }
+    ]
+  },
+  {
+    "term": "die Raffinerie",
+    "en": "refinery",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "In der Raffinerie wird Rohöl zu Benzin verarbeitet.",
+        "en": "At the refinery crude oil is processed into petrol."
+      },
+      {
+        "de": "Die Raffinerie liegt am Hafen.",
+        "en": "The refinery is by the harbour."
+      }
+    ]
+  },
+  {
+    "term": "das Umspannwerk",
+    "en": "(electrical) substation",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "Ein Brand im Umspannwerk legte den Strom lahm.",
+        "en": "A fire at the substation cut the power."
+      },
+      {
+        "de": "Neben dem Dorf soll ein neues Umspannwerk entstehen.",
+        "en": "A new substation is to be built next to the village."
+      }
+    ]
+  },
+  {
+    "term": "die Verunreinigung",
+    "en": "contamination, pollution; impurity",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Environment",
+    "ex": [
+      {
+        "de": "Die Verunreinigung des Grundwassers ist gefährlich.",
+        "en": "The contamination of the groundwater is dangerous."
+      },
+      {
+        "de": "Das Labor fand Verunreinigungen im Trinkwasser.",
+        "en": "The laboratory found impurities in the drinking water."
+      }
+    ]
+  },
+  {
+    "term": "das Dekret",
+    "en": "decree",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Der Präsident regiert per Dekret.",
+        "en": "The president rules by decree."
+      },
+      {
+        "de": "Das Dekret tritt sofort in Kraft.",
+        "en": "The decree comes into force immediately."
+      }
+    ]
+  },
+  {
+    "term": "der Erdrutsch",
+    "en": "landslide (also in an election)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Weather & nature",
+    "ex": [
+      {
+        "de": "Nach dem Regen kam es zu einem Erdrutsch.",
+        "en": "After the rain there was a landslide."
+      },
+      {
+        "de": "Die Wahl brachte einen politischen Erdrutsch.",
+        "en": "The election brought a political landslide."
+      }
+    ]
+  },
+  {
+    "term": "der Hilferuf",
+    "en": "cry for help",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Communication",
+    "ex": [
+      {
+        "de": "Die Nachbarn hörten Hilferufe.",
+        "en": "The neighbours heard cries for help."
+      },
+      {
+        "de": "Der Brief war ein Hilferuf.",
+        "en": "The letter was a cry for help."
+      }
+    ]
+  },
+  {
+    "term": "die Hornisse",
+    "en": "hornet",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Unter dem Dach haben Hornissen ein Nest gebaut.",
+        "en": "Hornets have built a nest under the roof."
+      },
+      {
+        "de": "Die Hornisse ist größer als eine Wespe.",
+        "en": "The hornet is bigger than a wasp."
+      }
+    ]
+  },
+  {
+    "term": "die Larve",
+    "en": "larva",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Aus der Larve wird ein Schmetterling.",
+        "en": "The larva turns into a butterfly."
+      },
+      {
+        "de": "Die Larven leben im Wasser.",
+        "en": "The larvae live in the water."
+      }
+    ]
+  },
+  {
+    "term": "das Nachholspiel",
+    "en": "rearranged match",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Das Nachholspiel findet am Mittwoch statt.",
+        "en": "The rearranged match takes place on Wednesday."
+      },
+      {
+        "de": "Im Nachholspiel gewann die Mannschaft 2:0.",
+        "en": "The team won the rearranged match 2–0."
+      }
+    ]
+  },
+  {
+    "term": "die Verwunderung",
+    "en": "astonishment, surprise",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Zu meiner Verwunderung sagte er zu.",
+        "en": "To my astonishment he accepted."
+      },
+      {
+        "de": "Die Entscheidung sorgte für Verwunderung.",
+        "en": "The decision caused surprise."
+      }
+    ]
+  },
+  {
+    "term": "der Wettlauf",
+    "en": "race",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Es begann ein Wettlauf gegen die Zeit.",
+        "en": "A race against time began."
+      },
+      {
+        "de": "Die Firmen liefern sich einen Wettlauf um die besten Köpfe.",
+        "en": "The companies are racing for the best minds."
+      }
+    ]
+  },
+  {
+    "term": "das Zuspiel",
+    "en": "pass",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Nach einem Zuspiel von links traf er zum 1:0.",
+        "en": "After a pass from the left he scored to make it 1–0."
+      },
+      {
+        "de": "Sein Zuspiel war zu ungenau.",
+        "en": "His pass was too inaccurate."
+      }
+    ]
+  },
+  {
+    "term": "die Brisanz",
+    "en": "explosiveness, controversial nature",
+    "pos": "noun",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Das Thema hat politische Brisanz.",
+        "en": "The issue is politically explosive."
+      },
+      {
+        "de": "Die Brisanz des Berichts wurde unterschätzt.",
+        "en": "How explosive the report was had been underestimated."
+      }
+    ]
+  },
+  {
+    "term": "das Duett",
+    "en": "duet",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Die beiden Sänger singen ein Duett.",
+        "en": "The two singers sing a duet."
+      },
+      {
+        "de": "Das Duett wurde ein großer Hit.",
+        "en": "The duet became a big hit."
+      }
+    ]
+  },
+  {
+    "term": "das Etikett",
+    "en": "label",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Shopping & Quantities",
+    "ex": [
+      {
+        "de": "Auf dem Etikett steht der Preis.",
+        "en": "The price is on the label."
+      },
+      {
+        "de": "Lies das Etikett, bevor du die Bluse wäschst.",
+        "en": "Read the label before you wash the blouse."
+      }
+    ]
+  },
+  {
+    "term": "die Ambulanz",
+    "en": "outpatient department; (Austrian) ambulance",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Healthcare System",
+    "ex": [
+      {
+        "de": "Er wurde in der Ambulanz behandelt.",
+        "en": "He was treated as an outpatient."
+      },
+      {
+        "de": "Die Ambulanz brachte sie ins Krankenhaus.",
+        "en": "The ambulance took her to hospital."
+      }
+    ]
+  },
+  {
+    "term": "der Henkel",
+    "en": "handle (of a cup, a bag)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Objects & Materials",
+    "ex": [
+      {
+        "de": "Der Henkel der Tasse ist abgebrochen.",
+        "en": "The handle of the cup has broken off."
+      },
+      {
+        "de": "Sie trug den Korb am Henkel.",
+        "en": "She carried the basket by the handle."
+      }
+    ]
+  },
+  {
+    "term": "der Horrorfilm",
+    "en": "horror film",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Films & festivals",
+    "ex": [
+      {
+        "de": "Ich schaue nicht gern Horrorfilme.",
+        "en": "I don't like watching horror films."
+      },
+      {
+        "de": "Der Horrorfilm ist erst ab 18.",
+        "en": "The horror film is rated 18."
+      }
+    ]
+  },
+  {
+    "term": "der Abfluss",
+    "en": "drain, plughole",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Der Abfluss in der Dusche ist verstopft.",
+        "en": "The drain in the shower is blocked."
+      },
+      {
+        "de": "Das Wasser läuft nicht in den Abfluss.",
+        "en": "The water isn't going down the plughole."
+      }
+    ]
+  },
+  {
+    "term": "die Limousine",
+    "en": "saloon (car); limousine",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Der Minister stieg aus der Limousine.",
+        "en": "The minister got out of the limousine."
+      },
+      {
+        "de": "Das Modell gibt es als Limousine und als Kombi.",
+        "en": "The model comes as a saloon and as an estate."
+      }
+    ]
+  },
+  {
+    "term": "das Nickel",
+    "en": "nickel",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Materials",
+    "ex": [
+      {
+        "de": "Die Münze enthält Nickel.",
+        "en": "The coin contains nickel."
+      },
+      {
+        "de": "Manche Menschen sind allergisch gegen Nickel.",
+        "en": "Some people are allergic to nickel."
+      }
+    ],
+    "sameAsGerman": true,
+    "gender": "das"
+  },
+  {
+    "term": "das Plätzchen",
+    "en": "(Christmas) biscuit; little spot",
+    "pos": "noun",
+    "level": "B1",
+    "field": "Festivals & customs",
+    "ex": [
+      {
+        "de": "In der Adventszeit backen wir Plätzchen.",
+        "en": "In Advent we bake biscuits."
+      },
+      {
+        "de": "Möchtest du noch ein Plätzchen?",
+        "en": "Would you like another biscuit?"
+      }
+    ]
+  },
+  {
+    "term": "die Popularität",
+    "en": "popularity",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Popularität des Präsidenten sinkt.",
+        "en": "The president's popularity is falling."
+      },
+      {
+        "de": "Das Spiel gewinnt an Popularität.",
+        "en": "The game is gaining in popularity."
+      }
+    ]
+  },
+  {
+    "term": "der Randalierer",
+    "en": "rioter, hooligan",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Polizei nahm mehrere Randalierer fest.",
+        "en": "The police arrested several rioters."
+      },
+      {
+        "de": "Randalierer zerstörten die Scheiben.",
+        "en": "Rioters smashed the windows."
+      }
+    ]
+  },
+  {
+    "term": "der Repräsentant",
+    "en": "representative",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Er ist der Repräsentant des Landes in Brüssel.",
+        "en": "He is the country's representative in Brussels."
+      },
+      {
+        "de": "Die Repräsentanten der Firma trafen sich mit dem Minister.",
+        "en": "The company's representatives met the minister."
+      }
+    ]
+  },
+  {
+    "term": "die Rivalität",
+    "en": "rivalry",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Zwischen den beiden Vereinen herrscht große Rivalität.",
+        "en": "There is great rivalry between the two clubs."
+      },
+      {
+        "de": "Die Rivalität der Geschwister ist bekannt.",
+        "en": "The siblings' rivalry is well known."
+      }
+    ]
+  },
+  {
+    "term": "die Romantik",
+    "en": "Romanticism; romance",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Literature",
+    "ex": [
+      {
+        "de": "Die Romantik ist eine Epoche der Literatur.",
+        "en": "Romanticism is a literary period."
+      },
+      {
+        "de": "Bei Kerzenlicht kommt Romantik auf.",
+        "en": "Candlelight creates a romantic mood."
+      }
+    ]
+  },
+  {
+    "term": "das Unkraut",
+    "en": "weed(s)",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Im Garten wächst viel Unkraut.",
+        "en": "There are a lot of weeds in the garden."
+      },
+      {
+        "de": "Unkraut vergeht nicht.",
+        "en": "Bad pennies always turn up."
+      }
+    ]
+  },
+  {
+    "term": "das Zepter",
+    "en": "sceptre; (with 'schwingen') to rule the roost",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Power & Authority",
+    "ex": [
+      {
+        "de": "Der König hält ein Zepter in der Hand.",
+        "en": "The king holds a sceptre in his hand."
+      },
+      {
+        "de": "Seit Januar schwingt sie in der Firma das Zepter.",
+        "en": "Since January she has been running the show at the company."
+      }
+    ],
+    "gender": "das"
+  },
+  {
+    "term": "die Exfreundin",
+    "en": "ex-girlfriend",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Relationships",
+    "ex": [
+      {
+        "de": "Er hat gestern seine Exfreundin getroffen.",
+        "en": "He met his ex-girlfriend yesterday."
+      },
+      {
+        "de": "Seine Exfreundin wohnt jetzt in Hamburg.",
+        "en": "His ex-girlfriend now lives in Hamburg."
+      }
+    ]
+  },
+  {
+    "term": "das Inkrafttreten",
+    "en": "entry into force",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Seit dem Inkrafttreten des Gesetzes gelten neue Regeln.",
+        "en": "New rules have applied since the law came into force."
+      },
+      {
+        "de": "Das Inkrafttreten ist für Januar geplant.",
+        "en": "It is due to come into force in January."
+      }
+    ]
+  },
+  {
+    "term": "das Ärgernis",
+    "en": "annoyance, nuisance",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Die Baustelle ist ein ständiges Ärgernis.",
+        "en": "The building site is a constant nuisance."
+      },
+      {
+        "de": "Zum Ärgernis der Anwohner ist es nachts laut.",
+        "en": "To the annoyance of the residents it is noisy at night."
+      }
+    ]
+  },
+  {
+    "term": "der Mönch",
+    "en": "monk",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Religion",
+    "ex": [
+      {
+        "de": "Die Mönche leben im Kloster.",
+        "en": "The monks live in the monastery."
+      },
+      {
+        "de": "Der Mönch betete in der Kapelle.",
+        "en": "The monk prayed in the chapel."
+      }
+    ]
+  },
+  {
+    "term": "das Pult",
+    "en": "desk, lectern; (music) stand",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Objects & Materials",
+    "ex": [
+      {
+        "de": "Der Redner trat ans Pult.",
+        "en": "The speaker stepped up to the lectern."
+      },
+      {
+        "de": "Der Dirigent legte die Noten auf das Pult.",
+        "en": "The conductor put the score on the stand."
+      }
+    ]
+  },
+  {
+    "term": "die Revanche",
+    "en": "revenge, return match",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Im Rückspiel gab es die Revanche.",
+        "en": "They got their revenge in the return match."
+      },
+      {
+        "de": "Sie will Revanche für die Niederlage.",
+        "en": "She wants revenge for the defeat."
+      }
+    ]
+  },
+  {
+    "term": "die Sabotage",
+    "en": "sabotage",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Military concepts",
+    "ex": [
+      {
+        "de": "Die Polizei vermutet Sabotage.",
+        "en": "The police suspect sabotage."
+      },
+      {
+        "de": "Die Sabotage legte die Bahn lahm.",
+        "en": "The sabotage brought the railway to a standstill."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "der Scheinwerfer",
+    "en": "headlight; spotlight",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Ein Scheinwerfer an meinem Auto ist kaputt.",
+        "en": "One of my car's headlights is broken."
+      },
+      {
+        "de": "Die Sängerin stand im Licht der Scheinwerfer.",
+        "en": "The singer stood in the spotlight."
+      }
+    ]
+  },
+  {
+    "term": "der Schöffe",
+    "en": "lay judge",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Er ist seit fünf Jahren Schöffe am Landgericht.",
+        "en": "He has been a lay judge at the regional court for five years."
+      },
+      {
+        "de": "Die Schöffen haben die gleichen Rechte wie die Richter.",
+        "en": "The lay judges have the same rights as the judges."
+      }
+    ]
+  },
+  {
+    "term": "die Vitrine",
+    "en": "display case",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Art & Sights",
+    "ex": [
+      {
+        "de": "Die Funde liegen in einer Vitrine.",
+        "en": "The finds are in a display case."
+      },
+      {
+        "de": "In der Vitrine stehen alte Gläser.",
+        "en": "There are old glasses in the display cabinet."
+      }
+    ]
+  },
+  {
+    "term": "die Bewilligung",
+    "en": "approval, permit",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Für den Umbau braucht man eine Bewilligung.",
+        "en": "You need a permit for the conversion."
+      },
+      {
+        "de": "Die Bewilligung der Mittel dauert Monate.",
+        "en": "Approving the funds takes months."
+      }
+    ]
+  },
+  {
+    "term": "die Elektrifizierung",
+    "en": "electrification",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Die Elektrifizierung der Strecke kostet Millionen.",
+        "en": "Electrifying the line costs millions."
+      },
+      {
+        "de": "Die Elektrifizierung des Verkehrs kommt nur langsam voran.",
+        "en": "The electrification of transport is making slow progress."
+      }
+    ]
+  },
+  {
+    "term": "die Haube",
+    "en": "bonnet, cap; (with 'unter der') married",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Clothing",
+    "ex": [
+      {
+        "de": "Die Krankenschwester trug eine weiße Haube.",
+        "en": "The nurse wore a white cap."
+      },
+      {
+        "de": "Endlich ist sie unter der Haube.",
+        "en": "She's finally married."
+      }
+    ]
+  },
+  {
+    "term": "die Mandel",
+    "en": "almond; tonsil",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Für den Kuchen brauche ich gemahlene Mandeln.",
+        "en": "I need ground almonds for the cake."
+      },
+      {
+        "de": "Ihm wurden die Mandeln entfernt.",
+        "en": "He had his tonsils out."
+      }
+    ]
+  },
+  {
+    "term": "die Misere",
+    "en": "plight, mess",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Die Misere der Bahn ist hausgemacht.",
+        "en": "The railway's mess is self-inflicted."
+      },
+      {
+        "de": "Wie kommen wir aus dieser Misere heraus?",
+        "en": "How do we get out of this mess?"
+      }
+    ]
+  },
+  {
+    "term": "die Pizzeria",
+    "en": "pizzeria",
+    "pos": "noun",
+    "level": "A2",
+    "field": "Dining",
+    "ex": [
+      {
+        "de": "Wir gehen heute in die Pizzeria.",
+        "en": "We're going to the pizzeria today."
+      },
+      {
+        "de": "Die Pizzeria an der Ecke liefert auch.",
+        "en": "The pizzeria on the corner delivers too."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "die Schar",
+    "en": "crowd, flock, band",
+    "pos": "noun",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Eine Schar Kinder lief über den Platz.",
+        "en": "A crowd of children ran across the square."
+      },
+      {
+        "de": "Die Fans kamen in Scharen.",
+        "en": "The fans came in droves."
+      }
+    ],
+    "gender": "die"
+  },
+  {
+    "term": "der Schutt",
+    "en": "rubble",
+    "pos": "noun",
+    "level": "C1",
+    "field": "The Building",
+    "ex": [
+      {
+        "de": "Nach dem Erdbeben lagen die Häuser in Schutt und Asche.",
+        "en": "After the earthquake the houses lay in ruins."
+      },
+      {
+        "de": "Der Schutt wurde mit Lastwagen abtransportiert.",
+        "en": "The rubble was taken away by lorry."
+      }
+    ]
+  },
+  {
+    "term": "der Sexismus",
+    "en": "sexism",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Values & Norms",
+    "ex": [
+      {
+        "de": "Sie kämpft gegen Sexismus im Beruf.",
+        "en": "She fights against sexism at work."
+      },
+      {
+        "de": "Der Vorwurf des Sexismus wiegt schwer.",
+        "en": "The accusation of sexism is serious."
+      }
+    ]
+  },
+  {
+    "term": "die Simulation",
+    "en": "simulation",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science & Technology",
+    "ex": [
+      {
+        "de": "Die Simulation zeigt, wie sich das Wasser verteilt.",
+        "en": "The simulation shows how the water spreads."
+      },
+      {
+        "de": "Die Piloten trainieren in einer Simulation.",
+        "en": "The pilots train in a simulation."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "die Sternwarte",
+    "en": "observatory",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Von der Sternwarte aus kann man den Saturn sehen.",
+        "en": "You can see Saturn from the observatory."
+      },
+      {
+        "de": "Die Sternwarte ist für Besucher geöffnet.",
+        "en": "The observatory is open to visitors."
+      }
+    ]
+  },
+  {
+    "term": "die Strafverfolgungsbehörde",
+    "en": "law enforcement agency",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Strafverfolgungsbehörden ermitteln.",
+        "en": "The law enforcement agencies are investigating."
+      },
+      {
+        "de": "Die Daten wurden an die Strafverfolgungsbehörde weitergegeben.",
+        "en": "The data was passed to the law enforcement agency."
+      }
+    ]
+  },
+  {
+    "term": "der Tabak",
+    "en": "tobacco",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Die Steuer auf Tabak wird erhöht.",
+        "en": "The tax on tobacco is being raised."
+      },
+      {
+        "de": "Der Raum roch nach Tabak.",
+        "en": "The room smelt of tobacco."
+      }
+    ]
+  },
+  {
+    "term": "der Urheber",
+    "en": "author, originator; (copyright) owner",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Der Urheber des Fotos ist unbekannt.",
+        "en": "The photographer is unknown."
+      },
+      {
+        "de": "Die Rechte liegen beim Urheber.",
+        "en": "The rights belong to the author."
+      }
+    ]
+  },
+  {
+    "term": "der Veteran",
+    "en": "veteran",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Military concepts",
+    "ex": [
+      {
+        "de": "Die Veteranen erinnern sich an den Krieg.",
+        "en": "The veterans remember the war."
+      },
+      {
+        "de": "Er ist ein Veteran der Partei.",
+        "en": "He is a veteran of the party."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "die Barrikade",
+    "en": "barricade",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Die Demonstranten errichteten Barrikaden.",
+        "en": "The demonstrators put up barricades."
+      },
+      {
+        "de": "Für ihre Rechte gingen sie auf die Barrikaden.",
+        "en": "They took to the barricades for their rights."
+      }
+    ]
+  },
+  {
+    "term": "das Wohlergehen",
+    "en": "well-being, welfare",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Das Wohlergehen der Kinder steht im Mittelpunkt.",
+        "en": "The children's welfare comes first."
+      },
+      {
+        "de": "Er sorgt sich um das Wohlergehen seiner Mitarbeiter.",
+        "en": "He cares about the well-being of his staff."
+      }
+    ]
+  },
+  {
+    "term": "der Belag",
+    "en": "topping, filling; coating, surface",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Objects & Materials",
+    "ex": [
+      {
+        "de": "Welchen Belag möchtest du auf dein Brot?",
+        "en": "What would you like on your bread?"
+      },
+      {
+        "de": "Der Belag der Straße ist neu.",
+        "en": "The road surface is new."
+      }
+    ]
+  },
+  {
+    "term": "auferlegen",
+    "en": "to impose (on)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Das Gericht kann ihm eine Geldstrafe auferlegen.",
+        "en": "The court can impose a fine on him."
+      },
+      {
+        "de": "Die EU will den Firmen strengere Regeln auferlegen.",
+        "en": "The EU wants to impose stricter rules on companies."
+      }
+    ]
+  },
+  {
+    "term": "auffliegen",
+    "en": "to be exposed, blow up (of a scheme); to fly up",
+    "pos": "verb",
+    "level": "C1",
+    "field": "News Media",
+    "ex": [
+      {
+        "de": "Der Schwindel ist aufgeflogen.",
+        "en": "The swindle has been exposed."
+      },
+      {
+        "de": "Als der Hund bellte, flogen die Tauben auf.",
+        "en": "When the dog barked, the pigeons flew up."
+      }
+    ]
+  },
+  {
+    "term": "schnuppern",
+    "en": "to sniff; to get a taste (of a job, a place)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Free time",
+    "ex": [
+      {
+        "de": "Der Hund schnupperte an meiner Hand.",
+        "en": "The dog sniffed my hand."
+      },
+      {
+        "de": "Sie schnuppert eine Woche in der Firma.",
+        "en": "She is trying out the company for a week."
+      }
+    ]
+  },
+  {
+    "term": "aufschieben",
+    "en": "to put off, postpone",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Er schiebt die Steuererklärung immer auf.",
+        "en": "He always puts off his tax return."
+      },
+      {
+        "de": "Aufgeschoben ist nicht aufgehoben.",
+        "en": "Postponed is not cancelled."
+      }
+    ]
+  },
+  {
+    "term": "bereisen",
+    "en": "to travel around (a country)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Travel",
+    "ex": [
+      {
+        "de": "Sie hat ganz Südamerika bereist.",
+        "en": "She has travelled all over South America."
+      },
+      {
+        "de": "Er bereist die Welt mit dem Fahrrad.",
+        "en": "He is travelling the world by bike."
+      }
+    ]
+  },
+  {
+    "term": "eingrenzen",
+    "en": "to narrow down, limit",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Wir müssen das Thema eingrenzen.",
+        "en": "We have to narrow down the topic."
+      },
+      {
+        "de": "Die Polizei grenzte den Kreis der Verdächtigen ein.",
+        "en": "The police narrowed down the circle of suspects."
+      }
+    ]
+  },
+  {
+    "term": "evaluieren",
+    "en": "to evaluate",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Academic Work",
+    "ex": [
+      {
+        "de": "Das Programm wird nach einem Jahr evaluiert.",
+        "en": "The programme will be evaluated after a year."
+      },
+      {
+        "de": "Die Forscher evaluieren die Ergebnisse.",
+        "en": "The researchers are evaluating the results."
+      }
+    ]
+  },
+  {
+    "term": "applaudieren",
+    "en": "to applaud",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Das Publikum applaudierte minutenlang.",
+        "en": "The audience applauded for minutes."
+      },
+      {
+        "de": "Alle applaudierten der Siegerin.",
+        "en": "Everyone applauded the winner."
+      }
+    ]
+  },
+  {
+    "term": "pflücken",
+    "en": "to pick (fruit, flowers)",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Farm",
+    "ex": [
+      {
+        "de": "Wir pflücken Äpfel im Garten.",
+        "en": "We're picking apples in the garden."
+      },
+      {
+        "de": "Sie pflückte einen Strauß Blumen.",
+        "en": "She picked a bunch of flowers."
+      }
+    ]
+  },
+  {
+    "term": "befallen",
+    "en": "to afflict, attack (of disease, pests, fear)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Ailments",
+    "ex": [
+      {
+        "de": "Die Bäume sind von Schädlingen befallen.",
+        "en": "The trees are infested with pests."
+      },
+      {
+        "de": "Plötzlich befiel ihn große Angst.",
+        "en": "Suddenly he was seized by great fear."
+      }
+    ]
+  },
+  {
+    "term": "hieven",
+    "en": "to heave, hoist",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Objects & Materials",
+    "ex": [
+      {
+        "de": "Sie hievten das Klavier in den dritten Stock.",
+        "en": "They heaved the piano up to the third floor."
+      },
+      {
+        "de": "Er hievte den Koffer auf das Gepäckband.",
+        "en": "He hoisted the suitcase onto the conveyor belt."
+      }
+    ]
+  },
+  {
+    "term": "aufwarten",
+    "en": "(with 'mit') to come up with, offer",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Persuasion & Impact",
+    "ex": [
+      {
+        "de": "Das Museum wird mit einer Sensation aufwarten.",
+        "en": "The museum will come up with a sensation."
+      },
+      {
+        "de": "Die Stadt kann mit vielen Sehenswürdigkeiten aufwarten.",
+        "en": "The city can offer many sights."
+      }
+    ]
+  },
+  {
+    "term": "ausdehnen",
+    "en": "to extend, expand; (reflexive) to expand, spread",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Spatial relations",
+    "ex": [
+      {
+        "de": "Die Firma will ihre Geschäfte nach Asien ausdehnen.",
+        "en": "The company wants to expand its business into Asia."
+      },
+      {
+        "de": "Bei Hitze kann sich Metall ausdehnen.",
+        "en": "Metal can expand in the heat."
+      }
+    ]
+  },
+  {
+    "term": "ausfliegen",
+    "en": "to fly out; to evacuate by air",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Travel",
+    "ex": [
+      {
+        "de": "Die Regierung ließ ihre Bürger aus dem Krisengebiet ausfliegen.",
+        "en": "The government had its citizens flown out of the crisis zone."
+      },
+      {
+        "de": "Die jungen Vögel fliegen bald aus.",
+        "en": "The young birds will soon leave the nest."
+      }
+    ]
+  },
+  {
+    "term": "ausstehen",
+    "en": "to stand, bear; to be outstanding, still to come",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Ich kann ihn nicht ausstehen.",
+        "en": "I can't stand him."
+      },
+      {
+        "de": "Die Entscheidung steht noch aus.",
+        "en": "The decision is still pending."
+      }
+    ]
+  },
+  {
+    "term": "verordnen",
+    "en": "to prescribe; to decree",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Doctor & Pharmacy",
+    "ex": [
+      {
+        "de": "Der Arzt hat mir Ruhe verordnet.",
+        "en": "The doctor has prescribed rest."
+      },
+      {
+        "de": "Die Regierung verordnete strenge Maßnahmen.",
+        "en": "The government decreed strict measures."
+      }
+    ]
+  },
+  {
+    "term": "beschenken",
+    "en": "to give presents to",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Festivals & customs",
+    "ex": [
+      {
+        "de": "Zu Weihnachten beschenken wir uns gegenseitig.",
+        "en": "At Christmas we give each other presents."
+      },
+      {
+        "de": "Die Kinder wurden reich beschenkt.",
+        "en": "The children were showered with presents."
+      }
+    ]
+  },
+  {
+    "term": "bröckeln",
+    "en": "to crumble",
+    "pos": "verb",
+    "level": "C1",
+    "field": "The Building",
+    "ex": [
+      {
+        "de": "Der Putz bröckelt von der Wand.",
+        "en": "The plaster is crumbling off the wall."
+      },
+      {
+        "de": "Die Unterstützung für den Kanzler bröckelt.",
+        "en": "Support for the chancellor is crumbling."
+      }
+    ]
+  },
+  {
+    "term": "durchgreifen",
+    "en": "to take tough action, crack down",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Polizei will hart durchgreifen.",
+        "en": "The police want to take tough action."
+      },
+      {
+        "de": "Der Staat muss endlich durchgreifen.",
+        "en": "The state must finally crack down."
+      }
+    ]
+  },
+  {
+    "term": "einspielen",
+    "en": "to bring in, gross; (reflexive) to settle in, become routine",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Entertainment & Media",
+    "ex": [
+      {
+        "de": "Der Film spielte über 100 Millionen Dollar ein.",
+        "en": "The film grossed over 100 million dollars."
+      },
+      {
+        "de": "Die neuen Abläufe müssen sich erst einspielen.",
+        "en": "The new procedures still have to settle in."
+      }
+    ]
+  },
+  {
+    "term": "hissen",
+    "en": "to hoist (a flag, a sail)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Festivals & customs",
+    "ex": [
+      {
+        "de": "Vor dem Rathaus wurde die Fahne gehisst.",
+        "en": "The flag was raised in front of the town hall."
+      },
+      {
+        "de": "Die Seeleute hissten die Segel.",
+        "en": "The sailors hoisted the sails."
+      }
+    ]
+  },
+  {
+    "term": "ordern",
+    "en": "to order (in bulk, at a bar)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Die Fluggesellschaft ordert 50 neue Flugzeuge.",
+        "en": "The airline is ordering 50 new aircraft."
+      },
+      {
+        "de": "Er orderte noch ein Bier.",
+        "en": "He ordered another beer."
+      }
+    ]
+  },
+  {
+    "term": "säubern",
+    "en": "to clean; to purge",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Er säuberte die Wunde mit Wasser.",
+        "en": "He cleaned the wound with water."
+      },
+      {
+        "de": "Der Diktator ließ die Armee säubern.",
+        "en": "The dictator had the army purged."
+      }
+    ]
+  },
+  {
+    "term": "überbieten",
+    "en": "to outbid; to beat, surpass",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Diesen Rekord kann so schnell niemand überbieten.",
+        "en": "Nobody will beat this record in a hurry."
+      },
+      {
+        "de": "Bei der Auktion wollte ihn keiner überbieten.",
+        "en": "Nobody wanted to outbid him at the auction."
+      }
+    ]
+  },
+  {
+    "term": "bepflanzen",
+    "en": "to plant (a bed, a garden)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Home",
+    "ex": [
+      {
+        "de": "Wir bepflanzen den Balkon mit Kräutern.",
+        "en": "We're planting herbs on the balcony."
+      },
+      {
+        "de": "Das Beet ist mit Rosen bepflanzt.",
+        "en": "The bed is planted with roses."
+      }
+    ]
+  },
+  {
+    "term": "hergeben",
+    "en": "to hand over, give away; (reflexive) to lend oneself to",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Gib das sofort her!",
+        "en": "Hand that over at once!"
+      },
+      {
+        "de": "Für so etwas gebe ich mich nicht her.",
+        "en": "I won't lend myself to something like that."
+      }
+    ]
+  },
+  {
+    "term": "katapultieren",
+    "en": "to catapult",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Der Sieg katapultierte das Team an die Tabellenspitze.",
+        "en": "The win catapulted the team to the top of the table."
+      },
+      {
+        "de": "Durch den Aufprall wurde er aus dem Auto katapultiert.",
+        "en": "The impact threw him out of the car."
+      }
+    ]
+  },
+  {
+    "term": "anwerben",
+    "en": "to recruit",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Die Firma wirbt Fachkräfte im Ausland an.",
+        "en": "The company recruits skilled workers abroad."
+      },
+      {
+        "de": "In den Sechzigern wurden Gastarbeiter angeworben.",
+        "en": "In the sixties guest workers were recruited."
+      }
+    ]
+  },
+  {
+    "term": "austrocknen",
+    "en": "to dry out",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Climate Change",
+    "ex": [
+      {
+        "de": "Im Sommer kann der See austrocknen.",
+        "en": "In summer the lake can dry out."
+      },
+      {
+        "de": "Zu viel Sonne kann die Haut austrocknen.",
+        "en": "Too much sun can dry out the skin."
+      }
+    ]
+  },
+  {
+    "term": "verprügeln",
+    "en": "to beat up",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Er wurde auf dem Heimweg verprügelt.",
+        "en": "He was beaten up on the way home."
+      },
+      {
+        "de": "Die Jugendlichen verprügelten einen Passanten.",
+        "en": "The youths beat up a passer-by."
+      }
+    ]
+  },
+  {
+    "term": "verstreuen",
+    "en": "to scatter, spread",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Die Kinder haben ihr Spielzeug im ganzen Zimmer verstreut.",
+        "en": "The children have scattered their toys all over the room."
+      },
+      {
+        "de": "Die Familie lebt in ganz Europa verstreut.",
+        "en": "The family is scattered all over Europe."
+      }
+    ]
+  },
+  {
+    "term": "anberaumen",
+    "en": "to schedule, fix (a meeting, a hearing)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Das Gericht will einen neuen Termin anberaumen.",
+        "en": "The court wants to fix a new date."
+      },
+      {
+        "de": "Der Vorstand wird eine Sondersitzung anberaumen.",
+        "en": "The board will call a special meeting."
+      }
+    ]
+  },
+  {
+    "term": "obliegen",
+    "en": "to be the responsibility of, be incumbent on",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Entscheidung obliegt dem Gericht.",
+        "en": "The decision is a matter for the court."
+      },
+      {
+        "de": "Ihm oblag die Leitung des Projekts.",
+        "en": "He was responsible for running the project."
+      }
+    ]
+  },
+  {
+    "term": "plündern",
+    "en": "to loot, plunder; to raid",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Nach dem Sturm wurden Geschäfte geplündert.",
+        "en": "After the storm shops were looted."
+      },
+      {
+        "de": "Er plünderte den Kühlschrank.",
+        "en": "He raided the fridge."
+      }
+    ]
+  },
+  {
+    "term": "praktizieren",
+    "en": "to practise (medicine, law, a religion)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Healthcare System",
+    "ex": [
+      {
+        "de": "Sie praktiziert als Ärztin in Berlin.",
+        "en": "She practises as a doctor in Berlin."
+      },
+      {
+        "de": "Viele praktizieren ihren Glauben im Stillen.",
+        "en": "Many practise their faith quietly."
+      }
+    ]
+  }
+]

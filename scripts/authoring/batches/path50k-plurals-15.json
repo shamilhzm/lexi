@@ -1,0 +1,82 @@
+[
+  {
+    "id": "voc:C1:die Verwunderung",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Verwunderung"
+  },
+  {
+    "id": "voc:C1:die Brisanz",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Brisanz"
+  },
+  {
+    "id": "voc:C1:die Popularität",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Popularität"
+  },
+  {
+    "id": "voc:C1:die Romantik",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Romantik"
+  },
+  {
+    "id": "voc:C1:der Schutt",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Schutt"
+  },
+  {
+    "id": "voc:C1:das Wohlergehen",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Wohlergehen"
+  },
+  {
+    "id": "voc:C1:das Nickel",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Nickel (Substantiv, n, the metal: kPl., Nominativ Plural —; the plural Nickel belongs to the masculine homograph, a coin or a cheeky child)"
+  },
+  {
+    "id": "voc:C1:das Zepter",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Zepter",
+    "src": "de.wiktionary.org/wiki/Zepter (Substantiv, n/m: one paradigm for both genders, Nominativ Plural Zepter)"
+  },
+  {
+    "id": "voc:C1:das Inkrafttreten",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Inkrafttreten (Substantiv, n, Nominativ Plural: –)"
+  },
+  {
+    "id": "voc:B2:die Mandel",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Mandeln",
+    "src": "de.wiktionary.org/wiki/Mandel (first Substantiv f: almond, almond tree, tonsil; Nominativ Plural Mandeln. The plural Mandel belongs to the second homograph, an old count of 15)"
+  }
+]

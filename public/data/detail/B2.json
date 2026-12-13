@@ -5811,6 +5811,20 @@
       }
     ]
   },
+  "voc:B2:das Unkraut": {
+    "ex": [
+      {
+        "de": "Im Garten wächst viel Unkraut.",
+        "en": "There are a lot of weeds in the garden.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Unkraut vergeht nicht.",
+        "en": "Bad pennies always turn up.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Unrecht": {
     "ex": [
       {
@@ -6323,6 +6337,20 @@
       {
         "de": "Sie hat einen schlechten Tag hinter sich, dennoch lächelt sie.",
         "en": "She's had a bad day, but she's nevertheless smiling.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Abfluss": {
+    "ex": [
+      {
+        "de": "Der Abfluss in der Dusche ist verstopft.",
+        "en": "The drain in the shower is blocked.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Wasser läuft nicht in den Abfluss.",
+        "en": "The water isn't going down the plughole.",
         "lvl": "B2"
       }
     ]
@@ -8958,6 +8986,20 @@
       }
     ]
   },
+  "voc:B2:der Horrorfilm": {
+    "ex": [
+      {
+        "de": "Ich schaue nicht gern Horrorfilme.",
+        "en": "I don't like watching horror films.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Horrorfilm ist erst ab 18.",
+        "en": "The horror film is rated 18.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Hotspot": {
     "ex": [
       {
@@ -10091,6 +10133,20 @@
       {
         "de": "Viele Muslime fasten im Ramadan.",
         "en": "Many Muslims fast during Ramadan.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Mönch": {
+    "ex": [
+      {
+        "de": "Die Mönche leben im Kloster.",
+        "en": "The monks live in the monastery.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Mönch betete in der Kapelle.",
+        "en": "The monk prayed in the chapel.",
         "lvl": "B2"
       }
     ]
@@ -11304,6 +11360,20 @@
       }
     ]
   },
+  "voc:B2:der Scheinwerfer": {
+    "ex": [
+      {
+        "de": "Ein Scheinwerfer an meinem Auto ist kaputt.",
+        "en": "One of my car's headlights is broken.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Sängerin stand im Licht der Scheinwerfer.",
+        "en": "The singer stood in the spotlight.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Schimmel": {
     "ex": [
       {
@@ -11983,6 +12053,20 @@
       {
         "de": "Im Südwesten regnet es morgen.",
         "en": "It will rain in the south-west tomorrow.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Tabak": {
+    "ex": [
+      {
+        "de": "Die Steuer auf Tabak wird erhöht.",
+        "en": "The tax on tobacco is being raised.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Raum roch nach Tabak.",
+        "en": "The room smelt of tobacco.",
         "lvl": "B2"
       }
     ]
@@ -15998,6 +16082,20 @@
       }
     ]
   },
+  "voc:B2:die Exfreundin": {
+    "ex": [
+      {
+        "de": "Er hat gestern seine Exfreundin getroffen.",
+        "en": "He met his ex-girlfriend yesterday.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Seine Exfreundin wohnt jetzt in Hamburg.",
+        "en": "His ex-girlfriend now lives in Hamburg.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Existenz": {
     "def": "The fact of being real or alive; also a livelihood.",
     "ex": [
@@ -18255,6 +18353,20 @@
       {
         "de": "Seine Majestät wartet.",
         "en": "His Majesty is waiting.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Mandel": {
+    "ex": [
+      {
+        "de": "Für den Kuchen brauche ich gemahlene Mandeln.",
+        "en": "I need ground almonds for the cake.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ihm wurden die Mandeln entfernt.",
+        "en": "He had his tonsils out.",
         "lvl": "B2"
       }
     ]
@@ -28405,6 +28517,20 @@
       {
         "de": "Das Mittel ist rein pflanzlich.",
         "en": "The remedy is purely herbal.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:pflücken": {
+    "ex": [
+      {
+        "de": "Wir pflücken Äpfel im Garten.",
+        "en": "We're picking apples in the garden.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie pflückte einen Strauß Blumen.",
+        "en": "She picked a bunch of flowers.",
         "lvl": "B2"
       }
     ]

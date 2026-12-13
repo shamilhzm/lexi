@@ -205,6 +205,8 @@ const TABLE: Record<string, Entry> = {
   // *zerrt*; *erklimmen* is strong and came out weak (*erklimmte*). de.wiktionary's forms.
   zerren: { praesens: six('zerre','zerrst','zerrt','zerren','zerrt','zerren'), praeteritum: six('zerrte','zerrtest','zerrte','zerrten','zerrtet','zerrten'), partizip: 'gezerrt', aux: 'haben' },
   erklimmen: { praesens: six('erklimme','erklimmst','erklimmt','erklimmen','erklimmt','erklimmen'), praeteritum: six('erklomm','erklommst','erklomm','erklommen','erklommt','erklommen'), partizip: 'erklommen', aux: 'haben' },
+  // *obliegen* is inseparable and strong (*oblag*, *oblegen*); the generator gave *obliegte*.
+  obliegen: { praesens: six('obliege','obliegst','obliegt','obliegen','obliegt','obliegen'), praeteritum: six('oblag','oblagst','oblag','oblagen','oblagt','oblagen'), partizip: 'oblegen', aux: 'haben' },
   wiederwählen: { praesens: six('wähle wieder','wählst wieder','wählt wieder','wählen wieder','wählt wieder','wählen wieder'), praeteritum: six('wählte wieder','wähltest wieder','wählte wieder','wählten wieder','wähltet wieder','wählten wieder'), partizip: 'wiedergewählt', aux: 'haben' },
   standhalten: { praesens: six('halte stand','hältst stand','hält stand','halten stand','haltet stand','halten stand'), praeteritum: six('hielt stand','hieltst stand','hielt stand','hielten stand','hieltet stand','hielten stand'), partizip: 'standgehalten', aux: 'haben' },
   lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },

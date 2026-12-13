@@ -196,6 +196,23 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 34 tokens. Nine were taken from old cards, all correctly: split
     forms of *voranschreiten*, *zurückliegen*, *bereitstehen* and *anpacken*.
   - 12,630 word cards.
+- **Batch 15:** 96 drafted from the next draw, below 3.109 per million: its nouns
+  and verbs. **94 landed.**
+  - *Ausschüttung* was dropped: it has no de.wiktionary page.
+  - *der Gefährte* (companion) was dropped after landing. Its headword is the
+    plural of *das Gefährt* (vehicle): validate flagged it, and ownership showed it
+    taking «die seltsamsten Gefährte». The batch was re-run from the pre-batch copy.
+  - *Nickel*, *Zepter* and *Schar* state the gender of the sense taught. Cited rows
+    settle four plurals:
+    - *Nickel*: the metal is kPl.;
+    - *Zepter*: one paradigm for n/m;
+    - *Inkrafttreten*: –;
+    - *Mandel*: *Mandeln*, since the plural *Mandel* is the old count of 15.
+  - The conjugator gets a table for *obliegen* (*oblag*, *oblegen*). It had come
+    out *obliegte*.
+  - Ownership moved 21 tokens. Four were taken from old cards, all correctly: split
+    forms of *hergeben* and *auffliegen*.
+  - 12,724 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

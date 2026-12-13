@@ -18988,6 +18988,20 @@
       }
     ]
   },
+  "voc:A2:die Pizzeria": {
+    "ex": [
+      {
+        "de": "Wir gehen heute in die Pizzeria.",
+        "en": "We're going to the pizzeria today.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Pizzeria an der Ecke liefert auch.",
+        "en": "The pizzeria on the corner delivers too.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Planung": {
     "def": "The act of deciding in advance how to do something.",
     "ex": [
