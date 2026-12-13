@@ -1,0 +1,58 @@
+[
+  {
+    "id": "voc:C1:das Gespür",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Gespür"
+  },
+  {
+    "id": "voc:C1:das Beisein",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Beisein"
+  },
+  {
+    "id": "voc:C1:der Zoff",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Zoff"
+  },
+  {
+    "id": "voc:C1:der Spott",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Spott"
+  },
+  {
+    "id": "voc:C1:der Vorgeschmack",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vorgeschmack"
+  },
+  {
+    "id": "voc:C1:die Trasse",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Trassen",
+    "src": "de.wiktionary.org/wiki/Trasse (Substantiv, f, also n in Switzerland; one Nominativ Plural for both: Trassen)"
+  },
+  {
+    "id": "voc:C1:der Anklang",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Anklänge",
+    "src": "de.wiktionary.org/wiki/Anklang (Substantiv, m, Nominativ Plural: Anklänge; the plural is sense [1], an echo, which the card's second example teaches)"
+  }
+]

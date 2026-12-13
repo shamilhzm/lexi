@@ -126,6 +126,26 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     forms of *einkehren*, *entgegensetzen* and *bekanntgeben*. *bedarf es* had been
     read as the noun *der Bedarf* and now goes to *bedürfen*.
   - 12,218 word cards.
+- **Batch 10:** 77 drafted, the rest of that draw. **75 landed.**
+  - *Ausgestaltung* and *letztjährig* were dropped: neither has a de.wiktionary page.
+  - *Trasse*, *Weizen* and *Finne* state their gender. Each page also holds a homograph
+    of another gender: the Swiss *das Trasse*, the beer, the fin.
+  - Cited plurals: *die Trassen*, one plural for both genders, and *die Anklänge*,
+    the *echo* sense the card teaches.
+  - **The matcher reads a capital at the clause end as a noun.** *standhalten* took
+    *«Wir halten unser Wissen ständig auf dem neuesten Stand»*, because the particle
+    check compared lowercased tokens.
+    - A capitalised slot now counts only for a card that writes its particle as that
+      noun, such as *Rad fahren*.
+    - Across 28,600 examples, the fix changed those two tokens and nothing else.
+    - It comes with a test that fails without it, and a LESSONS entry.
+  - `form-rulings.ts` keeps *rund um* (A2, "all around") apart from *rundum* (C1,
+    "completely").
+  - *räumen* lost *Räumt den Tisch ab* to *abräumen* and now has a sentence of its own
+    (`path50k-examples-10.json`).
+  - Ownership moved 23 tokens. Eleven were taken from old cards, all correctly: split
+    forms of *standhalten*, *mittragen*, *mitreden*, *abräumen* and *abbremsen*.
+  - 12,293 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

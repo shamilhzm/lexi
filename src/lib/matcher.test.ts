@@ -567,6 +567,25 @@ describe('a separable verb owns its particle, and a pattern card its zu-infiniti
   });
 });
 
+describe('a capitalised noun at the clause end is not a particle (2026-12-13)', () => {
+  const mm = buildMatcher([
+    w({ id: 'v:halten', term: 'halten', pos: 'verb' }),
+    w({ id: 'v:standhalten', term: 'standhalten', pos: 'verb' }),
+    w({ id: 'n:stand', term: 'der Stand', pos: 'noun', gender: 'der', plural: 'die Stände' }),
+    w({ id: 'v:gehen', term: 'gehen', pos: 'verb' }),
+    w({ id: 'v:weggehen', term: 'weggehen', pos: 'verb' }),
+    w({ id: 'n:weg', term: 'der Weg', pos: 'noun', gender: 'der', plural: 'die Wege' }),
+  ]);
+  const read = (s: string) => mm.annotate(s).filter((x) => x.isWord).map((x) => `${x.text}=${x.word?.term ?? '∅'}${x.particle ? '*' : ''}`);
+  it('still reads the lowercase particle', () => {
+    expect(read('Das Haus hielt dem Sturm stand.')).toEqual(expect.arrayContaining(['hielt=standhalten', 'stand=standhalten*']));
+  });
+  it('leaves the noun to its own card', () => {
+    expect(read('Wir halten unser Wissen auf dem neuesten Stand.')).toEqual(expect.arrayContaining(['halten=halten', 'Stand=der Stand']));
+    expect(read('Er geht seinen eigenen Weg.')).toEqual(expect.arrayContaining(['geht=gehen', 'Weg=der Weg']));
+  });
+});
+
 describe('the Perfekt participle, the reflexive phrase card, and the noun inside a sentence', () => {
   const mm = buildMatcher([
     w({ id: 'v:verletzen', term: 'verletzen', pos: 'verb' }),

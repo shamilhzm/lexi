@@ -1368,6 +1368,20 @@
       }
     ]
   },
+  "voc:B1:alkoholfrei": {
+    "ex": [
+      {
+        "de": "Haben Sie auch alkoholfreies Bier?",
+        "en": "Do you also have alcohol-free beer?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für die Kinder gibt es alkoholfreie Getränke.",
+        "en": "There are soft drinks for the children.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:allerdings": {
     "def": "but, however",
     "ex": [
@@ -7688,6 +7702,20 @@
       }
     ]
   },
+  "voc:B1:das Pfingsten": {
+    "ex": [
+      {
+        "de": "An Pfingsten fahren wir an den See.",
+        "en": "At Whitsun we are going to the lake.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Pfingsten ist in Deutschland ein langes Wochenende.",
+        "en": "In Germany Whitsun is a long weekend.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Pflegeheim": {
     "def": "care home, nursing home",
     "ex": [
@@ -10381,6 +10409,20 @@
       }
     ]
   },
+  "voc:B1:der Argentinier": {
+    "ex": [
+      {
+        "de": "Der Argentinier schoss das entscheidende Tor.",
+        "en": "The Argentinian scored the decisive goal.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Viele Argentinier haben italienische Vorfahren.",
+        "en": "Many Argentinians have Italian ancestors.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Aschermittwoch": {
     "def": "The Christian day that begins the fasting period of Lent.",
     "ex": [
@@ -11234,6 +11276,20 @@
       {
         "de": "Sie ist hier der Boss.",
         "en": "She's the boss here.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Brasilianer": {
+    "ex": [
+      {
+        "de": "Der Brasilianer spielt seit zwei Jahren in Dortmund.",
+        "en": "The Brazilian has been playing in Dortmund for two years.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Viele Brasilianer lieben Fußball.",
+        "en": "Many Brazilians love football.",
         "lvl": "B1"
       }
     ]
@@ -12591,6 +12647,20 @@
       {
         "de": "Auf dem Foto ist ein Filter.",
         "en": "There is a filter on the photo.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Finne": {
+    "ex": [
+      {
+        "de": "Der Finne gewann das Skispringen.",
+        "en": "The Finn won the ski jumping.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Finnen gehen gern in die Sauna.",
+        "en": "Finns like going to the sauna.",
         "lvl": "B1"
       }
     ]
@@ -14864,6 +14934,20 @@
       }
     ]
   },
+  "voc:B1:der Kroate": {
+    "ex": [
+      {
+        "de": "Sein Vater ist Kroate.",
+        "en": "His father is Croatian.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Viele Kroaten arbeiten in Deutschland.",
+        "en": "Many Croats work in Germany.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Kuli": {
     "ex": [
       {
@@ -16327,6 +16411,20 @@
       {
         "de": "Der deutsche Pop ist gerade sehr erfolgreich.",
         "en": "German pop is very successful at the moment.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Portugiese": {
+    "ex": [
+      {
+        "de": "Mein Nachbar ist Portugiese.",
+        "en": "My neighbour is Portuguese.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Portugiesen trinken gern Kaffee.",
+        "en": "The Portuguese like drinking coffee.",
         "lvl": "B1"
       }
     ]
@@ -43257,8 +43355,8 @@
     "def": "to clear an area of debris, snow, mines, or other impediments; to evacuate, to clear an area of people",
     "ex": [
       {
-        "de": "Räumt den Tisch ab.",
-        "en": "Clear off the table.",
+        "de": "Nach dem Sturm räumten Helfer die umgestürzten Bäume von der Straße.",
+        "en": "After the storm, helpers cleared the fallen trees from the road.",
         "lvl": "B1"
       },
       {

@@ -815,4 +815,12 @@ export const FORM_RULINGS: FormRuling[] = [
     rule: 'merge', form: 'voc:A1:das Fitness-Studio', lemma: 'voc:B1:das Fitnessstudio', level: 'A1', takeDef: true,
     why: 'One gym, two spellings. de.wiktionary points *Fitness-Studio* at the lemma *Fitnessstudio* (read 2026-12-12); the hyphen is allowed where three s meet, and the lemma is what a learner reads most. The A1 card\'s definition is the plainer one, so the keeper takes it; its three sentences are respelled in the same pass (`repairs-2026-12-12.json`).',
   },
+
+  // Ruled 2026-12-13, when batch 10 of the path to 30,000 added *rundum*.
+  {
+    rule: 'keep', form: 'voc:A2:rund um', lemma: 'voc:C1:rundum',
+    why: 'Two words, not one written apart. *rund um* is "all around" a place or a topic and takes '
+      + 'an object («Rund um den See gibt es einen Wanderweg»); *rundum* is the adverb "completely, '
+      + 'all round" and takes none («Ich bin rundum zufrieden»).',
+  },
 ];

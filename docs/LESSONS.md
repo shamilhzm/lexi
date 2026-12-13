@@ -3383,3 +3383,15 @@ another word's transcription:
 
 **Rule:** a fact is the page's only where the page says it is about the word. Read the IPA
 from the `{{IPA}}` line, and treat a transcription far shorter than its word as unread.
+
+## A capital at the clause end passed for a particle *(added 2026-12-13)*
+
+The matcher confirms a separable verb by finding its particle at the end of the
+clause, and it compared lowercased tokens. Batch 10 added *standhalten*, and ownership
+handed it *«Wir halten unser Wissen ständig auf dem neuesten Stand»*: the noun *Stand*
+closed the clause, and lowercased it is *stand*. The stem side already refused a capital
+inside a sentence (*an der Grenze* is not `grenzen an`). The particle side did not.
+Across 28,600 examples, the fix changed those two tokens and nothing else.
+
+**Rule:** lowercasing a German token throws away the one letter that says it is a noun.
+Before comparing lowercased German, ask whether the capital was the evidence.

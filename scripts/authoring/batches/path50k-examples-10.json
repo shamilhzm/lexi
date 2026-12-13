@@ -1,0 +1,12 @@
+[
+  {
+    "id": "voc:B1:räumen",
+    "at": 0,
+    "expect": {
+      "de": "Räumt den Tisch ab.",
+      "en": "Clear off the table."
+    },
+    "de": "Nach dem Sturm räumten Helfer die umgestürzten Bäume von der Straße.",
+    "en": "After the storm, helpers cleared the fallen trees from the road."
+  }
+]

@@ -82,6 +82,15 @@ const SUBORDINATOR = new Set(['dass', 'weil', 'wenn', 'ob', 'als', 'bis', 'obwoh
   'bevor', 'während', 'sodass', 'falls', 'seit', 'seitdem', 'sobald', 'solange', 'indem', 'da', 'wo',
   'wie', 'was', 'warum', 'wann', 'wer', 'wen', 'wem', 'ehe', 'sofern', 'soweit', 'zumal']);
 const NO_SLOTS: ReadonlySet<string> = new Set();
+/** Marks a particle slot written with a capital: inside a sentence that is a noun. */
+const CAP = '^';
+/** A separable verb's particle closes this clause. A capital inside the sentence is a
+ *  noun, and *«Wir halten unser Wissen auf dem neuesten Stand»* closes no
+ *  *standhalten*, nor *«Er geht seinen Weg»* a *weggehen* *(2026-12-13)*: such a slot
+ *  counts only for a card that writes its particle as that noun, *Rad fahren*. */
+const landed = (slots: ReadonlySet<string>, particle: string, w: Word): boolean =>
+  slots.has(particle) || (slots.has(CAP + particle)
+    && w.term.split(/\s+/).some((t) => t[0] !== t[0].toLowerCase() && t.toLowerCase() === particle));
 /** Does this clause contain `prep`, spelled plainly, contracted with an article,
  *  or as a pronominal adverb? */
 const hasPrep = (toks: string[], prep: string) =>
@@ -1016,7 +1025,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     if (pat) {
       const clause = before.concat(after);
       const hit = pat.find((e) => {
-        if (e.particle && !slots.has(e.particle)) return false;
+        if (e.particle && !landed(slots, e.particle, e.word)) return false;
         if (!hasPrep(clause, e.prep)) return false;
         if (!e.refl) return true;
         // A reflexive pattern needs its pronoun, agreeing with the person of the
@@ -1049,7 +1058,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       // At the **end of the clause**, not merely later in it: *«Er geht mit dem
       // Hund spazieren»* has a `mit` after `geht` and no *mitgehen* — the
       // preposition opens a phrase, the particle closes the clause (2026-10-17).
-      const hit = sep.find((e) => slots.has(e.particle));
+      const hit = sep.find((e) => landed(slots, e.particle, e.word));
       if (hit) { if (out) out.particle = hit.particle; return hit.word; }
     }
 
@@ -1492,7 +1501,9 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       const ce = Math.min(cEnd[i], i + 1 + REACH);
       const slots = new Set<string>();
       for (let j = i + 1; j < ce; j++) {
-        if (j === ce - 1 || CLAUSE_JOIN.has(toks[j + 1].text.toLowerCase())) slots.add(toks[j].text.toLowerCase());
+        if (j !== ce - 1 && !CLAUSE_JOIN.has(toks[j + 1].text.toLowerCase())) continue;
+        const t = toks[j].text;
+        slots.add(t[0] !== t[0].toLowerCase() ? CAP + t.toLowerCase() : t.toLowerCase());
       }
       const own = claimed.get(i);
       const head = heads.get(i);

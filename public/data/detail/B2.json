@@ -85,6 +85,20 @@
       }
     ]
   },
+  "voc:B2:abbremsen": {
+    "ex": [
+      {
+        "de": "Der Fahrer konnte nicht mehr rechtzeitig abbremsen.",
+        "en": "The driver couldn't brake in time.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vor der Kurve sollte man rechtzeitig abbremsen.",
+        "en": "You should slow down in good time before the bend.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:abdecken": {
     "ex": [
       {
@@ -253,6 +267,20 @@
       {
         "de": "Die Daten wurden über tausend Mal abgerufen.",
         "en": "The data was accessed over a thousand times.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:abräumen": {
+    "ex": [
+      {
+        "de": "Kannst du bitte den Tisch abräumen?",
+        "en": "Could you clear the table, please?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Film hat bei der Preisverleihung alles abgeräumt.",
+        "en": "The film swept the board at the awards ceremony.",
         "lvl": "B2"
       }
     ]
@@ -2488,6 +2516,20 @@
       }
     ]
   },
+  "voc:B2:bergauf": {
+    "ex": [
+      {
+        "de": "Der Weg führt steil bergauf.",
+        "en": "The path climbs steeply uphill.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit der Wirtschaft geht es wieder bergauf.",
+        "en": "Things are looking up for the economy again.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:berücksichtigen": {
     "def": "to consider, regard, take into account or consideration",
     "ex": [
@@ -4349,6 +4391,20 @@
       }
     ]
   },
+  "voc:B2:das Häuschen": {
+    "ex": [
+      {
+        "de": "Sie haben ein kleines Häuschen am See gekauft.",
+        "en": "They have bought a little cottage by the lake.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Tor waren die Fans völlig aus dem Häuschen.",
+        "en": "After the goal the fans were beside themselves.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Ideal": {
     "def": "ideal (perfect standard, standard of excellence); ideal",
     "ex": [
@@ -6033,6 +6089,20 @@
       }
     ]
   },
+  "voc:B2:der Abiturient": {
+    "ex": [
+      {
+        "de": "Die Abiturienten feiern ihren Abschluss.",
+        "en": "The school leavers are celebrating the end of their exams.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Viele Abiturienten machen erst einmal ein Jahr Pause.",
+        "en": "Many school leavers take a gap year first.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Ablauf": {
     "def": "The order in which the stages of an event follow one another.",
     "ex": [
@@ -6940,6 +7010,20 @@
       {
         "de": "Die Software hat Millionen Benutzer.",
         "en": "The software has millions of users.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Bergsteiger": {
+    "ex": [
+      {
+        "de": "Zwei Bergsteiger wurden von der Bergwacht gerettet.",
+        "en": "Two climbers were rescued by the mountain rescue service.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Bergsteiger erreichte den Gipfel ohne Sauerstoff.",
+        "en": "The mountaineer reached the summit without oxygen.",
         "lvl": "B2"
       }
     ]
@@ -9186,6 +9270,20 @@
       {
         "de": "Der Kran hebt die Container aufs Schiff.",
         "en": "The crane lifts the containers onto the ship.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Kreisel": {
+    "ex": [
+      {
+        "de": "Das Kind spielt mit einem bunten Kreisel.",
+        "en": "The child is playing with a brightly coloured spinning top.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Am nächsten Kreisel nehmen Sie die zweite Ausfahrt.",
+        "en": "At the next roundabout take the second exit.",
         "lvl": "B2"
       }
     ]
@@ -12236,6 +12334,20 @@
       }
     ]
   },
+  "voc:B2:der Waggon": {
+    "ex": [
+      {
+        "de": "Der Zug hat zehn Waggons.",
+        "en": "The train has ten carriages.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im letzten Waggon war noch Platz.",
+        "en": "There was still room in the last carriage.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Wahlkampf": {
     "ex": [
       {
@@ -12300,6 +12412,20 @@
         "de": "Der Wandel der Innenstädte ist überall zu besichtigen.",
         "en": "The transformation of city centres can be seen everywhere.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B2:der Weizen": {
+    "ex": [
+      {
+        "de": "Auf den Feldern wächst Weizen.",
+        "en": "Wheat is growing in the fields.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Preis für Weizen ist stark gestiegen.",
+        "en": "The price of wheat has risen sharply.",
+        "lvl": "B2"
       }
     ]
   },
@@ -13641,6 +13767,20 @@
       {
         "de": "Experten raten, so am Rechner zu sitzen, dass der Bildschirm auf Augenhöhe ist.",
         "en": "Experts advise computer users who are seated to be at eye level with the screen.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Aula": {
+    "ex": [
+      {
+        "de": "Die Abschlussfeier findet in der Aula statt.",
+        "en": "The graduation ceremony takes place in the assembly hall.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Schüler versammelten sich in der Aula.",
+        "en": "The pupils gathered in the assembly hall.",
         "lvl": "B2"
       }
     ]
@@ -17198,6 +17338,20 @@
       }
     ]
   },
+  "voc:B2:die Krippe": {
+    "ex": [
+      {
+        "de": "Unsere Tochter geht seit einem Jahr in die Krippe.",
+        "en": "Our daughter has been going to nursery for a year.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Unter dem Weihnachtsbaum steht eine Krippe.",
+        "en": "There is a nativity crib under the Christmas tree.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Kryptowährung": {
     "ex": [
       {
@@ -17468,6 +17622,20 @@
       {
         "de": "Die Lebensversicherung zahlt im Todesfall.",
         "en": "Life insurance pays out in the event of death.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Leckerei": {
+    "ex": [
+      {
+        "de": "Auf dem Markt gibt es viele regionale Leckereien.",
+        "en": "There are lots of regional delicacies at the market.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Zu Weihnachten backt sie allerlei Leckereien.",
+        "en": "At Christmas she bakes all kinds of treats.",
         "lvl": "B2"
       }
     ]
@@ -18106,6 +18274,20 @@
       {
         "de": "Wird der Plan der Notwendigkeit genügen?",
         "en": "Will the plan meet the need?",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Oase": {
+    "ex": [
+      {
+        "de": "Nach Tagen in der Wüste erreichten sie eine Oase.",
+        "en": "After days in the desert they reached an oasis.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Park ist eine grüne Oase mitten in der Stadt.",
+        "en": "The park is a green haven in the middle of the city.",
         "lvl": "B2"
       }
     ]
@@ -22619,6 +22801,20 @@
       }
     ]
   },
+  "voc:B2:erhitzen": {
+    "ex": [
+      {
+        "de": "Die Milch langsam erhitzen.",
+        "en": "Heat the milk slowly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Thema erhitzt seit Wochen die Gemüter.",
+        "en": "The issue has been inflaming tempers for weeks.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:erkennbar": {
     "def": "Able to be seen or identified.",
     "ex": [
@@ -22806,6 +23002,20 @@
       {
         "de": "Das Gebäude wurde 1960 errichtet.",
         "en": "The building was built in 1960.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:erschwinglich": {
+    "ex": [
+      {
+        "de": "Die Wohnungen sollen erschwinglich bleiben.",
+        "en": "The flats are to remain affordable.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Für viele ist ein Auto kaum noch erschwinglich.",
+        "en": "For many people a car is hardly affordable any more.",
         "lvl": "B2"
       }
     ]
@@ -23908,6 +24118,20 @@
       {
         "de": "Ich bin geschäftlich hier.",
         "en": "I am here on business.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:gesellig": {
+    "ex": [
+      {
+        "de": "Sie ist ein sehr geselliger Mensch.",
+        "en": "She is a very sociable person.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Es war ein geselliger Abend.",
+        "en": "It was a convivial evening.",
         "lvl": "B2"
       }
     ]
@@ -27058,6 +27282,20 @@
       }
     ]
   },
+  "voc:B2:mitreden": {
+    "ex": [
+      {
+        "de": "Bei dieser Entscheidung wollen die Bürger mitreden.",
+        "en": "Citizens want a say in this decision.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Da kann ich leider nicht mitreden.",
+        "en": "I'm afraid I can't comment on that.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:mittelalterlich": {
     "ex": [
       {
@@ -28328,6 +28566,20 @@
       {
         "de": "Ich bin restlos begeistert.",
         "en": "I'm absolutely thrilled.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:riesengroß": {
+    "ex": [
+      {
+        "de": "Die Freude war riesengroß.",
+        "en": "The delight was enormous.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie wohnen in einem riesengroßen Haus.",
+        "en": "They live in a huge house.",
         "lvl": "B2"
       }
     ]
@@ -30097,6 +30349,20 @@
       {
         "de": "Das Dorf liegt südwestlich der Stadt.",
         "en": "The village lies southwest of the town.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:südöstlich": {
+    "ex": [
+      {
+        "de": "Das Dorf liegt südöstlich von München.",
+        "en": "The village lies south-east of Munich.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im südöstlichen Teil des Landes regnet es.",
+        "en": "It is raining in the south-east of the country.",
         "lvl": "B2"
       }
     ]
