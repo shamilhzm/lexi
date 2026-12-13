@@ -723,6 +723,20 @@
       }
     ]
   },
+  "voc:B2:anfeuern": {
+    "ex": [
+      {
+        "de": "Die Zuschauer wollen ihre Mannschaft anfeuern.",
+        "en": "The spectators want to cheer their team on.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir sind gekommen, um die Läufer anzufeuern.",
+        "en": "We have come to cheer on the runners.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:anfordern": {
     "ex": [
       {
@@ -3673,6 +3687,20 @@
       }
     ]
   },
+  "voc:B2:das Beet": {
+    "ex": [
+      {
+        "de": "Im Beet wachsen Tomaten.",
+        "en": "Tomatoes are growing in the bed.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie legt im Garten ein neues Beet an.",
+        "en": "She is laying out a new flower bed in the garden.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Beileid": {
     "ex": [
       {
@@ -5571,6 +5599,20 @@
       }
     ]
   },
+  "voc:B2:das Säugetier": {
+    "ex": [
+      {
+        "de": "Der Wal ist ein Säugetier.",
+        "en": "The whale is a mammal.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Fledermäuse sind die einzigen Säugetiere, die fliegen können.",
+        "en": "Bats are the only mammals that can fly.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Tageslicht": {
     "ex": [
       {
@@ -5895,6 +5937,20 @@
       {
         "de": "Unser Kaninchen ist ein Weibchen.",
         "en": "Our rabbit is a female.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Weihnachtslied": {
+    "ex": [
+      {
+        "de": "Die Kinder singen Weihnachtslieder.",
+        "en": "The children are singing Christmas carols.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Radio laufen schon Weihnachtslieder.",
+        "en": "They're already playing Christmas songs on the radio.",
         "lvl": "B2"
       }
     ]
@@ -14282,6 +14338,20 @@
       }
     ]
   },
+  "voc:B2:die Beilage": {
+    "ex": [
+      {
+        "de": "Als Beilage gibt es Reis oder Kartoffeln.",
+        "en": "There is rice or potatoes as a side dish.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Zeitung hat heute eine Beilage zum Thema Reisen.",
+        "en": "Today the paper has a supplement on travel.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Bekanntschaft": {
     "ex": [
       {
@@ -18278,6 +18348,20 @@
       }
     ]
   },
+  "voc:B2:die Motorhaube": {
+    "ex": [
+      {
+        "de": "Er öffnete die Motorhaube und prüfte das Öl.",
+        "en": "He opened the bonnet and checked the oil.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Katze schläft auf der warmen Motorhaube.",
+        "en": "The cat is sleeping on the warm bonnet.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Munition": {
     "def": "ammunition, munition",
     "ex": [
@@ -19322,6 +19406,20 @@
       {
         "de": "Nach dem Krieg lag die Stadt in Ruinen.",
         "en": "After the war the city lay in ruins.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Röhre": {
+    "ex": [
+      {
+        "de": "Das Wasser fließt durch eine Röhre.",
+        "en": "The water flows through a pipe.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Braten ist noch in der Röhre.",
+        "en": "The roast is still in the oven.",
         "lvl": "B2"
       }
     ]
@@ -21164,6 +21262,20 @@
       {
         "de": "Er wurde auf die Wache gebracht.",
         "en": "He was taken to the police station.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Waffel": {
+    "ex": [
+      {
+        "de": "Zum Kaffee gibt es frische Waffeln.",
+        "en": "There are fresh waffles with the coffee.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Möchtest du das Eis im Becher oder in der Waffel?",
+        "en": "Would you like the ice cream in a tub or a cone?",
         "lvl": "B2"
       }
     ]
@@ -33102,6 +33214,20 @@
       }
     ]
   },
+  "voc:B2:verstauen": {
+    "ex": [
+      {
+        "de": "Wir verstauen das Gepäck im Kofferraum.",
+        "en": "We stow the luggage in the boot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er verstaute die Sachen im Schrank.",
+        "en": "He put the things away in the cupboard.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:verstorben": {
     "def": "No longer living; dead.",
     "ex": [
@@ -33479,6 +33605,20 @@
       {
         "de": "Der Kurs setzt Grundkenntnisse in Mathematik voraus.",
         "en": "The course presupposes basic knowledge of mathematics.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:vorbeischauen": {
+    "ex": [
+      {
+        "de": "Schau doch mal bei uns vorbei!",
+        "en": "Why don't you drop by?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Meine Mutter schaute gestern kurz vorbei.",
+        "en": "My mother popped in briefly yesterday.",
         "lvl": "B2"
       }
     ]

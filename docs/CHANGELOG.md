@@ -172,6 +172,20 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     2,821 is 1.34× it, the same ratio as at 11,981, so growth alone had tripped the
     1.4× ceiling.
   - 12,445 word cards.
+- **Batch 13:** 89 drafted from the next draw, below 3.498 per million. **87 landed.**
+  - *ranghoch* was dropped. The gate cannot match *ranghohe* to its headword, and
+    the word is only natural attributively.
+  - *schrillen* was dropped after landing. Ownership showed it taking «Er trägt gern
+    schrille Farben» from *schrill*, so a learner tapping the adjective would have got
+    "to ring shrilly". The batch was re-run without it from the pre-batch copy.
+  - *Amateur* and *Extremist* needed `sameAsGerman`. *explosiv*'s example had used the
+    compound *hochexplosiv*.
+  - The conjugator gets tables for two verbs it reported reliable and got wrong.
+    *zerren* had been read as *zer-* plus a stem (Partizip *zerrt*). *erklimmen* is
+    strong and had come out weak (*erklimmte*).
+  - Ownership moved 34 tokens. Four were taken from old cards, all correctly: split
+    forms of *vorbeischauen* and *beilegen*.
+  - 12,532 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

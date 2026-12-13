@@ -1,0 +1,66 @@
+[
+  {
+    "id": "voc:C1:die Gunst",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Gunst"
+  },
+  {
+    "id": "voc:C1:der Lebensunterhalt",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Lebensunterhalt"
+  },
+  {
+    "id": "voc:C1:die Vergessenheit",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vergessenheit"
+  },
+  {
+    "id": "voc:C1:die Ausschau",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Ausschau"
+  },
+  {
+    "id": "voc:C1:die Vorgeschichte",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vorgeschichte"
+  },
+  {
+    "id": "voc:C1:die Vorweihnachtszeit",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vorweihnachtszeit"
+  },
+  {
+    "id": "voc:C1:die Obhut",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Obhut"
+  },
+  {
+    "id": "voc:C1:der Rückbau",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Rückbau"
+  }
+]
