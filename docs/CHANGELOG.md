@@ -272,6 +272,16 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - Ownership moved 21 tokens. Six came from old cards, all correctly: split forms of
     *fernbleiben*, *vorhalten* and *ausheben*.
   - 13,078 word cards.
+- **Batch 20:** 63 drafted from the same draw: its adjectives and adverbs, and its last
+  verbs and nouns. **60 landed.**
+  - *unverdient* and *obendrauf* were dropped: neither has a de.wiktionary page.
+    *höchstpersönlich* is an adjective on its page, and it is carded as one.
+  - *ausbessern* was held. Ownership showed it taking «Das Ergebnis fiel besser aus»
+    from *gut* and *ausfallen*, because the stem of its base verb is the comparative
+    *besser*. The candidate check now flags a separable verb whose base stem is
+    another card's form.
+  - Ownership moved 6 tokens, none of them from an old card.
+  - 13,138 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

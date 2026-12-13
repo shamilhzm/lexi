@@ -2465,7 +2465,9 @@ Menschen von zu Hause aus» and *machen* in «Tschüss, mach's gut!». The match
 clause-final particle as the verb's, and *aus* closing *von … aus* or adverbial *gut*
 look exactly like one. Telling them apart is not decidable from the particle: «Ich gehe
 von einem Erfolg aus» really is *ausgehen*. *von … an* is the same trap: on 2026-12-13
-*anspielen* took «Der Neuzugang spielte von Anfang an». **Rule:** read every "taken
+*anspielen* took «Der Neuzugang spielte von Anfang an». So is a base verb whose stem is
+another word: *ausbessern* took «fiel besser aus», where *besser* is the comparative.
+**Rule:** read every "taken
 from an old card" line. When one is wrong and the matcher cannot tell, the new card waits, because two
 wrong glosses in other cards' sentences cost more than one missing card.
 

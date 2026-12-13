@@ -1,0 +1,1022 @@
+[
+  {
+    "term": "wohlbehalten",
+    "en": "safe and sound",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Travel",
+    "ex": [
+      {
+        "de": "Die Kinder sind wohlbehalten zu Hause angekommen.",
+        "en": "The children got home safe and sound."
+      },
+      {
+        "de": "Die Bergsteiger wurden wohlbehalten gefunden.",
+        "en": "The climbers were found safe and sound."
+      }
+    ]
+  },
+  {
+    "term": "wohnungslos",
+    "en": "homeless",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Immer mehr Menschen sind wohnungslos.",
+        "en": "More and more people are homeless."
+      },
+      {
+        "de": "Die Stadt hilft wohnungslosen Familien.",
+        "en": "The town helps homeless families."
+      }
+    ]
+  },
+  {
+    "term": "freizügig",
+    "en": "permissive, liberal; revealing (of clothes)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Values & Norms",
+    "ex": [
+      {
+        "de": "Das Land hat ein freizügiges Waffenrecht.",
+        "en": "The country has permissive gun laws."
+      },
+      {
+        "de": "Sie trug ein ziemlich freizügiges Kleid.",
+        "en": "She wore a rather revealing dress."
+      }
+    ]
+  },
+  {
+    "term": "glamourös",
+    "en": "glamorous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Films & festivals",
+    "ex": [
+      {
+        "de": "Die Gala war ein glamouröser Abend.",
+        "en": "The gala was a glamorous evening."
+      },
+      {
+        "de": "Ihr Leben wirkt glamourös.",
+        "en": "Her life seems glamorous."
+      }
+    ]
+  },
+  {
+    "term": "abgeklärt",
+    "en": "calm, composed (through experience)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Der Trainer wirkte sehr abgeklärt.",
+        "en": "The coach seemed very calm and composed."
+      },
+      {
+        "de": "Die junge Spielerin spielte erstaunlich abgeklärt.",
+        "en": "The young player played with astonishing composure."
+      }
+    ]
+  },
+  {
+    "term": "leichtfertig",
+    "en": "careless, reckless, rash",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Er hat sein Geld leichtfertig verspielt.",
+        "en": "He recklessly gambled away his money."
+      },
+      {
+        "de": "Das war eine leichtfertige Entscheidung.",
+        "en": "That was a rash decision."
+      }
+    ]
+  },
+  {
+    "term": "liebenswert",
+    "en": "lovable, endearing",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Sie ist ein liebenswerter Mensch.",
+        "en": "She is a lovable person."
+      },
+      {
+        "de": "Die kleine Stadt ist sehr liebenswert.",
+        "en": "The little town is very endearing."
+      }
+    ]
+  },
+  {
+    "term": "magnetisch",
+    "en": "magnetic",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Eisen ist magnetisch.",
+        "en": "Iron is magnetic."
+      },
+      {
+        "de": "Die Erde hat ein magnetisches Feld.",
+        "en": "The earth has a magnetic field."
+      }
+    ]
+  },
+  {
+    "term": "meteorologisch",
+    "en": "meteorological",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Weather report",
+    "ex": [
+      {
+        "de": "Der meteorologische Herbst beginnt am 1. September.",
+        "en": "Meteorological autumn begins on 1 September."
+      },
+      {
+        "de": "Die meteorologischen Daten zeigen einen Anstieg.",
+        "en": "The meteorological data show a rise."
+      }
+    ]
+  },
+  {
+    "term": "parteiübergreifend",
+    "en": "cross-party",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Es gibt eine parteiübergreifende Einigung.",
+        "en": "There is a cross-party agreement."
+      },
+      {
+        "de": "Der Vorschlag wurde parteiübergreifend begrüßt.",
+        "en": "The proposal was welcomed across the parties."
+      }
+    ]
+  },
+  {
+    "term": "standardmäßig",
+    "en": "as standard, by default",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Digital World & Technology",
+    "ex": [
+      {
+        "de": "Die Funktion ist standardmäßig ausgeschaltet.",
+        "en": "The function is switched off by default."
+      },
+      {
+        "de": "Das Auto hat standardmäßig eine Klimaanlage.",
+        "en": "The car comes with air conditioning as standard."
+      }
+    ]
+  },
+  {
+    "term": "stramm",
+    "en": "taut, tight; (of views) staunch",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Er ist ein strammer Konservativer.",
+        "en": "He is a staunch conservative."
+      },
+      {
+        "de": "Das Seil muss stramm sitzen.",
+        "en": "The rope must be taut."
+      }
+    ]
+  },
+  {
+    "term": "klamm",
+    "en": "clammy, damp; numb (with cold)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Weather conditions",
+    "ex": [
+      {
+        "de": "Meine Finger sind ganz klamm vor Kälte.",
+        "en": "My fingers are numb with cold."
+      },
+      {
+        "de": "Die Wäsche ist noch klamm.",
+        "en": "The washing is still damp."
+      }
+    ]
+  },
+  {
+    "term": "artgerecht",
+    "en": "suited to the species (of keeping animals)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Die Hühner werden artgerecht gehalten.",
+        "en": "The hens are kept in conditions that suit them."
+      },
+      {
+        "de": "Wir fordern eine artgerechte Tierhaltung.",
+        "en": "We call for animals to be kept in conditions that suit their species."
+      }
+    ]
+  },
+  {
+    "term": "steinern",
+    "en": "(made of) stone; stony",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Materials",
+    "ex": [
+      {
+        "de": "Eine steinerne Brücke führt über den Fluss.",
+        "en": "A stone bridge crosses the river."
+      },
+      {
+        "de": "Er blickte mit steinerner Miene.",
+        "en": "He looked on with a stony expression."
+      }
+    ]
+  },
+  {
+    "term": "ausnahmslos",
+    "en": "without exception",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Alle Teilnehmer waren ausnahmslos begeistert.",
+        "en": "All the participants were delighted, without exception."
+      },
+      {
+        "de": "Die Regel gilt ausnahmslos.",
+        "en": "The rule applies without exception."
+      }
+    ]
+  },
+  {
+    "term": "unbewohnbar",
+    "en": "uninhabitable",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Real Estate & Moving",
+    "ex": [
+      {
+        "de": "Nach dem Brand ist das Haus unbewohnbar.",
+        "en": "After the fire the house is uninhabitable."
+      },
+      {
+        "de": "Weite Teile der Region könnten unbewohnbar werden.",
+        "en": "Large parts of the region could become uninhabitable."
+      }
+    ]
+  },
+  {
+    "term": "unvorbereitet",
+    "en": "unprepared",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Education",
+    "ex": [
+      {
+        "de": "Er ging völlig unvorbereitet in die Prüfung.",
+        "en": "He went into the exam completely unprepared."
+      },
+      {
+        "de": "Die Krise traf uns unvorbereitet.",
+        "en": "The crisis caught us unprepared."
+      }
+    ]
+  },
+  {
+    "term": "unwegsam",
+    "en": "rough, impassable (of terrain)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Das Gelände ist sehr unwegsam.",
+        "en": "The terrain is very rough."
+      },
+      {
+        "de": "Die Retter erreichten das unwegsame Gebiet nur zu Fuß.",
+        "en": "The rescuers could only reach the impassable area on foot."
+      }
+    ]
+  },
+  {
+    "term": "vermögend",
+    "en": "wealthy, well-off",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Personal finance",
+    "ex": [
+      {
+        "de": "Sie stammt aus einer vermögenden Familie.",
+        "en": "She comes from a wealthy family."
+      },
+      {
+        "de": "Die Steuer trifft vor allem vermögende Haushalte.",
+        "en": "The tax mainly hits wealthy households."
+      }
+    ]
+  },
+  {
+    "term": "zünftig",
+    "en": "proper, hearty (in the traditional way)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Festivals & customs",
+    "ex": [
+      {
+        "de": "Nach der Wanderung gab es ein zünftiges Essen.",
+        "en": "After the hike there was a hearty meal."
+      },
+      {
+        "de": "Zum Fest gehört eine zünftige Blasmusik.",
+        "en": "A proper brass band is part of the festival."
+      }
+    ]
+  },
+  {
+    "term": "dubios",
+    "en": "dubious, shady",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Er macht dubiose Geschäfte.",
+        "en": "He does shady deals."
+      },
+      {
+        "de": "Die Herkunft des Geldes ist dubios.",
+        "en": "The origin of the money is dubious."
+      }
+    ]
+  },
+  {
+    "term": "einfühlsam",
+    "en": "sensitive, empathetic",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Sie ist eine einfühlsame Zuhörerin.",
+        "en": "She is a sensitive listener."
+      },
+      {
+        "de": "Der Film erzählt die Geschichte sehr einfühlsam.",
+        "en": "The film tells the story very sensitively."
+      }
+    ]
+  },
+  {
+    "term": "erholsam",
+    "en": "restful, relaxing",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Free time",
+    "ex": [
+      {
+        "de": "Der Urlaub war sehr erholsam.",
+        "en": "The holiday was very restful."
+      },
+      {
+        "de": "Wir hatten ein erholsames Wochenende.",
+        "en": "We had a relaxing weekend."
+      }
+    ]
+  },
+  {
+    "term": "faschistisch",
+    "en": "fascist",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Italien war eine faschistische Diktatur.",
+        "en": "Italy was a fascist dictatorship."
+      },
+      {
+        "de": "Die Gruppe verbreitet faschistisches Gedankengut.",
+        "en": "The group spreads fascist ideas."
+      }
+    ]
+  },
+  {
+    "term": "handlungsfähig",
+    "en": "able to act",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Regierung muss handlungsfähig bleiben.",
+        "en": "The government must remain able to act."
+      },
+      {
+        "de": "Ohne Mehrheit ist das Parlament nicht handlungsfähig.",
+        "en": "Without a majority parliament cannot act."
+      }
+    ]
+  },
+  {
+    "term": "provokant",
+    "en": "provocative",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Communication",
+    "ex": [
+      {
+        "de": "Er stellte eine provokante Frage.",
+        "en": "He asked a provocative question."
+      },
+      {
+        "de": "Die Ausstellung ist bewusst provokant.",
+        "en": "The exhibition is deliberately provocative."
+      }
+    ]
+  },
+  {
+    "term": "sperrig",
+    "en": "bulky, unwieldy",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Das Sofa ist zu sperrig für den Aufzug.",
+        "en": "The sofa is too bulky for the lift."
+      },
+      {
+        "de": "Der Titel des Buches ist etwas sperrig.",
+        "en": "The book's title is a bit unwieldy."
+      }
+    ]
+  },
+  {
+    "term": "umsichtig",
+    "en": "prudent, circumspect",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Working Life",
+    "ex": [
+      {
+        "de": "Der Fahrer hat sehr umsichtig reagiert.",
+        "en": "The driver reacted very prudently."
+      },
+      {
+        "de": "Sie ist eine umsichtige Managerin.",
+        "en": "She is a circumspect manager."
+      }
+    ]
+  },
+  {
+    "term": "unangefochten",
+    "en": "undisputed, unchallenged",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Die Mannschaft ist unangefochten Tabellenführer.",
+        "en": "The team are undisputed league leaders."
+      },
+      {
+        "de": "Er war der unangefochtene Star des Abends.",
+        "en": "He was the undisputed star of the evening."
+      }
+    ]
+  },
+  {
+    "term": "unentdeckt",
+    "en": "undiscovered, undetected",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Der Fehler blieb lange unentdeckt.",
+        "en": "The error went undetected for a long time."
+      },
+      {
+        "de": "Im Regenwald gibt es viele unentdeckte Arten.",
+        "en": "There are many undiscovered species in the rainforest."
+      }
+    ]
+  },
+  {
+    "term": "unvorhergesehen",
+    "en": "unforeseen",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Es gab unvorhergesehene Probleme.",
+        "en": "There were unforeseen problems."
+      },
+      {
+        "de": "Der Termin fällt wegen eines unvorhergesehenen Ereignisses aus.",
+        "en": "The appointment is cancelled because of an unforeseen event."
+      }
+    ]
+  },
+  {
+    "term": "unwürdig",
+    "en": "undignified, unworthy",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Das Verhalten war seines Amtes unwürdig.",
+        "en": "His behaviour was unworthy of his office."
+      },
+      {
+        "de": "Es war ein unwürdiges Schauspiel.",
+        "en": "It was an undignified spectacle."
+      }
+    ]
+  },
+  {
+    "term": "vorausschauend",
+    "en": "forward-looking, far-sighted",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Working Life",
+    "ex": [
+      {
+        "de": "Wir müssen vorausschauend planen.",
+        "en": "We have to plan ahead."
+      },
+      {
+        "de": "Er fährt sehr vorausschauend.",
+        "en": "He drives carefully, always looking ahead."
+      }
+    ]
+  },
+  {
+    "term": "zählbar",
+    "en": "countable; tangible",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Nur zählbare Nomen haben einen Plural.",
+        "en": "Only countable nouns have a plural."
+      },
+      {
+        "de": "Die Mannschaft ging ohne zählbaren Erfolg nach Hause.",
+        "en": "The team went home with nothing to show for it."
+      }
+    ]
+  },
+  {
+    "term": "zeitweilig",
+    "en": "temporary; at times",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Die Straße ist zeitweilig gesperrt.",
+        "en": "The road is temporarily closed."
+      },
+      {
+        "de": "Es gab eine zeitweilige Unterbrechung.",
+        "en": "There was a temporary interruption."
+      }
+    ]
+  },
+  {
+    "term": "ereignisreich",
+    "en": "eventful",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Time",
+    "ex": [
+      {
+        "de": "Es war ein ereignisreiches Jahr.",
+        "en": "It was an eventful year."
+      },
+      {
+        "de": "Der Tag war sehr ereignisreich.",
+        "en": "The day was very eventful."
+      }
+    ]
+  },
+  {
+    "term": "hauchdünn",
+    "en": "wafer-thin; razor-thin (of a margin)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Partei gewann mit hauchdünner Mehrheit.",
+        "en": "The party won by a razor-thin majority."
+      },
+      {
+        "de": "Die Scheiben sind hauchdünn geschnitten.",
+        "en": "The slices are cut wafer-thin."
+      }
+    ]
+  },
+  {
+    "term": "innerstädtisch",
+    "en": "inner-city, urban",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Der innerstädtische Verkehr nimmt zu.",
+        "en": "Inner-city traffic is increasing."
+      },
+      {
+        "de": "Die Stadt plant neue innerstädtische Radwege.",
+        "en": "The town is planning new inner-city cycle paths."
+      }
+    ]
+  },
+  {
+    "term": "ansehnlich",
+    "en": "considerable; good-looking",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Shopping & Quantities",
+    "ex": [
+      {
+        "de": "Er hat eine ansehnliche Summe gespart.",
+        "en": "He has saved a considerable sum."
+      },
+      {
+        "de": "Die Torte ist nicht nur lecker, sondern auch ansehnlich.",
+        "en": "The cake is not only tasty but good-looking too."
+      }
+    ]
+  },
+  {
+    "term": "mau",
+    "en": "(colloquial) poor, slack, lousy",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Die Geschäfte laufen derzeit mau.",
+        "en": "Business is slack at the moment."
+      },
+      {
+        "de": "Die Stimmung im Stadion war eher mau.",
+        "en": "The atmosphere in the stadium was rather poor."
+      }
+    ]
+  },
+  {
+    "term": "menschengemacht",
+    "en": "man-made",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Environment & Science",
+    "ex": [
+      {
+        "de": "Der Klimawandel ist menschengemacht.",
+        "en": "Climate change is man-made."
+      },
+      {
+        "de": "Es war eine menschengemachte Katastrophe.",
+        "en": "It was a man-made disaster."
+      }
+    ]
+  },
+  {
+    "term": "minimalistisch",
+    "en": "minimalist",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Visual Arts",
+    "ex": [
+      {
+        "de": "Die Wohnung ist minimalistisch eingerichtet.",
+        "en": "The flat is furnished in a minimalist style."
+      },
+      {
+        "de": "Er liebt minimalistische Musik.",
+        "en": "He loves minimalist music."
+      }
+    ]
+  },
+  {
+    "term": "mystisch",
+    "en": "mystical",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Religion",
+    "ex": [
+      {
+        "de": "Der Wald hat eine mystische Atmosphäre.",
+        "en": "The forest has a mystical atmosphere."
+      },
+      {
+        "de": "Im Nebel wirkte die Burg mystisch.",
+        "en": "In the fog the castle looked mystical."
+      }
+    ]
+  },
+  {
+    "term": "beschämend",
+    "en": "shameful",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Die Zustände in den Heimen sind beschämend.",
+        "en": "Conditions in the homes are shameful."
+      },
+      {
+        "de": "Es ist beschämend, wie wenig getan wird.",
+        "en": "It's shameful how little is being done."
+      }
+    ]
+  },
+  {
+    "term": "rhythmisch",
+    "en": "rhythmic",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Das Publikum klatschte rhythmisch.",
+        "en": "The audience clapped rhythmically."
+      },
+      {
+        "de": "Die Musik hat einen rhythmischen Groove.",
+        "en": "The music has a rhythmic groove."
+      }
+    ]
+  },
+  {
+    "term": "skandalös",
+    "en": "scandalous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Das Urteil ist skandalös.",
+        "en": "The verdict is scandalous."
+      },
+      {
+        "de": "Die Firma zahlte skandalöse Löhne.",
+        "en": "The company paid scandalous wages."
+      }
+    ]
+  },
+  {
+    "term": "skrupellos",
+    "en": "unscrupulous",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Er ist ein skrupelloser Geschäftsmann.",
+        "en": "He is an unscrupulous businessman."
+      },
+      {
+        "de": "Die Bande ging skrupellos vor.",
+        "en": "The gang acted without scruple."
+      }
+    ]
+  },
+  {
+    "term": "zweifelsohne",
+    "en": "undoubtedly, without doubt",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Opinion",
+    "ex": [
+      {
+        "de": "Sie ist zweifelsohne die beste Spielerin.",
+        "en": "She is undoubtedly the best player."
+      },
+      {
+        "de": "Das war zweifelsohne ein Fehler.",
+        "en": "That was undoubtedly a mistake."
+      }
+    ]
+  },
+  {
+    "term": "höchstpersönlich",
+    "en": "in person, personally",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Der Minister kam höchstpersönlich.",
+        "en": "The minister came in person."
+      },
+      {
+        "de": "Die Chefin hat mich höchstpersönlich angerufen.",
+        "en": "The boss phoned me personally."
+      }
+    ]
+  },
+  {
+    "term": "zunutze",
+    "en": "to one's advantage (in making use of something)",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Betrüger machen sich die Angst der Menschen zunutze.",
+        "en": "The fraudsters exploit people's fear."
+      },
+      {
+        "de": "Wir sollten uns die Erfahrung der Älteren zunutze machen.",
+        "en": "We should make use of older people's experience."
+      }
+    ]
+  },
+  {
+    "term": "prügeln",
+    "en": "to beat (up); (reflexive) to fight",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Die Männer prügelten sich vor der Kneipe.",
+        "en": "The men were fighting outside the pub."
+      },
+      {
+        "de": "Er wurde von zwei Unbekannten geprügelt.",
+        "en": "He was beaten up by two unknown men."
+      }
+    ]
+  },
+  {
+    "term": "radikalisieren",
+    "en": "to radicalise",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Er hat sich im Internet radikalisiert.",
+        "en": "He became radicalised online."
+      },
+      {
+        "de": "Die Gruppe radikalisiert junge Menschen.",
+        "en": "The group radicalises young people."
+      }
+    ]
+  },
+  {
+    "term": "referieren",
+    "en": "to give a talk (on)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Education",
+    "ex": [
+      {
+        "de": "Sie referierte über den Klimawandel.",
+        "en": "She gave a talk on climate change."
+      },
+      {
+        "de": "Morgen referiert ein Experte aus Berlin.",
+        "en": "Tomorrow an expert from Berlin is giving a talk."
+      }
+    ]
+  },
+  {
+    "term": "solidarisieren",
+    "en": "(reflexive) to show solidarity (with)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Viele Bürger solidarisierten sich mit den Streikenden.",
+        "en": "Many citizens showed solidarity with the strikers."
+      },
+      {
+        "de": "Die Gewerkschaft solidarisiert sich mit den Pflegekräften.",
+        "en": "The union is showing solidarity with the nurses."
+      }
+    ]
+  },
+  {
+    "term": "auslagern",
+    "en": "to outsource; to move into storage",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Die Firma will die Produktion nach Asien auslagern.",
+        "en": "The company wants to outsource production to Asia."
+      },
+      {
+        "de": "Wir müssen die alten Akten auslagern.",
+        "en": "We have to put the old files into storage."
+      }
+    ]
+  },
+  {
+    "term": "der Atomausstieg",
+    "en": "nuclear phase-out",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "Deutschland hat den Atomausstieg beschlossen.",
+        "en": "Germany has decided to phase out nuclear power."
+      },
+      {
+        "de": "Der Atomausstieg wurde 2023 abgeschlossen.",
+        "en": "The nuclear phase-out was completed in 2023."
+      }
+    ]
+  },
+  {
+    "term": "der Schnitzer",
+    "en": "(colloquial) blunder, howler; carver",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Idioms",
+    "ex": [
+      {
+        "de": "Ihm ist ein peinlicher Schnitzer passiert.",
+        "en": "He made an embarrassing blunder."
+      },
+      {
+        "de": "Im Text sind ein paar grammatische Schnitzer.",
+        "en": "There are a few grammatical howlers in the text."
+      }
+    ]
+  },
+  {
+    "term": "die Sensibilität",
+    "en": "sensitivity",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Das Thema erfordert viel Sensibilität.",
+        "en": "The subject requires a lot of sensitivity."
+      },
+      {
+        "de": "Die Sensibilität für Umweltfragen ist gewachsen.",
+        "en": "Awareness of environmental issues has grown."
+      }
+    ]
+  },
+  {
+    "term": "der Staatsstreich",
+    "en": "coup (d'état)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Das Militär hat einen Staatsstreich verübt.",
+        "en": "The military has staged a coup."
+      },
+      {
+        "de": "Der Staatsstreich scheiterte nach wenigen Stunden.",
+        "en": "The coup failed after a few hours."
+      }
+    ]
+  }
+]
