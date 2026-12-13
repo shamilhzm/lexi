@@ -266,7 +266,7 @@ export const A2: Story[] = [
         { de: 'Heute denke ich an viele schöne Tage mit euch: an unsere Reisen, an eure erste Wohnung und an viele Feste bei euch.', en: 'Today I’m thinking of many lovely days with you: of our trips, your first flat and many parties at your place.' },
         { de: 'Ihr lacht viel zusammen, und ihr helft euch immer. Das ist für mich Liebe.', en: 'You laugh together a lot, and you always help each other. To me, that is love.' },
         { de: 'Ich wünsche euch alles Gute für eure Ehe!', en: 'I wish you all the best for your marriage!' },
-        { de: 'Und jetzt Musik! Wer singt mit?', en: 'And now, music! Who’s singing along?' },
+        { de: 'Und jetzt Musik! Wir singen alle zusammen!', en: 'And now, music! Let’s all sing together!' },
       ] },
       { genre: 'Nachricht', head: 'Maya an Leyla, um drei Uhr nachts', lines: [
         { de: 'Die Hochzeit war so schön! Wir haben bis drei Uhr getanzt.', en: 'The wedding was so lovely! We danced until three.' },

@@ -6939,6 +6939,20 @@
       }
     ]
   },
+  "voc:B1:das Lotto": {
+    "ex": [
+      {
+        "de": "Mein Vater spielt jede Woche Lotto.",
+        "en": "My father plays the lottery every week.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie hat im Lotto gewonnen.",
+        "en": "She won the lottery.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Magazin": {
     "def": "magazine (periodical); magazine (ammunition storehouse)",
     "ex": [
@@ -9409,6 +9423,20 @@
       }
     ]
   },
+  "voc:B1:das Weihnachtsgeschenk": {
+    "ex": [
+      {
+        "de": "Hast du schon alle Weihnachtsgeschenke gekauft?",
+        "en": "Have you bought all your Christmas presents yet?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Buch war ein Weihnachtsgeschenk von meiner Oma.",
+        "en": "The book was a Christmas present from my grandma.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Weltall": {
     "ex": [
       {
@@ -10561,6 +10589,20 @@
       }
     ]
   },
+  "voc:B1:der Australier": {
+    "ex": [
+      {
+        "de": "Ihr Mann ist Australier.",
+        "en": "Her husband is Australian.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Viele junge Australier verbringen ein Jahr in Europa.",
+        "en": "Many young Australians spend a year in Europe.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Auswanderer": {
     "def": "emigrant (male or of unspecified gender)",
     "ex": [
@@ -10840,6 +10882,20 @@
         "de": "Als Beleg dient ein Brief aus dem Jahr 1912.",
         "en": "A letter from 1912 serves as evidence.",
         "lvl": "C2"
+      }
+    ]
+  },
+  "voc:B1:der Belgier": {
+    "ex": [
+      {
+        "de": "Der Belgier gewann das Radrennen.",
+        "en": "The Belgian won the cycle race.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Belgier sprechen Niederländisch, Französisch oder Deutsch.",
+        "en": "Belgians speak Dutch, French or German.",
+        "lvl": "B1"
       }
     ]
   },
@@ -12817,6 +12873,20 @@
       }
     ]
   },
+  "voc:B1:der Fußweg": {
+    "ex": [
+      {
+        "de": "Zum Bahnhof sind es zehn Minuten Fußweg.",
+        "en": "The station is a ten-minute walk away.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Radfahrer dürfen den Fußweg nicht benutzen.",
+        "en": "Cyclists may not use the footpath.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Fürst": {
     "def": "hoher Adliger im Rang zwischen Graf und Herzog",
     "ex": [
@@ -13712,6 +13782,20 @@
       {
         "de": "Ich habe mich wie ein Idiot gefühlt.",
         "en": "I felt like an idiot.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Igel": {
+    "ex": [
+      {
+        "de": "Im Garten wohnt ein Igel.",
+        "en": "A hedgehog lives in the garden.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Igel halten im Winter Winterschlaf.",
+        "en": "Hedgehogs hibernate in winter.",
         "lvl": "B1"
       }
     ]
@@ -14887,6 +14971,20 @@
       }
     ]
   },
+  "voc:B1:der Kürbis": {
+    "ex": [
+      {
+        "de": "Zum Abendessen gibt es gebackenen Kürbis.",
+        "en": "There is roast pumpkin for dinner.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Kinder schnitzen Gesichter in die Kürbisse.",
+        "en": "The children carve faces into the pumpkins.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Landtag": {
     "def": "Landtag (representative assembly or parliament in some German-speaking countries)",
     "ex": [
@@ -15342,6 +15440,20 @@
       {
         "de": "Erzähl keinen Mist!",
         "en": "Don't talk rubbish!",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Mitschüler": {
+    "ex": [
+      {
+        "de": "Er versteht sich gut mit seinen Mitschülern.",
+        "en": "He gets on well with his classmates.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ein Mitschüler hat mir bei den Hausaufgaben geholfen.",
+        "en": "A classmate helped me with my homework.",
         "lvl": "B1"
       }
     ]
@@ -18876,6 +18988,20 @@
       }
     ]
   },
+  "voc:B1:der Tscheche": {
+    "ex": [
+      {
+        "de": "Mein Kollege ist Tscheche und kommt aus Prag.",
+        "en": "My colleague is Czech and comes from Prague.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Viele Tschechen fahren in Österreich Ski.",
+        "en": "Many Czechs go skiing in Austria.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Tunnel": {
     "ex": [
       {
@@ -19707,6 +19833,20 @@
       {
         "de": "In der Stadt gibt es drei Weihnachtsmärkte.",
         "en": "There are three Christmas markets in the city.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Weihnachtstag": {
+    "ex": [
+      {
+        "de": "Am ersten Weihnachtstag essen wir bei meinen Eltern.",
+        "en": "On Christmas Day we eat at my parents'.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am zweiten Weihnachtstag sind die Geschäfte geschlossen.",
+        "en": "The shops are closed on Boxing Day.",
         "lvl": "B1"
       }
     ]
@@ -38439,6 +38579,20 @@
       }
     ]
   },
+  "voc:B1:guttun": {
+    "ex": [
+      {
+        "de": "Ein Spaziergang wird dir guttun.",
+        "en": "A walk will do you good.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Ruhe hat ihr gutgetan.",
+        "en": "The rest did her good.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:hageln": {
     "def": "For small balls of ice to fall from the sky.",
     "ex": [
@@ -41214,6 +41368,20 @@
       {
         "de": "Kannst du beim Aufräumen mithelfen?",
         "en": "Can you help with the tidying up?",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:mitsingen": {
+    "ex": [
+      {
+        "de": "Alle im Saal sangen mit.",
+        "en": "Everyone in the hall sang along.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kennst du das Lied? Dann sing doch mit!",
+        "en": "Do you know the song? Then sing along!",
         "lvl": "B1"
       }
     ]
@@ -48208,6 +48376,20 @@
       {
         "de": "Danke im Voraus!",
         "en": "Thank you in advance.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:vorbeifahren": {
+    "ex": [
+      {
+        "de": "Der Bus ist einfach an uns vorbeigefahren.",
+        "en": "The bus simply drove past us.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich fahre morgen kurz bei dir vorbei.",
+        "en": "I'll drop by your place tomorrow.",
         "lvl": "B1"
       }
     ]

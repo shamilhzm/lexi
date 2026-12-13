@@ -100,6 +100,21 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - The README's count is now 12,000+.
   - The course index was regenerated.
   - 12,049 word cards.
+- **Batch 8:** 92 drafted from the rest of that draw. **91 landed.**
+  - Nationality nouns join *der Pole* and *der Franzose*: *Tscheche*, *Belgier*,
+    *Australier* and *Slowene*.
+  - *sich gedulden* waits for batch 9. The gate wants the phrase verbatim, and
+    *gedulden Sie sich* is not that.
+  - *Magistrat* has two homographs with different plurals. The card means the
+    authority, so a cited row gives *die Magistrate*.
+  - Five verbs the conjugator cannot read (*zuweisen*, *zusichern*, *anvisieren*,
+    *ansteuern*, *ausrollen*) are taught with infinitive examples only.
+  - Ownership moved 39 tokens. Seven were taken from old cards, all correctly: split
+    forms of *guttun*, *mitsingen* and *ausrollen*.
+  - The A2 wedding chapter taught *singen* through *Wer singt mit?*, which is
+    *mitsingen*. That line now reads *Wir singen alle zusammen!*
+  - The course index was regenerated.
+  - 12,140 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

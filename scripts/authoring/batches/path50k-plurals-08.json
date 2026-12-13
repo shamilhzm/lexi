@@ -1,0 +1,26 @@
+[
+  {
+    "id": "voc:B2:die Nervosität",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Nervosität"
+  },
+  {
+    "id": "voc:C1:der Vorrang",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vorrang"
+  },
+  {
+    "id": "voc:C1:der Magistrat",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Magistrate",
+    "src": "de.wiktionary.org/wiki/Magistrat (Substantiv, m, Amt: Nominativ Plural: Magistrate; the homograph for the person, Magistraten, is not this card's sense)"
+  }
+]

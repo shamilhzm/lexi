@@ -157,6 +157,20 @@
       }
     ]
   },
+  "voc:B2:abgelegen": {
+    "ex": [
+      {
+        "de": "Das Dorf liegt sehr abgelegen.",
+        "en": "The village is very remote.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie wohnen auf einem abgelegenen Bauernhof.",
+        "en": "They live on a secluded farm.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:abgesehen von": {
     "ex": [
       {
@@ -1228,6 +1242,20 @@
       }
     ]
   },
+  "voc:B2:auffüllen": {
+    "ex": [
+      {
+        "de": "Ich muss noch den Kühlschrank auffüllen.",
+        "en": "I still have to restock the fridge.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie füllte die Gläser wieder auf.",
+        "en": "She topped up the glasses.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:aufgewühlt": {
     "def": "Emotionally stirred up and restless.",
     "ex": [
@@ -1684,6 +1712,20 @@
       {
         "de": "Im Urlaub wurde er ausgeraubt.",
         "en": "He was robbed on holiday.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:ausrollen": {
+    "ex": [
+      {
+        "de": "Den Teig auf einer bemehlten Fläche ausrollen.",
+        "en": "Roll out the dough on a floured surface.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Firma will das Update weltweit ausrollen.",
+        "en": "The company wants to roll out the update worldwide.",
         "lvl": "B2"
       }
     ]
@@ -3331,6 +3373,20 @@
       {
         "de": "Leg das Handy nicht aufs Armaturenbrett.",
         "en": "Don't put your phone on the dashboard.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Aroma": {
+    "ex": [
+      {
+        "de": "Der Kaffee hat ein intensives Aroma.",
+        "en": "The coffee has an intense aroma.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Joghurt enthält künstliche Aromen.",
+        "en": "The yoghurt contains artificial flavourings.",
         "lvl": "B2"
       }
     ]
@@ -9733,6 +9789,20 @@
       }
     ]
   },
+  "voc:B2:der Neuwagen": {
+    "ex": [
+      {
+        "de": "Die Preise für Neuwagen sind stark gestiegen.",
+        "en": "New car prices have risen sharply.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir kaufen lieber einen Gebrauchtwagen als einen Neuwagen.",
+        "en": "We would rather buy a used car than a new one.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Newsletter": {
     "ex": [
       {
@@ -10997,6 +11067,20 @@
       }
     ]
   },
+  "voc:B2:der Slowene": {
+    "ex": [
+      {
+        "de": "Der Slowene fuhr die schnellste Zeit.",
+        "en": "The Slovenian set the fastest time.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Rund zwei Millionen Slowenen leben in Slowenien.",
+        "en": "Around two million Slovenes live in Slovenia.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Softwarefehler": {
     "ex": [
       {
@@ -11293,6 +11377,20 @@
       {
         "de": "Der Ball liegt im Strafraum.",
         "en": "The ball is in the penalty area.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Strauch": {
+    "ex": [
+      {
+        "de": "Im Herbst schneiden wir die Sträucher zurück.",
+        "en": "In autumn we cut back the shrubs.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Hinter dem Strauch versteckte sich eine Katze.",
+        "en": "A cat was hiding behind the bush.",
         "lvl": "B2"
       }
     ]
@@ -11950,6 +12048,20 @@
       {
         "de": "Der kleine Vierbeiner wartet jeden Abend an der Tür.",
         "en": "The little four-legged friend waits at the door every evening.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Vizemeister": {
+    "ex": [
+      {
+        "de": "Der Verein wurde in diesem Jahr Vizemeister.",
+        "en": "The club finished runner-up this year.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Als Vizemeister spielt die Mannschaft in der Champions League.",
+        "en": "As runners-up, the team will play in the Champions League.",
         "lvl": "B2"
       }
     ]
@@ -17359,6 +17471,20 @@
       }
     ]
   },
+  "voc:B2:die Linde": {
+    "ex": [
+      {
+        "de": "Vor der Kirche steht eine alte Linde.",
+        "en": "There is an old lime tree in front of the church.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Sommer duften die Linden in der Allee.",
+        "en": "In summer the lime trees along the avenue smell sweet.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Linse": {
     "ex": [
       {
@@ -17798,6 +17924,20 @@
       {
         "de": "Die Navigation auf der Website ist verwirrend.",
         "en": "Navigating the website is confusing.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Nervosität": {
+    "ex": [
+      {
+        "de": "Vor der Prüfung war ihre Nervosität groß.",
+        "en": "She was very nervous before the exam.",
+        "lvl": "B2"
+      },
+      {
+        "de": "An den Börsen herrscht große Nervosität.",
+        "en": "There is great nervousness on the stock markets.",
         "lvl": "B2"
       }
     ]
@@ -19440,6 +19580,20 @@
       }
     ]
   },
+  "voc:B2:die Strömung": {
+    "ex": [
+      {
+        "de": "Die Strömung im Fluss ist sehr stark.",
+        "en": "The current in the river is very strong.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Partei gibt es verschiedene Strömungen.",
+        "en": "There are various currents of opinion within the party.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Stärkung": {
     "def": "The act of making something stronger; also a refreshment.",
     "ex": [
@@ -19784,6 +19938,20 @@
       {
         "de": "Das ist eine große Ungerechtigkeit!",
         "en": "That is a great injustice!",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Uniklinik": {
+    "ex": [
+      {
+        "de": "Er wurde in die Uniklinik gebracht.",
+        "en": "He was taken to the university hospital.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie arbeitet als Ärztin an der Uniklinik.",
+        "en": "She works as a doctor at the university hospital.",
         "lvl": "B2"
       }
     ]
@@ -21079,6 +21247,20 @@
       {
         "de": "Durch eine kleine Öffnung kommt Licht herein.",
         "en": "Light comes in through a small opening.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Ölheizung": {
+    "ex": [
+      {
+        "de": "Wir wollen unsere alte Ölheizung austauschen.",
+        "en": "We want to replace our old oil-fired heating.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Neue Ölheizungen dürfen bald nicht mehr eingebaut werden.",
+        "en": "Soon new oil heating systems may no longer be installed.",
         "lvl": "B2"
       }
     ]
@@ -24896,6 +25078,20 @@
       }
     ]
   },
+  "voc:B2:ineinander": {
+    "ex": [
+      {
+        "de": "Die Teile passen genau ineinander.",
+        "en": "The parts fit exactly into each other.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die beiden haben sich ineinander verliebt.",
+        "en": "The two of them fell in love with each other.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:infizieren": {
     "ex": [
       {
@@ -27069,6 +27265,20 @@
       {
         "de": "Ich höre nebenher einen Podcast.",
         "en": "I listen to a podcast at the same time.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:neugeboren": {
+    "ex": [
+      {
+        "de": "Das neugeborene Kind schläft viel.",
+        "en": "The newborn baby sleeps a lot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Urlaub fühle ich mich wie neugeboren.",
+        "en": "After the holiday I feel like a new person.",
         "lvl": "B2"
       }
     ]
@@ -29289,6 +29499,20 @@
       {
         "de": "Wir sahen Arbeiter Felsen sprengen.",
         "en": "We saw labourers blasting rocks.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:sprühen": {
+    "ex": [
+      {
+        "de": "Er sprühte Farbe an die Wand.",
+        "en": "He sprayed paint on the wall.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Funken sprühten aus dem Kabel.",
+        "en": "Sparks flew from the cable.",
         "lvl": "B2"
       }
     ]
