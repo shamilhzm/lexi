@@ -5055,6 +5055,20 @@
       }
     ]
   },
+  "voc:B1:das Dreieck": {
+    "ex": [
+      {
+        "de": "Zeichne ein Dreieck mit drei gleich langen Seiten.",
+        "en": "Draw a triangle with three sides of equal length.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die drei Städte bilden ein Dreieck.",
+        "en": "The three towns form a triangle.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Du anbieten": {
     "def": "To invite someone to use the informal form of address.",
     "ex": [
@@ -41872,6 +41886,20 @@
         "de": "So kann man sich nebenbei etwas hinzuverdienen.",
         "en": "It's a way to make a little extra on the side.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:nebeneinander": {
+    "ex": [
+      {
+        "de": "Im Kino saßen wir nebeneinander.",
+        "en": "We sat next to each other in the cinema.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die beiden Systeme existieren nebeneinander.",
+        "en": "The two systems exist side by side.",
+        "lvl": "B1"
       }
     ]
   },

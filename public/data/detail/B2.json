@@ -2257,6 +2257,20 @@
       }
     ]
   },
+  "voc:B2:bekanntgeben": {
+    "ex": [
+      {
+        "de": "Die Polizei gab die Namen der Opfer bekannt.",
+        "en": "The police released the names of the victims.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Termin wird noch bekanntgegeben.",
+        "en": "The date will be announced later.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:beklagen": {
     "def": "to pity, to lament; to complain",
     "ex": [
@@ -3818,6 +3832,20 @@
       }
     ]
   },
+  "voc:B2:das Fachwissen": {
+    "ex": [
+      {
+        "de": "Für diese Arbeit braucht man viel Fachwissen.",
+        "en": "This job requires a lot of specialist knowledge.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Firma sucht Mitarbeiter mit technischem Fachwissen.",
+        "en": "The company is looking for staff with technical expertise.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Fernweh": {
     "ex": [
       {
@@ -4806,6 +4834,20 @@
       {
         "de": "Das Team landet im Mittelfeld der Tabelle.",
         "en": "The team finishes mid-table.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Mobbing": {
+    "ex": [
+      {
+        "de": "Sie hat wegen Mobbing die Stelle gewechselt.",
+        "en": "She changed jobs because of bullying.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Schule geht konsequent gegen Mobbing vor.",
+        "en": "The school takes a firm line against bullying.",
         "lvl": "B2"
       }
     ]
@@ -6514,6 +6556,20 @@
       }
     ]
   },
+  "voc:B2:der Aufpreis": {
+    "ex": [
+      {
+        "de": "Für das Zimmer mit Meerblick zahlt man einen Aufpreis.",
+        "en": "You pay extra for a room with a sea view.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Gegen Aufpreis bekommen Sie einen größeren Wagen.",
+        "en": "For an extra charge you can have a bigger car.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Aufschlag": {
     "ex": [
       {
@@ -7473,6 +7529,20 @@
       {
         "de": "Die Seite sieht auf dem Desktop anders aus.",
         "en": "The page looks different on desktop.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Diabetes": {
+    "ex": [
+      {
+        "de": "Ihr Vater leidet an Diabetes.",
+        "en": "Her father has diabetes.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bewegung kann das Risiko für Diabetes senken.",
+        "en": "Exercise can lower the risk of diabetes.",
         "lvl": "B2"
       }
     ]
@@ -10396,6 +10466,20 @@
       {
         "de": "Der Reiseveranstalter bot eine kostenlose Umbuchung an.",
         "en": "The tour operator offered a free rebooking.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Rektor": {
+    "ex": [
+      {
+        "de": "Der Rektor hat die Eltern zu einem Gespräch eingeladen.",
+        "en": "The head teacher has invited the parents for a talk.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Rektorin der Universität eröffnete das Semester.",
+        "en": "The university's rector opened the semester.",
         "lvl": "B2"
       }
     ]
@@ -22148,6 +22232,20 @@
       }
     ]
   },
+  "voc:B2:einstürzen": {
+    "ex": [
+      {
+        "de": "Die alte Brücke kann jederzeit einstürzen.",
+        "en": "The old bridge could collapse at any moment.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bei einem starken Erdbeben könnten viele Häuser einstürzen.",
+        "en": "In a strong earthquake many houses could collapse.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:eintauchen": {
     "ex": [
       {
@@ -23024,6 +23122,20 @@
       {
         "de": "Sie ist sehr fantasievoll.",
         "en": "She is very imaginative.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:farbenfroh": {
+    "ex": [
+      {
+        "de": "Die Häuser am Hafen sind farbenfroh gestrichen.",
+        "en": "The houses at the harbour are painted in bright colours.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie trägt gern farbenfrohe Kleider.",
+        "en": "She likes wearing colourful dresses.",
         "lvl": "B2"
       }
     ]
@@ -24835,6 +24947,20 @@
       {
         "de": "Die Diskussion wurde schnell hitzig.",
         "en": "The discussion quickly became heated.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:hochfahren": {
+    "ex": [
+      {
+        "de": "Der Computer fährt nur langsam hoch.",
+        "en": "The computer is slow to start up.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Fabrik hat die Produktion wieder hochgefahren.",
+        "en": "The factory has ramped production back up.",
         "lvl": "B2"
       }
     ]
@@ -28787,6 +28913,20 @@
       }
     ]
   },
+  "voc:B2:schütten": {
+    "ex": [
+      {
+        "de": "Sie schüttete das Wasser in den Topf.",
+        "en": "She poured the water into the pan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Draußen schüttet es seit Stunden.",
+        "en": "It has been pouring outside for hours.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:sechsmonatig": {
     "ex": [
       {
@@ -29067,6 +29207,20 @@
       {
         "de": "Der neue Kollege erweist sich als große Hilfe.",
         "en": "The new colleague is turning out to be a great help.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:sich gedulden": {
+    "ex": [
+      {
+        "de": "Die Patienten müssen sich gedulden, bis der Arzt kommt.",
+        "en": "The patients have to wait patiently until the doctor comes.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wer sich gedulden kann, bekommt am Ende den besten Preis.",
+        "en": "Those who can be patient get the best price in the end.",
         "lvl": "B2"
       }
     ]

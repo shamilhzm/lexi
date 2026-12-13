@@ -1,0 +1,50 @@
+[
+  {
+    "id": "voc:C1:die Abkehr",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Abkehr"
+  },
+  {
+    "id": "voc:C1:die Diplomatie",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Diplomatie"
+  },
+  {
+    "id": "voc:B2:das Fachwissen",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Fachwissen"
+  },
+  {
+    "id": "voc:B2:das Mobbing",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Mobbing"
+  },
+  {
+    "id": "voc:C1:der Vorschein",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Vorschein"
+  },
+  {
+    "id": "voc:B2:der Diabetes",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Diabetes"
+  }
+]

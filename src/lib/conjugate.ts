@@ -191,6 +191,17 @@ const TABLE: Record<string, Entry> = {
   // conjugator gave *ziert* for *geziert*, and the test could not see it, because
   // *ziert* is also the present tense (2026-12-12).
   zieren: { praesens: six('ziere','zierst','ziert','zieren','ziert','zieren'), praeteritum: six('zierte','ziertest','zierte','zierten','ziertet','zierten'), partizip: 'geziert', aux: 'haben' },
+  // Six more the generator reported reliable and got wrong (2026-12-13): *gedeihen* is
+  // strong (it wrote *gedeihte*), *prophezeien* is stressed on its last syllable (it
+  // wrote *geprophezeit*), and *wieder*, *bekannt*, *inne* and *stand* are particles
+  // the prefix list does not know (*wiederbelebt* as a present, *bekanntgebt*,
+  // *innehabt*, *standhaltet*). The forms are de.wiktionary's.
+  gedeihen: { praesens: six('gedeihe','gedeihst','gedeiht','gedeihen','gedeiht','gedeihen'), praeteritum: six('gedieh','gediehst','gedieh','gediehen','gediehet','gediehen'), partizip: 'gediehen', aux: 'sein' },
+  prophezeien: { praesens: six('prophezeie','prophezeist','prophezeit','prophezeien','prophezeit','prophezeien'), praeteritum: six('prophezeite','prophezeitest','prophezeite','prophezeiten','prophezeitet','prophezeiten'), partizip: 'prophezeit', aux: 'haben' },
+  wiederbeleben: { praesens: six('belebe wieder','belebst wieder','belebt wieder','beleben wieder','belebt wieder','beleben wieder'), praeteritum: six('belebte wieder','belebtest wieder','belebte wieder','belebten wieder','belebtet wieder','belebten wieder'), partizip: 'wiederbelebt', aux: 'haben' },
+  bekanntgeben: { praesens: six('gebe bekannt','gibst bekannt','gibt bekannt','geben bekannt','gebt bekannt','geben bekannt'), praeteritum: six('gab bekannt','gabst bekannt','gab bekannt','gaben bekannt','gabt bekannt','gaben bekannt'), partizip: 'bekanntgegeben', aux: 'haben' },
+  innehaben: { praesens: six('habe inne','hast inne','hat inne','haben inne','habt inne','haben inne'), praeteritum: six('hatte inne','hattest inne','hatte inne','hatten inne','hattet inne','hatten inne'), partizip: 'innegehabt', aux: 'haben' },
+  standhalten: { praesens: six('halte stand','hältst stand','hält stand','halten stand','haltet stand','halten stand'), praeteritum: six('hielt stand','hieltst stand','hielt stand','hielten stand','hieltet stand','hielten stand'), partizip: 'standgehalten', aux: 'haben' },
   lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },
   mahlen: { praesens: six('mahle','mahlst','mahlt','mahlen','mahlt','mahlen'), praeteritum: six('mahlte','mahltest','mahlte','mahlten','mahltet','mahlten'), partizip: 'gemahlen', aux: 'haben' },
   nachvollziehen: { praesens: six('vollziehe nach','vollziehst nach','vollzieht nach','vollziehen nach','vollzieht nach','vollziehen nach'), praeteritum: six('vollzog nach','vollzogst nach','vollzog nach','vollzogen nach','vollzogt nach','vollzogen nach'), partizip: 'nachvollzogen', aux: 'haben' },

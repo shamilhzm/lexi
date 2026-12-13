@@ -115,6 +115,17 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     *mitsingen*. That line now reads *Wir singen alle zusammen!*
   - The course index was regenerated.
   - 12,140 word cards.
+- **Batch 9:** 79 drafted from the next draw, below 4.497 per million. **78 landed.**
+  - *indessen* was dropped. de.wiktionary attests it only as a conjunction.
+  - The conjugator gets six more tables for verbs it reported reliable and got wrong:
+    - *gedeihen* is strong, and it wrote *gedeihte*.
+    - *prophezeien* is stressed on its last syllable, and it wrote *geprophezeit*.
+    - *wiederbeleben*, *bekanntgeben*, *innehaben* and *standhalten* have particles
+      it does not know.
+  - Ownership moved 25 tokens. Seven were taken from old cards, all correctly: split
+    forms of *einkehren*, *entgegensetzen* and *bekanntgeben*. *bedarf es* had been
+    read as the noun *der Bedarf* and now goes to *bedürfen*.
+  - 12,218 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
