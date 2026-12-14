@@ -11,6 +11,45 @@ it is already built.
 
 ---
 
+### 2026-12-14 · The docs rewritten to Anthropic's standard for files Claude reads
+
+**Why.** No session remembers the one before, so the docs are the memory, and Claude
+reads most of them only in part. Anthropic's guidance:
+- Keep CLAUDE.md short, with only what every session needs.
+- Move one area's rules to `.claude/rules/`, which loads only when a matching file is
+  opened.
+- Give every file Claude reads in part a contents list.
+- Keep superseded material in its own section.
+
+- **CLAUDE.md** is down to 150 lines.
+  - Ten area rule files in `.claude/rules/` carry the detail that applied to one area
+    only: the feed, the course, the exam room, the brief, drills, search, learner data,
+    the interface, local AI and the Mac shell.
+  - `.gitignore` admits that folder.
+- **The four skills** have third-person descriptions that say when they apply.
+  - The deploy and corpus skills open with checklists.
+  - The deploy skill lost its section on the tutor, which went on 2026-12-12.
+- **VISION** has a contents list and *What holds today*, a map whose sections win
+  where they differ.
+  - Seven replaced settled decisions and the closed open decisions 3 and 3b moved word
+    for word to *Superseded decisions*, with one-line pointers in their place.
+  - The refocus table was broken by a quote between its rows; it renders again.
+  - No ruling's wording changed (the owner's yes, 2026-12-12).
+- **LESSONS:** the checklist is one line per item, each linking to its entry. The long
+  version is kept word for word under *The checklist's reasons*.
+- **Every doc over 100 lines has a contents list**, except CHANGELOG and ATTRIBUTIONS.
+  - Working docs carry a line saying which commit their paths were checked against.
+  - PERSONAS has a dated banner.
+  - Paths to moved or deleted files are fixed or marked as gone. The COURSE plan was
+    regenerated (11,739 cards).
+- **`node scripts/docs-audit.ts`** reports, for each doc, its lines, size, whether it
+  has contents, and backticked paths that name nothing.
+  - A path in a paragraph or section that says the thing went is counted as a record,
+    not an error.
+  - The count fell from 107 to 4. All 4 were read by hand and are dated records.
+- **Checked:** about 340 anchors resolve, and every changed paragraph against HEAD was
+  intended. Typecheck is clean and 3,419 tests in 124 files pass.
+
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 
 **The owner said yes** to the amendment PATH-50K §8 proposed. *Two layers* now says

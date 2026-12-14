@@ -5,6 +5,18 @@
 > [VISION.md](VISION.md) — named at the end — so building any of it starts with deciding
 > those.
 
+## Contents
+
+- [Why](#why)
+- [What Trailhead does that matters here](#what-trailhead-does-that-matters-here)
+- [Trails are scenes, not sectors](#trails-are-scenes-not-sectors)
+- [The unit loop](#the-unit-loop)
+- [Points and ranks — honest by construction](#points-and-ranks--honest-by-construction)
+- [The mascot](#the-mascot)
+- [Copy](#copy)
+- [What it would change in VISION](#what-it-would-change-in-vision)
+- [A first slice, when it is decided](#a-first-slice-when-it-is-decided)
+
 ## Why
 
 The owner named [Trailhead](https://trailhead.salesforce.com/) as the benchmark for a

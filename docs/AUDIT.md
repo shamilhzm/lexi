@@ -9,6 +9,14 @@ mistakes made along the way go to [LESSONS.md](LESSONS.md). What lives here is *
 been covered, by what method, and what has not* — so a session can be resumed by reading
 one file instead of re-deriving where the last one stopped.
 
+## Contents
+
+- [The method, and why it is not "tap every card"](#the-method-and-why-it-is-not-tap-every-card)
+- [Corpus track](#corpus-track)
+- [Surfaces track](#surfaces-track)
+- [Pedagogy track](#pedagogy-track)
+- [Withdrawn this session](#withdrawn-this-session)
+
 ---
 
 ## The method, and why it is not "tap every card"

@@ -9,6 +9,19 @@
 and what is built. The empirical gates are named and **three of the four are not yet
 measured** — they need a human and a microphone, and are marked ⬜ throughout.
 
+## Contents
+
+- [What the game is](#what-the-game-is)
+- [How you get to it](#how-you-get-to-it)
+- [Why it belongs in Lexi, and the ruling it has to survive](#why-it-belongs-in-lexi-and-the-ruling-it-has-to-survive)
+- [The four gates](#the-four-gates)
+- [The critical pass — four things the plan was missing](#the-critical-pass--four-things-the-plan-was-missing)
+- [The persona pass, and what it found](#the-persona-pass-and-what-it-found)
+- [When it does not hear you](#when-it-does-not-hear-you)
+- [What is built](#what-is-built)
+- [Open, and deliberately not decided yet](#open-and-deliberately-not-decided-yet)
+- [How to run the probe](#how-to-run-the-probe)
+
 ---
 
 ## What the game is

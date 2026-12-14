@@ -10,6 +10,16 @@ trainer** with a genuine technical differentiator, wrapped in a strategy that
 currently contradicts itself in two places and a distribution story that does not
 exist yet. The engineering is not the risk. The risk is that nobody has ever used it.
 
+## Contents
+
+- [1. The thing that would end the diligence conversation](#1-the-thing-that-would-end-the-diligence-conversation)
+- [2. Two strategic contradictions, stated plainly](#2-two-strategic-contradictions-stated-plainly)
+- [3. Acquisition and retention: the numbers are against you](#3-acquisition-and-retention-the-numbers-are-against-you)
+- [4. Where the moat actually is — and where it isn't](#4-where-the-moat-actually-is--and-where-it-isnt)
+- [5. Content quality at the level where churn happens](#5-content-quality-at-the-level-where-churn-happens)
+- [6. What is genuinely, unusually good](#6-what-is-genuinely-unusually-good)
+- [7. If I were writing the term sheet](#7-if-i-were-writing-the-term-sheet)
+
 ---
 
 ## 1. The thing that would end the diligence conversation

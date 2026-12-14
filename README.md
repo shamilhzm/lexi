@@ -14,6 +14,24 @@ Gans](https://lexi-eosin.vercel.app/about)**.
 
 [![Every word Lexi teaches as a night sky, the commonest at the centre, beside the line: Scroll German. Save a word. Lexi makes it stick.](public/og.jpg)](https://lexi-eosin.vercel.app)
 
+## Contents
+
+- [Who it is for](#who-it-is-for)
+- [What makes it different](#what-makes-it-different)
+- [How it compares](#how-it-compares)
+- [Docs](#docs)
+- [What's inside](#whats-inside)
+- [Surfaces](#surfaces)
+- [Stack](#stack)
+- [Run](#run)
+- [Repository layout](#repository-layout)
+- [Data](#data)
+- [Install as an app (PWA)](#install-as-an-app-pwa)
+- [Lexi for Mac](#lexi-for-mac)
+- [Licence](#licence)
+- [Contributing](#contributing)
+- [Notes](#notes)
+
 ## Who it is for
 
 English speakers **living with German**: past the course, somewhere between A2 and B2,
