@@ -97,9 +97,24 @@ execFileSync('swiftc', [
   '-emit-const-values-path', constValues,
   '-Xfrontend', '-const-gather-protocols-file', '-Xfrontend', join(work, 'protocols.json'),
   '-Xlinker', '-dependency_info', '-Xlinker', linkDeps,
+  // An app extension starts in Foundation's `NSExtensionMain`, as Xcode links it, which
+  // sets the extension up and then runs the WidgetBundle's `main`. Started at `main`
+  // itself, the extension quit before chronod could ask it for its widgets, so the
+  // gallery never listed them (LESSONS, *A widget the system lists is not a widget it
+  // shows*).
+  '-Xlinker', '-e', '-Xlinker', '_NSExtensionMain',
   '-o', join(appex, 'MacOS', 'LexiWidget'),
   ...widgetSources,
 ], { stdio: 'inherit' });
+// The entry point must be the NSExtensionMain stub, not the binary's own `main`.
+{
+  const bin = join(appex, 'MacOS', 'LexiWidget');
+  const entry = Number(out(`otool -l "${bin}"`).match(/cmd LC_MAIN[\s\S]*?entryoff (\d+)/)?.[1] ?? NaN);
+  const main = parseInt(out(`nm -U "${bin}"`).match(/^([0-9a-f]+) T _main$/m)?.[1] ?? '0', 16) - 0x100000000;
+  if (!Number.isFinite(entry) || entry === main) {
+    throw new Error('The widget extension starts at main, not NSExtensionMain: macOS would never list its widgets.');
+  }
+}
 writeFileSync(join(work, 'sources.txt'), widgetSources.join('\n'));
 writeFileSync(join(work, 'constvalues.txt'), constValues);
 execFileSync('xcrun', [
