@@ -710,18 +710,26 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
   );
 }
 
+/** The near-miss plurals the plural item draws its wrong options from.
+ *
+ *  Near-misses of the *same* noun, so every option is a `die …` form of the word
+ *  being asked about and there is no shape to pick the answer on. Every form the
+ *  card states is excluded, not only the one asked: `pluralVariants` of *Pizza*
+ *  builds «Pizzen», which is also right. So a correct plural the card leaves out is
+ *  a wrong answer here, which is why the gate stores every form the dictionary
+ *  lists without comment (LESSONS, 2026-12-14: *Porträte*, *Toaste*). */
+export function pluralNearMisses(word: Word): string[] {
+  const attested = new Set(pluralsOf(word).map((p) => norm(stripArticle(p))));
+  return [...new Set(pluralVariants(stripArticle(word.term)))].filter((n) => !attested.has(norm(n)));
+}
+
 export function PluralItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
   // Always a full "die …" form: `askablePlural` is both the pool's gate and
   // eligibility's, so the item cannot be reached with a marker or a shorthand.
   const correct = askablePlural(word)!;
-  const singular = stripArticle(word.term);
   const mc = useMemo(() => {
-    // Near-miss plurals of the *same* noun, so every option is a `die …` form of
-    // the word being asked about — there is no shape to pick the answer on.
-    // Every form the card attests is excluded, not only the one being asked:
-    // `pluralVariants` of *Pizza* builds «Pizzen», which is also right.
     const attested = pluralsOf(word);
-    let distract = pickN(pluralVariants(singular), 3, new Set(attested.map((p) => norm(stripArticle(p))))).map((n) => `die ${n}`);
+    let distract = pickN(pluralNearMisses(word), 3, new Set()).map((n) => `die ${n}`);
     if (distract.length < 3) {
       const pad = pluralPool().filter((w) => w.id !== word.id).map((w) => askablePlural(w)!);
       distract = distract.concat(pickN(pad, 3 - distract.length, new Set([...attested.map(norm), ...distract.map(norm)])));

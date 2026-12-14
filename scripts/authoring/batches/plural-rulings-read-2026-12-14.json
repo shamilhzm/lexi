@@ -1,0 +1,162 @@
+[
+  {
+    "id": "voc:B1:der Nikolaus",
+    "expect": {
+      "plural": "die Nikolause"
+    },
+    "plural": "die Nikolause / die Nikoläuse",
+    "src": "de.wiktionary.org/wiki/Nikolaus: one cited source calls Nikoläuse the predominant form and Nikolause rare, and the page's examples use Nikoläuse; the 2026-09-25 ruling called it jocular (read 2026-12-14)"
+  },
+  {
+    "id": "voc:A2:das Adverb",
+    "expect": {
+      "plural": "die Adverbien"
+    },
+    "plural": "die Adverbien / die Adverben",
+    "src": "de.wiktionary.org/wiki/Adverb lists Adverben with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B2:das Porträt",
+    "expect": {
+      "plural": "die Porträts"
+    },
+    "plural": "die Porträts / die Porträte",
+    "src": "de.wiktionary.org/wiki/Porträt lists Porträte with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:das Privileg",
+    "expect": {
+      "plural": "die Privilegien"
+    },
+    "plural": "die Privilegien / die Privilege",
+    "src": "de.wiktionary.org/wiki/Privileg lists Privilege with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:das Skript",
+    "expect": {
+      "plural": "die Skripte / die Skripts"
+    },
+    "plural": "die Skripte / die Skripts / die Skripten",
+    "src": "de.wiktionary.org/wiki/Skript lists Skripten with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:der Analyst",
+    "expect": {
+      "plural": "die Analysten"
+    },
+    "plural": "die Analysten / die Analysts",
+    "src": "de.wiktionary.org/wiki/Analyst lists Analysts with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:der Ausbau",
+    "expect": {
+      "plural": "die Ausbauten"
+    },
+    "plural": "die Ausbauten / die Ausbaue",
+    "src": "de.wiktionary.org/wiki/Ausbau lists Ausbaue with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B1:der Ballon",
+    "expect": {
+      "plural": "die Ballons"
+    },
+    "plural": "die Ballons / die Ballone",
+    "src": "de.wiktionary.org/wiki/Ballon lists Ballone with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B2:der Bonus",
+    "expect": {
+      "plural": "die Boni / die Bonusse"
+    },
+    "plural": "die Boni / die Bonusse / die Bonus",
+    "src": "de.wiktionary.org/wiki/Bonus lists Bonus with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:der Clan",
+    "expect": {
+      "plural": "die Clans"
+    },
+    "plural": "die Clans / die Clane",
+    "src": "de.wiktionary.org/wiki/Clan lists Clane with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:der Leutnant",
+    "expect": {
+      "plural": "die Leutnants"
+    },
+    "plural": "die Leutnants / die Leutnante",
+    "src": "de.wiktionary.org/wiki/Leutnant lists Leutnante with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B2:der Muslim",
+    "expect": {
+      "plural": "die Muslime"
+    },
+    "plural": "die Muslime / die Muslims",
+    "src": "de.wiktionary.org/wiki/Muslim lists Muslims with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:der Nachlass",
+    "expect": {
+      "plural": "die Nachlässe"
+    },
+    "plural": "die Nachlässe / die Nachlasse",
+    "src": "de.wiktionary.org/wiki/Nachlass lists Nachlasse with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B1:der Rum",
+    "expect": {
+      "plural": "die Rums"
+    },
+    "plural": "die Rums / die Rume",
+    "src": "de.wiktionary.org/wiki/Rum lists Rume with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:der Rückstau",
+    "expect": {
+      "plural": "die Rückstaus"
+    },
+    "plural": "die Rückstaus / die Rückstaue",
+    "src": "de.wiktionary.org/wiki/Rückstau lists Rückstaue with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:A2:der Toast",
+    "expect": {
+      "plural": "die Toasts"
+    },
+    "plural": "die Toasts / die Toaste",
+    "src": "de.wiktionary.org/wiki/Toast lists Toaste with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:A2:die Creme",
+    "expect": {
+      "plural": "die Cremes"
+    },
+    "plural": "die Cremes / die Cremen",
+    "src": "de.wiktionary.org/wiki/Creme lists Cremen with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B2:die Pole-Position",
+    "expect": {
+      "plural": "die Pole-Positions"
+    },
+    "plural": "die Pole-Positions / die Pole-Positionen",
+    "src": "de.wiktionary.org/wiki/Pole-Position lists Pole-Positionen with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:C1:die Spezies",
+    "expect": {
+      "plural": "die Spezies"
+    },
+    "plural": "die Spezies / die Spezien",
+    "src": "de.wiktionary.org/wiki/Spezies lists Spezien with no qualifier; the 2026-09-25 ruling that dropped it cited none (read 2026-12-14)"
+  },
+  {
+    "id": "voc:B1:das Kölsch",
+    "expect": {
+      "plural": "die Kölsch"
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Kölsch: both noun entries (the beer, n.; the dialect, m.) say {{kPl.}}; the 2026-09-25 ruling \"die Kölsch\" contradicts it (read 2026-12-14)"
+  }
+]

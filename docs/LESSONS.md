@@ -3514,3 +3514,19 @@ today. Grouping the corpus by IPA found three more: *die PIN eingeben* has
 grouping found four pairs of duplicate cards, one of them misspelt (*Dynastíe*).
 **Rule:** when a defect has a signature, sweep for the signature before repairing the
 named cases. A number in a finding is what someone noticed, not what is there.
+
+## A ruling that narrows a fact needs the source that narrows it *(added 2026-12-14)*
+
+**Believed:** the 77 rulings in `plural-lookup-07.json` (2026-09-25) were facts. Each
+cites its de.wiktionary page and gives a reason for the forms it drops: "Porträte is
+rare", "Kölsch: the beer is counted", "Nikoläuse is jocular".
+**True:** the citation was for the forms kept. For the forms dropped, 18 pages say
+nothing at all, *Kölsch*'s page says no plural (`{{kPl.}}`) under both nouns, and
+*Nikolaus*'s cites a source calling *Nikoläuse* the usual form. A dropped plural is
+not harmless: `pluralVariants` builds near-misses such as *Porträte*, *Toaste* and
+*Saisonen*, and only the card's own forms are kept out of the options, so the drill
+offered a correct plural as the wrong answer. A first measure over `inflections.json`
+said 2,778 cards; it counted *Berufen* and *Vaters*, cases that are not nominative
+plurals, and was the check's bug.
+**Rule:** a reason for leaving a form out is a fact as well, and it needs a source.
+Where the page lists a form without comment, store it after the form taught.

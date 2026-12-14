@@ -9,7 +9,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { registerWords } from '../data/index.ts';
 import { resetSurfaceIndex } from '../lib/surface.ts';
-import { meaningOptions, meaningPool, reversePool, glossOverlap, eligibleModes } from './drills.tsx';
+import { meaningOptions, meaningPool, reversePool, glossOverlap, eligibleModes, pluralNearMisses, pluralsOf, askablePlural } from './drills.tsx';
 import { stepsFor } from '../components/WordDrill.tsx';
 import type { Word } from '../types.ts';
 
@@ -203,5 +203,36 @@ describe('a gap the session may ask is a gap the item can draw', () => {
     for (const w of words) byPos.set(w.pos, [...(byPos.get(w.pos) ?? []), w.term]);
     const alone = [...byPos].filter(([, ts]) => ts.length < 2).map(([pos, ts]) => `${pos}: ${ts[0]}`);
     expect(alone).toEqual([]);
+  });
+});
+
+describe('the plural item never marks a dictionary plural wrong', () => {
+  // The near-misses are built from the singular (*Porträt* → *Porträte*), and only
+  // the card's own forms are kept out. So a form the card leaves out is offered as
+  // wrong. On 2026-12-14 eighteen cards left out a form de.wiktionary lists without
+  // comment, on rulings that cited no source; this pins the ones read that day.
+  const card = (term: string) => words.find((w) => w.term === term)!;
+
+  it('keeps every form a card states out of its near-misses', () => {
+    const leaks: string[] = [];
+    for (const w of words) {
+      if (w.pos !== 'noun' || !askablePlural(w)) continue;
+      const stated = new Set(pluralsOf(w).map((p) => p.replace(/^die\s+/, '').toLowerCase()));
+      for (const n of pluralNearMisses(w)) if (stated.has(n.toLowerCase())) leaks.push(`${w.term} · ${n}`);
+    }
+    expect(leaks).toEqual([]);
+  });
+
+  it('offers none of the forms the 2026-12-14 reading restored', () => {
+    const restored: [string, string][] = [
+      ['das Porträt', 'Porträte'], ['der Toast', 'Toaste'], ['der Ballon', 'Ballone'],
+      ['das Adverb', 'Adverben'], ['der Nikolaus', 'Nikoläuse'], ['der Bonus', 'Bonus'],
+      ['die Creme', 'Cremen'], ['der Clan', 'Clane'],
+    ];
+    expect(restored.filter(([t, f]) => pluralNearMisses(card(t)).includes(f))).toEqual([]);
+  });
+
+  it('asks no plural of das Kölsch, which de.wiktionary says has none', () => {
+    expect(askablePlural(card('das Kölsch'))).toBeNull();
   });
 });
