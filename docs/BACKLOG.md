@@ -100,7 +100,9 @@
 > 2. **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
 >    merge, 2026-12-12). This means per-register packs, a persisted list of packs with
 >    schedules (never drop a row), `detail/` and inflections by pack, and a `budget.ts`
->    ceiling per pack. · L
+>    ceiling per pack. **This now blocks item 9.** On `corpus/path-50k-main` the batches
+>    stopped at 13,497 word cards with the pack at 471.9 of 480 KB, about 240 cards
+>    short of the ceiling (build and budget, 2026-12-14). · L
 > 3. **Phase 0: home registers in Themen, not units.** The course homes every card at
 >    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
 > 4. **Three gate gaps that cost time on every batch:**
@@ -119,12 +121,14 @@
 > 8. **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
 >    de.wiktionary-only pool** before Phase 4. · M
 > 9. **Phase 1 batches:** ~3,750 more cards from the ≥1 per million band, about 75
->    batches, now free to pass 12,000 word cards. The next candidates start below
->    3.942 per million in the sorted pool, after *Schleuser* (batch 10, 2026-12-13).
->    What remains above that line was passed over on purpose: English loans,
->    demonyms, regional adjectives, participles, adjectival nouns, and words with no
->    de.wiktionary page. Use the full landing order, with `fetch-plurals`
->    after `--write`, and read every ownership line. · XL
+>    batches, now free to pass 12,000 word cards. The next candidates start at 1.999
+>    per million in the sorted pool (`scripts/corpus/data/out/path50k-pool.tsv`).
+>    Batch 24 (2026-12-14) took the first words on that line, so skip every lemma
+>    already in a `path50k-phase1-*` batch. What remains above the line was passed
+>    over on purpose: English loans, demonyms, regional adjectives, participles,
+>    adjectival nouns, compounds of two cards, and words with no de.wiktionary page.
+>    Use the full landing order, with `fetch-plurals` after `--write`, and read every
+>    ownership line. · XL
 > 10. **Three shipped cards carry another word's IPA:**
 >     - *umgehen mit + D* has /ˈzuːdl̩n/, which is *sudeln*'s;
 >     - *seit Langem* has /lɛŋst/, which is *längst*'s;
