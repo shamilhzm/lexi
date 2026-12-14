@@ -4,6 +4,21 @@
 a shipped state: nothing here has been submitted. Every number was measured in this
 session. Where a number is an estimate, it says so.*
 
+## Contents
+
+- [The decision, and the order](#the-decision-and-the-order)
+- [What is in the repo now](#what-is-in-the-repo-now)
+- [macOS: the desktop app](#macos-the-desktop-app-2026-12-12)
+- [What a store copy leaves out, and when it comes back](#what-a-store-copy-leaves-out-and-when-it-comes-back)
+- [The listing](#the-listing)
+- [Privacy labels (store copies)](#privacy-labels-store-copies)
+- [Android — the TWA, step by step (owner)](#android--the-twa-step-by-step-owner)
+- [iOS — conditions before starting (owner + engineering)](#ios--conditions-before-starting-owner--engineering)
+- [Costs and time](#costs-and-time)
+- [Refused, from this seat](#refused-from-this-seat)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## The decision, and the order
@@ -209,11 +224,13 @@ No story frames, because store copies carry none. No publisher mastheads anywher
 1. **The origin is final.** A Capacitor app runs on its own origin
    (`capacitor://localhost`), so existing learners need an **export → import**
    handoff. Backup already exists; the first-launch screen needs to offer it.
-2. **Vendor the HD voice.** `lib/tts.ts` imports a module from jsDelivr at runtime.
+2. *Moot since 2026-11-26: the HD voice went with every voice (VISION, refusal* A closed
+   voice*).* **Vendor the HD voice.** `lib/tts.ts` imported a module from jsDelivr at runtime.
    Interpreted code consistent with the app's purpose is allowed, but a downloaded
    module is exactly what review questions, and it breaks "works offline". Bundle
    it, or hide HD voice in store builds.
-3. **Speech in WKWebView is unverified.** *Sag es* already detects capability; confirm
+3. *Moot since 2026-11-26: Sag es and the recogniser went too.* **Speech in WKWebView is
+   unverified.** *Sag es* already detects capability; confirm
    it degrades cleanly, or move to on-device `SFSpeechRecognizer` through a plugin.
 4. **Service workers do not run under `capacitor://`.** This is harmless: the bundle
    is the cache.

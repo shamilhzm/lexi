@@ -12,6 +12,16 @@ it. WebGPU is on by default in Safari 26 and current Chrome. When one of these i
 enough, adding it should be an implementation, not a rewrite. This document and
 `src/lib/engines/` are that implementation's shape.
 
+## Contents
+
+- [The seam](#the-seam)
+- [The policy](#the-policy)
+- [What was looked at (2026-11-27)](#what-was-looked-at-2026-11-27)
+- [The owner's decisions](#the-owners-decisions)
+- [What an engine must never do](#what-an-engine-must-never-do)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ## The seam
 
 | File | What it holds |

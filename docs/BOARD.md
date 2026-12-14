@@ -8,6 +8,20 @@ Then use [the routing table](#the-routing-table) to find which seats in
 
 *Written 2026-11-23 at the owner's direction. Argue with it here, dated.*
 
+## Contents
+
+- [Why Lexi has a board](#why-lexi-has-a-board)
+- [What the best systems share, and where Lexi puts it](#what-the-best-systems-share-and-where-lexi-puts-it)
+- [The chart](#the-chart)
+- [Before every action — the convening](#before-every-action--the-convening)
+- [The routing table](#the-routing-table)
+- [Decision rights](#decision-rights)
+- [The record](#the-record)
+- [Inspection](#inspection)
+- [Changing the board](#changing-the-board)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## Why Lexi has a board

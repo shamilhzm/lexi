@@ -4,6 +4,18 @@
 script that produced each is named beside it, so none of this has to be believed
 on my word. See [LESSONS.md](LESSONS.md) on why that rule exists.*
 
+## Contents
+
+- [The answer in one line](#the-answer-in-one-line)
+- [Why not 148,000 cards](#why-not-148000-cards)
+- [Phase 0 — the lookup layer](#phase-0--the-lookup-layer-the-actual-duden-replacement)
+- [Phase 1 — the teaching corpus to ~95%](#phase-1--the-teaching-corpus-to-95--started-2026-09-05--889-of-running-text)
+- [Phase 2 — spend the same download on the matcher ✅ *shipped 2026-09-05*](#phase-2--spend-the-same-download-on-the-matcher--shipped-2026-09-05)
+- [What we should never do](#what-we-should-never-do)
+- [Provenance](#provenance)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## The answer in one line

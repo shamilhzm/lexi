@@ -16,6 +16,60 @@ Each seat uses the same headings:
 
 *Written 2026-11-23. When a seat's duties change, date the change here.*
 
+## Contents
+
+- [I. Governance: direction and accountability, never the day-to-day work](#i-governance-direction-and-accountability-never-the-day-to-day-work)
+  - [Proprietor & Chair of the Board](#proprietor--chair-of-the-board)
+  - [The Board of Governors: six link governors](#the-board-of-governors-six-link-governors)
+  - [Clerk to the Board](#clerk-to-the-board)
+  - [Inspectorate](#inspectorate)
+- [II. The trust executive](#ii-the-trust-executive)
+  - [CEO: executive head of the trust](#ceo-executive-head-of-the-trust)
+  - [Director of Education (Chief Academic Officer)](#director-of-education-chief-academic-officer)
+  - [Learning Scientist (Head of Research)](#learning-scientist-head-of-research)
+  - [Timetabler (Director of Studies)](#timetabler-director-of-studies)
+  - [Lesson Study Lead (Instructional Coach)](#lesson-study-lead-instructional-coach)
+  - [Director of Learner Welfare](#director-of-learner-welfare)
+  - [Registrar (Records Officer)](#registrar-records-officer)
+  - [Safeguarding Lead & Data Protection Officer](#safeguarding-lead--data-protection-officer)
+  - [Inclusion Lead (SENCO / Accessibility)](#inclusion-lead-senco--accessibility)
+  - [Creative Director (Head of Art & Design)](#creative-director-head-of-art--design)
+  - [Product Designer (Information Architecture & Interaction)](#product-designer-information-architecture--interaction)
+  - [UX Writer (Copy Editor)](#ux-writer-copy-editor)
+  - [Illustrator (Pictograms & Mascot)](#illustrator-pictograms--mascot)
+  - [Motion Designer](#motion-designer)
+  - [Director of IT (CTO)](#director-of-it-cto)
+  - [Lead Engineer](#lead-engineer)
+  - [Corpus Engineer (Data Engineer)](#corpus-engineer-data-engineer)
+  - [QA Lead](#qa-lead)
+  - [Site Reliability Lead (Network Manager)](#site-reliability-lead-network-manager)
+  - [Security Officer](#security-officer)
+  - [Platform Lead (Mobile & Native Shell)](#platform-lead-mobile--native-shell)
+  - [Business Manager & Bursar (COO)](#business-manager--bursar-coo)
+  - [Legal & Licensing Counsel](#legal--licensing-counsel)
+  - [People & Development (HR)](#people--development-hr)
+  - [Admissions & Marketing](#admissions--marketing)
+  - [Community & Partnerships](#community--partnerships)
+- [III. The German school](#iii-the-german-school)
+  - [Principal, the German school](#principal-the-german-school)
+  - [Deputy Principal, Academic](#deputy-principal-academic)
+  - [Head of Curriculum](#head-of-curriculum)
+  - [Head of German (Head of Department)](#head-of-german-head-of-department)
+  - [Lexicographer (Corpus Editor)](#lexicographer-corpus-editor)
+  - [Assessment Lead (Exams Officer)](#assessment-lead-exams-officer)
+  - [Film Director (Lead Teacher, Explanation)](#film-director-lead-teacher-explanation)
+  - [Speech & Listening Teacher](#speech--listening-teacher)
+  - [Librarian (Library & Media)](#librarian-library--media)
+  - [Classroom Teacher](#classroom-teacher)
+  - [Teaching Assistant: the optional tutor](#teaching-assistant-the-optional-tutor)
+  - [Deputy Principal, Pastoral](#deputy-principal-pastoral)
+  - [Head of Year (Pastoral & Attendance)](#head-of-year-pastoral--attendance)
+  - [Guidance Counsellor (Placement & Next Steps)](#guidance-counsellor-placement--next-steps)
+  - [Learner Voice (Student Council)](#learner-voice-student-council)
+- [IV. Vacant: the French and Spanish schools](#iv-vacant-the-french-and-spanish-schools)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## I. Governance: direction and accountability, never the day-to-day work

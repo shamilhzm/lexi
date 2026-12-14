@@ -19,6 +19,20 @@ are:
 
 Figures from outside Lexi are cited.
 
+## Contents
+
+- [The answer](#the-answer)
+- [1. The target profile](#1-the-target-profile)
+- [2. What a card is past C2](#2-what-a-card-is-past-c2)
+- [3. The domain map](#3-the-domain-map)
+- [4. Sources and licences](#4-sources-and-licences)
+- [5. Throughput through the gate, measured by landing a batch](#5-throughput-through-the-gate-measured-by-landing-a-batch)
+- [6. The learner's side, and the cap](#6-the-learners-side-and-the-cap)
+- [7. Phases](#7-phases)
+- [8. The board, and VISION](#8-the-board-and-vision)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ## The answer
 
 1. **The target is about 30,000 cards, which is about 50,000 words recognised.**
