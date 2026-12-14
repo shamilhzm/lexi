@@ -1,0 +1,1521 @@
+[
+  {
+    "term": "abschirmen",
+    "en": "to shield, screen (from)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Technology",
+    "ex": [
+      {
+        "de": "Man muss das Gerät gegen Strahlung abschirmen.",
+        "en": "The device has to be shielded against radiation."
+      },
+      {
+        "de": "Die Eltern wollen ihr Kind von der Presse abschirmen.",
+        "en": "The parents want to shield their child from the press."
+      }
+    ]
+  },
+  {
+    "term": "abschütteln",
+    "en": "to shake off",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Er konnte seine Verfolger abschütteln.",
+        "en": "He managed to shake off his pursuers."
+      },
+      {
+        "de": "Sie will die Vergangenheit endlich abschütteln.",
+        "en": "She wants to finally shake off the past."
+      }
+    ]
+  },
+  {
+    "term": "chilenisch",
+    "en": "Chilean",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Countries",
+    "ex": [
+      {
+        "de": "Die chilenische Regierung hat Neuwahlen angekündigt.",
+        "en": "The Chilean government has announced new elections."
+      },
+      {
+        "de": "Er trinkt gern chilenischen Wein.",
+        "en": "He likes drinking Chilean wine."
+      }
+    ]
+  },
+  {
+    "term": "die Clique",
+    "en": "group of friends, clique",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Social life",
+    "ex": [
+      {
+        "de": "Am Wochenende trifft er sich mit seiner Clique.",
+        "en": "At the weekend he meets up with his group of friends."
+      },
+      {
+        "de": "In der Schule gab es verschiedene Cliquen.",
+        "en": "There were various cliques at school."
+      }
+    ]
+  },
+  {
+    "term": "abwählen",
+    "en": "to vote out (of office); to drop (a school subject)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Bürger können den Bürgermeister abwählen.",
+        "en": "Citizens can vote the mayor out."
+      },
+      {
+        "de": "In der Oberstufe kann man Chemie abwählen.",
+        "en": "In the sixth form you can drop chemistry."
+      }
+    ]
+  },
+  {
+    "term": "demolieren",
+    "en": "to smash up, wreck",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Unbekannte haben das Auto demoliert.",
+        "en": "Persons unknown smashed up the car."
+      },
+      {
+        "de": "Die Fans demolierten den Zug.",
+        "en": "The fans wrecked the train."
+      }
+    ]
+  },
+  {
+    "term": "der Dienstwagen",
+    "en": "company car, official car",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Working Life",
+    "ex": [
+      {
+        "de": "Der Minister fährt einen Dienstwagen.",
+        "en": "The minister drives an official car."
+      },
+      {
+        "de": "Darf man den Dienstwagen auch privat nutzen?",
+        "en": "Can you use the company car privately as well?"
+      }
+    ]
+  },
+  {
+    "term": "das Disziplinarverfahren",
+    "en": "disciplinary proceedings",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Gegen den Beamten wurde ein Disziplinarverfahren eingeleitet.",
+        "en": "Disciplinary proceedings were brought against the official."
+      },
+      {
+        "de": "Das Disziplinarverfahren endete mit einer Verwarnung.",
+        "en": "The disciplinary proceedings ended with a warning."
+      }
+    ]
+  },
+  {
+    "term": "die Druckerei",
+    "en": "printing works, printer's",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Die Zeitung wird in einer Druckerei in Köln gedruckt.",
+        "en": "The newspaper is printed at a printing works in Cologne."
+      },
+      {
+        "de": "Die Druckerei hat die Plakate geliefert.",
+        "en": "The printer's has delivered the posters."
+      }
+    ]
+  },
+  {
+    "term": "einschüchtern",
+    "en": "to intimidate",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Lass dich nicht einschüchtern!",
+        "en": "Don't let yourself be intimidated!"
+      },
+      {
+        "de": "Die Drohungen sollten die Zeugen einschüchtern.",
+        "en": "The threats were meant to intimidate the witnesses."
+      }
+    ]
+  },
+  {
+    "term": "emeritiert",
+    "en": "emeritus, retired (of a professor)",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Education",
+    "ex": [
+      {
+        "de": "Der emeritierte Professor hält noch Vorträge.",
+        "en": "The emeritus professor still gives lectures."
+      },
+      {
+        "de": "Sie ist seit zwei Jahren emeritiert.",
+        "en": "She retired from her chair two years ago."
+      }
+    ]
+  },
+  {
+    "term": "entbinden",
+    "en": "to give birth; to release (from a duty)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Sie hat gestern entbunden.",
+        "en": "She gave birth yesterday."
+      },
+      {
+        "de": "Der Minister wurde von seinen Pflichten entbunden.",
+        "en": "The minister was relieved of his duties."
+      }
+    ]
+  },
+  {
+    "term": "enteignen",
+    "en": "to expropriate",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Der Staat darf nur gegen Entschädigung enteignen.",
+        "en": "The state may only expropriate in return for compensation."
+      },
+      {
+        "de": "Die Familie wurde nach dem Krieg enteignet.",
+        "en": "The family was expropriated after the war."
+      }
+    ]
+  },
+  {
+    "term": "das Epizentrum",
+    "en": "epicentre",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Das Epizentrum des Bebens lag vor der Küste.",
+        "en": "The epicentre of the earthquake was off the coast."
+      },
+      {
+        "de": "Die Stadt wurde zum Epizentrum der Proteste.",
+        "en": "The city became the epicentre of the protests."
+      }
+    ]
+  },
+  {
+    "term": "die Ernüchterung",
+    "en": "disillusionment, sobering-up",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Emotions",
+    "ex": [
+      {
+        "de": "Nach der Wahl folgte die Ernüchterung.",
+        "en": "Disillusionment followed the election."
+      },
+      {
+        "de": "Die Zahlen sorgten für Ernüchterung.",
+        "en": "The figures had a sobering effect."
+      }
+    ]
+  },
+  {
+    "term": "erwärmen",
+    "en": "to warm, heat; (reflexive) to warm to",
+    "pos": "verb",
+    "level": "B2",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Die Erde erwärmt sich immer schneller.",
+        "en": "The earth is warming faster and faster."
+      },
+      {
+        "de": "Für diese Idee kann ich mich nicht erwärmen.",
+        "en": "I can't warm to this idea."
+      }
+    ]
+  },
+  {
+    "term": "der Finanzvorstand",
+    "en": "chief financial officer, finance director",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Der Finanzvorstand legte die Zahlen vor.",
+        "en": "The chief financial officer presented the figures."
+      },
+      {
+        "de": "Die Firma sucht einen neuen Finanzvorstand.",
+        "en": "The company is looking for a new finance director."
+      }
+    ]
+  },
+  {
+    "term": "flink",
+    "en": "nimble, quick",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Das Eichhörnchen ist sehr flink.",
+        "en": "The squirrel is very nimble."
+      },
+      {
+        "de": "Mit flinken Fingern band sie den Knoten.",
+        "en": "With nimble fingers she tied the knot."
+      }
+    ]
+  },
+  {
+    "term": "die Forstwirtschaft",
+    "en": "forestry",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Er arbeitet in der Forstwirtschaft.",
+        "en": "He works in forestry."
+      },
+      {
+        "de": "Die Forstwirtschaft leidet unter der Trockenheit.",
+        "en": "Forestry is suffering from the drought."
+      }
+    ]
+  },
+  {
+    "term": "das Gefilde",
+    "en": "(usually plural) realms, parts, territory",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Idioms",
+    "ex": [
+      {
+        "de": "Die Mannschaft kehrt in heimische Gefilde zurück.",
+        "en": "The team is returning to home territory."
+      },
+      {
+        "de": "In diesen Gefilden kennt sich niemand aus.",
+        "en": "No one knows their way around these parts."
+      }
+    ]
+  },
+  {
+    "term": "das Gewächs",
+    "en": "plant; growth (tumour)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Auf dem Balkon stehen viele exotische Gewächse.",
+        "en": "There are many exotic plants on the balcony."
+      },
+      {
+        "de": "Der Arzt entfernte ein gutartiges Gewächs.",
+        "en": "The doctor removed a benign growth."
+      }
+    ]
+  },
+  {
+    "term": "harren",
+    "en": "(literary) to await",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Literature",
+    "ex": [
+      {
+        "de": "Viele Fragen harren noch einer Antwort.",
+        "en": "Many questions are still awaiting an answer."
+      },
+      {
+        "de": "Das Projekt harrt seiner Umsetzung.",
+        "en": "The project is still waiting to be carried out."
+      }
+    ]
+  },
+  {
+    "term": "heimtückisch",
+    "en": "treacherous, insidious",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Das war ein heimtückischer Angriff.",
+        "en": "That was a treacherous attack."
+      },
+      {
+        "de": "Die Krankheit ist heimtückisch, weil sie lange keine Symptome zeigt.",
+        "en": "The disease is insidious because it shows no symptoms for a long time."
+      }
+    ]
+  },
+  {
+    "term": "die Idylle",
+    "en": "idyll",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Das Dorf ist eine ländliche Idylle.",
+        "en": "The village is a rural idyll."
+      },
+      {
+        "de": "Die Idylle trügt.",
+        "en": "The idyll is deceptive."
+      }
+    ]
+  },
+  {
+    "term": "abbekommen",
+    "en": "to get (a share of); to get hurt, take a hit",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Hast du auch ein Stück Kuchen abbekommen?",
+        "en": "Did you get a piece of cake too?"
+      },
+      {
+        "de": "Bei dem Unfall hat er nichts abbekommen.",
+        "en": "He wasn't hurt in the accident."
+      }
+    ]
+  },
+  {
+    "term": "abfälschen",
+    "en": "to deflect (a shot)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Sport",
+    "ex": [
+      {
+        "de": "Der Verteidiger konnte den Schuss gerade noch abfälschen.",
+        "en": "The defender just managed to deflect the shot."
+      },
+      {
+        "de": "Ein Verteidiger kann den Ball leicht ins eigene Tor abfälschen.",
+        "en": "A defender can easily deflect the ball into his own net."
+      }
+    ]
+  },
+  {
+    "term": "kilometerlang",
+    "en": "several kilometres long, stretching for miles",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Auf der Autobahn gab es einen kilometerlangen Stau.",
+        "en": "There was a tailback several kilometres long on the motorway."
+      },
+      {
+        "de": "Der Strand ist kilometerlang.",
+        "en": "The beach stretches for miles."
+      }
+    ]
+  },
+  {
+    "term": "das Kleeblatt",
+    "en": "clover leaf; (of people) trio",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Ein vierblättriges Kleeblatt bringt Glück.",
+        "en": "A four-leaf clover brings luck."
+      },
+      {
+        "de": "Die drei Freunde waren ein unzertrennliches Kleeblatt.",
+        "en": "The three friends were an inseparable trio."
+      }
+    ]
+  },
+  {
+    "term": "die Kompensation",
+    "en": "compensation; offsetting",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Als Kompensation erhalten die Bauern Geld vom Staat.",
+        "en": "As compensation the farmers receive money from the state."
+      },
+      {
+        "de": "Die Kompensation der Verluste wird Jahre dauern.",
+        "en": "Making up for the losses will take years."
+      }
+    ]
+  },
+  {
+    "term": "das Konsortium",
+    "en": "consortium",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Business & Workplace",
+    "ex": [
+      {
+        "de": "Ein internationales Konsortium baut den Tunnel.",
+        "en": "An international consortium is building the tunnel."
+      },
+      {
+        "de": "Mehrere Banken bildeten ein Konsortium.",
+        "en": "Several banks formed a consortium."
+      }
+    ]
+  },
+  {
+    "term": "kontaminiert",
+    "en": "contaminated",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Das Trinkwasser ist kontaminiert.",
+        "en": "The drinking water is contaminated."
+      },
+      {
+        "de": "Die kontaminierten Lebensmittel wurden vernichtet.",
+        "en": "The contaminated food was destroyed."
+      }
+    ]
+  },
+  {
+    "term": "der Kot",
+    "en": "excrement, droppings",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Der Hund hat seinen Kot auf dem Gehweg hinterlassen.",
+        "en": "The dog left its mess on the pavement."
+      },
+      {
+        "de": "Im Kot fanden die Forscher Spuren von Plastik.",
+        "en": "The researchers found traces of plastic in the droppings."
+      }
+    ]
+  },
+  {
+    "term": "kultiviert",
+    "en": "cultured, refined",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Sie ist eine sehr kultivierte Frau.",
+        "en": "She is a very cultured woman."
+      },
+      {
+        "de": "Wir hatten ein kultiviertes Gespräch.",
+        "en": "We had a civilised conversation."
+      }
+    ]
+  },
+  {
+    "term": "lästern",
+    "en": "to make snide remarks, bitch (about)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Social life",
+    "ex": [
+      {
+        "de": "Sie lästern ständig über ihre Kollegen.",
+        "en": "They're always making snide remarks about their colleagues."
+      },
+      {
+        "de": "Hinter seinem Rücken wurde viel gelästert.",
+        "en": "There was a lot of gossip behind his back."
+      }
+    ]
+  },
+  {
+    "term": "der Luchs",
+    "en": "lynx",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Im Bayerischen Wald leben wieder Luchse.",
+        "en": "Lynxes live in the Bavarian Forest again."
+      },
+      {
+        "de": "Er hat Augen wie ein Luchs.",
+        "en": "He has eyes like a hawk."
+      }
+    ]
+  },
+  {
+    "term": "der Mikroorganismus",
+    "en": "microorganism",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Im Boden leben Milliarden von Mikroorganismen.",
+        "en": "Billions of microorganisms live in the soil."
+      },
+      {
+        "de": "Dieser Mikroorganismus kann Plastik abbauen.",
+        "en": "This microorganism can break down plastic."
+      }
+    ]
+  },
+  {
+    "term": "miserabel",
+    "en": "dreadful, lousy",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Das Wetter war miserabel.",
+        "en": "The weather was dreadful."
+      },
+      {
+        "de": "Die Mannschaft zeigte eine miserable Leistung.",
+        "en": "The team gave a dreadful performance."
+      }
+    ]
+  },
+  {
+    "term": "nominal",
+    "en": "nominal",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Die Löhne sind nominal gestiegen, real aber gesunken.",
+        "en": "Wages have risen in nominal terms but fallen in real terms."
+      },
+      {
+        "de": "Das nominale Wachstum lag bei vier Prozent.",
+        "en": "Nominal growth was four per cent."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "nordafrikanisch",
+    "en": "North African",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Countries",
+    "ex": [
+      {
+        "de": "Viele nordafrikanische Länder exportieren Öl.",
+        "en": "Many North African countries export oil."
+      },
+      {
+        "de": "Das Restaurant serviert nordafrikanische Küche.",
+        "en": "The restaurant serves North African cuisine."
+      }
+    ]
+  },
+  {
+    "term": "das Arrangement",
+    "en": "arrangement",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Das Arrangement des Songs ist neu.",
+        "en": "The song's arrangement is new."
+      },
+      {
+        "de": "Die beiden haben ein Arrangement getroffen.",
+        "en": "The two have come to an arrangement."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "die Perfektion",
+    "en": "perfection",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Taste & Judgement",
+    "ex": [
+      {
+        "de": "Sie spielt Klavier in Perfektion.",
+        "en": "She plays the piano to perfection."
+      },
+      {
+        "de": "Er strebt immer nach Perfektion.",
+        "en": "He always strives for perfection."
+      }
+    ]
+  },
+  {
+    "term": "der Pinsel",
+    "en": "brush, paintbrush",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Visual Arts",
+    "ex": [
+      {
+        "de": "Sie malt mit einem feinen Pinsel.",
+        "en": "She paints with a fine brush."
+      },
+      {
+        "de": "Die Pinsel müssen ausgewaschen werden.",
+        "en": "The brushes need washing out."
+      }
+    ]
+  },
+  {
+    "term": "das Provisorium",
+    "en": "temporary arrangement, stopgap",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Brücke ist nur ein Provisorium.",
+        "en": "The bridge is only a temporary solution."
+      },
+      {
+        "de": "Aus dem Provisorium wurde eine Dauerlösung.",
+        "en": "The stopgap became a permanent solution."
+      }
+    ]
+  },
+  {
+    "term": "die Pubertät",
+    "en": "puberty",
+    "pos": "noun",
+    "level": "B2",
+    "field": "People",
+    "ex": [
+      {
+        "de": "Unser Sohn ist mitten in der Pubertät.",
+        "en": "Our son is going through puberty."
+      },
+      {
+        "de": "In der Pubertät verändert sich der Körper.",
+        "en": "The body changes during puberty."
+      }
+    ]
+  },
+  {
+    "term": "resistent",
+    "en": "resistant",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Die Bakterien sind gegen Antibiotika resistent.",
+        "en": "The bacteria are resistant to antibiotics."
+      },
+      {
+        "de": "Diese Sorte ist resistent gegen Schädlinge.",
+        "en": "This variety is resistant to pests."
+      }
+    ]
+  },
+  {
+    "term": "die Auferstehung",
+    "en": "resurrection",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Religion",
+    "ex": [
+      {
+        "de": "An Ostern feiern Christen die Auferstehung Jesu.",
+        "en": "At Easter Christians celebrate the resurrection of Jesus."
+      },
+      {
+        "de": "Die Band feiert ihre Auferstehung.",
+        "en": "The band is celebrating its comeback."
+      }
+    ]
+  },
+  {
+    "term": "der Saldo",
+    "en": "balance (of an account)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Finance & Taxes",
+    "ex": [
+      {
+        "de": "Der Saldo auf meinem Konto ist negativ.",
+        "en": "The balance on my account is negative."
+      },
+      {
+        "de": "Im Saldo blieb ein Gewinn.",
+        "en": "On balance there was a profit."
+      }
+    ]
+  },
+  {
+    "term": "satirisch",
+    "en": "satirical",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Literature",
+    "ex": [
+      {
+        "de": "Die Sendung bietet einen satirischen Wochenrückblick.",
+        "en": "The programme offers a satirical review of the week."
+      },
+      {
+        "de": "Er schreibt satirische Texte.",
+        "en": "He writes satirical pieces."
+      }
+    ]
+  },
+  {
+    "term": "die Sinfonie",
+    "en": "symphony",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Music & Theatre",
+    "ex": [
+      {
+        "de": "Das Orchester spielt Beethovens neunte Sinfonie.",
+        "en": "The orchestra is playing Beethoven's Ninth Symphony."
+      },
+      {
+        "de": "Mozart schrieb über vierzig Sinfonien.",
+        "en": "Mozart wrote over forty symphonies."
+      }
+    ]
+  },
+  {
+    "term": "skalieren",
+    "en": "to scale (up)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Digital World & Technology",
+    "ex": [
+      {
+        "de": "Das Start-up will sein Geschäftsmodell skalieren.",
+        "en": "The start-up wants to scale up its business model."
+      },
+      {
+        "de": "Die Software skaliert gut.",
+        "en": "The software scales well."
+      }
+    ]
+  },
+  {
+    "term": "der Slowake",
+    "en": "Slovak (man)",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Countries",
+    "ex": [
+      {
+        "de": "Der Slowake gewann das Rennen.",
+        "en": "The Slovak won the race."
+      },
+      {
+        "de": "Viele Slowaken arbeiten in Österreich.",
+        "en": "Many Slovaks work in Austria."
+      }
+    ]
+  },
+  {
+    "term": "die Staude",
+    "en": "perennial (plant)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Im Herbst pflanzt man Stauden.",
+        "en": "Perennials are planted in autumn."
+      },
+      {
+        "de": "Die Staude blüht jedes Jahr wieder.",
+        "en": "The perennial flowers again every year."
+      }
+    ]
+  },
+  {
+    "term": "stet",
+    "en": "(literary) steady, constant",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Literature",
+    "ex": [
+      {
+        "de": "Steter Tropfen höhlt den Stein.",
+        "en": "Constant dripping wears away the stone."
+      },
+      {
+        "de": "Das Unternehmen befindet sich in stetem Wandel.",
+        "en": "The company is in constant flux."
+      }
+    ]
+  },
+  {
+    "term": "der Stollen",
+    "en": "(mine) gallery, tunnel; Christmas fruit loaf",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Energy & Resources",
+    "ex": [
+      {
+        "de": "Die Bergleute arbeiteten tief im Stollen.",
+        "en": "The miners worked deep in the gallery."
+      },
+      {
+        "de": "Zu Weihnachten backt sie Stollen.",
+        "en": "She bakes stollen at Christmas."
+      }
+    ]
+  },
+  {
+    "term": "die Täterschaft",
+    "en": "guilt, perpetration; (Swiss) the perpetrators",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Seine Täterschaft konnte nicht bewiesen werden.",
+        "en": "It could not be proved that he did it."
+      },
+      {
+        "de": "Die Polizei schließt eine fremde Täterschaft aus.",
+        "en": "The police are ruling out anyone else's involvement."
+      }
+    ]
+  },
+  {
+    "term": "taxieren",
+    "en": "to value, estimate; to size up",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Economy & Markets",
+    "ex": [
+      {
+        "de": "Der Gutachter taxierte das Haus auf eine Million.",
+        "en": "The surveyor valued the house at a million."
+      },
+      {
+        "de": "Er taxierte den Fremden misstrauisch.",
+        "en": "He sized up the stranger suspiciously."
+      }
+    ]
+  },
+  {
+    "term": "transatlantisch",
+    "en": "transatlantic",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die transatlantischen Beziehungen sind angespannt.",
+        "en": "Transatlantic relations are strained."
+      },
+      {
+        "de": "Es war der erste transatlantische Flug.",
+        "en": "It was the first transatlantic flight."
+      }
+    ]
+  },
+  {
+    "term": "umkrempeln",
+    "en": "to turn up (sleeves); to turn inside out; to shake up",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Der neue Chef hat die ganze Firma umgekrempelt.",
+        "en": "The new boss has shaken up the whole company."
+      },
+      {
+        "de": "Sie krempelt die Hosenbeine um.",
+        "en": "She turns up her trouser legs."
+      }
+    ]
+  },
+  {
+    "term": "unverschämt",
+    "en": "impertinent, outrageous",
+    "pos": "adjective",
+    "level": "B2",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Das ist eine unverschämte Frage!",
+        "en": "That's an impertinent question!"
+      },
+      {
+        "de": "Die Preise sind unverschämt hoch.",
+        "en": "The prices are outrageously high."
+      }
+    ]
+  },
+  {
+    "term": "der Urin",
+    "en": "urine",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Der Arzt untersucht den Urin.",
+        "en": "The doctor examines the urine."
+      },
+      {
+        "de": "Im Urin wurden Spuren des Medikaments gefunden.",
+        "en": "Traces of the drug were found in the urine."
+      }
+    ]
+  },
+  {
+    "term": "verladen",
+    "en": "to load (goods); (colloquial) to con",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Transport & Mobility",
+    "ex": [
+      {
+        "de": "Die Container werden auf das Schiff verladen.",
+        "en": "The containers are being loaded onto the ship."
+      },
+      {
+        "de": "Im Hafen verlädt man die Autos auf Züge.",
+        "en": "At the port the cars are loaded onto trains."
+      }
+    ]
+  },
+  {
+    "term": "verpuffen",
+    "en": "to fizzle out; to go off with a pop",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Wirkung der Maßnahme verpuffte schnell.",
+        "en": "The effect of the measure quickly fizzled out."
+      },
+      {
+        "de": "Die Steuersenkung wird wirkungslos verpuffen.",
+        "en": "The tax cut will fizzle out without effect."
+      }
+    ]
+  },
+  {
+    "term": "der Balken",
+    "en": "beam",
+    "pos": "noun",
+    "level": "B2",
+    "field": "The Building",
+    "ex": [
+      {
+        "de": "Das Dach ruht auf schweren Balken.",
+        "en": "The roof rests on heavy beams."
+      },
+      {
+        "de": "Er lügt, dass sich die Balken biegen.",
+        "en": "He lies through his teeth."
+      }
+    ]
+  },
+  {
+    "term": "verwarnen",
+    "en": "to caution, warn; (football) to book",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Legal Terms",
+    "ex": [
+      {
+        "de": "Der Schiedsrichter verwarnte den Spieler.",
+        "en": "The referee booked the player."
+      },
+      {
+        "de": "Die Polizei hat ihn nur verwarnt.",
+        "en": "The police only gave him a caution."
+      }
+    ]
+  },
+  {
+    "term": "die Vorstadt",
+    "en": "suburb",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Society",
+    "ex": [
+      {
+        "de": "Sie wuchs in einer Vorstadt von Paris auf.",
+        "en": "She grew up in a suburb of Paris."
+      },
+      {
+        "de": "In den Vorstädten gibt es wenig Arbeit.",
+        "en": "There is little work in the suburbs."
+      }
+    ]
+  },
+  {
+    "term": "wohlgemerkt",
+    "en": "mind you",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Communication",
+    "ex": [
+      {
+        "de": "Er hat gewonnen, wohlgemerkt ohne Training.",
+        "en": "He won, without training, mind you."
+      },
+      {
+        "de": "Das war, wohlgemerkt, vor zwanzig Jahren.",
+        "en": "That was twenty years ago, mind you."
+      }
+    ]
+  },
+  {
+    "term": "zehren",
+    "en": "to live off (von); to wear down (an)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Die Mannschaft zehrt noch vom letzten Sieg.",
+        "en": "The team is still living off its last win."
+      },
+      {
+        "de": "Der Stress zehrt an seinen Nerven.",
+        "en": "The stress is wearing on his nerves."
+      }
+    ]
+  },
+  {
+    "term": "zerkratzen",
+    "en": "to scratch (all over)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Die Katze hat das Sofa zerkratzt.",
+        "en": "The cat has scratched the sofa."
+      },
+      {
+        "de": "Jemand zerkratzte den Lack meines Autos.",
+        "en": "Someone scratched the paintwork on my car."
+      }
+    ]
+  },
+  {
+    "term": "zurücklehnen",
+    "en": "(reflexive) to lean back; to sit back",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Everyday Life",
+    "ex": [
+      {
+        "de": "Er lehnte sich zufrieden zurück.",
+        "en": "He leant back contentedly."
+      },
+      {
+        "de": "Jetzt dürfen wir uns nicht zurücklehnen.",
+        "en": "We mustn't sit back now."
+      }
+    ]
+  },
+  {
+    "term": "die Absetzung",
+    "en": "removal (from office); cancellation (of a show)",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Die Opposition fordert die Absetzung des Ministers.",
+        "en": "The opposition is demanding the minister's removal."
+      },
+      {
+        "de": "Die Absetzung der Serie enttäuschte viele Fans.",
+        "en": "Cancelling the series disappointed many fans."
+      }
+    ]
+  },
+  {
+    "term": "der Bluthochdruck",
+    "en": "high blood pressure",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Health",
+    "ex": [
+      {
+        "de": "Mein Vater leidet an Bluthochdruck.",
+        "en": "My father suffers from high blood pressure."
+      },
+      {
+        "de": "Zu viel Salz kann Bluthochdruck verursachen.",
+        "en": "Too much salt can cause high blood pressure."
+      }
+    ]
+  },
+  {
+    "term": "boykottieren",
+    "en": "to boycott",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Mehrere Länder boykottierten die Spiele.",
+        "en": "Several countries boycotted the Games."
+      },
+      {
+        "de": "Die Opposition will die Wahl boykottieren.",
+        "en": "The opposition wants to boycott the election."
+      }
+    ]
+  },
+  {
+    "term": "das Credo",
+    "en": "creed, guiding principle",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Values & Norms",
+    "ex": [
+      {
+        "de": "Sein Credo lautet: Qualität vor Quantität.",
+        "en": "His credo is: quality before quantity."
+      },
+      {
+        "de": "Nachhaltigkeit ist das Credo des Unternehmens.",
+        "en": "Sustainability is the company's creed."
+      }
+    ]
+  },
+  {
+    "term": "der Drehort",
+    "en": "(film) location",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Films & festivals",
+    "ex": [
+      {
+        "de": "Der Drehort ist ein altes Schloss.",
+        "en": "The location is an old castle."
+      },
+      {
+        "de": "Fans besuchen die Drehorte der Serie.",
+        "en": "Fans visit the series' filming locations."
+      }
+    ]
+  },
+  {
+    "term": "drittens",
+    "en": "thirdly",
+    "pos": "adverb",
+    "level": "B1",
+    "field": "Connectors",
+    "ex": [
+      {
+        "de": "Drittens fehlt uns das Geld.",
+        "en": "Thirdly, we haven't got the money."
+      },
+      {
+        "de": "Erstens ist es zu spät, zweitens zu teuer und drittens zu weit.",
+        "en": "Firstly it's too late, secondly too expensive and thirdly too far."
+      }
+    ]
+  },
+  {
+    "term": "einstehen",
+    "en": "to answer for; to stand up for",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Moral Judgements",
+    "ex": [
+      {
+        "de": "Für diesen Fehler muss er selbst einstehen.",
+        "en": "He has to answer for this mistake himself."
+      },
+      {
+        "de": "Sie steht für ihre Überzeugungen ein.",
+        "en": "She stands up for her convictions."
+      }
+    ]
+  },
+  {
+    "term": "einsturzgefährdet",
+    "en": "in danger of collapse, unsafe",
+    "pos": "adjective",
+    "level": "C1",
+    "field": "The Building",
+    "ex": [
+      {
+        "de": "Das Gebäude ist einsturzgefährdet.",
+        "en": "The building is in danger of collapsing."
+      },
+      {
+        "de": "Die einsturzgefährdete Brücke wurde gesperrt.",
+        "en": "The unsafe bridge was closed."
+      }
+    ]
+  },
+  {
+    "term": "die Elster",
+    "en": "magpie",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Animals",
+    "ex": [
+      {
+        "de": "Eine Elster saß auf dem Dach.",
+        "en": "A magpie was sitting on the roof."
+      },
+      {
+        "de": "Sie ist eine diebische Elster.",
+        "en": "She's a thieving magpie."
+      }
+    ]
+  },
+  {
+    "term": "entrichten",
+    "en": "to pay (a fee, tax)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Administration",
+    "ex": [
+      {
+        "de": "Die Gebühr muss im Voraus entrichtet werden.",
+        "en": "The fee must be paid in advance."
+      },
+      {
+        "de": "Wer entrichtet die Steuer?",
+        "en": "Who pays the tax?"
+      }
+    ]
+  },
+  {
+    "term": "die Exploration",
+    "en": "exploration",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Science",
+    "ex": [
+      {
+        "de": "Die Exploration des Meeresbodens ist teuer.",
+        "en": "Exploring the seabed is expensive."
+      },
+      {
+        "de": "Die Firma investiert in die Exploration neuer Ölfelder.",
+        "en": "The company is investing in the exploration of new oilfields."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "die Fleischerei",
+    "en": "butcher's (shop)",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Shopping & Quantities",
+    "ex": [
+      {
+        "de": "Die Wurst kaufen wir in der Fleischerei.",
+        "en": "We buy the sausage at the butcher's."
+      },
+      {
+        "de": "In unserem Dorf hat die letzte Fleischerei geschlossen.",
+        "en": "The last butcher's in our village has closed."
+      }
+    ]
+  },
+  {
+    "term": "der Genozid",
+    "en": "genocide",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics & History",
+    "ex": [
+      {
+        "de": "Das Gericht sprach von Genozid.",
+        "en": "The court spoke of genocide."
+      },
+      {
+        "de": "Der Genozid an den Armeniern begann 1915.",
+        "en": "The Armenian genocide began in 1915."
+      }
+    ],
+    "gender": "der"
+  },
+  {
+    "term": "das Gerangel",
+    "en": "scuffle; wrangling, scramble",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Politics",
+    "ex": [
+      {
+        "de": "Es gab ein Gerangel um die besten Plätze.",
+        "en": "There was a scramble for the best seats."
+      },
+      {
+        "de": "Nach dem Foul kam es zu einem Gerangel.",
+        "en": "After the foul there was a scuffle."
+      }
+    ]
+  },
+  {
+    "term": "der Granit",
+    "en": "granite",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Landscape & nature",
+    "ex": [
+      {
+        "de": "Die Küche hat eine Arbeitsplatte aus Granit.",
+        "en": "The kitchen has a granite worktop."
+      },
+      {
+        "de": "Bei ihm beißt du auf Granit.",
+        "en": "You'll get nowhere with him."
+      }
+    ]
+  },
+  {
+    "term": "der Hardliner",
+    "en": "hardliner",
+    "pos": "noun",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Die Hardliner in der Partei lehnen den Kompromiss ab.",
+        "en": "The hardliners in the party reject the compromise."
+      },
+      {
+        "de": "Er gilt als Hardliner.",
+        "en": "He's seen as a hardliner."
+      }
+    ],
+    "sameAsGerman": true
+  },
+  {
+    "term": "die Hefe",
+    "en": "yeast",
+    "pos": "noun",
+    "level": "B2",
+    "field": "Food & drink",
+    "ex": [
+      {
+        "de": "Für den Teig braucht man frische Hefe.",
+        "en": "You need fresh yeast for the dough."
+      },
+      {
+        "de": "Die Hefe lässt den Teig aufgehen.",
+        "en": "The yeast makes the dough rise."
+      }
+    ],
+    "gender": "die"
+  },
+  {
+    "term": "hinarbeiten",
+    "en": "to work towards (auf)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Working Life",
+    "ex": [
+      {
+        "de": "Wir arbeiten auf einen Kompromiss hin.",
+        "en": "We're working towards a compromise."
+      },
+      {
+        "de": "Sie hat jahrelang auf dieses Ziel hingearbeitet.",
+        "en": "She worked towards this goal for years."
+      }
+    ]
+  },
+  {
+    "term": "imstande",
+    "en": "capable, able (to do)",
+    "pos": "adverb",
+    "level": "C1",
+    "field": "Abstract",
+    "ex": [
+      {
+        "de": "Er ist nicht imstande, klar zu denken.",
+        "en": "He isn't capable of thinking clearly."
+      },
+      {
+        "de": "Sie ist zu allem imstande.",
+        "en": "She's capable of anything."
+      }
+    ]
+  },
+  {
+    "term": "instrumentalisieren",
+    "en": "to exploit, use (for one's own ends)",
+    "pos": "verb",
+    "level": "C1",
+    "field": "Political Language",
+    "ex": [
+      {
+        "de": "Die Partei instrumentalisiert die Angst der Menschen.",
+        "en": "The party is exploiting people's fear."
+      },
+      {
+        "de": "Wir lassen uns nicht instrumentalisieren.",
+        "en": "We won't let ourselves be used."
+      }
+    ]
+  }
+]

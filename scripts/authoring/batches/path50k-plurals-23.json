@@ -1,0 +1,42 @@
+[
+  {
+    "id": "voc:C1:die Perfektion",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Perfektion"
+  },
+  {
+    "id": "voc:B2:die Pubertät",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Pubertät"
+  },
+  {
+    "id": "voc:C1:der Bluthochdruck",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Bluthochdruck"
+  },
+  {
+    "id": "voc:C1:das Gerangel",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Gerangel"
+  },
+  {
+    "id": "voc:C1:der Urin",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Urine",
+    "src": "de.wiktionary.org/wiki/Urin (Pl. Urine, selten; as die Tierquälereien in batch 18)"
+  }
+]

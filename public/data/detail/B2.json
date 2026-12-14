@@ -3316,6 +3316,20 @@
       }
     ]
   },
+  "voc:B2:chilenisch": {
+    "ex": [
+      {
+        "de": "Die chilenische Regierung hat Neuwahlen angekündigt.",
+        "en": "The Chilean government has announced new elections.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er trinkt gern chilenischen Wein.",
+        "en": "He likes drinking Chilean wine.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:cremig": {
     "ex": [
       {
@@ -7238,6 +7252,20 @@
       }
     ]
   },
+  "voc:B2:der Balken": {
+    "ex": [
+      {
+        "de": "Das Dach ruht auf schweren Balken.",
+        "en": "The roof rests on heavy beams.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er lügt, dass sich die Balken biegen.",
+        "en": "He lies through his teeth.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Band": {
     "ex": [
       {
@@ -10619,6 +10647,20 @@
       }
     ]
   },
+  "voc:B2:der Pinsel": {
+    "ex": [
+      {
+        "de": "Sie malt mit einem feinen Pinsel.",
+        "en": "She paints with a fine brush.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Pinsel müssen ausgewaschen werden.",
+        "en": "The brushes need washing out.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Pokal": {
     "ex": [
       {
@@ -11735,6 +11777,20 @@
       {
         "de": "Jeder kennt diesen Slogan aus der Werbung.",
         "en": "Everyone knows this slogan from the advert.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Slowake": {
+    "ex": [
+      {
+        "de": "Der Slowake gewann das Rennen.",
+        "en": "The Slovak won the race.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Viele Slowaken arbeiten in Österreich.",
+        "en": "Many Slovaks work in Austria.",
         "lvl": "B2"
       }
     ]
@@ -15197,6 +15253,20 @@
       }
     ]
   },
+  "voc:B2:die Clique": {
+    "ex": [
+      {
+        "de": "Am Wochenende trifft er sich mit seiner Clique.",
+        "en": "At the weekend he meets up with his group of friends.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Schule gab es verschiedene Cliquen.",
+        "en": "There were various cliques at school.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Community": {
     "ex": [
       {
@@ -15509,6 +15579,20 @@
       {
         "de": "Das ist eine leere Drohung.",
         "en": "That's an empty threat.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Druckerei": {
+    "ex": [
+      {
+        "de": "Die Zeitung wird in einer Druckerei in Köln gedruckt.",
+        "en": "The newspaper is printed at a printing works in Cologne.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Druckerei hat die Plakate geliefert.",
+        "en": "The printer's has delivered the posters.",
         "lvl": "B2"
       }
     ]
@@ -16440,6 +16524,20 @@
       }
     ]
   },
+  "voc:B2:die Fleischerei": {
+    "ex": [
+      {
+        "de": "Die Wurst kaufen wir in der Fleischerei.",
+        "en": "We buy the sausage at the butcher's.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In unserem Dorf hat die letzte Fleischerei geschlossen.",
+        "en": "The last butcher's in our village has closed.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Flitterwochen": {
     "ex": [
       {
@@ -17101,6 +17199,20 @@
       {
         "de": "Sie arbeitet seit zwanzig Jahren als Hebamme.",
         "en": "She has worked as a midwife for twenty years.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Hefe": {
+    "ex": [
+      {
+        "de": "Für den Teig braucht man frische Hefe.",
+        "en": "You need fresh yeast for the dough.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Hefe lässt den Teig aufgehen.",
+        "en": "The yeast makes the dough rise.",
         "lvl": "B2"
       }
     ]
@@ -19429,6 +19541,20 @@
       {
         "de": "Werbung nutzt die Psychologie der Kunden.",
         "en": "Advertising exploits the psychology of customers.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Pubertät": {
+    "ex": [
+      {
+        "de": "Unser Sohn ist mitten in der Pubertät.",
+        "en": "Our son is going through puberty.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Pubertät verändert sich der Körper.",
+        "en": "The body changes during puberty.",
         "lvl": "B2"
       }
     ]
@@ -23820,6 +23946,20 @@
       }
     ]
   },
+  "voc:B2:erwärmen": {
+    "ex": [
+      {
+        "de": "Die Erde erwärmt sich immer schneller.",
+        "en": "The earth is warming faster and faster.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Für diese Idee kann ich mich nicht erwärmen.",
+        "en": "I can't warm to this idea.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:es sei denn": {
     "ex": [
       {
@@ -27981,6 +28121,20 @@
       }
     ]
   },
+  "voc:B2:miserabel": {
+    "ex": [
+      {
+        "de": "Das Wetter war miserabel.",
+        "en": "The weather was dreadful.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Mannschaft zeigte eine miserable Leistung.",
+        "en": "The team gave a dreadful performance.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:misstrauisch": {
     "def": "Not willing to trust; suspicious.",
     "ex": [
@@ -28442,6 +28596,20 @@
       {
         "de": "Ein großer Teil unserer Verständigung ist nonverbal.",
         "en": "A large part of our communication is non-verbal.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:nordafrikanisch": {
+    "ex": [
+      {
+        "de": "Viele nordafrikanische Länder exportieren Öl.",
+        "en": "Many North African countries export oil.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Restaurant serviert nordafrikanische Küche.",
+        "en": "The restaurant serves North African cuisine.",
         "lvl": "B2"
       }
     ]
@@ -32797,6 +32965,20 @@
       {
         "de": "Der Streit war wohl unvermeidlich.",
         "en": "The argument was probably inevitable.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:unverschämt": {
+    "ex": [
+      {
+        "de": "Das ist eine unverschämte Frage!",
+        "en": "That's an impertinent question!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Preise sind unverschämt hoch.",
+        "en": "The prices are outrageously high.",
         "lvl": "B2"
       }
     ]

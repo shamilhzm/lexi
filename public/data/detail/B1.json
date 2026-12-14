@@ -35411,6 +35411,20 @@
       }
     ]
   },
+  "voc:B1:drittens": {
+    "ex": [
+      {
+        "de": "Drittens fehlt uns das Geld.",
+        "en": "Thirdly, we haven't got the money.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Erstens ist es zu spät, zweitens zu teuer und drittens zu weit.",
+        "en": "Firstly it's too late, secondly too expensive and thirdly too far.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:drohen": {
     "def": "to threaten; to loom, to be able to happen in the future [with dative ‘to someone’] (of negative events or consequences, often expressed in English as \"there is a risk of...\")",
     "ex": [

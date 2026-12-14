@@ -309,6 +309,21 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
     and *Pollen* set `sameAsGerman`.
   - Ownership moved 13 tokens, none of them from an old card.
   - 13,302 word cards.
+- **Batch 23:** 89 drafted from a new draw (2.165 down to 2.110 per million); **all 89
+  landed.**
+  - *Gehirnerschütterung* was left out before drafting: it resolves to *Erschütterung*
+    as a compound of two cards.
+  - *Genozid* and *Hefe* state their gender. *Exploration* sets `sameAsGerman`. *Urin*
+    takes *die Urine*, which its page marks rare, as *Tierquälerei* did.
+  - The conjugator gets a table for *umkrempeln*: it is separable and came out
+    inseparable, without *ge-*. *verpuffen* takes *sein*, as its page says.
+  - The story chapter *b1-gesund* already used *erstens* and *zweitens*. It now links
+    *drittens* too (`course-index.ts`).
+  - Ownership moved 16 tokens. Two came from an old card, both correctly: *arbeitet …
+    hin* is *hinarbeiten*.
+  - The width test's browser count is re-measured: 2,324, up from 2,198. 126 of the
+    377 new headwords near the line run over it.
+  - 13,391 word cards.
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

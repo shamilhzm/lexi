@@ -224,6 +224,8 @@ const TABLE: Record<string, Entry> = {
   gleichsetzen: { praesens: six('setze gleich','setzt gleich','setzt gleich','setzen gleich','setzt gleich','setzen gleich'), praeteritum: six('setzte gleich','setztest gleich','setzte gleich','setzten gleich','setztet gleich','setzten gleich'), partizip: 'gleichgesetzt', aux: 'haben' },
   // *kundtun* is separable *tun* and came out as a weak, unsplit verb (*kundtute*).
   kundtun: { praesens: six('tue kund','tust kund','tut kund','tun kund','tut kund','tun kund'), praeteritum: six('tat kund','tatest kund','tat kund','taten kund','tatet kund','taten kund'), partizip: 'kundgetan', aux: 'haben' },
+  // *umkrempeln* is separable (*krempelt um*) and came out inseparable, without *ge-*.
+  umkrempeln: { praesens: six('krempele um','krempelst um','krempelt um','krempeln um','krempelt um','krempeln um'), praeteritum: six('krempelte um','krempeltest um','krempelte um','krempelten um','krempeltet um','krempelten um'), partizip: 'umgekrempelt', aux: 'haben' },
   wiederwählen: { praesens: six('wähle wieder','wählst wieder','wählt wieder','wählen wieder','wählt wieder','wählen wieder'), praeteritum: six('wählte wieder','wähltest wieder','wählte wieder','wählten wieder','wähltet wieder','wählten wieder'), partizip: 'wiedergewählt', aux: 'haben' },
   standhalten: { praesens: six('halte stand','hältst stand','hält stand','halten stand','haltet stand','halten stand'), praeteritum: six('hielt stand','hieltst stand','hielt stand','hielten stand','hieltet stand','hielten stand'), partizip: 'standgehalten', aux: 'haben' },
   lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },
@@ -697,6 +699,7 @@ const AUX_OVERRIDE: Record<string, Aux> = {
   stürzen: 'sein', rutschen: 'sein', hüpfen: 'sein', eilen: 'sein', flüchten: 'sein',
   erwachen: 'sein', altern: 'sein', erkranken: 'sein', verunglücken: 'sein',
   verhungern: 'sein', explodieren: 'sein', marschieren: 'sein', zurückkehren: 'sein',
+  verpuffen: 'sein', // de.wiktionary: Hilfsverb sein (2026-12-14)
   // Strong verbs whose prefix changes the base's auxiliary (treten/biegen take
   // haben in the table; stepping *in*, turning *off* and moving *in* are motion).
   eintreten: 'sein', beitreten: 'sein', austreten: 'sein', zurücktreten: 'sein',
