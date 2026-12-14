@@ -13,9 +13,73 @@ yours, a script's, or a document's — add an entry: *what was believed · what 
 the rule*. The rule is the deliverable; the story is context. Entries are grouped by
 class, not by date, because you scan this before working, not after.
 
+## Contents
+
+- [The checklist — before you…](#the-checklist--before-you)
+- [The checklist's reasons](#the-checklists-reasons)
+- [Class 1 — guessing a number instead of measuring it](#class-1--guessing-a-number-instead-of-measuring-it)
+- [Class 2 — the check was the bug](#class-2--the-check-was-the-bug)
+- [Class 3 — a lookup over data with duplicates](#class-3--a-lookup-over-data-with-duplicates)
+- [Class 4 — an id is a promise, and moving one breaks it silently](#class-4--an-id-is-a-promise-and-moving-one-breaks-it-silently)
+- [Class 5 — a document asserting something the code contradicts](#class-5--a-document-asserting-something-the-code-contradicts)
+- [Class 6 — generated content, unspot-checked](#class-6--generated-content-unspot-checked)
+- [Class 7 — my own reasoning, in review work](#class-7--my-own-reasoning-in-review-work)
+- [Class 8 — solving the wrong half of a problem](#class-8--solving-the-wrong-half-of-a-problem)
+- [Class 9 — a string that is right for display and wrong for matching](#class-9--a-string-that-is-right-for-display-and-wrong-for-matching)
+- Entries added after the classes, oldest first, start at [Removing a feature is a change to everything that leaned on it](#removing-a-feature-is-a-change-to-everything-that-leaned-on-it).
+
 ---
 
 ## The checklist — before you…
+
+One line each. The full story behind every line is under
+[The checklist's reasons](#the-checklists-reasons).
+
+- **…report a visual or interaction defect.** Check it on the iPhone Simulator, not the browser pane, which runs hidden (the `lexi-persona-drive` skill).
+- **…judge a stateful flow on the dev server.** Don't edit source while it is open: a hot reload remounts it ([A hot reload is a remount](#a-hot-reload-is-a-remount-added-2026-11-15)).
+- **…deploy to production.** Read what is live and confirm your tree contains it (the `lexi-deploy` skill; [The tree you were handed](#the-tree-you-were-handed-is-not-the-product-added-2026-09-06)).
+- **…add a `localStorage` or IndexedDB key.** If a learner would miss it after a restore, add it to `SETTING_KEYS` and to `store-backup.test.ts`.
+- **…land a corpus batch.** Commit only on a `corpus:validate` PASS, then run `corpus:freq`, `corpus:ownership` and `npm test` (the `lexi-corpus-edit` skill; [Ten thousand cards](#ten-thousand-cards-and-what-the-gate-let-through-added-2026-09-25); [A new card can steal its neighbour's forms](#a-new-card-can-steal-its-neighbours-forms-added-2026-10-17)).
+- **…write a regex over German text.** No `\b`. Anchor with `(?<!\p{L})` and the `u` flag, and never compile data into a pattern.
+- **…widen a shared predicate.** Grep its callers first, and check that they ask the same question.
+- **…write a finding down.** Commit the instrument that produced it, in the same pass ([Class 1](#class-1--guessing-a-number-instead-of-measuring-it)).
+- **…state a number.** Get it from a script or a query this session, never from a doc or a summary ([A summary is a doc](#a-summary-is-a-doc-added-2026-11-28)).
+- **…write up an open question, or close an item that opened as a complaint.** Measure the premise first, and re-run the complaint rather than the done-when.
+- **…sort, filter or score on a field.** Measure that field's coverage on the population you are sorting.
+- **…start a timer around a browser API that can prompt.** Start it on the API's own *started* event, not on the call.
+- **…trust a check that fires on thousands of rows.** Hand-verify three hits before you believe the count ([Class 2](#class-2--the-check-was-the-bug)).
+- **…sweep routes, files or surfaces.** Enumerate the list from the router, not from memory.
+- **…write a check, guard or index that enumerates its cases.** Count the cases in the data first, then write the list.
+- **…finish a pass that drives something to zero.** Write the check that keeps it there in the same commit, and prove it fires by injecting the defect into a copy, never the shipped file.
+- **…revert a data file to undo something.** `git checkout` returns to the last commit, not the last good state. Undo with the tool that wrote it or a saved copy.
+- **…look a term up in a corpus with known duplicates.** Ask "does a row matching X exist?", never "what does the map say X is?" ([Class 3](#class-3--a-lookup-over-data-with-duplicates)).
+- **…move, rename, relevel or merge a card.** Ship `ID_MAP` entries. Four files hold a card id: `vocab.json`, `provenance.json`, `freq.json` and `idmap.ts` ([Class 4](#class-4--an-id-is-a-promise-and-moving-one-breaks-it-silently)).
+- **…claim a fact about the product in a doc.** Check it against `src/` at that moment ([Class 5](#class-5--a-document-asserting-something-the-code-contradicts)).
+- **…review the running product.** Get the build from the deployment (`version.json`), not from the checkout you were handed.
+- **…cite a rule in this repo's docs to refuse something.** Restate the rule as what it prevents, and check that the thing in front of you does that.
+- **…ship a ranking, a sort or a form control.** Look at it rendered, with real data, before you believe it.
+- **…generate content in bulk.** Spot-check before writing, and check the count that must not move ([Class 6](#class-6--generated-content-unspot-checked)).
+- **…state a grammar rule as absolute.** Find the sentence the rule would mark wrong.
+- **…write English prose about German.** Say "the masculine article", never a bare `der`, and check the guard before obeying it.
+- **…rename a design token.** Check what the framework generates from its name, and grep the built output to prove the rename landed.
+- **…build a CSS variable name at runtime.** Don't: Tailwind v4 drops a variable it never sees spelled out. Use a literal map (`LEVEL_INK`, `markColor`).
+- **…animate anything that content depends on.** An entrance that doesn't run must not leave the thing invisible or mis-sized (DESIGN §7).
+- **…trust a DOM measurement of the thing you changed.** Screenshot it: measuring one element cannot see what it did to its siblings.
+- **…write a check from the obvious rule.** Measure the obvious version first, then narrow it until the hits are real.
+- **…ship a fix for "the most likely cause".** Instrument first. A diagnostic that narrows the search beats a fix for the likeliest cause.
+- **…assume a hang is the device's fault.** When a library hangs rather than errors, suspect the build you are loading, not the runtime.
+- **…believe a sweep that returns zero.** Assert the instrument first. A check whose subject list is empty must abort, not pass.
+- **…call something blocked on state you don't have.** Check whether the state is just storage, and seed every tier.
+- **…attribute an overflow to layout.** If it is the same number of pixels at every viewport width, it is a constant in the CSS.
+- **…remove a feature.** Grep its name in props, copy and comments, retake every picture of the app, and grep `CLAUDE.md`, the skills and the rules ([A removed feature leaves its pictures and its doors](#a-removed-feature-leaves-its-pictures-and-its-doors-added-2026-11-26); [A skill outlives the feature it documents](#a-skill-outlives-the-feature-it-documents-added-2026-12-12)).
+- **…show a result with a part unmarked.** It is a floor, not a verdict ([A floor drawn as a verdict](#a-floor-drawn-as-a-verdict-added-2026-11-26)).
+
+---
+
+## The checklist's reasons
+
+*The checklist as it stood until 2026-12-12, kept word for word: each line above, with the
+story that earned it.*
 
 **…report a visual or interaction defect.** Check it on the iPhone simulator, not the
 browser pane: the pane runs hidden (no IntersectionObserver, no rAF) and has neither a
@@ -3365,3 +3429,18 @@ dropped, and my two docs commits were replayed onto `640aa79`. **Rule:** several
 share this repository and its refs. Run `git fetch origin` and read `origin/main` before
 starting a merge, not only before a push.
 
+## A skill outlives the feature it documents *(added 2026-12-12)*
+
+**Believed:** the tutor's removal (3a20f51) swept every reference to it, because the
+docs that record it (VISION, BACKLOG, CHANGELOG) were updated in the same pass.
+
+**True:** the `lexi-deploy` skill still told every deploying session to check
+`ANTHROPIC_API_KEY` and `TUTOR_ACCESS_CODE` for `api/tutor.ts`, which no longer exists.
+`CONTRIBUTING.md` still said the exam room was removed, though it
+returned as Prüfung on 2026-11-26. Instruction files are read as orders, not as history, so a stale
+one sends a session to act on something that is gone. BOARD's routing table and ROLES
+named `lib/ai.ts`, `api/tutor.ts` and `lib/news/` too, until 0707fbe.
+
+**Rule:** when a feature goes, grep `CLAUDE.md`, `.claude/skills/`, `.claude/rules/` and
+`CONTRIBUTING.md` for its files and its name in the same commit. They are the files a
+session obeys without checking.

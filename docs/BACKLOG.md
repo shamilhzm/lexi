@@ -1,5 +1,47 @@
 # Lexi — Backlog
 
+## Contents
+
+- [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
+- [Die Welt heute — open work](#die-welt-heute--open-work-2026-12-12)
+- [The Mac app and the wide screen — open work](#the-mac-app-and-the-wide-screen--open-work-2026-12-12)
+- [The path to 50,000 words — open work](#the-path-to-50000-words--open-work-2026-12-11)
+- [The next ten, done — open work](#the-next-ten-done--open-work-2026-12-01)
+- [Two tones and the next ten — open work](#two-tones-and-the-next-ten--open-work-2026-11-30)
+- [The course as a place to stay — open work](#the-course-as-a-place-to-stay--open-work-2026-11-28)
+- [Kurs in Üben, Wortbau, the modern world, open models — open work](#kurs-in-üben-wortbau-the-modern-world-open-models--open-work-2026-11-27)
+- [Jetzt and the save you can watch — open work](#jetzt-and-the-save-you-can-watch--open-work-2026-11-27)
+- [Das Heft, Prüfung and silence — open work](#das-heft-prüfung-and-silence--open-work-2026-11-26)
+- [Web first — open work](#web-first--open-work-2026-11-21)
+- [Left open by the 2026-11-23 frequency-gap cards](#left-open-by-the-2026-11-23-frequency-gap-cards)
+- [Left open by the 2026-11-20 persona pass — ✅ all five closed 2026-11-21](#left-open-by-the-2026-11-20-persona-pass---all-five-closed-2026-11-21)
+- [The course — open work](#the-course--open-work-2026-11-19)
+- [~~The tutor's owner setup — after 2026-10-04~~](#the-tutors-owner-setup--after-2026-10-04)
+- [Found in the 2026-11-15 design pass — filed, not fixed](#found-in-the-2026-11-15-design-pass--filed-not-fixed)
+- [What the first learner's chats asked for — read 2026-11-14](#what-the-first-learners-chats-asked-for--read-2026-11-14)
+- [What is open after 2026-11-13 — the exam audit](#what-is-open-after-2026-11-13--the-exam-audit)
+- [What is open after 2026-10-04 — the second panel](#what-is-open-after-2026-10-04--the-second-panel)
+- [What is open after 2026-10-02 — Focus and Hören](#what-is-open-after-2026-10-02--focus-and-hören)
+- [What is open after 2026-09-26 — the panel review](#what-is-open-after-2026-09-26--the-panel-review)
+- [What is open after 2026-09-24 — stories in the feed](#what-is-open-after-2026-09-24--stories-in-the-feed)
+- [What is open after 2026-09-06](#what-is-open-after-2026-09-06)
+- [The plan against Round 4 — 41 criticisms, six tracks](#the-plan-against-round-4--41-criticisms-six-tracks-2026-09-07)
+- [The 2026-09-06 persona pass — driven on the deployed build](#the-2026-09-06-persona-pass--driven-on-the-deployed-build)
+- [The 2026-08-05 quality pass — every card, every screen, every action](#the-2026-08-05-quality-pass--every-card-every-screen-every-action)
+- [The 2026-08-06 grammar audit — comprehensive where it is easy, thin where it sells](#the-2026-08-06-grammar-audit--comprehensive-where-it-is-easy-thin-where-it-sells)
+- [The 2026-08-11 exam-readiness pass — the corpus has the words and hides them](#the-2026-08-11-exam-readiness-pass--the-corpus-has-the-words-and-hides-them)
+- [Reported from real sessions — 2026-08-16](#reported-from-real-sessions--2026-08-16)
+- [Found 2026-08-26 — filed, not fixed](#found-2026-08-26--filed-not-fixed)
+- [Now](#now)
+- [Next](#next)
+- [Later / needs a decision before it can be built](#later--needs-a-decision-before-it-can-be-built)
+- [Decisions required — not build items](#decisions-required--not-build-items)
+- [Parked decisions — revisit deliberately, don't drift into](#parked-decisions--revisit-deliberately-dont-drift-into)
+- [Found while working, 2026-08-25 — ✅ all three fixed 2026-08-25 by `authoring:recard`](#found-while-working-2026-08-25---all-three-fixed-2026-08-25-by-authoringrecard)
+- [Two more same-topic pairs, filed rather than merged — 2026-08-25](#two-more-same-topic-pairs-filed-rather-than-merged--2026-08-25)
+
+*The quoted blocks at the top are the open work, newest first; the plain sections below them are older passes, kept for their measurements.*
+
 > ## ⚠ Read this before anything below it — 2026-09-05
 >
 > **The refocus deleted six features, and this file has not been reconciled against it.**
