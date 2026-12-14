@@ -46,7 +46,8 @@ export const SOURCES = {
     url: process.env.LEXI_FREQ_SPOKEN_URL ??
       'https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/de/de_50k.txt',
     file: 'opensubtitles-de.txt',
-    license: 'MIT (Hermit Dave) — counts derived from OpenSubtitles/OPUS',
+    // The repository's LICENSE is the code's; its README puts the lists under CC BY-SA.
+    license: 'CC BY-SA 4.0 (Hermit Dave; MIT is the code) — counts derived from OpenSubtitles/OPUS',
   },
   // Wiktextract / kaikki machine-readable English Wiktionary, German entries
   // (CC BY-SA 4.0 + GFDL). One JSON object per line: word, pos, senses[].glosses

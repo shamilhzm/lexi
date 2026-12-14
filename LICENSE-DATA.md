@@ -11,9 +11,10 @@ is licensed under the **Creative Commons Attribution-ShareAlike 4.0 Internationa
 licence**: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>.
 
 It is not a choice, and it is not ours to change: the glosses, facts and dictionary
-entries are adapted from Wiktionary (CC BY-SA 4.0), and the teaching order from the
-*Datengeleiteter Kernwortschatz Deutsch* (CC BY-SA 4.0). Share-alike carries to
-anything built from them.
+entries are adapted from Wiktionary (CC BY-SA 4.0), the teaching order from the
+*Datengeleiteter Kernwortschatz Deutsch* (CC BY-SA 4.0), and the frequency ranks in
+`provenance.json` in part from Hermit Dave's FrequencyWords (CC BY-SA 4.0).
+Share-alike carries to anything built from them.
 
 **What you may do:** copy, redistribute, adapt and build on the data, for any purpose,
 including commercially.

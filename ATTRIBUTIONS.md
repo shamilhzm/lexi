@@ -55,14 +55,20 @@ cheap the first time and invisible the second.
 
 ### 1b. OpenSubtitles spoken-frequency list (Hermit Dave, FrequencyWords)
 - **URL:** https://github.com/hermitdave/FrequencyWords (content/2018/de)
-- **License:** MIT (Hermit Dave). Underlying counts are derived from the
-  OpenSubtitles corpus via OPUS; word-frequency counts are bare facts and are not
-  copyrightable.
+- **License:** **CC BY-SA 4.0 for the word lists**, MIT for the repository's code. The
+  README says so ("MIT License for code. CC-by-sa-4.0 for content."); the `LICENSE`
+  file and the repository badge cover the code only. This entry said MIT until
+  2026-12-14 (LESSONS, *A repository's licence is its code's, not its data's*). The
+  counts come from the OpenSubtitles corpus via OPUS.
 - **Used for:** surfacing everyday/spoken vocabulary that a news corpus
   under-represents (blended with the Leipzig list to rank gap candidates,
-  especially for A1/A2). Only the ranking is used — no list text is shipped.
+  especially for A1/A2). No list text ships. What does ship is derived from the
+  blended ranking: `freqRank` in `public/data/provenance.json`, and the level of every
+  card whose `levelSource` is `frequency`.
+- **Share-alike:** adds no obligation. Every file in `public/data/` is already CC BY-SA
+  4.0 (`LICENSE-DATA.md`), because of Wiktionary.
 - **Attribution:** "Spoken-frequency ranking from Hermit Dave's FrequencyWords
-  (MIT), derived from OpenSubtitles/OPUS."
+  (CC BY-SA 4.0), derived from OpenSubtitles/OPUS."
 
 ### 2. Wiktextract / kaikki.org — machine-readable Wiktionary
 - **URL:** https://kaikki.org/dictionary/German/ (English Wiktionary, German

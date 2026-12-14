@@ -21,7 +21,7 @@ checked) from:
   https://wortschatz.uni-leipzig.de
 - German Categorized Wordlist (ynsrc) — CC BY 4.0
   https://github.com/ynsrc/german-categorized-wordlist
-- Hermit Dave, FrequencyWords (OpenSubtitles/OPUS) — MIT
+- Hermit Dave, FrequencyWords (OpenSubtitles/OPUS) — CC BY-SA 4.0
   https://github.com/hermitdave/FrequencyWords
 
 Full record: https://github.com/shamilhzm/lexi/blob/main/ATTRIBUTIONS.md
