@@ -15,6 +15,7 @@ import Kicker from '../../components/ui/Kicker.tsx';
 import { fmtPoints, writingOnScheme, type Band, type Model, type Provider, type WritingMarks, type WritingTask } from '../../lib/exam.ts';
 import { LEVEL_INK } from '../../lib/ui.ts';
 import { CriterionRow, WRITING_CRITERIA } from './SelfAssess.tsx';
+import '../paper.css';
 
 // *(2026-11-26)* The header, the rubric line and the word hint were telc B1's on
 // every paper — a Goethe A1 candidate was told to write ~150 words for 45 points.

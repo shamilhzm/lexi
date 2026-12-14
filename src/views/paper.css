@@ -1,0 +1,36 @@
+/* The exam room's squared paper and the writing task's ruled lines.
+   Lazy, like `reader/desk.css`: only `Exam` and the course's story and writing
+   layers draw them, so they load with those chunks and stay out of the boot sheet,
+   which has 16 KB (`scripts/budget.ts`). The colours stay in `index.css`'s theme,
+   where the dark sheet overrides them. */
+/* **Karopapier** — the 5 mm squares of a German maths book, under the exam room.
+   A test is written on squared paper; that is what tells the room it is one. */
+.karo {
+  background-color: var(--color-card);
+  background-image:
+    linear-gradient(var(--color-karo) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-karo) 1px, transparent 1px);
+  /* In rem, so the squares grow with the writing as they would in a Heft: at a 40px
+     root, fixed 20px squares put two lines through every letter of the running
+     text (2026-12-01). 20px at rest, as before. */
+  background-size: 1.25rem 1.25rem;
+  background-position: -1px -1px;
+}
+/* **Lineatur** — ruled lines with a margin, for the writing task. The rule pitch is
+   the line-height, so the learner's text sits on the lines as it would in ink. */
+.lined {
+  --rule: 2rem;
+  line-height: var(--rule);
+  background-image:
+    linear-gradient(90deg, transparent 2.25rem, var(--color-margin) 2.25rem, var(--color-margin) calc(2.25rem + 1px), transparent calc(2.25rem + 1px)),
+    linear-gradient(transparent calc(var(--rule) - 1px), var(--color-karo) calc(var(--rule) - 1px));
+  background-size: 100% 100%, 100% var(--rule);
+  background-attachment: local;
+  /* The sheet owns every background longhand *(2026-11-26)*. It sat on `bg-card`,
+     whose `background-blend-mode: soft-light` blended the margin into the white
+     (it showed only where it crossed a rule), and in dark mode `html.dark .bg-card`
+     outranked this rule and drew no lines at all. Not on a card, so no grain. */
+  background-color: var(--color-card);
+  background-blend-mode: normal;
+  padding-left: 2.75rem;
+}

@@ -30,6 +30,7 @@ import { cardByTerm } from '../../data/course.ts';
 import type { Story } from '../../data/stories/types.ts';
 import { storyDeclared, storyNames, storyWords } from '../../data/stories/names.ts';
 import type { Word } from '../../types.ts';
+import '../paper.css';
 
 const MESSAGE = new Set(['E-Mail', 'Brief', 'Nachricht', 'Anzeige', 'Aushang', 'Blog', 'Forum', 'Protokoll', 'Vertrag', 'Tagebuch']);
 

@@ -14,6 +14,7 @@ import { journal } from '../../lib/reader/library.ts';
 import { writingId } from '../../lib/kurs-store.ts';
 import type { WritingTask } from '../../data/stories/types.ts';
 import type { CEFR } from '../../types.ts';
+import '../paper.css';
 
 const bare = (t: string) => t.replace(/^(der|die|das)\s+/i, '');
 

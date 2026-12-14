@@ -47,6 +47,7 @@ import {
   type ExamPaper, type PaperMeta, type Part, type Provider, type Sitting, type SpeakingMarks, type WritingMarks,
 } from '../lib/exam.ts';
 import { ALL_LEVELS, type CEFR, type Target } from '../types.ts';
+import './paper.css';
 
 function useExam(): number {
   return useSyncExternalStore(ex.subscribeExam, ex.examVersion, ex.examVersion);

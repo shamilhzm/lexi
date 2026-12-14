@@ -4,6 +4,12 @@
    every learner, and the stylesheet needed the room. */
 @import "tailwindcss" source(".");
 @source "../index.html";
+/* Nor from the tests, which quote class strings as data (`design-rules.test.ts`),
+   or from the story chapters, whose prose is German: «unter dem Tisch! :)» built
+   `.table!` (2026-12-14). */
+@source not "./**/*.test.ts";
+@source not "./**/*.test.tsx";
+@source not "./data/stories/**";
 
 /* ============================================================
    Typefaces — self-hosted, so the identity is the same on every
@@ -814,37 +820,8 @@ body {
 @keyframes swashin { from { background-size: 30% 74%; } }
 .swash-in { animation: swashin .34s cubic-bezier(.2,.8,.2,1); }
 
-/* **Karopapier** — the 5 mm squares of a German maths book, under the exam room.
-   A test is written on squared paper; that is what tells the room it is one. */
-.karo {
-  background-color: var(--color-card);
-  background-image:
-    linear-gradient(var(--color-karo) 1px, transparent 1px),
-    linear-gradient(90deg, var(--color-karo) 1px, transparent 1px);
-  /* In rem, so the squares grow with the writing as they would in a Heft: at a 40px
-     root, fixed 20px squares put two lines through every letter of the running
-     text (2026-12-01). 20px at rest, as before. */
-  background-size: 1.25rem 1.25rem;
-  background-position: -1px -1px;
-}
-/* **Lineatur** — ruled lines with a margin, for the writing task. The rule pitch is
-   the line-height, so the learner's text sits on the lines as it would in ink. */
-.lined {
-  --rule: 2rem;
-  line-height: var(--rule);
-  background-image:
-    linear-gradient(90deg, transparent 2.25rem, var(--color-margin) 2.25rem, var(--color-margin) calc(2.25rem + 1px), transparent calc(2.25rem + 1px)),
-    linear-gradient(transparent calc(var(--rule) - 1px), var(--color-karo) calc(var(--rule) - 1px));
-  background-size: 100% 100%, 100% var(--rule);
-  background-attachment: local;
-  /* The sheet owns every background longhand *(2026-11-26)*. It sat on `bg-card`,
-     whose `background-blend-mode: soft-light` blended the margin into the white
-     (it showed only where it crossed a rule), and in dark mode `html.dark .bg-card`
-     outranked this rule and drew no lines at all. Not on a card, so no grain. */
-  background-color: var(--color-card);
-  background-blend-mode: normal;
-  padding-left: 2.75rem;
-}
+/* **Karopapier** and **Lineatur** load with the exam room and the course, which are
+   the only rooms that draw them: `views/paper.css` (2026-12-14). */
 /* **The stamp** — the result of an exam, pressed rather than printed. Double rule,
    rotated, ink speckled by a noise mask so it reads as rubber on paper. */
 .stamp {
