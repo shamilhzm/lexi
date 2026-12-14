@@ -42,6 +42,55 @@
 
 *The quoted blocks at the top are the open work, newest first; the plain sections below them are older passes, kept for their measurements.*
 
+> ## Triage — 2026-12-14
+>
+> *Every open item in the quoted blocks below was checked against the code on 2026-12-14
+> and marked in place: **Build** with its tier, **Owner**, **Blocked** with what unblocks
+> it, or struck as dead or found done. The work goes in this order; each item's own text
+> has the detail.*
+>
+> - **Tier 1, the checks and the wrong data:** path-50k 11 (the synonym gap), 10, 12, 6
+>   and 7; the stylesheet's room (the next ten, 9); `sectors.json` (2026-11-15 design
+>   pass); `costs.ts` §5 (Focus and Hören, engineering 4); the plural rulings (panel
+>   review, 7).
+> - **Tier 2, the corpus's critical path, in sequence:** path-50k 2 (chunk the boot pack),
+>   3 (registers home in Themen), 1 (the Open pace).
+> - **Tier 3, the language engine:** path-50k 4 and 5; the circumposition rule
+>   (frequency-gap 3); capitalised nouns (panel review, engineering 1); *mehreren*
+>   (stories, smaller); `conjugate-check` and the present (the 2026-11-20 persona pass);
+>   the compound splitter (2026-09-06). Then the owed cards, *angleichen*, *ausarbeiten*,
+>   *gutmachen*, *anspielen* and *ausbessern*, and path-50k 13.
+> - **Tier 4, corpus growth, after chunking:** path-50k 9 and 8; the exam audit's 1–4;
+>   the first learner's chats, 1 and 3; noted words into a batch (stories, 3); the German
+>   Commons miner (Focus and Hören, engineering 2).
+> - **Tier 5, surfaces, judged on the simulator:** Die Welt heute 3–5; the next ten, 8;
+>   the films not yet played (the course); false friends and compounds (web first, 4);
+>   two-slip typos (chats, 2); the CSP console (panel review, 1); pictograms, Tatoeba
+>   links and Placement's fades (panel review, engineering 2, 5 and 8).
+> - **Owner, each answerable in a line:** name and domain; a Developer ID and
+>   notarisation; the Mac App Store; a store copy's age rating with the brief; the two
+>   VISION lines from the next ten; the local-model decisions; Trails; the preposition
+>   drill in the scheduler; the Impressum; GitHub labels and `FUNDING.yml`; store
+>   accounts; the corpus release's host and a DOI; the hermitdave share-alike question;
+>   a published frequency ranking (VISION 2b); learner-added words (VISION 2); the
+>   Türsteher's five decisions; ten learners and an opt-in "send my week". On the owner's
+>   own devices: storage durability, the page translator, the offline chapter in flight
+>   mode, a Mac reminder arriving, and revoking any key ever pasted into Lexi or a chat.
+> - **Blocked:** on an open German voice (every Hören, clip and walk-mode item, paper 2's
+>   Hören, the heard log); on a fluent German reader (the serial); on the owner's own
+>   decisions (the quiz widget and the iOS widget on the Türsteher, canonical URLs on the
+>   domain, E2EE sync on accounts, the Germanist's drills on *Focus*, the trail slices on
+>   Trails); on learners who are not the owner (implicit credit, the efficacy note); on a
+>   source (Switzerland's *Viertel ab*); on a second language school (the brief in French
+>   or Spanish).
+> - **Dead or found done**, struck in place with the reason: the tutor's and the stories'
+>   leftovers, Hören's and walk mode's own items, the Prototype Fund (closed 30 Nov 2026),
+>   the relay (VISION 3b, moot since 2026-12-12), and four stale numbers (the 706 KB
+>   bundle, the ~1,000 missing words, the 8 validate warnings, the 18.4 MB shards).
+>
+> ---
+>
+
 > ## ⚠ Read this before anything below it — 2026-09-05
 >
 > **The refocus deleted six features, and this file has not been reconciled against it.**
@@ -60,8 +109,8 @@
 >
 > - the duplicate/inflection merges and every `corpus:*` audit finding
 > - the example, definition, IPA, plural and gender coverage gaps
-> - the `--color-der` / `--color-a1` hue collision (one hex, two unrelated meanings)
-> - the `amber` → `accent` token rename
+> - ~~the `--color-der` / `--color-a1` hue collision (one hex, two unrelated meanings)~~ ✅ found done 2026-12-14: the Heft's tokens give them two hexes (`index.css`, `#0b5fa8` and `#8a4b00`).
+> - ~~the `amber` → `accent` token rename~~ ✅ found done 2026-12-14: `--color-accent` is the token, and `amber` survives only in two comments.
 >
 > ---
 >
@@ -77,22 +126,22 @@
 > 2. **Owner: a store copy's age rating with the brief in** (Reserved). `briefAvailable()`
 >    keeps it out of store copies, because the 4+ / Everyone estimate assumed no news.
 >    Answer the questionnaires with it in, then change that one function. · S
-> 3. **Drive the rest of the brief on the iPhone simulator.** Seen in the browser pane at
+> 3. *Build, tier 5.* **Drive the rest of the brief on the iPhone simulator.** Seen in the browser pane at
 >    430×860 (the slot's invitation, a live edition, a word saved, *In English*, *Done
 >    reading*, the Settings card, the Themen door), in the Mac app under the real CSP, and
 >    against production on the SE simulator (the Themen door, a live edition, the meter,
 >    the background with its Wikidata name). Not yet: the slot's dwell and scroll on a
 >    phone, the offline and stale-edition states. · S
-> 4. **A day without a news box.** The featured feed has `news` only for the current
+> 4. *Build, tier 5.* **A day without a news box.** The featured feed has `news` only for the current
 >    day; a fetch just after midnight UTC, before the box is current, may find none.
 >    `latestKept` then shows the last edition with a stale note. Watch for it in use. · XS
-> 5. **Topics across days.** A topic that leads several editions (an election, a war)
+> 5. *Build, tier 5: a proposal, for the Learning Scientist and VISION first.* **Topics across days.** A topic that leads several editions (an election, a war)
 >    could carry its words of the day forward, so a learner meets them again on the next
 >    day's story: the spaced re-encounter the course gets from its serial. A proposal;
 >    the Learning Scientist's seat first. · M
-> 6. **A second language pair.** The same brief in French or Spanish depends on that
+> 6. *Blocked 2026-12-14 until a second language school opens, a Reserved matter (VISION: do not do this speculatively).* **A second language pair.** The same brief in French or Spanish depends on that
 >    Wikipedia's featured feed carrying a news box: check before promising it. · S
-> 7. **`FOCUS.writing` hides nothing now** (the write-back went with the stories). Retire
+> 7. ~~**`FOCUS.writing` hides nothing now**~~ Dead 2026-12-14: VISION *Focus* keeps the flag pinned "as the record of what this ruling chose", so retiring it is a VISION change, and giving it the writing task would hide every unit's writing task while the flag is off. Nothing to build. (the write-back went with the stories). Retire
 >    it or give it the course's writing task; `focus.test.ts` pins it. · XS
 >
 > ## The Mac app and the wide screen — open work *(2026-12-12)*
@@ -107,11 +156,11 @@
 >    sandboxed; the widgets already are. Direct download with notarisation needs neither. · M
 > 3. ~~**The tutor in the Mac app**~~ Closed 2026-12-12: the tutor is gone from every
 >    copy (VISION, *Die Welt heute*), so the app lacks nothing the web has.
-> 4. **The quiz widget follows the Türsteher's open decision.** It asks and never grades,
+> 4. *Blocked 2026-12-14 until the owner answers the Türsteher's decision on whether a door's answer writes FSRS.* **The quiz widget follows the Türsteher's open decision.** It asks and never grades,
 >    because whether a door's answer writes FSRS is one of the five open decisions below
 >    (*Der Türsteher, Moment mal and the widgets*). If the answer is yes, it grades through
 >    the page's store, never a copy of its own. · S
-> 5. **See a Mac reminder arrive with Lexi closed.** Checked: the week of times (seven
+> 5. **Owner, on your Mac:** **See a Mac reminder arrive with Lexi closed.** Checked: the week of times (seven
 >    ahead, six once the day's reviews are done) and nothing scheduled while no reminder
 >    is set. Not yet seen: the system's permission prompt and a banner, which need a
 >    learner to allow notifications on the reminder card. · XS · 💻
@@ -126,7 +175,7 @@
 > (2026-12-12). Batches 3–24 went live on 2026-12-14: 13,497 word cards (`vocab.json`,
 > 2026-12-14).*
 >
-> 1. **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
+> 1. *Build, tier 2, third; its line in VISION* Focus *is Reserved.* **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
 >    batches). Today `FOCUS.tuning` hides pace and retention, so every learner is on
 >    steady. The plan:
 >    - unhide pace and retention (`focus.test.ts` pins `tuning: false`; VISION *Focus*
@@ -140,30 +189,30 @@
 >    what binds a session, and nothing counts a day's reviews. The cost Settings shows
 >    must therefore be per session a day (one, two, three), generated from
 >    `path50k-load.ts`, never typed in. · M
-> 2. **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
+> 2. *Build, tier 2, first. Re-measured 2026-12-14: the pack is 471.9 of 480 KB (`scripts/budget.ts`).* **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
 >    merge, 2026-12-12). This means per-register packs, a persisted list of packs with
 >    schedules (never drop a row), `detail/` and inflections by pack, and a `budget.ts`
 >    ceiling per pack. **This now blocks item 9.** The batches stopped at 13,497 word
 >    cards (live 2026-12-14) with the pack at 471.9 of 480 KB, about 240 cards short of
 >    the ceiling (build and budget, 2026-12-14). · L
-> 3. **Phase 0: home registers in Themen, not units.** The course homes every card at
+> 3. *Build, tier 2, second.* **Phase 0: home registers in Themen, not units.** The course homes every card at
 >    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
-> 4. **Three gate gaps that cost time on every batch:**
+> 4. *Build, tier 3.* **Three gate gaps that cost time on every batch:**
 >    - It writes a Singularetantum's plural as null, and `validate --strict` fails
 >      (batch 1 needed `fetch-plurals` for three nouns).
 >    - It cannot prove a new verb's irregular past or participle (*wies*,
 >      *zurückgewiesen*, *verhängte*), because a draft has no attested table.
 >    - It sends a reflexive verb (*sich verbünden*) down the phrase check. · M
-> 5. **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
+> 5. *Build, tier 3.* **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
 >    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
 >    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
-> 6. **verify-rulings rows for *Präparation* and *Kommerz*** (no de.wiktionary page),
+> 6. *Build, tier 1.* **verify-rulings rows for *Präparation* and *Kommerz*** (no de.wiktionary page),
 >    each citing a source someone consulted. · XS
-> 7. **The hermitdave licence record.** ATTRIBUTIONS §1b and `config.ts` say MIT; the
+> 7. *Build, tier 1; the share-alike consequence is the owner's.* **The hermitdave licence record.** ATTRIBUTIONS §1b and `config.ts` say MIT; the
 >    content is CC BY-SA 4.0. · XS
-> 8. **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
+> 8. *Build, tier 4.* **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
 >    de.wiktionary-only pool** before Phase 4. · M
-> 9. **Phase 1 batches:** ~3,750 more cards from the ≥1 per million band, about 75
+> 9. *Build, tier 4, after item 2. The batch tools' `skip.txt` holds 2,656 lemmas (2026-12-14).* **Phase 1 batches:** ~3,750 more cards from the ≥1 per million band, about 75
 >    batches, now free to pass 12,000 word cards. The next candidates start at 1.999
 >    per million in the sorted pool (`scripts/corpus/data/out/path50k-pool.tsv`).
 >    Batch 24 (2026-12-14) took the first words on that line, so skip every lemma
@@ -172,7 +221,7 @@
 >    adjectival nouns, compounds of two cards, and words with no de.wiktionary page.
 >    Use the full landing order, with `fetch-plurals` after `--write`, and read every
 >    ownership line. · XL
-> 10. **Three shipped cards carry another word's IPA:**
+> 10. *Build, tier 1. Re-measured 2026-12-14: all three still carry it.* **Three shipped cards carry another word's IPA:**
 >     - *umgehen mit + D* has /ˈzuːdl̩n/, which is *sudeln*'s;
 >     - *seit Langem* has /lɛŋst/, which is *längst*'s;
 >     - *die Klimagerechtigkeit* has /ˌt͡suˈɡuːtə/, which is *zugute*'s.
@@ -180,7 +229,7 @@
 >     Look each one up and repair it with an IPA row in `fix-authored`. Then find how
 >     they got there. The gate's `{{IPA}}`-line fix (LESSONS, 2026-12-12) reads no
 >     cached page differently, so the cause lies elsewhere. · S
-> 11. **The meaning drill can offer a synonym's gloss as a wrong answer.**
+> 11. *Build, tier 1, first: CI fails on it now and then.* **The meaning drill can offer a synonym's gloss as a wrong answer.**
 >     `word-drill.test.ts` › "never offers a synonym of the answer as a wrong answer"
 >     failed once in a 40-round loop over its sample (2026-12-14), so CI fails now and
 >     then with nothing changed. *springen* lists *eilen* as a synonym, and
@@ -189,11 +238,11 @@
 >     through. Drop any candidate whose gloss is a synonym card's gloss, in both
 >     directions, without relaxing the rule to fill four options. Prove it with the
 >     same 40-round loop, run once and not committed. · S
-> 12. **The spelling normaliser rewrites the device *meter* as *metre*.** *ablesen*'s
+> 12. *Build, tier 1.* **The spelling normaliser rewrites the device *meter* as *metre*.** *ablesen*'s
 >     gloss had to be reworded around it (CHANGELOG, 2026-12-12, batch 7). Make it
 >     leave the device alone, or flag it rather than guess. Then check the shipped
 >     glosses and examples for a *metre* that means a device. · S
-> 13. **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
+> 13. *Build, tier 3. Re-measured 2026-12-14: «Ich leere den Briefkasten» still reads* leer. **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
 >     «Ich leere den Briefkasten» is read as *leer*. Adding either verb needs the
 >     check *schrillen* needed: the verb must not take the adjective's forms (*leere*,
 >     *kühle*), and the adjective must not take the verb's. · S
@@ -217,12 +266,12 @@
 >      *grüezi* and *salü*, and tells the time in the standard, since no source consulted
 >      marks a Swiss way of telling it. *Added 2026-12-12:* it names its own days,
 >      *Auffahrt* and *Bundesfeiertag*, beside Germany's."
-> 3. **The offline chapter against production.** It passed on a staged deploy on the SE
+> 3. **Owner, on your own phone:** **The offline chapter against production.** It passed on a staged deploy on the SE
 >    simulator. On production through `eab98e1`, the worker fetched the renamed Kurs and
 >    kept the A1 chapter in the pane's profile, and the SE reloaded onto the new build.
 >    Opening the chapter offline on production is unchecked: the simulator shares the
 >    Mac's network. It needs a real phone in flight mode. · XS · 📱
-> 4. **Paper 2's Hören** is paper 1's while Lexi is silent. Once an open voice exists,
+> 4. *Blocked until an open German voice exists (Das Heft, 2).* **Paper 2's Hören** is paper 1's while Lexi is silent. Once an open voice exists,
 >    each second paper needs Hören scripts of its own (Das Heft, item 2). · M
 > 5. ~~**A bank cloze strikes a used word through but keeps it selectable.**~~ ✅ 2026-12-12:
 >    where the rubric says a word may be used twice (both C1 papers' Lesen Teil 1), the box
@@ -240,8 +289,8 @@
 > 7. ~~**Switzerland, next.**~~ ✅ 2026-12-12: *die Auffahrt* and *der Bundesfeiertag* are
 >    cards, and Jetzt says *Heute ist Auffahrt* and *Heute ist Bundesfeiertag* to a learner
 >    who chose Switzerland. Still open: whether Swiss Standard German says *Viertel ab*
->    for :15; no source consulted marks it, so the clock stays standard. · S
-> 8. **Left from the accessibility sweep**, to look at on the phone at an accessibility
+>    for :15; no source consulted marks it, so the clock stays standard. *Blocked 2026-12-14 until a source attests a Swiss way of telling the time.* · S
+> 8. *Build, tier 5.* **Left from the accessibility sweep**, to look at on the phone at an accessibility
 >    size before changing anything:
 >    - the interests chips;
 >    - Kurs's level switch;
@@ -252,7 +301,7 @@
 >    - Settings' buttons.
 >
 >    · S · 📱
-> 9. **The stylesheet has 0.1 KB left** (15.9 of 16 KB, `scripts/budget.ts`). Find room
+> 9. *Build, tier 1. Re-measured 2026-12-14: 15.8 of 16 KB.* **The stylesheet has 0.1 KB left** (15.9 of 16 KB, `scripts/budget.ts`). Find room
 >    before the next rule rather than raise the ceiling. · S
 >
 > ---
@@ -289,7 +338,7 @@
 >    truncates** its hint line (*Tap to turn · swipe right…*, *First time seeing this.
 >    T…*), and the *Still learning* key is tight. Heute's own Kurs band was not reached;
 >    the same component was checked in the session recap. · S · 📱
-> 7. **A fluent German reader for the serial** (the course's item 2, below). · L
+> 7. *Blocked until a fluent German reader reads it.* **A fluent German reader for the serial** (the course's item 2, below). · L
 > 8. ✅ *Done 2026-12-01:* grüezi*,* salü *and the standard clock; the VISION line is the
 >    owner's (above, item 2).* **Switzerland in regional German.** Its forms are not the
 >    south's, and a guess would teach the wrong one (VISION, *Regional German beside the
@@ -308,7 +357,7 @@
 >
 > 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-29 as `9212ebe`, on the owner's word,
 >    after the pre-flight. Item 2 comes after it.
-> 2. **A German reader for the serial.** 66 chapters (17,377 words) and 66 writing
+> 2. *Blocked until a fluent German reader reads it.* **A German reader for the serial.** 66 chapters (17,377 words) and 66 writing
 >    tasks have passed every script, and no fluent German reader has read them. Read for
 >    errors first, then for anything a course book would not print. The Head of German
 >    decides (BOARD.md). A wrong line is fixed in `src/data/stories/<level>.ts` and
@@ -322,7 +371,7 @@
 >    accessibility text size; Heute's Kurs band after the split.~~ ✅ Driven 2026-11-30
 >    on an iPhone 17 Pro at an accessibility size; the defects it found are fixed
 >    (CHANGELOG). The offline chapter moved to the 2026-11-30 list above.
-> 4. **Reader misreadings the chapters had to write around** (`lib/matcher.ts`; each
+> 4. ~~**Reader misreadings the chapters had to write around**~~ ✅ found done 2026-12-14: each sentence below reads right through the app's matcher (a probe this session), as the 2026-11-30 note says, and the three it names next are done too. (`lib/matcher.ts`; each
 >    fix gets a test in `matcher.test.ts` and a re-run of `lib/golden/annotate.txt`).
 >    Each was checked this session by running the sentence through `coverageOf`.
 >    ✅ **All seven read right since 2026-11-30**, each with a test (CHANGELOG). Three
@@ -388,7 +437,7 @@
 >    and *Back to Kurs* after a unit's session.~~ ✅ Driven 2026-11-30: at an
 >    accessibility size the recap ran off both edges and the readout crushed its labels,
 >    both fixed; *Back to Kurs* returns from mid-session and from the recap (CHANGELOG).
-> 3. **The local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
+> 3. **Owner:** **The local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
 >    by Piper in the CC0 Thorsten voice; Whisper on the device. (A learner's own model
 >    server as the tutor closed on 2026-12-12, with the tutor.) Each reopens *A closed voice*, changes the CSP, or changes
 >    what leaves the device.
@@ -450,7 +499,7 @@
 >
 > 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-26 as `23c4ce0`, on the owner's word,
 >    after the `lexi-deploy` pre-flight (CHANGELOG).
-> 2. **An open German voice.** Hören, *Sag es* and every spoken surface wait for a German
+> 2. *Blocked 2026-12-14 on a German voice with open weights and an open licence; the owner's local-model decisions (Kurs in Üben, 3) choose which.* **An open German voice.** Hören, *Sag es* and every spoken surface wait for a German
 >    voice with open weights and an open licence, running on the device or on a host Lexi
 >    controls (VISION, refusal *A closed voice*). The exam room's first step back is one
 >    line, `SILENT` in `lib/exam.ts`. Sittings already saved keep the score they got.
@@ -492,7 +541,7 @@
 >
 > 1. **Owner: name and domain.** This was already owner decision 1, and the ruling makes
 >    it block the pages' launch as well as the stores.
-> 2. **Storage durability on a real iPhone** (item #36 below). A Safari tab left for a
+> 2. **Owner, on your own phone:** **Storage durability on a real iPhone** (item #36 below). A Safari tab left for a
 >    week, then a home-screen install left for a week. Then decide where the install
 >    step is offered to protect progress. · S · 📱
 > 3. **A page per headword** ([PAGES.md](PAGES.md)). `npm run pages:measure` sized it:
@@ -500,7 +549,8 @@
 >    - ~~the `#/w/<id>` word route and `/wort/` as a document path in `public/sw.js`~~ ✅ 2026-11-21
 >    - ~~`scripts/pages/build.ts`, `pages.css` and the tests, shipped with `noindex`~~ ✅ 2026-11-21
 >    - canonical URLs, the sitemap and Search Console, once the domain is settled · S
->      (`LEXI_PUBLIC_ORIGIN` at build time switches all three on; nothing else changes)
+>      (`LEXI_PUBLIC_ORIGIN` at build time switches all three on; nothing else changes).
+>      *Blocked 2026-12-14 until the name and domain are settled (item 1).*
 >    - ~~a word link lost across an update reload; the welcome tour over its entry~~
 >      ✅ 2026-11-22 (CHANGELOG). Visitors on 76d68ce or older lose the word once more
 >      at the next deploy.
@@ -521,13 +571,15 @@
 >      opens in the empty column left of the word instead of over it. **Practice
 >      stays over the word, by ruling:** beside it, the meaning drill could be read
 >      off the gloss and the reverse and recall drills off the headword (`Layer.tsx`,
->      `BESIDE`). Open: a reading text with its glossary beside it, and the word map
->      with the word open (LEARNING-WEB §3).
+>      `BESIDE`). ~~Open: a reading text with its glossary beside it, and the word map
+>      with the word open (LEARNING-WEB §3).~~ ✅ found done 2026-12-14: the wide desk (CHANGELOG
+>      2026-12-12) reads a chapter beside its new words and opens the map's word beside it.
 >    - ✅ **False friends, first pass** (2026-11-21). All 171 candidates from
 >      `npm run corpus:transfer -- --false-friends` read by hand; the 17 textbook traps
 >      are in `lib/falseFriends.ts` (*wollen · will*, *Brief · brief*, *Rezept ·
 >      receipt*, *Branche · branch*…). Eight of them had shipped as a transfer line.
->      **Open for the owner**, plausible but not textbook, none added: *der Herd*
+>      *Build, tier 5 (2026-12-14): German on screen is the Head of German's call (BOARD), ruled
+>      against an openly licensed false-friend list, not the owner's.* Plausible but not textbook, none added: *der Herd*
 >      (herd), *arm* (arm), *link* (link), *das Mehl* (meal), *wandern* (wander),
 >      *der Körper* (corpse), *die Spende* (spend: *spenden* is already listed),
 >      *die Akte* (act), *handeln* (handle), *die Bande* (band), *locken* (lock),
@@ -537,10 +589,12 @@
 >      the same (*Kindergarten*).
 >    - **Compounds**: 1,429 nouns are compounds of two cards, and in 170 of them
 >      both parts are visible to an English reader (*Hausnummer*). Whether a compound
->      should say what its parts share with English is undecided.
+>      should say what its parts share with English is undecided. *Build, tier 5: a
+>      product ruling for the Principal and the governors.*
 >    - Blocked: Common Voice audio (the ASR gate, COSTS), implicit credit (a VISION
 >      #9 amendment after shadow data), E2EE sync (VISION open decision 1), the
->      efficacy note (needs learners).
+>      efficacy note (needs learners). *Still blocked 2026-12-14; Common Voice also waits on the
+>      open voice, since Lexi is silent.*
 >
 > ---
 >
@@ -557,7 +611,7 @@
 >    `attested.ts`, which `corpus:inflections` now shares (its output byte-identical).
 >    *gescholten*, *droschen*, *gor* and *bargen* pass; *schalt* is still refused,
 >    rightly, because the app reads it as *schalten*.
-> 3. **A clause-final adverb or circumposition read as a separable particle.** *von zu
+> 3. *Build, tier 3.* **A clause-final adverb or circumposition read as a separable particle.** *von zu
 >    Hause aus* resolved to *ausarbeiten* and *mach's gut* to *gutmachen*, so both
 >    cards were held back. Not decidable by the particle alone: *von X aus* is
 >    *ausgehen* in «Ich gehe von einem Erfolg aus». Needs a rule that knows the
@@ -572,7 +626,7 @@
 >
 > The blind-spot logs, the conjugator (33 verbs, not 23), *die Geraden*, the blank cloze
 > and the gate hash. See CHANGELOG 2026-11-21 *the persona pass's leftovers*.
-> - *Still open from it:* `corpus:conjugate-check` compares only the Präteritum and
+> - *Still open from it (Build, tier 3):* `corpus:conjugate-check` compares only the Präteritum and
 >   the Partizip II; a wrong present (*du lädst*) would pass it. ~~*schaffen*~~ ✅
 >   2026-11-21: the conjugator gives the card's weak sense now, and the check rules every
 >   verb with two pasts (`TWO_PASTS`), which found *hauen*, *abhauen* and *mahlen*.
@@ -586,7 +640,7 @@
 > See [COURSE.md](COURSE.md). Play every new film on the iPhone simulator before calling
 > it done — the first films' three layout defects were found there.
 >
-> - **Play the 17 newest films on the simulator.** Every unit has a film since the second
+> - *Build, tier 5. Re-measured 2026-12-14: 68 films (`films.ts`).* **Play the 17 newest films on the simulator.** Every unit has a film since the second
 >   pass (CHANGELOG); six of its 23 were played end to end or to their longest beat
 >   (*Essen und Trinken*, *Meinung*, *Gesundheitssystem*, *Geschäftskorrespondenz*,
 >   *Referat und Diskussion*, *Bewerbung*). The rest share those beat components but have
@@ -598,10 +652,10 @@
 >   position (89.0 → 26.6 KB gz). It still loads before first paint because the feed's
 >   first screen is sorted by it. The entry chunk, at 284.1 of 285 KB, is the ceiling
 >   that trips next; lazy-loading Hören (panel item 5) is the way back.
-> - **A trap beat could ask first** ("*bekommen* means …?") like the gender beat does.
-> - **Film sentences use device speech.** The `say` and `choice` lines would read better
+> - ~~**A trap beat could ask first**~~ ✅ found done 2026-12-14: it asks since 2026-11-30 (`trapOptions`, CHANGELOG). ("*bekommen* means …?") like the gender beat does.
+> - ~~**Film sentences use device speech.**~~ Dead 2026-12-14: films are silent with the rest of Lexi since 2026-11-26; a voice returns only through the open-voice item (Das Heft, 2). The `say` and `choice` lines would read better
 >   in the Piper voice the corpus audio uses.
-> - *Proposal, not decided:* the feed could offer the next unit's film in a story slot.
+> - ~~*Proposal, not decided:*~~ Dead 2026-12-14: the story slot went with the stories on 2026-12-12, and nothing has asked for a film slot since. The feed could offer the next unit's film in a story slot.
 >   It must not grade or mark anything seen; check against VISION's feed rulings first.
 >
 > ---
@@ -625,7 +679,7 @@
 >    Optionally set `TUTOR_MODEL`; the default is `claude-opus-5-5`.
 > 3. **Redeploy**, because env changes need a new deploy. Then enter the access code
 >    under Settings → Tutor → *Save and test*.
-> 4. **Revoke any key you ever pasted into Lexi's old Settings,** and the OpenRouter
+> 4. **Owner:** **Revoke any key you ever pasted into Lexi's old Settings,** and the OpenRouter
 >    key that was pasted in chat on 2026-09-25. Both lived in places a key should not.
 >
 > ---
@@ -640,7 +694,7 @@
 >   drill. Fix with written glosses through `scripts/authoring/fix-authored.ts`. Found
 >   with: `/\b(agent noun of|diminutive of|alternative form of|…)\b/` over `cards.json`
 >   (12 hits; *die Anrede* = "form of address" is the false positive).
-> - **`sectors.json` counts and levels are stale** — 215 of 274 on 2026-11-14, because
+> - *Build, tier 1. Re-measured 2026-12-14: 159 of 274 counts stale; `budget.ts` reads only the file's size and `audit.ts` only its names.* **`sectors.json` counts and levels are stale** — 215 of 274 on 2026-11-14, because
 >   `authoring:new` and `fix-authored` add cards without rebuilding it. The app now
 >   derives both at load (`data/index.ts`), so nothing on screen depends on the file;
 >   the scripts that read it (`budget.ts`, `audit.ts`) still do. Rebuild it from the
@@ -658,23 +712,23 @@
 > and the scanner now takes a list typed on an English keyboard.
 >
 > **Open, inside the vocabulary ruling:**
-> 1. **Twelve listed words the gate refused** for want of a de.wiktionary page
+> 1. *Build, tier 4.* **Twelve listed words the gate refused** for want of a de.wiktionary page
 >    (*der Volkswirt, das Nebenfach, minderbemittelt …* — CHANGELOG has the list). Each
 >    needs a row in `verify-rulings.tsv` with a citation somebody consulted.
-> 2. **Two-slip typos.** *verantwörtlung*, *tatschalg*, *äusserrungen* are two edits
+> 2. *Build, tier 5.* **Two-slip typos.** *verantwörtlung*, *tatschalg*, *äusserrungen* are two edits
 >    from their card; `nearHeadword` stops at one, on purpose. Wider needs a measure of
 >    how often the second edit lands on a different word.
-> 3. **Separable or not — *um*fahren and um*fahren*.** Asked about twice. Which reading
+> 3. *Build, tier 4.* **Separable or not — *um*fahren and um*fahren*.** Asked about twice. Which reading
 >    a prefix verb has is a fact about that verb; 146 verb cards are gated as
 >    unreliable for exactly this and nothing teaches the difference.
 > 4. ✅ ~~**Guess-before-reveal on compounds.**~~ Shipped 2026-11-27 as **Wortbau**
 >    (CHANGELOG; VISION, *Wortbau*): noun compounds whose parts are both cards,
 >    hand-picked and tested against them. Prefix verbs stay refused (Track E #6).
-> 5. **Connectors as a set** (*obwohl, als ob, weder … noch, dadurch dass*). 38
+> 5. ~~**Connectors as a set**~~ ✅ found done 2026-12-14: *Konnektoren* in Themen since 2026-11-30 (CHANGELOG). (*obwohl, als ob, weder … noch, dadurch dass*). 38
 >    conjunction cards exist; the learner asked a chat for "the B2 connectors" and got
 >    a list. A deck is an afternoon.
 >
-> **Open, and outside it — recorded so the next request is not a surprise:**
+> **Open, and outside it — recorded so the next request is not a surprise:** *Dead 2026-12-14 as work: each needs a model, a rule drill or a voice, and VISION refuses all three today.*
 > - Text rewritten to a level ("C1 might be too much — B2"), a daily brief, exemplar
 >   exam answers, corrections of the learner's own writing. All need a model; the
 >   optional tutor does two narrow jobs and VISION keeps it there.
@@ -690,17 +744,17 @@
 > answer (VISION, settled decisions; CHANGELOG 2026-11-10 and 2026-11-13).*
 >
 > **Corpus — measured by `npm run corpus:examcov`:**
-> 1. **B1's remaining 216 list entries.** 58 are feminine *-in* forms, ~40 Austrian or
+> 1. *Build, tier 4. Re-measured 2026-12-14 (`corpus:examcov`): 211 B1 entries lack a card at level (2 filed above, 165 lookup only, 44 absent). The Lexicographer rules the variants against VISION* Regional German beside the standard. **B1's remaining 216 list entries.** 58 are feminine *-in* forms, ~40 Austrian or
 >    Swiss variants (*Billett, Marille, Velo*), 42 stems, 24 multi-word entries. Decide
 >    the regional variants before authoring any: a D-A-CH list, one learner's country.
-> 2. **Five words the gate refused**: *die Kosten*, *die Personalien* (plural-only: "no
+> 2. *Build, tier 4. Re-measured 2026-12-14: *die Kosten* has been a card since 2026-11-30, so four are left.* **Five words the gate refused**: *die Kosten*, *die Personalien* (plural-only: "no
 >    gender stated"), *die Kosmetik* (plural disputed), *leidtun* (the matcher cannot
 >    prove «Es tut mir leid»), *Europa* (the page's first sense is the moon). Each is a
 >    gate blind spot, not a missing fact.
-> 3. **B2–C2 have no list.** `corpus:kernwortschatz` is the proxy: 459 content words
+> 3. *Build, tier 4, inside path-50k 9. Re-measured 2026-12-14 (`corpus:kernwortschatz`, Gesamtkorpus): 269 content words owed in the top 5,000, 1,574 in the top 10,000.* **B2–C2 have no list.** `corpus:kernwortschatz` is the proxy: 459 content words
 >    owed in the top 5,000, 2,507 in the top 10,000. *(2026-11-14: 456 and 2,489 after the
 >    class-list batch, which is now applied.)*
-> 4. **More verbs for `data/government.ts`.** 82 rows since 2026-11-21. Left out on
+> 4. *Build, tier 4. Re-measured 2026-12-14: still 82 rows.* **More verbs for `data/government.ts`.** 82 rows since 2026-11-21. Left out on
 >    purpose, because the preposition belongs to a sense the card does not teach:
 >    *fehlen an*, *ausgehen von*, *handeln von*, *sich verlassen auf*. Each would want
 >    its own card for that sense first. *abraten von*, *einverstanden mit* and *zielen
@@ -712,9 +766,9 @@
 >    you like doing something" is a usage definition and was left.
 >
 > **App:**
-> 6. **The preposition drill in the scheduler.** It is asked for, never woven. Whether
+> 6. **Owner:** **The preposition drill in the scheduler.** It is asked for, never woven. Whether
 >    `eligibleModes` should carry it for governed cards is a VISION change, not a patch.
-> 7. **Lazy chunks are not pre-cached**; the offline pack is the only way to hold all
+> 7. ~~**Lazy chunks are not pre-cached**~~ Closed 2026-12-14, answered by design: the offline pack (Settings, *Use Lexi offline*) holds every lazy screen and the dictionary on purpose, and the worker keeps what a learner opened across a deploy (2026-11-30). Pre-caching every chunk would charge every learner for rooms they never open.; the offline pack is the only way to hold all
 >    of the app. The entry is 280 KB gzipped — motion ~45, the id map 18.
 > 8. ~~The owner's Claude chat export could not be read.~~ Read 2026-11-14; see the
 >    section above.
@@ -728,35 +782,35 @@
 > list below; the items there stay, re-ranked here.*
 >
 > **Now, this week:**
-> 1. **Owner:** Hören on the real iPhone — Safari and home screen, 30 min locked, silent
+> 1. ~~**Owner:** Hören on the real iPhone~~ Dead 2026-12-14: Hören's code went on 2026-11-26. — Safari and home screen, 30 min locked, silent
 >    switch, lock-screen next/previous, a speaker tap mid-programme. The result decides
 >    how soon the native shell comes.
 > 2. ~~**Hören's order leaks the test.**~~ ✅ 2026-11-21: `listenOrder` plays saved →
 >    new → reviewed today → the feed, and holds any word with a due card (word or
 >    drill) until it is reviewed. Not yet played on the simulator.
 > 3. ~~**`persist()` and the backup nudge in Hören's consent tap.**~~ ✅ 2026-11-21.
-> 4. **Mini-player and sheet.** Stop moves into the sheet; the sheet stays open through
+> 4. ~~**Mini-player and sheet.**~~ Dead 2026-12-14: Hören's player went with it. Stop moves into the sheet; the sheet stays open through
 >    preparing; replace *where you were*; a one-time hint naming 🎧 *Hören*. · XS
-> 5. **Lazy-load Hören** (engine, sheet, Practise aloud): the entry is 263.9 of 280 KB. · S
+> 5. ~~**Lazy-load Hören**~~ Dead 2026-12-14: there is no Hören to load. (engine, sheet, Practise aloud): the entry is 263.9 of 280 KB. · S
 > 6. ~~**Loudness-normalise clips** in `renderClips`.~~ ✅ 2026-11-21, `lib/loudness.ts`;
 >    not yet heard on a device.
 >
 > **Next:**
-> - **Hosted MP3 clip packs**, concatenated with no render step and an ASR-gated build.
-> - **Synthesis in a terminating Worker.**
-> - **A private *heard* log**, so Fortschritt can say whether Hören helped (needs a
+> - *Blocked until an open German voice exists.* **Hosted MP3 clip packs**, concatenated with no render step and an ASR-gated build.
+> - *Blocked until an open German voice exists.* **Synthesis in a terminating Worker.**
+> - *Blocked: nothing is heard while Lexi is silent; the amendment is the owner's once a voice exists.* **A private *heard* log**, so Fortschritt can say whether Hören helped (needs a
 >   VISION amendment).
-> - **The Behörden trail slice.**
-> - **Phrases as trail cards.**
-> - **Ten learners**, plus an opt-in "send my week".
-> - **Story episodes in Hören.**
+> - *Blocked until the owner decides Trails.* **The Behörden trail slice.**
+> - *Blocked until the owner decides Trails.* **Phrases as trail cards.**
+> - **Owner:** **Ten learners**, plus an opt-in "send my week" (data off the device, Reserved).
+> - ~~**Story episodes in Hören.**~~ Dead 2026-12-14: the stories and Hören are both gone.
 >
 > **Owner decisions, in order:**
 > 1. name and domain;
-> 2. the Prototype Fund application (closes 30 Nov 2026);
+> 2. ~~the Prototype Fund application (closes 30 Nov 2026);~~ Dead 2026-12-14: the window closed.
 > 3. the Trails choices;
-> 4. an account to host clips;
-> 5. the heard-log amendment.
+> 4. an account to host clips; *blocked until an open voice exists;*
+> 5. the heard-log amendment. *Blocked with the heard log.*
 >
 > **For four weeks the shape is frozen:** fixes, Hören hardening and one trail slice
 > only. The next reframe needs evidence from five learners who are not the owner.
@@ -771,26 +825,26 @@
 >
 > **Needs the owner:**
 >
-> 1. **Hören on a real iPhone.** Speaker playback with the phone locked; the ring switch
+> 1. ~~**Hören on a real iPhone.**~~ Dead 2026-12-14: Hören's code is gone. Speaker playback with the phone locked; the ring switch
 >    on silent; the lock-screen next/previous (skip and replay, never grades); whether
 >    it starts by itself after preparing or waits for the player's Play button; a speaker
 >    tap mid-programme pausing it and handing it back. The simulator cannot answer the
 >    locked-phone questions.
 > 2. **Decide Trails** (TRAILS.md): rank names, self-confirmed missions, and whether the
 >    Pass replaces or sits beside the level path. It needs two VISION rulings narrowed.
-> 3. **Hosting for Hören's clips** (below) needs an account — a Hugging Face dataset
+> 3. *Blocked until an open German voice exists.* **Hosting for Hören's clips** (below) needs an account — a Hugging Face dataset
 >    under the owner's name, or Cloudflare R2 — and a line in the legal page.
 >
 > **Engineering, next:**
 >
-> 1. **Hosted Hören clips.** · M — Render every card's headword, gloss and shortest
+> 1. *Blocked until an open German voice exists.* **Hosted Hören clips.** · M — Render every card's headword, gloss and shortest
 >    example with Piper on a maintainer's machine (`~/.local/share/lexi-voices`), as
 >    mono ~32 kbit/s, content-hashed, in per-level packs with an index; fetch a level
 >    pack once, cache it, and fall back to on-device Piper for anything missing. Removes
 >    the 138.1 MB first-run download and most of the wait. Requests are per level, so
 >    no word id leaves the device. COSTS.md §6 models the size (194.7 MB at Opus 16k);
 >    update COSTS and `public/legal.html` in the same change (`legal-page.test.ts`).
-> 2. **German Commons example miner.** · M — `coral-nlp/german-commons` (154.56B tokens,
+> 2. *Build, tier 4; Legal & Licensing reads the licences first.* **German Commons example miner.** · M — `coral-nlp/german-commons` (154.56B tokens,
 >    a SPDX licence on every record). Build-time only: modern subsets (Wikipedia,
 >    WikiNews, Wikibooks, YouTube Commons transcripts, Bundestag) under CC0, CC-BY-4.0
 >    or CC-BY-SA-4.0; sentences of 6–16 words whose headword inflection `lib/matcher.ts`
@@ -799,15 +853,15 @@
 >    pass can count collocations (*einen Termin vereinbaren*). Not for audio.
 >    `sarannair/de_audios_new` is **not usable**: no licence, an empty card, unknown
 >    provenance, film dialogue among its clips.
-> 3. **Hören starts sooner.** · S–M — measure the first-programme wait on a real phone;
+> 3. ~~**Hören starts sooner.**~~ Dead 2026-12-14: Hören's code is gone. · S–M — measure the first-programme wait on a real phone;
 >    if it hurts, render the first five minutes alone and start them while the rest
 >    renders (needs the locked-phone source swap verified first).
-> 4. **`scripts/costs.ts` §5 models `.vercelignore` wrongly.** · XS — patterns are tested
+> 4. *Build, tier 1.* **`scripts/costs.ts` §5 models `.vercelignore` wrongly.** · XS — patterns are tested
 >    against bare names, so `scripts/*` and its negations ignore nothing and §5 reports
 >    1,767.2 MB. Test against relative paths with negation, or ask the CLI (LESSONS, *A
 >    model of a matcher is a second matcher*).
 >
-> **Parked by the focus** (not dead — `lib/focus.ts` brings them back): the Germanist's
+> *Blocked 2026-12-14 on VISION* Focus*: the owner reopens it, or they stay parked. The preposition half shipped on 2026-11-13 as the tenth drill.* **Parked by the focus** (not dead — `lib/focus.ts` brings them back): the Germanist's
 > principal-parts and verb + preposition + case drills, and the `degree`/`cloze`
 > redraw for the comparison half.
 >
@@ -820,7 +874,7 @@
 >
 > **Needs the owner** — nothing below can be done from the repo.
 >
-> 1. **A real iPhone, three checks.** Walk mode with the phone locked (does the audio keep
+> 1. *Triage 2026-12-14: walk mode is dead with Hören; the storage line is web first's item 2 (the owner's phone); the CSP console is Build, tier 5, read on production.* **A real iPhone, three checks.** Walk mode with the phone locked (does the audio keep
 >    playing, do AirPods double/triple-press grade?); the storage-protection line in
 >    Fortschritt after a week unused; the CSP console on a Vercel preview deploy.
 > 2. **Name and domain before any launch.** At least two App Store vocabulary apps are
@@ -832,28 +886,28 @@
 >    brief that replaced them is CC BY-SA.
 > 5. **GitHub:** create the labels `card` and `word request` (the report forms use them);
 >    fill `.github/FUNDING.yml` if Sponsors is wanted.
-> 6. **Prototype Fund:** applications 1 Oct – 30 Nov 2026 (`docs/COSTS.md`).
-> 7. **Read the 77 plural rulings** in `scripts/authoring/batches/plural-lookup-07.json`.
+> 6. ~~**Prototype Fund:** applications 1 Oct – 30 Nov 2026~~ Dead 2026-12-14: the window closed. (`docs/COSTS.md`).
+> 7. *Build, tier 1: checked against de.wiktionary, not the owner's. Re-measured 2026-12-14: 77 ruling rows among 299.* **Read the 77 plural rulings** in `scripts/authoring/batches/plural-lookup-07.json`.
 > 8. **Store accounts** when the domain is settled: Play first as a TWA, iOS after an
 >    export/import handoff exists (`docs/STORES.md`).
 >
 > **Engineering, next:**
 >
-> 1. **Capitalised nouns resolve to a same-spelled verb/adjective card.** *das Leben*,
+> 1. *Build, tier 3. Re-measured 2026-12-14: *Leben* and *Lokal* read as their nouns now; *Elend* reads as the adjective, and there is no noun card.* **Capitalised nouns resolve to a same-spelled verb/adjective card.** *das Leben*,
 >    *das Lokal*, *das Elend* cannot pass the gate's example check because the matcher sends
 >    *Leben* to `leben`. A reading-meter bug as much as a gate one. · M, `lib/matcher.ts`
-> 2. **Pictograms, next batch:** ~300 concrete A1–B1 nouns and common verbs under the same
+> 2. *Build, tier 5.* **Pictograms, next batch:** ~300 concrete A1–B1 nouns and common verbs under the same
 >    gate; a new adjective recipe (contrast pairs failed blind 5 of 8); the render checks
 >    (§10.3 ink and holes, §10.5 collisions) as a script. · M, `docs/PICTOGRAMS.md`
-> 3. **Walk mode, after the device test:** show which voices are already cached before the
+> 3. ~~**Walk mode, after the device test:**~~ Dead 2026-12-14: walk mode went with Hören. show which voices are already cached before the
 >    download; a stall timer on voice downloads; UI/UX's proposal that locked-screen grades
 >    be confirmed on next unlock, if the device test shows accidental presses. · S–M
 > 4. ~~**The tutor should keep `usage`**~~ Closed 2026-12-12: the tutor is gone.
-> 5. **Tatoeba links for 2,725 matched sentences** that ship without one. · S
-> 6. **Drills the Germanist asked for:** principal parts of strong verbs, verb +
+> 5. *Build, tier 5. Re-measured 2026-12-14 (`tatoeba-credit.ts`): 2,812 not credited.* **Tatoeba links for 2,725 matched sentences** that ship without one. · S
+> 6. *Blocked on VISION* Focus *(Focus and Hören, parked); the preposition drill shipped.* **Drills the Germanist asked for:** principal parts of strong verbs, verb +
 >    preposition + case, and a redraw of `degree` and `cloze`. · M each
-> 7. **`corpus:validate --strict`:** 8 non-plural warnings left. · XS
-> 8. **UI debts:** Placement's fade-ins from invisible, search's small speaker buttons,
+> 7. ~~**`corpus:validate --strict`:** 8 non-plural warnings left.~~ Dead 2026-12-14, stale: `--strict` passes with 0 warnings. · XS
+> 8. *Triage 2026-12-14: Placement's fades are Build, tier 5 (five entrances from opacity 0 in `Placement.tsx`); search's speakers went with the voice and the feed hint with the tour, so those two are dead.* **UI debts:** Placement's fade-ins from invisible, search's small speaker buttons,
 >    the feed hint's 28px close button. · XS each
 >
 > ---
@@ -869,32 +923,32 @@
 > tech, politics, immigration, motorsport, games and art — and in what to do with a
 > career that stalled after the move.*
 >
-> 1. **Run the tutor with a real key, and tune it.** · S — verified end to end with an
+> 1. ~~**Run the tutor with a real key, and tune it.**~~ Dead 2026-12-14: the tutor is gone. · S — verified end to end with an
 >    invalid key only. Ten real write-backs at B1 and ten tapped sentences, every answer
 >    read; check it flags nothing that is correct German. Record any prompt change here
 >    with the example that caused it. *Touches:* `lib/ai.ts`.
-> 2. **Beruf — German for the job you want next.** · M–L — reading about work is the
+> 2. ~~**Beruf — German for the job you want next.**~~ Dead 2026-12-14: it leaned on the tutor, dictation and a job API; C1's Beruf line is the course's answer. · M–L — reading about work is the
 >    *Work & careers* topic; doing it is not built. Job ads in the learner's field (the
 >    Bundesagentur's Jobsuche API returned 403 to a probe, so this may wait on VISION
 >    open decision 3b), an *Anschreiben* paragraph and an *Über mich* corrected by the
 >    tutor, interview questions answered by dictation.
-> 3. **Noted words, with their sentences, into an authoring batch.** · S — the reader
+> 3. *Build, tier 4: no script reads `exportWanted`'s file yet.* **Noted words, with their sentences, into an authoring batch.** · S — the reader
 >    now records the sentence and article for every noted word (`WantedWord.ex/src`).
 >    A learner who reads the news generates exactly the list `authoring:new` needs, and
 >    an attested example sentence. `exportWanted` already carries both fields.
-> 4. **Narrow reading — "the words in this week's Wirtschaft".** · M — per topic, the
+> 4. ~~**Narrow reading — "the words in this week's Wirtschaft".**~~ Dead 2026-12-14: the cached stories are gone; *Topics across days* (Die Welt heute, 5) is its heir. · M — per topic, the
 >    unknown lemmas that recur across the week's cached stories, offered as a save-all.
 >    Reading one topic recycles its vocabulary (Krashen 2004; Kang 2015).
-> 5. **The relay decision** (VISION open decision 3b). Motorsport and games are thin
+> 5. ~~**The relay decision** (VISION open decision 3b).~~ Dead 2026-12-14: VISION 3b went moot on 2026-12-12. Motorsport and games are thin
 >    without it.
-> 6. **A journal surface.** · S — write-backs and corrections are stored
+> 6. ~~**A journal surface.**~~ Dead 2026-12-14: the correction kinds came from the tutor; the writing task shows its own entries (`WriteLayer.tsx`). · S — write-backs and corrections are stored
 >    (`lexi.journal.v1`) and shown once. A list in Fortschritt, with correction kinds
 >    counted, would show the learner their own recurring mistakes — without feeding any
 >    score.
-> 7. **Drive stories on the iPhone simulator.** · S — verified in the browser pane at
+> 7. ~~**Drive stories on the iPhone simulator.**~~ Dead 2026-12-14: the stories are gone. · S — verified in the browser pane at
 >    375×812 in both themes; this repo's own rule is that the pane is not a phone.
 >
-> *Smaller, noted while building:* `mehreren` does not resolve to the `mehrere` card;
+> *Triage 2026-12-14: `mehreren` still reads as nothing (Build, tier 3); the other three went with the stories.* *Smaller, noted while building:* `mehreren` does not resolve to the `mehrere` card;
 > one invasive-species story still files under Immigration via *Einwanderer*; the
 > story card shows its meter only from 50% up, which should be revisited once real
 > learners' numbers are seen; `npm run corpus:news -- --live` has not been run since it
@@ -907,36 +961,36 @@
 > The session that added the lookup layer, the exercise bank and the layer/strip UI
 > closed a lot of the below. What it *left* open, in rough priority:
 >
-> - **Phase 1 of `docs/DICTIONARY.md`: ~2,800 more cards** to reach 95% of running
+> - ~~**Phase 1 of `docs/DICTIONARY.md`: ~2,800 more cards**~~ Folded 2026-12-14 into path-50k item 9, the same draw. to reach 95% of running
 >   text. 180 are done in five batches; `npm run corpus:candidates` ranks the next
 >   ones. The bottleneck is two hand-written example sentences per card that pass the
 >   matcher gate, so batches are ~40, not the ~120 the plan's arithmetic assumed.
-> - **`Bitte` capitalised resolves to the *bitte* card, not *die Bitte*.** German
+> - ~~**`Bitte` capitalised resolves to the *bitte* card, not *die Bitte*.**~~ ✅ found done 2026-12-14: «Ich habe eine Bitte» reads *die Bitte*, and «Bitte hilf mir» reads *bitte*, rightly. German
 >   capitalises nouns and the matcher enforces only the converse rule (a lowercase
 >   token cannot be a noun). Predates the attested-inflection work and is unaffected
 >   by it. Small, self-contained, real.
-> - **`sich konzentrieren auf + A` carries a standing merge ruling** into a plain
+> - ~~**`sich konzentrieren auf + A` carries a standing merge ruling**~~ Dead 2026-12-14: the ruling is a guard doing its job (`form-rulings.ts`), and `candidates.ts` skips the plain verb. into a plain
 >   `konzentrieren` card that does not exist. Adding that card makes `corpus:validate`
 >   fail until the merge is run; the merge is a corpus-wide decision, not something an
 >   authoring batch gets to make.
-> - **The compound splitter's wrong answers are marked but not fixed.**
+> - *Build, tier 3.* **The compound splitter's wrong answers are marked but not fixed.**
 >   *Schadenfreude* still resolves to *die Freude* — now flagged `viaCompound` so
 >   nothing claims it as known or offers it as an unlock, but a lexicalised-compound
 >   list would be better than a flag. *(2026-11-27: `data/wortbau.ts` is a first such
 >   list, used for display only; the splitter still relies on the flag.)*
-> - **Phase 0's shards are 18.4 MB in the repo.** Fine for a CDN and for git today; if
+> - ~~**Phase 0's shards are 18.4 MB in the repo.**~~ Dead 2026-12-14: a contingency, not work; `public/data/lex` is 19 MB and nothing has broken. Fine for a CDN and for git today; if
 >   it becomes a problem, dropping `pos: name` entries or moving the shards to a
 >   release asset are the two levers.
-> - **The favourites migration is a one-shot.** `StrandedFavourites` shows once and
+> - ~~**The favourites migration is a one-shot.**~~ Dead 2026-12-14: deleting `lexi.faves.v1` deletes stored learner data, which the Registrar vetoes; keeping the component costs little. `StrandedFavourites` shows once and
 >   disappears when the list empties. Delete the component and `lexi.faves.v1` once
 >   nobody can plausibly still have rows.
-> - **The dictionary layer has no offline story beyond "shards you have opened".**
+> - ~~**The dictionary layer has no offline story beyond "shards you have opened".**~~ ✅ found done 2026-12-14: the offline pack takes the dictionary too (`lib/offline.ts`).
 >   The service worker caches `/data/` on demand, which is honest but means a lookup
 >   on a plane fails for a word you have not seen.
 >
 > **What the refocus opened,** and is not yet written up as an item:
 >
-> - **~1,000 genuinely missing common words.** Measured 2026-09-05: Lexi carries
+> - ~~**~1,000 genuinely missing common words.**~~ Dead 2026-12-14, stale: see the exam audit's item 3 for today's count; path-50k 9 is the work. Measured 2026-09-05: Lexi carries
 >   **88.5%** of open-class running text and **95.4%** of the commonest thousand,
 >   against the Routledge frequency dictionary. Of the 1,483 open-class lemmas it
 >   lacks in that list's top 5,009, most are inflections it lemmatises or proper
@@ -944,14 +998,14 @@
 >   Wert, der Sinn, das Element, fühlen, freuen, sorgen, interessieren,
 >   beteiligen*. `authoring:new` is the mechanism and it is machine-gated. See
 >   VISION § open decisions 2a for the full breakdown.
-> - **An iOS lock-screen widget is not buildable as a web app.** WidgetKit needs a
+> - *Blocked until the owner answers the Türsteher's decisions (a native iOS shell).* **An iOS lock-screen widget is not buildable as a web app.** WidgetKit needs a
 >   native target; there is no web API, and Safari supports neither Periodic
 >   Background Sync nor server-less scheduled push. The two honest paths are a
 >   thin native wrapper with a WidgetKit extension (a real project, and the first
 >   thing in Lexi that would need the App Store), or web push for installed PWAs —
 >   which needs a **server**, and so collides with the local-first ruling that is
 >   itself still open (§1). Decide §1 first; this is downstream of it.
-> - **A published frequency ranking, handed over and not merged.** A copy of the
+> - **Owner:** **A published frequency ranking, handed over and not merged.** A copy of the
 >   *Routledge Frequency Dictionary of German* as an Anki deck (`reference/`, 5,009
 >   notes: rank, headword with principal parts, IPA, up to three senses each with POS,
 >   gloss and a bilingual example, plus raw frequency with dispersion). Measured against
@@ -962,13 +1016,13 @@
 >   usefulness: those glosses and examples are a copyrighted dictionary's expression. See
 >   VISION § open decisions 2a.
 >
-> - **Learner-added words.** Both reference apps have it — the Goethe-Institut's
+> - **Owner:** **Learner-added words.** Both reference apps have it — the Goethe-Institut's
 >   *Vokabeltrainer* and *Vocabulary* — and Lexi has the machinery (`addUserWords`, the
 >   `usr:` namespace, `registerWords`, and the recap already counts mined words) with
 >   **no route into it** since the class-pack importer went. It is not a five-minute job:
 >   a hand-typed German noun arrives with no gender, plural or IPA, and commitment 5
 >   forbids generating them. VISION § open decisions #2 lists the three honest shapes.
-> - **The main bundle is still 706 KB (210 KB gzipped)** for an app with three screens.
+> - ~~**The main bundle is still 706 KB (210 KB gzipped)**~~ Dead 2026-12-14, stale: the entry is 265.4 of 285 KB gzipped (`scripts/budget.ts`). for an app with three screens.
 >   Nothing in this pass went looking for that; `motion` and the lucide set are the
 >   obvious first places to measure.
 >
