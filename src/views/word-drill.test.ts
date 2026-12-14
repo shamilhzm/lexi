@@ -9,7 +9,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { registerWords } from '../data/index.ts';
 import { resetSurfaceIndex } from '../lib/surface.ts';
-import { meaningOptions, glossOverlap, eligibleModes } from './drills.tsx';
+import { meaningOptions, meaningPool, glossOverlap, eligibleModes } from './drills.tsx';
 import { stepsFor } from '../components/WordDrill.tsx';
 import type { Word } from '../types.ts';
 
@@ -107,6 +107,34 @@ describe('the meaning item is answerable and honest', () => {
         for (const other of byGloss.get(o) ?? []) expect(syn.has(key(other.term))).toBe(false);
       }
     }
+  });
+
+  it('never lets a synonym card\'s gloss into the pool, in either direction', () => {
+    // The draw above is random, so it caught *springen* · "to hurry" one run in
+    // forty (2026-12-14): *sich beeilen* shares the gloss of *eilen*, which
+    // *springen* lists, and is nobody's synonym itself. The pool is what the dice
+    // choose from, so sweep the pool and the answer is the same every run.
+    const key = (t: string) => t.replace(/^(der|die|das)\s+/i, '').trim().toLowerCase();
+    const byTerm = new Map<string, Word[]>(), listedBy = new Map<string, Word[]>();
+    for (const o of words) {
+      byTerm.set(key(o.term), [...(byTerm.get(key(o.term)) ?? []), o]);
+      for (const t of o.syn) listedBy.set(key(t), [...(listedBy.get(key(t)) ?? []), o]);
+    }
+    const leaks: string[] = [];
+    for (const w of SAMPLE) {
+      const syns = [...w.syn.flatMap((t) => byTerm.get(key(t)) ?? []), ...(listedBy.get(key(w.term)) ?? [])];
+      const banned = new Set(syns.filter((o) => o.id !== w.id).map((o) => o.en.trim().toLowerCase()));
+      if (!banned.size) continue;
+      for (const c of meaningPool(w)) {
+        if (banned.has(c.en.trim().toLowerCase())) leaks.push(`${w.term} · ${c.term} "${c.en}"`);
+      }
+    }
+    expect(leaks).toEqual([]);
+  });
+
+  it('keeps "to hurry" away from springen, whichever card carries it', () => {
+    const springen = words.find((w) => w.term === 'springen')!;
+    expect(meaningPool(springen).filter((w) => w.en === 'to hurry').map((w) => w.term)).toEqual([]);
   });
 });
 

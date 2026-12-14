@@ -777,22 +777,7 @@ export function MeaningItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
  *  whole corpus through it — the distractor rules below are the kind that hold
  *  for the first hundred words you try by hand and fail on the two hundredth. */
 export function meaningOptions(word: Word): { options: string[]; correct: number } {
-  // Two independent ways a "wrong" option can actually be right, and both have
-  // to be closed or the drill punishes a learner for knowing more than the card:
-  //
-  //   the English side  *das Auto* "car" against a distractor "the car"
-  //   the German side   *anfangen* "to start" against *beginnen* "to begin"
-  //
-  // `glossOverlap` closes the first by sharing a content word. It cannot close
-  // the second — "start" and "begin" have no token in common — so the corpus's
-  // own synonym field does, which is the only thing in the data that knows the
-  // two German words mean the same thing.
-  const syn = synKeys(word);
-  const same = WORDS.filter((w) => w.kind === 'word' && w.id !== word.id
-    && w.pos === word.pos && w.en
-    && !glossOverlap(w.en, word.en)
-    && !syn.has(canon(stripArticle(w.term)))
-    && !synKeys(w).has(canon(stripArticle(word.term))));
+  const same = meaningPool(word);
   // Same band first, so the options are four words a learner of this level could
   // plausibly confuse — not one A1 noun among three C2 ones.
   const near = same.filter((w) => w.level === word.level);
@@ -805,6 +790,48 @@ export function meaningOptions(word: Word): { options: string[]; correct: number
   return buildMC(word.en, distract);
 }
 
+/** The cards whose gloss may stand as a wrong answer to `word`. Exported so the
+ *  test can sweep the pool itself: the four options are a random draw from it,
+ *  and a test of the draw catches a bad candidate only when the dice pick it.
+ *
+ *  Two independent ways a "wrong" option can actually be right, and both have
+ *  to be closed or the drill punishes a learner for knowing more than the card:
+ *
+ *    the English side  *das Auto* "car" against a distractor "the car"
+ *    the German side   *anfangen* "to start" against *beginnen* "to begin"
+ *
+ *  `glossOverlap` closes the first by sharing a content word. It cannot close
+ *  the second — "start" and "begin" have no token in common — so the corpus's
+ *  own synonym field does, which is the only thing in the data that knows the
+ *  two German words mean the same thing.
+ *
+ *  **What a distractor offers is its gloss, not its card** *(2026-12-14)*. Dropping
+ *  the synonym cards was not enough: *springen* lists *eilen*, and *sich beeilen*
+ *  shares *eilen*'s gloss, "to hurry", without being anyone's synonym — so "to
+ *  hurry" still stood as a wrong answer to *springen*. Any card whose gloss is a
+ *  synonym card's gloss goes too, in both directions (LESSONS). Never relax this
+ *  to fill four options: a short question beats a wrong one. */
+export function meaningPool(word: Word): Word[] {
+  const syn = synKeys(word);
+  const self = termKey(word);
+  const isSyn = (w: Word) => syn.has(termKey(w)) || synKeys(w).has(self);
+  const synGloss = new Set<string>();
+  for (const w of WORDS) if (w.kind === 'word' && w.id !== word.id && w.en && isSyn(w)) synGloss.add(canon(w.en));
+  // Cheapest test first: the part of speech rules out most of the corpus.
+  return WORDS.filter((w) => w.pos === word.pos && w.kind === 'word' && w.id !== word.id && w.en
+    && !glossOverlap(w.en, word.en)
+    && !isSyn(w)
+    && !(synGloss.size && synGloss.has(canon(w.en))));
+}
+
+/** A headword keyed the way a synonym list compares it, built once per card. */
+function termKey(w: Word): string {
+  let k = TERM_KEYS.get(w);
+  if (k === undefined) TERM_KEYS.set(w, k = canon(stripArticle(w.term)));
+  return k;
+}
+const TERM_KEYS = new WeakMap<Word, string>();
+
 /** A card's synonyms, keyed the way a headword compares.
  *
  *  The field is written both ways round across the corpus — *der Name* lists
@@ -812,8 +839,13 @@ export function meaningOptions(word: Word): { options: string[]; correct: number
  *  back — so `meaningOptions` asks in both directions rather than trusting it to
  *  be symmetric. Articles are stripped because half the entries carry one. */
 function synKeys(w: Word): Set<string> {
-  return new Set(w.syn.map((t) => canon(stripArticle(t))));
+  let k = SYN_KEYS.get(w);
+  if (!k) SYN_KEYS.set(w, k = new Set(w.syn.map((t) => canon(stripArticle(t)))));
+  return k;
 }
+/** `meaningPool` asks every card for its synonyms twice per call; a card's `syn`
+ *  does not change after load, so each set is built once. */
+const SYN_KEYS = new WeakMap<Word, Set<string>>();
 
 /** Do two English glosses share a content word?
  *
@@ -827,12 +859,20 @@ export function glossOverlap(a: string, b: string): boolean {
   // the pair this has to catch, and a length cutoff of 3 let it through. The
   // function words are named in the list instead, which is the only way that
   // does not also throw away `go`, `do`, `be` and `eat`.
-  const words = (s: string) => new Set(
-    s.toLowerCase().split(/[^a-zäöüß]+/).filter((t) => t.length > 1 && !GLOSS_STOP.has(t)));
-  const A = words(a), B = words(b);
+  const A = glossTokens(a), B = glossTokens(b);
   for (const t of A) if (B.has(t)) return true;
   return false;
 }
+
+/** A gloss's content words, built once per gloss: a distractor pool compares the
+ *  answer against every card of its part of speech, on every item. */
+function glossTokens(s: string): Set<string> {
+  let t = GLOSS_TOKENS.get(s);
+  if (!t) GLOSS_TOKENS.set(s, t = new Set(
+    s.toLowerCase().split(/[^a-zäöüß]+/).filter((x) => x.length > 1 && !GLOSS_STOP.has(x))));
+  return t;
+}
+const GLOSS_TOKENS = new Map<string, Set<string>>();
 
 const GLOSS_STOP = new Set([
   'the', 'and', 'for', 'with', 'that', 'this', 'from', 'have', 'has', 'you', 'your',

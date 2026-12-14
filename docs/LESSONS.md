@@ -3487,3 +3487,16 @@ page and withholds their IPA, but it has no such check for nouns. `fetch-plurals
 it: it refused the plural because "homographs on one page disagree (Grosse vs Gros)".
 **Rule:** when the plural lookup reports disagreeing homographs, the IPA came from the
 same mixed page. State the IPA from the card's own entry.
+
+## A synonym was refused as a card and offered as a meaning *(added 2026-12-14)*
+
+The meaning drill drops any candidate that is a synonym card of the answer, in both
+directions. *springen* lists *eilen*, so *eilen* never stood beside it. But *sich
+beeilen* carries the same gloss, "to hurry", lists no synonyms and is listed by none,
+so "to hurry" still stood beside *springen* as a wrong answer, and a learner who knew
+the pair was marked wrong. The sweep that guards it caught this only now and then,
+because the distractors are drawn at random: CI failed one run in forty with nothing
+changed.
+**Rule:** what a distractor offers is its gloss, not its card. Exclude by the meaning
+a synonym carries. And test a random draw's pool, not the draw, or the test is a
+coin.
