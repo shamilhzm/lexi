@@ -123,7 +123,8 @@
 > *Plan: `docs/PATH-50K.md`, merged into `main` 2026-12-12. The target is about 30,000
 > cards, enough to recognise about 50,000 words (VISION, amended 2026-12-12). Phase 1
 > has started: 84 cards landed in two batches, 11,739 word cards once merged into `main`
-> (2026-12-12).*
+> (2026-12-12). Batches 3–24 went live on 2026-12-14: 13,497 word cards (`vocab.json`,
+> 2026-12-14).*
 >
 > 1. **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
 >    batches). Today `FOCUS.tuning` hides pace and retention, so every learner is on
@@ -142,9 +143,9 @@
 > 2. **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
 >    merge, 2026-12-12). This means per-register packs, a persisted list of packs with
 >    schedules (never drop a row), `detail/` and inflections by pack, and a `budget.ts`
->    ceiling per pack. **This now blocks item 9.** On `corpus/path-50k-main` the batches
->    stopped at 13,497 word cards with the pack at 471.9 of 480 KB, about 240 cards
->    short of the ceiling (build and budget, 2026-12-14). · L
+>    ceiling per pack. **This now blocks item 9.** The batches stopped at 13,497 word
+>    cards (live 2026-12-14) with the pack at 471.9 of 480 KB, about 240 cards short of
+>    the ceiling (build and budget, 2026-12-14). · L
 > 3. **Phase 0: home registers in Themen, not units.** The course homes every card at
 >    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
 > 4. **Three gate gaps that cost time on every batch:**
@@ -179,6 +180,23 @@
 >     Look each one up and repair it with an IPA row in `fix-authored`. Then find how
 >     they got there. The gate's `{{IPA}}`-line fix (LESSONS, 2026-12-12) reads no
 >     cached page differently, so the cause lies elsewhere. · S
+> 11. **The meaning drill can offer a synonym's gloss as a wrong answer.**
+>     `word-drill.test.ts` › "never offers a synonym of the answer as a wrong answer"
+>     failed once in a 40-round loop over its sample (2026-12-14), so CI fails now and
+>     then with nothing changed. *springen* lists *eilen* as a synonym, and
+>     `meaningOptions` (`src/views/drills.tsx`) drops the card *eilen*. But *sich
+>     beeilen*, at the same level, carries the same gloss, "to hurry", and gets
+>     through. Drop any candidate whose gloss is a synonym card's gloss, in both
+>     directions, without relaxing the rule to fill four options. Prove it with the
+>     same 40-round loop, run once and not committed. · S
+> 12. **The spelling normaliser rewrites the device *meter* as *metre*.** *ablesen*'s
+>     gloss had to be reworded around it (CHANGELOG, 2026-12-12, batch 7). Make it
+>     leave the device alone, or flag it rather than guess. Then check the shipped
+>     glosses and examples for a *metre* that means a device. · S
+> 13. **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
+>     «Ich leere den Briefkasten» is read as *leer*. Adding either verb needs the
+>     check *schrillen* needed: the verb must not take the adjective's forms (*leere*,
+>     *kühle*), and the adjective must not take the verb's. · S
 >
 > ---
 >
@@ -543,7 +561,10 @@
 >    Hause aus* resolved to *ausarbeiten* and *mach's gut* to *gutmachen*, so both
 >    cards were held back. Not decidable by the particle alone: *von X aus* is
 >    *ausgehen* in «Ich gehe von einem Erfolg aus». Needs a rule that knows the
->    circumposition and the fixed phrase, and both cards are owed when it lands. · M
+>    circumposition and the fixed phrase, and both cards are owed when it lands.
+>    Two more were held on 2026-12-13: *anspielen* took «Der Neuzugang spielte von
+>    Anfang an» (*von … an*), and *ausbessern* took «Das Ergebnis fiel besser aus»,
+>    where *besser* is the comparative. All four are owed when the rule lands. · M
 >
 > ---
 >

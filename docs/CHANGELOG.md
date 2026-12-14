@@ -59,7 +59,10 @@ the same two rejects. CI's checks passed in order before the push: typecheck, 12
 files, build, budget (boot pack 409.9 of 480 KB) and `validate --strict`. The live card
 pack carries the new cards.
 
-Batches after the deploy (on `corpus/path-50k-main`, not deployed):
+Batches after the deploy, on `corpus/path-50k-main`. **Batches 3–24 went live on
+2026-12-14** at the owner's yes: the branch merged production's `734817d` at
+`1118d97`, and CI's checks passed in order on a clean clone before the push.
+`version.json` names the deployed commit, the one that adds this paragraph.
 
 - **Batch 3:** 53 drafted from the ≥1 per million band below *Protagonist*, **52 landed**.
   - *im Nachhinein* was already a card.
