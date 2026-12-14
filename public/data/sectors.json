@@ -1,7 +1,7 @@
 [
   {
     "name": "Aesthetic Concepts",
-    "count": 13,
+    "count": 14,
     "levels": [
       "B1",
       "B2",
@@ -12,16 +12,17 @@
   },
   {
     "name": "Art & Sights",
-    "count": 2,
+    "count": 9,
     "levels": [
       "A1",
-      "B1"
+      "B1",
+      "C1"
     ],
     "group": "Arts, Media & Leisure"
   },
   {
     "name": "Arts and culture",
-    "count": 86,
+    "count": 95,
     "levels": [
       "A1",
       "A2",
@@ -34,7 +35,7 @@
   },
   {
     "name": "Entertainment & Media",
-    "count": 35,
+    "count": 37,
     "levels": [
       "A1",
       "A2",
@@ -57,7 +58,7 @@
   },
   {
     "name": "Festivals & customs",
-    "count": 58,
+    "count": 79,
     "levels": [
       "A2",
       "B1",
@@ -68,17 +69,18 @@
   },
   {
     "name": "Films & festivals",
-    "count": 21,
+    "count": 27,
     "levels": [
       "A2",
       "B1",
+      "B2",
       "C1"
     ],
     "group": "Arts, Media & Leisure"
   },
   {
     "name": "Free time",
-    "count": 94,
+    "count": 102,
     "levels": [
       "A1",
       "A2",
@@ -90,19 +92,20 @@
   },
   {
     "name": "Games",
-    "count": 82,
+    "count": 84,
     "levels": [
       "A1",
       "A2",
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "C2"
     ],
     "group": "Arts, Media & Leisure"
   },
   {
     "name": "Hobbies & leisure",
-    "count": 44,
+    "count": 48,
     "levels": [
       "A1",
       "A2",
@@ -114,7 +117,7 @@
   },
   {
     "name": "Intermediate descriptive adjectives",
-    "count": 52,
+    "count": 63,
     "levels": [
       "A2",
       "B1",
@@ -125,7 +128,7 @@
   },
   {
     "name": "Intermediate everyday verbs",
-    "count": 77,
+    "count": 86,
     "levels": [
       "A2",
       "B1",
@@ -136,16 +139,18 @@
   },
   {
     "name": "Leisure",
-    "count": 7,
+    "count": 10,
     "levels": [
       "A1",
-      "B1"
+      "B1",
+      "B2",
+      "C1"
     ],
     "group": "Arts, Media & Leisure"
   },
   {
     "name": "Literature",
-    "count": 36,
+    "count": 55,
     "levels": [
       "A2",
       "B1",
@@ -156,7 +161,7 @@
   },
   {
     "name": "Literature & Film",
-    "count": 17,
+    "count": 18,
     "levels": [
       "B1",
       "B2",
@@ -166,7 +171,7 @@
   },
   {
     "name": "Media",
-    "count": 11,
+    "count": 12,
     "levels": [
       "A1",
       "A2",
@@ -207,7 +212,7 @@
   },
   {
     "name": "Music & Theatre",
-    "count": 51,
+    "count": 81,
     "levels": [
       "A2",
       "B1",
@@ -229,7 +234,7 @@
   },
   {
     "name": "Taste & Judgement",
-    "count": 11,
+    "count": 33,
     "levels": [
       "A2",
       "B2",
@@ -240,7 +245,7 @@
   },
   {
     "name": "Visual Arts",
-    "count": 32,
+    "count": 47,
     "levels": [
       "A2",
       "B1",
@@ -273,7 +278,7 @@
   },
   {
     "name": "Academic Writing",
-    "count": 53,
+    "count": 62,
     "levels": [
       "A2",
       "B1",
@@ -285,7 +290,7 @@
   },
   {
     "name": "Argument & Thesis",
-    "count": 24,
+    "count": 35,
     "levels": [
       "B2",
       "C1",
@@ -305,9 +310,10 @@
   },
   {
     "name": "Being & Consciousness",
-    "count": 4,
+    "count": 5,
     "levels": [
       "B2",
+      "C1",
       "C2"
     ],
     "group": "Education & Language"
@@ -322,7 +328,7 @@
   },
   {
     "name": "Communication",
-    "count": 238,
+    "count": 266,
     "levels": [
       "A1",
       "A2",
@@ -353,8 +359,9 @@
   },
   {
     "name": "Critique & Rebuttal",
-    "count": 5,
+    "count": 10,
     "levels": [
+      "B2",
       "C1",
       "C2"
     ],
@@ -370,7 +377,7 @@
   },
   {
     "name": "Education",
-    "count": 81,
+    "count": 89,
     "levels": [
       "A1",
       "A2",
@@ -382,7 +389,7 @@
   },
   {
     "name": "Energy & Resources",
-    "count": 46,
+    "count": 62,
     "levels": [
       "B1",
       "B2",
@@ -401,8 +408,9 @@
   },
   {
     "name": "Idioms",
-    "count": 2,
+    "count": 25,
     "levels": [
+      "C1",
       "C2"
     ],
     "group": "Education & Language"
@@ -421,7 +429,7 @@
   },
   {
     "name": "Knowledge & Truth",
-    "count": 22,
+    "count": 28,
     "levels": [
       "B2",
       "C1",
@@ -458,15 +466,16 @@
   },
   {
     "name": "Languages & Multilingualism",
-    "count": 7,
+    "count": 8,
     "levels": [
-      "B1"
+      "B1",
+      "C1"
     ],
     "group": "Education & Language"
   },
   {
     "name": "Learning Languages",
-    "count": 23,
+    "count": 24,
     "levels": [
       "A1",
       "A2",
@@ -478,10 +487,11 @@
   },
   {
     "name": "Lifelong Learning",
-    "count": 10,
+    "count": 12,
     "levels": [
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Education & Language"
   },
@@ -535,7 +545,7 @@
   },
   {
     "name": "Oral Presentation",
-    "count": 9,
+    "count": 10,
     "levels": [
       "A2",
       "B1",
@@ -546,7 +556,7 @@
   },
   {
     "name": "Persuasion & Impact",
-    "count": 4,
+    "count": 11,
     "levels": [
       "C1",
       "C2"
@@ -564,7 +574,7 @@
   },
   {
     "name": "Question words",
-    "count": 10,
+    "count": 11,
     "levels": [
       "A1",
       "C1"
@@ -573,7 +583,7 @@
   },
   {
     "name": "Register & Style",
-    "count": 11,
+    "count": 14,
     "levels": [
       "A2",
       "B1",
@@ -585,7 +595,7 @@
   },
   {
     "name": "Rhetoric & Debate",
-    "count": 22,
+    "count": 24,
     "levels": [
       "B1",
       "C1",
@@ -603,7 +613,7 @@
   },
   {
     "name": "School",
-    "count": 31,
+    "count": 33,
     "levels": [
       "A1",
       "A2",
@@ -615,11 +625,12 @@
   },
   {
     "name": "School & Education System",
-    "count": 16,
+    "count": 20,
     "levels": [
       "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Education & Language"
   },
@@ -633,9 +644,10 @@
   },
   {
     "name": "Sources & Evidence",
-    "count": 3,
+    "count": 5,
     "levels": [
       "B1",
+      "C1",
       "C2"
     ],
     "group": "Education & Language"
@@ -675,7 +687,7 @@
   },
   {
     "name": "University & Studies",
-    "count": 16,
+    "count": 17,
     "levels": [
       "A1",
       "A2",
@@ -718,7 +730,7 @@
   },
   {
     "name": "Decisions",
-    "count": 18,
+    "count": 21,
     "levels": [
       "B1",
       "B2",
@@ -728,7 +740,7 @@
   },
   {
     "name": "Emotions",
-    "count": 257,
+    "count": 303,
     "levels": [
       "A1",
       "A2",
@@ -741,7 +753,7 @@
   },
   {
     "name": "Everyday Luck & Accidents",
-    "count": 33,
+    "count": 41,
     "levels": [
       "A2",
       "B1",
@@ -752,7 +764,7 @@
   },
   {
     "name": "Family",
-    "count": 64,
+    "count": 74,
     "levels": [
       "A1",
       "A2",
@@ -783,7 +795,7 @@
   },
   {
     "name": "Life Stages",
-    "count": 33,
+    "count": 35,
     "levels": [
       "A1",
       "A2",
@@ -796,7 +808,7 @@
   },
   {
     "name": "People",
-    "count": 43,
+    "count": 60,
     "levels": [
       "A1",
       "A2",
@@ -809,7 +821,7 @@
   },
   {
     "name": "Relationships",
-    "count": 86,
+    "count": 90,
     "levels": [
       "A1",
       "A2",
@@ -821,7 +833,7 @@
   },
   {
     "name": "Dining",
-    "count": 8,
+    "count": 9,
     "levels": [
       "A1",
       "A2",
@@ -831,7 +843,7 @@
   },
   {
     "name": "Food & drink",
-    "count": 208,
+    "count": 248,
     "levels": [
       "A1",
       "A2",
@@ -865,7 +877,7 @@
   },
   {
     "name": "Restaurant & Dining",
-    "count": 20,
+    "count": 22,
     "levels": [
       "A1",
       "A2",
@@ -890,7 +902,7 @@
   },
   {
     "name": "Ailments",
-    "count": 11,
+    "count": 16,
     "levels": [
       "A2",
       "B1",
@@ -901,7 +913,7 @@
   },
   {
     "name": "Body",
-    "count": 39,
+    "count": 45,
     "levels": [
       "A2",
       "B1",
@@ -921,7 +933,7 @@
   },
   {
     "name": "Body & health",
-    "count": 109,
+    "count": 112,
     "levels": [
       "A1",
       "A2",
@@ -934,7 +946,7 @@
   },
   {
     "name": "Body parts",
-    "count": 26,
+    "count": 29,
     "levels": [
       "A2",
       "B1",
@@ -954,17 +966,18 @@
   },
   {
     "name": "Doctor & Pharmacy",
-    "count": 4,
+    "count": 7,
     "levels": [
       "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Health & Body"
   },
   {
     "name": "Doctor & patient",
-    "count": 15,
+    "count": 17,
     "levels": [
       "A2",
       "B1",
@@ -975,7 +988,7 @@
   },
   {
     "name": "Health",
-    "count": 129,
+    "count": 159,
     "levels": [
       "A1",
       "A2",
@@ -987,7 +1000,7 @@
   },
   {
     "name": "Health & Prevention",
-    "count": 27,
+    "count": 30,
     "levels": [
       "B1",
       "B2",
@@ -997,7 +1010,7 @@
   },
   {
     "name": "Medical Treatment",
-    "count": 12,
+    "count": 15,
     "levels": [
       "A2",
       "B1",
@@ -1009,7 +1022,7 @@
   },
   {
     "name": "Mental health concepts",
-    "count": 60,
+    "count": 66,
     "levels": [
       "B1",
       "B2",
@@ -1029,7 +1042,7 @@
   },
   {
     "name": "Sport",
-    "count": 162,
+    "count": 220,
     "levels": [
       "A1",
       "A2",
@@ -1070,7 +1083,7 @@
   },
   {
     "name": "Water sports",
-    "count": 7,
+    "count": 11,
     "levels": [
       "A2",
       "B1",
@@ -1081,13 +1094,14 @@
   },
   {
     "name": "Everyday Life",
-    "count": 45,
+    "count": 90,
     "levels": [
       "A1",
       "A2",
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "C2"
     ],
     "group": "Home & Daily Life"
   },
@@ -1113,7 +1127,7 @@
   },
   {
     "name": "Home",
-    "count": 261,
+    "count": 278,
     "levels": [
       "A1",
       "A2",
@@ -1148,10 +1162,11 @@
   },
   {
     "name": "Living & City Life",
-    "count": 7,
+    "count": 9,
     "levels": [
       "A2",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Home & Daily Life"
   },
@@ -1165,15 +1180,17 @@
   },
   {
     "name": "Location",
-    "count": 1,
+    "count": 3,
     "levels": [
-      "A2"
+      "A2",
+      "B2",
+      "C1"
     ],
     "group": "Home & Daily Life"
   },
   {
     "name": "Real Estate & Moving",
-    "count": 39,
+    "count": 44,
     "levels": [
       "A2",
       "B1",
@@ -1185,17 +1202,18 @@
   },
   {
     "name": "The Building",
-    "count": 6,
+    "count": 22,
     "levels": [
       "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Home & Daily Life"
   },
   {
     "name": "Urban Planning & Future",
-    "count": 21,
+    "count": 27,
     "levels": [
       "B1",
       "B2",
@@ -1205,7 +1223,7 @@
   },
   {
     "name": "Urban life",
-    "count": 61,
+    "count": 68,
     "levels": [
       "A1",
       "A2",
@@ -1218,31 +1236,33 @@
   },
   {
     "name": "Abstract",
-    "count": 183,
+    "count": 293,
     "levels": [
       "A1",
       "A2",
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "C2"
     ],
     "group": "Language Building Blocks"
   },
   {
     "name": "Adjectives",
-    "count": 726,
+    "count": 758,
     "levels": [
       "A1",
       "A2",
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "C2"
     ],
     "group": "Language Building Blocks"
   },
   {
     "name": "Adverbs",
-    "count": 292,
+    "count": 304,
     "levels": [
       "A1",
       "A2",
@@ -1275,7 +1295,7 @@
   },
   {
     "name": "Colours",
-    "count": 34,
+    "count": 36,
     "levels": [
       "A1",
       "A2",
@@ -1287,7 +1307,7 @@
   },
   {
     "name": "Connectors",
-    "count": 77,
+    "count": 84,
     "levels": [
       "A1",
       "A2",
@@ -1395,7 +1415,7 @@
   },
   {
     "name": "Numbers",
-    "count": 89,
+    "count": 102,
     "levels": [
       "A1",
       "A2",
@@ -1407,7 +1427,7 @@
   },
   {
     "name": "Opinion",
-    "count": 65,
+    "count": 83,
     "levels": [
       "A2",
       "B1",
@@ -1418,7 +1438,7 @@
   },
   {
     "name": "Spatial relations",
-    "count": 84,
+    "count": 97,
     "levels": [
       "A1",
       "A2",
@@ -1430,7 +1450,7 @@
   },
   {
     "name": "Time",
-    "count": 123,
+    "count": 151,
     "levels": [
       "A1",
       "A2",
@@ -1443,7 +1463,7 @@
   },
   {
     "name": "Animals",
-    "count": 97,
+    "count": 125,
     "levels": [
       "A2",
       "B1",
@@ -1455,7 +1475,7 @@
   },
   {
     "name": "Climate Change",
-    "count": 25,
+    "count": 30,
     "levels": [
       "B1",
       "B2",
@@ -1465,7 +1485,7 @@
   },
   {
     "name": "Environment",
-    "count": 54,
+    "count": 64,
     "levels": [
       "A2",
       "B1",
@@ -1477,16 +1497,17 @@
   },
   {
     "name": "Environment & Science",
-    "count": 5,
+    "count": 7,
     "levels": [
       "A2",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Nature & Environment"
   },
   {
     "name": "Farm",
-    "count": 38,
+    "count": 53,
     "levels": [
       "A2",
       "B1",
@@ -1497,7 +1518,7 @@
   },
   {
     "name": "Landscape & nature",
-    "count": 54,
+    "count": 89,
     "levels": [
       "A2",
       "B1",
@@ -1526,7 +1547,7 @@
   },
   {
     "name": "Sustainability Policy",
-    "count": 8,
+    "count": 9,
     "levels": [
       "B2",
       "C1"
@@ -1545,17 +1566,19 @@
   },
   {
     "name": "Weather",
-    "count": 6,
+    "count": 16,
     "levels": [
       "A1",
       "A2",
-      "B1"
+      "B1",
+      "B2",
+      "C1"
     ],
     "group": "Nature & Environment"
   },
   {
     "name": "Weather & nature",
-    "count": 63,
+    "count": 66,
     "levels": [
       "A1",
       "A2",
@@ -1567,7 +1590,7 @@
   },
   {
     "name": "Weather conditions",
-    "count": 76,
+    "count": 83,
     "levels": [
       "A1",
       "A2",
@@ -1579,12 +1602,13 @@
   },
   {
     "name": "Weather report",
-    "count": 9,
+    "count": 13,
     "levels": [
       "A1",
       "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Nature & Environment"
   },
@@ -1598,7 +1622,7 @@
   },
   {
     "name": "Clothing",
-    "count": 75,
+    "count": 84,
     "levels": [
       "A1",
       "A2",
@@ -1610,17 +1634,19 @@
   },
   {
     "name": "Materials",
-    "count": 3,
+    "count": 8,
     "levels": [
       "A1",
       "A2",
-      "B1"
+      "B1",
+      "B2",
+      "C1"
     ],
     "group": "Shopping & Clothing"
   },
   {
     "name": "Objects & Materials",
-    "count": 62,
+    "count": 71,
     "levels": [
       "A1",
       "A2",
@@ -1633,23 +1659,25 @@
   },
   {
     "name": "Shopping & Quantities",
-    "count": 6,
+    "count": 25,
     "levels": [
       "A1",
       "B1",
+      "B2",
       "C1"
     ],
     "group": "Shopping & Clothing"
   },
   {
     "name": "Administration",
-    "count": 149,
+    "count": 172,
     "levels": [
       "A1",
       "A2",
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "C2"
     ],
     "group": "Society & Politics"
   },
@@ -1664,19 +1692,21 @@
   },
   {
     "name": "Civic Courage",
-    "count": 13,
+    "count": 16,
     "levels": [
       "B1",
+      "B2",
       "C1"
     ],
     "group": "Society & Politics"
   },
   {
     "name": "Civic Engagement",
-    "count": 2,
+    "count": 4,
     "levels": [
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Society & Politics"
   },
@@ -1692,18 +1722,19 @@
   },
   {
     "name": "Cultural Identity",
-    "count": 35,
+    "count": 38,
     "levels": [
       "A2",
       "B1",
       "B2",
-      "C1"
+      "C1",
+      "C2"
     ],
     "group": "Society & Politics"
   },
   {
     "name": "Democratic Structures",
-    "count": 25,
+    "count": 30,
     "levels": [
       "C1",
       "C2"
@@ -1712,9 +1743,10 @@
   },
   {
     "name": "Demographic Change",
-    "count": 9,
+    "count": 13,
     "levels": [
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Society & Politics"
   },
@@ -1730,7 +1762,7 @@
   },
   {
     "name": "Elections",
-    "count": 30,
+    "count": 36,
     "levels": [
       "A1",
       "B1",
@@ -1741,7 +1773,7 @@
   },
   {
     "name": "Emigration & immigration",
-    "count": 15,
+    "count": 17,
     "levels": [
       "B1",
       "B2",
@@ -1751,7 +1783,7 @@
   },
   {
     "name": "Ethical Concepts",
-    "count": 3,
+    "count": 5,
     "levels": [
       "C1",
       "C2"
@@ -1789,8 +1821,9 @@
   },
   {
     "name": "Global Challenges",
-    "count": 5,
+    "count": 6,
     "levels": [
+      "B2",
       "C1",
       "C2"
     ],
@@ -1818,7 +1851,7 @@
   },
   {
     "name": "Identity",
-    "count": 19,
+    "count": 22,
     "levels": [
       "A1",
       "B1",
@@ -1853,7 +1886,7 @@
   },
   {
     "name": "Legal Terms",
-    "count": 274,
+    "count": 369,
     "levels": [
       "A2",
       "B1",
@@ -1873,7 +1906,7 @@
   },
   {
     "name": "Migration & Integration",
-    "count": 43,
+    "count": 46,
     "levels": [
       "A1",
       "A2",
@@ -1885,7 +1918,7 @@
   },
   {
     "name": "Military concepts",
-    "count": 107,
+    "count": 140,
     "levels": [
       "B1",
       "B2",
@@ -1896,15 +1929,17 @@
   },
   {
     "name": "Moral Judgements",
-    "count": 2,
+    "count": 28,
     "levels": [
+      "B2",
+      "C1",
       "C2"
     ],
     "group": "Society & Politics"
   },
   {
     "name": "News Media",
-    "count": 94,
+    "count": 131,
     "levels": [
       "A2",
       "B1",
@@ -1915,7 +1950,7 @@
   },
   {
     "name": "Political Language",
-    "count": 6,
+    "count": 42,
     "levels": [
       "C1",
       "C2"
@@ -1934,7 +1969,7 @@
   },
   {
     "name": "Politics",
-    "count": 192,
+    "count": 253,
     "levels": [
       "A2",
       "B1",
@@ -1946,7 +1981,7 @@
   },
   {
     "name": "Politics & History",
-    "count": 64,
+    "count": 86,
     "levels": [
       "B1",
       "B2",
@@ -1957,7 +1992,7 @@
   },
   {
     "name": "Politics & Society",
-    "count": 10,
+    "count": 19,
     "levels": [
       "B1",
       "B2",
@@ -1967,7 +2002,7 @@
   },
   {
     "name": "Populism & Media",
-    "count": 10,
+    "count": 11,
     "levels": [
       "C1"
     ],
@@ -1987,7 +2022,7 @@
   },
   {
     "name": "Power & Authority",
-    "count": 8,
+    "count": 12,
     "levels": [
       "C1",
       "C2"
@@ -1996,7 +2031,7 @@
   },
   {
     "name": "Religion",
-    "count": 49,
+    "count": 73,
     "levels": [
       "B1",
       "B2",
@@ -2024,7 +2059,7 @@
   },
   {
     "name": "Responsibility & Guilt",
-    "count": 6,
+    "count": 7,
     "levels": [
       "B1",
       "B2",
@@ -2035,7 +2070,7 @@
   },
   {
     "name": "Rules & Etiquette",
-    "count": 23,
+    "count": 25,
     "levels": [
       "B1",
       "B2",
@@ -2053,16 +2088,17 @@
   },
   {
     "name": "Social Engagement",
-    "count": 9,
+    "count": 12,
     "levels": [
       "A2",
-      "B1"
+      "B1",
+      "C1"
     ],
     "group": "Society & Politics"
   },
   {
     "name": "Social life",
-    "count": 89,
+    "count": 106,
     "levels": [
       "A1",
       "A2",
@@ -2074,7 +2110,7 @@
   },
   {
     "name": "Society",
-    "count": 201,
+    "count": 233,
     "levels": [
       "A1",
       "A2",
@@ -2087,7 +2123,7 @@
   },
   {
     "name": "Society & Politics",
-    "count": 37,
+    "count": 42,
     "levels": [
       "B1",
       "B2",
@@ -2097,7 +2133,7 @@
   },
   {
     "name": "Values & Norms",
-    "count": 58,
+    "count": 74,
     "levels": [
       "A2",
       "B1",
@@ -2109,7 +2145,7 @@
   },
   {
     "name": "Volunteering",
-    "count": 11,
+    "count": 13,
     "levels": [
       "A2",
       "B1",
@@ -2149,7 +2185,7 @@
   },
   {
     "name": "Digital World & Technology",
-    "count": 19,
+    "count": 34,
     "levels": [
       "A2",
       "B1",
@@ -2160,7 +2196,7 @@
   },
   {
     "name": "Science",
-    "count": 12,
+    "count": 49,
     "levels": [
       "A2",
       "B2",
@@ -2179,7 +2215,7 @@
   },
   {
     "name": "Science & Technology",
-    "count": 56,
+    "count": 66,
     "levels": [
       "B1",
       "B2",
@@ -2203,7 +2239,7 @@
   },
   {
     "name": "Social Networks",
-    "count": 24,
+    "count": 25,
     "levels": [
       "A2",
       "B1",
@@ -2214,7 +2250,7 @@
   },
   {
     "name": "Technology",
-    "count": 184,
+    "count": 191,
     "levels": [
       "A1",
       "A2",
@@ -2226,31 +2262,34 @@
   },
   {
     "name": "Technology & Devices",
-    "count": 28,
+    "count": 32,
     "levels": [
       "A1",
       "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Tech & Science"
   },
   {
     "name": "Accommodation",
-    "count": 16,
+    "count": 17,
     "levels": [
       "A1",
       "A2",
       "B1",
+      "B2",
       "C1"
     ],
     "group": "Travel & Transport"
   },
   {
     "name": "Around Town",
-    "count": 2,
+    "count": 3,
     "levels": [
-      "A2"
+      "A2",
+      "C1"
     ],
     "group": "Travel & Transport"
   },
@@ -2264,11 +2303,12 @@
   },
   {
     "name": "City & Directions",
-    "count": 5,
+    "count": 8,
     "levels": [
       "A1",
       "A2",
-      "B1"
+      "B1",
+      "B2"
     ],
     "group": "Travel & Transport"
   },
@@ -2282,16 +2322,17 @@
   },
   {
     "name": "City sightseeing",
-    "count": 12,
+    "count": 13,
     "levels": [
       "A2",
-      "B1"
+      "B1",
+      "C1"
     ],
     "group": "Travel & Transport"
   },
   {
     "name": "Countries",
-    "count": 125,
+    "count": 140,
     "levels": [
       "A1",
       "A2",
@@ -2362,7 +2403,7 @@
   },
   {
     "name": "Healthcare System",
-    "count": 15,
+    "count": 23,
     "levels": [
       "B1",
       "B2",
@@ -2390,16 +2431,18 @@
   },
   {
     "name": "Sightseeing",
-    "count": 2,
+    "count": 4,
     "levels": [
       "A2",
-      "B1"
+      "B1",
+      "B2",
+      "C1"
     ],
     "group": "Travel & Transport"
   },
   {
     "name": "Studies & Training",
-    "count": 5,
+    "count": 6,
     "levels": [
       "B1",
       "B2"
@@ -2408,7 +2451,7 @@
   },
   {
     "name": "Town & travel",
-    "count": 116,
+    "count": 117,
     "levels": [
       "A1",
       "A2",
@@ -2420,7 +2463,7 @@
   },
   {
     "name": "Transport & Mobility",
-    "count": 122,
+    "count": 169,
     "levels": [
       "A1",
       "A2",
@@ -2432,7 +2475,7 @@
   },
   {
     "name": "Travel",
-    "count": 68,
+    "count": 82,
     "levels": [
       "A1",
       "A2",
@@ -2444,7 +2487,7 @@
   },
   {
     "name": "Travel & Transport",
-    "count": 25,
+    "count": 26,
     "levels": [
       "A2",
       "B1",
@@ -2464,7 +2507,7 @@
   },
   {
     "name": "Academic Work",
-    "count": 38,
+    "count": 40,
     "levels": [
       "A2",
       "B1",
@@ -2475,7 +2518,7 @@
   },
   {
     "name": "Advertising & Consumption",
-    "count": 30,
+    "count": 31,
     "levels": [
       "A2",
       "B1",
@@ -2503,7 +2546,7 @@
   },
   {
     "name": "Applying for Jobs",
-    "count": 16,
+    "count": 17,
     "levels": [
       "B1",
       "B2",
@@ -2514,7 +2557,7 @@
   },
   {
     "name": "At the bank",
-    "count": 33,
+    "count": 34,
     "levels": [
       "A2",
       "B1",
@@ -2526,17 +2569,18 @@
   },
   {
     "name": "Bank & Money",
-    "count": 6,
+    "count": 7,
     "levels": [
       "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
     "group": "Work & Economy"
   },
   {
     "name": "Business & Workplace",
-    "count": 148,
+    "count": 182,
     "levels": [
       "A2",
       "B1",
@@ -2558,7 +2602,7 @@
   },
   {
     "name": "Business Ethics",
-    "count": 18,
+    "count": 19,
     "levels": [
       "B2",
       "C1"
@@ -2603,7 +2647,7 @@
   },
   {
     "name": "Economy & Markets",
-    "count": 94,
+    "count": 134,
     "levels": [
       "A1",
       "A2",
@@ -2625,7 +2669,7 @@
   },
   {
     "name": "Finance & Taxes",
-    "count": 30,
+    "count": 42,
     "levels": [
       "B1",
       "B2",
@@ -2635,7 +2679,7 @@
   },
   {
     "name": "Financial Markets",
-    "count": 61,
+    "count": 63,
     "levels": [
       "B1",
       "B2",
@@ -2672,7 +2716,7 @@
   },
   {
     "name": "Leadership & Teamwork",
-    "count": 17,
+    "count": 18,
     "levels": [
       "B2",
       "C1"
@@ -2681,7 +2725,7 @@
   },
   {
     "name": "Money & shopping",
-    "count": 120,
+    "count": 125,
     "levels": [
       "A1",
       "A2",
@@ -2715,7 +2759,7 @@
   },
   {
     "name": "Personal finance",
-    "count": 65,
+    "count": 69,
     "levels": [
       "A2",
       "B1",
@@ -2746,7 +2790,7 @@
   },
   {
     "name": "Work",
-    "count": 187,
+    "count": 190,
     "levels": [
       "A1",
       "A2",
@@ -2758,7 +2802,7 @@
   },
   {
     "name": "Work & Colleagues",
-    "count": 15,
+    "count": 16,
     "levels": [
       "A2",
       "B1",
@@ -2801,7 +2845,7 @@
   },
   {
     "name": "Working Life",
-    "count": 22,
+    "count": 44,
     "levels": [
       "A2",
       "B1",

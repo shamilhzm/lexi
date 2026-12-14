@@ -5,8 +5,9 @@
 // "Miscellaneous" sector. sectors.json is then recomputed from the merged corpus
 // so counts/levels stay accurate.
 import { readFileSync } from 'node:fs';
-import { DEFAULT_FIELD, DEFAULT_GROUP } from './config.ts';
-import { LEVELS, lemmaKey, fileExists } from './lib.ts';
+import { pathToFileURL } from 'node:url';
+import { DEFAULT_FIELD, DEFAULT_GROUP, PATHS } from './config.ts';
+import { LEVELS, lemmaKey, fileExists, loadCorpus, loadSectors, writeJSON } from './lib.ts';
 import type { Word, SectorMeta } from '../../src/types.ts';
 
 /** lemma → curated sector name, from an optional `lemma<TAB>field` file. */
@@ -85,4 +86,32 @@ export function rebuildSectors(corpus: Word[], prior: SectorMeta[]): SectorMeta[
   }
   out.sort((x, y) => (x.group < y.group ? -1 : x.group > y.group ? 1 : x.name < y.name ? -1 : x.name > y.name ? 1 : 0));
   return out;
+}
+
+/** Sectors whose stored count or level list is not the corpus's. `authoring:new`
+ *  added cards for a month without rebuilding the file, and 158 of 274 drifted
+ *  (2026-12-14). The app derives both at load (`src/data/index.ts`), so nothing on
+ *  screen showed it; `validate --strict` now does. */
+export function staleSectors(corpus: Word[], stored: SectorMeta[]): string[] {
+  const next = new Map(rebuildSectors(corpus, stored).map((s) => [s.name, s]));
+  const out: string[] = [];
+  for (const s of stored) {
+    const n = next.get(s.name);
+    if (!n) out.push(`${s.name} (no cards)`);
+    else if (n.count !== s.count || n.levels.join() !== s.levels.join()) out.push(s.name);
+  }
+  for (const name of next.keys()) if (!stored.some((s) => s.name === name)) out.push(`${name} (missing)`);
+  return out;
+}
+
+// `npm run corpus:sectors` rebuilds the file from vocab.json: report, then --write.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const corpus = loadCorpus(PATHS.vocab);
+  const stored = loadSectors(PATHS.sectors);
+  const stale = staleSectors(corpus, stored);
+  console.log(`${stale.length} of ${stored.length} sectors differ from the corpus${stale.length ? `: ${stale.slice(0, 5).join(', ')}${stale.length > 5 ? '…' : ''}` : ''}`);
+  if (process.argv.includes('--write') && stale.length) {
+    writeJSON(PATHS.sectors, rebuildSectors(corpus, stored));
+    console.log(`✓ wrote ${PATHS.sectors}`);
+  } else if (stale.length) console.log('(dry run — pass --write to apply)');
 }

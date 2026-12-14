@@ -20,6 +20,7 @@ const IPA_ABSENT = new Set(
   (fileExists('scripts/corpus/ipa-absent.tsv') ? readFileSync('scripts/corpus/ipa-absent.tsv', 'utf8') : '')
     .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')[0]));
 import { findFormCollisions, pairKey, FORM_RULINGS } from './form-rulings.ts';
+import { staleSectors } from './sectors.ts';
 import { parseRulings } from '../authoring/verify.ts';
 import { pluralForm, type Matcher } from '../../src/lib/matcher.ts';
 import { conjugate, canConjugate } from '../../src/lib/conjugate.ts';
@@ -470,6 +471,12 @@ async function main() {
       if (dead.length) allErrors.push({ id: 'freq.json', msg: `${dead.length} rank(s) on cards that no longer exist (${dead.slice(0, 3).join(', ')}…) — run corpus:freq` });
     }
   }
+
+  // sectors.json stores each sector's count and levels. The app derives both at load,
+  // but the scripts read the file, and `authoring:new` left 158 of 274 stale
+  // (2026-12-14). Fix: npm run corpus:sectors -- --write.
+  const staleS = staleSectors(full, sectors);
+  if (staleS.length) allErrors.push({ id: 'sectors.json', msg: `${staleS.length} sector(s) differ from the corpus (${staleS.slice(0, 3).join(', ')}…) — run corpus:sectors -- --write` });
 
   // transfer.json (VISION, *The transfer line*) is the fifth file that names a card,
   // by term rather than id so a relevel leaves it alone. A rename or a merge still

@@ -19,7 +19,8 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PATHS } from '../corpus/config.ts';
-import { loadCorpus, writeJSON } from '../corpus/lib.ts';
+import { loadCorpus, loadSectors, writeJSON } from '../corpus/lib.ts';
+import { rebuildSectors } from '../corpus/sectors.ts';
 import { attestedForms, KAIKKI } from '../corpus/attested.ts';
 import { verifyAll, loadRulings, type Candidate } from './verify.ts';
 import type { Word } from '../../src/types.ts';
@@ -115,6 +116,8 @@ if (clash.length) {
 
 const next: Word[] = [...corpus, ...ok.map((v) => v.card!)];
 writeJSON(PATHS.vocab, next);
-console.log(`\n✓ ${corpus.length} → ${next.length} cards`);
+// The sector counts and level lists move with every card added (validate checks).
+writeJSON(PATHS.sectors, rebuildSectors(next, loadSectors(PATHS.sectors)));
+console.log(`\n✓ ${corpus.length} → ${next.length} cards; sectors.json rebuilt`);
 console.log('  Next: npm run corpus:split && npm run corpus:validate && npm test');
 if (bad.length) process.exit(1);
