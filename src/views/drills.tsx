@@ -942,6 +942,41 @@ export function RecallItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
 // Three of these apply to every card — meaning, reverse, cloze — which is what
 // takes the floor from one exercise to three.
 
+/** The German words that may stand as a wrong answer to `word`'s gloss.
+ *
+ *  A distractor is wrong only if it cannot mean the gloss. It can if its own gloss
+ *  shares a content word (`glossOverlap`), if it is a synonym of the answer, or if
+ *  it is a synonym of *another* card with the same gloss: *springen* lists *eilen*,
+ *  "to hurry", so it is a right answer to "to hurry" whether the card asked is
+ *  *eilen* or *sich beeilen*. Synonyms are asked in both directions, as in
+ *  `meaningPool` (2026-12-14: this pool asked only the answer's own list). */
+export function reversePool(word: Word): Word[] {
+  const sameGloss = cardsByGloss().get(canon(word.en)) ?? [word];
+  const keys = new Set(sameGloss.map(termKey));
+  const lists = sameGloss.map(synKeys);
+  const listsMe = (w: Word) => { for (const k of synKeys(w)) if (keys.has(k)) return true; return false; };
+  const isSyn = (w: Word) => lists.some((l) => l.has(termKey(w))) || listsMe(w);
+  return WORDS.filter((w) => w.pos === word.pos && w.kind === 'word' && w.id !== word.id && w.en
+    && !glossOverlap(w.en, word.en) && !isSyn(w));
+}
+
+/** Word cards by their gloss, rebuilt when the lexicon grows (`WORDS` is replaced or
+ *  appended to at load, never edited in place). */
+function cardsByGloss(): Map<string, Word[]> {
+  if (!BY_GLOSS || BY_GLOSS.from !== WORDS || BY_GLOSS.len !== WORDS.length) {
+    const map = new Map<string, Word[]>();
+    for (const w of WORDS) {
+      if (w.kind !== 'word' || !w.en) continue;
+      const k = canon(w.en);
+      const list = map.get(k);
+      if (list) list.push(w); else map.set(k, [w]);
+    }
+    BY_GLOSS = { from: WORDS, len: WORDS.length, map };
+  }
+  return BY_GLOSS.map;
+}
+let BY_GLOSS: { from: Word[]; len: number; map: Map<string, Word[]> } | null = null;
+
 /** English in, German out, as a choice. The recognition half of `recall`.
  *
  *  Distinct from `recall` and deliberately duplicated in direction: recall is
@@ -950,8 +985,7 @@ export function RecallItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
  *  from four has no such cost, so it can run on a word met a minute ago. */
 export function ReverseItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
   const mc = useMemo(() => {
-    const same = WORDS.filter((w) => w.kind === 'word' && w.id !== word.id && w.pos === word.pos
-      && !glossOverlap(w.en, word.en) && !synKeys(word).has(canon(stripArticle(w.term))));
+    const same = reversePool(word);
     const near = same.filter((w) => w.level === word.level);
     // `shownTerm` on the options as on every headword: `+ A` is notation, and an
     // option that carries it among three that do not is answerable by its shape.

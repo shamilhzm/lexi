@@ -9,7 +9,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { registerWords } from '../data/index.ts';
 import { resetSurfaceIndex } from '../lib/surface.ts';
-import { meaningOptions, meaningPool, glossOverlap, eligibleModes } from './drills.tsx';
+import { meaningOptions, meaningPool, reversePool, glossOverlap, eligibleModes } from './drills.tsx';
 import { stepsFor } from '../components/WordDrill.tsx';
 import type { Word } from '../types.ts';
 
@@ -130,6 +130,27 @@ describe('the meaning item is answerable and honest', () => {
       }
     }
     expect(leaks).toEqual([]);
+  });
+
+  it('never offers, for a gloss, a German word the corpus says means it', () => {
+    // The reverse drill: "to hurry" in, four German words out. *springen* lists
+    // *eilen*, so it is a right answer to "to hurry" for *eilen* and *sich beeilen*
+    // alike, and the pool asked only the answer's own synonym list (2026-12-14).
+    const key = (t: string) => t.replace(/^(der|die|das)\s+/i, '').trim().toLowerCase();
+    const byGloss = new Map<string, Word[]>();
+    for (const o of words) byGloss.set(o.en.toLowerCase(), [...(byGloss.get(o.en.toLowerCase()) ?? []), o]);
+    const leaks: string[] = [];
+    for (const w of SAMPLE) {
+      const same = byGloss.get(w.en.toLowerCase()) ?? [w];
+      const terms = new Set(same.map((o) => key(o.term)));
+      const lists = same.flatMap((o) => o.syn.map(key));
+      for (const c of reversePool(w)) {
+        if (lists.includes(key(c.term)) || c.syn.some((t) => terms.has(key(t)))) leaks.push(`"${w.en}" · ${c.term}`);
+      }
+    }
+    expect(leaks).toEqual([]);
+    const beeilen = words.find((w) => w.term === 'sich beeilen')!;
+    expect(reversePool(beeilen).map((w) => w.term)).not.toContain('springen');
   });
 
   it('keeps "to hurry" away from springen, whichever card carries it', () => {
