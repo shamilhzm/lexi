@@ -4,6 +4,71 @@
 two docs disagree, this one decides; when this one is wrong, change it here first and
 let the others follow.
 
+## Contents
+
+- [What holds today](#what-holds-today)
+- [The goal, in one sentence](#the-goal-in-one-sentence)
+- [The 2026-09-05 refocus, and the ruling that did the cutting](#the-2026-09-05-refocus-and-the-ruling-that-did-the-cutting)
+- [The six commitments](#the-six-commitments)
+- [The multilingual arc](#the-multilingual-arc)
+- [What Lexi refuses](#what-lexi-refuses)
+- [Two layers, and they never wear the same chrome](#two-layers-and-they-never-wear-the-same-chrome-2026-09-05)
+- [The gesture grammar](#the-gesture-grammar-2026-09-06)
+- [Settled decisions](#settled-decisions)
+- [Six questions, ruled](#six-questions-ruled-2026-09-09)
+- [Open decisions — the honest list](#open-decisions--the-honest-list)
+- [How the docs serve this](#how-the-docs-serve-this)
+- [Superseded decisions](#superseded-decisions)
+
+## What holds today
+
+*A map, not a ruling. Each line names the section that rules it, and the section wins if
+the two ever differ.*
+
+- **Lexi teaches German words.** A drill tests a property of the word, never a rule of the
+  language. A film may explain a rule and never grades.
+  ([The vocabulary ruling](#the-2026-09-05-refocus-and-the-ruling-that-did-the-cutting);
+  refusal *Drilling grammar*; *The course returns, as films*.)
+- **The front door is a feed, and there is no home screen.** One word per screen, nothing
+  in it grades, and the bookmark is the instruction.
+  ([There is no home screen](#there-is-no-home-screen-and-the-front-door-is-a-feed);
+  refusals *A home screen* and *Grading the feed*.)
+- **Only a deliberate answer writes FSRS.** Films, chapters, the writing task, a unit's
+  test, Prüfung, Jetzt, Wortbau and the daily brief never do. In the course, only the
+  lessons do. (*The course becomes a place to stay*; *The exam room returns*.)
+- **Exams guide the progression and are never the goal.** No exam date ranks work, and
+  Lexi does not answer *am I ready*. (*The exams guide the progression*; Track E #10.)
+- **The course** is 66 units from A1 to C2, each with a film, a chapter, lessons, a
+  writing task and a test, and every card has one home unit. C1 is one line through
+  Kern, Beruf and Hochschule. (*The course becomes a place to stay*.)
+- **Prüfung** holds tests generated from the cards and papers in the telc/Goethe format,
+  sat without Hören. (*The exam room returns, and Lexi is silent*.)
+- **Lexi is silent** until an open-source German voice exists. Two synthesized tones mark
+  a checked answer. (Refusal *A closed voice*; *Two tones*.)
+- **A card and a dictionary entry never wear the same chrome.** The corpus grows toward
+  about 30,000 verified cards, and the lexicon answers the rest.
+  ([Two layers](#two-layers-and-they-never-wear-the-same-chrome-2026-09-05).)
+- **One horizontal axis, with the word at the centre.**
+  ([The gesture grammar](#the-gesture-grammar-2026-09-06).)
+- **Nothing runs off the device.** No server, no LLM code. A model returns only as an
+  open one on the learner's device, and switching one on is a Reserved matter.
+  (*Built for open models*; *Die Welt heute*; open decision 1.)
+- **The daily brief** is German Wikipedia's news box, read in the German its editors
+  wrote, never machine-translated. (*Die Welt heute*.)
+- **The feed's two other slots:** Jetzt tells the time as a German says it, with
+  regional German beside the standard, and Wortbau builds a compound from hand-picked
+  rows. (*The feed knows what time it is*; *Regional German beside the standard*;
+  *Wortbau*.)
+- **A card says what its word has to do with English**, and that line is shown, never
+  drilled. (*The transfer line*.)
+- **The web is the product.** A native shell wraps it and never forks it. (*The web is
+  the product*.)
+- **The look is das Heft**, the German school exercise book. (Commitment 1.)
+- **A learner's work is the only copy.** No schedule is deleted because a feature moved,
+  and the corpus is never hand-edited. (Commitment 2.)
+- **Still open:** accounts, learner-added words, a published frequency ranking, Trails,
+  and billing. ([Open decisions](#open-decisions--the-honest-list).)
+
 ---
 
 ## The goal, in one sentence
@@ -41,6 +106,8 @@ rules, and teaching them well is a different product with a different shape.
 | | Kept | Cut |
 |---|---|---|
 | **Drills** | gender · plural · recall (English→German, typed) | conj · cloze · word order · transform · Kasus · separable · reflexive · dictation |
+| **Rooms** | the feed · Themen · Üben · Fortschritt | the grammar syllabus · the exam room · the observatory · the typing race · the worksheet printer · the reading list |
+| **Data** | `cards.json` · `detail.json` · `sectors.json` · `freq.json` · `provenance.json` · `audio.json` | `grammar.json` (2.3 MB) · `brain-mesh.bin` (934 KB) · the 110 `kind: 'grammar'` cards, filtered at load |
 
 > **Widened 2026-09-06, and the ruling is what widened it.** Most words offered a
 > *single* exercise, because the three kept above are noun facts and a verb has none
@@ -55,8 +122,6 @@ rules, and teaching them well is a different product with a different shape.
 > for it; `eligibleModes` — what the scheduler weaves into a session unasked — is
 > still the original three, because `reverse` and `cloze` apply to every card and
 > merging the two turned a forty-item day into mostly drills.
-| **Rooms** | the feed · Themen · Üben · Fortschritt | the grammar syllabus · the exam room · the observatory · the typing race · the worksheet printer · the reading list |
-| **Data** | `cards.json` · `detail.json` · `sectors.json` · `freq.json` · `provenance.json` · `audio.json` | `grammar.json` (2.3 MB) · `brain-mesh.bin` (934 KB) · the 110 `kind: 'grammar'` cards, filtered at load |
 
 *Two cells of that table were reversed on 2026-11-26: the exam room is a room again
 (Settled decisions, *The exam room returns, and Lexi is silent*), and `audio.json` stopped
@@ -270,18 +335,72 @@ changed.
 
 ---
 
+## Two layers, and they never wear the same chrome *(2026-09-05)*
+
+Lexi **teaches** 6,700 cards and **answers** 93,046 dictionary headwords. The first
+number is the product; the second is a service the product can afford to offer
+because the data was already on disk.
+
+They are different kinds of claim and the UI must keep them apart. A card is
+machine-verified by `authoring:new` — gender, plural, part of speech and IPA looked
+up and a disagreement a hard reject — and can be studied, drilled and scheduled. An
+entry is an unverified Wiktionary gloss with one action: *note this word*, which
+feeds the authoring queue.
+
+**The moment an unverified gloss can be drilled, the thing that makes the corpus
+worth trusting is gone.** Separate section, separate surface, different words on
+screen. See `docs/DICTIONARY.md` for the measurement that decided the split: 11.7%
+of dictionary nouns are compounds the matcher already decomposes, and 79.2% are
+things a dictionary should hold and a trainer should never teach.
+
+**Refused, on the record:** growing the corpus toward Duden's 148,000 headwords.
+Nobody can review 148,000 cards — at 30 new a day that is 13.5 years — and the gate
+that makes the corpus trustworthy does not survive being run that many times. The
+corpus stops around 12,000; the lexicon answers the rest.
+
+*Amended 2026-12-12, at the owner's direction* ("expand our graded cards to what an
+incredibly well-read articulate and impressive adult can recognize and produce"): the
+corpus grows past 12,000 toward **about 30,000 cards**. At that size a learner
+recognises about 50,000 of the dictionary's words once compounds of two cards are
+counted, the top of the measured range for educated native speakers
+(`docs/PATH-50K.md`). Past about 30,000 a card adds little but itself: the words left
+are rare in running text, or can be worked out from cards the learner already has. So
+the refusal of 148,000 stands, on two grounds now: nobody could review it, and almost
+nothing past 30,000 earns a card. Every card still passes the gate, and every batch is
+read before it lands. The core (A1–C2) is produced; the cards past it are recognised,
+on one clock, unless the learner promotes them. The lexicon answers the rest.
+
+---
+
+## The gesture grammar *(2026-09-06)*
+
+Horizontal is **one axis with the word at the centre**:
+
+    [ the entry ]        [ THE WORD ]        [ practice ]
+                          the feed
+
+You drag toward what you want, and the opposite drag always returns, because the
+word never moved. Layers slide *inside* the shell, under the bars — the chrome
+never disappears.
+
+**Refused:** extending the strip to the tabs. Nesting a second horizontal axis
+inside the word-level one is how a gesture grammar stops being learnable. Tabs stay
+taps.
+
+**Refused:** letting the feed grade. Unchanged and load-bearing. What the feed may
+record is an *exposure* — a dwell, counted, never an FSRS write — used only to rank
+which fresh word is introduced next.
+
+---
+
 ## Settled decisions
 
 Recorded so they are not re-litigated by drift. Date is when the call was made.
 
 - **English-base** *(2026-07-27)* — stated in the README and the first-run hero.
-- **The Atlas identity** *(2026-07-28)* — the terminal is retired.
-- **The card box** *(2026-10-11)* — the Atlas's blue and map grid are retired for the
-  owner's two references (Karteto, a vocabulary app); its method stays. DESIGN §1.
-- **Consumer before schools** *(2026-07-27)*, **superseded 2026-09-05** — the school
-  pitch's whole mechanism was print, class packs and exam papers. All three are gone;
-  `SCHOOL-PITCH.md` went with them. A school offer would now have to be re-derived from
-  what the app actually is, and that is a different document.
+- **The Atlas identity** *(2026-07-28)* — replaced by the card box, then by das Heft (commitment 1). Under [Superseded decisions](#superseded-decisions).
+- **The card box** *(2026-10-11)* — replaced by das Heft on 2026-11-26 (commitment 1). Under [Superseded decisions](#superseded-decisions).
+- **Consumer before schools** *(2026-07-27)* — superseded 2026-09-05. Under [Superseded decisions](#superseded-decisions).
 - **Authoring is machine-gated, not human-gated** *(2026-08-11)* — `authoring:new`
   refuses to write a card it cannot verify against de.wiktionary, and every example must
   contain a real inflection proved by the app's own matcher.
@@ -290,56 +409,9 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
 - **Track E's six** *(2026-09-09)* — below: ordered not composed, no explanation on a
   wrong answer, distractors unchanged, typed production only, dwell named to the
   learner, and *am I ready* answered by saying plainly that it is not.
-- **Stories join the feed** *(2026-09-24, narrowing the refocus's cut of the reading
-  room; settles open decision 3)*. **Superseded 2026-12-12 by *Die Welt heute*, below;
-  kept as the record of why reading came back.** **What changed:** the owner — the app's first and
-  most committed learner — reached B1 and stopped opening it. A feed of single words,
-  however well ordered, is German *as a subject*; everything the owner actually cares
-  about (economy, tech, politics, immigration, motorsport, games, art, a career that
-  stalled after the move) is German *as a medium*. And the corpus cannot carry a B1
-  reader to the news by itself: of the content words in 25 Tagesschau articles, **23%
-  resolved to no card at all** (measured on the pre-refocus corpus; `npm run
-  corpus:news` re-derives the Leipzig half on this one). **What did not change:** a
-  *room* still competes for the same twenty minutes, so there is no room — a story is
-  a **slot in the feed**, every five words, on topics the learner picks, and the reader
-  is a layer over the feed that closes back to the same slot. **The rules it keeps:**
-  the feed still never grades (story slots carry no `data-word`); an entry is still
-  never upgraded into a card (a word Lexi lacks is *noted*, with the sentence it was
-  met in, and the authoring gate decides); a card saved from an article is an ordinary
-  bookmark, and the session names the article as its reason. **Lexi ships no one's
-  text:** every article is fetched by the learner's own browser from the publisher, for
-  private reading, and cached only on their device — the relationship a feed reader
-  has. Only publishers whose endpoints a browser may read (CORS open) are used;
-  tagesschau's terms allow private, non-commercial use, forbid republishing and cap
-  use at 60 requests an hour, which the client enforces at 45. **If Lexi ever charges
-  money, this is re-read first.**
-- **An optional tutor, bring-your-own-key** *(2026-09-24, reversing the 2026-09-09
-  re-ruling above at the owner's direction)*. **Superseded 2026-12-12: the tutor went
-  (*Die Welt heute*, below).** The 09-09 argument was about Lexi as a
-  *tutor product* — frontier inference got dearer, so wrapper tutors fall further
-  behind — and it still holds against building one. What is built is not that: two
-  jobs about language the learner has already met — **explain** a sentence they are
-  reading, **correct** what they wrote back about it — on the learner's own key, from
-  their own browser (Anthropic's SDK in browser mode, or OpenRouter), off by default.
-  "Needs a backend" no longer applies; "breaks the privacy story" is answered by the
-  default (no key, no text leaves the device) and by the key never entering a backup.
-  **What it may never do:** score, grade, write a card field, or touch FSRS. Its advice
-  is shown once, labelled as AI and fallible, and kept in the learner's journal.
-- **The tutor moves behind Lexi's server** *(2026-10-04, at the owner's direction,
-  amending the bring-your-own-key decision above)*. **Superseded 2026-12-12:
-  `api/tutor.ts` is deleted, and with it Lexi's only server code (*Die Welt heute*).**
-  The learner's provider key sat in
-  localStorage, and the browser called the provider through the SDK's
-  `dangerouslyAllowBrowser` switch; article text went into the prompt unmarked. Both
-  went. `api/tutor.ts` — **Lexi's first server code** — holds the owner's key in its
-  environment and writes the prompts itself. Article and learner text enter as tagged,
-  defused *data* under a rule that they are never instructions, and a reply quoting
-  anything not in the sentence has that part dropped. The browser holds only an access
-  code that works for these two tasks and nothing else. **What it may never do** is
-  unchanged: score, grade, write a card field, touch FSRS, or store what it was sent. It
-  is not a relay — two task shapes, length limits, no free prompt — and the Anthropic
-  Console's spend limit is the backstop. "No backend" now means: no accounts, no
-  learner data held, and one stateless function.
+- **Stories join the feed** *(2026-09-24)* — superseded 2026-12-12 by *Die Welt heute*, below. Under [Superseded decisions](#superseded-decisions).
+- **An optional tutor, bring-your-own-key** *(2026-09-24)* — superseded 2026-12-12 by *Die Welt heute*, below. Under [Superseded decisions](#superseded-decisions).
+- **The tutor moves behind Lexi's server** *(2026-10-04)* — superseded 2026-12-12 by *Die Welt heute*, below. Under [Superseded decisions](#superseded-decisions).
 - **Focus: one thing, done well** *(2026-10-02, at the owner's direction)*. "Simplify
   Lexi to focus on expanding vocabulary — hide all grammar-related config — and excel
   at one thing before expanding to others." Four flags in `src/lib/focus.ts`, all off:
@@ -386,21 +458,7 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   — ruled by hand, and refused by a test unless that card's own examples already show
   it. `eligibleModes` is still the original three: this drill is asked for, or comes
   back on the schedule of a learner who has met it.
-- **Hören — German in the background** *(2026-10-02, at the owner's direction;
-  **retired 2026-11-26** with every voice in the app — see the refusal *A closed voice*)*.
-  Walk mode was hard to find and the wrong shape for the ask: "the audio to just run
-  in the background while I do other things … without having to have my headphones
-  in or clicking anything." Hören is one tap in the top bar on every surface: each word
-  German · English · German · a sentence, returning about 1, 4, 10 and 20 minutes later
-  in German only, through the speaker, looping when it ends. **It never grades and
-  records nothing** — not even a dwell, because playback is not interest and counting
-  it would corrupt the one inference the scheduler names ("you kept stopping on
-  this"). The player's bookmark saves a word, the feed's one honest signal. It plays
-  saved words, then the day's due and fresh words, then the feed's order — due words
-  included, on the feed's own precedent (meaning shown, nothing graded). Walk mode
-  survives inside it as *Practise aloud*, unchanged: it asks, and a press grades. The
-  audio is still rendered on the phone; clips are kept on the device so each day's
-  wait shrinks. Hosting pre-rendered clips is the next step (BACKLOG).
+- **Hören — German in the background** *(2026-10-02)* — retired 2026-11-26 with every voice (refusal *A closed voice*). Under [Superseded decisions](#superseded-decisions).
 - **The course returns, as films** *(2026-11-19, at the owner's direction: "you are free
   to override VISION … while remaining true to pedagogic first principles")*. A course of
   **52 units**, A1 → C2 — eight a level, twelve at C1 — under Themen until 2026-11-27
@@ -1100,23 +1158,10 @@ by quietly sorting a list. What is unambiguously clean is using it as a **build-
 audit** that never ships — "does Lexi's own frequency order agree with a published one?"
 **Undecided; do not merge without deciding.**
 
-### 3. ~~Bundled reading content~~ — settled 2026-09-24
+### 3 and 3b — closed
 
-Lexi ships no one's text; the learner's browser fetches it. See Settled decisions,
-*Stories join the feed*. Since 2026-12-12 the text is Wikipedia's, under CC BY-SA, and
-still fetched by the learner's browser (*Die Welt heute*). What was open next:
-
-### 3b. ~~A relay for the sources a browser cannot read~~ — moot 2026-12-12
-
-The stories went, and the brief's source serves its feed to any browser. A relay would
-now be a server for no reader. The question as it stood:
-
-Spiegel, Zeit, FAZ, Handelsblatt, t3n, golem, GameStar and the specialist motorsport
-sites serve their feeds without CORS, so stories cannot come from them. A stateless,
-allow-listed fetch relay on the Vercel deploy would reach them — it stores nothing and
-sees no learner data, but it is a server, and "no backend" has so far meant *none*.
-Motorsport and games are exactly the owner's interests and are thin without it (SRF's
-motorsport news; games only by keyword). ~~Undecided.~~
+Bundled reading content was settled on 2026-09-24, and the relay went moot on 2026-12-12.
+Both are under [Superseded decisions](#superseded-decisions).
 
 ### 3c. Trails — Trailhead's shape for vocabulary *(proposal, 2026-10-02; partly superseded 2026-11-19)*
 
@@ -1153,7 +1198,7 @@ written.
 |---|---|---|
 | **Anchor** | this file | What we are building. Changes rarely, deliberately. |
 | **Live state** | [BACKLOG](BACKLOG.md) · [CHANGELOG](CHANGELOG.md) · [LESSONS](LESSONS.md) · [AUDIT](AUDIT.md) | Open work; shipped work with its reasoning; mistakes and the rules they produced. |
-| **Systems** | [DESIGN](DESIGN.md) · [ATTRIBUTIONS](../ATTRIBUTIONS.md) · [BACKEND](BACKEND.md) | How one part works, or is proposed to. Living — argue with them. |
+| **Systems** | [BOARD](BOARD.md) · [ROLES](ROLES.md) · [DESIGN](DESIGN.md) · [COURSE](COURSE.md) · [DICTIONARY](DICTIONARY.md) · [ATTRIBUTIONS](../ATTRIBUTIONS.md) · [BACKEND](BACKEND.md) · the rest in [README](README.md) | How one part works, or is proposed to. Living — argue with them. |
 | **Standing critiques** | [PEDAGOGY](PEDAGOGY.md) · [PERSONAS](PERSONAS.md) · [CRITIQUE](CRITIQUE.md) · [COMPETITIVE-RESEARCH](COMPETITIVE-RESEARCH.md) | One lens each, written to be argued with in the file, dated. |
 
 A document that is none of these has finished its job. `BRAIN.md` described the
@@ -1168,63 +1213,109 @@ knowing their date.
 
 ---
 
+## Superseded decisions
+
+Kept word for word as the record of what was decided and why. None of them holds today;
+the stub where each used to stand names what replaced it.
+
+### Settled decisions that were replaced
+
+- **The Atlas identity** *(2026-07-28)* — the terminal is retired.
+- **The card box** *(2026-10-11)* — the Atlas's blue and map grid are retired for the
+  owner's two references (Karteto, a vocabulary app); its method stays. DESIGN §1.
+- **Consumer before schools** *(2026-07-27)*, **superseded 2026-09-05** — the school
+  pitch's whole mechanism was print, class packs and exam papers. All three are gone;
+  `SCHOOL-PITCH.md` went with them. A school offer would now have to be re-derived from
+  what the app actually is, and that is a different document.
+- **Stories join the feed** *(2026-09-24, narrowing the refocus's cut of the reading
+  room; settles open decision 3)*. **Superseded 2026-12-12 by *Die Welt heute*, below;
+  kept as the record of why reading came back.** **What changed:** the owner — the app's first and
+  most committed learner — reached B1 and stopped opening it. A feed of single words,
+  however well ordered, is German *as a subject*; everything the owner actually cares
+  about (economy, tech, politics, immigration, motorsport, games, art, a career that
+  stalled after the move) is German *as a medium*. And the corpus cannot carry a B1
+  reader to the news by itself: of the content words in 25 Tagesschau articles, **23%
+  resolved to no card at all** (measured on the pre-refocus corpus; `npm run
+  corpus:news` re-derives the Leipzig half on this one). **What did not change:** a
+  *room* still competes for the same twenty minutes, so there is no room — a story is
+  a **slot in the feed**, every five words, on topics the learner picks, and the reader
+  is a layer over the feed that closes back to the same slot. **The rules it keeps:**
+  the feed still never grades (story slots carry no `data-word`); an entry is still
+  never upgraded into a card (a word Lexi lacks is *noted*, with the sentence it was
+  met in, and the authoring gate decides); a card saved from an article is an ordinary
+  bookmark, and the session names the article as its reason. **Lexi ships no one's
+  text:** every article is fetched by the learner's own browser from the publisher, for
+  private reading, and cached only on their device — the relationship a feed reader
+  has. Only publishers whose endpoints a browser may read (CORS open) are used;
+  tagesschau's terms allow private, non-commercial use, forbid republishing and cap
+  use at 60 requests an hour, which the client enforces at 45. **If Lexi ever charges
+  money, this is re-read first.**
+- **An optional tutor, bring-your-own-key** *(2026-09-24, reversing the 2026-09-09
+  re-ruling above at the owner's direction)*. **Superseded 2026-12-12: the tutor went
+  (*Die Welt heute*, below).** The 09-09 argument was about Lexi as a
+  *tutor product* — frontier inference got dearer, so wrapper tutors fall further
+  behind — and it still holds against building one. What is built is not that: two
+  jobs about language the learner has already met — **explain** a sentence they are
+  reading, **correct** what they wrote back about it — on the learner's own key, from
+  their own browser (Anthropic's SDK in browser mode, or OpenRouter), off by default.
+  "Needs a backend" no longer applies; "breaks the privacy story" is answered by the
+  default (no key, no text leaves the device) and by the key never entering a backup.
+  **What it may never do:** score, grade, write a card field, or touch FSRS. Its advice
+  is shown once, labelled as AI and fallible, and kept in the learner's journal.
+- **The tutor moves behind Lexi's server** *(2026-10-04, at the owner's direction,
+  amending the bring-your-own-key decision above)*. **Superseded 2026-12-12:
+  `api/tutor.ts` is deleted, and with it Lexi's only server code (*Die Welt heute*).**
+  The learner's provider key sat in
+  localStorage, and the browser called the provider through the SDK's
+  `dangerouslyAllowBrowser` switch; article text went into the prompt unmarked. Both
+  went. `api/tutor.ts` — **Lexi's first server code** — holds the owner's key in its
+  environment and writes the prompts itself. Article and learner text enter as tagged,
+  defused *data* under a rule that they are never instructions, and a reply quoting
+  anything not in the sentence has that part dropped. The browser holds only an access
+  code that works for these two tasks and nothing else. **What it may never do** is
+  unchanged: score, grade, write a card field, touch FSRS, or store what it was sent. It
+  is not a relay — two task shapes, length limits, no free prompt — and the Anthropic
+  Console's spend limit is the backstop. "No backend" now means: no accounts, no
+  learner data held, and one stateless function.
+- **Hören — German in the background** *(2026-10-02, at the owner's direction;
+  **retired 2026-11-26** with every voice in the app — see the refusal *A closed voice*)*.
+  Walk mode was hard to find and the wrong shape for the ask: "the audio to just run
+  in the background while I do other things … without having to have my headphones
+  in or clicking anything." Hören is one tap in the top bar on every surface: each word
+  German · English · German · a sentence, returning about 1, 4, 10 and 20 minutes later
+  in German only, through the speaker, looping when it ends. **It never grades and
+  records nothing** — not even a dwell, because playback is not interest and counting
+  it would corrupt the one inference the scheduler names ("you kept stopping on
+  this"). The player's bookmark saves a word, the feed's one honest signal. It plays
+  saved words, then the day's due and fresh words, then the feed's order — due words
+  included, on the feed's own precedent (meaning shown, nothing graded). Walk mode
+  survives inside it as *Practise aloud*, unchanged: it asks, and a press grades. The
+  audio is still rendered on the phone; clips are kept on the device so each day's
+  wait shrinks. Hosting pre-rendered clips is the next step (BACKLOG).
+
+### Open decisions that closed
+
+#### 3. ~~Bundled reading content~~ — settled 2026-09-24
+
+Lexi ships no one's text; the learner's browser fetches it. See Settled decisions,
+*Stories join the feed*. Since 2026-12-12 the text is Wikipedia's, under CC BY-SA, and
+still fetched by the learner's browser (*Die Welt heute*). What was open next:
+
+#### 3b. ~~A relay for the sources a browser cannot read~~ — moot 2026-12-12
+
+The stories went, and the brief's source serves its feed to any browser. A relay would
+now be a server for no reader. The question as it stood:
+
+Spiegel, Zeit, FAZ, Handelsblatt, t3n, golem, GameStar and the specialist motorsport
+sites serve their feeds without CORS, so stories cannot come from them. A stateless,
+allow-listed fetch relay on the Vercel deploy would reach them — it stores nothing and
+sees no learner data, but it is a server, and "no backend" has so far meant *none*.
+Motorsport and games are exactly the owner's interests and are thin without it (SRF's
+motorsport news; games only by keyword). ~~Undecided.~~
+
+---
+
 *Written 2026-08-13, consolidating the anchor material spread across ROADMAP.md
 (retired), COMPETITIVE-RESEARCH §5–6, BACKLOG's "decisions required", and the README.
 Rewritten 2026-09-05 around the vocabulary ruling. Argue with it here, dated, rather
 than in a commit message.*
-
----
-
-## Two layers, and they never wear the same chrome *(2026-09-05)*
-
-Lexi **teaches** 6,700 cards and **answers** 93,046 dictionary headwords. The first
-number is the product; the second is a service the product can afford to offer
-because the data was already on disk.
-
-They are different kinds of claim and the UI must keep them apart. A card is
-machine-verified by `authoring:new` — gender, plural, part of speech and IPA looked
-up and a disagreement a hard reject — and can be studied, drilled and scheduled. An
-entry is an unverified Wiktionary gloss with one action: *note this word*, which
-feeds the authoring queue.
-
-**The moment an unverified gloss can be drilled, the thing that makes the corpus
-worth trusting is gone.** Separate section, separate surface, different words on
-screen. See `docs/DICTIONARY.md` for the measurement that decided the split: 11.7%
-of dictionary nouns are compounds the matcher already decomposes, and 79.2% are
-things a dictionary should hold and a trainer should never teach.
-
-**Refused, on the record:** growing the corpus toward Duden's 148,000 headwords.
-Nobody can review 148,000 cards — at 30 new a day that is 13.5 years — and the gate
-that makes the corpus trustworthy does not survive being run that many times. The
-corpus stops around 12,000; the lexicon answers the rest.
-
-*Amended 2026-12-12, at the owner's direction* ("expand our graded cards to what an
-incredibly well-read articulate and impressive adult can recognize and produce"): the
-corpus grows past 12,000 toward **about 30,000 cards**. At that size a learner
-recognises about 50,000 of the dictionary's words once compounds of two cards are
-counted, the top of the measured range for educated native speakers
-(`docs/PATH-50K.md`). Past about 30,000 a card adds little but itself: the words left
-are rare in running text, or can be worked out from cards the learner already has. So
-the refusal of 148,000 stands, on two grounds now: nobody could review it, and almost
-nothing past 30,000 earns a card. Every card still passes the gate, and every batch is
-read before it lands. The core (A1–C2) is produced; the cards past it are recognised,
-on one clock, unless the learner promotes them. The lexicon answers the rest.
-
-## The gesture grammar *(2026-09-06)*
-
-Horizontal is **one axis with the word at the centre**:
-
-    [ the entry ]        [ THE WORD ]        [ practice ]
-                          the feed
-
-You drag toward what you want, and the opposite drag always returns, because the
-word never moved. Layers slide *inside* the shell, under the bars — the chrome
-never disappears.
-
-**Refused:** extending the strip to the tabs. Nesting a second horizontal axis
-inside the word-level one is how a gesture grammar stops being learnable. Tabs stay
-taps.
-
-**Refused:** letting the feed grade. Unchanged and load-bearing. What the feed may
-record is an *exposure* — a dwell, counted, never an FSRS write — used only to rank
-which fresh word is introduced next.
