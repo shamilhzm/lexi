@@ -64,6 +64,25 @@ describe('English spelling is British in every authored field', () => {
     expect(bad).toEqual([]);
   });
 
+  // *meter* and *metre* are two words in British English, the device and the unit,
+  // so the map leaves both alone and this holds them apart by sense. The device
+  // cards are listed by id: there is one today (2026-12-14), and a new one is a
+  // card someone authored on purpose.
+  it('says meter for the device and metre for the unit', () => {
+    const DEVICE = new Set(['voc:C1:der Zähler']);
+    expect(US).not.toContain('meter');
+    const bad: string[] = [];
+    for (const c of cards) {
+      for (const t of [c.en, ...(c.ex ?? []).map((e) => e.en)]) {
+        if (!t) continue;
+        if (DEVICE.has(c.id) && /\bmetres?\b/i.test(t)) bad.push(`${c.term}: "${t}" (the device is a meter)`);
+        if (!DEVICE.has(c.id) && /\bmeters?\b/i.test(t)) bad.push(`${c.term}: "${t}" (the unit is a metre)`);
+      }
+    }
+    expect(bad).toEqual([]);
+    for (const id of DEVICE) expect(cards.find((c) => c.id === id)?.en, id).toMatch(/\bmeter\b/);
+  });
+
   // `practice`/`practise` and `licence`/`license` are noun-verb pairs in British
   // English, not spelling variants, so the normaliser must never have touched
   // them. `üben` is a verb and takes the `s`; `die Übung` is a noun and takes `c`.

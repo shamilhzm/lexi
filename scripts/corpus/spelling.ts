@@ -45,6 +45,7 @@
 //   licence  / license    noun vs verb
 //   program  / programme  a computer program is a program in both
 //   tire     / tyre       *tired*, *tireless* have nothing to do with wheels
+//   meter    / metre      the device against the unit
 //   humorous, fulfilled, honorary   already correct in British English
 //
 // Run: npm run corpus:spelling            report
@@ -65,7 +66,6 @@ const TO_UK: Record<string, string> = {
   color: 'colour', colors: 'colours', colored: 'coloured',
   favorite: 'favourite', favorites: 'favourites',
   center: 'centre', centers: 'centres',
-  meter: 'metre', meters: 'metres',
   theater: 'theatre', theaters: 'theatres',
   defense: 'defence', offense: 'offence',
   labor: 'labour', labors: 'labours', laborers: 'labourers',
@@ -97,6 +97,13 @@ const PAIRS: [string, string][] = Object.entries(TO_UK);
 const AMBIGUOUS: [string, string][] = [
   ['practice', 'practise'], ['license', 'licence'], ['program', 'programme'],
   ['tire', 'tyre'],
+  // *meter* is the device in British English too (a gas meter, a parking meter),
+  // and *metre* the unit and the poet's measure. The map rewrote both to *metre*,
+  // so *der Zähler* shipped as "metre (for electricity, gas or water)" and
+  // *ablesen*'s gloss had to dodge the word (2026-12-14). Which one a sentence
+  // means is not a spelling question: it is reported here and guarded by sense in
+  // `spelling.test.ts`.
+  ['meter', 'metre'],
 ];
 
 /** Swap whole words only. Case is preserved on the first letter, which is all a
