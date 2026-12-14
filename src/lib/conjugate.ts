@@ -699,7 +699,7 @@ const AUX_OVERRIDE: Record<string, Aux> = {
   stürzen: 'sein', rutschen: 'sein', hüpfen: 'sein', eilen: 'sein', flüchten: 'sein',
   erwachen: 'sein', altern: 'sein', erkranken: 'sein', verunglücken: 'sein',
   verhungern: 'sein', explodieren: 'sein', marschieren: 'sein', zurückkehren: 'sein',
-  verpuffen: 'sein', // de.wiktionary: Hilfsverb sein (2026-12-14)
+  verpuffen: 'sein', sickern: 'sein', verstummen: 'sein', // de.wiktionary: Hilfsverb sein (2026-12-14)
   // Strong verbs whose prefix changes the base's auxiliary (treten/biegen take
   // haben in the table; stepping *in*, turning *off* and moving *in* are motion).
   eintreten: 'sein', beitreten: 'sein', austreten: 'sein', zurücktreten: 'sein',

@@ -324,6 +324,22 @@ Batches after the deploy (on `corpus/path-50k-main`, not deployed):
   - The width test's browser count is re-measured: 2,324, up from 2,198. 126 of the
     377 new headwords near the line run over it.
   - 13,391 word cards.
+- **Batch 24:** 109 drafted from the rest of the same draw (2.054 down to 1.999 per
+  million). **106 landed.**
+  - *absitzen* and *verhängnisvoll* were dropped: neither has a de.wiktionary page.
+    *Malware* passed the gate, but its page gives no IPA. `--strict` refuses a card
+    without one, and Lexi does not make one up.
+  - Five more were left out before drafting: *Hauptursache*, *Publikumsmagnet*,
+    *Bundesanstalt* and *Klimaerwärmung* resolve to cards as compounds, and *Lot*
+    resolves to *lotsen*.
+  - *Triathlon* and *Schotte* state their gender. *Triathlon*'s one plural,
+    *Triathlons*, serves both genders and is cited.
+  - *sickern* and *verstummen* take *sein*, as their pages say.
+  - Ownership moved 17 tokens. Three came from old cards, all correctly: *Innerorts*
+    had been credited to *Ort*, and *wirft … Zinsen ab* is *abwerfen*.
+  - 13,497 word cards. The batches stop here. `cards.pack.json` is 471.9 of its
+    480 KB: build and budget pass, with room for about 240 more cards. Growing past
+    that needs the pack split first (BACKLOG).
 
 ### 2026-12-12 · VISION amended: the corpus grows toward about 30,000 cards *(branch `docs/path-50k`, merged onto `main` 2026-12-12)*
 

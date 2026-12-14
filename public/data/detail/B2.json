@@ -11640,6 +11640,20 @@
       }
     ]
   },
+  "voc:B2:der Schotte": {
+    "ex": [
+      {
+        "de": "Der Schotte trug einen Kilt.",
+        "en": "The Scotsman was wearing a kilt.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Viele Schotten wollen unabhängig sein.",
+        "en": "Many Scots want independence.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Schrott": {
     "ex": [
       {
@@ -12435,6 +12449,20 @@
       {
         "de": "Der Tierversuch ist umstritten.",
         "en": "The animal experiment is controversial.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Tischler": {
+    "ex": [
+      {
+        "de": "Der Tischler hat den Schrank selbst gebaut.",
+        "en": "The joiner built the cupboard himself.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er macht eine Ausbildung zum Tischler.",
+        "en": "He's training to be a joiner.",
         "lvl": "B2"
       }
     ]
@@ -18652,6 +18680,20 @@
       }
     ]
   },
+  "voc:B2:die Massage": {
+    "ex": [
+      {
+        "de": "Nach dem Sport tut eine Massage gut.",
+        "en": "A massage does you good after sport.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat einen Termin zur Massage.",
+        "en": "She has an appointment for a massage.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Mehrheitsgesellschaft": {
     "def": "The largest and most dominant group in a society.",
     "ex": [
@@ -19291,6 +19333,20 @@
       }
     ]
   },
+  "voc:B2:die Pfütze": {
+    "ex": [
+      {
+        "de": "Die Kinder springen in die Pfützen.",
+        "en": "The children jump into the puddles.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Regen stand eine große Pfütze vor der Tür.",
+        "en": "After the rain there was a big puddle outside the door.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Pleite": {
     "ex": [
       {
@@ -19555,6 +19611,20 @@
       {
         "de": "In der Pubertät verändert sich der Körper.",
         "en": "The body changes during puberty.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Pyramide": {
+    "ex": [
+      {
+        "de": "Die Pyramiden von Gizeh sind weltberühmt.",
+        "en": "The pyramids of Giza are world-famous.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Kinder bauten eine Pyramide aus Dosen.",
+        "en": "The children built a pyramid out of tins.",
         "lvl": "B2"
       }
     ]
@@ -23036,6 +23106,20 @@
       }
     ]
   },
+  "voc:B2:einloggen": {
+    "ex": [
+      {
+        "de": "Ich kann mich nicht einloggen.",
+        "en": "I can't log in.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bitte mit dem neuen Passwort einloggen.",
+        "en": "Please log in with the new password.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:einmalig": {
     "ex": [
       {
@@ -25664,6 +25748,20 @@
       {
         "de": "Er wurde aus dem Club herausgeworfen.",
         "en": "He was thrown out of the club.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:herausziehen": {
+    "ex": [
+      {
+        "de": "Er zog einen Zettel aus der Tasche heraus.",
+        "en": "He pulled a note out of his pocket.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat den Splitter vorsichtig herausgezogen.",
+        "en": "She carefully pulled the splinter out.",
         "lvl": "B2"
       }
     ]
@@ -31499,6 +31597,20 @@
       {
         "de": "Im Frühling tränen ihm oft die Augen.",
         "en": "His eyes often water in spring.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:tunesisch": {
+    "ex": [
+      {
+        "de": "Die tunesische Küste ist bei Touristen beliebt.",
+        "en": "The Tunisian coast is popular with tourists.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er kocht gern tunesisch.",
+        "en": "He likes cooking Tunisian food.",
         "lvl": "B2"
       }
     ]

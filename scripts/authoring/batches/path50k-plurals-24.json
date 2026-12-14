@@ -1,0 +1,42 @@
+[
+  {
+    "id": "voc:C1:die Authentizität",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Authentizität"
+  },
+  {
+    "id": "voc:C1:das Adrenalin",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Adrenalin"
+  },
+  {
+    "id": "voc:C1:der Irrsinn",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Irrsinn"
+  },
+  {
+    "id": "voc:C1:die Staatsräson",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Staatsräson"
+  },
+  {
+    "id": "voc:C1:der Triathlon",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Triathlons",
+    "src": "de.wiktionary.org/wiki/Triathlon (one table for Genus 1=m and Genus 2=n: Nominativ Plural Triathlons)"
+  }
+]
