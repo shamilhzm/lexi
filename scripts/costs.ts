@@ -18,6 +18,7 @@ import { join, basename } from 'node:path';
 import { gzipSync, brotliCompressSync, constants as Z } from 'node:zlib';
 import { execFileSync } from 'node:child_process';
 import { request } from 'node:https';
+import { vercelIgnore } from './vercelignore.ts';
 
 // ---- published limits, with where they came from ------------------------------------
 // Checked 2026-09-25 at https://vercel.com/docs/limits/fair-use-guidelines and
@@ -109,13 +110,14 @@ row('learners the 100 GB Hobby transfer covers', Math.floor(HOBBY_TRANSFER / mon
 
 // ---- 5. the deploy: does `vercel --prod` still fit the Hobby upload limits? --------
 // Vercel's CLI reads `.vercelignore`, not `.gitignore` (see the file's own header).
-const ignore = readFileSync('.vercelignore', 'utf8').split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'))
-  .map((p) => new RegExp('^' + p.replace(/[.+^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*') + '$'));
+// Asked of relative paths with the same matcher the deploy test pins: an ignored
+// directory is not entered, as in gitignore, so nothing under it can come back.
+const ignored = vercelIgnore();
 let upBytes = 0, upFiles = 0;
 const walk = (d: string) => {
   for (const name of readdirSync(d)) {
-    if (ignore.some((re) => re.test(name))) continue;
-    const p = join(d, name);
+    const p = d === '.' ? name : join(d, name);
+    if (ignored(p)) continue;
     const st = lstatSync(p);
     if (st.isSymbolicLink()) continue;
     if (st.isDirectory()) walk(p); else { upBytes += st.size; upFiles++; }

@@ -5,23 +5,9 @@
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { vercelIgnore } from './vercelignore.ts';
 
-const rules = readFileSync('.vercelignore', 'utf8').split('\n')
-  .map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
-
-/** gitignore-style, reduced to what this file uses: `dir`, `dir/*`, `!path`,
- *  `*.ext`, and exact paths. Last matching rule wins. */
-function ignored(path: string): boolean {
-  let out = false;
-  for (const raw of rules) {
-    const neg = raw.startsWith('!');
-    const r = neg ? raw.slice(1) : raw;
-    const re = new RegExp('^' + r.replace(/[.+?^${}()|[\]\\]/g, '\\$&').replace(/\*/g, '[^/]*') + '(/.*)?$');
-    const base = path.split('/').pop()!;
-    if (re.test(path) || (!r.includes('/') && re.test(base))) out = !neg;
-  }
-  return out;
-}
+const ignored = vercelIgnore();
 
 describe('.vercelignore', () => {
   const imports = [...readFileSync('vite.config.ts', 'utf8').matchAll(/from '\.\/([^']+)'/g)].map((m) => m[1]);
@@ -56,5 +42,16 @@ describe('.vercelignore', () => {
     expect(ignored('scripts/marketing/og-image.ts')).toBe(true);
     expect(ignored('scripts/pages/measure.ts')).toBe(true);
     expect(ignored('src/main.tsx')).toBe(false);
+  });
+
+  // `costs.ts` §5 walks the tree with this matcher. It once had its own, over bare
+  // names, and reported the corpus dumps as uploaded (2026-12-14).
+  it('answers for directories the way the walk asks', () => {
+    expect(ignored('scripts/corpus')).toBe(true);
+    expect(ignored('scripts/marketing')).toBe(false);
+    expect(ignored('scripts/marketing/og-image.ts')).toBe(true);
+    expect(ignored('scripts/pages/about.css')).toBe(false);
+    expect(ignored('src/components/.DS_Store')).toBe(true);
+    expect(ignored('public/data/vocab.json')).toBe(false);
   });
 });
