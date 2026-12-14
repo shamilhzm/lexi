@@ -1,6 +1,6 @@
 ---
 name: lexi-corpus-edit
-description: The working order for changing Lexi's corpus in public/data/*.json, covering adding cards with authoring:new, repairing a field with fix-authored, releveling, merging or renaming cards, and landing the batch through corpus:validate. Use it whenever a task would change vocab.json, cards.json, provenance.json or freq.json. That includes "add these words", a course-book or class word list, a wrong gloss, plural, gender, IPA or example, a duplicate card, or a card at the wrong level, even when the user never says "corpus".
+description: Changes Lexi's corpus in public/data/*.json in the safe working order, covering adding cards with authoring:new, repairing a field with fix-authored, releveling, merging or renaming cards, and landing the batch through corpus:validate. Use whenever a task would change vocab.json, cards.json, provenance.json or freq.json, including "add these words", a course-book or class word list, a wrong gloss, plural, gender, IPA or example, a duplicate card, or a card at the wrong level, even when the user never says "corpus".
 ---
 
 # Changing the corpus
@@ -22,6 +22,16 @@ Facts are never generated. Write only the gloss and the example sentence, and th
 checks both.
 
 ## The order, and why each step is there
+
+Copy this checklist into the reply and tick it off:
+
+```
+- [ ] 1. Copy vocab.json aside
+- [ ] 2. Run --report and read every card
+- [ ] 3. Read the rejections; fix and re-run
+- [ ] 4. Write with --write
+- [ ] 5. Land it: split, freq, inflections, validate --strict, ownership, test
+```
 
 1. **Copy `vocab.json` aside before any write.**
    `cp public/data/vocab.json <scratchpad>/vocab.before.json`. `new-cards.ts` only
@@ -97,7 +107,7 @@ git add public/data scripts/authoring docs/CHANGELOG.md
 git commit -m "<what the batch adds or fixes>"
 ```
 ```bash
-git push origin main
+git push origin HEAD
 ```
 
-Pushing `main` deploys production. Use the `lexi-deploy` skill before that push.
+If the branch is `main`, pushing deploys production: use the `lexi-deploy` skill first.

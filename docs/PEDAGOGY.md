@@ -5,6 +5,16 @@ thing teach?** Six learners, six teachers, spread across A1–C2 and across the 
 German is actually learned in — an Integrationskurs, a VHS evening class, a UK
 classroom, a university Lektorat, a 1:1 tutorial, and five kitchen tables.*
 
+## Contents
+
+- [Why this is not a fourth persona round](#why-this-is-not-a-fourth-persona-round)
+- [Method](#method)
+- [The six learners](#the-six-learners)
+- [The six teachers](#the-six-teachers)
+- [Consolidated findings — 73 raw, 18 distinct](#consolidated-findings--73-raw-18-distinct)
+- [The wishlist](#the-wishlist)
+- [The verdict](#the-verdict)
+
 ---
 
 ## Why this is not a fourth persona round

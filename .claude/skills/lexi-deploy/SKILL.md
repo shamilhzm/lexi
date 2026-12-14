@@ -1,6 +1,6 @@
 ---
 name: lexi-deploy
-description: Pre-flight checks and deploy for Lexi production (Vercel, https://lexi-eosin.vercel.app). Use it before any `vercel --prod`, `npm run deploy` or push to `main` (Vercel deploys `main` on its own, so a push is a deploy). Also use it when the user says ship it, release, deploy, push, "is production up to date", "what's live", or wants to review or test the live app, since that also starts by pinning the live build.
+description: Runs the pre-flight checks and the deploy for Lexi production (Vercel, https://lexi-eosin.vercel.app). Use before any `vercel --prod`, `npm run deploy` or push to `main` (Vercel deploys `main` on its own, so a push is a deploy). Also use when the user says ship it, release, deploy or push, asks "is production up to date" or "what's live", or wants to review or test the live app, since that also starts by pinning the live build.
 ---
 
 # Deploying Lexi
@@ -12,6 +12,17 @@ Production is Vercel. It builds `main` through the git integration, and
 **Permission is per turn.** The owner approves each push and each deploy for that turn
 only. An earlier "ship it" is not standing permission. Without this turn's approval, do
 steps 1–4 and hand the owner the commands.
+
+Copy this checklist into the reply and tick it off:
+
+```
+- [ ] 1. Read what is live
+- [ ] 2. Confirm the tree contains it
+- [ ] 3. Run CI's checks on a clean clone
+- [ ] 4. Know what will ship
+- [ ] 5. Deploy (this turn's approval only)
+- [ ] 6. Confirm the live sha
+```
 
 ## 1. Read what is live
 
@@ -30,8 +41,8 @@ reproduces them.
 git fetch origin && git merge-base --is-ancestor <prod-sha> HEAD && echo "contains production"
 ```
 
-If this fails, stop and tell the owner. On 2026-09-24 a stale `main` was deployed over
-two weeks of newer work. The tree looked fine from the inside: recent commits, clean
+If this fails, stop and tell the owner. A stale `main` was once deployed over two weeks
+of newer work (LESSONS, *The tree you were handed*). The tree looked fine from the inside: recent commits, clean
 status, matching docs. Whether a tree is current can only be read from the deployment.
 
 ## 3. Run CI's checks, in CI's order
@@ -46,9 +57,8 @@ a step through `grep` or `tail`: the chain then carries on with the pipe's exit,
 step's (LESSONS, *A pipe reports the last command's exit*).
 
 `budget.ts` enforces the boot-set and entry-chunk ceilings and fails if `devseed`
-reached the bundle. If a ceiling trips, don't raise it as a side effect. The one raise
-so far (820 → 860 KB, 2026-11-19) was its own commit, with the reason written in
-`scripts/budget.ts`.
+reached the bundle. If a ceiling trips, don't raise it as a side effect. A raise is its
+own commit, with the reason written beside the ceiling in `scripts/budget.ts`.
 
 ## 4. Know what will ship
 
@@ -72,9 +82,3 @@ Run `curl -s https://lexi-eosin.vercel.app/version.json` until `sha` matches
 against production (see `lexi-persona-drive`). Record the production sha in the
 CHANGELOG entry and in the project memory, so the next session's step 1 has something
 to compare against.
-
-## The tutor endpoint
-
-`api/tutor.ts` needs `ANTHROPIC_API_KEY` and `TUTOR_ACCESS_CODE` set on the Vercel
-project, and an env change needs a redeploy. Never put a key in the repo, in chat or in
-the client. BACKLOG, *The tutor's owner setup*, has the steps.

@@ -25,6 +25,16 @@ is a function of exactly that model, and every tool that sells against it today
 approximates it badly. Pointing Lexi's knowledge model at real text is not a pivot away
 from what Lexi is; it is the only thing that makes what Lexi already is *matter*.
 
+## Contents
+
+- [1. The field, sorted by what they actually sell](#1-the-field-sorted-by-what-they-actually-sell)
+- [2. What Lexi already does better than anyone](#2-what-lexi-already-does-better-than-anyone)
+- [3. Where Lexi is weak — the honest list](#3-where-lexi-is-weak--the-honest-list)
+- [4. The gap in the market — and why it is Lexi-shaped](#4-the-gap-in-the-market--and-why-it-is-lexi-shaped)
+- [5. The recommendation](#5-the-recommendation)
+- [6. The other two decisions — both settled 2026-07-27](#6-the-other-two-decisions--both-settled-2026-07-27)
+- [Sources](#sources)
+
 ---
 
 ## 1. The field, sorted by what they actually sell

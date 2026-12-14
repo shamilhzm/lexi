@@ -84,14 +84,20 @@ Not because the ideas are bad — because they were argued and declined on the r
 - **Grammar drills.** *Ruled 2026-09-05, and the most likely thing to be proposed.* A
   drill earns its place if it tests a property of the **word** (gender, plural,
   spelling, the German you have to produce). It goes if it tests a **rule of the
-  language**. The 140-point syllabus, the exam room and seven drill modes were removed
-  under that rule. *Narrowed 2026-11-19:* a course film may **explain** a rule, but
-  never grades. Reversing the ruling is allowed, but only after arguing with it first.
+  language**. The 140-point syllabus and seven drill modes were removed under that
+  rule. *Narrowed 2026-11-19:* a course film may **explain** a rule, but never grades.
+  (The exam room went too, and returned on 2026-11-26 as Prüfung, which tests the cards
+  and never writes a schedule.) Reversing the ruling is allowed, but only after arguing
+  with it first.
 - **A home screen.** The app opens on the feed, one word per screen. A surface whose job
   is to get the learner to a session is a session you have not started yet.
-- An AI chatbot. The optional tutor explains a sentence and corrects a write-back, and
-  it never scores. Anything that needs accounts, or that holds learner data on a server,
-  is also refused.
+- An AI chatbot, or any model that runs off the learner's device. Lexi ships no LLM
+  code and runs no server; a model returns only as an open one on the device
+  ([`docs/LOCAL-AI.md`](docs/LOCAL-AI.md)). Anything that needs accounts, or that holds
+  learner data on a server, is also refused.
+- Audio from a closed voice, the device's speech synthesis included. Lexi is silent
+  until an open-source German voice exists.
+- Machine-translated German.
 - Machine-marked writing or speaking, or ASR pronunciation scoring
 - Leagues, streak-shaming, or social pressure mechanics
 - Any claim of competence the evidence doesn't support

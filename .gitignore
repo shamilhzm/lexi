@@ -36,9 +36,10 @@ scripts/authoring/batches/inputs/
 .writetest
 
 # Local editor/preview config (launch.json for the dev-server preview, worktrees,
-# settings.local.json). The project skills are the exception: they are shared.
+# settings.local.json). The project skills and rules are the exception: they are shared.
 .claude/*
 !.claude/skills/
+!.claude/rules/
 .env*
 
 # Corpus releases (npm run corpus:release). Published as release assets, never committed.

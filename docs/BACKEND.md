@@ -25,6 +25,16 @@ technical choices.
 > ledger** — it improves Stats on its own, involves no server, and is the prerequisite
 > for any future merge.
 
+## Contents
+
+- [Why this is happening](#why-this-is-happening)
+- [1. The promise that has to change first](#1-the-promise-that-has-to-change-first)
+- [2. Account-optional is what keeps the current product](#2-account-optional-is-what-keeps-the-current-product)
+- [3. What syncs, and what deliberately does not](#3-what-syncs-and-what-deliberately-does-not)
+- [4. Conflict resolution](#4-conflict-resolution)
+- [5. Sequencing](#5-sequencing)
+- [6. Open questions — decisions, not tasks](#6-open-questions--decisions-not-tasks)
+
 ## Why this is happening
 
 [CRITIQUE.md](CRITIQUE.md) named two contradictions the product could not hold at

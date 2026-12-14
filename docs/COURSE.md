@@ -3,7 +3,7 @@
 *Built 2026-11-19 as a path of films. Made a place to stay on 2026-11-28.*
 
 Lexi's course is **66 units**: ten at each level from A1 to B2, eighteen at C1 and eight
-at C2. Every one of the corpus's **11,582 cards** is taught in exactly one of them, at
+at C2. Every one of the corpus's **11,739 cards** is taught in exactly one of them, at
 its own level. Until 2026-11-28 a unit taught about 24 cards, its film's and its
 sectors' commonest, and the course reached 1,220 of them, about a tenth. A unit is a
 **situation** (*Beim Arzt*, *Recht und Verträge*) and five parts, in the order a good
@@ -32,6 +32,18 @@ still lands. Üben's empty state and the session recap show a band pointing at y
 unit; Fortschritt's level card links to your level's course. The why is in
 [VISION.md](VISION.md), Settled decisions: *The course returns, as films*, *The course
 moves into Üben* and *The course becomes a place to stay*.
+
+## Contents
+
+- [The principles it is built on](#the-principles-it-is-built-on)
+- [The serial](#the-serial)
+- [C1 — three routes, one line](#c1--three-routes-one-line)
+- [How a unit gets its words](#how-a-unit-gets-its-words)
+- [The course index](#the-course-index)
+- [Writing a film](#writing-a-film)
+- [The plan](#the-plan)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
 
 ## The principles it is built on
 
@@ -250,114 +262,114 @@ simulator** — three layout defects in the first films (wrapped pairs overlappi
 
 ## The plan
 
-Generated from `data/course.ts` by `node scripts/course-plan.ts --write` on 2026-11-29. Every unit has a film.
+Generated from `data/course.ts` by `node scripts/course-plan.ts --write` on 2026-12-12. Every unit has a film.
 
 ### A1
 
-10 units, 151 lessons, 1261 cards taught (named cards a unit repeats are counted again).
+10 units, 151 lessons, 1263 cards taught (named cards a unit repeats are counted again).
 
 | # | Unit | The situation | The idea | Film | Chapter | Lessons | Cards |
 |---|---|---|---|---|---|---|---|
 | 1 | **Hallo!** | Greetings and first words | der, die, das | *Der, die, das* | *Hallo, ich bin Maya* | 22 | 187 |
 | 2 | **Familie** | Family and friends | One noun, two forms: the plural | *Einer, viele* | *Fotos von der Familie* | 10 | 73 |
-| 3 | **Essen und Trinken** | Food and drink | Compound nouns | *Mittag + Essen* | *Im Café* | 13 | 116 |
-| 4 | **Meine Wohnung** | Home and furniture | ein, eine: the article family | *ein, eine, mein, kein* | *Meine Wohnung* | 13 | 112 |
-| 5 | **Mein Tag** | Daily routine and time | The verb in position 2 | *Das Verb an Position 2* | *Mayas Tag* | 12 | 104 |
+| 3 | **Essen und Trinken** | Food and drink | Compound nouns | *Mittag + Essen* | *Im Café* | 13 | 118 |
+| 4 | **Meine Wohnung** | Home and furniture | ein, eine: the article family | *ein, eine, mein, kein* | *Meine Wohnung* | 13 | 111 |
+| 5 | **Mein Tag** | Daily routine and time | The verb in position 2 | *Das Verb an Position 2* | *Mayas Tag* | 12 | 102 |
 | 6 | **Arbeit und Kurs** | At work and in class | du or Sie | *du oder Sie* | *Der erste Arbeitstag* | 25 | 200 |
-| 7 | **Einkaufen** | Shopping and prices | einen: the accusative | *einen, eine, ein* | *Auf dem Markt* | 17 | 153 |
-| 8 | **Freizeit** | Free time | gern and können | *gern und können* | *Eine Einladung* | 17 | 145 |
-| 9 | **Körper und Gesundheit** | The body and feeling ill | The imperative: Nehmen Sie … | *Nehmen Sie …* | *Maya ist krank* | 8 | 67 |
+| 7 | **Einkaufen** | Shopping and prices | einen: the accusative | *einen, eine, ein* | *Auf dem Markt* | 17 | 154 |
+| 8 | **Freizeit** | Free time | gern and können | *gern und können* | *Eine Einladung* | 17 | 146 |
+| 9 | **Körper und Gesundheit** | The body and feeling ill | The imperative: Nehmen Sie … | *Nehmen Sie …* | *Maya ist krank* | 8 | 68 |
 | 10 | **In der Stadt** | Around town | Questions: W-word, then verb | *Fragen stellen* | *Wo ist der Bahnhof?* | 14 | 104 |
 
 ### A2
 
-10 units, 217 lessons, 1774 cards taught (named cards a unit repeats are counted again).
+10 units, 220 lessons, 1801 cards taught (named cards a unit repeats are counted again).
 
 | # | Unit | The situation | The idea | Film | Chapter | Lessons | Cards |
 |---|---|---|---|---|---|---|---|
-| 1 | **Beim Arzt** | At the doctor’s | müssen, sollen, dürfen | *müssen, sollen, dürfen* | *Beim Arzt* | 17 | 139 |
-| 2 | **Arbeit und Beruf** | Jobs and workplaces | -in: der Lehrer, die Lehrerin | *Der Lehrer, die Lehrerin* | *Neue Kollegen* | 25 | 219 |
-| 3 | **Wohnungssuche** | Finding a flat | Compounds that name things | *Kaltmiete, Nebenkosten* | *Eine neue Wohnung* | 17 | 150 |
-| 4 | **Einkaufen und Mode** | Shops, clothes and prices | Comparing: größer, am größten | *billiger, am billigsten* | *Ein Kleid für die Hochzeit* | 19 | 171 |
+| 1 | **Beim Arzt** | At the doctor’s | müssen, sollen, dürfen | *müssen, sollen, dürfen* | *Beim Arzt* | 17 | 137 |
+| 2 | **Arbeit und Beruf** | Jobs and workplaces | -in: der Lehrer, die Lehrerin | *Der Lehrer, die Lehrerin* | *Neue Kollegen* | 26 | 220 |
+| 3 | **Wohnungssuche** | Finding a flat | Compounds that name things | *Kaltmiete, Nebenkosten* | *Eine neue Wohnung* | 17 | 151 |
+| 4 | **Einkaufen und Mode** | Shops, clothes and prices | Comparing: größer, am größten | *billiger, am billigsten* | *Ein Kleid für die Hochzeit* | 20 | 175 |
 | 5 | **Was hast du gemacht?** | Talking about the past | Perfekt: haben or sein | *Das Perfekt* | *Was hast du am Wochenende gemacht?* | 22 | 168 |
-| 6 | **Feste und Feiern** | Celebrations | Verbs with their preposition | *Verben mit Präposition* | *Die Hochzeit* | 35 | 297 |
-| 7 | **Handy und Internet** | Phones and the internet | Loanwords and false friends | *Falsche Freunde* | *Der Bildschirm ist kaputt* | 22 | 177 |
-| 8 | **Natur und Wetter** | Nature, animals and weather | Wo? or wohin? | *Wo? Wohin?* | *Wandern im Erzgebirge* | 16 | 120 |
-| 9 | **Reisen** | Travel | weil, dass: the verb goes last | *weil und dass* | *Eine Reise an die Ostsee* | 29 | 227 |
-| 10 | **Bank und Post** | Banks, post and offices | be-, ver-, er-: prefixes that stay | *be-, ver-, er-* | *Ein Konto eröffnen* | 15 | 106 |
+| 6 | **Feste und Feiern** | Celebrations | Verbs with their preposition | *Verben mit Präposition* | *Die Hochzeit* | 36 | 306 |
+| 7 | **Handy und Internet** | Phones and the internet | Loanwords and false friends | *Falsche Freunde* | *Der Bildschirm ist kaputt* | 22 | 179 |
+| 8 | **Natur und Wetter** | Nature, animals and weather | Wo? or wohin? | *Wo? Wohin?* | *Wandern im Erzgebirge* | 16 | 122 |
+| 9 | **Reisen** | Travel | weil, dass: the verb goes last | *weil und dass* | *Eine Reise an die Ostsee* | 29 | 236 |
+| 10 | **Bank und Post** | Banks, post and offices | be-, ver-, er-: prefixes that stay | *be-, ver-, er-* | *Ein Konto eröffnen* | 15 | 107 |
 
 ### B1
 
-10 units, 342 lessons, 3106 cards taught (named cards a unit repeats are counted again).
+10 units, 343 lessons, 3125 cards taught (named cards a unit repeats are counted again).
 
 | # | Unit | The situation | The idea | Film | Chapter | Lessons | Cards |
 |---|---|---|---|---|---|---|---|
-| 1 | **Bewerbung** | Applying for work | Nouns and their verbs | *Nomen und ihre Verben* | *Die Bewerbung* | 27 | 228 |
-| 2 | **Umwelt und Verkehr** | The environment and getting around | -ung, -heit, -keit: always die | *-ung, -heit, -keit* | *Mit dem Rad zur Arbeit* | 38 | 349 |
-| 3 | **Bildung** | School, training, university | Word families | *Wortfamilien* | *Zurück an die Uni?* | 34 | 272 |
-| 4 | **Gesund leben** | Healthy living | sich: reflexive verbs | *sich* | *Gesund leben* | 35 | 335 |
-| 5 | **Gefühle und Beziehungen** | Feelings, friends and partners | als or wenn | *als oder wenn* | *Mehr als Freunde* | 24 | 226 |
-| 6 | **Konsum** | Shopping and advertising | One verb, many prefixes | *Ein Verb, viele Präfixe* | *Kaufen auf Raten?* | 31 | 268 |
-| 7 | **Freizeit und Reisen** | Free time, trips and games | The Präteritum: war, hatte, ging | *war, hatte, ging* | *Eine Woche in den Alpen* | 42 | 409 |
+| 1 | **Bewerbung** | Applying for work | Nouns and their verbs | *Nomen und ihre Verben* | *Die Bewerbung* | 27 | 229 |
+| 2 | **Umwelt und Verkehr** | The environment and getting around | -ung, -heit, -keit: always die | *-ung, -heit, -keit* | *Mit dem Rad zur Arbeit* | 39 | 352 |
+| 3 | **Bildung** | School, training, university | Word families | *Wortfamilien* | *Zurück an die Uni?* | 34 | 274 |
+| 4 | **Gesund leben** | Healthy living | sich: reflexive verbs | *sich* | *Gesund leben* | 35 | 334 |
+| 5 | **Gefühle und Beziehungen** | Feelings, friends and partners | als or wenn | *als oder wenn* | *Mehr als Freunde* | 24 | 228 |
+| 6 | **Konsum** | Shopping and advertising | One verb, many prefixes | *Ein Verb, viele Präfixe* | *Kaufen auf Raten?* | 31 | 269 |
+| 7 | **Freizeit und Reisen** | Free time, trips and games | The Präteritum: war, hatte, ging | *war, hatte, ging* | *Eine Woche in den Alpen* | 42 | 416 |
 | 8 | **Nachrichten** | Following the news | deshalb, trotzdem: connectors | *deshalb, trotzdem* | *Was in der Zeitung steht* | 39 | 366 |
-| 9 | **Zusammenleben** | Neighbours and society | Relative clauses: der, die, das again | *Relativsätze* | *Das Hoffest* | 40 | 351 |
-| 10 | **Ämter und Herkunft** | Offices, forms and where you come from | Long words, short parts | *Lange Wörter* | *Leylas Weg* | 32 | 302 |
+| 9 | **Zusammenleben** | Neighbours and society | Relative clauses: der, die, das again | *Relativsätze* | *Das Hoffest* | 40 | 353 |
+| 10 | **Ämter und Herkunft** | Offices, forms and where you come from | Long words, short parts | *Lange Wörter* | *Leylas Weg* | 32 | 304 |
 
 ### B2
 
-10 units, 271 lessons, 2299 cards taught (named cards a unit repeats are counted again).
+10 units, 274 lessons, 2327 cards taught (named cards a unit repeats are counted again).
 
 | # | Unit | The situation | The idea | Film | Chapter | Lessons | Cards |
 |---|---|---|---|---|---|---|---|
-| 1 | **Arbeitswelt** | The changing workplace | From verb to noun | *Vom Verb zum Nomen* | *Homeoffice oder Büro?* | 28 | 224 |
-| 2 | **Bildung und Wissenschaft** | Learning, science and technology | International endings | *Internationale Endungen* | *Wirkt Werbung?* | 28 | 226 |
-| 3 | **Wirtschaft** | Economy and finance | Describing change | *Um oder auf?* | *Die Firma wächst* | 25 | 212 |
-| 4 | **Politik** | Politics and elections | The passive: what happens | *Das Passiv* | *Die Wahl* | 25 | 238 |
+| 1 | **Arbeitswelt** | The changing workplace | From verb to noun | *Vom Verb zum Nomen* | *Homeoffice oder Büro?* | 29 | 225 |
+| 2 | **Bildung und Wissenschaft** | Learning, science and technology | International endings | *Internationale Endungen* | *Wirkt Werbung?* | 28 | 228 |
+| 3 | **Wirtschaft** | Economy and finance | Describing change | *Um oder auf?* | *Die Firma wächst* | 25 | 215 |
+| 4 | **Politik** | Politics and elections | The passive: what happens | *Das Passiv* | *Die Wahl* | 25 | 240 |
 | 5 | **Leben in der Stadt** | Getting around, living, going out | wegen, trotz, während | *wegen, trotz, während* | *Leipzig verändert sich* | 31 | 273 |
-| 6 | **Meinung** | Opinions and debate | Phrases for an opinion | *Meiner Meinung nach* | *Eine Falschmeldung* | 26 | 202 |
-| 7 | **Energie und Klima** | Energy and climate | Compounds for ideas | *Wörter für Ideen* | *Das Haus auf dem Land* | 21 | 171 |
-| 8 | **Miteinander** | Feelings, relationships, society | je … desto: two-part connectors | *je … desto* | *Neunzig Jahre* | 41 | 364 |
-| 9 | **Gesundheitssystem** | The health system | Prepositions that belong to verbs | *Worauf? Darauf.* | *Auf Station* | 21 | 169 |
-| 10 | **Kultur und Freizeit** | Art, culture, sport and play | Konjunktiv II: würde, hätte, könnte | *Konjunktiv II* | *Ein Teufel im Anzug* | 25 | 220 |
+| 6 | **Meinung** | Opinions and debate | Phrases for an opinion | *Meiner Meinung nach* | *Eine Falschmeldung* | 26 | 207 |
+| 7 | **Energie und Klima** | Energy and climate | Compounds for ideas | *Wörter für Ideen* | *Das Haus auf dem Land* | 22 | 175 |
+| 8 | **Miteinander** | Feelings, relationships, society | je … desto: two-part connectors | *je … desto* | *Neunzig Jahre* | 41 | 370 |
+| 9 | **Gesundheitssystem** | The health system | Prepositions that belong to verbs | *Worauf? Darauf.* | *Auf Station* | 22 | 171 |
+| 10 | **Kultur und Freizeit** | Art, culture, sport and play | Konjunktiv II: würde, hätte, könnte | *Konjunktiv II* | *Ein Teufel im Anzug* | 25 | 223 |
 
 ### C1
 
-18 units, 336 lessons, 2989 cards taught (named cards a unit repeats are counted again).
+18 units, 340 lessons, 3052 cards taught (named cards a unit repeats are counted again).
 
 | # | Unit | The situation | The idea | Film | Chapter | Lessons | Cards |
 |---|---|---|---|---|---|---|---|
-| 1 | **Nominalstil** · *Kern* | How reports and papers sound | weil … → wegen … | *Nominalstil* | *Der Jahresbericht* | 9 | 90 |
-| 2 | **Besprechung und Protokoll** · *Beruf* | Meetings and minutes | The words that run a meeting | *In der Besprechung* | *Die Leitungsrunde* | 14 | 135 |
-| 3 | **Studium** · *Hochschule* | Lectures, seminars, office hours | The words of a university | *An der Uni* | *Das erste Semester* | 9 | 67 |
-| 4 | **Funktionsverbgefüge** · *Kern* | Noun-verb expressions | eine Entscheidung treffen | *Funktionsverbgefüge* | *Eine Entscheidung* | 15 | 144 |
-| 5 | **Geschäftskorrespondenz** · *Beruf* | Business letters and complaints | The formal register | *Das formelle Register* | *Eine Beschwerde* | 11 | 93 |
-| 6 | **Wissenschaftlich schreiben** · *Hochschule* | Writing a paper | Konjunktiv I for other people’s claims | *Wissenschaftlich schreiben* | *Die Hausarbeit* | 11 | 86 |
-| 7 | **Argumentieren** · *Brücke* | Arguing in a meeting and in a seminar | zwar … aber: conceding and countering | *Zwar … aber* | *Zwar …, aber* | 14 | 122 |
-| 8 | **Karriere und Verhandlung** · *Beruf* | Career and negotiation | Negotiating politely | *Höflich verhandeln* | *Die Verhandlung* | 14 | 124 |
-| 9 | **Referat und Diskussion** · *Hochschule* | Presenting and discussing | Phrases that structure a talk | *Ein Referat gliedern* | *Das Referat* | 9 | 69 |
+| 1 | **Nominalstil** · *Kern* | How reports and papers sound | weil … → wegen … | *Nominalstil* | *Der Jahresbericht* | 9 | 95 |
+| 2 | **Besprechung und Protokoll** · *Beruf* | Meetings and minutes | The words that run a meeting | *In der Besprechung* | *Die Leitungsrunde* | 15 | 136 |
+| 3 | **Studium** · *Hochschule* | Lectures, seminars, office hours | The words of a university | *An der Uni* | *Das erste Semester* | 10 | 71 |
+| 4 | **Funktionsverbgefüge** · *Kern* | Noun-verb expressions | eine Entscheidung treffen | *Funktionsverbgefüge* | *Eine Entscheidung* | 15 | 147 |
+| 5 | **Geschäftskorrespondenz** · *Beruf* | Business letters and complaints | The formal register | *Das formelle Register* | *Eine Beschwerde* | 11 | 94 |
+| 6 | **Wissenschaftlich schreiben** · *Hochschule* | Writing a paper | Konjunktiv I for other people’s claims | *Wissenschaftlich schreiben* | *Die Hausarbeit* | 11 | 88 |
+| 7 | **Argumentieren** · *Brücke* | Arguing in a meeting and in a seminar | zwar … aber: conceding and countering | *Zwar … aber* | *Zwar …, aber* | 14 | 124 |
+| 8 | **Karriere und Verhandlung** · *Beruf* | Career and negotiation | Negotiating politely | *Höflich verhandeln* | *Die Verhandlung* | 15 | 127 |
+| 9 | **Referat und Diskussion** · *Hochschule* | Presenting and discussing | Phrases that structure a talk | *Ein Referat gliedern* | *Das Referat* | 10 | 70 |
 | 10 | **Grafiken beschreiben** · *Brücke* | A chart at work and at university | steigen, sinken, stagnieren | *Eine Grafik, zwei Welten* | *Die Prognose* | 10 | 98 |
-| 11 | **Projekte und Teams** · *Beruf* | Projects, deadlines and the office’s English | das Meeting, die Deadline: loanwords and their articles | *das Meeting, die Deadline* | *Die Deadline* | 16 | 124 |
-| 12 | **Geschichte und Kultur** · *Hochschule* | History, art and ideas | The extended participle: die 1989 gefallene Mauer | *Die 1989 gefallene Mauer* | *Der 9. Oktober* | 31 | 273 |
-| 13 | **Politik und Gesellschaft** · *Kern* | Politics, the press and public life | soll, will: the claims of others | *Er soll, sie will* | *Was in der Zeitung stand* | 49 | 427 |
-| 14 | **Wirtschaft und Verantwortung** · *Beruf* | Business, ethics and digital work | Abstract nouns of responsibility | *Abstrakte Nomen* | *Ein großer Auftrag* | 20 | 166 |
-| 15 | **Forschung und Ethik** · *Hochschule* | Research and its ethics | Hedging a claim | *Vorsichtig formulieren* | *Schreibt die Maschine besser?* | 23 | 217 |
-| 16 | **Körper und Seele** · *Kern* | Feelings, health and sport | How strongly? Feelings by degree | *Ärger, Wut, Zorn* | *Abschied* | 41 | 369 |
-| 17 | **Recht und Verträge** · *Beruf* | Contracts, liability and the law at work | haften für, verstoßen gegen | *verstoßen gegen* | *Der Vertrag* | 25 | 267 |
-| 18 | **Natur und Umwelt** · *Hochschule* | Climate, energy and nature as a science | lässt sich, ist zu, -bar | *lässt sich, ist zu, -bar* | *Das Moor* | 15 | 118 |
+| 11 | **Projekte und Teams** · *Beruf* | Projects, deadlines and the office’s English | das Meeting, die Deadline: loanwords and their articles | *das Meeting, die Deadline* | *Die Deadline* | 16 | 129 |
+| 12 | **Geschichte und Kultur** · *Hochschule* | History, art and ideas | The extended participle: die 1989 gefallene Mauer | *Die 1989 gefallene Mauer* | *Der 9. Oktober* | 31 | 279 |
+| 13 | **Politik und Gesellschaft** · *Kern* | Politics, the press and public life | soll, will: the claims of others | *Er soll, sie will* | *Was in der Zeitung stand* | 48 | 435 |
+| 14 | **Wirtschaft und Verantwortung** · *Beruf* | Business, ethics and digital work | Abstract nouns of responsibility | *Abstrakte Nomen* | *Ein großer Auftrag* | 21 | 169 |
+| 15 | **Forschung und Ethik** · *Hochschule* | Research and its ethics | Hedging a claim | *Vorsichtig formulieren* | *Schreibt die Maschine besser?* | 23 | 219 |
+| 16 | **Körper und Seele** · *Kern* | Feelings, health and sport | How strongly? Feelings by degree | *Ärger, Wut, Zorn* | *Abschied* | 41 | 377 |
+| 17 | **Recht und Verträge** · *Beruf* | Contracts, liability and the law at work | haften für, verstoßen gegen | *verstoßen gegen* | *Der Vertrag* | 25 | 273 |
+| 18 | **Natur und Umwelt** · *Hochschule* | Climate, energy and nature as a science | lässt sich, ist zu, -bar | *lässt sich, ist zu, -bar* | *Das Moor* | 15 | 121 |
 
 ### C2
 
-8 units, 37 lessons, 271 cards taught (named cards a unit repeats are counted again).
+8 units, 38 lessons, 289 cards taught (named cards a unit repeats are counted again).
 
 | # | Unit | The situation | The idea | Film | Chapter | Lessons | Cards |
 |---|---|---|---|---|---|---|---|
 | 1 | **Redewendungen** | Idioms | Pictures that mean something else | *Redewendungen* | *Die Flinte ins Korn* | 4 | 27 |
 | 2 | **Register** | Casual, neutral, formal | kriegen, bekommen, erhalten | *kriegen, bekommen, erhalten* | *Kriegen, bekommen, erhalten* | 4 | 30 |
-| 3 | **Wortbildung** | Prefixes and suffixes that carry meaning | -bar and -los | *-bar und -los* | *Was Silben versprechen* | 3 | 23 |
-| 4 | **Recht** | The language of law | Legal compounds | *Recht und Gesetz* | *Die Akte* | 7 | 46 |
+| 3 | **Wortbildung** | Prefixes and suffixes that carry meaning | -bar and -los | *-bar und -los* | *Was Silben versprechen* | 3 | 24 |
+| 4 | **Recht** | The language of law | Legal compounds | *Recht und Gesetz* | *Die Akte* | 7 | 50 |
 | 5 | **Finanzwelt** | Markets and the global economy | The register of finance | *Die Sprache der Börse* | *Das Ersparte* | 4 | 25 |
-| 6 | **Wissenschaftssprache** | Scientific German | Precision words | *Präzise Wörter* | *Die Verteidigung* | 4 | 35 |
+| 6 | **Wissenschaftssprache** | Scientific German | Precision words | *Präzise Wörter* | *Die Verteidigung* | 4 | 36 |
 | 7 | **Modalpartikeln** | Small words that set the tone | doch, ja, mal, halt | *Modalpartikeln* | *Doch, ja, mal, halt* | 3 | 27 |
-| 8 | **Stil und Ausdruck** | Style and expression | Words for nuance | *Verben des Sagens* | *Zu Hause* | 8 | 58 |
+| 8 | **Stil und Ausdruck** | Style and expression | Words for nuance | *Verben des Sagens* | *Zu Hause* | 9 | 70 |
 
-*66 units, 1354 lessons, 66 films, 66 chapters, as of this page.*
+*66 units, 1366 lessons, 66 films, 66 chapters, as of this page.*

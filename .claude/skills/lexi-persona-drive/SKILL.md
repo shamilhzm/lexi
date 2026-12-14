@@ -1,6 +1,6 @@
 ---
 name: lexi-persona-drive
-description: How to see Lexi the way a learner does. Seed a learner state with the dev-only `?seed=` URL parameter and drive it in Mobile Safari on the iPhone Simulator. Use it for any visual, layout, gesture, scroll, dwell or multi-screen check, for persona or design passes, for screenshots, for reproducing a UI bug, and before reporting or closing any visual defect. Also use it when the user says "does this look right", "test it on the phone" or "check it in the app", even if they don't mention the simulator or seeds.
+description: Shows Lexi the way a learner sees it, by seeding a learner state with the dev-only `?seed=` URL parameter and driving it in Mobile Safari on the iPhone Simulator. Use for any visual, layout, gesture, scroll, dwell or multi-screen check, for persona or design passes, for screenshots, for reproducing a UI bug, and before reporting or closing any visual defect. Also use when the user says "does this look right", "test it on the phone" or "check it in the app", even without mentioning the simulator or seeds.
 ---
 
 # Driving Lexi as a persona
@@ -53,9 +53,9 @@ table and the code disagree.
 
 ## 4. Drive
 
-- Open the simulator panel before building, then screenshot, tap and swipe. A swipe
-  that starts within 4pt of an edge becomes an OS gesture (back, home, Control Center).
-  Start further in.
+- Call the simulator tool's `attach` before building, then screenshot, tap and swipe.
+  A swipe that starts within 3 points of an edge becomes a system gesture (back, home,
+  Control Center). Start more than 10 points in.
 - **Don't edit source while judging a stateful flow.** A hot reload remounts the app,
   and session counters restart mid-run.
 - **Before reporting a visual defect, hard-reload.** HMR can leave a stale stylesheet: a

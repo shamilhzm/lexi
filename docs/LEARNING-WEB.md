@@ -18,6 +18,16 @@ gate is stricter than the measurement in §1: it puts a line on 21.5% of A1 card
 the 45% found here, because it refuses what a reader could not see, and since the
 false-friend pass it leaves out the cards whose English relative is the trap.*
 
+## Contents
+
+- [The short version](#the-short-version)
+- [1. Transfer: the German an English speaker already owns](#1-transfer-the-german-an-english-speaker-already-owns)
+- [2. What the best learning sites do, and what to take](#2-what-the-best-learning-sites-do-and-what-to-take)
+- [3. What the web gives that the phone could not](#3-what-the-web-gives-that-the-phone-could-not)
+- [4. Language schools: what would actually worry them](#4-language-schools-what-would-actually-worry-them)
+- [5. Proposals, ranked](#5-proposals-ranked)
+- [Sources](#sources)
+
 ---
 
 ## The short version
@@ -53,7 +63,7 @@ the app uses the learner's English.
 ## 1. Transfer: the German an English speaker already owns
 
 `npm run corpus:transfer` (`scripts/corpus/transfer.ts`) joins every teachable card to
-its English Wiktionary etymology (`data/raw/kaikki-de.jsonl`, CC BY-SA, the corpus's
+its English Wiktionary etymology (`scripts/corpus/data/raw/kaikki-de.jsonl`, CC BY-SA, the corpus's
 own source). Each card gets the first class that fits, tried in this order:
 
 | Class | Meaning | A1 examples |
@@ -135,7 +145,7 @@ and has no spaced repetition. Lexi has the half it lacks.
 
 | Site | What makes it work | Take | Leave |
 |---|---|---|---|
-| **WaniKani** (kanji, web-first) | 60 levels. Radicals come before the kanji built from them, and kanji before the words built from those. Items climb named stages (Apprentice → Burned). A mnemonic for every item | **Parts before wholes**: German's version is word families and compounds (*Haus* → *Hausnummer*, *-ung*, *-heit*), which the pipeline already reasons about (`corpus:families`, `scripts/authoring/derive.ts`). A visible level, honestly earned | Hard gating. VISION: nothing is locked |
+| **WaniKani** (kanji, web-first) | 60 levels. Radicals come before the kanji built from them, and kanji before the words built from those. Items climb named stages (Apprentice → Burned). A mnemonic for every item | **Parts before wholes**: German's version is word families and compounds (*Haus* → *Hausnummer*, *-ung*, *-heit*), which the pipeline already reasons about (`corpus:families`). A visible level, honestly earned | Hard gating. VISION: nothing is locked |
 | **Math Academy** | A knowledge graph and *Fractional Implicit Repetition*: reviewing an advanced topic credits its prerequisites ("trickles down"), and reviews are chosen to "knock out" other due ones | **Implicit credit through families.** Getting *Hausnummer* right is evidence about *Haus*. Fewer reviews for the same memory | Writing that credit to FSRS unmeasured. VISION #9: a signal the scheduler acts on is one it names. Run it in shadow first |
 | **Quantum Country** | The *mnemonic medium*: 112 review prompts inside an essay. The authors' own notes: after 5 days of demonstrated retention the median reader's accuracy is 95%, and the median reader lapses 8 times before reaching that. They call the evidence mostly correlative | The **way it reports**: efficacy published with its caveats, in public. Lexi's honest-number stance could produce the same note | Grading inside a film. Films never grade, and *Learn the words* is the hand-off |
 | **Execute Program** | A lesson unlocks only when its prerequisites were recently reviewed. A missed answer doesn't penalise unless you give up. Fewer review levels than WaniKani | **Forgiveness** is already Lexi's (typo tolerance). Take *recently reviewed* as a **suggestion** for the course's next unit | Locking |

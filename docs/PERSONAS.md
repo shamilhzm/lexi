@@ -1,5 +1,8 @@
 # Lexi — personas & design review
 
+*A standing critique, first written 2026-07-28 and last changed 2026-09-07 (git history). Parts
+describe rooms that no longer exist; read it knowing its date (docs/README.md).*
+
 The single persona file. Supersedes `SIMULATED-SESSION.md` (2 personas) and
 `SIMULATED-SESSIONS-2.md` (9 personas), both folded in at the bottom with their
 current status.
@@ -13,6 +16,15 @@ gone: five tabs, a grammar syllabus, an exam room and a reading room, all delete
 the 2026-09-05 refocus. Its verdict on the terminal identity stands and is why the
 Atlas exists; most of its *findings* are about surfaces that no longer ship. Read it
 as history. Rounds 1–2 were traced against code and said so honestly.
+
+## Contents
+
+- [Method](#method)
+- [Round 4 — fifty-one, and the six lenses Round 3 did not have](#round-4--fifty-one-and-the-six-lenses-round-3-did-not-have-2026-09-07)
+- [Round 3 — twelve personas, two per level](#round-3--twelve-personas-two-per-level)
+- [Consolidated findings — 120 raw, 25 distinct](#consolidated-findings--120-raw-25-distinct)
+- [The verdict on the terminal identity](#the-verdict-on-the-terminal-identity)
+- [Rounds 1–2 — prior findings, folded in](#rounds-12--prior-findings-folded-in)
 
 ---
 

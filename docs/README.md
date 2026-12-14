@@ -3,6 +3,19 @@
 Planning, strategy and reference. Code and product truth live in `src/` and the root
 [`README.md`](../README.md); this folder is the *why* and the *next*.
 
+## Contents
+
+- [Start here](#start-here)
+- [The four kinds of document](#the-four-kinds-of-document)
+  - [Anchor](#anchor)
+  - [Live state](#live-state)
+  - [Systems — how one part works, or is proposed to](#systems--how-one-part-works-or-is-proposed-to)
+  - [Standing critiques — one lens each, written to be argued with](#standing-critiques--one-lens-each-written-to-be-argued-with)
+- [Pipeline docs](#pipeline-docs)
+- [What was deleted, and when](#what-was-deleted-and-when)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ## Start here
 
 - **[VISION.md](VISION.md)** — **the anchor.** What we are building, the six
@@ -60,6 +73,7 @@ should be deleted — git history is what history is for.
 | [TRAILS.md](TRAILS.md) | **Proposal, not policy.** Trailhead's shape for vocabulary: trails of scenes rather than semantic sectors, a check behind every stamp, ranks with no leagues, a mascot (now Gans, the goose: `design/mascot/README.md`). Not built; its units-of-scenes half is now the course (COURSE.md). | Before organising words by situation, or adding badges, ranks or a mascot. |
 | [PANEL-2026-10-04.md](PANEL-2026-10-04.md) | The second panel: ten app-developer seats (composite archetypes) on Focus and Hören — what they measured, nine disagreements and how each settled, and the path forward. | Before ordering Hören, Trails, hosting or the native shell. |
 | [PICTOGRAMS.md](PICTOGRAMS.md) | The pictogram grammar (48-unit grid, one stroke, colour from the page), the QA gate, and pilot 01's measured results. | Before drawing, generating or showing a word picture. |
+| [SPEAKING.md](SPEAKING.md) | **Retired 2026-11-26, kept as the record.** *Sag es*, the pronunciation game: what was built, the gates it never measured, and why it went when Lexi went silent. | Before bringing back any speech or listening feature (VISION, refusal *A closed voice*). |
 
 ### Standing critiques — one lens each, written to be argued with
 

@@ -38,6 +38,28 @@ recommendations survived a year longer than it should have (see *Hue discipline*
 below). Its B2B half lives on as [SCHOOL-PITCH.md](SCHOOL-PITCH.md); everything else in
 it is either shipped or superseded by this file.
 
+## Contents
+
+- [1. The identity — **das Heft**](#1-the-identity--das-heft-changed-2026-11-26)
+- [2. Colour](#2-colour)
+- [3. The card is a material, not a colour](#3-the-card-is-a-material-not-a-colour)
+- [4. Typography](#4-typography)
+- [5. Radius carries hierarchy](#5-radius-carries-hierarchy)
+- [6. Composition](#6-composition)
+- [7. Motion](#7-motion)
+- [8. Two moods, one room](#8-two-moods-one-room)
+- [8a. Five destinations, and the first one is a feed](#8a-five-destinations-and-the-first-one-is-a-feed)
+- [8b. The scheduler shows its work](#8b-the-scheduler-shows-its-work)
+- [8c. Something you can finish](#8c-something-you-can-finish)
+- [8d. Progress you can see](#8d-progress-you-can-see-added-2026-09-25)
+- [9. Voice](#9-voice)
+- [10. Accessibility](#10-accessibility)
+- [11. Gotchas that cost us time](#11-gotchas-that-cost-us-time)
+- [Verifying a token change](#verifying-a-token-change)
+- [12. The shell is the frame; everything else moves inside it](#12-the-shell-is-the-frame-everything-else-moves-inside-it-2026-09-06)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## 1. The identity — **das Heft** *(changed 2026-11-26)*
@@ -580,7 +602,7 @@ So the shared element is a decorative outline rather than the tile itself — a
 frozen projection then misplaces decoration, not a 44px target — and a
 `setTimeout` past the duration clears the transform, which works because timers
 keep running when rAF does not. That is the same backstop `CountUp` already runs,
-for the same reason. Guarded in `views/markt-motion.test.ts`.
+for the same reason. Guarded in `views/karte-motion.test.ts`.
 
 ### Data change
 
@@ -1133,7 +1155,7 @@ gutters to say "these things belong together", which a hairline says for free.
 
 `Card` keeps the **study surface** — where the metaphor is literal and the object is
 meant to feel picked up. Everything that was only ever grouping uses
-`components/ui/Band`: full-bleed rows, hairline separated, the negative margin
+`components/ui/Band.tsx`: full-bleed rows, hairline separated, the negative margin
 cancelling the page gutter so a rule runs edge to edge while the text still aligns
 with the heading above it.
 

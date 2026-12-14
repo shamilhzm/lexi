@@ -8,6 +8,19 @@ pages:measure`, run this session on `482f2d5` plus this change. **Re-run it befo
 quoting any of them.** Host limits are the host's terms, read on 2026-11-21 at the
 links given, and they can change.*
 
+## Contents
+
+- [Why](#why)
+- [What a page is, and what it is not](#what-a-page-is-and-what-it-is-not)
+- [The URL, decided by measurement](#the-url-decided-by-measurement)
+- [Where it touches the app: three things that would break](#where-it-touches-the-app-three-things-that-would-break)
+- [The build](#the-build)
+- [What holds it (tests)](#what-holds-it-tests)
+- [Order and size](#order-and-size)
+- [For the owner](#for-the-owner)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## Why

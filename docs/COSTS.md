@@ -12,6 +12,20 @@ only thing that grows with learners is bytes served from a static host, and thos
 Vercel's free tier with a wide margin. The costs that do exist fall on three parties —
 the owner, the learner, and a few free public services — and this page names each one.
 
+## Contents
+
+- [Who pays for what](#who-pays-for-what)
+- [What a learner downloads](#what-a-learner-downloads)
+- [How often it is downloaded again](#how-often-it-is-downloaded-again)
+- [Why walk mode renders on the phone](#why-walk-mode-renders-on-the-phone)
+- [What would change the bill](#what-would-change-the-bill)
+- [Grants](#grants)
+- [How to help](#how-to-help)
+- [Before taking any money — the owner's checklist](#before-taking-any-money--the-owners-checklist)
+- [Known gaps](#known-gaps)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ---
 
 ## Who pays for what
@@ -22,8 +36,8 @@ the owner, the learner, and a few free public services — and this page names e
 | A domain | nobody yet | **$0.** `lexi-eosin.vercel.app` is a free subdomain. Decide before any public launch: IndexedDB is scoped to the origin, so in a local-first app **the address is the account**, and moving later strands everyone's progress behind an export and import | owner |
 | Writing and checking cards | the owner | the owner's Claude plan and time — the generator is a Claude session and the repo commits only the prompt, the batch and the gate (VISION, *AI conversation tutor*). Not itemised here | `scripts/authoring/` |
 | ~~The tutor~~ | nobody | **Removed 2026-12-12** with the news stories (VISION, *Die Welt heute*). It was Lexi's only server function and only cost that grew with use; there is no model and no server to pay for now | — |
-| The HD voice (opt-in) | **the learner's data plan**; served by jsDelivr, cdnjs and Hugging Face | **74.6 MB once**: the Thorsten model is 63.2 MB, and the runtime — phonemizer, ONNX and their scripts — 11.4 MB | `lib/tts.ts` |
-| Walk mode's audio | **the learner's phone**, and its data plan once | rendered on the device (`lib/walkAudio.ts`): Lexi hosts no audio. The first walk also fetches the English voice, **63.5 MB** — **138.1 MB** for a learner who has neither voice yet | `lib/walkAudio.ts` |
+| ~~The HD voice (opt-in)~~ | nobody | **Removed 2026-11-26** with every voice (VISION, refusal *A closed voice*). It cost the learner's data plan **74.6 MB once**: the Thorsten model 63.2 MB, and the runtime — phonemizer, ONNX and their scripts — 11.4 MB | — |
+| ~~Walk mode's audio~~ | nobody | **Removed 2026-11-26** with every voice. It was rendered on the learner's phone, and the first walk fetched the English voice, **63.5 MB** — **138.1 MB** for a learner who had neither voice | — |
 | Die Welt heute, the daily brief | the learner's browser, from Wikimedia (de.wikipedia and www.wikidata once a day; en.wikipedia only on request) | **$0.** Free public services run by a non-profit. The text is CC BY-SA 4.0 and the labels CC0, so nobody's permission or fee is needed, now or if Lexi ever charges (attribution is the price) | `lib/brief/brief.ts` |
 | Name lookups in the brief | Wikimedia (the de.wiktionary API) | a free public service run by a non-profit | `lib/wiktionary.ts` |
 

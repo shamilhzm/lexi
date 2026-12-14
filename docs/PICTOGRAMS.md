@@ -4,6 +4,23 @@
 day. It is strict so that a validator can enforce every rule and a model can follow them
 without taste.*
 
+## Contents
+
+- [Status — pilot 01 (2026-09-26)](#status--pilot-01-2026-09-26)
+- [0. What a pictogram is for, and where it may appear](#0-what-a-pictogram-is-for-and-where-it-may-appear)
+- [1. The model's output contract](#1-the-models-output-contract)
+- [2. Deciding whether to skip (ordered; the first match wins)](#2-deciding-whether-to-skip-ordered-the-first-match-wins)
+- [3. Canvas and root (fixed; the renderer injects it)](#3-canvas-and-root-fixed-the-renderer-injects-it)
+- [4. Elements and attributes (allowlist; anything else is a hard reject)](#4-elements-and-attributes-allowlist-anything-else-is-a-hard-reject)
+- [5. Geometry](#5-geometry)
+- [6. Stroke, fill and colour](#6-stroke-fill-and-colour)
+- [7. Composition](#7-composition)
+- [8. Recipes by word class](#8-recipes-by-word-class)
+- [9. Kits (shared parts; reuse them exactly)](#9-kits-shared-parts-reuse-them-exactly)
+- [10. QA gate (build-time scripts only; nothing ships unverified)](#10-qa-gate-build-time-scripts-only-nothing-ships-unverified)
+- [11. Worked examples (all pass §4–§7; rendered and inspected)](#11-worked-examples-all-pass-47-rendered-and-inspected)
+- [12. The authoring prompt (few-shot; paste §2–§9 above it verbatim)](#12-the-authoring-prompt-few-shot-paste-29-above-it-verbatim)
+
 ## Status — pilot 01 (2026-09-26)
 
 - **Shipped:** 51 pictograms (A1 47, A2 4), 7.2 KB in `public/data/picto/`, built by

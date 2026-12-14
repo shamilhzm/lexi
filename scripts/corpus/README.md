@@ -11,6 +11,17 @@ output.
 > party dumps and (optionally) calls an LLM. None of this is part of the shipped
 > app. See [`../../ATTRIBUTIONS.md`](../../ATTRIBUTIONS.md) for sources & licenses.
 
+## Contents
+
+- [Requirements](#requirements)
+- [Commands](#commands)
+- [How it works](#how-it-works)
+- [CEFR leveling (the defensible bit)](#cefr-leveling-the-defensible-bit)
+- [Extending](#extending)
+- [`lessons.ts` — grammar lessons (`npm run corpus:lessons`)](#lessonsts--grammar-lessons-npm-run-corpuslessons)
+
+*Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
+
 ## Requirements
 
 - Node ≥ 22.18 (runs the `.ts` scripts directly via native type-stripping).
