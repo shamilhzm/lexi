@@ -2,6 +2,8 @@
 
 ## Contents
 
+- [Triage — 2026-12-14](#triage--2026-12-14)
+- [Found while closing tier 1 — 2026-12-14](#found-while-closing-tier-1--2026-12-14)
 - [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
 - [Die Welt heute — open work](#die-welt-heute--open-work-2026-12-12)
 - [The Mac app and the wide screen — open work](#the-mac-app-and-the-wide-screen--open-work-2026-12-12)
@@ -49,10 +51,11 @@
 > it, or struck as dead or found done. The work goes in this order; each item's own text
 > has the detail.*
 >
-> - **Tier 1, the checks and the wrong data:** path-50k 11 (the synonym gap), 10, 12, 6
+> - ~~**Tier 1, the checks and the wrong data:** path-50k 11 (the synonym gap), 10, 12, 6
 >   and 7; the stylesheet's room (the next ten, 9); `sectors.json` (2026-11-15 design
 >   pass); `costs.ts` §5 (Focus and Hören, engineering 4); the plural rulings (panel
->   review, 7).
+>   review, 7).~~ ✅ all nine closed 2026-12-14, `97f51a2` to `2cacb97`. What they turned
+>   up is under *Found while closing tier 1*, below.
 > - **Tier 2, the corpus's critical path, in sequence:** path-50k 2 (chunk the boot pack),
 >   3 (registers home in Themen), 1 (the Open pace).
 > - **Tier 3, the language engine:** path-50k 4 and 5; the circumposition rule
@@ -71,7 +74,10 @@
 >   notarisation; the Mac App Store; a store copy's age rating with the brief; the two
 >   VISION lines from the next ten; the local-model decisions; Trails; the preposition
 >   drill in the scheduler; the Impressum; GitHub labels and `FUNDING.yml`; store
->   accounts; the corpus release's host and a DOI; the hermitdave share-alike question;
+>   accounts; the corpus release's host and a DOI; the hermitdave share-alike question
+>   (answered by the record, `cad63a7`: no new obligation, so it needs only a yes); whether a
+>   desktop-first build lifts the boot budgets (asked 2026-12-14; keep them and chunk, or
+>   raise the pack ceiling as a stopgap, or make the desktop the target, which is VISION);
 >   a published frequency ranking (VISION 2b); learner-added words (VISION 2); the
 >   Türsteher's five decisions; ten learners and an opt-in "send my week". On the owner's
 >   own devices: storage durability, the page translator, the offline chapter in flight
@@ -87,6 +93,36 @@
 >   leftovers, Hören's and walk mode's own items, the Prototype Fund (closed 30 Nov 2026),
 >   the relay (VISION 3b, moot since 2026-12-12), and four stale numbers (the 706 KB
 >   bundle, the ~1,000 missing words, the 8 validate warnings, the 18.4 MB shards).
+>
+> ---
+>
+> ## Found while closing tier 1 — 2026-12-14
+>
+> 1. *Build, tier 1.* **Seven words are carded twice.** Grouping the corpus by IPA found them:
+>    *selbständig · selbstständig*, *der Whiskey · der Whisky*, *der Club · der Klub*,
+>    *die Disco · die Disko*, *der CO2-Ausstoß · der CO₂-Ausstoß*, *Herzlich willkommen ·
+>    Herzlich willkommen!*, and *die Dynastie · die Dynastíe*, which is misspelt. Each is
+>    a merge with `ID_MAP` entries. `ipa-shared.test.ts` lists them in `ONE_WORD_TWICE`;
+>    delete a line when its merge lands. · S
+> 2. *Build, tier 4, with the IPA work.* **Five governed cards are transcribed as their
+>    head word alone:** *ein Problem lösen*, *denken an + A*, *warten auf + A*,
+>    *angewiesen sein auf*, *ausrichten auf*. Their IPA is incomplete, not wrong; compose the
+>    rest as *rechnen mit + D* does (`HEAD_WORD_ONLY` in the same test). · XS
+> 3. *Build, tier 1; the Head of German's call.* **Three mass nouns say *nur Singular*
+>    against their page:** *der Sand*, *das Aktienkapital*, *das Eigenkapital*. de.wiktionary
+>    lists two plurals for each without comment. Writing them adds a plural drill whose
+>    answer is a sort-plural (*die Sande*); keeping *nur Singular* needs a source that
+>    says so. *der Staub*'s page does say so, which is why it is not on this list. · XS
+> 4. *Build, tier 3.* **The plural item still offers a qualified plural as wrong.** Its
+>    near-misses exclude only the card's own forms, so *die Saisonen* (Austrian),
+>    *die Krane* (Swiss, technical) or *die Interieure* is shown as a wrong answer. Among
+>    the 77 rulings alone, 50 cards can do it; the corpus-wide figure needs the page
+>    tables, because `inflections.json` mixes cases (*Berufen*, *Vaters*) and over-counts.
+>    The gate could store the page's other plurals for the drill to exclude without teaching
+>    them. · M
+> 5. *Build, tier 1.* **The gate's report calls a ruled fact a dictionary fact.** With no
+>    page, `--report` prints "gender die from dictionary" beside the ruling that supplied
+>    it (*die Präparation*, 2026-12-14). The ruled block is right; the note is not. · XS
 >
 > ---
 >
@@ -206,9 +242,9 @@
 > 5. *Build, tier 3.* **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
 >    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
 >    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
-> 6. *Build, tier 1.* **verify-rulings rows for *Präparation* and *Kommerz*** (no de.wiktionary page),
+> 6. ~~*Build, tier 1.* **verify-rulings rows for *Präparation* and *Kommerz***~~ ✅ 2026-12-14, `7c9dfaf`: ruled from Wikidata L869016 and L759248; both cards now verify, and writing them waits for tier 4. (no de.wiktionary page),
 >    each citing a source someone consulted. · XS
-> 7. *Build, tier 1; the share-alike consequence is the owner's.* **The hermitdave licence record.** ATTRIBUTIONS §1b and `config.ts` say MIT; the
+> 7. ~~*Build, tier 1; the share-alike consequence is the owner's.* **The hermitdave licence record.**~~ ✅ 2026-12-14, `cad63a7`: CC BY-SA 4.0 in ATTRIBUTIONS, `config.ts`, NOTICE and LICENSE-DATA. Share-alike adds no obligation, since `public/data/` is already CC BY-SA 4.0. ATTRIBUTIONS §1b and `config.ts` say MIT; the
 >    content is CC BY-SA 4.0. · XS
 > 8. *Build, tier 4.* **A stacked Leipzig base** (yearly News corpora, CC BY), and **a sample of the
 >    de.wiktionary-only pool** before Phase 4. · M
@@ -221,7 +257,7 @@
 >    adjectival nouns, compounds of two cards, and words with no de.wiktionary page.
 >    Use the full landing order, with `fetch-plurals` after `--write`, and read every
 >    ownership line. · XL
-> 10. *Build, tier 1. Re-measured 2026-12-14: all three still carry it.* **Three shipped cards carry another word's IPA:**
+> 10. ~~*Build, tier 1. Re-measured 2026-12-14: all three still carry it.* **Three shipped cards carry another word's IPA:**~~ ✅ 2026-12-14, `a6d9ca5`: six, not three. A sweep found *die PIN eingeben*, *silbern* and *golden* too; `ipa-shared.test.ts` now holds every shared pronunciation to a ruling.
 >     - *umgehen mit + D* has /ˈzuːdl̩n/, which is *sudeln*'s;
 >     - *seit Langem* has /lɛŋst/, which is *längst*'s;
 >     - *die Klimagerechtigkeit* has /ˌt͡suˈɡuːtə/, which is *zugute*'s.
@@ -229,7 +265,7 @@
 >     Look each one up and repair it with an IPA row in `fix-authored`. Then find how
 >     they got there. The gate's `{{IPA}}`-line fix (LESSONS, 2026-12-12) reads no
 >     cached page differently, so the cause lies elsewhere. · S
-> 11. *Build, tier 1, first: CI fails on it now and then.* **The meaning drill can offer a synonym's gloss as a wrong answer.**
+> 11. ~~*Build, tier 1, first: CI fails on it now and then.* **The meaning drill can offer a synonym's gloss as a wrong answer.**~~ ✅ 2026-12-14, `97f51a2`, and `ab5ed59` for the reverse drill, which had the same gap. The 40-round loop: 40 rounds, 0 failed.
 >     `word-drill.test.ts` › "never offers a synonym of the answer as a wrong answer"
 >     failed once in a 40-round loop over its sample (2026-12-14), so CI fails now and
 >     then with nothing changed. *springen* lists *eilen* as a synonym, and
@@ -238,7 +274,7 @@
 >     through. Drop any candidate whose gloss is a synonym card's gloss, in both
 >     directions, without relaxing the rule to fill four options. Prove it with the
 >     same 40-round loop, run once and not committed. · S
-> 12. *Build, tier 1.* **The spelling normaliser rewrites the device *meter* as *metre*.** *ablesen*'s
+> 12. ~~*Build, tier 1.* **The spelling normaliser rewrites the device *meter* as *metre*.**~~ ✅ 2026-12-14, `f235e55`: the pair is reported, never rewritten; *der Zähler* is the one device card and says *meter*. *ablesen*'s
 >     gloss had to be reworded around it (CHANGELOG, 2026-12-12, batch 7). Make it
 >     leave the device alone, or flag it rather than guess. Then check the shipped
 >     glosses and examples for a *metre* that means a device. · S
@@ -301,7 +337,7 @@
 >    - Settings' buttons.
 >
 >    · S · 📱
-> 9. *Build, tier 1. Re-measured 2026-12-14: 15.8 of 16 KB.* **The stylesheet has 0.1 KB left** (15.9 of 16 KB, `scripts/budget.ts`). Find room
+> 9. ~~*Build, tier 1. Re-measured 2026-12-14: 15.8 of 16 KB.* **The stylesheet has 0.1 KB left**~~ ✅ 2026-12-14, `2cacb97`: 15.5 of 16 KB. `.karo` and `.lined` load with the exam room and the course, and tests and story prose are no longer scanned. (15.9 of 16 KB, `scripts/budget.ts`). Find room
 >    before the next rule rather than raise the ceiling. · S
 >
 > ---
@@ -694,7 +730,7 @@
 >   drill. Fix with written glosses through `scripts/authoring/fix-authored.ts`. Found
 >   with: `/\b(agent noun of|diminutive of|alternative form of|…)\b/` over `cards.json`
 >   (12 hits; *die Anrede* = "form of address" is the false positive).
-> - *Build, tier 1. Re-measured 2026-12-14: 159 of 274 counts stale; `budget.ts` reads only the file's size and `audit.ts` only its names.* **`sectors.json` counts and levels are stale** — 215 of 274 on 2026-11-14, because
+> - ~~*Build, tier 1. Re-measured 2026-12-14: 159 of 274 counts stale; `budget.ts` reads only the file's size and `audit.ts` only its names.* **`sectors.json` counts and levels are stale**~~ ✅ 2026-12-14, `4792603`: rebuilt (158 counts, 38 level lists); `authoring:new` rebuilds it, and `validate --strict` fails a stale one. — 215 of 274 on 2026-11-14, because
 >   `authoring:new` and `fix-authored` add cards without rebuilding it. The app now
 >   derives both at load (`data/index.ts`), so nothing on screen depends on the file;
 >   the scripts that read it (`budget.ts`, `audit.ts`) still do. Rebuild it from the
@@ -856,7 +892,7 @@
 > 3. ~~**Hören starts sooner.**~~ Dead 2026-12-14: Hören's code is gone. · S–M — measure the first-programme wait on a real phone;
 >    if it hurts, render the first five minutes alone and start them while the rest
 >    renders (needs the locked-phone source swap verified first).
-> 4. *Build, tier 1.* **`scripts/costs.ts` §5 models `.vercelignore` wrongly.** · XS — patterns are tested
+> 4. ~~*Build, tier 1.* **`scripts/costs.ts` §5 models `.vercelignore` wrongly.**~~ ✅ 2026-12-14, `9fca9fb`: one matcher, `scripts/vercelignore.ts`, asked by the deploy test and by §5 (51.3 MB in 631 files in a worktree). · XS — patterns are tested
 >    against bare names, so `scripts/*` and its negations ignore nothing and §5 reports
 >    1,767.2 MB. Test against relative paths with negation, or ask the CLI (LESSONS, *A
 >    model of a matcher is a second matcher*).
@@ -887,7 +923,7 @@
 > 5. **GitHub:** create the labels `card` and `word request` (the report forms use them);
 >    fill `.github/FUNDING.yml` if Sponsors is wanted.
 > 6. ~~**Prototype Fund:** applications 1 Oct – 30 Nov 2026~~ Dead 2026-12-14: the window closed. (`docs/COSTS.md`).
-> 7. *Build, tier 1: checked against de.wiktionary, not the owner's. Re-measured 2026-12-14: 77 ruling rows among 299.* **Read the 77 plural rulings** in `scripts/authoring/batches/plural-lookup-07.json`.
+> 7. ~~*Build, tier 1: checked against de.wiktionary, not the owner's. Re-measured 2026-12-14: 77 ruling rows among 299.* **Read the 77 plural rulings** in `scripts/authoring/batches/plural-lookup-07.json`.~~ ✅ 2026-12-14, `4e99b5e`: 54 hold, 2 contradict their page (*Kölsch*, *Nikolaus*) and 18 dropped a form the page lists without comment; 20 cards repaired. Three mass nouns are filed under *Found while closing tier 1*.
 > 8. **Store accounts** when the domain is settled: Play first as a TWA, iOS after an
 >    export/import handoff exists (`docs/STORES.md`).
 >

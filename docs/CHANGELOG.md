@@ -11,6 +11,43 @@ it is already built.
 
 ---
 
+### 2026-12-14 · Tier 1 of the backlog: the checks and the wrong data
+
+**Why.** The triage put nine items first because each was a check that could not see or
+data that was wrong in front of a learner. Each was closed on its own commit and pinned
+with a test; what they turned up is in BACKLOG, *Found while closing tier 1*.
+
+- **The meaning drill** (`97f51a2`) no longer offers a synonym card's gloss as a wrong
+  answer, in either direction: *springen* lists *eilen*, and *sich beeilen* carries the
+  same "to hurry". The test sweeps the pool instead of a draw, so it answers the same
+  every run (the old random test: 40 rounds, 0 failed). `word-drill.test.ts` went from
+  29 s to 7 s on cached gloss tokens and synonym keys.
+- **The reverse drill** (`ab5ed59`) had the same gap and now drops any German word that
+  is a synonym of a card carrying the prompt's gloss.
+- **Six borrowed IPAs** (`a6d9ca5`), not three: *umgehen mit*, *seit Langem* and *die
+  Klimagerechtigkeit* had carried *sudeln*'s, *längst*'s and *zugute*'s since the first
+  commit, and a sweep found *die PIN eingeben*, *silbern* and *golden*.
+  `ipa-shared.test.ts` holds every pronunciation two lemmas share to a ruling by name.
+- **meter and metre** (`f235e55`): the spelling map no longer rewrites one into the other.
+  *der Zähler* says *meter*; the unit says *metre*.
+- **die Präparation and der Kommerz** (`7c9dfaf`) verify on rulings from Wikidata lexemes.
+- **Hermit Dave's FrequencyWords** (`cad63a7`) is CC BY-SA 4.0 for its lists, not MIT.
+  The record says so in four places. It adds no obligation, since `public/data/` is
+  already CC BY-SA 4.0.
+- **`costs.ts` §5** (`9fca9fb`) asks the deploy test's `.vercelignore` matcher, now
+  `scripts/vercelignore.ts`, instead of its own over bare names.
+- **`sectors.json`** (`4792603`) was rebuilt: 158 of 274 counts and 38 level lists had
+  drifted. `npm run corpus:sectors` rebuilds it, `authoring:new` rebuilds it on every
+  write, and `validate --strict` fails a stale one.
+- **The 77 plural rulings** (`4e99b5e`) were read against de.wiktionary. 54 hold. *das
+  Kölsch* is now *nur Singular*, as both its nouns' pages say, and *der Nikolaus* gains
+  *Nikoläuse*. Eighteen had dropped a form the page lists without comment, and the plural
+  item built it as a near-miss and marked it wrong (*Porträte*, *Toaste*). Each card now
+  stores the form after the one taught, so every drill asks what it asked before.
+- **The stylesheet** (`2cacb97`) went from 15.8 to 15.5 of 16 KB. `.karo` and `.lined`
+  load with the exam room and the course, and Tailwind no longer scans tests or the
+  story chapters' prose, which built `.table!` from «unter dem Tisch! :)».
+
 ### 2026-12-14 · The docs rewritten to Anthropic's standard for files Claude reads
 
 **Why.** No session remembers the one before, so the docs are the memory, and Claude
