@@ -48,6 +48,32 @@ with a test; what they turned up is in BACKLOG, *Found while closing tier 1*.
   load with the exam room and the course, and Tailwind no longer scans tests or the
   story chapters' prose, which built `.table!` from «unter dem Tisch! :)».
 
+---
+
+### 2026-12-14 · The Mac widgets reach the widget gallery
+
+**Why.** The owner searched macOS's widget gallery for *lexi* and found nothing. The two
+widgets of 2026-12-12 (*Wort der Stunde* and *der, die, das?*) had never been listed:
+`chronod`, which builds the gallery, failed every query for them from 2026-12-12 on.
+The extension started and quit about 45 ms later, before `chronod` could ask it for its
+widgets.
+
+**The fix.** Xcode links an app extension with `-e _NSExtensionMain`, and Apple's own
+widgets start there (Calculator's entry point is that stub, not its `main`). Ours started
+at Swift's `main`. `scripts/mac/build.ts` now passes the same linker flag, and the build
+fails if the widget's entry point is its own `main` again. After a rebuild and install,
+`chronod` logged "query returned 2 widget descriptors": *app.lexi.hour* in three sizes
+and *app.lexi.quiz* in two. LESSONS has the entry, *A widget the system lists is not a
+widget it shows*.
+
+Board: Platform Lead; Lead Engineer and QA Lead for the build script. Nothing a learner
+keeps changed. The widgets still never grade (the Türsteher's decision is open).
+
+**Checks.** Typecheck passes; `scripts/mac` tests pass (11). Not yet seen: a widget
+placed on the desktop from the gallery.
+
+---
+
 ### 2026-12-14 · The docs rewritten to Anthropic's standard for files Claude reads
 
 **Why.** No session remembers the one before, so the docs are the memory, and Claude

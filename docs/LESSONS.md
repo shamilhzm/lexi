@@ -3488,6 +3488,22 @@ it: it refused the plural because "homographs on one page disagree (Grosse vs Gr
 **Rule:** when the plural lookup reports disagreeing homographs, the IPA came from the
 same mixed page. State the IPA from the card's own entry.
 
+## A widget the system lists is not a widget it shows *(added 2026-12-14)*
+
+The Mac build of 2026-12-12 compiled the widget extension with `swiftc`, as Xcode
+would, and took `pluginkit` listing `app.lexi.desktop.widget` as proof it worked. Its
+build script said the widgets reached the gallery once `pluginkit -a` ran. They never
+did: on 2026-12-14 the owner searched the gallery for *lexi* and found nothing, and the
+system log shows `chronod` failing to read the extension's widgets every time it asked,
+from 2026-12-12 on. The extension launched and quit about 45 ms later, before `chronod`
+could reach it. The cause was the entry point. Xcode links an app extension with
+`-e _NSExtensionMain`, which sets the extension up before Swift's `main` runs, and
+Apple's own widgets start there. Ours started at the plain `main`.
+**Rule:** a system service listing an extension says that it is installed, not that it
+works. Prove a widget by the consumer's own record (`chronod`'s descriptor query in
+`log show`) or by the gallery itself. When you rebuild by hand what Xcode builds, compare
+the binary with one Xcode made (`otool -l`, `LC_MAIN`), not only the plist.
+
 ## A synonym was refused as a card and offered as a meaning *(added 2026-12-14)*
 
 The meaning drill drops any candidate that is a synonym card of the answer, in both
