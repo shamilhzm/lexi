@@ -3500,3 +3500,17 @@ changed.
 **Rule:** what a distractor offers is its gloss, not its card. Exclude by the meaning
 a synonym carries. And test a random draw's pool, not the draw, or the test is a
 coin.
+
+## Three borrowed IPAs were six, and the gate was not the cause *(added 2026-12-14)*
+
+BACKLOG named three cards carrying another word's IPA and guessed the gate had put
+them there. Bisecting `vocab.json` put all three in its first commit (2026-06-28),
+months before the gate. Each came from a page whose *text* mentions the card's term:
+*sudeln* defines "mit Flüssigkeiten umgehen", *längst* "seit langem", and a citation
+on *zugute* is titled "die Suche nach der Klimagerechtigkeit", which is the mark of a
+full-text search standing in for a title lookup. No script in the repo does that
+today. Grouping the corpus by IPA found three more: *die PIN eingeben* has
+*Eingabe*'s, and *silbern* and *golden* have *Silber*'s and *Gold*'s. The same
+grouping found four pairs of duplicate cards, one of them misspelt (*Dynastíe*).
+**Rule:** when a defect has a signature, sweep for the signature before repairing the
+named cases. A number in a finding is what someone noticed, not what is there.

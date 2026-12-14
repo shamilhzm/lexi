@@ -1,0 +1,14 @@
+[
+  { "id": "voc:B1:umgehen mit + D", "expect": { "ipa": "ˈzuːdl̩n" }, "ipa": "ˈʊmɡeːən mɪt",
+    "src": "de.wiktionary umgehen (Verb, trennbar) /ˈʊmɡeːən/ + mit /mɪt/; was sudeln's" },
+  { "id": "voc:B1:seit Langem", "expect": { "ipa": "lɛŋst" }, "ipa": "zaɪ̯t ˈlaŋəm",
+    "src": "de.wiktionary seit /zaɪ̯t/ + langem /ˈlaŋəm/; was längst's" },
+  { "id": "voc:C1:die Klimagerechtigkeit", "expect": { "ipa": "ˌt͡suˈɡuːtə" }, "ipa": "ˈkliːmaɡəˌʁɛçtɪçkaɪ̯t",
+    "src": "compose-ipa: Klima /ˈkliːma/ + Gerechtigkeit /ɡəˈʁɛçtɪçkaɪ̯t/ (no page of its own); was zugute's" },
+  { "id": "voc:A2:die PIN eingeben", "expect": { "ipa": "ˈaɪ̯nˌɡaːbə" }, "ipa": "diː pɪn ˈaɪ̯nˌɡeːbn̩",
+    "src": "de.wiktionary die /diː/ + PIN /pɪn/ + eingeben /ˈaɪ̯nˌɡeːbn̩/; was Eingabe's" },
+  { "id": "voc:A2:silbern", "expect": { "ipa": "ˈzɪlbɐ" }, "ipa": "ˈzɪlbɐn",
+    "src": "de.wiktionary silbern /ˈzɪlbɐn/; was Silber's" },
+  { "id": "voc:A2:golden", "expect": { "ipa": "ɡɔlt" }, "ipa": "ˈɡɔldn̩",
+    "src": "de.wiktionary golden /ˈɡɔldən/, /ˈɡɔldn̩/; was Gold's" }
+]
