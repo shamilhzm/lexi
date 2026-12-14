@@ -1,6 +1,6 @@
 ---
 name: lexi-film-authoring
-description: Writing or editing a Lexi course film (`src/films/films.ts`) or a course unit (`src/data/course.ts`). Covers beats, narration, the `films.test.ts` contract, linking a film to its unit, regenerating the COURSE.md plan, and playing the film on the simulator. Use it whenever a task touches films, units, the course, Kurs, beat kinds or film narration, or asks to "explain X in a film", even for a one-line wording change.
+description: Writes or edits a Lexi course film (`src/films/films.ts`) or course unit (`src/data/course.ts`), covering beats, narration, the `films.test.ts` contract, linking a film to its unit, regenerating the COURSE.md plan, and playing the film on the simulator. Use whenever a task touches films, units, the course, Kurs, beat kinds or film narration, or asks to "explain X in a film", even for a one-line wording change.
 ---
 
 # Writing a film
@@ -40,11 +40,12 @@ where each beat gets its facts. Read both before you add a beat.
 - **Scaffolding:** a card more than one level below the unit's lowest level is shown in
   the film but not taught in the unit (*Haus* and *Tür* in the compound film).
 - **Narration copy** is plain English, one point per line. Don't use em-dash asides,
-  "not X but Y" turns or one-line closers. The 2026-11-19 pass
-  (`scripts/copy/films-2026-11-19.mjs`) removed them. German sentences keep their
+  "not X but Y" turns or one-line closers: a copy pass
+  (`scripts/copy/films-2026-11-19.mjs`) removed them all. German sentences keep their
   Gedankenstrich, because there it is correct punctuation.
-- **C1 is one line through Beruf and Hochschule.** Never add a track switch. The tests
-  check the balance and that no two units of one track come in a row.
+- **C1 is one line through three routes** (Kern, Beruf, Hochschule), always in turn.
+  Never add a track switch. The tests check the balance and that no two Beruf or
+  Hochschule units come in a row.
 
 ## Linking and checking
 
@@ -61,8 +62,8 @@ where each beat gets its facts. Read both before you add a beat.
 4. `node scripts/course-plan.ts --write` regenerates the plan table in
    `docs/COURSE.md`, so the doc can't drift from `course.ts`.
 5. **Play it on the iPhone simulator** (see `lexi-persona-drive`) at
-   `#/kurs/<level>/<unit>` (Üben's *Kurs* half since 2026-11-27). Three layout defects in the first films were found only that
-   way: wrapped pairs overlapping, *Weiter* hidden under the tab bar, and a tap freezing
+   `#/kurs/<level>/<unit>`, the *Kurs* half of Üben. Three layout defects in the first
+   films were found only that way: wrapped pairs overlapping, *Weiter* hidden under the tab bar, and a tap freezing
    the slide-in.
 
 ## Hand-off
@@ -74,7 +75,7 @@ git add src/films src/data/course.ts src/data/course-index.ts docs/COURSE.md doc
 git commit -m "<the film or unit, and the idea it explains>"
 ```
 ```bash
-git push origin main
+git push origin HEAD
 ```
 
-Pushing `main` deploys production. Use the `lexi-deploy` skill first.
+If the branch is `main`, pushing deploys production: use the `lexi-deploy` skill first.
