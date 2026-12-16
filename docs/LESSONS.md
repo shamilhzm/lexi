@@ -649,6 +649,23 @@ it turns out to be wrong.**
   trust. It is the only thing that distinguishes a test from a test-shaped assertion,
   and it caught this one on the first try.
 
+
+### 2026-12-16 — the blind-test scorer failed a pair the tester got right
+
+**What was believed.** `namesAny` matches the accepted terms as whole words, so a reply
+that names one card cannot also name another.
+
+**What was true.** The pair tester answered *"bread roll (das Brötchen)"* for the roll and
+*"bread (das Brot)"* for the loaf: right on both counts. The scorer still failed the pair,
+because *bread roll* contains *bread* as a whole word, so the first reply "named" das Brot
+too. The single test had the same leak from the other side: a picture of das Brot named
+*bread roll* would have passed, though the tester had read it as the other card.
+
+**The rule: a whole-word match is not a meaning match. A term counts only where no longer
+term of another card covers the same words.** `scripts/heft/qa.ts` now drops a match that
+a longer match of the other word (in a pair) or of any other card's `en` (in a single)
+contains, and `qa.test.ts` holds both cases.
+
 ---
 
 ## Class 3 — a lookup over data with duplicates

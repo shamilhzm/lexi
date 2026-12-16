@@ -410,3 +410,63 @@ export function drop(x: number, y: number, s = 1, a: Attrs = {}): string {
 export function speed(x: number, y: number, lens: [number, number, number] = [30, 36, 24]): string {
   return path(d`M${x - lens[0]} ${y} H${x} M${x - lens[1] - 8} ${y + 18} H${x - 6} M${x - lens[2]} ${y + 36} H${x - 2}`, { 'stroke-width': 2.2 });
 }
+
+// ---------------------------------------------------------------------------------
+// The table top: what food sits on. Seen from the front and a little above.
+
+/** A plate, rim ellipse centred at (cx, cy), rx wide: paper, with the far inner rim.
+ *  Ink only; things on the plate sit at about cy - rx/10. */
+export function plate(cx: number, cy: number, rx: number): string {
+  const ry = rx * 0.24; const ix = rx * 0.74; const iy = ry * 0.62;
+  return ellipse(cx, cy, rx, ry, { fill: 'paper' })
+    + path(d`M${cx - ix} ${cy + 1} C${cx - ix} ${cy - iy} ${cx + ix} ${cy - iy} ${cx + ix} ${cy + 1}`, { 'stroke-width': 1.6 });
+}
+
+/** A bowl: its rim an ellipse at (cx, top), rx wide, h deep. `body` is the outside
+ *  below the rim (fill it with a pencil), `rim` the opening, where the contents show. */
+export function bowl(cx: number, top: number, rx: number, h: number): { body: string; rim: string; foot: string } {
+  const ry = rx * 0.22;
+  return {
+    body: d`M${cx - rx} ${top} C${cx - rx} ${top + h * 0.75} ${cx - rx * 0.55} ${top + h} ${cx} ${top + h} C${cx + rx * 0.55} ${top + h} ${cx + rx} ${top + h * 0.75} ${cx + rx} ${top} C${cx + rx * 0.6} ${top + ry * 1.3} ${cx - rx * 0.6} ${top + ry * 1.3} ${cx - rx} ${top} Z`,
+    rim: d`M${cx - rx} ${top} C${cx - rx} ${top - ry * 1.3} ${cx + rx} ${top - ry * 1.3} ${cx + rx} ${top} C${cx + rx} ${top + ry * 1.3} ${cx - rx} ${top + ry * 1.3} ${cx - rx} ${top} Z`,
+    foot: d`M${cx - rx * 0.36} ${top + h - 2} L${cx - rx * 0.4} ${top + h + 6} L${cx + rx * 0.4} ${top + h + 6} L${cx + rx * 0.36} ${top + h - 2}`,
+  };
+}
+
+/** A wooden board (Brettchen) lying on the table: top face at y, 10 deep, a handle
+ *  with a hole at the right. */
+export function board(x0: number, x1: number, y: number, h = 22, wood: string = P.camel): { fill: string; ink: string } {
+  const face = roundRect(x0, y, x1 - x0, h, 8);
+  return {
+    fill: path(face, { fill: wood }),
+    ink: path(face) + path(d`M${x0 + 6} ${y + h} V${y + h + 6} C${x0 + 6} ${y + h + 8} ${x0 + 8} ${y + h + 9} ${x0 + 12} ${y + h + 9} H${x1 - 12} C${x1 - 8} ${y + h + 9} ${x1 - 6} ${y + h + 8} ${x1 - 6} ${y + h + 6} V${y + h}`)
+      + circle(x1 - 14, y + h / 2, 3.5),
+  };
+}
+
+/** A table knife lying at angle deg (0 points right), its handle's end at (x, y),
+ *  len long. `handle` colours the handle; the blade is graphite. */
+export function knife(x: number, y: number, len: number, deg = 0, handle: string = P.brown): { fill: string; ink: string; mask: string } {
+  const hl = len * 0.42; const t = turn([x, y], deg);
+  const H = mapPath(d`M${x} ${y - 4} L${x + hl} ${y - 4} L${x + hl} ${y + 4} L${x} ${y + 4} C${x - 3} ${y + 4} ${x - 3} ${y - 4} ${x} ${y - 4} Z`, t);
+  const B = mapPath(d`M${x + hl} ${y - 3} L${x + len - 12} ${y - 4.5} C${x + len - 4} ${y - 4.5} ${x + len} ${y - 2} ${x + len} ${y + 1} C${x + len - 8} ${y + 3} ${x + len * 0.7} ${y + 3.5} ${x + hl} ${y + 3.5} Z`, t);
+  return {
+    fill: path(H, { fill: handle }) + path(B, { fill: P.graphite }),
+    ink: path(H) + path(B),
+    /** Paper under the knife, for an ink layer, where it lies across something. */
+    mask: path(`${H} ${B}`, { fill: 'paper' }),
+  };
+}
+
+/** A highlight on a round thing: a paper lens, no outline, for an ink layer. */
+export function gleam(x0: number, y0: number, x1: number, y1: number, w = 4): string {
+  const mx = (x0 + x1) / 2 + w; const my = (y0 + y1) / 2;
+  return path(d`M${x0} ${y0} C${mx} ${my - 4} ${mx} ${my + 4} ${x1} ${y1} C${mx - w * 1.6} ${my + 2} ${mx - w * 1.6} ${my - 2} ${x0} ${y0} Z`, { fill: 'paper', stroke: 'none' });
+}
+
+/** Place a part drawn about the origin: turn it by deg (clockwise on screen), then move
+ *  it to c. For parts drawn once and laid at several angles (carrots, pods, pasta). */
+export const place = (c: Pt, deg = 0, flip = false) => (p: Pt): Pt => {
+  const a = (deg * Math.PI) / 180; const x = flip ? -p[0] : p[0];
+  return [c[0] + x * Math.cos(a) - p[1] * Math.sin(a), c[1] + x * Math.sin(a) + p[1] * Math.cos(a)];
+};

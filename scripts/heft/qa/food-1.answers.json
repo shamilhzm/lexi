@@ -1,0 +1,324 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against food-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "015ca27b86": "voc:A1:die Karotte",
+  "10c7e41ea2": "voc:A1:die Erdbeere",
+  "15c4f8cc88": "voc:A1:das Gemüse",
+  "20b1418101": "voc:A1:das Brötchen",
+  "259afe8f33": "voc:A1:die Nudel",
+  "26aa95f05a": "voc:A1:der Apfel",
+  "38e09cd925": "voc:A1:das Ei",
+  "43cae3e3c9": "voc:A1:die Butter",
+  "45d7a2a4e3": "voc:A1:die Zwiebel",
+  "4e4b726a02": "voc:A1:die Birne",
+  "5cbbad9dd7": "voc:A1:die Gurke",
+  "78822a5d98": "voc:A1:die Banane",
+  "7e42a03de8": "voc:A1:das Obst",
+  "9730594615": "voc:A1:der Fisch",
+  "99fe417e18": "voc:A1:die Kartoffel",
+  "9beefb141f": "voc:A1:der Käse",
+  "a0d985292f": "voc:A1:das Öl",
+  "aec23c3a8d": "voc:A1:die Bohne",
+  "b2b69cb65c": "voc:A1:die Tomate",
+  "c0ddf477d0": "voc:A1:der Zucker",
+  "c5e539c7da": "voc:A1:die Orange",
+  "d8d6541b3a": "voc:A1:das Salz",
+  "e61ceaf6ce": "voc:A1:der Reis",
+  "f0713a41fb": "voc:A1:die Wurst",
+  "f4c3d89456": "voc:A1:das Brot",
+  "f876715514": "voc:A1:das Fleisch",
+  "f8fef1dd26": "voc:A1:der Schinken"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "015ca27b86": {
+     "en": "carrot",
+     "alt": [
+      "carrots",
+      "vegetables"
+     ],
+     "de": "die Karotte"
+    },
+    "259afe8f33": {
+     "en": "pasta",
+     "alt": [
+      "noodles",
+      "macaroni"
+     ],
+     "de": "die Nudeln"
+    },
+    "43cae3e3c9": {
+     "en": "butter",
+     "alt": [
+      "margarine",
+      "cheese"
+     ],
+     "de": "die Butter"
+    },
+    "5cbbad9dd7": {
+     "en": "cucumber",
+     "alt": [
+      "zucchini",
+      "pickle"
+     ],
+     "de": "die Gurke"
+    },
+    "7e42a03de8": {
+     "en": "fruit",
+     "alt": [
+      "fruit bowl",
+      "fruit basket"
+     ],
+     "de": "das Obst"
+    },
+    "a0d985292f": {
+     "en": "olive oil",
+     "alt": [
+      "oil",
+      "vinegar"
+     ],
+     "de": "das Olivenöl"
+    },
+    "c0ddf477d0": {
+     "en": "sugar",
+     "alt": [
+      "sugar cubes",
+      "ice cubes"
+     ],
+     "de": "der Zucker"
+    },
+    "e61ceaf6ce": {
+     "en": "rice",
+     "alt": [
+      "rice bowl",
+      "chopsticks"
+     ],
+     "de": "der Reis"
+    },
+    "f876715514": {
+     "en": "meat",
+     "alt": [
+      "steak",
+      "sausage"
+     ],
+     "de": "das Fleisch"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b2",
+   "replies": {
+    "10c7e41ea2": {
+     "en": "strawberry",
+     "alt": [
+      "strawberries",
+      "berry"
+     ],
+     "de": "die Erdbeere"
+    },
+    "26aa95f05a": {
+     "en": "apple",
+     "alt": [
+      "peach",
+      "fruit"
+     ],
+     "de": "der Apfel"
+    },
+    "45d7a2a4e3": {
+     "en": "onion",
+     "alt": [
+      "shallot",
+      "garlic"
+     ],
+     "de": "die Zwiebel"
+    },
+    "78822a5d98": {
+     "en": "banana",
+     "alt": [
+      "bananas",
+      "plantain"
+     ],
+     "de": "die Banane"
+    },
+    "99fe417e18": {
+     "en": "potato",
+     "alt": [
+      "potatoes",
+      "bread roll"
+     ],
+     "de": "die Kartoffel"
+    },
+    "aec23c3a8d": {
+     "en": "green beans",
+     "alt": [
+      "beans",
+      "pea pods"
+     ],
+     "de": "die Bohne"
+    },
+    "c5e539c7da": {
+     "en": "orange",
+     "alt": [
+      "grapefruit",
+      "mandarin"
+     ],
+     "de": "die Orange"
+    },
+    "f0713a41fb": {
+     "en": "sausage",
+     "alt": [
+      "bratwurst",
+      "baguette"
+     ],
+     "de": "die Wurst"
+    },
+    "f8fef1dd26": {
+     "en": "ham",
+     "alt": [
+      "meat",
+      "drumstick"
+     ],
+     "de": "der Schinken"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "20b1418101",
+     "B": "f4c3d89456",
+     "reply": {
+      "A": "bread roll (das Brötchen)",
+      "B": "bread (das Brot)",
+      "confidence": "sure",
+      "why": "A shows two small round rolls on a plate, each with one score, while B shows a large loaf with several scores and a cut slice showing the crumb on a board."
+     }
+    },
+    "p2": {
+     "A": "f876715514",
+     "B": "f8fef1dd26",
+     "reply": {
+      "A": "meat (das Fleisch)",
+      "B": "ham (der Schinken)",
+      "confidence": "fairly sure",
+      "why": "A is a mix of different meats (a steak, a chicken drumstick and a sausage) on butcher paper, which reads as the category, while B is one bone-in leg with a cut face on a board, the shape of a whole ham, though B on its own could also pass as a generic meat-on-the-bone icon."
+     }
+    },
+    "p3": {
+     "A": "15c4f8cc88",
+     "B": "7e42a03de8",
+     "reply": {
+      "A": "vegetables (das Gemüse)",
+      "B": "fruit (das Obst)",
+      "confidence": "sure",
+      "why": "A is a crate of leek, broccoli, carrots and tomatoes, while B is a bowl of an apple, a pear, a banana and grapes."
+     }
+    },
+    "p4": {
+     "A": "c0ddf477d0",
+     "B": "d8d6541b3a",
+     "reply": {
+      "A": "sugar (der Zucker)",
+      "B": "salt (das Salz)",
+      "confidence": "sure",
+      "why": "A shows cubes in a bowl and stacked beside it, and only sugar comes in cubes, while B is a shaker with a holed cap and a few spilled grains, the usual salt shaker."
+     }
+    },
+    "p5": {
+     "A": "26aa95f05a",
+     "B": "b2b69cb65c",
+     "reply": {
+      "A": "apple (der Apfel)",
+      "B": "tomato (die Tomate)",
+      "confidence": "sure",
+      "why": "A has the stem, leaf and dimpled base of an apple, while the two fruits in B have the green star-shaped calyx of a tomato."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b3",
+   "replies": {
+    "15c4f8cc88": {
+     "en": "vegetables",
+     "alt": [
+      "produce",
+      "vegetable crate"
+     ],
+     "de": "das Gemüse"
+    },
+    "38e09cd925": {
+     "en": "egg",
+     "alt": [
+      "boiled egg",
+      "egg cup"
+     ],
+     "de": "das Ei"
+    },
+    "4e4b726a02": {
+     "en": "pear",
+     "alt": [
+      "fruit",
+      "avocado"
+     ],
+     "de": "die Birne"
+    },
+    "9730594615": {
+     "en": "fish",
+     "alt": [
+      "fish dish",
+      "trout"
+     ],
+     "de": "der Fisch"
+    },
+    "9beefb141f": {
+     "en": "cheese",
+     "alt": [
+      "Swiss cheese",
+      "Emmental"
+     ],
+     "de": "der Käse"
+    },
+    "b2b69cb65c": {
+     "en": "tomato",
+     "alt": [
+      "cherry tomato",
+      "persimmon"
+     ],
+     "de": "die Tomate"
+    },
+    "d8d6541b3a": {
+     "en": "salt",
+     "alt": [
+      "salt shaker",
+      "pepper"
+     ],
+     "de": "das Salz"
+    },
+    "f4c3d89456": {
+     "en": "bread",
+     "alt": [
+      "loaf",
+      "bread roll"
+     ],
+     "de": "das Brot"
+    }
+   }
+  }
+ ]
+}

@@ -59,15 +59,52 @@ export interface Verdict {
 const norm = (s: string) => s.normalize('NFC').toLowerCase().replace(/[^\p{L}\s'-]+/gu, ' ').replace(/\s+/g, ' ').trim();
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-/** Does an answer name one of the terms? As whole words, with any common ending
- *  (cups, sleeping, nasse), so "armchair" never names a chair. */
-export function namesAny(answer: string, terms: string[]): boolean {
+/** Where an answer names one of the terms, as [start, end) in the normalised answer:
+ *  whole words, with any common ending (cups, sleeping, nasse), so "armchair" never
+ *  names a chair. */
+export function spansOf(answer: string, terms: string[]): [number, number][] {
   const a = norm(answer);
-  return terms.some((t) => {
+  const out: [number, number][] = [];
+  for (const t of terms) {
     const w = norm(t);
-    if (!w) return false;
-    return new RegExp(`(?<!\\p{L})${esc(w)}${esc(w.slice(-1))}?(?:s|es|ed|d|ing|e|en|er|em|n)?(?!\\p{L})`, 'u').test(a);
-  });
+    if (!w) continue;
+    const re = new RegExp(`(?<!\\p{L})${esc(w)}${esc(w.slice(-1))}?(?:s|es|ed|d|ing|e|en|er|em|n)?(?!\\p{L})`, 'gu');
+    for (const m of a.matchAll(re)) out.push([m.index, m.index + m[0].length]);
+  }
+  return out;
+}
+
+/** Does an answer name one of the terms? Not where a longer match of a rival term covers
+ *  the same words: "bread roll" names a roll, not bread (LESSONS, 2026-12-16). */
+export function namesAny(answer: string, terms: string[], rivals: string[] = []): boolean {
+  const own = spansOf(answer, terms);
+  if (!own.length || !rivals.length) return own.length > 0;
+  const other = spansOf(answer, rivals);
+  return own.some(([s, e]) => !other.some(([s2, e2]) => s2 <= s && e2 >= e && e2 - s2 > e - s));
+}
+
+let corpus: { id: string; terms: string[] }[] | null = null;
+/** The English terms that name some other card and contain one of these: the longer
+ *  answers that would mean a different word (bread roll for das Brot). */
+function rivalsOf(id: string, terms: string[]): string[] {
+  if (!corpus) {
+    const vocab = JSON.parse(readFileSync(join(QA, '../../../public/data/vocab.json'), 'utf8'));
+    const cards: { id: string; en?: string }[] = Array.isArray(vocab) ? vocab : Object.values(vocab);
+    corpus = cards.map((c) => ({
+      id: c.id,
+      terms: String(c.en ?? '').split(/[,;/]/).map((t) => t.replace(/\([^)]*\)/g, '').replace(/^\s*to\s+/i, '').trim()).filter((t) => t.length > 2),
+    }));
+  }
+  const own = new Set(terms.map(norm).filter(Boolean));
+  const out = new Set<string>();
+  for (const c of corpus) {
+    if (c.id === id) continue;
+    for (const t of c.terms) {
+      const n = norm(t);
+      if (!own.has(n) && [...own].some((k) => n.includes(k))) out.add(t);
+    }
+  }
+  return [...out];
 }
 
 const termsOf = (a: Accept, id: string) => (a[id] ? [...a[id].en, ...a[id].de] : []);
@@ -75,7 +112,7 @@ const termsOf = (a: Accept, id: string) => (a[id] ? [...a[id].en, ...a[id].de] :
 /** A pair is told apart when each answer names its own word and not the other. */
 function toldApart(r: PairReply, a: string, b: string, accept: Accept): boolean {
   const ta = termsOf(accept, a); const tb = termsOf(accept, b);
-  return namesAny(r.A, ta) && !namesAny(r.A, tb) && namesAny(r.B, tb) && !namesAny(r.B, ta);
+  return namesAny(r.A, ta, tb) && !namesAny(r.A, tb, ta) && namesAny(r.B, tb, ta) && !namesAny(r.B, ta, tb);
 }
 
 const readJson = <T>(file: string): T | null => (existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) as T : null);
@@ -113,7 +150,7 @@ export async function assess(only?: string[]): Promise<Verdict[]> {
             if (answers.key[h] !== id) continue;
             tries.push({
               sha: h, round: r.round, date: r.date, en: rep.en, alt: rep.alt ?? [], de: rep.de,
-              pass: !!acc && (namesAny(rep.en, acc.en) || namesAny(rep.de, acc.de)),
+              pass: !!acc && (namesAny(rep.en, acc.en, rivalsOf(id, acc.en)) || namesAny(rep.de, acc.de)),
               article: /^(der|die|das)\s/i.exec(rep.de.trim())?.[1].toLowerCase() ?? null,
             });
           }

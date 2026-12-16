@@ -1,0 +1,818 @@
+{
+ "chunk": "food-1",
+ "words": {
+  "voc:A1:das Mittagessen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "a meal named by its time of day: a plate of food is food, not lunch"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Abendessen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "a meal named by its time of day: a plate of food is food, not lunch"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Hunger": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "a state or a quality, not a thing"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Durst": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "a state or a quality, not a thing"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Appetit": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "a state or a quality, not a thing"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Spezialität": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "a state or a quality, not a thing"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Lieblingsessen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "a state or a quality, not a thing"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Menü": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "a state or a quality, not a thing"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Thunfisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "a tin or a fish: nothing in a picture says tuna"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Becher": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "a mug or a tub reads as a cup or a pot"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vegetarisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "a plate of vegetables reads as vegetables"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Espresso": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "a small cup of coffee reads as coffee"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bitter": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "a taste shows on a face, and the style draws none"
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Apfel": {
+   "status": "passed",
+   "sha": "26aa95f05a",
+   "bytes": 799,
+   "pencil": "brick",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "26aa95f05a",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "apple",
+     "alt": [
+      "peach",
+      "fruit"
+     ],
+     "de": "der Apfel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Tomate",
+     "round": 1,
+     "sha": "26aa95f05a",
+     "withSha": "b2b69cb65c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has the stem, leaf and dimpled base of an apple, while the two fruits in B have the green star-shaped calyx of a tomato."
+    }
+   ]
+  },
+  "voc:A1:die Banane": {
+   "status": "passed",
+   "sha": "78822a5d98",
+   "bytes": 1231,
+   "pencil": "ochre",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "78822a5d98",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "banana",
+     "alt": [
+      "bananas",
+      "plantain"
+     ],
+     "de": "die Banane",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Orange": {
+   "status": "passed",
+   "sha": "c5e539c7da",
+   "bytes": 1178,
+   "pencil": "coral",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "c5e539c7da",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "orange",
+     "alt": [
+      "grapefruit",
+      "mandarin"
+     ],
+     "de": "die Orange",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Birne": {
+   "status": "passed",
+   "sha": "4e4b726a02",
+   "bytes": 974,
+   "pencil": "leaf",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "4e4b726a02",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "pear",
+     "alt": [
+      "fruit",
+      "avocado"
+     ],
+     "de": "die Birne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Erdbeere": {
+   "status": "passed",
+   "sha": "10c7e41ea2",
+   "bytes": 1879,
+   "pencil": "brick",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "10c7e41ea2",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "strawberry",
+     "alt": [
+      "strawberries",
+      "berry"
+     ],
+     "de": "die Erdbeere",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Tomate": {
+   "status": "passed",
+   "sha": "b2b69cb65c",
+   "bytes": 1610,
+   "pencil": "brick",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "b2b69cb65c",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "tomato",
+     "alt": [
+      "cherry tomato",
+      "persimmon"
+     ],
+     "de": "die Tomate",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Apfel",
+     "round": 1,
+     "sha": "b2b69cb65c",
+     "withSha": "26aa95f05a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has the stem, leaf and dimpled base of an apple, while the two fruits in B have the green star-shaped calyx of a tomato."
+    }
+   ],
+   "note": "Ribs made the first tomato a pumpkin, and its cut half a bowling ball: two whole tomatoes, each with the green star."
+  },
+  "voc:A1:die Zwiebel": {
+   "status": "passed",
+   "sha": "45d7a2a4e3",
+   "bytes": 1005,
+   "pencil": "camel",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "45d7a2a4e3",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "onion",
+     "alt": [
+      "shallot",
+      "garlic"
+     ],
+     "de": "die Zwiebel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Kartoffel": {
+   "status": "passed",
+   "sha": "99fe417e18",
+   "bytes": 1136,
+   "pencil": "camel",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "99fe417e18",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "potato",
+     "alt": [
+      "potatoes",
+      "bread roll"
+     ],
+     "de": "die Kartoffel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Karotte": {
+   "status": "passed",
+   "sha": "015ca27b86",
+   "bytes": 2276,
+   "pencil": "coral",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "015ca27b86",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "carrot",
+     "alt": [
+      "carrots",
+      "vegetables"
+     ],
+     "de": "die Karotte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Gurke": {
+   "status": "passed",
+   "sha": "5cbbad9dd7",
+   "bytes": 1790,
+   "pencil": "leaf",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "5cbbad9dd7",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "cucumber",
+     "alt": [
+      "zucchini",
+      "pickle"
+     ],
+     "de": "die Gurke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "note": "Seed dots in the slices made faces at 96 px: the seed chamber is a curved triangle."
+  },
+  "voc:A1:die Bohne": {
+   "status": "passed",
+   "sha": "aec23c3a8d",
+   "bytes": 3425,
+   "pencil": "leaf",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "aec23c3a8d",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "green beans",
+     "alt": [
+      "beans",
+      "pea pods"
+     ],
+     "de": "die Bohne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "note": "Three crossed pods read as sticks: fanned from their stems, they read as beans."
+  },
+  "voc:A1:das Obst": {
+   "status": "passed",
+   "sha": "7e42a03de8",
+   "bytes": 2594,
+   "pencil": "brick",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "7e42a03de8",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "fruit",
+     "alt": [
+      "fruit bowl",
+      "fruit basket"
+     ],
+     "de": "das Obst",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Gemüse",
+     "round": 1,
+     "sha": "7e42a03de8",
+     "withSha": "15c4f8cc88",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a crate of leek, broccoli, carrots and tomatoes, while B is a bowl of an apple, a pear, a banana and grapes."
+    }
+   ],
+   "note": "Grapes masked with paper lost their colour, and a banana over the rim read as a snake."
+  },
+  "voc:A1:das Gemüse": {
+   "status": "passed",
+   "sha": "15c4f8cc88",
+   "bytes": 1936,
+   "pencil": "leaf",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "15c4f8cc88",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "vegetables",
+     "alt": [
+      "produce",
+      "vegetable crate"
+     ],
+     "de": "das Gemüse",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Obst",
+     "round": 1,
+     "sha": "15c4f8cc88",
+     "withSha": "7e42a03de8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a crate of leek, broccoli, carrots and tomatoes, while B is a bowl of an apple, a pear, a banana and grapes."
+    }
+   ]
+  },
+  "voc:A1:das Brot": {
+   "status": "passed",
+   "sha": "f4c3d89456",
+   "bytes": 1759,
+   "pencil": "camel",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "f4c3d89456",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "bread",
+     "alt": [
+      "loaf",
+      "bread roll"
+     ],
+     "de": "das Brot",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Brötchen",
+     "round": 1,
+     "sha": "f4c3d89456",
+     "withSha": "20b1418101",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two small round rolls on a plate, each with one score, while B shows a large loaf with several scores and a cut slice showing the crumb on a board."
+    }
+   ]
+  },
+  "voc:A1:der Käse": {
+   "status": "passed",
+   "sha": "9beefb141f",
+   "bytes": 1226,
+   "pencil": "ochre",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "9beefb141f",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "cheese",
+     "alt": [
+      "Swiss cheese",
+      "Emmental"
+     ],
+     "de": "der Käse",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Ei": {
+   "status": "passed",
+   "sha": "38e09cd925",
+   "bytes": 1212,
+   "pencil": "camel",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "38e09cd925",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "egg",
+     "alt": [
+      "boiled egg",
+      "egg cup"
+     ],
+     "de": "das Ei",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Butter": {
+   "status": "passed",
+   "sha": "43cae3e3c9",
+   "bytes": 1653,
+   "pencil": "sky",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "43cae3e3c9",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "butter",
+     "alt": [
+      "margarine",
+      "cheese"
+     ],
+     "de": "die Butter",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Wurst": {
+   "status": "passed",
+   "sha": "f0713a41fb",
+   "bytes": 1035,
+   "pencil": "camel",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "f0713a41fb",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "sausage",
+     "alt": [
+      "bratwurst",
+      "baguette"
+     ],
+     "de": "die Wurst",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Schinken": {
+   "status": "passed",
+   "sha": "f8fef1dd26",
+   "bytes": 1565,
+   "pencil": "brick",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "f8fef1dd26",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "ham",
+     "alt": [
+      "meat",
+      "drumstick"
+     ],
+     "de": "der Schinken",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Fleisch",
+     "round": 1,
+     "sha": "f8fef1dd26",
+     "withSha": "f876715514",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a mix of different meats (a steak, a chicken drumstick and a sausage) on butcher paper, which reads as the category, while B is one bone-in leg with a cut face on a board, the shape of a whole ham, though B on its own could also pass as a generic meat-on-the-bone icon."
+    }
+   ]
+  },
+  "voc:A1:das Fleisch": {
+   "status": "passed",
+   "sha": "f876715514",
+   "bytes": 1348,
+   "pencil": "brick",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "f876715514",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "meat",
+     "alt": [
+      "steak",
+      "sausage"
+     ],
+     "de": "das Fleisch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schinken",
+     "round": 1,
+     "sha": "f876715514",
+     "withSha": "f8fef1dd26",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a mix of different meats (a steak, a chicken drumstick and a sausage) on butcher paper, which reads as the category, while B is one bone-in leg with a cut face on a board, the shape of a whole ham, though B on its own could also pass as a generic meat-on-the-bone icon."
+    }
+   ],
+   "note": "One cut reads as that cut, and das Steak is its own card: three kinds on the butcher's paper."
+  },
+  "voc:A1:der Fisch": {
+   "status": "passed",
+   "sha": "9730594615",
+   "bytes": 1621,
+   "pencil": "graphite",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "9730594615",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "fish",
+     "alt": [
+      "fish dish",
+      "trout"
+     ],
+     "de": "der Fisch",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "note": "A spiked dorsal fin read as a crown: a fan with rays."
+  },
+  "voc:A1:der Reis": {
+   "status": "passed",
+   "sha": "e61ceaf6ce",
+   "bytes": 1746,
+   "pencil": "coral",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "e61ceaf6ce",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "rice",
+     "alt": [
+      "rice bowl",
+      "chopsticks"
+     ],
+     "de": "der Reis",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Nudel": {
+   "status": "passed",
+   "sha": "259afe8f33",
+   "bytes": 3302,
+   "pencil": "sky",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "259afe8f33",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "pasta",
+     "alt": [
+      "noodles",
+      "macaroni"
+     ],
+     "de": "die Nudeln",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "note": "Penne alone read as chips: three shapes of dry pasta in a bowl, the penne open at one end."
+  },
+  "voc:A1:der Zucker": {
+   "status": "passed",
+   "sha": "c0ddf477d0",
+   "bytes": 2065,
+   "pencil": "coral",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "c0ddf477d0",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "sugar",
+     "alt": [
+      "sugar cubes",
+      "ice cubes"
+     ],
+     "de": "der Zucker",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Salz",
+     "round": 1,
+     "sha": "c0ddf477d0",
+     "withSha": "d8d6541b3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows cubes in a bowl and stacked beside it, and only sugar comes in cubes, while B is a shaker with a holed cap and a few spilled grains, the usual salt shaker."
+    }
+   ],
+   "note": "In a blue bowl the cubes read as ice: the bowl is coral."
+  },
+  "voc:A1:das Salz": {
+   "status": "passed",
+   "sha": "d8d6541b3a",
+   "bytes": 1391,
+   "pencil": "graphite",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "d8d6541b3a",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "salt",
+     "alt": [
+      "salt shaker",
+      "pepper"
+     ],
+     "de": "das Salz",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Zucker",
+     "round": 1,
+     "sha": "d8d6541b3a",
+     "withSha": "c0ddf477d0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows cubes in a bowl and stacked beside it, and only sugar comes in cubes, while B is a shaker with a holed cap and a few spilled grains, the usual salt shaker."
+    }
+   ]
+  },
+  "voc:A1:das Öl": {
+   "status": "passed",
+   "sha": "a0d985292f",
+   "bytes": 1431,
+   "pencil": "ochre",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "a0d985292f",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "olive oil",
+     "alt": [
+      "oil",
+      "vinegar"
+     ],
+     "de": "das Olivenöl",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

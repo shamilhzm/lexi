@@ -20,6 +20,13 @@ describe('namesAny', () => {
     expect(namesAny('das Brot', ['Brötchen'])).toBe(false);
     expect(namesAny('water', ['glass of water'])).toBe(false);
   });
+  it('never takes a word that a longer rival term covers', () => {
+    const brot = ['bread', 'loaf', 'Brot']; const broetchen = ['bread roll', 'roll', 'Brötchen'];
+    expect(namesAny('bread roll (das Brötchen)', brot, broetchen)).toBe(false);
+    expect(namesAny('bread roll (das Brötchen)', broetchen, brot)).toBe(true);
+    expect(namesAny('bread (das Brot)', brot, broetchen)).toBe(true);
+    expect(namesAny('olive oil', ['oil', 'olive oil'], ['olive'])).toBe(true);
+  });
 });
 
 describe('shipped Heftskizzen', () => {

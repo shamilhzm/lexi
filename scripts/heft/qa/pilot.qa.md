@@ -16,7 +16,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Jacke | jacket · die Jacke | ✓ | 1 | der Mantel ✓ sure | leaf 100% | 1599 |
 | ✓ | die Tasse | cup · die Tasse | ✓ | 2 | das Glas ✓ sure | sky 62% | 694 |
 | ✓ | das Glas | glass · das Glas | ✓ | 2 | die Tasse ✓ sure | sky 55% | 478 |
-| ✓ | das Brötchen | bread roll · das Brötchen | ✓ | 2 | – | camel 83% | 1527 |
+| ✓ | das Brötchen | bread roll · das Brötchen | ✓ | 2 | das Brot ✓ sure | camel 83% | 1527 |
 | ✓ | der Stuhl | chair · der Stuhl | ✓ | 1 | der Sessel ✓ sure | brown 88% | 1037 |
 | ✓ | der Sessel | armchair · der Sessel | ✓ | 1 | der Stuhl ✓ sure | coral 93% | 2043 |
 | ✓ | das Fenster | window · das Fenster | ✓ | 1 | – | coral 56% | 2386 |

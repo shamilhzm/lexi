@@ -4,6 +4,11 @@
     ["voc:A1:der Mantel", "voc:A1:die Jacke"],
     ["voc:A1:die Tasse", "voc:A1:das Glas"],
     ["voc:A1:der Stuhl", "voc:A1:der Sessel"],
-    ["voc:A1:gehen", "voc:A1:laufen"]
+    ["voc:A1:gehen", "voc:A1:laufen"],
+    ["voc:A1:das Brot", "voc:A1:das Brötchen"],
+    ["voc:A1:der Schinken", "voc:A1:das Fleisch"],
+    ["voc:A1:das Obst", "voc:A1:das Gemüse"],
+    ["voc:A1:der Zucker", "voc:A1:das Salz"],
+    ["voc:A1:die Tomate", "voc:A1:der Apfel"]
   ]
 }

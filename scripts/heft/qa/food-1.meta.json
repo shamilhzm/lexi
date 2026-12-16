@@ -1,0 +1,10 @@
+{
+ "chunk": "food-1",
+ "date": "2026-12-16",
+ "author": "Claude (claude-opus-5-5), in an authoring session",
+ "guide": "docs/PICTOGRAMS.md, Part II (Heftskizze)",
+ "prompt": "The owner's brief of 2026-12-16 and the go for the rest of A1, applied word by word with the kit in scripts/heft/kit.ts. The drawings are code (scripts/heft/draw/food-1.ts): nothing was sampled, so there is no seed.",
+ "testers": "fresh general-purpose subagents (Claude), three of eight or nine pictures and one of five pairs; each opened only the PNGs it was given (laid out by scripts/heft/blind.ts)",
+ "qa": "food-1.qa.json",
+ "licence": "CC0 1.0 (public/data/heft/LICENSE.txt)"
+}

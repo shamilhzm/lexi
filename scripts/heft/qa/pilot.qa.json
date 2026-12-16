@@ -213,7 +213,17 @@
      "article": "das"
     }
    ],
-   "pairs": [],
+   "pairs": [
+    {
+     "with": "voc:A1:das Brot",
+     "round": 1,
+     "sha": "20b1418101",
+     "withSha": "f4c3d89456",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two small round rolls on a plate, each with one score, while B shows a large loaf with several scores and a cut slice showing the crumb on a board."
+    }
+   ],
    "note": "On the sheet a cut half read as a pie, so it became one roll on a board with a knife; round 1 named that \"bread\". Two rolls on a breakfast plate give the size that makes a roll a roll."
   },
   "voc:A1:der Stuhl": {
