@@ -1,0 +1,9 @@
+{
+  "_about": "Confusable pairs: words a learner could mistake for each other in a picture. Once both are drawn, they are shown side by side to a fresh tester, who is told the two words and must say which picture is which. Both pictures pass only if they are told apart with the drawings that ship. Add a pair before drawing its second word.",
+  "pairs": [
+    ["voc:A1:der Mantel", "voc:A1:die Jacke"],
+    ["voc:A1:die Tasse", "voc:A1:das Glas"],
+    ["voc:A1:der Stuhl", "voc:A1:der Sessel"],
+    ["voc:A1:gehen", "voc:A1:laufen"]
+  ]
+}

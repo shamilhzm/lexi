@@ -1,0 +1,13 @@
+Lexi Heftskizzen: public/data/heft/*.json
+
+These pictures are original drawings made for Lexi by an AI model (authoring sessions
+with Anthropic's Claude, drawing in code with the kit in scripts/heft/ and following
+docs/PICTOGRAMS.md, Part II), checked by a validator and by blind recognition with
+fresh AI testers. They are AI-generated; no rights are claimed in them.
+
+To the extent possible under law, the Lexi contributors have waived all copyright and
+related or neighbouring rights to these pictures: CC0 1.0 Universal,
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Provenance per chunk: scripts/heft/draw/<chunk>.ts (the drawing),
+scripts/heft/qa/<chunk>.meta.json (author and brief) and <chunk>.qa.json (every test).

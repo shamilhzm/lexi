@@ -1,0 +1,702 @@
+{
+ "chunk": "pilot",
+ "words": {
+  "voc:A1:der Mantel": {
+   "status": "passed",
+   "sha": "77dd857749",
+   "bytes": 1074,
+   "pencil": "camel",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "77dd857749",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "coat",
+     "alt": [
+      "jacket",
+      "clothes hanger"
+     ],
+     "de": "der Mantel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Jacke",
+     "round": 1,
+     "sha": "77dd857749",
+     "withSha": "5c65c09175",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a zipped garment with a ribbed hem that ends level with the cuffs, while B has lapels, two rows of buttons and a belt, and its hem falls well below the cuffs."
+    }
+   ]
+  },
+  "voc:A1:die Jacke": {
+   "status": "passed",
+   "sha": "5c65c09175",
+   "bytes": 1599,
+   "pencil": "leaf",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "5c65c09175",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "jacket",
+     "alt": [
+      "coat",
+      "clothes"
+     ],
+     "de": "die Jacke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Mantel",
+     "round": 1,
+     "sha": "5c65c09175",
+     "withSha": "77dd857749",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a zipped garment with a ribbed hem that ends level with the cuffs, while B has lapels, two rows of buttons and a belt, and its hem falls well below the cuffs."
+    }
+   ]
+  },
+  "voc:A1:die Tasse": {
+   "status": "passed",
+   "sha": "c6811f1505",
+   "bytes": 694,
+   "pencil": "sky",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "8646bdc141",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "coffee",
+     "alt": [
+      "cup",
+      "hot"
+     ],
+     "de": "der Kaffee",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "c6811f1505",
+     "round": 2,
+     "date": "2026-12-16",
+     "en": "cup",
+     "alt": [
+      "teacup",
+      "coffee"
+     ],
+     "de": "die Tasse",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Glas",
+     "round": 1,
+     "sha": "8646bdc141",
+     "withSha": "624b5ce28e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a handle, a saucer and a steaming hot drink, while B is a clear handleless tumbler of bubbly water."
+    },
+    {
+     "with": "voc:A1:das Glas",
+     "round": 2,
+     "sha": "c6811f1505",
+     "withSha": "95d6e86c12",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall see-through tumbler with no handle, shine marks and a little water in the bottom, while B is a rounded cup with a handle on a saucer, with a spoon."
+    }
+   ],
+   "note": "Round 1 named the cup of coffee with steam \"coffee\". Redrawn empty, the spoon on its saucer, so the vessel is the subject."
+  },
+  "voc:A1:das Glas": {
+   "status": "passed",
+   "sha": "95d6e86c12",
+   "bytes": 478,
+   "pencil": "sky",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "624b5ce28e",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "water",
+     "alt": [
+      "glass",
+      "sparkling water"
+     ],
+     "de": "das Wasser",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "95d6e86c12",
+     "round": 2,
+     "date": "2026-12-16",
+     "en": "glass",
+     "alt": [
+      "empty",
+      "water"
+     ],
+     "de": "das Glas",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Tasse",
+     "round": 1,
+     "sha": "624b5ce28e",
+     "withSha": "8646bdc141",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a handle, a saucer and a steaming hot drink, while B is a clear handleless tumbler of bubbly water."
+    },
+    {
+     "with": "voc:A1:die Tasse",
+     "round": 2,
+     "sha": "95d6e86c12",
+     "withSha": "c6811f1505",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall see-through tumbler with no handle, shine marks and a little water in the bottom, while B is a rounded cup with a handle on a saucer, with a spoon."
+    }
+   ],
+   "note": "Round 1 named the tumbler of bubbly water \"water\". Redrawn empty: a tinted base and light down its side."
+  },
+  "voc:A1:das Brötchen": {
+   "status": "passed",
+   "sha": "20b1418101",
+   "bytes": 1527,
+   "pencil": "camel",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "ce8b77dd15",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "bread",
+     "alt": [
+      "bread roll",
+      "loaf"
+     ],
+     "de": "das Brot",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "20b1418101",
+     "round": 2,
+     "date": "2026-12-16",
+     "en": "bread roll",
+     "alt": [
+      "bread",
+      "bun"
+     ],
+     "de": "das Brötchen",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [],
+   "note": "On the sheet a cut half read as a pie, so it became one roll on a board with a knife; round 1 named that \"bread\". Two rolls on a breakfast plate give the size that makes a roll a roll."
+  },
+  "voc:A1:der Stuhl": {
+   "status": "passed",
+   "sha": "8879e0ee4b",
+   "bytes": 1037,
+   "pencil": "brown",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "8879e0ee4b",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "chair",
+     "alt": [
+      "seat",
+      "sit"
+     ],
+     "de": "der Stuhl",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sessel",
+     "round": 1,
+     "sha": "8879e0ee4b",
+     "withSha": "4d0ee1ba7b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain wooden chair with a slatted back and no arms, while B is padded and upholstered with thick armrests and a seat cushion."
+    }
+   ]
+  },
+  "voc:A1:der Sessel": {
+   "status": "passed",
+   "sha": "4d0ee1ba7b",
+   "bytes": 2043,
+   "pencil": "coral",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "4d0ee1ba7b",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "armchair",
+     "alt": [
+      "sofa",
+      "chair"
+     ],
+     "de": "der Sessel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Stuhl",
+     "round": 1,
+     "sha": "4d0ee1ba7b",
+     "withSha": "8879e0ee4b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain wooden chair with a slatted back and no arms, while B is padded and upholstered with thick armrests and a seat cushion."
+    }
+   ]
+  },
+  "voc:A1:das Fenster": {
+   "status": "passed",
+   "sha": "1d6040f529",
+   "bytes": 2386,
+   "pencil": "coral",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "1d6040f529",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "window",
+     "alt": [
+      "curtain",
+      "windowsill"
+     ],
+     "de": "das Fenster",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [],
+   "note": "On the sheet the bare frame read as a glass cabinet. Drawn from inside the room, with curtains, a sill and a cloud outside."
+  },
+  "voc:A1:der Schlüssel": {
+   "status": "passed",
+   "sha": "4095e4262f",
+   "bytes": 1829,
+   "pencil": "coral",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "4095e4262f",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "key",
+     "alt": [
+      "key ring",
+      "to lock"
+     ],
+     "de": "der Schlüssel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Uhr": {
+   "status": "passed",
+   "sha": "98fe603709",
+   "bytes": 873,
+   "pencil": "brick",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "98fe603709",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "clock",
+     "alt": [
+      "time",
+      "hour"
+     ],
+     "de": "die Uhr",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "note": "Two glints on the glass read as extra ticks; removed."
+  },
+  "voc:A1:das Fahrrad": {
+   "status": "passed",
+   "sha": "47e45f4704",
+   "bytes": 1418,
+   "pencil": "graphite",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "47e45f4704",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "bicycle",
+     "alt": [
+      "bike",
+      "to cycle"
+     ],
+     "de": "das Fahrrad",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Bahnhof": {
+   "status": "passed",
+   "sha": "08dfc39a66",
+   "bytes": 1789,
+   "pencil": "sky",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "08dfc39a66",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "train station",
+     "alt": [
+      "platform",
+      "train"
+     ],
+     "de": "der Bahnhof",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Küche": {
+   "status": "passed",
+   "sha": "de46eb2cce",
+   "bytes": 1454,
+   "pencil": "graphite",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "de46eb2cce",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "kitchen",
+     "alt": [
+      "to cook",
+      "stove"
+     ],
+     "de": "die Küche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Lehrer": {
+   "status": "passed",
+   "sha": "f6dd5858c8",
+   "bytes": 2856,
+   "pencil": "leaf",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "f6dd5858c8",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "teacher",
+     "alt": [
+      "to teach",
+      "blackboard"
+     ],
+     "de": "der Lehrer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Lehrerin": {
+   "status": "passed",
+   "sha": "57e35ecf02",
+   "bytes": 2956,
+   "pencil": "leaf",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "57e35ecf02",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "teacher",
+     "alt": [
+      "to teach",
+      "blackboard"
+     ],
+     "de": "die Lehrerin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Koch": {
+   "status": "passed",
+   "sha": "e3e9e1d305",
+   "bytes": 2720,
+   "pencil": "camel",
+   "share": 0.41,
+   "tries": [
+    {
+     "sha": "e3e9e1d305",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "cook (chef)",
+     "alt": [
+      "to cook",
+      "kitchen"
+     ],
+     "de": "der Koch",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "note": "His shoes showed under the counter; the legs now end behind it."
+  },
+  "voc:A1:gehen": {
+   "status": "passed",
+   "sha": "457c6f0ba1",
+   "bytes": 1820,
+   "pencil": "leaf",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "457c6f0ba1",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "to walk",
+     "alt": [
+      "to go for a walk",
+      "woman"
+     ],
+     "de": "gehen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:laufen",
+     "round": 1,
+     "sha": "457c6f0ba1",
+     "withSha": "79566786b0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A leans forward with bent, pumping arms, both feet off the ground and speed lines behind, while B is upright with both feet on the ground and arms at the sides."
+    }
+   ],
+   "note": "On the sheet a bun of paper-white hair read as a beanie with a pompom. The hair is pencilled; the trousers went to ink to stay within three pencils."
+  },
+  "voc:A1:laufen": {
+   "status": "passed",
+   "sha": "79566786b0",
+   "bytes": 1619,
+   "pencil": "coral",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "79566786b0",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "to run",
+     "alt": [
+      "fast",
+      "to jog"
+     ],
+     "de": "laufen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:gehen",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "457c6f0ba1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A leans forward with bent, pumping arms, both feet off the ground and speed lines behind, while B is upright with both feet on the ground and arms at the sides."
+    }
+   ]
+  },
+  "voc:A1:schlafen": {
+   "status": "passed",
+   "sha": "b07ce1d963",
+   "bytes": 2025,
+   "pencil": "sky",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "b07ce1d963",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "sleep",
+     "alt": [
+      "bed",
+      "night"
+     ],
+     "de": "schlafen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:trinken": {
+   "status": "passed",
+   "sha": "dd5024b097",
+   "bytes": 2367,
+   "pencil": "sky",
+   "share": 0.44,
+   "tries": [
+    {
+     "sha": "dd5024b097",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "to drink",
+     "alt": [
+      "bottle",
+      "thirsty"
+     ],
+     "de": "trinken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [],
+   "note": "On the sheet a glass at the mouth read as a phone or a camera held to the face, at any size. A bottle tipped up, the head back, reads as drinking."
+  },
+  "voc:A1:lesen": {
+   "status": "passed",
+   "sha": "2f5c07fbe4",
+   "bytes": 2914,
+   "pencil": "coral",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "2f5c07fbe4",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "to read",
+     "alt": [
+      "book",
+      "to study"
+     ],
+     "de": "lesen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:nass": {
+   "status": "passed",
+   "sha": "b27673ab36",
+   "bytes": 2451,
+   "pencil": "coral",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "b27673ab36",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "wet",
+     "alt": [
+      "shoes",
+      "puddle"
+     ],
+     "de": "nass",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:kalt": {
+   "status": "passed",
+   "sha": "6cf3c52fb8",
+   "bytes": 3808,
+   "pencil": "sky",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "6cf3c52fb8",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "cold",
+     "alt": [
+      "freeze",
+      "winter"
+     ],
+     "de": "kalt",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:kaputt": {
+   "status": "passed",
+   "sha": "b13980495b",
+   "bytes": 1861,
+   "pencil": "graphite",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "b13980495b",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "broken",
+     "alt": [
+      "to break",
+      "mobile phone"
+     ],
+     "de": "kaputt",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

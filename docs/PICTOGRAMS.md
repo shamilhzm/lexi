@@ -1,8 +1,9 @@
-# Lexi pictogram grammar v1: LLM-authored SVG word pictograms
+# Lexi word pictures: the pictogram grammar v1 (Part I) and the Heftskizze (Part II)
 
-*Drafted by the UI/UX reviewer in the 2026-09-25 panel review; adopted for pilot 01 the same
-day. It is strict so that a validator can enforce every rule and a model can follow them
-without taste.*
+*Part I was drafted by the UI/UX reviewer in the 2026-09-25 panel review and adopted for
+pilot 01 the same day. Part II is the hand that replaces it: on 2026-12-16 the owner chose
+style B, the Heftskizze, from three on the comparison canvas. Part I stays as history and
+as the record of what the pilot 01 pictograms are; nothing new is drawn in it.*
 
 ## Contents
 
@@ -20,6 +21,7 @@ without taste.*
 - [10. QA gate (build-time scripts only; nothing ships unverified)](#10-qa-gate-build-time-scripts-only-nothing-ships-unverified)
 - [11. Worked examples (all pass §4–§7; rendered and inspected)](#11-worked-examples-all-pass-47-rendered-and-inspected)
 - [12. The authoring prompt (few-shot; paste §2–§9 above it verbatim)](#12-the-authoring-prompt-few-shot-paste-29-above-it-verbatim)
+- [Part II. The Heftskizze](#part-ii-the-heftskizze)
 
 ## Status — pilot 01 (2026-09-26)
 
@@ -249,3 +251,191 @@ elements, no text, no colour, no transform. Draw the referent a stranger would
 name first. Output one JSON line per card as in §1 and nothing else.
 Examples: [A] [B] [C] above, plus one SKIP (die Frist → ABSTRACT).
 ```
+
+---
+
+## Part II. The Heftskizze
+
+*Adopted 2026-12-16. The owner chose style B, the Heftskizze, from three on the comparison
+canvas: a Königsblau fountain-pen line over coloured pencil, as if drawn in the learner's
+own Heft. Each picture must be good enough that a learner would happily see it a hundred
+times.*
+
+- [H1. What it is for, and where it appears](#h1-what-it-is-for-and-where-it-appears)
+- [H2. The board and the line](#h2-the-board-and-the-line)
+- [H3. The pencil box](#h3-the-pencil-box)
+- [H4. Layering](#h4-layering)
+- [H5. Meaning first](#h5-meaning-first)
+- [H6. One hand: the kit](#h6-one-hand-the-kit)
+- [H7. Skipping](#h7-skipping)
+- [H8. The stored picture](#h8-the-stored-picture)
+- [H9. The gates, chunk by chunk](#h9-the-gates-chunk-by-chunk)
+- [H10. What the pilot taught](#h10-what-the-pilot-taught)
+- [H11. In the app](#h11-in-the-app)
+
+### H1. What it is for, and where it appears
+
+A Heftskizze shows a word's meaning in a picture, above the word and never instead of it.
+It is a claim about meaning, so it passes gates (H9) the way a gloss does, and a word that
+cannot pass them has no picture. **A wrong picture is worse than none.**
+
+- **Shown:** the feed slot, the full entry (`WordDetail`, with its *AI-drawn* caption) and
+  the card's back in Üben, where the learner has already answered.
+- **Never shown:** a card's front, any drill, a unit's test, Prüfung, or a dictionary entry
+  (not a card). A picture there would answer the question the screen asks. The "Was ist
+  das?" picture drill from the canvas is not built: it waits for the owner.
+- **One style.** A word without a Heftskizze shows no picture, never a Part I pictogram.
+  `public/data/picto/` stays on disk, unrendered.
+- Always `aria-hidden`: the word is the content.
+
+### H2. The board and the line
+
+- **Board:** `viewBox="0 0 240 200"`. The subject sits at the optical centre and fills
+  about two thirds of the board, with air on every side. Figures and objects stand on
+  y = 176 (`GROUND_Y`).
+- **Ink:** Königsblau, `currentColor` in the app, stroke 2.6, round caps and joins. Widths
+  4–5.5 are **only** for figure limbs (arms 5, legs 5.5); 1.3–1.8 is texture (hatching,
+  grain, folds, scribbled writing). Shoes and hands outline at 2.2.
+- **Pencil:** flat fills offset by (2, 2) under the ink, so the colour slips like a
+  child's crayon. At most three pencils a picture; paper shows through.
+- **Filters:** two, defined once by the renderer and never per picture: `hs-ink` (a slow
+  turbulence displacing the line) and `hs-pencil` (grain cut out of the fill). Their exact
+  parameters live in `src/lib/heft.ts` (`HEFT_FILTERS`), and every review sheet uses them.
+
+### H3. The pencil box
+
+Twelve pencils, fixed in `src/lib/heft.ts` (`PENCILS`): camel `#dba45e`, coral
+`#ef8a6a`, sky `#94c3e6`, graphite `#b3b7be`, brown `#8a5a3b`, leaf `#8cb369`, ochre
+`#d9b24c`, brick `#c0573e`, and four skins `#f0c4a2`, `#d9a27c`, `#b07650`, `#7a4e34`.
+
+- **Never** the article highlighters (`#bfe0ff`, `#ffc8de`, `#bdeccd`) or the key yellow
+  (`#ffe45e`). A test holds every pencil more than 45 RGB units from each.
+- **No pencil may predict the article.** Lexi colours der, die and das with highlighters;
+  a pencil that leaned towards one would teach a rule the picture never meant.
+  `scripts/heft/gender.ts` prints the article × dominant-pencil table for each chunk and
+  for the batch, and fails a table of 30 nouns or more whose pencil beats the base rate by
+  10 points in a leave-one-out test.
+- Colour words are skipped (H7): the box has no true red, yellow, black or white.
+- Skin tones rotate through a chunk.
+
+### H4. Layering
+
+A picture is its layers, back to front, and **each object is its pencil, then its ink**.
+An object in front masks what is behind it with paper (`fill="paper"` in an ink layer),
+which the renderer swaps for the surface the picture sits on, so masks vanish on any
+ground. Eight layers at most.
+
+### H5. Meaning first
+
+- **Nouns:** the thing in its scene: a coat on its hanger, rolls on a breakfast plate.
+- **Verbs:** one figure at the most legible moment, with one prop at most: drinking is
+  the bottle tipped up, not the glass on the table.
+- **Adjectives:** a small scene where the property is the point (a wet street with a
+  puddle and rain). Never a contrast pair: Part I's bars beside bars failed blind.
+- **People:** hair, no faces; skin tones rotate. A person noun shows the person it names,
+  at their work (the teacher at the board, the cook at the pot). No likeness of anyone.
+- **Draw the German thing:** the Altbau window with its Oberlicht, the Brötchen with its
+  slit, a Kachelofen rather than a fireplace.
+- **Never** text, letters, numerals, logos or brands. Writing is a wave (`scribble`); a
+  clock has ticks.
+
+### H6. One hand: the kit
+
+`scripts/heft/kit.ts` holds every shared part: the figure in front view (`person`) and in
+profile (`figure`, posed by joints), the hand, the hanger, the table, the counter, the
+shelf, the ground line and the shadow, steam, drops and speed lines, and the path helpers
+(`circlePath` for rings and holes, `roundRect`, `mapPath`/`turn` for a turned part). Reuse
+a part exactly; a part that two chunks need goes into the kit. A chunk is one file in
+`scripts/heft/draw/`, about 24 words of one field, exporting its `drawings`, its `skips`
+and the `notes` that say why a picture changed.
+
+### H7. Skipping
+
+Skip what cannot be drawn, and skip when in doubt. Every skip carries a code and a reason
+in its chunk, and the QA log lists it.
+
+| Code | When |
+|---|---|
+| `ABSTRACT` | No thing to draw: a picture would be a guess at a situation (*die Idee*, *das Glück*). |
+| `FUNCTION` | A grammar word: its meaning is its use (*sein*, *auch*, pronouns, conjunctions). |
+| `MODAL` | A modal verb. |
+| `TIME` | A day, month, unit or point of time: it would need a numeral or a calendar's text. |
+| `NUMBER` | A number, ordinal, unit or quantity. |
+| `TEXT` | The meaning is writing: a name, a number, an address, a form. |
+| `COLOUR` | A colour word: the box has no true red, yellow, black or white, and a colour is not a thing. |
+| `FACE` | A part of the face: the style draws no faces. |
+| `PLACE` | A country or region: no maps, no flags. |
+| `RELATION` | A relation, not a look: a boy is not a brother until someone else is in the picture. |
+| `DOUBT` | Drawable, but likely to be read as something else; the reason names what. |
+| `BLIND` | Failed three drawings in the blind test. |
+
+Pronouns, numbers, phrases, interjections, conjunctions and particles are skipped by
+part of speech (`FUNCTION`, `NUMBER`, or `PHRASE` for a phrase) without a line in a chunk.
+
+### H8. The stored picture
+
+`src/lib/heft.ts` validates every picture at build and again in the app, before the
+markup is set as SVG: that second pass is the security boundary.
+
+- Top-level `<g>` layers only. A layer that names any pencil is a pencil layer; every
+  other layer is ink and may fill only with `paper` or `none`, and stroke nothing itself.
+- Elements `g`, `path`, `circle`, `ellipse`, `rect`; absolute `M L H V C S Q T Z` only;
+  at most one decimal; `translate` only, and only on a `g`.
+- Ink stroke widths 1.3–5.5, pencil 2–10. Everything, including the pencil's slip,
+  inside a margin of 4.
+- At most 4096 bytes, 8 layers, 3 pencils, 200 nodes, depth 4, printable ASCII.
+
+### H9. The gates, chunk by chunk
+
+1. **Draw** the chunk with the kit. Fix the accepted answers in `<chunk>.accept.json`
+   from each card's `en` and `syn` **before** any test, and add confusable pairs to
+   `scripts/heft/qa/pairs.json` before drawing a pair's second word.
+2. **Render** (`node scripts/heft/render.ts <chunk>`; the validator runs first). Review the
+   sheet at 260 px on paper and on white, and at 96 px on paper and on die Tafel. Redraw
+   until each picture has charm. Sheets are square, because Quick Look crops the long side.
+3. **Gender:** `node scripts/heft/gender.ts <chunk>`, and over every chunk for the batch.
+4. **Blind recognition:** a fresh subagent opens only hash-named 480 px PNGs and names
+   each in English, with up to two alternatives, and in German with the article. A word
+   passes when the first English answer or the German one names the card; alternatives
+   never count, and the article is recorded but not scored. Confusable pairs are then
+   shown side by side with both words given. Paste the replies verbatim into
+   `<chunk>.answers.json`.
+5. **Redraw** a failure at most twice, each drawing tested by a fresh tester; a third
+   failure is a `BLIND` skip.
+6. **Log and build:** `node scripts/heft/qa.ts <chunk>` writes `<chunk>.qa.json` and
+   `<chunk>.qa.md`; `node scripts/heft/build.ts` ships only words whose drawing passed
+   *as it is now*, by hash, so a drawing changed after its test waits for a new test.
+   `scripts/heft/qa.test.ts` holds CI to that.
+
+### H10. What the pilot taught
+
+From the 24-word pilot (`scripts/heft/qa/pilot.qa.md`):
+
+- **The vessel, not its contents.** A cup of steaming coffee was named *coffee*; a glass
+  of sparkling water, *water*. Drawn empty, they were *cup* and *glass*.
+- **Size needs a reference.** One roll on a board was *bread*; two rolls on a breakfast
+  plate were *bread roll*.
+- **A thing at the face is a phone.** A glass held to the mouth read as a phone or a
+  camera at any size; a bottle tipped up, the head back, read as drinking.
+- **A frame alone is furniture.** A bare window read as a glass cabinet; from inside the
+  room, with curtains and sky, it read as a window.
+- **Paper-white hair can read as a hat.** A bun with no pencil became a beanie; pencil
+  the hair.
+- **Detail that is not the meaning becomes noise at 96 px:** two glints on a clock read
+  as extra ticks.
+
+### H11. In the app
+
+- `public/data/heft/<level>.json` (card id → stored picture), `index.json` (levels and
+  counts) and `LICENSE.txt` (CC0, AI-drawn), all written by `scripts/heft/build.ts`. One
+  file per level, fetched the first time a word of that level shows its picture; never in
+  the worker's install list (`scripts/budget.ts` fails the build if it is). The pilot's
+  A1 file measured 48,649 bytes raw and 9,821 gzipped.
+- `src/components/Heft.tsx` loads, validates and renders a picture with the ink as the
+  accent and the paper as the surface it sits on, so die Tafel needs nothing more.
+- **Frames.** Drawn inline, the filters cost a frame each time a picture scrolls in: on
+  the iPhone SE simulator, a feed-like page of the 24 pilot pictures dropped 22 frames
+  over 20 ms in 23 slots (worst 48 ms), and none with the filters stripped. Rendered once
+  to a bitmap ahead of the scroll, the same pictures dropped one (worst 24 ms), with the
+  look unchanged. So the app is to render each picture once, to a bitmap, ahead of the
+  scroll: not built yet (BACKLOG).

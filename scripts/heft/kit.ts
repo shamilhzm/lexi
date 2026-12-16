@@ -1,0 +1,412 @@
+// The Heftskizze kit: the parts every picture shares, so hundreds of pictures read as
+// one sketchbook (docs/PICTOGRAMS.md, Part II §H6). Reuse a part exactly; never draw a
+// second figure, hanger or table by hand.
+//
+// Everything here returns stored markup, the language `src/lib/heft.ts` validates:
+// layers of `g`, `path`, `circle`, `ellipse` and `rect`, pencils from the box, the
+// paper token, numbers with at most one decimal. A layer is ink or pencil by what it
+// names (`pen` and `pencil` below are the same `<g>`; the names say what you meant).
+import { PENCILS } from '../../src/lib/heft.ts';
+
+export const P = PENCILS;
+export type Pt = [number, number];
+
+/** A number as stored: at most one decimal, no `-0`. */
+export const n = (v: number): string => {
+  const r = Math.round(v * 10) / 10;
+  return Object.is(r, -0) ? '0' : String(r);
+};
+type Attrs = Record<string, string | number | undefined>;
+const attrs = (a: Attrs) => Object.entries(a)
+  .filter(([, v]) => v !== undefined)
+  .map(([k, v]) => ` ${k}="${typeof v === 'number' ? n(v) : v}"`).join('');
+
+export const path = (dd: string, a: Attrs = {}) => `<path d="${dd}"${attrs(a)}/>`;
+export const circle = (cx: number, cy: number, r: number, a: Attrs = {}) => `<circle cx="${n(cx)}" cy="${n(cy)}" r="${n(r)}"${attrs(a)}/>`;
+export const ellipse = (cx: number, cy: number, rx: number, ry: number, a: Attrs = {}) =>
+  `<ellipse cx="${n(cx)}" cy="${n(cy)}" rx="${n(rx)}" ry="${n(ry)}"${attrs(a)}/>`;
+export const rect = (x: number, y: number, w: number, h: number, a: Attrs = {}) =>
+  `<rect x="${n(x)}" y="${n(y)}" width="${n(w)}" height="${n(h)}"${attrs(a)}/>`;
+export const g = (a: Attrs, ...kids: string[]) => `<g${attrs(a)}>${kids.join('')}</g>`;
+/** Move a part without redrawing it. */
+export const at = (dx: number, dy: number, ...kids: string[]) => g({ transform: `translate(${n(dx)} ${n(dy)})` }, ...kids);
+
+/** An ink layer: the pen. */
+export const pen = (...kids: string[]) => `<g>${kids.filter(Boolean).join('')}</g>`;
+/** A pencil layer: flat fills under the ink. */
+export const pencil = (...kids: string[]) => `<g>${kids.filter(Boolean).join('')}</g>`;
+/** A picture is its layers, back to front: each object its pencil, then its ink. */
+export const picture = (...layers: string[]) => layers.filter((l) => l && l !== '<g></g>').join('');
+
+/** Path data from numbers: d`M${x} ${y}` rounds every interpolated value. */
+export const d = (s: TemplateStringsArray, ...v: number[]) => s.reduce((out, part, i) => out + part + (i < v.length ? n(v[i]) : ''), '');
+
+const add = (a: Pt, b: Pt): Pt => [a[0] + b[0], a[1] + b[1]];
+const sub = (a: Pt, b: Pt): Pt => [a[0] - b[0], a[1] - b[1]];
+const mul = (a: Pt, k: number): Pt => [a[0] * k, a[1] * k];
+const unit = (a: Pt): Pt => mul(a, 1 / (Math.hypot(a[0], a[1]) || 1));
+const perp = (a: Pt): Pt => [-a[1], a[0]];
+const P2 = (p: Pt) => `${n(p[0])} ${n(p[1])}`;
+export const line = (...pts: Pt[]) => `M${pts.map(P2).join(' L')}`;
+
+const ARGC: Record<string, number> = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, T: 2, Z: 0 };
+/** Move every point of a path through f (H and V become L). The board allows only a
+ *  translate, so a turned part is turned here, in its coordinates. */
+export function mapPath(dd: string, f: (p: Pt) => Pt): string {
+  const tok = dd.match(/[MLHVCSQTZ]|-?\d+(?:\.\d+)?/g) ?? [];
+  const out: string[] = []; let cmd = ''; let x = 0; let y = 0; let i = 0;
+  while (i < tok.length) {
+    if (/^[A-Z]$/.test(tok[i])) { cmd = tok[i++]; if (cmd === 'Z') { out.push('Z'); continue; } }
+    const k = ARGC[cmd]; const v = tok.slice(i, i + k).map(Number); i += k;
+    if (cmd === 'H') { x = v[0]; out.push(`L${P2(f([x, y]))}`); continue; }
+    if (cmd === 'V') { y = v[0]; out.push(`L${P2(f([x, y]))}`); continue; }
+    const pts: string[] = [];
+    for (let j = 0; j < k; j += 2) pts.push(P2(f([v[j], v[j + 1]])));
+    out.push(`${cmd}${pts.join(' ')}`);
+    x = v[k - 2]; y = v[k - 1];
+  }
+  return out.join(' ');
+}
+/** Turn about c by deg (clockwise on screen). */
+export const turn = (c: Pt, deg: number) => (p: Pt): Pt => {
+  const a = (deg * Math.PI) / 180; const dx = p[0] - c[0]; const dy = p[1] - c[1];
+  return [c[0] + dx * Math.cos(a) - dy * Math.sin(a), c[1] + dx * Math.sin(a) + dy * Math.cos(a)];
+};
+/** A circle as a path (four Béziers), for rings and holes: `ccw` reverses it, so it
+ *  cuts a hole out of the shape it follows. */
+export function circlePath(cx: number, cy: number, r: number, ccw = false): string {
+  const k = 0.5523 * r;
+  return ccw
+    ? d`M${cx + r} ${cy} C${cx + r} ${cy - k} ${cx + k} ${cy - r} ${cx} ${cy - r} C${cx - k} ${cy - r} ${cx - r} ${cy - k} ${cx - r} ${cy} C${cx - r} ${cy + k} ${cx - k} ${cy + r} ${cx} ${cy + r} C${cx + k} ${cy + r} ${cx + r} ${cy + k} ${cx + r} ${cy} Z`
+    : d`M${cx + r} ${cy} C${cx + r} ${cy + k} ${cx + k} ${cy + r} ${cx} ${cy + r} C${cx - k} ${cy + r} ${cx - r} ${cy + k} ${cx - r} ${cy} C${cx - r} ${cy - k} ${cx - k} ${cy - r} ${cx} ${cy - r} C${cx + k} ${cy - r} ${cx + r} ${cy - k} ${cx + r} ${cy} Z`;
+}
+/** A rounded rectangle as a path, so it can be turned. */
+export function roundRect(x: number, y: number, w: number, h: number, r: number): string {
+  const k = r * 0.45;
+  return d`M${x + r} ${y} H${x + w - r} C${x + w - k} ${y} ${x + w} ${y + k} ${x + w} ${y + r} V${y + h - r} C${x + w} ${y + h - k} ${x + w - k} ${y + h} ${x + w - r} ${y + h} H${x + r} C${x + k} ${y + h} ${x} ${y + h - k} ${x} ${y + h - r} V${y + r} C${x} ${y + k} ${x + k} ${y} ${x + r} ${y} Z`;
+}
+
+// ---------------------------------------------------------------------------------
+// The ground and the shadow.
+
+/** The baseline everything stands on. */
+export const GROUND_Y = 176;
+
+/** **Figures stand on the ground line** (ink, 1.6): one gentle stroke, wider than the
+ *  feet by about 20 units each side. */
+export function ground(x0: number, x1: number, y = GROUND_Y): string {
+  const w = x1 - x0;
+  return path(d`M${x0} ${y} C${x0 + w / 3} ${y - 2.2} ${x0 + (2 * w) / 3} ${y + 2} ${x1} ${y - 1}`, { 'stroke-width': 1.6 });
+}
+
+/** **Objects stand on their shadow** (graphite pencil): a flat ellipse under the
+ *  footprint, 4.5 deep. A figure never gets one; it has the ground line. */
+export function shadow(cx: number, rx: number, y = GROUND_Y): string {
+  return ellipse(cx, y, rx, 4.5, { fill: P.graphite });
+}
+
+// ---------------------------------------------------------------------------------
+// People. Simple figures with hair and no faces. Two views share one set of
+// proportions: head r 13 (12 in profile), shoulders 32 wide, an adult's hair at y≈29
+// and soles on the ground line. Limbs are ink: arms 5, legs 5.5. Hands are skin dots.
+
+export type Hair = 'short' | 'bun' | 'long' | 'curly' | 'none';
+export interface Person {
+  /** One of skin1–skin4; rotate through a batch. */
+  skin: string;
+  hair: Hair;
+  /** The hair's pencil; omit for ink-only hair over paper. */
+  hairPencil?: string;
+  /** The garment's pencil; omit for paper. */
+  top?: string;
+  /** What the torso wears. `coat` and `dress` reach the knee. */
+  garment?: 'shirt' | 'coat' | 'dress';
+  /** The legs' pencil (the picture's third, after skin and garment); omit for ink. */
+  trousers?: string;
+  /** With `trousers`: cover the thigh only. */
+  shorts?: boolean;
+  /** Profile only: 1 faces right (the default), -1 left. */
+  face?: 1 | -1;
+}
+export interface FigureParts {
+  /** Ink behind the body: legs, shoes, the hair behind the head, then the body's
+   *  paper, which hides whatever the body stands in front of. */
+  back: string;
+  /** The pencils: hair behind, garment, skin, hair. */
+  fill: string;
+  /** Ink in front: the body's outline, the head, the hair, the arms and hands. */
+  front: string;
+}
+
+/** A shoe at the ankle: ink over paper, 17 long, its toe pointing `dir` (1 right). */
+export function shoe(a: Pt, dir: number, length = 17): string {
+  if (!dir) return '';
+  const [x, y] = a; const f = dir > 0 ? 1 : -1; const k = length / 17;
+  const X = (dx: number) => x + dx * f * k;
+  return path(d`M${X(-4)} ${y - 2} C${X(1)} ${y - 1} ${X(7)} ${y - 1} ${X(12)} ${y} C${X(16)} ${y + 1} ${X(16)} ${y + 6} ${X(12)} ${y + 6} L${X(-4)} ${y + 6} C${X(-6)} ${y + 6} ${X(-6)} ${y - 2} ${X(-4)} ${y - 2} Z`, { fill: 'paper', 'stroke-width': 2.2 });
+}
+
+const HAND_R = 4;
+/** Trousers follow the leg to the ankle; shorts stop at the knee. */
+const legWear = (leg: [Pt, Pt, Pt], shorts?: boolean) => shorts ? line(leg[0], leg[1]) : line(...leg);
+const handFill = (p: Pt, skin: string) => circle(p[0], p[1], HAND_R, { fill: skin });
+const handInk = (p: Pt) => circle(p[0], p[1], HAND_R, { fill: 'paper', 'stroke-width': 2.2 });
+
+// --- Front view ----------------------------------------------------------------
+
+export const FRONT = {
+  head: 46, headR: 13, neckTop: 57, shoulder: 63, hem: 110, hip: 107, ankle: 167,
+} as const;
+
+/** Hair seen from the front, around a head at (x, y), r 13. `cap` sits over the head,
+ *  `behind` falls behind it (long hair, a bun), `strands` are the ink hatching that
+ *  draws hair without a pencil. */
+function frontHair(x: number, y: number, style: Hair): { cap: string; behind: string; strands: string } {
+  const none = { cap: '', behind: '', strands: '' };
+  if (style === 'none') return none;
+  const cap = style === 'curly'
+    ? d`M${x - 14} ${y + 3} C${x - 19} ${y - 1} ${x - 18} ${y - 10} ${x - 12} ${y - 12} C${x - 12} ${y - 19} ${x - 4} ${y - 22} ${x + 1} ${y - 18} C${x + 6} ${y - 22} ${x + 14} ${y - 19} ${x + 13} ${y - 12} C${x + 18} ${y - 10} ${x + 19} ${y - 1} ${x + 14} ${y + 3} C${x + 12} ${y - 4} ${x + 7} ${y - 9} ${x + 1} ${y - 9} C${x - 5} ${y - 9} ${x - 11} ${y - 4} ${x - 14} ${y + 3} Z`
+    : d`M${x - 13.6} ${y + 1} C${x - 15} ${y - 12} ${x - 6} ${y - 17.5} ${x + 1} ${y - 16.8} C${x + 10} ${y - 16} ${x + 15} ${y - 10} ${x + 13.6} ${y + 1} C${x + 12} ${y - 5} ${x + 8} ${y - 9.5} ${x + 3} ${y - 10} C${x + 1} ${y - 6} ${x - 4} ${y - 5} ${x - 8} ${y - 6} C${x - 11} ${y - 5} ${x - 13} ${y - 2} ${x - 13.6} ${y + 1} Z`;
+  const strands = style === 'curly'
+    ? d`M${x - 9} ${y - 12} C${x - 7} ${y - 15} ${x - 3} ${y - 15} ${x - 2} ${y - 12} M${x + 3} ${y - 13} C${x + 5} ${y - 16} ${x + 9} ${y - 15} ${x + 9} ${y - 12} M${x - 13} ${y - 4} C${x - 12} ${y - 7} ${x - 9} ${y - 8} ${x - 8} ${y - 6}`
+    : d`M${x + 3} ${y - 15.5} C${x + 1} ${y - 13} ${x} ${y - 9} ${x + 3} ${y - 10} M${x - 3} ${y - 15} C${x - 7} ${y - 13} ${x - 9} ${y - 9} ${x - 10} ${y - 5} M${x + 8} ${y - 14} C${x + 11} ${y - 11} ${x + 12} ${y - 7} ${x + 12.5} ${y - 4}`;
+  if (style === 'bun') return { cap, strands, behind: d`M${x - 6} ${y - 15} C${x - 10} ${y - 27} ${x + 10} ${y - 27} ${x + 6} ${y - 15} Z` };
+  if (style === 'long') {
+    return { cap, strands, behind: d`M${x - 14} ${y - 4} C${x - 18} ${y + 8} ${x - 18} ${y + 17} ${x - 19} ${y + 23} C${x - 9} ${y + 26} ${x + 9} ${y + 26} ${x + 19} ${y + 23} C${x + 18} ${y + 17} ${x + 18} ${y + 8} ${x + 14} ${y - 4} Z` };
+  }
+  return { cap, strands, behind: '' };
+}
+
+export interface FrontPose {
+  /** elbow, wrist — the viewer's left arm, then the right. */
+  left?: [Pt, Pt];
+  right?: [Pt, Pt];
+  /** knee, ankle. Straight legs by default. */
+  leftLeg?: [Pt, Pt];
+  rightLeg?: [Pt, Pt];
+  /** Shift the whole body (sitting lowers it). */
+  dy?: number;
+  /** Draw a skin dot for a hand that holds something. */
+  hands?: { left?: boolean; right?: boolean };
+  /** Sleeves to the elbow (`short`) or the wrist (`long`, the default). */
+  sleeves?: 'short' | 'long';
+}
+
+function frontTorso(x: number, y0: number, garment: Person['garment']): string {
+  const s = y0 + FRONT.shoulder;
+  const hem = garment === 'coat' ? y0 + 146 : garment === 'dress' ? y0 + 140 : y0 + FRONT.hem;
+  const half = garment === 'dress' ? 22 : garment === 'coat' ? 18 : 14;
+  const waist = garment === 'dress' ? 12 : 13;
+  return d`M${x - 6} ${s - 1} C${x - 3} ${s + 2} ${x + 3} ${s + 2} ${x + 6} ${s - 1} C${x + 11} ${s - 1} ${x + 16} ${s + 1} ${x + 16} ${s + 7} C${x + 15} ${s + 18} ${x + waist} ${s + 26} ${x + waist} ${s + 33} L${x + half} ${hem - 2} C${x + half - 8} ${hem + 2} ${x - half + 8} ${hem + 2} ${x - half} ${hem - 2} L${x - waist} ${s + 33} C${x - waist} ${s + 26} ${x - 15} ${s + 18} ${x - 16} ${s + 7} C${x - 16} ${s + 1} ${x - 11} ${s - 1} ${x - 6} ${s - 1} Z`;
+}
+
+/** A person facing us, centred at x, standing on the ground line. */
+export function person(x: number, who: Person, pose: FrontPose = {}): FigureParts {
+  const y0 = pose.dy ?? 0;
+  const hy = y0 + FRONT.head; const r = FRONT.headR;
+  const torso = frontTorso(x, y0, who.garment);
+  const hair = frontHair(x, hy, who.hair);
+  const sh = y0 + FRONT.shoulder + 5;
+  const lArm: [Pt, Pt, Pt] = [[x - 13.5, sh], ...(pose.left ?? [[x - 21, y0 + 88], [x - 23, y0 + 108]] as [Pt, Pt])];
+  const rArm: [Pt, Pt, Pt] = [[x + 13.5, sh], ...(pose.right ?? [[x + 21, y0 + 88], [x + 23, y0 + 108]] as [Pt, Pt])];
+  const lLeg: [Pt, Pt, Pt] = [[x - 7, y0 + FRONT.hip], ...(pose.leftLeg ?? [[x - 7.5, y0 + 138], [x - 8, y0 + FRONT.ankle]] as [Pt, Pt])];
+  const rLeg: [Pt, Pt, Pt] = [[x + 7, y0 + FRONT.hip], ...(pose.rightLeg ?? [[x + 7.5, y0 + 138], [x + 8, y0 + FRONT.ankle]] as [Pt, Pt])];
+  const sleeve = (a: [Pt, Pt, Pt]) => pose.sleeves === 'short' ? line(a[0], a[1]) : line(...a);
+  const hold = pose.hands ?? {};
+  const back = [
+    path(line(...lLeg), { 'stroke-width': 5.5 }), path(line(...rLeg), { 'stroke-width': 5.5 }),
+    shoe(lLeg[2], -1, 14), shoe(rLeg[2], 1, 14),
+    hair.behind ? path(hair.behind, { fill: who.hairPencil ? undefined : 'paper' }) : '',
+    path(torso, { fill: 'paper' }), circle(x, hy, r, { fill: 'paper' }),
+  ].join('');
+  const fill = [
+    who.trousers ? path(legWear(lLeg, who.shorts) + legWear(rLeg, who.shorts), { fill: 'none', stroke: who.trousers, 'stroke-width': 10 }) : '',
+    hair.behind && who.hairPencil ? path(hair.behind, { fill: who.hairPencil }) : '',
+    who.top ? path(sleeve(lArm) + sleeve(rArm), { fill: 'none', stroke: who.top, 'stroke-width': 10 }) : '',
+    who.top ? path(torso, { fill: who.top }) : '',
+    rect(x - 4.5, y0 + FRONT.neckTop - 2, 9, 8, { fill: who.skin }),
+    circle(x, hy, r, { fill: who.skin }),
+    hair.cap && who.hairPencil ? path(hair.cap, { fill: who.hairPencil }) : '',
+    hold.left ? handFill(lArm[2], who.skin) : '', hold.right ? handFill(rArm[2], who.skin) : '',
+  ].join('');
+  const front = [
+    path(d`M${x - 4.5} ${y0 + FRONT.neckTop} V${y0 + FRONT.shoulder} M${x + 4.5} ${y0 + FRONT.neckTop} V${y0 + FRONT.shoulder}`),
+    path(torso),
+    circle(x, hy, r),
+    hair.cap ? path(hair.cap, { fill: who.hairPencil ? undefined : 'paper' }) : '',
+    hair.cap && !who.hairPencil ? path(hair.strands, { 'stroke-width': 1.4 }) : '',
+    path(line(...lArm), { 'stroke-width': 5 }), path(line(...rArm), { 'stroke-width': 5 }),
+    hold.left ? handInk(lArm[2]) : '', hold.right ? handInk(rArm[2]) : '',
+  ].join('');
+  return { back, fill, front };
+}
+
+// --- Profile -------------------------------------------------------------------
+
+export const HEAD_R = 12;
+export interface Joints {
+  head: Pt;
+  neck: Pt;
+  hip: Pt;
+  /** shoulder, elbow, wrist — the arm behind the body, then the one in front. */
+  farArm: [Pt, Pt, Pt];
+  nearArm: [Pt, Pt, Pt];
+  /** hip, knee, ankle. */
+  farLeg: [Pt, Pt, Pt];
+  nearLeg: [Pt, Pt, Pt];
+  /** Shoe direction per foot (defaults to the facing); 0 draws no shoe. */
+  farFoot?: number;
+  nearFoot?: number;
+  /** Hide a hand that holds something drawn over it. */
+  hands?: { far?: boolean; near?: boolean };
+  /** Tilt the head, in degrees clockwise on screen: a figure facing right looks down
+   *  at a positive tilt (lesen) and up at a negative one (trinken). */
+  tilt?: number;
+}
+
+/** The torso in profile, a closed shape around the spine: 24 wide at the shoulder. */
+function sideTorso(j: Joints, garment: Person['garment']): string {
+  const u = unit(sub(j.hip, j.neck));
+  const w = perp(u);
+  const sh = add(j.neck, mul(u, 2));
+  const l1 = add(sh, mul(w, 12)); const r1 = add(sh, mul(w, -12));
+  const long = garment === 'coat' || garment === 'dress';
+  const hemC = add(j.hip, mul(u, long ? 32 : 2));
+  const half = garment === 'dress' ? 17 : long ? 13.5 : 10.5;
+  const l2 = add(hemC, mul(w, half)); const r2 = add(hemC, mul(w, -half));
+  const up = mul(u, -5); const dn = mul(u, 3);
+  return `M${P2(l1)} C${P2(add(l1, up))} ${P2(add(r1, up))} ${P2(r1)} L${P2(r2)} C${P2(add(r2, dn))} ${P2(add(l2, dn))} ${P2(l2)} Z`;
+}
+
+export function sideHair(h: Pt, style: Hair, face: 1 | -1): { cap: string; behind: string } {
+  if (style === 'none') return { cap: '', behind: '' };
+  const k = HEAD_R / 11; const [x, y] = h;
+  const X = (dx: number) => x + dx * face * k;
+  const Y = (dy: number) => y + dy * k;
+  const cap = d`M${X(9.5)} ${Y(-4)} C${X(9)} ${Y(-15)} ${X(-9)} ${Y(-16)} ${X(-11.5)} ${Y(-3)} C${X(-12)} ${Y(3)} ${X(-10)} ${Y(8)} ${X(-6.5)} ${Y(9)} C${X(-6)} ${Y(3)} ${X(-3)} ${Y(-3)} ${X(1)} ${Y(-5)} C${X(4)} ${Y(-6)} ${X(7)} ${Y(-5)} ${X(9.5)} ${Y(-4)} Z`;
+  if (style === 'short') return { cap, behind: '' };
+  if (style === 'curly') {
+    return { cap: d`M${X(10)} ${Y(-4)} C${X(13)} ${Y(-9)} ${X(8)} ${Y(-15)} ${X(4)} ${Y(-13)} C${X(2)} ${Y(-18)} ${X(-5)} ${Y(-18)} ${X(-6)} ${Y(-13)} C${X(-11)} ${Y(-15)} ${X(-15)} ${Y(-9)} ${X(-12)} ${Y(-4)} C${X(-16)} ${Y(0)} ${X(-14)} ${Y(7)} ${X(-9)} ${Y(8)} C${X(-7)} ${Y(2)} ${X(-3)} ${Y(-3)} ${X(1)} ${Y(-5)} C${X(4)} ${Y(-6)} ${X(7)} ${Y(-5)} ${X(10)} ${Y(-4)} Z`, behind: '' };
+  }
+  if (style === 'bun') return { cap, behind: d`M${X(-6)} ${Y(-10)} C${X(-9)} ${Y(-20)} ${X(-19)} ${Y(-16)} ${X(-16)} ${Y(-8)} C${X(-14)} ${Y(-4)} ${X(-9)} ${Y(-5)} ${X(-6)} ${Y(-10)} Z` };
+  return { cap, behind: d`M${X(-6)} ${Y(-11)} C${X(-14)} ${Y(-10)} ${X(-15)} ${Y(6)} ${X(-14)} ${Y(20)} C${X(-10)} ${Y(22)} ${X(-5)} ${Y(21)} ${X(-2)} ${Y(18)} C${X(-4)} ${Y(8)} ${X(-3)} ${Y(-2)} ${X(-6)} ${Y(-11)} Z` };
+}
+
+/** A person in profile, posed by joints — for actions (gehen, laufen, trinken). */
+export function figure(j: Joints, who: Person): FigureParts {
+  const face = who.face ?? 1;
+  const torso = sideTorso(j, who.garment);
+  const hair = sideHair(j.head, who.hair, face);
+  if (j.tilt) {
+    const t = turn(j.head, j.tilt);
+    hair.cap = hair.cap && mapPath(hair.cap, t);
+    hair.behind = hair.behind && mapPath(hair.behind, t);
+  }
+  const neckTop = add(j.head, mul(unit(sub(j.neck, j.head)), HEAD_R - 1));
+  const showFar = j.hands?.far !== false; const showNear = j.hands?.near !== false;
+  const back = [
+    path(line(...j.farArm), { 'stroke-width': 5 }),
+    showFar ? handInk(j.farArm[2]) : '',
+    path(line(...j.farLeg), { 'stroke-width': 5.5 }),
+    shoe(j.farLeg[2], j.farFoot ?? face),
+    hair.behind ? path(hair.behind, { fill: who.hairPencil ? undefined : 'paper' }) : '',
+    path(torso, { fill: 'paper' }),
+    circle(j.head[0], j.head[1], HEAD_R, { fill: 'paper' }),
+  ].join('');
+  const fill = [
+    showFar ? handFill(j.farArm[2], who.skin) : '',
+    who.trousers ? path(legWear(j.farLeg, who.shorts) + legWear(j.nearLeg, who.shorts), { fill: 'none', stroke: who.trousers, 'stroke-width': 10 }) : '',
+    hair.behind && who.hairPencil ? path(hair.behind, { fill: who.hairPencil }) : '',
+    who.top ? path(torso, { fill: who.top }) : '',
+    circle(j.head[0], j.head[1], HEAD_R, { fill: who.skin }),
+    hair.cap && who.hairPencil ? path(hair.cap, { fill: who.hairPencil }) : '',
+    showNear ? handFill(j.nearArm[2], who.skin) : '',
+  ].join('');
+  const front = [
+    path(line(neckTop, j.neck)),
+    path(torso),
+    circle(j.head[0], j.head[1], HEAD_R),
+    hair.cap ? path(hair.cap, { fill: who.hairPencil ? undefined : 'paper' }) : '',
+    path(line(...j.nearLeg), { 'stroke-width': 5.5 }),
+    shoe(j.nearLeg[2], j.nearFoot ?? face),
+    path(line(...j.nearArm), { 'stroke-width': 5 }),
+    showNear ? handInk(j.nearArm[2]) : '',
+  ].join('');
+  return { back, fill, front };
+}
+
+/** Stack a figure's parts into its three layers. */
+export const layers3 = (f: FigureParts, extra: { back?: string; fill?: string; front?: string } = {}) =>
+  [pen(extra.back ?? '', f.back), pencil(f.fill, extra.fill ?? ''), pen(f.front, extra.front ?? '')];
+
+// ---------------------------------------------------------------------------------
+// The hand, for an object shown held: a fist seen from the side, knuckles up, the
+// thumb over the grip. 26 wide and 20 tall; (x, y) is the middle of the grip.
+
+export function hand(x: number, y: number, skin: string, face: 1 | -1 = 1): { fill: string; ink: string } {
+  const X = (dx: number) => x + dx * face;
+  const fist = d`M${X(-13)} ${y - 4} C${X(-12)} ${y - 11} ${X(-4)} ${y - 12} ${X(2)} ${y - 11} C${X(8)} ${y - 11} ${X(13)} ${y - 8} ${X(13)} ${y - 2} C${X(13)} ${y + 5} ${X(9)} ${y + 9} ${X(2)} ${y + 9} C${X(-5)} ${y + 9} ${X(-11)} ${y + 6} ${X(-13)} ${y + 2} Z`;
+  const cuff = d`M${X(-13)} ${y - 4} C${X(-18)} ${y - 4} ${X(-24)} ${y - 3} ${X(-28)} ${y - 2} M${X(-13)} ${y + 2} C${X(-18)} ${y + 3} ${X(-24)} ${y + 4} ${X(-28)} ${y + 5}`;
+  const fingers = d`M${X(3)} ${y - 11} C${X(1)} ${y - 6} ${X(1)} ${y - 2} ${X(3)} ${y + 1} M${X(8)} ${y - 9} C${X(6)} ${y - 5} ${X(6)} ${y - 1} ${X(8)} ${y + 2}`;
+  const thumb = d`M${X(-7)} ${y - 3} C${X(-2)} ${y - 5} ${X(5)} ${y - 4} ${X(8)} ${y - 1}`;
+  return {
+    fill: path(fist, { fill: skin }),
+    ink: path(fist) + path(cuff) + path(fingers, { 'stroke-width': 1.6 }) + path(thumb, { 'stroke-width': 1.8 }),
+  };
+}
+
+// ---------------------------------------------------------------------------------
+// Furniture that holds other things.
+
+/** The hanger: its hook above y, shoulders 44 wide. Clothes hang from y. */
+export function hanger(cx: number, y = 38): string {
+  return path(d`M${cx} ${y} V${y - 9} C${cx} ${y - 19} ${cx + 12} ${y - 19} ${cx + 12} ${y - 11}`)
+    + path(d`M${cx} ${y} L${cx - 22} ${y + 14} M${cx} ${y} L${cx + 22} ${y + 14}`);
+}
+
+/** The table, side elevation: a top 8 thick at `top`, legs to the ground line. */
+export function table(x0: number, x1: number, top = 120, wood: string = P.camel): { fill: string; ink: string } {
+  const leg = (x: number) => rect(x - 3, top + 8, 6, GROUND_Y - top - 9);
+  return {
+    fill: rect(x0, top, x1 - x0, 8, { fill: wood }) + rect(x0 + 6, top + 8, 6, GROUND_Y - top - 9, { fill: wood }) + rect(x1 - 12, top + 8, 6, GROUND_Y - top - 9, { fill: wood }),
+    ink: rect(x0, top, x1 - x0, 8, { rx: 1.5 }) + leg(x0 + 9) + leg(x1 - 9),
+  };
+}
+
+/** The counter (Theke, Arbeitsplatte): a top 8 thick at `top` over a closed front that
+ *  hides whatever stands behind it. `front` colours the front; omit it for paper. */
+export function counter(x0: number, x1: number, top = 120, wood: string = P.camel, front?: string): { mask: string; fill: string; ink: string } {
+  const h = GROUND_Y - top - 8;
+  return {
+    mask: rect(x0 + 3, top + 8, x1 - x0 - 6, h, { fill: 'paper', stroke: 'none' }),
+    fill: rect(x0, top, x1 - x0, 8, { fill: wood }) + (front ? rect(x0 + 3, top + 8, x1 - x0 - 6, h, { fill: front }) : ''),
+    ink: rect(x0 + 3, top + 8, x1 - x0 - 6, h) + rect(x0, top, x1 - x0, 8, { rx: 1.5 }),
+  };
+}
+
+/** The wall shelf: a board 7 thick at y on two brackets. Things stand on y. */
+export function shelf(x0: number, x1: number, y: number, wood: string = P.camel): { fill: string; ink: string } {
+  const bracket = (x: number) => d`M${x} ${y + 7} L${x} ${y + 21} L${x + 12} ${y + 7}`;
+  return {
+    fill: rect(x0, y, x1 - x0, 7, { fill: wood }),
+    ink: rect(x0, y, x1 - x0, 7, { rx: 1.5 }) + path(bracket(x0 + 10) + bracket(x1 - 22), { 'stroke-width': 2.2 }),
+  };
+}
+
+/** Steam: three rising S-curves over a hot thing, centred at x, from y upwards. */
+export function steam(x: number, y: number, spread = 13): string {
+  return [-spread, 0, spread].map((dx, i) => {
+    const sx = x + dx; const top = y - (i === 1 ? 32 : 26);
+    return path(d`M${sx} ${y} C${sx - 7} ${y - 9} ${sx + 7} ${y - 15} ${sx} ${top}`);
+  }).join('');
+}
+
+/** A drop of water: a teardrop 12 tall at scale 1. */
+export function drop(x: number, y: number, s = 1, a: Attrs = {}): string {
+  return path(d`M${x} ${y} C${x + 4 * s} ${y + 6 * s} ${x + 5 * s} ${y + 10 * s} ${x} ${y + 12 * s} C${x - 5 * s} ${y + 10 * s} ${x - 4 * s} ${y + 6 * s} ${x} ${y} Z`, a);
+}
+
+/** Motion: three speed lines trailing behind a moving thing, ending at x. */
+export function speed(x: number, y: number, lens: [number, number, number] = [30, 36, 24]): string {
+  return path(d`M${x - lens[0]} ${y} H${x} M${x - lens[1] - 8} ${y + 18} H${x - 6} M${x - lens[2]} ${y + 36} H${x - 2}`, { 'stroke-width': 2.2 });
+}

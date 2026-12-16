@@ -40,6 +40,11 @@
 //
 // And if the build stamp left `index.html` for a chunk (2026-11-30): compiled into the
 // entry, it renamed the entry and the 14 chunks that import it on every deploy.
+//
+// **Heftskizzen (2026-12-16).** One file per level, fetched the first time the feed
+// shows a word of that level, never before first paint, so never in the worker's
+// install list. The 24-word pilot measured 48,649 bytes raw and 9,821 gzipped; the
+// ceiling is for a whole level, and moves on purpose like the others.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
@@ -52,6 +57,7 @@ const BUDGET = {
   lazyChunk: 64 * KB,     // any other script (the Anthropic SDK chunk is ~50)
   cards: 480 * KB,        // data/cards.pack.json (cards.json until 2026-11-23) — grows with the corpus
   boot: 860 * KB,         // entry + css + cards + sectors + freq: everything before first paint (820 until 2026-11-19)
+  heftLevel: 320 * KB,    // data/heft/<level>.json, lazy: one level's pictures
 };
 
 const gz = (file: string) => gzipSync(readFileSync(file), { level: 9 }).length;
@@ -83,6 +89,10 @@ const cards = gz(join(DIST, 'data', 'cards.pack.json'));
 rows.push({ what: 'data/cards.pack.json', size: cards, limit: BUDGET.cards });
 boot += cards + gz(join(DIST, 'data', 'sectors.json')) + gz(join(DIST, 'data', 'freq.json'));
 rows.push({ what: 'boot set (before first paint)', size: boot, limit: BUDGET.boot });
+const heftDir = join(DIST, 'data', 'heft');
+for (const f of existsSync(heftDir) ? readdirSync(heftDir).filter((x) => /^[A-C][12]\.json$/.test(x)) : []) {
+  rows.push({ what: `data/heft/${f}`, size: gz(join(heftDir, f)), limit: BUDGET.heftLevel });
+}
 
 let failed = entry.length === 0 || styles.length === 0;
 if (failed) console.error('budget: could not find the entry script or stylesheet in dist/index.html');
@@ -90,6 +100,13 @@ for (const r of rows) {
   const over = r.size > r.limit;
   if (over) failed = true;
   console.log(`${over ? 'OVER' : 'ok  '}  ${r.what.padEnd(44)} ${kb(r.size).padStart(10)}  / ${kb(r.limit)}`);
+}
+
+// The pictures load on demand. In the worker's install list they would be on every
+// learner's first launch, whether or not they ever see a picture.
+if (/BOOT_DATA\s*=\s*\[[^\]]*heft/.test(readFileSync(join(DIST, 'sw.js'), 'utf8'))) {
+  failed = true;
+  console.error('budget: the Heftskizzen are in the worker\'s install list; they load on demand');
 }
 
 const seeded = assets.filter((a) => a.endsWith('.js') && readFileSync(join(DIST, 'assets', a), 'utf8').includes('devseed'));

@@ -17,7 +17,7 @@
 // Two sizes, because they are different promises:
 //
 //   the words        every card's examples and definitions, the inflection table,
-//                    the pictograms, the screens that load on demand
+//                    the pictograms and the Heftskizzen, the screens that load on demand
 //   the dictionary   the 93,046-headword lookup layer, 232 shards
 //
 // Measured on the 2026-11-14 build, gzipped as a host serves them: **1.43 MB** for
@@ -41,6 +41,8 @@ export interface OfflineResult {
 
 const DETAIL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 const PICTO = ['index.json', 'A1.json', 'A2.json'] as const;
+/** The pictures, one file per level that has any (`scripts/heft/build.ts`). */
+const HEFT = ['index.json', 'A1.json'] as const;
 const KEY = 'lexi.offline.v1';
 
 /** The data URLs a complete offline copy needs beyond the boot set. Pure, so the
@@ -53,6 +55,7 @@ export function offlineUrls(base: string, opts: OfflineOptions & { shards?: numb
     `${d}provenance.json`,
     `${d}transfer.json`,
     ...PICTO.map((f) => `${d}picto/${f}`),
+    ...HEFT.map((f) => `${d}heft/${f}`),
     `${d}lex/index.json`,
   ];
   if (opts.dictionary) for (let i = 0; i < (opts.shards ?? 0); i++) out.push(`${d}lex/${i}.json`);
