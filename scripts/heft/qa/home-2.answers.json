@@ -2,6 +2,8 @@
  "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against home-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
  "key": {
   "0ebe872baa": "voc:A1:der Herd",
+  "1ea2fd8538": "voc:A1:kochen",
+  "3adb7106f9": "voc:A1:die Wäsche",
   "42348800eb": "voc:A1:aufräumen",
   "486ffc08f0": "voc:A1:der Geschirrspüler",
   "51ff27df35": "voc:A1:putzen",
@@ -305,6 +307,60 @@
      }
     }
    }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "1ea2fd8538": {
+     "en": "cooking",
+     "alt": [
+      "cook",
+      "stove"
+     ],
+     "de": "kochen"
+    },
+    "3adb7106f9": {
+     "en": "laundry",
+     "alt": [
+      "clothesline",
+      "washing"
+     ],
+     "de": "die Wäsche"
+    }
+   },
+   "model": "sonnet"
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "1ea2fd8538",
+     "B": "e3e9e1d305",
+     "reply": {
+      "A": "to cook (kochen)",
+      "B": "cook, chef (der Koch)",
+      "confidence": "fairly sure",
+      "why": "A shows a person stirring a pot at a stove, an action scene; B shows a figure in a chef's hat and jacket at a counter, which is the occupation."
+     }
+    },
+    "p2": {
+     "A": "3adb7106f9",
+     "B": "762fc6d01d",
+     "reply": {
+      "A": "laundry (die Wäsche)",
+      "B": "laundry basket (der Waschkorb)",
+      "confidence": "sure",
+      "why": "A shows clothes hanging on a washing line; B is a basket holding clothes."
+     }
+    }
+   },
+   "model": "sonnet"
   }
  ]
 }

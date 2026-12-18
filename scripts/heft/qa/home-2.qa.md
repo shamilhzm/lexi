@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from home-2.answers.json and home-2.accept.json. Do not edit by hand. -->
 
-21 drawn · **18 passed** · 0 failed · 3 untested · 6 skipped
+21 drawn · **21 passed** · 0 failed · 0 untested · 6 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -22,8 +22,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Kaffeemaschine | coffee maker · die Kaffeemaschine | ✓ | 1 | – | graphite 85% | 1688 |
 | ✓ | die Waschmaschine | washing machine · die Waschmaschine | ✓ | 1 | der Waschsalon ✓ sure; der Geschirrspüler ✓ sure | sky 63% | 1814 |
 | ✓ | der Waschsalon | laundromat · der Waschsalon | ✓ | 1 | die Waschmaschine ✓ sure | sky 90% | 2455 |
-| … | die Wäsche | – | (none) | 1 | – | coral 36% | 2354 |
-| … | der Waschkorb | laundry basket · der Wäschekorb | ✓ | 1 | die Wäsche ✓ sure | camel 73% | 2044 |
+| ✓ | die Wäsche | laundry · die Wäsche | ✓ | 2 | der Waschkorb ✓ sure | coral 36% | 2354 |
+| ✓ | der Waschkorb | laundry basket · der Wäschekorb | ✓ | 1 | die Wäsche ✓ sure; die Wäsche ✓ sure | camel 73% | 2044 |
 | ✓ | das Bügeln | ironing · bügeln | (none) | 1 | – | leaf 60% | 3290 |
 | ✓ | der Eimer | bucket · der Eimer | ✓ | 1 | – | coral 87% | 1115 |
 | ✓ | der Müll | trash · der Müll | ✓ | 1 | – | graphite 95% | 1516 |
@@ -31,14 +31,13 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | wischen | mop · wischen | – | 1 | putzen ✓ fairly sure | ochre 45% | 2376 |
 | ✓ | aufräumen | tidy up · aufräumen | – | 1 | umziehen ✓ sure | camel 69% | 2170 |
 | ✓ | umziehen | moving · umziehen | – | 1 | aufräumen ✓ sure | camel 73% | 2407 |
-| … | kochen | – | – | 1 | – | brick 54% | 2341 |
+| ✓ | kochen | cooking · kochen | – | 2 | der Koch ✓ fairly sure | brick 54% | 2341 |
 | ✓ | waschen | wash · waschen | – | 1 | – | skin1 79% | 2003 |
 
-## Open
+## Redrawn after a blind failure
 
-- **die Wäsche** (untested): redrawn since its test: test it again.
-- **der Waschkorb** (untested): test it beside die Wäsche.
-- **kochen** (untested): redrawn since its test: test it again.
+- **die Wäsche**: round 1, drawing 97006a2183: “clothesline” · die Wäscheleine ✗ → round 2, drawing 3adb7106f9: “laundry” · die Wäsche ✓.
+- **kochen**: round 1, drawing 88b99d2f89: “cook” · kochen ✓ → round 2, drawing 1ea2fd8538: “cooking” · kochen ✓.
 
 ## Skipped
 

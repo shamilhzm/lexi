@@ -1,0 +1,333 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against town-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "08dfc39a66": "voc:A1:der Bahnhof",
+  "09188c662c": "voc:A1:das Theater",
+  "15642dcb48": "voc:A1:der Platz",
+  "1b536d4136": "voc:A1:das Hotel",
+  "257efe8488": "voc:A1:der Park",
+  "2668adefff": "voc:A1:die Bibliothek",
+  "2cf6737fca": "voc:A1:der Bahnsteig",
+  "2d45ec1643": "voc:A1:das Kino",
+  "48fb38289e": "voc:A1:das Dorf",
+  "613feeec35": "voc:A1:das Regal",
+  "62c4859def": "voc:A1:das Schild",
+  "6716b38058": "voc:A1:die Bäckerei",
+  "6ef1a61f87": "voc:A1:das Geschäft",
+  "74737066c4": "voc:A1:der Flughafen",
+  "7672e95538": "voc:A1:die Bank",
+  "78f5be029a": "voc:A1:die Haltestelle",
+  "86363354ce": "voc:A1:das Büro",
+  "939feda520": "voc:A1:die Stadt",
+  "98566bd6af": "voc:A1:die Apotheke",
+  "9b03a6e6d0": "voc:A1:das Schwimmbad",
+  "aeb8f94789": "voc:A1:das Krankenhaus",
+  "d3aa805856": "voc:A1:der Garten",
+  "d75c7342f5": "voc:A1:die Schule",
+  "f152c56569": "voc:A1:die Kirche",
+  "f33e3b50d8": "voc:A1:die Straße",
+  "f61a2f2dd7": "voc:A1:die Brücke"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "09188c662c": {
+     "en": "theater",
+     "alt": [
+      "stage",
+      "audience"
+     ],
+     "de": "das Theater"
+    },
+    "257efe8488": {
+     "en": "park",
+     "alt": [
+      "garden",
+      "path"
+     ],
+     "de": "der Park"
+    },
+    "48fb38289e": {
+     "en": "village",
+     "alt": [
+      "town",
+      "church"
+     ],
+     "de": "das Dorf"
+    },
+    "6716b38058": {
+     "en": "bakery",
+     "alt": [
+      "bread shelf",
+      "bread"
+     ],
+     "de": "die Bäckerei"
+    },
+    "78f5be029a": {
+     "en": "bus stop",
+     "alt": [
+      "bus shelter",
+      "stop"
+     ],
+     "de": "die Bushaltestelle"
+    },
+    "98566bd6af": {
+     "en": "pharmacy",
+     "alt": [
+      "drugstore",
+      "apothecary"
+     ],
+     "de": "die Apotheke"
+    },
+    "aeb8f94789": {
+     "en": "hospital",
+     "alt": [
+      "clinic",
+      "ambulance"
+     ],
+     "de": "das Krankenhaus"
+    },
+    "f33e3b50d8": {
+     "en": "road",
+     "alt": [
+      "street",
+      "avenue"
+     ],
+     "de": "die Straße"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b2",
+   "model": "sonnet",
+   "replies": {
+    "15642dcb48": {
+     "en": "town square",
+     "alt": [
+      "plaza",
+      "market square"
+     ],
+     "de": "der Marktplatz"
+    },
+    "2668adefff": {
+     "en": "library",
+     "alt": [
+      "bookshelf",
+      "bookcase"
+     ],
+     "de": "die Bibliothek"
+    },
+    "2d45ec1643": {
+     "en": "cinema",
+     "alt": [
+      "movie theater",
+      "theater"
+     ],
+     "de": "das Kino"
+    },
+    "6ef1a61f87": {
+     "en": "shop",
+     "alt": [
+      "store",
+      "storefront"
+     ],
+     "de": "der Laden"
+    },
+    "7672e95538": {
+     "en": "bench",
+     "alt": [
+      "park bench",
+      "seat"
+     ],
+     "de": "die Bank"
+    },
+    "939feda520": {
+     "en": "city",
+     "alt": [
+      "skyline",
+      "town"
+     ],
+     "de": "die Stadt"
+    },
+    "d75c7342f5": {
+     "en": "town hall",
+     "alt": [
+      "school",
+      "city hall"
+     ],
+     "de": "das Rathaus"
+    },
+    "f61a2f2dd7": {
+     "en": "bridge",
+     "alt": [
+      "viaduct",
+      "aqueduct"
+     ],
+     "de": "die Brücke"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b3",
+   "model": "sonnet",
+   "replies": {
+    "1b536d4136": {
+     "en": "hotel",
+     "alt": [
+      "apartment building",
+      "office building"
+     ],
+     "de": "das Hotel"
+    },
+    "2cf6737fca": {
+     "en": "train station",
+     "alt": [
+      "subway platform",
+      "platform"
+     ],
+     "de": "der Bahnhof"
+    },
+    "62c4859def": {
+     "en": "signpost",
+     "alt": [
+      "direction sign",
+      "crossroads"
+     ],
+     "de": "der Wegweiser"
+    },
+    "74737066c4": {
+     "en": "airport",
+     "alt": [
+      "airplane",
+      "hangar"
+     ],
+     "de": "der Flughafen"
+    },
+    "86363354ce": {
+     "en": "office",
+     "alt": [
+      "desk",
+      "workplace"
+     ],
+     "de": "das Büro"
+    },
+    "9b03a6e6d0": {
+     "en": "swimming pool",
+     "alt": [
+      "pool",
+      "swimming lane"
+     ],
+     "de": "das Schwimmbad"
+    },
+    "f152c56569": {
+     "en": "church",
+     "alt": [
+      "chapel",
+      "village church"
+     ],
+     "de": "die Kirche"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "257efe8488",
+     "B": "d3aa805856",
+     "reply": {
+      "A": "park (der Park)",
+      "B": "garden (der Garten)",
+      "confidence": "sure",
+      "why": "A has a winding path and bench; B has flower bed, spade and hedge"
+     }
+    },
+    "p2": {
+     "A": "48fb38289e",
+     "B": "939feda520",
+     "reply": {
+      "A": "village (das Dorf)",
+      "B": "city (die Stadt)",
+      "confidence": "sure",
+      "why": "A has a few small houses around a church on green hills; B has tall towers and skyscrapers"
+     }
+    },
+    "p3": {
+     "A": "09188c662c",
+     "B": "2d45ec1643",
+     "reply": {
+      "A": "theatre (das Theater)",
+      "B": "cinema (das Kino)",
+      "confidence": "fairly sure",
+      "why": "A has a curtained stage with spotlight and audience heads; B has a screen with a projector beam and seat rows"
+     }
+    },
+    "p4": {
+     "A": "2668adefff",
+     "B": "613feeec35",
+     "reply": {
+      "A": "library (die Bibliothek)",
+      "B": "shelf (das Regal)",
+      "confidence": "sure",
+      "why": "A has full bookshelves, ladder, reading table and lamp; B is a single small shelf with plant and boxes"
+     }
+    },
+    "p5": {
+     "A": "08dfc39a66",
+     "B": "2cf6737fca",
+     "reply": {
+      "A": "train station (der Bahnhof)",
+      "B": "platform (der Bahnsteig)",
+      "confidence": "fairly sure",
+      "why": "A shows a hall with an arched roof and a clock; B shows the platform edge with a yellow line and the track"
+     }
+    },
+    "p6": {
+     "A": "6716b38058",
+     "B": "6ef1a61f87",
+     "reply": {
+      "A": "bakery (die Bäckerei)",
+      "B": "shop (das Geschäft)",
+      "confidence": "sure",
+      "why": "A has bread, rolls and pretzels on shelves; B is a generic storefront with an awning and a mixed window display"
+     }
+    },
+    "p7": {
+     "A": "257efe8488",
+     "B": "7672e95538",
+     "reply": {
+      "A": "park (der Park)",
+      "B": "bench (die Bank)",
+      "confidence": "sure",
+      "why": "A is a landscape with trees and path; B is a close-up of a single bench"
+     }
+    },
+    "p8": {
+     "A": "48fb38289e",
+     "B": "f152c56569",
+     "reply": {
+      "A": "village (das Dorf)",
+      "B": "church (die Kirche)",
+      "confidence": "sure",
+      "why": "A shows many houses around a spire; B shows only a church building with tower and clock"
+     }
+    }
+   }
+  }
+ ]
+}

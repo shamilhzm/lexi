@@ -1,0 +1,781 @@
+{
+ "chunk": "town-1",
+ "words": {
+  "voc:A1:die Post": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A post office is told by its sign, and the post (mail) by letters, which are der Brief."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Hauptbahnhof": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The station of der Bahnhof; which station is the main one is not in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Rathausplatz": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The square of der Platz; which building is the town hall is not in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Eingang": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "An entrance and an exit are told apart by the words on their signs."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Ausgang": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "An entrance and an exit are told apart by the words on their signs."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Auskunft": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Information is shown by its letter, i."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Reisebüro": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A travel agency is a shop told by its posters' words."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Ort": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Richtung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Strecke": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Westen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A compass point needs its letter."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:geradeaus": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A direction of travel, not a thing: straight on, and back."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zurück": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A direction of travel, not a thing: straight on, and back."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Straße": {
+   "status": "passed",
+   "sha": "f33e3b50d8",
+   "bytes": 1214,
+   "pencil": "leaf",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "f33e3b50d8",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "road",
+     "alt": [
+      "street",
+      "avenue"
+     ],
+     "de": "die Straße",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Stadt": {
+   "status": "passed",
+   "sha": "939feda520",
+   "bytes": 2045,
+   "pencil": "camel",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "939feda520",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "city",
+     "alt": [
+      "skyline",
+      "town"
+     ],
+     "de": "die Stadt",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Dorf",
+     "round": 1,
+     "sha": "939feda520",
+     "withSha": "48fb38289e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a few small houses around a church on green hills; B has tall towers and skyscrapers"
+    }
+   ]
+  },
+  "voc:A1:das Dorf": {
+   "status": "passed",
+   "sha": "48fb38289e",
+   "bytes": 1583,
+   "pencil": "leaf",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "48fb38289e",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "village",
+     "alt": [
+      "town",
+      "church"
+     ],
+     "de": "das Dorf",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Stadt",
+     "round": 1,
+     "sha": "48fb38289e",
+     "withSha": "939feda520",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a few small houses around a church on green hills; B has tall towers and skyscrapers"
+    },
+    {
+     "with": "voc:A1:die Kirche",
+     "round": 1,
+     "sha": "48fb38289e",
+     "withSha": "f152c56569",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows many houses around a spire; B shows only a church building with tower and clock"
+    }
+   ]
+  },
+  "voc:A1:die Schule": {
+   "status": "failed",
+   "sha": "d75c7342f5",
+   "bytes": 1780,
+   "pencil": "ochre",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "d75c7342f5",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "town hall",
+     "alt": [
+      "school",
+      "city hall"
+     ],
+     "de": "das Rathaus",
+     "pass": false,
+     "article": "das"
+    }
+   ],
+   "pairs": [],
+   "todo": "redraw it"
+  },
+  "voc:A1:das Krankenhaus": {
+   "status": "passed",
+   "sha": "aeb8f94789",
+   "bytes": 2177,
+   "pencil": "sky",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "aeb8f94789",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "hospital",
+     "alt": [
+      "clinic",
+      "ambulance"
+     ],
+     "de": "das Krankenhaus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Kirche": {
+   "status": "passed",
+   "sha": "f152c56569",
+   "bytes": 1240,
+   "pencil": "graphite",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "f152c56569",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "church",
+     "alt": [
+      "chapel",
+      "village church"
+     ],
+     "de": "die Kirche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Dorf",
+     "round": 1,
+     "sha": "f152c56569",
+     "withSha": "48fb38289e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows many houses around a spire; B shows only a church building with tower and clock"
+    }
+   ]
+  },
+  "voc:A1:das Hotel": {
+   "status": "passed",
+   "sha": "1b536d4136",
+   "bytes": 3236,
+   "pencil": "camel",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "1b536d4136",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "hotel",
+     "alt": [
+      "apartment building",
+      "office building"
+     ],
+     "de": "das Hotel",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Geschäft": {
+   "status": "passed",
+   "sha": "6ef1a61f87",
+   "bytes": 2478,
+   "pencil": "sky",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "6ef1a61f87",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "shop",
+     "alt": [
+      "store",
+      "storefront"
+     ],
+     "de": "der Laden",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Bäckerei",
+     "round": 1,
+     "sha": "6ef1a61f87",
+     "withSha": "6716b38058",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has bread, rolls and pretzels on shelves; B is a generic storefront with an awning and a mixed window display"
+    }
+   ]
+  },
+  "voc:A1:die Bäckerei": {
+   "status": "passed",
+   "sha": "6716b38058",
+   "bytes": 2009,
+   "pencil": "brown",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "6716b38058",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bakery",
+     "alt": [
+      "bread shelf",
+      "bread"
+     ],
+     "de": "die Bäckerei",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Geschäft",
+     "round": 1,
+     "sha": "6716b38058",
+     "withSha": "6ef1a61f87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has bread, rolls and pretzels on shelves; B is a generic storefront with an awning and a mixed window display"
+    }
+   ]
+  },
+  "voc:A1:die Apotheke": {
+   "status": "passed",
+   "sha": "98566bd6af",
+   "bytes": 2490,
+   "pencil": "camel",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "98566bd6af",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "pharmacy",
+     "alt": [
+      "drugstore",
+      "apothecary"
+     ],
+     "de": "die Apotheke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Kino": {
+   "status": "passed",
+   "sha": "2d45ec1643",
+   "bytes": 3192,
+   "pencil": "sky",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "2d45ec1643",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "cinema",
+     "alt": [
+      "movie theater",
+      "theater"
+     ],
+     "de": "das Kino",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Theater",
+     "round": 1,
+     "sha": "2d45ec1643",
+     "withSha": "09188c662c",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has a curtained stage with spotlight and audience heads; B has a screen with a projector beam and seat rows"
+    }
+   ]
+  },
+  "voc:A1:das Theater": {
+   "status": "passed",
+   "sha": "09188c662c",
+   "bytes": 1718,
+   "pencil": "brick",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "09188c662c",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "theater",
+     "alt": [
+      "stage",
+      "audience"
+     ],
+     "de": "das Theater",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Kino",
+     "round": 1,
+     "sha": "09188c662c",
+     "withSha": "2d45ec1643",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has a curtained stage with spotlight and audience heads; B has a screen with a projector beam and seat rows"
+    }
+   ]
+  },
+  "voc:A1:die Bibliothek": {
+   "status": "passed",
+   "sha": "2668adefff",
+   "bytes": 3405,
+   "pencil": "sky",
+   "share": 0.36,
+   "tries": [
+    {
+     "sha": "2668adefff",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "library",
+     "alt": [
+      "bookshelf",
+      "bookcase"
+     ],
+     "de": "die Bibliothek",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Regal",
+     "round": 1,
+     "sha": "2668adefff",
+     "withSha": "613feeec35",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has full bookshelves, ladder, reading table and lamp; B is a single small shelf with plant and boxes"
+    }
+   ]
+  },
+  "voc:A1:das Schwimmbad": {
+   "status": "passed",
+   "sha": "9b03a6e6d0",
+   "bytes": 2407,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "9b03a6e6d0",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "swimming pool",
+     "alt": [
+      "pool",
+      "swimming lane"
+     ],
+     "de": "das Schwimmbad",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Park": {
+   "status": "passed",
+   "sha": "257efe8488",
+   "bytes": 1216,
+   "pencil": "leaf",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "257efe8488",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "park",
+     "alt": [
+      "garden",
+      "path"
+     ],
+     "de": "der Park",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Garten",
+     "round": 1,
+     "sha": "257efe8488",
+     "withSha": "d3aa805856",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a winding path and bench; B has flower bed, spade and hedge"
+    },
+    {
+     "with": "voc:A1:die Bank",
+     "round": 1,
+     "sha": "257efe8488",
+     "withSha": "7672e95538",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a landscape with trees and path; B is a close-up of a single bench"
+    }
+   ]
+  },
+  "voc:A1:die Bank": {
+   "status": "passed",
+   "sha": "7672e95538",
+   "bytes": 820,
+   "pencil": "camel",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "7672e95538",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bench",
+     "alt": [
+      "park bench",
+      "seat"
+     ],
+     "de": "die Bank",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Park",
+     "round": 1,
+     "sha": "7672e95538",
+     "withSha": "257efe8488",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a landscape with trees and path; B is a close-up of a single bench"
+    }
+   ]
+  },
+  "voc:A1:der Platz": {
+   "status": "passed",
+   "sha": "15642dcb48",
+   "bytes": 1969,
+   "pencil": "camel",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "15642dcb48",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "town square",
+     "alt": [
+      "plaza",
+      "market square"
+     ],
+     "de": "der Marktplatz",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Brücke": {
+   "status": "passed",
+   "sha": "f61a2f2dd7",
+   "bytes": 1552,
+   "pencil": "sky",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "f61a2f2dd7",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bridge",
+     "alt": [
+      "viaduct",
+      "aqueduct"
+     ],
+     "de": "die Brücke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Flughafen": {
+   "status": "passed",
+   "sha": "74737066c4",
+   "bytes": 1254,
+   "pencil": "graphite",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "74737066c4",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "airport",
+     "alt": [
+      "airplane",
+      "hangar"
+     ],
+     "de": "der Flughafen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Haltestelle": {
+   "status": "passed",
+   "sha": "78f5be029a",
+   "bytes": 877,
+   "pencil": "sky",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "78f5be029a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bus stop",
+     "alt": [
+      "bus shelter",
+      "stop"
+     ],
+     "de": "die Bushaltestelle",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Bahnsteig": {
+   "status": "failed",
+   "sha": "2cf6737fca",
+   "bytes": 1226,
+   "pencil": "graphite",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "2cf6737fca",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "train station",
+     "alt": [
+      "subway platform",
+      "platform"
+     ],
+     "de": "der Bahnhof",
+     "pass": false,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Bahnhof",
+     "round": 1,
+     "sha": "2cf6737fca",
+     "withSha": "08dfc39a66",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a hall with an arched roof and a clock; B shows the platform edge with a yellow line and the track"
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A1:das Schild": {
+   "status": "passed",
+   "sha": "62c4859def",
+   "bytes": 795,
+   "pencil": "camel",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "62c4859def",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "signpost",
+     "alt": [
+      "direction sign",
+      "crossroads"
+     ],
+     "de": "der Wegweiser",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Büro": {
+   "status": "passed",
+   "sha": "86363354ce",
+   "bytes": 1543,
+   "pencil": "sky",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "86363354ce",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "office",
+     "alt": [
+      "desk",
+      "workplace"
+     ],
+     "de": "das Büro",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

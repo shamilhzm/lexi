@@ -1,36 +1,197 @@
 {
   "_about": "Confusable pairs: words a learner could mistake for each other in a picture. Once both are drawn, they are shown side by side to a fresh tester, who is told the two words and must say which picture is which. Both pictures pass only if they are told apart with the drawings that ship. Add a pair before drawing its second word.",
   "pairs": [
-    ["voc:A1:der Mantel", "voc:A1:die Jacke"],
-    ["voc:A1:die Tasse", "voc:A1:das Glas"],
-    ["voc:A1:der Stuhl", "voc:A1:der Sessel"],
-    ["voc:A1:gehen", "voc:A1:laufen"],
-    ["voc:A1:das Brot", "voc:A1:das Brötchen"],
-    ["voc:A1:der Schinken", "voc:A1:das Fleisch"],
-    ["voc:A1:das Obst", "voc:A1:das Gemüse"],
-    ["voc:A1:der Zucker", "voc:A1:das Salz"],
-    ["voc:A1:die Tomate", "voc:A1:der Apfel"],
-    ["voc:A1:der Kaffee", "voc:A1:die Tasse"],
-    ["voc:A1:der Kaffee", "voc:A1:der Tee"],
-    ["voc:A1:das Wasser", "voc:A1:das Glas"],
-    ["voc:A1:der Saft", "voc:A1:der Orangensaft"],
-    ["voc:A1:das Frühstück", "voc:A1:frühstücken"],
-    ["voc:A1:die Flasche", "voc:A1:der Wein"],
-    ["voc:A1:das Hähnchen", "voc:A1:das Fleisch"],
-    ["voc:A1:das Getränk", "voc:A1:der Saft"],
-    ["voc:A1:der Tisch", "voc:A1:der Schreibtisch"],
-    ["voc:A1:der Schrank", "voc:A1:der Kleiderschrank"],
-    ["voc:A1:das Bett", "voc:A1:die Matratze"],
-    ["voc:A1:das Bett", "voc:A1:schlafen"],
-    ["voc:A1:das Sofa", "voc:A1:der Sessel"],
-    ["voc:A1:die Kommode", "voc:A1:der Schrank"],
-    ["voc:A1:die Dusche", "voc:A1:duschen"],
-    ["voc:A1:das Bad", "voc:A1:baden"],
-    ["voc:A1:der Koch", "voc:A1:kochen"],
-    ["voc:A1:die Waschmaschine", "voc:A1:der Waschsalon"],
-    ["voc:A1:die Wäsche", "voc:A1:der Waschkorb"],
-    ["voc:A1:putzen", "voc:A1:wischen"],
-    ["voc:A1:aufräumen", "voc:A1:umziehen"],
-    ["voc:A1:der Geschirrspüler", "voc:A1:die Waschmaschine"]
+    [
+      "voc:A1:der Mantel",
+      "voc:A1:die Jacke"
+    ],
+    [
+      "voc:A1:die Tasse",
+      "voc:A1:das Glas"
+    ],
+    [
+      "voc:A1:der Stuhl",
+      "voc:A1:der Sessel"
+    ],
+    [
+      "voc:A1:gehen",
+      "voc:A1:laufen"
+    ],
+    [
+      "voc:A1:das Brot",
+      "voc:A1:das Brötchen"
+    ],
+    [
+      "voc:A1:der Schinken",
+      "voc:A1:das Fleisch"
+    ],
+    [
+      "voc:A1:das Obst",
+      "voc:A1:das Gemüse"
+    ],
+    [
+      "voc:A1:der Zucker",
+      "voc:A1:das Salz"
+    ],
+    [
+      "voc:A1:die Tomate",
+      "voc:A1:der Apfel"
+    ],
+    [
+      "voc:A1:der Kaffee",
+      "voc:A1:die Tasse"
+    ],
+    [
+      "voc:A1:der Kaffee",
+      "voc:A1:der Tee"
+    ],
+    [
+      "voc:A1:das Wasser",
+      "voc:A1:das Glas"
+    ],
+    [
+      "voc:A1:der Saft",
+      "voc:A1:der Orangensaft"
+    ],
+    [
+      "voc:A1:das Frühstück",
+      "voc:A1:frühstücken"
+    ],
+    [
+      "voc:A1:die Flasche",
+      "voc:A1:der Wein"
+    ],
+    [
+      "voc:A1:das Hähnchen",
+      "voc:A1:das Fleisch"
+    ],
+    [
+      "voc:A1:das Getränk",
+      "voc:A1:der Saft"
+    ],
+    [
+      "voc:A1:der Tisch",
+      "voc:A1:der Schreibtisch"
+    ],
+    [
+      "voc:A1:der Schrank",
+      "voc:A1:der Kleiderschrank"
+    ],
+    [
+      "voc:A1:das Bett",
+      "voc:A1:die Matratze"
+    ],
+    [
+      "voc:A1:das Bett",
+      "voc:A1:schlafen"
+    ],
+    [
+      "voc:A1:das Sofa",
+      "voc:A1:der Sessel"
+    ],
+    [
+      "voc:A1:die Kommode",
+      "voc:A1:der Schrank"
+    ],
+    [
+      "voc:A1:die Dusche",
+      "voc:A1:duschen"
+    ],
+    [
+      "voc:A1:das Bad",
+      "voc:A1:baden"
+    ],
+    [
+      "voc:A1:der Koch",
+      "voc:A1:kochen"
+    ],
+    [
+      "voc:A1:die Waschmaschine",
+      "voc:A1:der Waschsalon"
+    ],
+    [
+      "voc:A1:die Wäsche",
+      "voc:A1:der Waschkorb"
+    ],
+    [
+      "voc:A1:putzen",
+      "voc:A1:wischen"
+    ],
+    [
+      "voc:A1:aufräumen",
+      "voc:A1:umziehen"
+    ],
+    [
+      "voc:A1:der Geschirrspüler",
+      "voc:A1:die Waschmaschine"
+    ],
+    [
+      "voc:A1:das Hemd",
+      "voc:A1:die Bluse"
+    ],
+    [
+      "voc:A1:der Pullover",
+      "voc:A1:das Sweatshirt"
+    ],
+    [
+      "voc:A1:die Socke",
+      "voc:A1:der Strumpf"
+    ],
+    [
+      "voc:A1:der Hut",
+      "voc:A1:die Mütze"
+    ],
+    [
+      "voc:A1:die Hose",
+      "voc:A1:die Jeans"
+    ],
+    [
+      "voc:A1:der Anzug",
+      "voc:A1:die Weste"
+    ],
+    [
+      "voc:A1:das T-Shirt",
+      "voc:A1:das Hemd"
+    ],
+    [
+      "voc:A1:das Kleid",
+      "voc:A1:der Rock"
+    ],
+    [
+      "voc:A1:die Wolle",
+      "voc:A1:die Baumwolle"
+    ],
+    [
+      "voc:A1:der Park",
+      "voc:A1:der Garten"
+    ],
+    [
+      "voc:A1:die Stadt",
+      "voc:A1:das Dorf"
+    ],
+    [
+      "voc:A1:das Kino",
+      "voc:A1:das Theater"
+    ],
+    [
+      "voc:A1:die Bibliothek",
+      "voc:A1:das Regal"
+    ],
+    [
+      "voc:A1:der Bahnsteig",
+      "voc:A1:der Bahnhof"
+    ],
+    [
+      "voc:A1:das Geschäft",
+      "voc:A1:die Bäckerei"
+    ],
+    [
+      "voc:A1:die Bank",
+      "voc:A1:der Park"
+    ],
+    [
+      "voc:A1:die Kirche",
+      "voc:A1:das Dorf"
+    ]
   ]
 }

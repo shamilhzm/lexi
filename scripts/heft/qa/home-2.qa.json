@@ -355,7 +355,7 @@
    ]
   },
   "voc:A1:die Wäsche": {
-   "status": "untested",
+   "status": "passed",
    "sha": "3adb7106f9",
    "bytes": 2354,
    "pencil": "coral",
@@ -373,6 +373,19 @@
      "de": "die Wäscheleine",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "3adb7106f9",
+     "round": 2,
+     "date": "2026-12-18",
+     "en": "laundry",
+     "alt": [
+      "clothesline",
+      "washing"
+     ],
+     "de": "die Wäsche",
+     "pass": true,
+     "article": "die"
     }
    ],
    "pairs": [
@@ -384,12 +397,20 @@
      "pass": true,
      "confidence": "sure",
      "why": "The basket is the main object in A; B shows clothes pegged on a line, with no basket."
+    },
+    {
+     "with": "voc:A1:der Waschkorb",
+     "round": 2,
+     "sha": "3adb7106f9",
+     "withSha": "762fc6d01d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows clothes hanging on a washing line; B is a basket holding clothes."
     }
-   ],
-   "todo": "redrawn since its test: test it again"
+   ]
   },
   "voc:A1:der Waschkorb": {
-   "status": "untested",
+   "status": "passed",
    "sha": "762fc6d01d",
    "bytes": 2044,
    "pencil": "camel",
@@ -418,9 +439,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "The basket is the main object in A; B shows clothes pegged on a line, with no basket."
+    },
+    {
+     "with": "voc:A1:die Wäsche",
+     "round": 2,
+     "sha": "762fc6d01d",
+     "withSha": "3adb7106f9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows clothes hanging on a washing line; B is a basket holding clothes."
     }
-   ],
-   "todo": "test it beside die Wäsche"
+   ]
   },
   "voc:A1:das Bügeln": {
    "status": "passed",
@@ -624,7 +653,7 @@
    ]
   },
   "voc:A1:kochen": {
-   "status": "untested",
+   "status": "passed",
    "sha": "1ea2fd8538",
    "bytes": 2341,
    "pencil": "brick",
@@ -642,6 +671,19 @@
      "de": "kochen",
      "pass": true,
      "article": null
+    },
+    {
+     "sha": "1ea2fd8538",
+     "round": 2,
+     "date": "2026-12-18",
+     "en": "cooking",
+     "alt": [
+      "cook",
+      "stove"
+     ],
+     "de": "kochen",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -653,9 +695,17 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "B faces us in full chef's whites (tall hat, double-breasted jacket), so it reads as the person; A is side-on, stirring a pot at a stove, so it reads as the action. A also seems to wear a small chef's hat, which weakens the contrast."
+    },
+    {
+     "with": "voc:A1:der Koch",
+     "round": 2,
+     "sha": "1ea2fd8538",
+     "withSha": "e3e9e1d305",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a person stirring a pot at a stove, an action scene; B shows a figure in a chef's hat and jacket at a counter, which is the occupation."
     }
-   ],
-   "todo": "redrawn since its test: test it again"
+   ]
   },
   "voc:A1:waschen": {
    "status": "passed",

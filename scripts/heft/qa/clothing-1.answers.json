@@ -1,0 +1,423 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model, where not the session's own, is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against clothing-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "012e234ae7": "voc:A1:die Bluse",
+  "0213f00f35": "voc:A1:der Hut",
+  "11e2e2aefb": "voc:A1:die Mütze",
+  "12ce5487fd": "voc:A1:der Pullover",
+  "1b51ff3363": "voc:A1:die Jeans",
+  "3067e2edaa": "voc:A1:der Handschuh",
+  "464b634956": "voc:A1:der Strumpf",
+  "46b1afb25a": "voc:A1:die Brille",
+  "50eb0e0ed5": "voc:A1:die Hose",
+  "57dab70f57": "voc:A1:die Tasche",
+  "584dc6a67e": "voc:A1:die Weste",
+  "5b336f4283": "voc:A1:der Gürtel",
+  "5c72c3a859": "voc:A1:das Kleid",
+  "63206ce024": "voc:A1:der Strumpf",
+  "6415a60dbe": "voc:A1:der Badeanzug",
+  "69add14229": "voc:A1:der Schuh",
+  "87259a5b1a": "voc:A1:der Anzug",
+  "a3af9719f3": "voc:A1:die Krawatte",
+  "ac72454b21": "voc:A1:das Sweatshirt",
+  "b47e443e7b": "voc:A1:die Socke",
+  "c31fc57c02": "voc:A1:der Schal",
+  "c3e2e9bfc7": "voc:A1:die Tasche",
+  "c7492acc78": "voc:A1:das Hemd",
+  "cac43cdcca": "voc:A1:das T-Shirt",
+  "cfda751c8f": "voc:A1:das Sweatshirt",
+  "de4cb73c25": "voc:A1:die Baumwolle",
+  "e0264e5707": "voc:A1:die Wolle",
+  "f74a6f2b6f": "voc:A1:der Rock"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "012e234ae7": {
+     "en": "blouse",
+     "alt": [
+      "shirt",
+      "top"
+     ],
+     "de": "die Bluse"
+    },
+    "12ce5487fd": {
+     "en": "sweater",
+     "alt": [
+      "jumper",
+      "pullover"
+     ],
+     "de": "der Pullover"
+    },
+    "46b1afb25a": {
+     "en": "glasses",
+     "alt": [
+      "eyeglasses",
+      "spectacles"
+     ],
+     "de": "die Brille"
+    },
+    "5b336f4283": {
+     "en": "belt",
+     "alt": [
+      "strap",
+      "leather belt"
+     ],
+     "de": "der Gürtel"
+    },
+    "6415a60dbe": {
+     "en": "swimsuit",
+     "alt": [
+      "bathing suit",
+      "one-piece"
+     ],
+     "de": "der Badeanzug"
+    },
+    "a3af9719f3": {
+     "en": "tie",
+     "alt": [
+      "necktie",
+      "cravat"
+     ],
+     "de": "die Krawatte"
+    },
+    "b47e443e7b": {
+     "en": "sock",
+     "alt": [
+      "stocking",
+      "knee sock"
+     ],
+     "de": "die Socke"
+    },
+    "cac43cdcca": {
+     "en": "t-shirt",
+     "alt": [
+      "shirt",
+      "tee"
+     ],
+     "de": "das T-Shirt"
+    },
+    "f74a6f2b6f": {
+     "en": "skirt",
+     "alt": [
+      "pleated skirt",
+      "kilt"
+     ],
+     "de": "der Rock"
+    }
+   },
+   "model": "sonnet"
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b2",
+   "replies": {
+    "0213f00f35": {
+     "en": "hat",
+     "alt": [
+      "straw hat",
+      "sun hat"
+     ],
+     "de": "der Hut"
+    },
+    "1b51ff3363": {
+     "en": "jeans",
+     "alt": [
+      "trousers",
+      "pants"
+     ],
+     "de": "die Jeans"
+    },
+    "584dc6a67e": {
+     "en": "vest",
+     "alt": [
+      "waistcoat",
+      "jacket"
+     ],
+     "de": "die Weste"
+    },
+    "5c72c3a859": {
+     "en": "dress",
+     "alt": [
+      "skirt",
+      "sundress"
+     ],
+     "de": "das Kleid"
+    },
+    "69add14229": {
+     "en": "shoe",
+     "alt": [
+      "sneaker",
+      "loafer"
+     ],
+     "de": "der Schuh"
+    },
+    "ac72454b21": {
+     "en": "sweater",
+     "alt": [
+      "jumper",
+      "sweatshirt"
+     ],
+     "de": "der Pullover"
+    },
+    "c3e2e9bfc7": {
+     "en": "handbag",
+     "alt": [
+      "bag",
+      "purse"
+     ],
+     "de": "die Handtasche"
+    },
+    "de4cb73c25": {
+     "en": "cotton",
+     "alt": [
+      "cotton plant",
+      "plant"
+     ],
+     "de": "die Baumwolle"
+    }
+   },
+   "model": "sonnet"
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b3",
+   "replies": {
+    "11e2e2aefb": {
+     "en": "beanie",
+     "alt": [
+      "winter hat",
+      "knit cap"
+     ],
+     "de": "die Mütze"
+    },
+    "3067e2edaa": {
+     "en": "gloves",
+     "alt": [
+      "mittens",
+      "hands"
+     ],
+     "de": "die Handschuhe"
+    },
+    "50eb0e0ed5": {
+     "en": "trousers",
+     "alt": [
+      "pants",
+      "slacks"
+     ],
+     "de": "die Hose"
+    },
+    "63206ce024": {
+     "en": "sock",
+     "alt": [
+      "stocking",
+      "long sock"
+     ],
+     "de": "die Socke"
+    },
+    "87259a5b1a": {
+     "en": "suit",
+     "alt": [
+      "blazer",
+      "jacket"
+     ],
+     "de": "der Anzug"
+    },
+    "c31fc57c02": {
+     "en": "scarf",
+     "alt": [
+      "muffler",
+      "shawl"
+     ],
+     "de": "der Schal"
+    },
+    "c7492acc78": {
+     "en": "shirt",
+     "alt": [
+      "button-up shirt",
+      "blouse"
+     ],
+     "de": "das Hemd"
+    },
+    "e0264e5707": {
+     "en": "ball of yarn",
+     "alt": [
+      "yarn",
+      "wool"
+     ],
+     "de": "das Wollknäuel"
+    }
+   },
+   "model": "sonnet"
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "012e234ae7",
+     "B": "c7492acc78",
+     "reply": {
+      "A": "blouse (die Bluse)",
+      "B": "shirt (das Hemd)",
+      "confidence": "sure",
+      "why": "A has a bow at the neck and short puffed sleeves; B is a long-sleeved button shirt with collar and pocket."
+     }
+    },
+    "p2": {
+     "A": "12ce5487fd",
+     "B": "ac72454b21",
+     "reply": {
+      "A": "sweater, jumper (der Pullover)",
+      "B": "sweatshirt (das Sweatshirt)",
+      "confidence": "fairly sure",
+      "why": "A is a cable-knit orange jumper with a turtleneck; B is a plain grey crewneck with ribbed cuffs and a V insert, like a sweatshirt."
+     }
+    },
+    "p3": {
+     "A": "63206ce024",
+     "B": "b47e443e7b",
+     "reply": {
+      "A": "stocking (der Strumpf)",
+      "B": "sock (die Socke)",
+      "confidence": "fairly sure",
+      "why": "A is a long thin grey stocking with a lacy top band; B is a short striped sock with a ribbed cuff."
+     }
+    },
+    "p4": {
+     "A": "0213f00f35",
+     "B": "11e2e2aefb",
+     "reply": {
+      "A": "hat (der Hut)",
+      "B": "cap, beanie (die Mütze)",
+      "confidence": "sure",
+      "why": "A is a brimmed hat; B is a knit beanie with a pom-pom."
+     }
+    },
+    "p5": {
+     "A": "1b51ff3363",
+     "B": "50eb0e0ed5",
+     "reply": {
+      "A": "jeans (die Jeans)",
+      "B": "trousers (die Hose)",
+      "confidence": "sure",
+      "why": "A is blue denim with orange stitching and pockets; B is tan smart trousers with a crease."
+     }
+    },
+    "p6": {
+     "A": "584dc6a67e",
+     "B": "87259a5b1a",
+     "reply": {
+      "A": "waistcoat, vest (die Weste)",
+      "B": "suit (der Anzug)",
+      "confidence": "sure",
+      "why": "A is a sleeveless buttoned vest; B is a jacket with sleeves plus trousers."
+     }
+    },
+    "p7": {
+     "A": "c7492acc78",
+     "B": "cac43cdcca",
+     "reply": {
+      "A": "shirt (das Hemd)",
+      "B": "T-shirt (das T-Shirt)",
+      "confidence": "sure",
+      "why": "A is a long-sleeved buttoned collared shirt; B is a short-sleeved plain tee."
+     }
+    },
+    "p8": {
+     "A": "5c72c3a859",
+     "B": "f74a6f2b6f",
+     "reply": {
+      "A": "dress (das Kleid)",
+      "B": "skirt (der Rock)",
+      "confidence": "sure",
+      "why": "A is a one-piece with bodice and flared skirt on straps; B is a pleated skirt with a waistband only."
+     }
+    },
+    "p9": {
+     "A": "de4cb73c25",
+     "B": "e0264e5707",
+     "reply": {
+      "A": "cotton (die Baumwolle)",
+      "B": "wool (die Wolle)",
+      "confidence": "sure",
+      "why": "A is a cotton plant with white bolls; B is a ball of yarn."
+     }
+    }
+   },
+   "model": "sonnet"
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "464b634956": {
+     "en": "sock",
+     "alt": [
+      "stocking",
+      "knee sock"
+     ],
+     "de": "die Socke"
+    },
+    "57dab70f57": {
+     "en": "bag",
+     "alt": [
+      "shopping bag",
+      "handbag"
+     ],
+     "de": "die Tasche"
+    },
+    "cfda751c8f": {
+     "en": "sweater",
+     "alt": [
+      "sweatshirt",
+      "hoodie"
+     ],
+     "de": "der Pullover"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "12ce5487fd",
+     "B": "cfda751c8f",
+     "reply": {
+      "A": "sweater, jumper (der Pullover)",
+      "B": "sweatshirt (das Sweatshirt)",
+      "confidence": "fairly sure",
+      "why": "A is a knitted cable-pattern sweater; B is a grey sweatshirt with kangaroo pocket and ribbed cuffs"
+     }
+    },
+    "p2": {
+     "A": "464b634956",
+     "B": "b47e443e7b",
+     "reply": {
+      "A": "stocking (der Strumpf)",
+      "B": "sock (die Socke)",
+      "confidence": "fairly sure",
+      "why": "A is a long thin leg-length stocking with a lace top; B is a short striped sock"
+     }
+    }
+   }
+  }
+ ]
+}

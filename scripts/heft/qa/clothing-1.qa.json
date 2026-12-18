@@ -1,0 +1,908 @@
+{
+ "chunk": "clothing-1",
+ "words": {
+  "voc:A1:die Kleidung": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A heap of clothes is named clothes, which is die Klamotte's word; clothing as such is every picture in this chunk."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Kleidungsstück": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A heap of clothes is named clothes, which is die Klamotte's word; clothing as such is every picture in this chunk."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Leder": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A material is drawn as a thing made of it, and the thing is named instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Polyester": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A material is drawn as a thing made of it, and the thing is named instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anprobieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Trying on is putting on (anziehen) in front of a mirror; the picture cannot show that the clothes are not yet bought."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:passen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Whether clothes fit is a judgement, not a thing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Herrenhose": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The trousers of die Hose; whose they are is not in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Sommermode": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A season's fashion is not one thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Hemd": {
+   "status": "passed",
+   "sha": "c7492acc78",
+   "bytes": 1247,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "c7492acc78",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "shirt",
+     "alt": [
+      "button-up shirt",
+      "blouse"
+     ],
+     "de": "das Hemd",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Bluse",
+     "round": 1,
+     "sha": "c7492acc78",
+     "withSha": "012e234ae7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a bow at the neck and short puffed sleeves; B is a long-sleeved button shirt with collar and pocket."
+    },
+    {
+     "with": "voc:A1:das T-Shirt",
+     "round": 1,
+     "sha": "c7492acc78",
+     "withSha": "cac43cdcca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a long-sleeved buttoned collared shirt; B is a short-sleeved plain tee."
+    }
+   ]
+  },
+  "voc:A1:die Bluse": {
+   "status": "passed",
+   "sha": "012e234ae7",
+   "bytes": 1129,
+   "pencil": "leaf",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "012e234ae7",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "blouse",
+     "alt": [
+      "shirt",
+      "top"
+     ],
+     "de": "die Bluse",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Hemd",
+     "round": 1,
+     "sha": "012e234ae7",
+     "withSha": "c7492acc78",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a bow at the neck and short puffed sleeves; B is a long-sleeved button shirt with collar and pocket."
+    }
+   ]
+  },
+  "voc:A1:das T-Shirt": {
+   "status": "passed",
+   "sha": "cac43cdcca",
+   "bytes": 595,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "cac43cdcca",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "t-shirt",
+     "alt": [
+      "shirt",
+      "tee"
+     ],
+     "de": "das T-Shirt",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Hemd",
+     "round": 1,
+     "sha": "cac43cdcca",
+     "withSha": "c7492acc78",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a long-sleeved buttoned collared shirt; B is a short-sleeved plain tee."
+    }
+   ]
+  },
+  "voc:A1:das Sweatshirt": {
+   "status": "failed",
+   "sha": "cfda751c8f",
+   "bytes": 1597,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "ac72454b21",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "sweater",
+     "alt": [
+      "jumper",
+      "sweatshirt"
+     ],
+     "de": "der Pullover",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "cfda751c8f",
+     "round": 2,
+     "date": "2026-12-18",
+     "en": "sweater",
+     "alt": [
+      "sweatshirt",
+      "hoodie"
+     ],
+     "de": "der Pullover",
+     "pass": false,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Pullover",
+     "round": 1,
+     "sha": "ac72454b21",
+     "withSha": "12ce5487fd",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a cable-knit orange jumper with a turtleneck; B is a plain grey crewneck with ribbed cuffs and a V insert, like a sweatshirt."
+    },
+    {
+     "with": "voc:A1:der Pullover",
+     "round": 2,
+     "sha": "cfda751c8f",
+     "withSha": "12ce5487fd",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a knitted cable-pattern sweater; B is a grey sweatshirt with kangaroo pocket and ribbed cuffs"
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A1:der Pullover": {
+   "status": "passed",
+   "sha": "12ce5487fd",
+   "bytes": 1358,
+   "pencil": "brick",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "12ce5487fd",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "sweater",
+     "alt": [
+      "jumper",
+      "pullover"
+     ],
+     "de": "der Pullover",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Sweatshirt",
+     "round": 1,
+     "sha": "12ce5487fd",
+     "withSha": "ac72454b21",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a cable-knit orange jumper with a turtleneck; B is a plain grey crewneck with ribbed cuffs and a V insert, like a sweatshirt."
+    },
+    {
+     "with": "voc:A1:das Sweatshirt",
+     "round": 2,
+     "sha": "12ce5487fd",
+     "withSha": "cfda751c8f",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a knitted cable-pattern sweater; B is a grey sweatshirt with kangaroo pocket and ribbed cuffs"
+    }
+   ]
+  },
+  "voc:A1:das Kleid": {
+   "status": "passed",
+   "sha": "5c72c3a859",
+   "bytes": 1272,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "5c72c3a859",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "dress",
+     "alt": [
+      "skirt",
+      "sundress"
+     ],
+     "de": "das Kleid",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Rock",
+     "round": 1,
+     "sha": "5c72c3a859",
+     "withSha": "f74a6f2b6f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a one-piece with bodice and flared skirt on straps; B is a pleated skirt with a waistband only."
+    }
+   ]
+  },
+  "voc:A1:der Anzug": {
+   "status": "passed",
+   "sha": "87259a5b1a",
+   "bytes": 1566,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "87259a5b1a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "suit",
+     "alt": [
+      "blazer",
+      "jacket"
+     ],
+     "de": "der Anzug",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Weste",
+     "round": 1,
+     "sha": "87259a5b1a",
+     "withSha": "584dc6a67e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sleeveless buttoned vest; B is a jacket with sleeves plus trousers."
+    }
+   ]
+  },
+  "voc:A1:die Weste": {
+   "status": "passed",
+   "sha": "584dc6a67e",
+   "bytes": 1114,
+   "pencil": "brown",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "584dc6a67e",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "vest",
+     "alt": [
+      "waistcoat",
+      "jacket"
+     ],
+     "de": "die Weste",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Anzug",
+     "round": 1,
+     "sha": "584dc6a67e",
+     "withSha": "87259a5b1a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sleeveless buttoned vest; B is a jacket with sleeves plus trousers."
+    }
+   ]
+  },
+  "voc:A1:die Hose": {
+   "status": "passed",
+   "sha": "50eb0e0ed5",
+   "bytes": 696,
+   "pencil": "camel",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "50eb0e0ed5",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "trousers",
+     "alt": [
+      "pants",
+      "slacks"
+     ],
+     "de": "die Hose",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Jeans",
+     "round": 1,
+     "sha": "50eb0e0ed5",
+     "withSha": "1b51ff3363",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is blue denim with orange stitching and pockets; B is tan smart trousers with a crease."
+    }
+   ]
+  },
+  "voc:A1:die Jeans": {
+   "status": "passed",
+   "sha": "1b51ff3363",
+   "bytes": 888,
+   "pencil": "sky",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "1b51ff3363",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "jeans",
+     "alt": [
+      "trousers",
+      "pants"
+     ],
+     "de": "die Jeans",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Hose",
+     "round": 1,
+     "sha": "1b51ff3363",
+     "withSha": "50eb0e0ed5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is blue denim with orange stitching and pockets; B is tan smart trousers with a crease."
+    }
+   ]
+  },
+  "voc:A1:der Rock": {
+   "status": "passed",
+   "sha": "f74a6f2b6f",
+   "bytes": 573,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "f74a6f2b6f",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "skirt",
+     "alt": [
+      "pleated skirt",
+      "kilt"
+     ],
+     "de": "der Rock",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Kleid",
+     "round": 1,
+     "sha": "f74a6f2b6f",
+     "withSha": "5c72c3a859",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a one-piece with bodice and flared skirt on straps; B is a pleated skirt with a waistband only."
+    }
+   ]
+  },
+  "voc:A1:der Badeanzug": {
+   "status": "passed",
+   "sha": "6415a60dbe",
+   "bytes": 779,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "6415a60dbe",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "swimsuit",
+     "alt": [
+      "bathing suit",
+      "one-piece"
+     ],
+     "de": "der Badeanzug",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Schuh": {
+   "status": "passed",
+   "sha": "69add14229",
+   "bytes": 1230,
+   "pencil": "brown",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "69add14229",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "shoe",
+     "alt": [
+      "sneaker",
+      "loafer"
+     ],
+     "de": "der Schuh",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Socke": {
+   "status": "passed",
+   "sha": "b47e443e7b",
+   "bytes": 990,
+   "pencil": "ochre",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "b47e443e7b",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "sock",
+     "alt": [
+      "stocking",
+      "knee sock"
+     ],
+     "de": "die Socke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Strumpf",
+     "round": 1,
+     "sha": "b47e443e7b",
+     "withSha": "63206ce024",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a long thin grey stocking with a lacy top band; B is a short striped sock with a ribbed cuff."
+    },
+    {
+     "with": "voc:A1:der Strumpf",
+     "round": 2,
+     "sha": "b47e443e7b",
+     "withSha": "464b634956",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a long thin leg-length stocking with a lace top; B is a short striped sock"
+    }
+   ]
+  },
+  "voc:A1:der Strumpf": {
+   "status": "failed",
+   "sha": "464b634956",
+   "bytes": 1181,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "63206ce024",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "sock",
+     "alt": [
+      "stocking",
+      "long sock"
+     ],
+     "de": "die Socke",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "464b634956",
+     "round": 2,
+     "date": "2026-12-18",
+     "en": "sock",
+     "alt": [
+      "stocking",
+      "knee sock"
+     ],
+     "de": "die Socke",
+     "pass": false,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Socke",
+     "round": 1,
+     "sha": "63206ce024",
+     "withSha": "b47e443e7b",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a long thin grey stocking with a lacy top band; B is a short striped sock with a ribbed cuff."
+    },
+    {
+     "with": "voc:A1:die Socke",
+     "round": 2,
+     "sha": "464b634956",
+     "withSha": "b47e443e7b",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a long thin leg-length stocking with a lace top; B is a short striped sock"
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A1:der Gürtel": {
+   "status": "passed",
+   "sha": "5b336f4283",
+   "bytes": 1103,
+   "pencil": "brown",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "5b336f4283",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "belt",
+     "alt": [
+      "strap",
+      "leather belt"
+     ],
+     "de": "der Gürtel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Krawatte": {
+   "status": "passed",
+   "sha": "a3af9719f3",
+   "bytes": 640,
+   "pencil": "brick",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "a3af9719f3",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "tie",
+     "alt": [
+      "necktie",
+      "cravat"
+     ],
+     "de": "die Krawatte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Handschuh": {
+   "status": "passed",
+   "sha": "3067e2edaa",
+   "bytes": 2019,
+   "pencil": "leaf",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "3067e2edaa",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "gloves",
+     "alt": [
+      "mittens",
+      "hands"
+     ],
+     "de": "die Handschuhe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Hut": {
+   "status": "passed",
+   "sha": "0213f00f35",
+   "bytes": 1049,
+   "pencil": "camel",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "0213f00f35",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "hat",
+     "alt": [
+      "straw hat",
+      "sun hat"
+     ],
+     "de": "der Hut",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Mütze",
+     "round": 1,
+     "sha": "0213f00f35",
+     "withSha": "11e2e2aefb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brimmed hat; B is a knit beanie with a pom-pom."
+    }
+   ]
+  },
+  "voc:A1:die Mütze": {
+   "status": "passed",
+   "sha": "11e2e2aefb",
+   "bytes": 1188,
+   "pencil": "coral",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "11e2e2aefb",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "beanie",
+     "alt": [
+      "winter hat",
+      "knit cap"
+     ],
+     "de": "die Mütze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Hut",
+     "round": 1,
+     "sha": "11e2e2aefb",
+     "withSha": "0213f00f35",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brimmed hat; B is a knit beanie with a pom-pom."
+    }
+   ]
+  },
+  "voc:A1:der Schal": {
+   "status": "passed",
+   "sha": "c31fc57c02",
+   "bytes": 1405,
+   "pencil": "brick",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "c31fc57c02",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "scarf",
+     "alt": [
+      "muffler",
+      "shawl"
+     ],
+     "de": "der Schal",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Brille": {
+   "status": "passed",
+   "sha": "46b1afb25a",
+   "bytes": 919,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "46b1afb25a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "glasses",
+     "alt": [
+      "eyeglasses",
+      "spectacles"
+     ],
+     "de": "die Brille",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Tasche": {
+   "status": "passed",
+   "sha": "57dab70f57",
+   "bytes": 941,
+   "pencil": "coral",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "c3e2e9bfc7",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "handbag",
+     "alt": [
+      "bag",
+      "purse"
+     ],
+     "de": "die Handtasche",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "57dab70f57",
+     "round": 2,
+     "date": "2026-12-18",
+     "en": "bag",
+     "alt": [
+      "shopping bag",
+      "handbag"
+     ],
+     "de": "die Tasche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Wolle": {
+   "status": "passed",
+   "sha": "e0264e5707",
+   "bytes": 484,
+   "pencil": "coral",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "e0264e5707",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "ball of yarn",
+     "alt": [
+      "yarn",
+      "wool"
+     ],
+     "de": "das Wollknäuel",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Baumwolle",
+     "round": 1,
+     "sha": "e0264e5707",
+     "withSha": "de4cb73c25",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cotton plant with white bolls; B is a ball of yarn."
+    }
+   ]
+  },
+  "voc:A1:die Baumwolle": {
+   "status": "passed",
+   "sha": "de4cb73c25",
+   "bytes": 1510,
+   "pencil": "brown",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "de4cb73c25",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "cotton",
+     "alt": [
+      "cotton plant",
+      "plant"
+     ],
+     "de": "die Baumwolle",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Wolle",
+     "round": 1,
+     "sha": "de4cb73c25",
+     "withSha": "e0264e5707",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cotton plant with white bolls; B is a ball of yarn."
+    }
+   ]
+  }
+ }
+}
