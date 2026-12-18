@@ -1,0 +1,317 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against home-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0638d3874e": "voc:A1:die Kommode",
+  "11f48c089a": "voc:A1:der Teppich",
+  "165ac1457c": "voc:A1:die Matratze",
+  "16a6ba61b6": "voc:A1:die Lampe",
+  "1887b28241": "voc:A1:das Buch",
+  "30741ff90e": "voc:A1:der Spiegel",
+  "403724dd6b": "voc:A1:der Schreibtisch",
+  "41eec42bf7": "voc:A1:die Treppe",
+  "423523d8bb": "voc:A1:der Aufzug",
+  "44aaf0e1b2": "voc:A1:das Haus",
+  "4d0ee1ba7b": "voc:A1:der Sessel",
+  "5919128bfb": "voc:A1:die Pinnwand",
+  "5d6e104a5a": "voc:A1:das Zimmer",
+  "613feeec35": "voc:A1:das Regal",
+  "644ac2f745": "voc:A1:der Tisch",
+  "7dd02d43aa": "voc:A1:der Kleiderschrank",
+  "8a3ed15dbc": "voc:A1:der Schrank",
+  "8b6dbfba80": "voc:A1:die Tür",
+  "a3f129a790": "voc:A1:das Sofa",
+  "b07ce1d963": "voc:A1:schlafen",
+  "c402dabf5e": "voc:A1:das Bett",
+  "c842ed5833": "voc:A1:das Bad",
+  "c9a2f7f19c": "voc:A1:der Balkon",
+  "ca46be3c91": "voc:A1:der Fernseher",
+  "cc63181363": "voc:A1:das Holz",
+  "d474209aa5": "voc:A1:der Garten"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "0638d3874e": {
+     "en": "dresser",
+     "alt": [
+      "chest of drawers",
+      "sideboard"
+     ],
+     "de": "die Kommode"
+    },
+    "16a6ba61b6": {
+     "en": "lamp",
+     "alt": [
+      "table lamp",
+      "light"
+     ],
+     "de": "die Lampe"
+    },
+    "403724dd6b": {
+     "en": "desk",
+     "alt": [
+      "writing desk",
+      "table"
+     ],
+     "de": "der Schreibtisch"
+    },
+    "44aaf0e1b2": {
+     "en": "house",
+     "alt": [
+      "home",
+      "cottage"
+     ],
+     "de": "das Haus"
+    },
+    "613feeec35": {
+     "en": "shelf",
+     "alt": [
+      "shelves",
+      "bookcase"
+     ],
+     "de": "das Regal"
+    },
+    "8b6dbfba80": {
+     "en": "door",
+     "alt": [
+      "front door",
+      "doorway"
+     ],
+     "de": "die Tür"
+    },
+    "c402dabf5e": {
+     "en": "bed",
+     "alt": [
+      "blanket",
+      "bedroom"
+     ],
+     "de": "das Bett"
+    },
+    "ca46be3c91": {
+     "en": "TV",
+     "alt": [
+      "television",
+      "TV stand"
+     ],
+     "de": "der Fernseher"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b2",
+   "replies": {
+    "11f48c089a": {
+     "en": "rug",
+     "alt": [
+      "carpet",
+      "mat"
+     ],
+     "de": "der Teppich"
+    },
+    "1887b28241": {
+     "en": "book",
+     "alt": [
+      "notebook",
+      "diary"
+     ],
+     "de": "das Buch"
+    },
+    "41eec42bf7": {
+     "en": "stairs",
+     "alt": [
+      "staircase",
+      "steps"
+     ],
+     "de": "die Treppe"
+    },
+    "5919128bfb": {
+     "en": "bulletin board",
+     "alt": [
+      "corkboard",
+      "noticeboard"
+     ],
+     "de": "die Pinnwand"
+    },
+    "644ac2f745": {
+     "en": "table",
+     "alt": [
+      "desk",
+      "coffee table"
+     ],
+     "de": "der Tisch"
+    },
+    "8a3ed15dbc": {
+     "en": "wardrobe",
+     "alt": [
+      "cupboard",
+      "closet"
+     ],
+     "de": "der Schrank"
+    },
+    "c842ed5833": {
+     "en": "bathroom",
+     "alt": [
+      "bathtub",
+      "bath"
+     ],
+     "de": "das Badezimmer"
+    },
+    "cc63181363": {
+     "en": "firewood",
+     "alt": [
+      "logs",
+      "hay bales"
+     ],
+     "de": "das Brennholz"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b3",
+   "replies": {
+    "165ac1457c": {
+     "en": "mattress",
+     "alt": [
+      "bed",
+      "futon"
+     ],
+     "de": "die Matratze"
+    },
+    "30741ff90e": {
+     "en": "mirror",
+     "alt": [
+      "picture frame",
+      "looking glass"
+     ],
+     "de": "der Spiegel"
+    },
+    "423523d8bb": {
+     "en": "elevator",
+     "alt": [
+      "lift",
+      "elevator door"
+     ],
+     "de": "der Aufzug"
+    },
+    "5d6e104a5a": {
+     "en": "room",
+     "alt": [
+      "floor",
+      "interior"
+     ],
+     "de": "das Zimmer"
+    },
+    "7dd02d43aa": {
+     "en": "wardrobe",
+     "alt": [
+      "closet",
+      "cupboard"
+     ],
+     "de": "der Kleiderschrank"
+    },
+    "a3f129a790": {
+     "en": "sofa",
+     "alt": [
+      "couch",
+      "cushion"
+     ],
+     "de": "das Sofa"
+    },
+    "c9a2f7f19c": {
+     "en": "balcony",
+     "alt": [
+      "window box",
+      "terrace"
+     ],
+     "de": "der Balkon"
+    },
+    "d474209aa5": {
+     "en": "fence",
+     "alt": [
+      "garden",
+      "yard"
+     ],
+     "de": "der Zaun"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "403724dd6b",
+     "B": "644ac2f745",
+     "reply": {
+      "A": "desk (der Schreibtisch)",
+      "B": "table (der Tisch)",
+      "confidence": "sure",
+      "why": "A has a drawer unit, desk lamp, paper and pen pot; B is a bare four-legged table."
+     }
+    },
+    "p2": {
+     "A": "7dd02d43aa",
+     "B": "8a3ed15dbc",
+     "reply": {
+      "A": "wardrobe (der Kleiderschrank)",
+      "B": "cupboard, wardrobe (der Schrank)",
+      "confidence": "sure",
+      "why": "A is open, with clothes on a rail and shoes inside; B is a closed two-door cupboard. On its own, B would also read as a wardrobe."
+     }
+    },
+    "p3": {
+     "A": "165ac1457c",
+     "B": "c402dabf5e",
+     "reply": {
+      "A": "mattress (die Matratze)",
+      "B": "bed (das Bett)",
+      "confidence": "sure",
+      "why": "A is a quilted slab with no frame; B has a headboard, footboard, pillow and blanket."
+     }
+    },
+    "p4": {
+     "A": "b07ce1d963",
+     "B": "c402dabf5e",
+     "reply": {
+      "A": "to sleep (schlafen)",
+      "B": "bed (das Bett)",
+      "confidence": "sure",
+      "why": "A has a person asleep under the blanket, with a moon and stars; B is the same bed, empty."
+     }
+    },
+    "p5": {
+     "A": "4d0ee1ba7b",
+     "B": "a3f129a790",
+     "reply": {
+      "A": "armchair (der Sessel)",
+      "B": "sofa (das Sofa)",
+      "confidence": "sure",
+      "why": "A seats one; B is a two-seater with a cushion."
+     }
+    },
+    "p6": {
+     "A": "0638d3874e",
+     "B": "8a3ed15dbc",
+     "reply": {
+      "A": "chest of drawers (die Kommode)",
+      "B": "cupboard, wardrobe (der Schrank)",
+      "confidence": "sure",
+      "why": "A is low, with three drawers and a plant on top; B is tall, with two doors."
+     }
+    }
+   }
+  }
+ ]
+}

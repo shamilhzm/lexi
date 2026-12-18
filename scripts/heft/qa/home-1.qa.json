@@ -1,0 +1,917 @@
+{
+ "chunk": "home-1",
+ "words": {
+  "voc:A1:die Wohnung": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A flat is drawn as a building, which is read as a house or a block of flats."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Apartment": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A flat is drawn as a building, which is read as a house or a block of flats."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Wand": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A wall alone is read as die Mauer; a room wall only frames what hangs on it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Boden": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A floor only carries what stands on it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Miete": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Rent, a sublet, a household and tidiness are arrangements, not things."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Untermiete": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Rent, a sublet, a household and tidiness are arrangements, not things."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Haushalt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Rent, a sublet, a household and tidiness are arrangements, not things."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Ordnung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Rent, a sublet, a household and tidiness are arrangements, not things."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mieten": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Rent, a sublet, a household and tidiness are arrangements, not things."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vermieten": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Rent, a sublet, a household and tidiness are arrangements, not things."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Wohnheim": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A hall of residence or a shared flat is read as a building or as a room."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die WG": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A hall of residence or a shared flat is read as a building or as a room."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einziehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Moving in and moving out are the same boxes at the same door."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ausziehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Moving in and moving out are the same boxes at the same door."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Hausmeister": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A caretaker is read as a workman; a resident or a tenant is anyone."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Bewohner": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A caretaker is read as a workman; a resident or a tenant is anyone."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mieter": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A caretaker is read as a workman; a resident or a tenant is anyone."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Einzelzimmer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A single or a double room is read as a bedroom."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Doppelzimmer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A single or a double room is read as a bedroom."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Quadratmeter": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A unit of area."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kunststoff": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A material is read as the thing made of it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Metall": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A material is read as the thing made of it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:legen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Laying and standing a thing down differ in a rule, not in a picture a learner reads."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:stellen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Laying and standing a thing down differ in a rule, not in a picture a learner reads."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einräumen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Laying and standing a thing down differ in a rule, not in a picture a learner reads."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einlaufen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Shrunk clothes are read as small clothes."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Reparatur": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A repair is read as the verb reparieren."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Licht": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Light is read as the lamp or the bulb that gives it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Blick": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A view is what someone sees, not a thing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Haus": {
+   "status": "passed",
+   "sha": "44aaf0e1b2",
+   "bytes": 1223,
+   "pencil": "brick",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "44aaf0e1b2",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "house",
+     "alt": [
+      "home",
+      "cottage"
+     ],
+     "de": "das Haus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Zimmer": {
+   "status": "passed",
+   "sha": "5d6e104a5a",
+   "bytes": 701,
+   "pencil": "camel",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "5d6e104a5a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "room",
+     "alt": [
+      "floor",
+      "interior"
+     ],
+     "de": "das Zimmer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Bad": {
+   "status": "passed",
+   "sha": "c842ed5833",
+   "bytes": 1293,
+   "pencil": "sky",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "c842ed5833",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bathroom",
+     "alt": [
+      "bathtub",
+      "bath"
+     ],
+     "de": "das Badezimmer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Garten": {
+   "status": "untested",
+   "sha": "d3aa805856",
+   "bytes": 2507,
+   "pencil": "leaf",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "d474209aa5",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "fence",
+     "alt": [
+      "garden",
+      "yard"
+     ],
+     "de": "der Zaun",
+     "pass": false,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "todo": "redrawn since its test: test it again"
+  },
+  "voc:A1:der Balkon": {
+   "status": "passed",
+   "sha": "c9a2f7f19c",
+   "bytes": 1697,
+   "pencil": "sky",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "c9a2f7f19c",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "balcony",
+     "alt": [
+      "window box",
+      "terrace"
+     ],
+     "de": "der Balkon",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Treppe": {
+   "status": "passed",
+   "sha": "41eec42bf7",
+   "bytes": 734,
+   "pencil": "camel",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "41eec42bf7",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "stairs",
+     "alt": [
+      "staircase",
+      "steps"
+     ],
+     "de": "die Treppe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Aufzug": {
+   "status": "passed",
+   "sha": "423523d8bb",
+   "bytes": 739,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "423523d8bb",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "elevator",
+     "alt": [
+      "lift",
+      "elevator door"
+     ],
+     "de": "der Aufzug",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Tür": {
+   "status": "passed",
+   "sha": "8b6dbfba80",
+   "bytes": 578,
+   "pencil": "brown",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "8b6dbfba80",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "door",
+     "alt": [
+      "front door",
+      "doorway"
+     ],
+     "de": "die Tür",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Tisch": {
+   "status": "passed",
+   "sha": "644ac2f745",
+   "bytes": 904,
+   "pencil": "camel",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "644ac2f745",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "table",
+     "alt": [
+      "desk",
+      "coffee table"
+     ],
+     "de": "der Tisch",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schreibtisch",
+     "round": 1,
+     "sha": "644ac2f745",
+     "withSha": "403724dd6b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a drawer unit, desk lamp, paper and pen pot; B is a bare four-legged table."
+    }
+   ]
+  },
+  "voc:A1:der Schreibtisch": {
+   "status": "passed",
+   "sha": "403724dd6b",
+   "bytes": 1192,
+   "pencil": "camel",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "403724dd6b",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "desk",
+     "alt": [
+      "writing desk",
+      "table"
+     ],
+     "de": "der Schreibtisch",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Tisch",
+     "round": 1,
+     "sha": "403724dd6b",
+     "withSha": "644ac2f745",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a drawer unit, desk lamp, paper and pen pot; B is a bare four-legged table."
+    }
+   ]
+  },
+  "voc:A1:das Bett": {
+   "status": "passed",
+   "sha": "c402dabf5e",
+   "bytes": 1288,
+   "pencil": "brown",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "c402dabf5e",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bed",
+     "alt": [
+      "blanket",
+      "bedroom"
+     ],
+     "de": "das Bett",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Matratze",
+     "round": 1,
+     "sha": "c402dabf5e",
+     "withSha": "165ac1457c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a quilted slab with no frame; B has a headboard, footboard, pillow and blanket."
+    },
+    {
+     "with": "voc:A1:schlafen",
+     "round": 1,
+     "sha": "c402dabf5e",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a person asleep under the blanket, with a moon and stars; B is the same bed, empty."
+    }
+   ]
+  },
+  "voc:A1:die Matratze": {
+   "status": "passed",
+   "sha": "165ac1457c",
+   "bytes": 725,
+   "pencil": "sky",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "165ac1457c",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "mattress",
+     "alt": [
+      "bed",
+      "futon"
+     ],
+     "de": "die Matratze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Bett",
+     "round": 1,
+     "sha": "165ac1457c",
+     "withSha": "c402dabf5e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a quilted slab with no frame; B has a headboard, footboard, pillow and blanket."
+    }
+   ]
+  },
+  "voc:A1:das Sofa": {
+   "status": "passed",
+   "sha": "a3f129a790",
+   "bytes": 2203,
+   "pencil": "coral",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "a3f129a790",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "sofa",
+     "alt": [
+      "couch",
+      "cushion"
+     ],
+     "de": "das Sofa",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sessel",
+     "round": 1,
+     "sha": "a3f129a790",
+     "withSha": "4d0ee1ba7b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A seats one; B is a two-seater with a cushion."
+    }
+   ]
+  },
+  "voc:A1:der Schrank": {
+   "status": "passed",
+   "sha": "8a3ed15dbc",
+   "bytes": 603,
+   "pencil": "camel",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "8a3ed15dbc",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "wardrobe",
+     "alt": [
+      "cupboard",
+      "closet"
+     ],
+     "de": "der Schrank",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kleiderschrank",
+     "round": 1,
+     "sha": "8a3ed15dbc",
+     "withSha": "7dd02d43aa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is open, with clothes on a rail and shoes inside; B is a closed two-door cupboard. On its own, B would also read as a wardrobe."
+    },
+    {
+     "with": "voc:A1:die Kommode",
+     "round": 1,
+     "sha": "8a3ed15dbc",
+     "withSha": "0638d3874e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is low, with three drawers and a plant on top; B is tall, with two doors."
+    }
+   ]
+  },
+  "voc:A1:der Kleiderschrank": {
+   "status": "passed",
+   "sha": "7dd02d43aa",
+   "bytes": 1116,
+   "pencil": "brown",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "7dd02d43aa",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "wardrobe",
+     "alt": [
+      "closet",
+      "cupboard"
+     ],
+     "de": "der Kleiderschrank",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schrank",
+     "round": 1,
+     "sha": "7dd02d43aa",
+     "withSha": "8a3ed15dbc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is open, with clothes on a rail and shoes inside; B is a closed two-door cupboard. On its own, B would also read as a wardrobe."
+    }
+   ]
+  },
+  "voc:A1:die Kommode": {
+   "status": "passed",
+   "sha": "0638d3874e",
+   "bytes": 1247,
+   "pencil": "ochre",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "0638d3874e",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "dresser",
+     "alt": [
+      "chest of drawers",
+      "sideboard"
+     ],
+     "de": "die Kommode",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schrank",
+     "round": 1,
+     "sha": "0638d3874e",
+     "withSha": "8a3ed15dbc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is low, with three drawers and a plant on top; B is tall, with two doors."
+    }
+   ]
+  },
+  "voc:A1:das Regal": {
+   "status": "passed",
+   "sha": "613feeec35",
+   "bytes": 1236,
+   "pencil": "camel",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "613feeec35",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "shelf",
+     "alt": [
+      "shelves",
+      "bookcase"
+     ],
+     "de": "das Regal",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Lampe": {
+   "status": "passed",
+   "sha": "16a6ba61b6",
+   "bytes": 642,
+   "pencil": "coral",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "16a6ba61b6",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "lamp",
+     "alt": [
+      "table lamp",
+      "light"
+     ],
+     "de": "die Lampe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Spiegel": {
+   "status": "passed",
+   "sha": "30741ff90e",
+   "bytes": 492,
+   "pencil": "brown",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "30741ff90e",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "mirror",
+     "alt": [
+      "picture frame",
+      "looking glass"
+     ],
+     "de": "der Spiegel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Teppich": {
+   "status": "passed",
+   "sha": "11f48c089a",
+   "bytes": 841,
+   "pencil": "ochre",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "11f48c089a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "rug",
+     "alt": [
+      "carpet",
+      "mat"
+     ],
+     "de": "der Teppich",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Fernseher": {
+   "status": "passed",
+   "sha": "ca46be3c91",
+   "bytes": 664,
+   "pencil": "graphite",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "ca46be3c91",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "TV",
+     "alt": [
+      "television",
+      "TV stand"
+     ],
+     "de": "der Fernseher",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Pinnwand": {
+   "status": "passed",
+   "sha": "5919128bfb",
+   "bytes": 1105,
+   "pencil": "brown",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "5919128bfb",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bulletin board",
+     "alt": [
+      "corkboard",
+      "noticeboard"
+     ],
+     "de": "die Pinnwand",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Buch": {
+   "status": "passed",
+   "sha": "1887b28241",
+   "bytes": 652,
+   "pencil": "coral",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "1887b28241",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "book",
+     "alt": [
+      "notebook",
+      "diary"
+     ],
+     "de": "das Buch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Holz": {
+   "status": "passed",
+   "sha": "cc63181363",
+   "bytes": 1566,
+   "pencil": "brown",
+   "share": 0.58,
+   "tries": [
+    {
+     "sha": "cc63181363",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "firewood",
+     "alt": [
+      "logs",
+      "hay bales"
+     ],
+     "de": "das Brennholz",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

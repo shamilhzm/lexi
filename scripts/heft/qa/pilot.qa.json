@@ -103,6 +103,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:der Kaffee",
+     "round": 1,
+     "sha": "c6811f1505",
+     "withSha": "5107051acf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows brown coffee with steam; B is an empty cup with a decorative band, saucer and spoon, so it shows the vessel"
+    },
+    {
      "with": "voc:A1:das Glas",
      "round": 1,
      "sha": "8646bdc141",
@@ -158,6 +167,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A1:das Wasser",
+     "round": 1,
+     "sha": "95d6e86c12",
+     "withSha": "d0c3a26a41",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty glass; B is full of blue water with a drop falling in"
+    },
     {
      "with": "voc:A1:die Tasse",
      "round": 1,

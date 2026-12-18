@@ -1,0 +1,382 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against food-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0ce65dab86": "voc:A1:die Pizza",
+  "1046f82527": "voc:A1:das Getränk",
+  "140788c356": "voc:A1:frühstücken",
+  "159e404f4c": "voc:A1:der Teller",
+  "1cefb36e15": "voc:A1:das Frühstück",
+  "24d19dd110": "voc:A1:die Suppe",
+  "5107051acf": "voc:A1:der Kaffee",
+  "55eeafab01": "voc:A1:das Hähnchen",
+  "6d551d1ffa": "voc:A1:der Orangensaft",
+  "6e88d2a6a7": "voc:A1:der Saft",
+  "71f665e02b": "voc:A1:der Tee",
+  "731212685b": "voc:A1:die Gabel",
+  "7cef7efd20": "voc:A1:das Messer",
+  "816f3cd47c": "voc:A1:der Löffel",
+  "822e54307b": "voc:A1:der Joghurt",
+  "95d6e86c12": "voc:A1:das Glas",
+  "a06209656d": "voc:A1:die Cola",
+  "a504f6e167": "voc:A1:das Bier",
+  "ae40d2d8f2": "voc:A1:die Marmelade",
+  "ba38bde568": "voc:A1:der Wein",
+  "bbe754635d": "voc:A1:die Milch",
+  "c28ad1a776": "voc:A1:der Kuchen",
+  "c6811f1505": "voc:A1:die Tasse",
+  "d0c3a26a41": "voc:A1:das Wasser",
+  "d990818941": "voc:A1:frühstücken",
+  "dcb02998b1": "voc:A1:die Flasche",
+  "e5a1008841": "voc:A1:die Schokolade",
+  "f876715514": "voc:A1:das Fleisch",
+  "f9a15a6307": "voc:A1:der Salat"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "0ce65dab86": {
+     "en": "pizza",
+     "alt": [
+      "pie",
+      "tart"
+     ],
+     "de": "die Pizza"
+    },
+    "159e404f4c": {
+     "en": "plate",
+     "alt": [
+      "ring",
+      "dish"
+     ],
+     "de": "der Teller"
+    },
+    "5107051acf": {
+     "en": "coffee",
+     "alt": [
+      "cup",
+      "tea"
+     ],
+     "de": "der Kaffee"
+    },
+    "6e88d2a6a7": {
+     "en": "apple juice",
+     "alt": [
+      "juice",
+      "cider"
+     ],
+     "de": "der Apfelsaft"
+    },
+    "7cef7efd20": {
+     "en": "knife",
+     "alt": [
+      "kitchen knife",
+      "chef's knife"
+     ],
+     "de": "das Messer"
+    },
+    "a06209656d": {
+     "en": "cola",
+     "alt": [
+      "iced tea",
+      "soda"
+     ],
+     "de": "die Cola"
+    },
+    "ba38bde568": {
+     "en": "wine",
+     "alt": [
+      "red wine",
+      "rosé"
+     ],
+     "de": "der Wein"
+    },
+    "d0c3a26a41": {
+     "en": "water",
+     "alt": [
+      "glass",
+      "glass of water"
+     ],
+     "de": "das Wasser"
+    },
+    "f9a15a6307": {
+     "en": "salad",
+     "alt": [
+      "bowl",
+      "lettuce"
+     ],
+     "de": "der Salat"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b2",
+   "replies": {
+    "1046f82527": {
+     "en": "drinks",
+     "alt": [
+      "beverages",
+      "tray"
+     ],
+     "de": "das Getränk"
+    },
+    "1cefb36e15": {
+     "en": "breakfast",
+     "alt": [
+      "brunch",
+      "egg"
+     ],
+     "de": "das Frühstück"
+    },
+    "55eeafab01": {
+     "en": "chicken",
+     "alt": [
+      "turkey",
+      "roast"
+     ],
+     "de": "das Hähnchen"
+    },
+    "71f665e02b": {
+     "en": "tea",
+     "alt": [
+      "teapot",
+      "cup of tea"
+     ],
+     "de": "der Tee"
+    },
+    "816f3cd47c": {
+     "en": "spoon",
+     "alt": [
+      "tablespoon",
+      "teaspoon"
+     ],
+     "de": "der Löffel"
+    },
+    "a504f6e167": {
+     "en": "beer",
+     "alt": [
+      "beer mug",
+      "stein"
+     ],
+     "de": "das Bier"
+    },
+    "bbe754635d": {
+     "en": "milk",
+     "alt": [
+      "bottle",
+      "water"
+     ],
+     "de": "die Milch"
+    },
+    "dcb02998b1": {
+     "en": "bottle",
+     "alt": [
+      "beer",
+      "lemonade"
+     ],
+     "de": "die Flasche"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b3",
+   "replies": {
+    "140788c356": {
+     "en": "breakfast",
+     "alt": [
+      "meal",
+      "eating"
+     ],
+     "de": "das Frühstück"
+    },
+    "24d19dd110": {
+     "en": "soup",
+     "alt": [
+      "tomato soup",
+      "stew"
+     ],
+     "de": "die Suppe"
+    },
+    "6d551d1ffa": {
+     "en": "orange juice",
+     "alt": [
+      "juice",
+      "grapefruit juice"
+     ],
+     "de": "der Orangensaft"
+    },
+    "731212685b": {
+     "en": "fork",
+     "alt": [
+      "cutlery",
+      "silverware"
+     ],
+     "de": "die Gabel"
+    },
+    "822e54307b": {
+     "en": "yogurt",
+     "alt": [
+      "milkshake",
+      "drink"
+     ],
+     "de": "der Joghurt"
+    },
+    "ae40d2d8f2": {
+     "en": "jam",
+     "alt": [
+      "strawberry jam",
+      "jelly"
+     ],
+     "de": "die Marmelade"
+    },
+    "c28ad1a776": {
+     "en": "cake",
+     "alt": [
+      "sponge cake",
+      "pie"
+     ],
+     "de": "der Kuchen"
+    },
+    "e5a1008841": {
+     "en": "chocolate",
+     "alt": [
+      "chocolate bar",
+      "candy bar"
+     ],
+     "de": "die Schokolade"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "5107051acf",
+     "B": "c6811f1505",
+     "reply": {
+      "A": "coffee (der Kaffee)",
+      "B": "cup (die Tasse)",
+      "confidence": "sure",
+      "why": "A shows brown coffee with steam; B is an empty cup with a decorative band, saucer and spoon, so it shows the vessel"
+     }
+    },
+    "p2": {
+     "A": "5107051acf",
+     "B": "71f665e02b",
+     "reply": {
+      "A": "coffee (der Kaffee)",
+      "B": "tea (der Tee)",
+      "confidence": "sure",
+      "why": "B has a teapot and a tea-bag tag over the cup rim; A is steaming brown coffee"
+     }
+    },
+    "p3": {
+     "A": "95d6e86c12",
+     "B": "d0c3a26a41",
+     "reply": {
+      "A": "glass (das Glas)",
+      "B": "water (das Wasser)",
+      "confidence": "sure",
+      "why": "A is an empty glass; B is full of blue water with a drop falling in"
+     }
+    },
+    "p4": {
+     "A": "6d551d1ffa",
+     "B": "6e88d2a6a7",
+     "reply": {
+      "A": "orange juice (der Orangensaft)",
+      "B": "juice (der Saft)",
+      "confidence": "fairly sure",
+      "why": "A has half an orange next to orange liquid. B reads as apple juice, so it is generic juice only by elimination"
+     }
+    },
+    "p5": {
+     "A": "140788c356",
+     "B": "1cefb36e15",
+     "reply": {
+      "A": "to have breakfast (frühstücken)",
+      "B": "breakfast (das Frühstück)",
+      "confidence": "sure",
+      "why": "A shows a person at the table drinking, which is the act; B is the meal laid out: coffee, juice, roll, boiled egg"
+     }
+    },
+    "p6": {
+     "A": "ba38bde568",
+     "B": "dcb02998b1",
+     "reply": {
+      "A": "wine (der Wein)",
+      "B": "bottle (die Flasche)",
+      "confidence": "sure",
+      "why": "A has wine in a stemmed glass beside a labelled bottle; B is a bare bottle, though its swing-top could read as a beer bottle"
+     }
+    },
+    "p7": {
+     "A": "55eeafab01",
+     "B": "f876715514",
+     "reply": {
+      "A": "chicken (das Hähnchen)",
+      "B": "meat (das Fleisch)",
+      "confidence": "sure",
+      "why": "A is a whole roast bird; B is assorted cuts on paper: a steak, a sausage and a bone-in piece that looks like a drumstick"
+     }
+    },
+    "p8": {
+     "A": "1046f82527",
+     "B": "6e88d2a6a7",
+     "reply": {
+      "A": "drink (das Getränk)",
+      "B": "juice (der Saft)",
+      "confidence": "sure",
+      "why": "A is a tray of different drinks (juice, water bottle, hot cup), which shows the category; B is one juice with its fruit"
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "d990818941": {
+     "en": "breakfast",
+     "alt": [
+      "eating",
+      "meal"
+     ],
+     "de": "das Frühstück"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "1cefb36e15",
+     "B": "d990818941",
+     "reply": {
+      "A": "breakfast (das Frühstück)",
+      "B": "to have breakfast (frühstücken)",
+      "confidence": "sure",
+      "why": "A shows only the food: coffee, juice, a roll and an egg. B shows a person at a table raising a roll to their mouth."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,774 @@
+{
+ "chunk": "food-2",
+ "words": {
+  "voc:A1:das Essen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Food in general: a spread of dishes is read as a meal or as one of the dishes."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Speisekarte": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A menu is its writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schmecken": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "Tasting good is in the face, and the figures have none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gericht (Essen)": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A dish is whichever dish is drawn."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Vorspeise": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A starter is a small plate of something; nothing says it comes first."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Trinkgeld": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Coins left on a saucer are read as money."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bestellen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Ordering is a guest speaking and a waiter writing; the picture says waiter."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Lokal": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A Lokal is drawn as a restaurant or a pub, both their own cards."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Rechnung": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A bill is its writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:frühstücken": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "Drawn twice, a person at the breakfast table with a cup and then biting a roll; both testers named the meal (\"breakfast\", the act only as an alternative), so English names the verb and the noun alike and the picture cannot part them."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Wasser": {
+   "status": "passed",
+   "sha": "d0c3a26a41",
+   "bytes": 786,
+   "pencil": "sky",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "d0c3a26a41",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "water",
+     "alt": [
+      "glass",
+      "glass of water"
+     ],
+     "de": "das Wasser",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Glas",
+     "round": 1,
+     "sha": "d0c3a26a41",
+     "withSha": "95d6e86c12",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty glass; B is full of blue water with a drop falling in"
+    }
+   ]
+  },
+  "voc:A1:der Kaffee": {
+   "status": "passed",
+   "sha": "5107051acf",
+   "bytes": 888,
+   "pencil": "sky",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "5107051acf",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "coffee",
+     "alt": [
+      "cup",
+      "tea"
+     ],
+     "de": "der Kaffee",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Tasse",
+     "round": 1,
+     "sha": "5107051acf",
+     "withSha": "c6811f1505",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows brown coffee with steam; B is an empty cup with a decorative band, saucer and spoon, so it shows the vessel"
+    },
+    {
+     "with": "voc:A1:der Tee",
+     "round": 1,
+     "sha": "5107051acf",
+     "withSha": "71f665e02b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a teapot and a tea-bag tag over the cup rim; A is steaming brown coffee"
+    }
+   ]
+  },
+  "voc:A1:der Tee": {
+   "status": "passed",
+   "sha": "71f665e02b",
+   "bytes": 2198,
+   "pencil": "coral",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "71f665e02b",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "tea",
+     "alt": [
+      "teapot",
+      "cup of tea"
+     ],
+     "de": "der Tee",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kaffee",
+     "round": 1,
+     "sha": "71f665e02b",
+     "withSha": "5107051acf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a teapot and a tea-bag tag over the cup rim; A is steaming brown coffee"
+    }
+   ]
+  },
+  "voc:A1:der Saft": {
+   "status": "passed",
+   "sha": "6e88d2a6a7",
+   "bytes": 1710,
+   "pencil": "ochre",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "6e88d2a6a7",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "apple juice",
+     "alt": [
+      "juice",
+      "cider"
+     ],
+     "de": "der Apfelsaft",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Orangensaft",
+     "round": 1,
+     "sha": "6e88d2a6a7",
+     "withSha": "6d551d1ffa",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has half an orange next to orange liquid. B reads as apple juice, so it is generic juice only by elimination"
+    },
+    {
+     "with": "voc:A1:das Getränk",
+     "round": 1,
+     "sha": "6e88d2a6a7",
+     "withSha": "1046f82527",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tray of different drinks (juice, water bottle, hot cup), which shows the category; B is one juice with its fruit"
+    }
+   ]
+  },
+  "voc:A1:der Orangensaft": {
+   "status": "passed",
+   "sha": "6d551d1ffa",
+   "bytes": 902,
+   "pencil": "coral",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "6d551d1ffa",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "orange juice",
+     "alt": [
+      "juice",
+      "grapefruit juice"
+     ],
+     "de": "der Orangensaft",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Saft",
+     "round": 1,
+     "sha": "6d551d1ffa",
+     "withSha": "6e88d2a6a7",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has half an orange next to orange liquid. B reads as apple juice, so it is generic juice only by elimination"
+    }
+   ]
+  },
+  "voc:A1:die Milch": {
+   "status": "passed",
+   "sha": "bbe754635d",
+   "bytes": 976,
+   "pencil": "sky",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "bbe754635d",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "milk",
+     "alt": [
+      "bottle",
+      "water"
+     ],
+     "de": "die Milch",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Wein": {
+   "status": "passed",
+   "sha": "ba38bde568",
+   "bytes": 1015,
+   "pencil": "leaf",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "ba38bde568",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "wine",
+     "alt": [
+      "red wine",
+      "rosé"
+     ],
+     "de": "der Wein",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Flasche",
+     "round": 1,
+     "sha": "ba38bde568",
+     "withSha": "dcb02998b1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has wine in a stemmed glass beside a labelled bottle; B is a bare bottle, though its swing-top could read as a beer bottle"
+    }
+   ]
+  },
+  "voc:A1:das Bier": {
+   "status": "passed",
+   "sha": "a504f6e167",
+   "bytes": 881,
+   "pencil": "ochre",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "a504f6e167",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "beer",
+     "alt": [
+      "beer mug",
+      "stein"
+     ],
+     "de": "das Bier",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Cola": {
+   "status": "passed",
+   "sha": "a06209656d",
+   "bytes": 1470,
+   "pencil": "brown",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "a06209656d",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "cola",
+     "alt": [
+      "iced tea",
+      "soda"
+     ],
+     "de": "die Cola",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Getränk": {
+   "status": "passed",
+   "sha": "1046f82527",
+   "bytes": 1658,
+   "pencil": "graphite",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "1046f82527",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "drinks",
+     "alt": [
+      "beverages",
+      "tray"
+     ],
+     "de": "das Getränk",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Saft",
+     "round": 1,
+     "sha": "1046f82527",
+     "withSha": "6e88d2a6a7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tray of different drinks (juice, water bottle, hot cup), which shows the category; B is one juice with its fruit"
+    }
+   ]
+  },
+  "voc:A1:die Suppe": {
+   "status": "passed",
+   "sha": "24d19dd110",
+   "bytes": 830,
+   "pencil": "sky",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "24d19dd110",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "soup",
+     "alt": [
+      "tomato soup",
+      "stew"
+     ],
+     "de": "die Suppe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Kuchen": {
+   "status": "passed",
+   "sha": "c28ad1a776",
+   "bytes": 1552,
+   "pencil": "ochre",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "c28ad1a776",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "cake",
+     "alt": [
+      "sponge cake",
+      "pie"
+     ],
+     "de": "der Kuchen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Pizza": {
+   "status": "passed",
+   "sha": "0ce65dab86",
+   "bytes": 1658,
+   "pencil": "camel",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "0ce65dab86",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "pizza",
+     "alt": [
+      "pie",
+      "tart"
+     ],
+     "de": "die Pizza",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Salat": {
+   "status": "passed",
+   "sha": "f9a15a6307",
+   "bytes": 1447,
+   "pencil": "leaf",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "f9a15a6307",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "salad",
+     "alt": [
+      "bowl",
+      "lettuce"
+     ],
+     "de": "der Salat",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Hähnchen": {
+   "status": "passed",
+   "sha": "55eeafab01",
+   "bytes": 2565,
+   "pencil": "camel",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "55eeafab01",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "chicken",
+     "alt": [
+      "turkey",
+      "roast"
+     ],
+     "de": "das Hähnchen",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Fleisch",
+     "round": 1,
+     "sha": "55eeafab01",
+     "withSha": "f876715514",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a whole roast bird; B is assorted cuts on paper: a steak, a sausage and a bone-in piece that looks like a drumstick"
+    }
+   ]
+  },
+  "voc:A1:das Frühstück": {
+   "status": "passed",
+   "sha": "1cefb36e15",
+   "bytes": 2237,
+   "pencil": "sky",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "1cefb36e15",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "breakfast",
+     "alt": [
+      "brunch",
+      "egg"
+     ],
+     "de": "das Frühstück",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:frühstücken",
+     "round": 1,
+     "sha": "1cefb36e15",
+     "withSha": "140788c356",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person at the table drinking, which is the act; B is the meal laid out: coffee, juice, roll, boiled egg"
+    },
+    {
+     "with": "voc:A1:frühstücken",
+     "round": 2,
+     "sha": "1cefb36e15",
+     "withSha": "d990818941",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows only the food: coffee, juice, a roll and an egg. B shows a person at a table raising a roll to their mouth."
+    }
+   ]
+  },
+  "voc:A1:der Teller": {
+   "status": "passed",
+   "sha": "159e404f4c",
+   "bytes": 378,
+   "pencil": "sky",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "159e404f4c",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "plate",
+     "alt": [
+      "ring",
+      "dish"
+     ],
+     "de": "der Teller",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Messer": {
+   "status": "passed",
+   "sha": "7cef7efd20",
+   "bytes": 1180,
+   "pencil": "graphite",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "7cef7efd20",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "knife",
+     "alt": [
+      "kitchen knife",
+      "chef's knife"
+     ],
+     "de": "das Messer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Gabel": {
+   "status": "passed",
+   "sha": "731212685b",
+   "bytes": 1147,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "731212685b",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "fork",
+     "alt": [
+      "cutlery",
+      "silverware"
+     ],
+     "de": "die Gabel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Löffel": {
+   "status": "passed",
+   "sha": "816f3cd47c",
+   "bytes": 841,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "816f3cd47c",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "spoon",
+     "alt": [
+      "tablespoon",
+      "teaspoon"
+     ],
+     "de": "der Löffel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Flasche": {
+   "status": "passed",
+   "sha": "dcb02998b1",
+   "bytes": 818,
+   "pencil": "leaf",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "dcb02998b1",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "bottle",
+     "alt": [
+      "beer",
+      "lemonade"
+     ],
+     "de": "die Flasche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Wein",
+     "round": 1,
+     "sha": "dcb02998b1",
+     "withSha": "ba38bde568",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has wine in a stemmed glass beside a labelled bottle; B is a bare bottle, though its swing-top could read as a beer bottle"
+    }
+   ]
+  },
+  "voc:A1:der Joghurt": {
+   "status": "passed",
+   "sha": "822e54307b",
+   "bytes": 932,
+   "pencil": "sky",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "822e54307b",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "yogurt",
+     "alt": [
+      "milkshake",
+      "drink"
+     ],
+     "de": "der Joghurt",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Marmelade": {
+   "status": "passed",
+   "sha": "ae40d2d8f2",
+   "bytes": 1536,
+   "pencil": "brick",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "ae40d2d8f2",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "jam",
+     "alt": [
+      "strawberry jam",
+      "jelly"
+     ],
+     "de": "die Marmelade",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Schokolade": {
+   "status": "passed",
+   "sha": "e5a1008841",
+   "bytes": 1318,
+   "pencil": "brown",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "e5a1008841",
+     "round": 1,
+     "date": "2026-12-16",
+     "en": "chocolate",
+     "alt": [
+      "chocolate bar",
+      "candy bar"
+     ],
+     "de": "die Schokolade",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

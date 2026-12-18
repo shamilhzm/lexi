@@ -649,6 +649,15 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A is a mix of different meats (a steak, a chicken drumstick and a sausage) on butcher paper, which reads as the category, while B is one bone-in leg with a cut face on a board, the shape of a whole ham, though B on its own could also pass as a generic meat-on-the-bone icon."
+    },
+    {
+     "with": "voc:A1:das Hähnchen",
+     "round": 1,
+     "sha": "f876715514",
+     "withSha": "55eeafab01",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a whole roast bird; B is assorted cuts on paper: a steak, a sausage and a bone-in piece that looks like a drumstick"
     }
    ],
    "note": "One cut reads as that cut, and das Steak is its own card: three kinds on the butcher's paper."

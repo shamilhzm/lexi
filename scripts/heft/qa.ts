@@ -62,25 +62,29 @@ const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 /** Where an answer names one of the terms, as [start, end) in the normalised answer:
  *  whole words, with any common ending (cups, sleeping, nasse), so "armchair" never
  *  names a chair. */
-export function spansOf(answer: string, terms: string[]): [number, number][] {
+/** Where each term occurs in the answer: [start, end, letters of the term itself]. A term
+ *  may take an ending (any inflection), so the third number says how much was spelled out. */
+export function spansOf(answer: string, terms: string[]): [number, number, number][] {
   const a = norm(answer);
-  const out: [number, number][] = [];
+  const out: [number, number, number][] = [];
   for (const t of terms) {
     const w = norm(t);
     if (!w) continue;
     const re = new RegExp(`(?<!\\p{L})${esc(w)}${esc(w.slice(-1))}?(?:s|es|ed|d|ing|e|en|er|em|n)?(?!\\p{L})`, 'gu');
-    for (const m of a.matchAll(re)) out.push([m.index, m.index + m[0].length]);
+    for (const m of a.matchAll(re)) out.push([m.index, m.index + m[0].length, w.length]);
   }
   return out;
 }
 
-/** Does an answer name one of the terms? Not where a longer match of a rival term covers
- *  the same words: "bread roll" names a roll, not bread (LESSONS, 2026-12-16). */
+/** Does an answer name one of the terms? Not where a rival term covers the same words
+ *  and is longer ("bread roll" names a roll, not bread) or spelled out in full where the
+ *  term needed an ending ("frühstücken" is the verb, not Frühstück + -en). LESSONS,
+ *  2026-12-16. */
 export function namesAny(answer: string, terms: string[], rivals: string[] = []): boolean {
   const own = spansOf(answer, terms);
   if (!own.length || !rivals.length) return own.length > 0;
   const other = spansOf(answer, rivals);
-  return own.some(([s, e]) => !other.some(([s2, e2]) => s2 <= s && e2 >= e && e2 - s2 > e - s));
+  return own.some(([s, e, w]) => !other.some(([s2, e2, w2]) => s2 <= s && e2 >= e && (e2 - s2 > e - s || w2 > w)));
 }
 
 let corpus: { id: string; terms: string[] }[] | null = null;
@@ -109,9 +113,12 @@ function rivalsOf(id: string, terms: string[]): string[] {
 
 const termsOf = (a: Accept, id: string) => (a[id] ? [...a[id].en, ...a[id].de] : []);
 
-/** A pair is told apart when each answer names its own word and not the other. */
-function toldApart(r: PairReply, a: string, b: string, accept: Accept): boolean {
-  const ta = termsOf(accept, a); const tb = termsOf(accept, b);
+/** A pair is told apart when each answer names its own word and not the other. A term
+ *  both words share (der Schrank is also a wardrobe) cannot tell them apart, so it is left
+ *  out on both sides. */
+export function toldApart(r: PairReply, a: string, b: string, accept: Accept): boolean {
+  const both = (t: string[], u: string[]) => t.filter((x) => !u.some((y) => y.toLowerCase() === x.toLowerCase()));
+  const ta = both(termsOf(accept, a), termsOf(accept, b)); const tb = both(termsOf(accept, b), termsOf(accept, a));
   return namesAny(r.A, ta, tb) && !namesAny(r.A, tb, ta) && namesAny(r.B, tb, ta) && !namesAny(r.B, ta, tb);
 }
 

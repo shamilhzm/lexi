@@ -666,6 +666,16 @@ term of another card covers the same words.** `scripts/heft/qa.ts` now drops a m
 a longer match of the other word (in a pair) or of any other card's `en` (in a single)
 contains, and `qa.test.ts` holds both cases.
 
+The same day it failed *frühstücken* beside *das Frühstück* for the same kind of reason. The
+tester answered *"to have breakfast (frühstücken)"*, right again, but the scorer lets a term
+take an inflection (*-en*, *-s*, *-ed*), so *frühstücken* also matched *Frühstück* + *-en*.
+The verb's own term matched the same letters, so neither match was the longer one and the
+noun won by default. **Where two terms match the same letters, the term that needed no
+ending is the one named.** A match now counts as covered when another card's term covers it
+and is either longer or spelled out in full, so the infinitive belongs to the verb. And
+where both words of a pair share a gloss (*der Schrank* is also a wardrobe), only the terms
+they don't share can tell them apart, so a shared term counts for neither.
+
 ---
 
 ## Class 3 — a lookup over data with duplicates

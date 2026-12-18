@@ -470,3 +470,70 @@ export const place = (c: Pt, deg = 0, flip = false) => (p: Pt): Pt => {
   const a = (deg * Math.PI) / 180; const x = flip ? -p[0] : p[0];
   return [c[0] + x * Math.cos(a) - p[1] * Math.sin(a), c[1] + x * Math.sin(a) + p[1] * Math.cos(a)];
 };
+
+// ---------------------------------------------------------------------------------
+// Round things seen a little from above: cylinders (a cake, a tin, a drum) are two
+// ellipses and the arcs between them.
+
+/** The point at angle a (degrees, clockwise on screen from three o'clock) on an ellipse. */
+export const onEllipse = (cx: number, cy: number, rx: number, ry: number, a: number): Pt =>
+  [cx + rx * Math.cos((a * Math.PI) / 180), cy + ry * Math.sin((a * Math.PI) / 180)];
+
+/** An elliptical arc from angle a0 to a1 as cubic segments, continuing a path that
+ *  already stands at the arc's start (onEllipse(…, a0)). a1 < a0 runs anticlockwise. */
+export function arc(cx: number, cy: number, rx: number, ry: number, a0: number, a1: number): string {
+  const n = Math.max(1, Math.ceil(Math.abs(a1 - a0) / 90));
+  const da = ((a1 - a0) / n) * (Math.PI / 180); const k = (4 / 3) * Math.tan(da / 4);
+  let s = '';
+  for (let i = 0; i < n; i++) {
+    const t0 = (a0 * Math.PI) / 180 + i * da; const t1 = t0 + da;
+    const x0 = cx + rx * Math.cos(t0); const y0 = cy + ry * Math.sin(t0);
+    const x1 = cx + rx * Math.cos(t1); const y1 = cy + ry * Math.sin(t1);
+    s += d` C${x0 - k * rx * Math.sin(t0)} ${y0 + k * ry * Math.cos(t0)} ${x1 + k * rx * Math.sin(t1)} ${y1 - k * ry * Math.cos(t1)} ${x1} ${y1}`;
+  }
+  return s;
+}
+
+/** A tumbler (Wasserglas): rim at (cx, top) rt wide, base at bot rb wide. `level(y)`
+ *  is the liquid from the surface at y down (a pencil shape), `surface(y)` its ink. */
+export function tumbler(cx: number, top: number, bot: number, rt: number, rb: number) {
+  const xl = (y: number) => cx - (rt + ((rb - rt) * (y - top)) / (bot - top));
+  const xr = (y: number) => 2 * cx - xl(y);
+  const by = rb * 0.29;
+  const base = d`L${xl(bot)} ${bot} C${xl(bot)} ${bot + by} ${xr(bot)} ${bot + by} ${xr(bot)} ${bot}`;
+  const sides = d`M${cx - rt} ${top} ` + base + d` L${cx + rt} ${top}`;
+  const level = (y: number) => {
+    const e = (xr(y) - xl(y)) * 0.15;
+    return d`M${xl(y)} ${y} ` + base + d` L${xr(y)} ${y} C${xr(y)} ${y - e} ${xl(y)} ${y - e} ${xl(y)} ${y} Z`;
+  };
+  const surface = (y: number, a: Record<string, string | number> = { 'stroke-width': 1.8 }) =>
+    ellipse(cx, y, (xr(y) - xl(y)) / 2, (xr(y) - xl(y)) * 0.11, a);
+  return {
+    xl, xr, level, surface,
+    /** The whole glass as one closed shape, for a paper mask. */
+    outline: sides + d` C${cx + rt} ${top - rt * 0.29} ${cx - rt} ${top - rt * 0.29} ${cx - rt} ${top} Z`,
+    ink: path(sides) + ellipse(cx, top, rt, rt * 0.22),
+  };
+}
+
+/** A cup on its saucer, a little from above: rim at (cx, top), rx wide. The saucer is
+ *  a pencil shape and its ink; the cup's body masks it. */
+export function cup(cx: number, top: number, rx: number) {
+  const h = rx * 1.7; const bot = top + h; const sx = rx * 1.58; const sy = rx * 0.27; const st = bot + 3;
+  const body = d`M${cx - rx} ${top} C${cx - rx} ${top + h * 0.78} ${cx - rx * 0.62} ${bot} ${cx} ${bot} C${cx + rx * 0.62} ${bot} ${cx + rx} ${top + h * 0.78} ${cx + rx} ${top}`;
+  return {
+    body: body + ' Z',
+    saucer: (fill: string) => ellipse(cx, st + sy * 0.5, sx, sy, { fill }),
+    ink: path(d`M${cx - sx} ${st} C${cx - sx} ${st - sy * 0.6} ${cx - sx * 0.55} ${st - sy * 0.9} ${cx - rx * 0.66} ${st - sy} M${cx + rx * 0.66} ${st - sy} C${cx + sx * 0.55} ${st - sy * 0.9} ${cx + sx} ${st - sy * 0.6} ${cx + sx} ${st} M${cx - sx} ${st} C${cx - sx * 0.94} ${st + sy * 1.5} ${cx + sx * 0.94} ${st + sy * 1.5} ${cx + sx} ${st}`)
+      + path(body) + ellipse(cx, top, rx, rx * 0.24)
+      + path(d`M${cx + rx * 0.98} ${top + h * 0.18} C${cx + rx * 1.7} ${top + h * 0.15} ${cx + rx * 1.7} ${top + h * 0.72} ${cx + rx * 0.8} ${top + h * 0.7} M${cx + rx * 0.96} ${top + h * 0.31} C${cx + rx * 1.38} ${top + h * 0.3} ${cx + rx * 1.38} ${top + h * 0.57} ${cx + rx * 0.86} ${top + h * 0.56}`),
+    /** What the cup holds, inside the rim. */
+    contents: (fill: string) => ellipse(cx, top + rx * 0.06, rx * 0.88, rx * 0.17, { fill }),
+    contentsInk: ellipse(cx, top + rx * 0.06, rx * 0.88, rx * 0.17, { 'stroke-width': 1.6 }),
+    bottom: st + sy * 1.2,
+  };
+}
+
+/** Move whole layers: each stays a top-level layer, its content translated inside it. */
+export const shift = (dx: number, dy: number, ...layers: string[]) =>
+  layers.map((l) => (l.startsWith('<g>') ? `<g>${at(dx, dy, l.slice(3, -4))}</g>` : l));

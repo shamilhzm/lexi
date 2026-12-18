@@ -2,7 +2,7 @@
 // gate did not pass as it is.
 import { describe, it, expect } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { assess, namesAny, shaOf } from './qa.ts';
+import { assess, namesAny, shaOf, toldApart } from './qa.ts';
 
 describe('namesAny', () => {
   it('takes whole words with their endings', () => {
@@ -26,6 +26,18 @@ describe('namesAny', () => {
     expect(namesAny('bread roll (das Brötchen)', broetchen, brot)).toBe(true);
     expect(namesAny('bread (das Brot)', brot, broetchen)).toBe(true);
     expect(namesAny('olive oil', ['oil', 'olive oil'], ['olive'])).toBe(true);
+  });
+  it('gives a word spelled out in full to its own card, not to one that needs an ending', () => {
+    const verb = ['have breakfast', 'frühstücken']; const noun = ['breakfast', 'Frühstück'];
+    expect(namesAny('to have breakfast (frühstücken)', noun, verb)).toBe(false);
+    expect(namesAny('to have breakfast (frühstücken)', verb, noun)).toBe(true);
+    expect(namesAny('breakfast (das Frühstück)', verb, noun)).toBe(false);
+    expect(namesAny('die Frühstücke', noun, verb)).toBe(true);
+  });
+  it('tells a pair apart by the terms its words do not share', () => {
+    const accept = { a: { en: ['cupboard', 'wardrobe'], de: ['Schrank'] }, b: { en: ['wardrobe'], de: ['Kleiderschrank'] } };
+    expect(toldApart({ A: 'cupboard (der Schrank)', B: 'wardrobe (der Kleiderschrank)' }, 'a', 'b', accept)).toBe(true);
+    expect(toldApart({ A: 'wardrobe (der Kleiderschrank)', B: 'cupboard (der Schrank)' }, 'a', 'b', accept)).toBe(false);
   });
 });
 
