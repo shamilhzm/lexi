@@ -1,0 +1,684 @@
+{
+ "chunk": "home-2",
+ "words": {
+  "voc:A1:das Waschpulver": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A box of powder reads as detergent, which is das Waschmittel; nothing on an unlabelled box says washing powder."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Trockner": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A tumble dryer is drawn as the washing machine is drawn; nothing in the picture parts them."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sortieren (Wäsche)": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sorting the washing reads as the washing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das WC": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The toilet of die Toilette; WC is what the sign on the door says, and a sign is text."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gerät": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Any device or machine at all."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Maschine": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Any device or machine at all."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Dusche": {
+   "status": "passed",
+   "sha": "685b6ef78b",
+   "bytes": 1984,
+   "pencil": "sky",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "685b6ef78b",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "shower",
+     "alt": [
+      "shower curtain",
+      "bathroom"
+     ],
+     "de": "die Dusche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:duschen",
+     "round": 1,
+     "sha": "685b6ef78b",
+     "withSha": "c630251c81",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty shower cubicle with spray and curtain; B shows a person under the spray with shampoo foam on their head."
+    }
+   ]
+  },
+  "voc:A1:die Toilette": {
+   "status": "passed",
+   "sha": "71b26cf6d7",
+   "bytes": 1356,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "71b26cf6d7",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "toilet",
+     "alt": [
+      "toilet paper",
+      "bathroom"
+     ],
+     "de": "die Toilette",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:baden": {
+   "status": "passed",
+   "sha": "ed9f5e8515",
+   "bytes": 1855,
+   "pencil": "sky",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "ed9f5e8515",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bath",
+     "alt": [
+      "bathtub",
+      "bubble bath"
+     ],
+     "de": "die Badewanne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Bad",
+     "round": 1,
+     "sha": "ed9f5e8515",
+     "withSha": "c842ed5833",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty room with tub, basin and mirror; B shows someone lying in a bubble bath."
+    }
+   ]
+  },
+  "voc:A1:duschen": {
+   "status": "passed",
+   "sha": "c630251c81",
+   "bytes": 3122,
+   "pencil": "sky",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "c630251c81",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "shower",
+     "alt": [
+      "bathtub",
+      "wash hair"
+     ],
+     "de": "duschen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Dusche",
+     "round": 1,
+     "sha": "c630251c81",
+     "withSha": "685b6ef78b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty shower cubicle with spray and curtain; B shows a person under the spray with shampoo foam on their head."
+    }
+   ]
+  },
+  "voc:A1:der Kühlschrank": {
+   "status": "passed",
+   "sha": "c7974aec4a",
+   "bytes": 2411,
+   "pencil": "sky",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "c7974aec4a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "fridge",
+     "alt": [
+      "refrigerator",
+      "groceries"
+     ],
+     "de": "der Kühlschrank",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Herd": {
+   "status": "passed",
+   "sha": "0ebe872baa",
+   "bytes": 1570,
+   "pencil": "graphite",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "0ebe872baa",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "stove",
+     "alt": [
+      "oven",
+      "cooker"
+     ],
+     "de": "der Herd",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Geschirrspüler": {
+   "status": "passed",
+   "sha": "486ffc08f0",
+   "bytes": 2411,
+   "pencil": "graphite",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "486ffc08f0",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "dishwasher",
+     "alt": [
+      "dish rack",
+      "dishes"
+     ],
+     "de": "die Spülmaschine",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Waschmaschine",
+     "round": 1,
+     "sha": "486ffc08f0",
+     "withSha": "e7e1c0e37b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an open dishwasher with cups and plates in its racks; B is a front-loader with a sock in the drum."
+    }
+   ]
+  },
+  "voc:A1:die Kaffeemaschine": {
+   "status": "passed",
+   "sha": "d0bc295b8d",
+   "bytes": 1688,
+   "pencil": "graphite",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "d0bc295b8d",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "coffee maker",
+     "alt": [
+      "coffee machine",
+      "coffee pot"
+     ],
+     "de": "die Kaffeemaschine",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Waschmaschine": {
+   "status": "passed",
+   "sha": "e7e1c0e37b",
+   "bytes": 1814,
+   "pencil": "sky",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "e7e1c0e37b",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "washing machine",
+     "alt": [
+      "washer",
+      "laundry"
+     ],
+     "de": "die Waschmaschine",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Waschsalon",
+     "round": 1,
+     "sha": "e7e1c0e37b",
+     "withSha": "dd760a21c4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bank of six stacked machines, a public laundry; B is a single machine."
+    },
+    {
+     "with": "voc:A1:der Geschirrspüler",
+     "round": 1,
+     "sha": "e7e1c0e37b",
+     "withSha": "486ffc08f0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an open dishwasher with cups and plates in its racks; B is a front-loader with a sock in the drum."
+    }
+   ]
+  },
+  "voc:A1:der Waschsalon": {
+   "status": "passed",
+   "sha": "dd760a21c4",
+   "bytes": 2455,
+   "pencil": "sky",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "dd760a21c4",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "laundromat",
+     "alt": [
+      "washing machine",
+      "laundry"
+     ],
+     "de": "der Waschsalon",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Waschmaschine",
+     "round": 1,
+     "sha": "dd760a21c4",
+     "withSha": "e7e1c0e37b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bank of six stacked machines, a public laundry; B is a single machine."
+    }
+   ]
+  },
+  "voc:A1:die Wäsche": {
+   "status": "untested",
+   "sha": "3adb7106f9",
+   "bytes": 2354,
+   "pencil": "coral",
+   "share": 0.36,
+   "tries": [
+    {
+     "sha": "97006a2183",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "clothesline",
+     "alt": [
+      "laundry",
+      "hang out the washing"
+     ],
+     "de": "die Wäscheleine",
+     "pass": false,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Waschkorb",
+     "round": 1,
+     "sha": "97006a2183",
+     "withSha": "762fc6d01d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "The basket is the main object in A; B shows clothes pegged on a line, with no basket."
+    }
+   ],
+   "todo": "redrawn since its test: test it again"
+  },
+  "voc:A1:der Waschkorb": {
+   "status": "untested",
+   "sha": "762fc6d01d",
+   "bytes": 2044,
+   "pencil": "camel",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "762fc6d01d",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "laundry basket",
+     "alt": [
+      "laundry",
+      "basket"
+     ],
+     "de": "der Wäschekorb",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Wäsche",
+     "round": 1,
+     "sha": "762fc6d01d",
+     "withSha": "97006a2183",
+     "pass": true,
+     "confidence": "sure",
+     "why": "The basket is the main object in A; B shows clothes pegged on a line, with no basket."
+    }
+   ],
+   "todo": "test it beside die Wäsche"
+  },
+  "voc:A1:das Bügeln": {
+   "status": "passed",
+   "sha": "66fbcbb40e",
+   "bytes": 3290,
+   "pencil": "leaf",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "66fbcbb40e",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "ironing",
+     "alt": [
+      "iron",
+      "ironing board"
+     ],
+     "de": "bügeln",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Eimer": {
+   "status": "passed",
+   "sha": "56556d27d9",
+   "bytes": 1115,
+   "pencil": "coral",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "56556d27d9",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "bucket",
+     "alt": [
+      "pail",
+      "sponge"
+     ],
+     "de": "der Eimer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Müll": {
+   "status": "passed",
+   "sha": "ad724918a7",
+   "bytes": 1516,
+   "pencil": "graphite",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "ad724918a7",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "trash",
+     "alt": [
+      "garbage bag",
+      "rubbish"
+     ],
+     "de": "der Müll",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:putzen": {
+   "status": "passed",
+   "sha": "51ff27df35",
+   "bytes": 2761,
+   "pencil": "sky",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "51ff27df35",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "clean",
+     "alt": [
+      "window",
+      "wipe"
+     ],
+     "de": "putzen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:wischen",
+     "round": 1,
+     "sha": "51ff27df35",
+     "withSha": "d92cd814fb",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "B mops a floor with a mop and bucket, which matches 'mop' and 'Boden wischen'; A cleans a window until it sparkles ('Fenster putzen'). But A is also wiping with a cloth, so 'wipe' could fit A too."
+    }
+   ]
+  },
+  "voc:A1:wischen": {
+   "status": "passed",
+   "sha": "d92cd814fb",
+   "bytes": 2376,
+   "pencil": "ochre",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "d92cd814fb",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "mop",
+     "alt": [
+      "clean",
+      "cleaner"
+     ],
+     "de": "wischen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:putzen",
+     "round": 1,
+     "sha": "d92cd814fb",
+     "withSha": "51ff27df35",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "B mops a floor with a mop and bucket, which matches 'mop' and 'Boden wischen'; A cleans a window until it sparkles ('Fenster putzen'). But A is also wiping with a cloth, so 'wipe' could fit A too."
+    }
+   ]
+  },
+  "voc:A1:aufräumen": {
+   "status": "passed",
+   "sha": "42348800eb",
+   "bytes": 2170,
+   "pencil": "camel",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "42348800eb",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "tidy up",
+     "alt": [
+      "pack",
+      "put away"
+     ],
+     "de": "aufräumen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:umziehen",
+     "round": 1,
+     "sha": "42348800eb",
+     "withSha": "d14e7cbd78",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B carries a cardboard moving box past a stack topped by a houseplant; A puts toys from the floor into a chest."
+    }
+   ]
+  },
+  "voc:A1:umziehen": {
+   "status": "passed",
+   "sha": "d14e7cbd78",
+   "bytes": 2407,
+   "pencil": "camel",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "d14e7cbd78",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "moving",
+     "alt": [
+      "carrying",
+      "boxes"
+     ],
+     "de": "umziehen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:aufräumen",
+     "round": 1,
+     "sha": "d14e7cbd78",
+     "withSha": "42348800eb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B carries a cardboard moving box past a stack topped by a houseplant; A puts toys from the floor into a chest."
+    }
+   ]
+  },
+  "voc:A1:kochen": {
+   "status": "untested",
+   "sha": "1ea2fd8538",
+   "bytes": 2341,
+   "pencil": "brick",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "88b99d2f89",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "cook",
+     "alt": [
+      "chef",
+      "stir"
+     ],
+     "de": "kochen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Koch",
+     "round": 1,
+     "sha": "88b99d2f89",
+     "withSha": "e3e9e1d305",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "B faces us in full chef's whites (tall hat, double-breasted jacket), so it reads as the person; A is side-on, stirring a pot at a stove, so it reads as the action. A also seems to wear a small chef's hat, which weakens the contrast."
+    }
+   ],
+   "todo": "redrawn since its test: test it again"
+  },
+  "voc:A1:waschen": {
+   "status": "passed",
+   "sha": "beb4e3d87a",
+   "bytes": 2003,
+   "pencil": "skin1",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "beb4e3d87a",
+     "round": 1,
+     "date": "2026-12-18",
+     "en": "wash",
+     "alt": [
+      "wash hands",
+      "sink"
+     ],
+     "de": "waschen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

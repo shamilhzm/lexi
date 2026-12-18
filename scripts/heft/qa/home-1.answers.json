@@ -26,6 +26,7 @@
   "c9a2f7f19c": "voc:A1:der Balkon",
   "ca46be3c91": "voc:A1:der Fernseher",
   "cc63181363": "voc:A1:das Holz",
+  "d3aa805856": "voc:A1:der Garten",
   "d474209aa5": "voc:A1:der Garten"
  },
  "rounds": [
@@ -310,6 +311,22 @@
       "confidence": "sure",
       "why": "A is low, with three drawers and a plant on top; B is tall, with two doors."
      }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "d3aa805856": {
+     "en": "garden",
+     "alt": [
+      "yard",
+      "flower bed"
+     ],
+     "de": "der Garten"
     }
    }
   }

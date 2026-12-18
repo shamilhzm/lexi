@@ -1,0 +1,310 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against home-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0ebe872baa": "voc:A1:der Herd",
+  "42348800eb": "voc:A1:aufräumen",
+  "486ffc08f0": "voc:A1:der Geschirrspüler",
+  "51ff27df35": "voc:A1:putzen",
+  "56556d27d9": "voc:A1:der Eimer",
+  "66fbcbb40e": "voc:A1:das Bügeln",
+  "685b6ef78b": "voc:A1:die Dusche",
+  "71b26cf6d7": "voc:A1:die Toilette",
+  "762fc6d01d": "voc:A1:der Waschkorb",
+  "88b99d2f89": "voc:A1:kochen",
+  "97006a2183": "voc:A1:die Wäsche",
+  "ad724918a7": "voc:A1:der Müll",
+  "beb4e3d87a": "voc:A1:waschen",
+  "c630251c81": "voc:A1:duschen",
+  "c7974aec4a": "voc:A1:der Kühlschrank",
+  "c842ed5833": "voc:A1:das Bad",
+  "d0bc295b8d": "voc:A1:die Kaffeemaschine",
+  "d14e7cbd78": "voc:A1:umziehen",
+  "d92cd814fb": "voc:A1:wischen",
+  "dd760a21c4": "voc:A1:der Waschsalon",
+  "e3e9e1d305": "voc:A1:der Koch",
+  "e7e1c0e37b": "voc:A1:die Waschmaschine",
+  "ed9f5e8515": "voc:A1:baden"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "0ebe872baa": {
+     "en": "stove",
+     "alt": [
+      "oven",
+      "cooker"
+     ],
+     "de": "der Herd"
+    },
+    "51ff27df35": {
+     "en": "clean",
+     "alt": [
+      "window",
+      "wipe"
+     ],
+     "de": "putzen"
+    },
+    "685b6ef78b": {
+     "en": "shower",
+     "alt": [
+      "shower curtain",
+      "bathroom"
+     ],
+     "de": "die Dusche"
+    },
+    "88b99d2f89": {
+     "en": "cook",
+     "alt": [
+      "chef",
+      "stir"
+     ],
+     "de": "kochen"
+    },
+    "beb4e3d87a": {
+     "en": "wash",
+     "alt": [
+      "wash hands",
+      "sink"
+     ],
+     "de": "waschen"
+    },
+    "d0bc295b8d": {
+     "en": "coffee maker",
+     "alt": [
+      "coffee machine",
+      "coffee pot"
+     ],
+     "de": "die Kaffeemaschine"
+    },
+    "dd760a21c4": {
+     "en": "laundromat",
+     "alt": [
+      "washing machine",
+      "laundry"
+     ],
+     "de": "der Waschsalon"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b2",
+   "replies": {
+    "42348800eb": {
+     "en": "tidy up",
+     "alt": [
+      "pack",
+      "put away"
+     ],
+     "de": "aufräumen"
+    },
+    "56556d27d9": {
+     "en": "bucket",
+     "alt": [
+      "pail",
+      "sponge"
+     ],
+     "de": "der Eimer"
+    },
+    "71b26cf6d7": {
+     "en": "toilet",
+     "alt": [
+      "toilet paper",
+      "bathroom"
+     ],
+     "de": "die Toilette"
+    },
+    "97006a2183": {
+     "en": "clothesline",
+     "alt": [
+      "laundry",
+      "hang out the washing"
+     ],
+     "de": "die Wäscheleine"
+    },
+    "c630251c81": {
+     "en": "shower",
+     "alt": [
+      "bathtub",
+      "wash hair"
+     ],
+     "de": "duschen"
+    },
+    "d92cd814fb": {
+     "en": "mop",
+     "alt": [
+      "clean",
+      "cleaner"
+     ],
+     "de": "wischen"
+    },
+    "e7e1c0e37b": {
+     "en": "washing machine",
+     "alt": [
+      "washer",
+      "laundry"
+     ],
+     "de": "die Waschmaschine"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "single",
+   "tester": "b3",
+   "replies": {
+    "486ffc08f0": {
+     "en": "dishwasher",
+     "alt": [
+      "dish rack",
+      "dishes"
+     ],
+     "de": "die Spülmaschine"
+    },
+    "66fbcbb40e": {
+     "en": "ironing",
+     "alt": [
+      "iron",
+      "ironing board"
+     ],
+     "de": "bügeln"
+    },
+    "762fc6d01d": {
+     "en": "laundry basket",
+     "alt": [
+      "laundry",
+      "basket"
+     ],
+     "de": "der Wäschekorb"
+    },
+    "ad724918a7": {
+     "en": "trash",
+     "alt": [
+      "garbage bag",
+      "rubbish"
+     ],
+     "de": "der Müll"
+    },
+    "c7974aec4a": {
+     "en": "fridge",
+     "alt": [
+      "refrigerator",
+      "groceries"
+     ],
+     "de": "der Kühlschrank"
+    },
+    "d14e7cbd78": {
+     "en": "moving",
+     "alt": [
+      "carrying",
+      "boxes"
+     ],
+     "de": "umziehen"
+    },
+    "ed9f5e8515": {
+     "en": "bath",
+     "alt": [
+      "bathtub",
+      "bubble bath"
+     ],
+     "de": "die Badewanne"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-18",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "685b6ef78b",
+     "B": "c630251c81",
+     "reply": {
+      "A": "shower, the place (die Dusche)",
+      "B": "to shower (duschen)",
+      "confidence": "sure",
+      "why": "A is an empty shower cubicle with spray and curtain; B shows a person under the spray with shampoo foam on their head."
+     }
+    },
+    "p2": {
+     "A": "c842ed5833",
+     "B": "ed9f5e8515",
+     "reply": {
+      "A": "bathroom (das Bad)",
+      "B": "to bathe (baden)",
+      "confidence": "sure",
+      "why": "A is an empty room with tub, basin and mirror; B shows someone lying in a bubble bath."
+     }
+    },
+    "p3": {
+     "A": "88b99d2f89",
+     "B": "e3e9e1d305",
+     "reply": {
+      "A": "to cook (kochen)",
+      "B": "cook, chef (der Koch)",
+      "confidence": "fairly sure",
+      "why": "B faces us in full chef's whites (tall hat, double-breasted jacket), so it reads as the person; A is side-on, stirring a pot at a stove, so it reads as the action. A also seems to wear a small chef's hat, which weakens the contrast."
+     }
+    },
+    "p4": {
+     "A": "dd760a21c4",
+     "B": "e7e1c0e37b",
+     "reply": {
+      "A": "laundrette (der Waschsalon)",
+      "B": "washing machine (die Waschmaschine)",
+      "confidence": "sure",
+      "why": "A is a bank of six stacked machines, a public laundry; B is a single machine."
+     }
+    },
+    "p5": {
+     "A": "762fc6d01d",
+     "B": "97006a2183",
+     "reply": {
+      "A": "laundry basket (der Waschkorb)",
+      "B": "laundry (die Wäsche)",
+      "confidence": "sure",
+      "why": "The basket is the main object in A; B shows clothes pegged on a line, with no basket."
+     }
+    },
+    "p6": {
+     "A": "51ff27df35",
+     "B": "d92cd814fb",
+     "reply": {
+      "A": "to clean (putzen)",
+      "B": "to wipe, mop (wischen)",
+      "confidence": "fairly sure",
+      "why": "B mops a floor with a mop and bucket, which matches 'mop' and 'Boden wischen'; A cleans a window until it sparkles ('Fenster putzen'). But A is also wiping with a cloth, so 'wipe' could fit A too."
+     }
+    },
+    "p7": {
+     "A": "42348800eb",
+     "B": "d14e7cbd78",
+     "reply": {
+      "A": "to tidy up (aufräumen)",
+      "B": "to move house (umziehen)",
+      "confidence": "sure",
+      "why": "B carries a cardboard moving box past a stack topped by a houseplant; A puts toys from the floor into a chest."
+     }
+    },
+    "p8": {
+     "A": "486ffc08f0",
+     "B": "e7e1c0e37b",
+     "reply": {
+      "A": "dishwasher (der Geschirrspüler)",
+      "B": "washing machine (die Waschmaschine)",
+      "confidence": "sure",
+      "why": "A is an open dishwasher with cups and plates in its racks; B is a front-loader with a sock in the drum."
+     }
+    }
+   }
+  }
+ ]
+}

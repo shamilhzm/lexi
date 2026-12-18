@@ -329,10 +329,20 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:baden",
+     "round": 1,
+     "sha": "c842ed5833",
+     "withSha": "ed9f5e8515",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty room with tub, basin and mirror; B shows someone lying in a bubble bath."
+    }
+   ]
   },
   "voc:A1:der Garten": {
-   "status": "untested",
+   "status": "passed",
    "sha": "d3aa805856",
    "bytes": 2507,
    "pencil": "leaf",
@@ -350,10 +360,22 @@
      "de": "der Zaun",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "d3aa805856",
+     "round": 2,
+     "date": "2026-12-18",
+     "en": "garden",
+     "alt": [
+      "yard",
+      "flower bed"
+     ],
+     "de": "der Garten",
+     "pass": true,
+     "article": "der"
     }
    ],
-   "pairs": [],
-   "todo": "redrawn since its test: test it again"
+   "pairs": []
   },
   "voc:A1:der Balkon": {
    "status": "passed",

@@ -23,6 +23,14 @@
     ["voc:A1:das Bett", "voc:A1:die Matratze"],
     ["voc:A1:das Bett", "voc:A1:schlafen"],
     ["voc:A1:das Sofa", "voc:A1:der Sessel"],
-    ["voc:A1:die Kommode", "voc:A1:der Schrank"]
+    ["voc:A1:die Kommode", "voc:A1:der Schrank"],
+    ["voc:A1:die Dusche", "voc:A1:duschen"],
+    ["voc:A1:das Bad", "voc:A1:baden"],
+    ["voc:A1:der Koch", "voc:A1:kochen"],
+    ["voc:A1:die Waschmaschine", "voc:A1:der Waschsalon"],
+    ["voc:A1:die Wäsche", "voc:A1:der Waschkorb"],
+    ["voc:A1:putzen", "voc:A1:wischen"],
+    ["voc:A1:aufräumen", "voc:A1:umziehen"],
+    ["voc:A1:der Geschirrspüler", "voc:A1:die Waschmaschine"]
   ]
 }
