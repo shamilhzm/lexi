@@ -28,7 +28,8 @@ export const HEFT_H = 200;
 export const HEFT_MARGIN = 4;
 /** The pencil layer's slip, applied by the renderer and never authored. */
 export const PENCIL_OFFSET = 2;
-export const HEFT_MAX_BYTES = 4096;
+/** Two figures with a prop need about 5 KB; the level budget bounds the whole file. */
+export const HEFT_MAX_BYTES = 8192;
 export const HEFT_MAX_LAYERS = 8;
 export const HEFT_MAX_PENCILS = 3;
 const MAX_NODES = 200;

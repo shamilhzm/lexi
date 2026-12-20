@@ -280,6 +280,118 @@
     [
       "voc:A1:klicken",
       "voc:A1:der Computer"
+    ],
+    [
+      "voc:A1:der Mond",
+      "voc:A1:der Stern"
+    ],
+    [
+      "voc:A1:der Schnee",
+      "voc:A1:der Winter"
+    ],
+    [
+      "voc:A1:der Regen",
+      "voc:A1:das Wetter"
+    ],
+    [
+      "voc:A1:die Sonne",
+      "voc:A1:der Sommer"
+    ],
+    [
+      "voc:A1:der Frühling",
+      "voc:A1:der Sommer"
+    ],
+    [
+      "voc:A1:der Herbst",
+      "voc:A1:der Wind"
+    ],
+    [
+      "voc:A1:der See",
+      "voc:A1:das Meer"
+    ],
+    [
+      "voc:A1:der Fluss",
+      "voc:A1:der See"
+    ],
+    [
+      "voc:A1:der Wald",
+      "voc:A1:der Baum"
+    ],
+    [
+      "voc:A1:die Blume",
+      "voc:A1:die Rose"
+    ],
+    [
+      "voc:A1:der Frühling",
+      "voc:A1:die Blume"
+    ],
+    [
+      "voc:A1:der Baum",
+      "voc:A1:der Herbst"
+    ],
+    [
+      "voc:A1:der Schnee",
+      "voc:A1:das Wetter"
+    ],
+    [
+      "voc:A1:die Frau",
+      "voc:A1:die Mutter"
+    ],
+    [
+      "voc:A1:der Mann",
+      "voc:A1:der Vater"
+    ],
+    [
+      "voc:A1:das Mädchen",
+      "voc:A1:der Junge"
+    ],
+    [
+      "voc:A1:die Leute",
+      "voc:A1:die Familie"
+    ],
+    [
+      "voc:A1:das Baby",
+      "voc:A1:die Mutter"
+    ],
+    [
+      "voc:A1:die Großmutter",
+      "voc:A1:die Mutter"
+    ],
+    [
+      "voc:A1:der Großvater",
+      "voc:A1:der Vater"
+    ],
+    [
+      "voc:A1:die Frau",
+      "voc:A1:das Mädchen"
+    ],
+    [
+      "voc:A1:der Mann",
+      "voc:A1:der Junge"
+    ],
+    [
+      "voc:A1:der Arzt",
+      "voc:A1:die Ärztin"
+    ],
+    [
+      "voc:A1:der Arzt",
+      "voc:A1:der Zahnarzt"
+    ],
+    [
+      "voc:A1:der Zahn",
+      "voc:A1:der Zahnarzt"
+    ],
+    [
+      "voc:A1:rauchen",
+      "voc:A1:die Zigarette"
+    ],
+    [
+      "voc:A1:schlafen",
+      "voc:A1:träumen"
+    ],
+    [
+      "voc:A1:krank",
+      "voc:A1:schlafen"
     ]
   ]
 }

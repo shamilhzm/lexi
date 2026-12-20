@@ -1,0 +1,381 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against nature-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "003a8ebab1": "voc:A1:der Baum",
+  "1024c55f8f": "voc:A1:der Schnee",
+  "10e2c36a9e": "voc:A1:der Mond",
+  "188b512ef6": "voc:A1:der Frühling",
+  "325ef430e1": "voc:A1:der Winter",
+  "3983079b0c": "voc:A1:der Wind",
+  "518f4f8f18": "voc:A1:der Stern",
+  "61e99d82cb": "voc:A1:der Himmel",
+  "6ae096973f": "voc:A1:das Wetter",
+  "705da0d268": "voc:A1:der Sommer",
+  "7e9c94f701": "voc:A1:die Sonne",
+  "80d8c5c7bc": "voc:A1:der Schnee",
+  "8180a241b5": "voc:A1:der Regen",
+  "9683698e91": "voc:A1:der Herbst",
+  "aae943de43": "voc:A1:die Blume",
+  "aea7baead1": "voc:A1:der Frühling",
+  "ca54a490ee": "voc:A1:der Sommer",
+  "d754195b1a": "voc:A1:das Feuer",
+  "ee31ebda2b": "voc:A1:der Mond",
+  "f6ffd258ef": "voc:A1:der Winter"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "3983079b0c": {
+     "en": "wind",
+     "alt": [
+      "breeze",
+      "storm"
+     ],
+     "de": "der Wind"
+    },
+    "61e99d82cb": {
+     "en": "sky",
+     "alt": [
+      "weather",
+      "landscape"
+     ],
+     "de": "der Himmel"
+    },
+    "7e9c94f701": {
+     "en": "sun",
+     "alt": [
+      "sunshine",
+      "summer"
+     ],
+     "de": "die Sonne"
+    },
+    "8180a241b5": {
+     "en": "rain",
+     "alt": [
+      "rain cloud",
+      "shower"
+     ],
+     "de": "der Regen"
+    },
+    "aea7baead1": {
+     "en": "tree",
+     "alt": [
+      "spring",
+      "blossom"
+     ],
+     "de": "der Baum"
+    },
+    "d754195b1a": {
+     "en": "fire",
+     "alt": [
+      "campfire",
+      "flame"
+     ],
+     "de": "das Feuer"
+    },
+    "ee31ebda2b": {
+     "en": "snow",
+     "alt": [
+      "winter",
+      "snowfall"
+     ],
+     "de": "der Schnee"
+    },
+    "f6ffd258ef": {
+     "en": "moon",
+     "alt": [
+      "night",
+      "crescent"
+     ],
+     "de": "der Mond"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b2",
+   "model": "sonnet",
+   "replies": {
+    "518f4f8f18": {
+     "en": "star",
+     "alt": [
+      "sparkle",
+      "twinkle"
+     ],
+     "de": "der Stern"
+    },
+    "6ae096973f": {
+     "en": "weather",
+     "alt": [
+      "climate",
+      "forecast"
+     ],
+     "de": "das Wetter"
+    },
+    "80d8c5c7bc": {
+     "en": "winter",
+     "alt": [
+      "snow",
+      "snowfall"
+     ],
+     "de": "der Winter"
+    },
+    "9683698e91": {
+     "en": "autumn",
+     "alt": [
+      "fall",
+      "falling leaves"
+     ],
+     "de": "der Herbst"
+    },
+    "ca54a490ee": {
+     "en": "tree",
+     "alt": [
+      "summer",
+      "nature"
+     ],
+     "de": "der Baum"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "518f4f8f18",
+     "B": "ee31ebda2b",
+     "reply": {
+      "A": "star (der Stern)",
+      "B": "moon (der Mond)",
+      "confidence": "sure",
+      "why": "A is a large five-pointed star with rays; B is a crescent with small stars"
+     }
+    },
+    "p2": {
+     "A": "80d8c5c7bc",
+     "B": "f6ffd258ef",
+     "reply": {
+      "A": "snow (der Schnee)",
+      "B": "winter (der Winter)",
+      "confidence": "fairly sure",
+      "why": "A is a snowy fence and snowflakes, a snow scene; B is a bare tree with snow on its branches, which reads as the season"
+     }
+    },
+    "p3": {
+     "A": "6ae096973f",
+     "B": "8180a241b5",
+     "reply": {
+      "A": "weather (das Wetter)",
+      "B": "rain (der Regen)",
+      "confidence": "sure",
+      "why": "A combines sun, rain cloud, snow cloud and wind; B is a rain cloud with drops and puddles"
+     }
+    },
+    "p4": {
+     "A": "7e9c94f701",
+     "B": "ca54a490ee",
+     "reply": {
+      "A": "sun (die Sonne)",
+      "B": "summer (der Sommer)",
+      "confidence": "fairly sure",
+      "why": "A is only a big sun; B is a leafy green tree with a small sun and grass, which suggests the season"
+     }
+    },
+    "p5": {
+     "A": "aea7baead1",
+     "B": "ca54a490ee",
+     "reply": {
+      "A": "spring (der Frühling)",
+      "B": "summer (der Sommer)",
+      "confidence": "fairly sure",
+      "why": "A is a tree in blossom with tulips and a bird; B is a green tree with a sun"
+     }
+    },
+    "p6": {
+     "A": "3983079b0c",
+     "B": "9683698e91",
+     "reply": {
+      "A": "wind (der Wind)",
+      "B": "autumn (der Herbst)",
+      "confidence": "sure",
+      "why": "A shows swirling wind lines with leaves; B is an orange tree with falling leaves"
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "s1",
+   "model": "sonnet",
+   "replies": {
+    "1024c55f8f": {
+     "en": "snow",
+     "alt": [
+      "snowfall",
+      "snowy weather"
+     ],
+     "de": "der Schnee"
+    },
+    "705da0d268": {
+     "en": "summer",
+     "alt": [
+      "holiday",
+      "sunny weather"
+     ],
+     "de": "der Sommer"
+    },
+    "ee31ebda2b": {
+     "en": "night sky",
+     "alt": [
+      "moon",
+      "night"
+     ],
+     "de": "die Nacht"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "s2",
+   "model": "sonnet",
+   "replies": {
+    "188b512ef6": {
+     "en": "spring",
+     "alt": [
+      "garden",
+      "nature"
+     ],
+     "de": "der Frühling"
+    },
+    "325ef430e1": {
+     "en": "winter",
+     "alt": [
+      "snow",
+      "cold"
+     ],
+     "de": "der Winter"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1024c55f8f",
+     "B": "325ef430e1",
+     "reply": {
+      "A": "snow (der Schnee)",
+      "B": "winter (der Winter)",
+      "confidence": "sure",
+      "why": "A is a snowfall onto a drift; B is a collection of winter things (snowflake, snowman, sled, mittens)."
+     }
+    },
+    "p2": {
+     "A": "705da0d268",
+     "B": "7e9c94f701",
+     "reply": {
+      "A": "summer (der Sommer)",
+      "B": "sun (die Sonne)",
+      "confidence": "sure",
+      "why": "A is a sun with summer items (sunglasses, ice cream, beach ball); B is just the sun."
+     }
+    },
+    "p3": {
+     "A": "188b512ef6",
+     "B": "705da0d268",
+     "reply": {
+      "A": "spring (der Frühling)",
+      "B": "summer (der Sommer)",
+      "confidence": "sure",
+      "why": "A shows blossoms, tulips, a singing bird and a sprout; B shows a sun, ice cream, sunglasses and a beach ball."
+     }
+    },
+    "p6": {
+     "A": "1024c55f8f",
+     "B": "6ae096973f",
+     "reply": {
+      "A": "weather (das Wetter)",
+      "B": "snow (der Schnee)",
+      "confidence": "sure",
+      "why": "A shows sun, rain, snow and wind together; B is a snow cloud with a snowdrift."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "t1",
+   "model": "sonnet",
+   "replies": {
+    "10e2c36a9e": {
+     "en": "moon",
+     "alt": [
+      "crescent",
+      "crescent moon"
+     ],
+     "de": "der Mond"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "10e2c36a9e",
+     "B": "518f4f8f18",
+     "reply": {
+      "A": "moon (der Mond)",
+      "B": "star (der Stern)",
+      "confidence": "sure",
+      "why": "A is a crescent with craters; B is a five-pointed star with rays."
+     }
+    },
+    "p2": {
+     "A": "003a8ebab1",
+     "B": "9683698e91",
+     "reply": {
+      "A": "tree (der Baum)",
+      "B": "autumn (der Herbst)",
+      "confidence": "sure",
+      "why": "A is a plain green tree; B has orange foliage and falling leaves."
+     }
+    },
+    "p3": {
+     "A": "1024c55f8f",
+     "B": "6ae096973f",
+     "reply": {
+      "A": "snow (der Schnee)",
+      "B": "weather (das Wetter)",
+      "confidence": "sure",
+      "why": "A is a snowing cloud over snow on the ground; B is a grid of sun, rain, snow and wind symbols."
+     }
+    }
+   }
+  }
+ ]
+}

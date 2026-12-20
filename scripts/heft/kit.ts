@@ -105,6 +105,14 @@ export function shadow(cx: number, rx: number, y = GROUND_Y): string {
   return ellipse(cx, y, rx, 4.5, { fill: P.graphite });
 }
 
+/** **The tree** (der Baum and the seasons): a broad-leaved tree standing on the ground
+ *  line, its trunk forking under a crown with a scalloped edge. Paint the trunk first;
+ *  the crown masks the fork. */
+export const TREE = {
+  trunk: 'M106 176 C110 160 110 142 106 128 C100 120 88 116 80 108 L86 103 C94 110 104 114 110 119 C112 111 112 103 110 95 L119 95 C119 105 119 113 121 119 C129 113 139 109 147 99 L153 104 C145 114 133 122 125 128 C121 142 121 160 125 176 Z',
+  crown: 'M70 104 C56 100 50 84 58 72 C56 56 70 44 86 46 C92 32 110 26 124 32 C138 24 160 32 162 48 C178 50 188 66 180 80 C188 94 178 110 162 108 C154 118 136 118 128 110 C118 118 98 118 92 110 C84 114 74 112 70 104 Z',
+};
+
 // ---------------------------------------------------------------------------------
 // People. Simple figures with hair and no faces. Two views share one set of
 // proportions: head r 13 (12 in profile), shoulders 32 wide, an adult's hair at y≈29
@@ -336,6 +344,63 @@ export function figure(j: Joints, who: Person): FigureParts {
 }
 
 /** Stack a figure's parts into its three layers. */
+/** **Warp a part**: every point of its markup goes through f, and each element's radii
+ *  and stroke width scale by k at its first point (never below the ink's 1.3, never above
+ *  what they were). The board
+ *  allows no scale transform, so the numbers themselves change. Strokes left at the
+ *  pen's default keep it: one pen draws the whole picture. */
+export function warp(markup: string, f: (p: Pt) => Pt, k: (p: Pt) => number): string {
+  const num = (a: string, name: string) => Number((a.match(new RegExp(` ${name}="(-?[\\d.]+)"`)) ?? [])[1]);
+  const put = (a: string, name: string, v: number) => a.replace(new RegExp(` ${name}="-?[\\d.]+"`), ` ${name}="${n(v)}"`);
+  const width = (a: string, s: number) => a.replace(/ stroke-width="([\d.]+)"/, (_, w: string) => ` stroke-width="${n(Math.min(Number(w), Math.max(1.3, Number(w) * s)))}"`);
+  return markup.replace(/<(path|circle|ellipse|rect)([^>]*)\/>/g, (_, tag: string, a: string) => {
+    if (tag === 'path') {
+      const first = (a.match(/ d="M(-?[\d.]+) (-?[\d.]+)/) ?? []).slice(1).map(Number) as Pt;
+      a = width(a.replace(/ d="([^"]*)"/, (__, dd: string) => ` d="${mapPath(dd, f)}"`), k(first));
+    } else if (tag === 'rect') {
+      const p: Pt = [num(a, 'x'), num(a, 'y')]; const s2 = k(p); const [x, y] = f(p);
+      a = width(put(put(put(put(a, 'x', x), 'y', y), 'width', num(a, 'width') * s2), 'height', num(a, 'height') * s2), s2);
+    } else {
+      const p: Pt = [num(a, 'cx'), num(a, 'cy')]; const s2 = k(p); const [cx, cy] = f(p);
+      a = put(put(a, 'cx', cx), 'cy', cy);
+      for (const r of ['r', 'rx', 'ry']) if (a.includes(` ${r}="`)) a = put(a, r, num(a, r) * s2);
+      a = width(a, s2);
+    }
+    return `<${tag}${a}/>`;
+  });
+}
+/** **A smaller part**: every point moves toward o by k. */
+export const scaled = (k: number, o: Pt, markup: string) =>
+  warp(markup, (p) => [o[0] + (p[0] - o[0]) * k, o[1] + (p[1] - o[1]) * k], () => k);
+const warpParts = (fp: FigureParts, f: (p: Pt) => Pt, k: (p: Pt) => number): FigureParts =>
+  ({ back: warp(fp.back, f, k), fill: warp(fp.fill, f, k), front: warp(fp.front, f, k) });
+
+/** Heights on the grown-up figure (`person`) and where a child has them: the head stays
+ *  large and the body and legs shorten, so a child reads as a child even alone. */
+const CHILD_Y: Pt[] = [[0, 64], [33, 86], [59, 108], [63, 112], [107, 138], [138, 155], [167, 170], [176, 176], [200, 196]];
+const childY = (y: number) => {
+  for (let i = 1; i < CHILD_Y.length; i++) {
+    const [a0, b0] = CHILD_Y[i - 1]; const [a1, b1] = CHILD_Y[i];
+    if (y <= a1 || i === CHILD_Y.length - 1) return b0 + ((y - a0) * (b1 - b0)) / (a1 - a0);
+  }
+  return y;
+};
+/** **A child**, facing us at x: `person`'s figure with a child's proportions, about 90
+ *  tall, or `size` times that (a child alone is drawn at 1.4). Poses are given as for a
+ *  grown-up, in its coordinates. Points round to whole numbers, which keeps two or three
+ *  figures inside the byte cap. */
+export function child(x: number, who: Person, pose: FrontPose = {}, size = 1): FigureParts {
+  const kx = (y: number) => (y < 60 ? 0.86 : 0.7);
+  const f = ([px, py]: Pt): Pt => {
+    const p: Pt = [x + (px - x) * kx(py), childY(py)];
+    return [Math.round(x + (p[0] - x) * size), Math.round(GROUND_Y + (p[1] - GROUND_Y) * size)];
+  };
+  return warpParts(person(x, who, pose), f, ([, py]) => kx(py) * size);
+}
+/** A figure at k of its size, standing where it stood. */
+export const smaller = (k: number, x: number, fp: FigureParts): FigureParts =>
+  warpParts(fp, (p) => [x + (p[0] - x) * k, GROUND_Y + (p[1] - GROUND_Y) * k], () => k);
+
 export const layers3 = (f: FigureParts, extra: { back?: string; fill?: string; front?: string } = {}) =>
   [pen(extra.back ?? '', f.back), pencil(f.fill, extra.fill ?? ''), pen(f.front, extra.front ?? '')];
 

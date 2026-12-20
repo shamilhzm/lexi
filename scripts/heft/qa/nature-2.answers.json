@@ -1,0 +1,248 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against nature-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "003a8ebab1": "voc:A1:der Baum",
+  "188b512ef6": "voc:A1:der Frühling",
+  "1c89aa6a29": "voc:A1:die Rose",
+  "2644181dd3": "voc:A1:der Vogel",
+  "33321940c3": "voc:A1:der Fluss",
+  "49094e0499": "voc:A1:der See",
+  "6eadf110e7": "voc:A1:der Fluss",
+  "721da0d0b7": "voc:A1:die Katze",
+  "955c7dc9f0": "voc:A1:das Pferd",
+  "9683698e91": "voc:A1:der Herbst",
+  "aae943de43": "voc:A1:die Blume",
+  "aee89159c9": "voc:A1:das Meer",
+  "c70d76bdd3": "voc:A1:der Hund",
+  "d7820959b4": "voc:A1:der Wald"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "s1",
+   "model": "sonnet",
+   "replies": {
+    "003a8ebab1": {
+     "en": "tree",
+     "alt": [
+      "oak",
+      "bush"
+     ],
+     "de": "der Baum"
+    },
+    "2644181dd3": {
+     "en": "bird",
+     "alt": [
+      "sparrow",
+      "songbird"
+     ],
+     "de": "der Vogel"
+    },
+    "6eadf110e7": {
+     "en": "landscape",
+     "alt": [
+      "countryside",
+      "river"
+     ],
+     "de": "die Landschaft"
+    },
+    "955c7dc9f0": {
+     "en": "horse",
+     "alt": [
+      "pony",
+      "foal"
+     ],
+     "de": "das Pferd"
+    },
+    "aae943de43": {
+     "en": "flower",
+     "alt": [
+      "blossom",
+      "plant"
+     ],
+     "de": "die Blume"
+    },
+    "aee89159c9": {
+     "en": "sea",
+     "alt": [
+      "ocean",
+      "seaside"
+     ],
+     "de": "das Meer"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "s2",
+   "model": "sonnet",
+   "replies": {
+    "1c89aa6a29": {
+     "en": "rose",
+     "alt": [
+      "flower",
+      "peony"
+     ],
+     "de": "die Rose"
+    },
+    "49094e0499": {
+     "en": "lake",
+     "alt": [
+      "pond",
+      "landscape"
+     ],
+     "de": "der See"
+    },
+    "721da0d0b7": {
+     "en": "cat",
+     "alt": [
+      "kitten",
+      "pet"
+     ],
+     "de": "die Katze"
+    },
+    "c70d76bdd3": {
+     "en": "forest",
+     "alt": [
+      "woods",
+      "trees"
+     ],
+     "de": "der Wald"
+    },
+    "d7820959b4": {
+     "en": "dog",
+     "alt": [
+      "puppy",
+      "pet"
+     ],
+     "de": "der Hund"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "49094e0499",
+     "B": "aee89159c9",
+     "reply": {
+      "A": "lake (der See)",
+      "B": "sea (das Meer)",
+      "confidence": "sure",
+      "why": "A is a small pond-like water body ringed by land, trees and reeds; B is open water to the horizon with waves, a sailboat and gulls."
+     }
+    },
+    "p2": {
+     "A": "49094e0499",
+     "B": "6eadf110e7",
+     "reply": {
+      "A": "lake (der See)",
+      "B": "river (der Fluss)",
+      "confidence": "sure",
+      "why": "A is an enclosed oval water body; B is a winding ribbon of water that narrows into the distance."
+     }
+    },
+    "p3": {
+     "A": "003a8ebab1",
+     "B": "d7820959b4",
+     "reply": {
+      "A": "tree (der Baum)",
+      "B": "forest (der Wald)",
+      "confidence": "sure",
+      "why": "A is a single tree; B is many trees grouped together."
+     }
+    },
+    "p4": {
+     "A": "1c89aa6a29",
+     "B": "aae943de43",
+     "reply": {
+      "A": "rose (die Rose)",
+      "B": "flower (die Blume)",
+      "confidence": "fairly sure",
+      "why": "A is a spiral rosebud with thorns; B is a generic five-petal flower."
+     }
+    },
+    "p5": {
+     "A": "188b512ef6",
+     "B": "aae943de43",
+     "reply": {
+      "A": "spring (der Frühling)",
+      "B": "flower (die Blume)",
+      "confidence": "sure",
+      "why": "A is a scene with blossoms, tulips, a bird and a sprout; B is a single flower."
+     }
+    },
+    "p6": {
+     "A": "003a8ebab1",
+     "B": "9683698e91",
+     "reply": {
+      "A": "autumn (der Herbst)",
+      "B": "tree (der Baum)",
+      "confidence": "sure",
+      "why": "A is a tree with orange foliage and falling leaves; B is a plain green tree."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "t2",
+   "model": "sonnet",
+   "replies": {
+    "33321940c3": {
+     "en": "river",
+     "alt": [
+      "stream",
+      "creek"
+     ],
+     "de": "der Fluss"
+    },
+    "c70d76bdd3": {
+     "en": "dog",
+     "alt": [
+      "puppy",
+      "hound"
+     ],
+     "de": "der Hund"
+    },
+    "d7820959b4": {
+     "en": "forest",
+     "alt": [
+      "woods",
+      "trees"
+     ],
+     "de": "der Wald"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "33321940c3",
+     "B": "49094e0499",
+     "reply": {
+      "A": "river (der Fluss)",
+      "B": "lake (der See)",
+      "confidence": "sure",
+      "why": "A is a winding water channel running through the land; B is an enclosed oval pond with trees around it."
+     }
+    }
+   }
+  }
+ ]
+}

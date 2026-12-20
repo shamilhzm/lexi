@@ -676,6 +676,29 @@ and is either longer or spelled out in full, so the infinitive belongs to the ve
 where both words of a pair share a gloss (*der Schrank* is also a wardrobe), only the terms
 they don't share can tell them apart, so a shared term counts for neither.
 
+### 2026-12-20 — the scorer passed a pair the tester said it guessed
+
+The pair tester put der Junge and der Mann the right way round and called it a guess:
+"the two are otherwise very similar". The scorer read only which picture each answer
+named, so the guess counted as told apart. A right guess is a coin that landed well: a
+learner who sees both pictures would have the same even chance.
+
+**Rule:** a pair is told apart only when the tester is at least fairly sure. A guess
+fails the pair, whichever way it falls.
+
+### 2026-12-20 — the byte cap was set before any picture had two people
+
+The Heftskizze validator capped a picture at 4096 bytes, a size taken from the pilot's
+pictures, each with at most one figure. One grown-up from the kit's `person()` measures
+1842 bytes and a child 2318, so the cap forbade the pictures the guide itself asks for:
+a mother holding her baby, a father carrying his child, a family hand in hand. The
+people chunk failed the validator on every picture with two figures.
+
+**Rule:** size a cap on the largest picture the rules require, measured, not on the
+pictures drawn so far. The cap is now 8192 bytes. The level budget in
+`scripts/budget.ts` still bounds the whole file, and the node cap still bounds the
+picture.
+
 ### 2026-12-20 — a pair tester swapped its own labels, and an ending made a person a verb
 
 **What was believed.** A failed pair means one of its two drawings is ambiguous, so
@@ -696,6 +719,32 @@ own escapes the same way: *swimmer* for *schwimmen*, *runner* for *laufen*. **Ru
 an accepted verb has an agent noun, list it under the entry's `not`, fixed before the
 test like the rest.** `qa.ts` treats those terms as rivals, and `qa.test.ts` holds the
 case.
+
+### 2026-12-20 — a singles tester swapped two of its own keys
+
+**What was believed.** A singles tester's reply is keyed by the file it describes, so
+a wrong answer means the drawing read wrong.
+
+**What was true.** In nature-1 round 1 the reply for the moon's file was "snow" (alt
+"winter", "snowfall") and the reply for the snowy tree's file was "moon" (alt "night",
+"crescent"). Each answer described the other picture, and the files were checked by eye:
+the tester had swapped two keys. The moon read correctly, and the scorer failed it. **Rule:
+when two answers in one batch each describe the other's picture, the tester swapped its
+keys. Keep both tries in the log, take each answer as the reading of the picture it
+describes, and retest an unchanged drawing in a later round.** It is the singles form of
+the pair swap above, and the same check finds it: read the alternatives against the
+picture before redrawing.
+
+**It recurred the next round, and the cause is how the files are opened.** Round 2 of
+nature-1 and round 1 of nature-2 had one more singles swap (the dog read "forest" and the
+forest "dog") and two pair tests with A and B the wrong way round, whose reasons followed
+the wrong binding. The testers took 7 to 16 seconds for 7 to 20 files, so they read in
+parallel, not one file after another; in both singles swaps the slip fell on the last two
+files of the batch. A reason cannot catch a binding slip, because the reason is written
+about the wrong file too. **Rule: a tester opens one file at a time, in the order given, and writes its answer
+for that file before it opens the next; a pair tester opens A, then B, one pair at a
+time.** The slips are kept in the log and the drawings are tested again unchanged
+(`blind.ts --again` for singles, `--retest` for pairs).
 
 ### 2026-12-20 — the gender gate failed the batch on a base rate of zero
 

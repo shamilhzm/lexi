@@ -123,10 +123,12 @@ export function namesWord(rep: { en: string; de: string }, acc: Accept[string] |
 
 const termsOf = (a: Accept, id: string) => (a[id] ? [...a[id].en, ...a[id].de] : []);
 
-/** A pair is told apart when each answer names its own word and not the other. A term
+/** A pair is told apart when each answer names its own word and not the other, and the
+ *  tester did not guess: a right guess is luck, not a difference a learner can see. A term
  *  both words share (der Schrank is also a wardrobe) cannot tell them apart, so it is left
  *  out on both sides. */
 export function toldApart(r: PairReply, a: string, b: string, accept: Accept): boolean {
+  if (/guess/i.test(r.confidence ?? '')) return false;
   const both = (t: string[], u: string[]) => t.filter((x) => !u.some((y) => y.toLowerCase() === x.toLowerCase()));
   const ta = both(termsOf(accept, a), termsOf(accept, b)); const tb = both(termsOf(accept, b), termsOf(accept, a));
   return namesAny(r.A, ta, tb) && !namesAny(r.A, tb, ta) && namesAny(r.B, tb, ta) && !namesAny(r.B, ta, tb);

@@ -1,0 +1,699 @@
+{
+ "chunk": "nature-1",
+ "words": {
+  "voc:A1:regnen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "It rains is der Regen falling, which is drawn."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schneien": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "It snows is der Schnee falling, which is drawn."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:scheinen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The sun shining is die Sonne, which is drawn."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Grad": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A degree is a number on a thermometer."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Norden": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A direction is its letter on the compass."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Osten": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A direction is its letter on the compass."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Süden": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A direction is its letter on the compass."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Sonne": {
+   "status": "passed",
+   "sha": "7e9c94f701",
+   "bytes": 435,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "7e9c94f701",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "sun",
+     "alt": [
+      "sunshine",
+      "summer"
+     ],
+     "de": "die Sonne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 1,
+     "sha": "7e9c94f701",
+     "withSha": "ca54a490ee",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is only a big sun; B is a leafy green tree with a small sun and grass, which suggests the season"
+    },
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 2,
+     "sha": "7e9c94f701",
+     "withSha": "705da0d268",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sun with summer items (sunglasses, ice cream, beach ball); B is just the sun."
+    }
+   ]
+  },
+  "voc:A1:der Mond": {
+   "status": "passed",
+   "sha": "10e2c36a9e",
+   "bytes": 462,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "ee31ebda2b",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "snow",
+     "alt": [
+      "winter",
+      "snowfall"
+     ],
+     "de": "der Schnee",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "ee31ebda2b",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "night sky",
+     "alt": [
+      "moon",
+      "night"
+     ],
+     "de": "die Nacht",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "10e2c36a9e",
+     "round": 3,
+     "date": "2026-12-20",
+     "en": "moon",
+     "alt": [
+      "crescent",
+      "crescent moon"
+     ],
+     "de": "der Mond",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Stern",
+     "round": 1,
+     "sha": "ee31ebda2b",
+     "withSha": "518f4f8f18",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a large five-pointed star with rays; B is a crescent with small stars"
+    },
+    {
+     "with": "voc:A1:der Stern",
+     "round": 3,
+     "sha": "10e2c36a9e",
+     "withSha": "518f4f8f18",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a crescent with craters; B is a five-pointed star with rays."
+    }
+   ]
+  },
+  "voc:A1:der Stern": {
+   "status": "passed",
+   "sha": "518f4f8f18",
+   "bytes": 650,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "518f4f8f18",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "star",
+     "alt": [
+      "sparkle",
+      "twinkle"
+     ],
+     "de": "der Stern",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Mond",
+     "round": 1,
+     "sha": "518f4f8f18",
+     "withSha": "ee31ebda2b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a large five-pointed star with rays; B is a crescent with small stars"
+    },
+    {
+     "with": "voc:A1:der Mond",
+     "round": 3,
+     "sha": "518f4f8f18",
+     "withSha": "10e2c36a9e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a crescent with craters; B is a five-pointed star with rays."
+    }
+   ]
+  },
+  "voc:A1:der Himmel": {
+   "status": "passed",
+   "sha": "61e99d82cb",
+   "bytes": 830,
+   "pencil": "sky",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "61e99d82cb",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "sky",
+     "alt": [
+      "weather",
+      "landscape"
+     ],
+     "de": "der Himmel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Regen": {
+   "status": "passed",
+   "sha": "8180a241b5",
+   "bytes": 2719,
+   "pencil": "graphite",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "8180a241b5",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "rain",
+     "alt": [
+      "rain cloud",
+      "shower"
+     ],
+     "de": "der Regen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Wetter",
+     "round": 1,
+     "sha": "8180a241b5",
+     "withSha": "6ae096973f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A combines sun, rain cloud, snow cloud and wind; B is a rain cloud with drops and puddles"
+    }
+   ]
+  },
+  "voc:A1:der Schnee": {
+   "status": "passed",
+   "sha": "1024c55f8f",
+   "bytes": 1366,
+   "pencil": "graphite",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "80d8c5c7bc",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "winter",
+     "alt": [
+      "snow",
+      "snowfall"
+     ],
+     "de": "der Winter",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "1024c55f8f",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "snow",
+     "alt": [
+      "snowfall",
+      "snowy weather"
+     ],
+     "de": "der Schnee",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Winter",
+     "round": 1,
+     "sha": "80d8c5c7bc",
+     "withSha": "f6ffd258ef",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a snowy fence and snowflakes, a snow scene; B is a bare tree with snow on its branches, which reads as the season"
+    },
+    {
+     "with": "voc:A1:der Winter",
+     "round": 2,
+     "sha": "1024c55f8f",
+     "withSha": "325ef430e1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a snowfall onto a drift; B is a collection of winter things (snowflake, snowman, sled, mittens)."
+    },
+    {
+     "with": "voc:A1:das Wetter",
+     "round": 2,
+     "sha": "1024c55f8f",
+     "withSha": "6ae096973f",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A shows sun, rain, snow and wind together; B is a snow cloud with a snowdrift."
+    },
+    {
+     "with": "voc:A1:das Wetter",
+     "round": 3,
+     "sha": "1024c55f8f",
+     "withSha": "6ae096973f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a snowing cloud over snow on the ground; B is a grid of sun, rain, snow and wind symbols."
+    }
+   ]
+  },
+  "voc:A1:der Wind": {
+   "status": "passed",
+   "sha": "3983079b0c",
+   "bytes": 1316,
+   "pencil": "leaf",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "3983079b0c",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "wind",
+     "alt": [
+      "breeze",
+      "storm"
+     ],
+     "de": "der Wind",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Herbst",
+     "round": 1,
+     "sha": "3983079b0c",
+     "withSha": "9683698e91",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows swirling wind lines with leaves; B is an orange tree with falling leaves"
+    }
+   ]
+  },
+  "voc:A1:das Wetter": {
+   "status": "passed",
+   "sha": "6ae096973f",
+   "bytes": 1951,
+   "pencil": "graphite",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "6ae096973f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "weather",
+     "alt": [
+      "climate",
+      "forecast"
+     ],
+     "de": "das Wetter",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Regen",
+     "round": 1,
+     "sha": "6ae096973f",
+     "withSha": "8180a241b5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A combines sun, rain cloud, snow cloud and wind; B is a rain cloud with drops and puddles"
+    },
+    {
+     "with": "voc:A1:der Schnee",
+     "round": 2,
+     "sha": "6ae096973f",
+     "withSha": "1024c55f8f",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A shows sun, rain, snow and wind together; B is a snow cloud with a snowdrift."
+    },
+    {
+     "with": "voc:A1:der Schnee",
+     "round": 3,
+     "sha": "6ae096973f",
+     "withSha": "1024c55f8f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a snowing cloud over snow on the ground; B is a grid of sun, rain, snow and wind symbols."
+    }
+   ]
+  },
+  "voc:A1:das Feuer": {
+   "status": "passed",
+   "sha": "d754195b1a",
+   "bytes": 1420,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "d754195b1a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "fire",
+     "alt": [
+      "campfire",
+      "flame"
+     ],
+     "de": "das Feuer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Frühling": {
+   "status": "passed",
+   "sha": "188b512ef6",
+   "bytes": 3141,
+   "pencil": "brown",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "aea7baead1",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tree",
+     "alt": [
+      "spring",
+      "blossom"
+     ],
+     "de": "der Baum",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "188b512ef6",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "spring",
+     "alt": [
+      "garden",
+      "nature"
+     ],
+     "de": "der Frühling",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 1,
+     "sha": "aea7baead1",
+     "withSha": "ca54a490ee",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a tree in blossom with tulips and a bird; B is a green tree with a sun"
+    },
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 2,
+     "sha": "188b512ef6",
+     "withSha": "705da0d268",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows blossoms, tulips, a singing bird and a sprout; B shows a sun, ice cream, sunglasses and a beach ball."
+    },
+    {
+     "with": "voc:A1:die Blume",
+     "round": 1,
+     "sha": "188b512ef6",
+     "withSha": "aae943de43",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a scene with blossoms, tulips, a bird and a sprout; B is a single flower."
+    }
+   ]
+  },
+  "voc:A1:der Sommer": {
+   "status": "passed",
+   "sha": "705da0d268",
+   "bytes": 1845,
+   "pencil": "ochre",
+   "share": 0.34,
+   "tries": [
+    {
+     "sha": "ca54a490ee",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tree",
+     "alt": [
+      "summer",
+      "nature"
+     ],
+     "de": "der Baum",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "705da0d268",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "summer",
+     "alt": [
+      "holiday",
+      "sunny weather"
+     ],
+     "de": "der Sommer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Sonne",
+     "round": 1,
+     "sha": "ca54a490ee",
+     "withSha": "7e9c94f701",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is only a big sun; B is a leafy green tree with a small sun and grass, which suggests the season"
+    },
+    {
+     "with": "voc:A1:der Frühling",
+     "round": 1,
+     "sha": "ca54a490ee",
+     "withSha": "aea7baead1",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a tree in blossom with tulips and a bird; B is a green tree with a sun"
+    },
+    {
+     "with": "voc:A1:die Sonne",
+     "round": 2,
+     "sha": "705da0d268",
+     "withSha": "7e9c94f701",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sun with summer items (sunglasses, ice cream, beach ball); B is just the sun."
+    },
+    {
+     "with": "voc:A1:der Frühling",
+     "round": 2,
+     "sha": "705da0d268",
+     "withSha": "188b512ef6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows blossoms, tulips, a singing bird and a sprout; B shows a sun, ice cream, sunglasses and a beach ball."
+    }
+   ]
+  },
+  "voc:A1:der Herbst": {
+   "status": "passed",
+   "sha": "9683698e91",
+   "bytes": 3417,
+   "pencil": "coral",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "9683698e91",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "autumn",
+     "alt": [
+      "fall",
+      "falling leaves"
+     ],
+     "de": "der Herbst",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Wind",
+     "round": 1,
+     "sha": "9683698e91",
+     "withSha": "3983079b0c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows swirling wind lines with leaves; B is an orange tree with falling leaves"
+    },
+    {
+     "with": "voc:A1:der Baum",
+     "round": 3,
+     "sha": "9683698e91",
+     "withSha": "003a8ebab1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain green tree; B has orange foliage and falling leaves."
+    },
+    {
+     "with": "voc:A1:der Baum",
+     "round": 1,
+     "sha": "9683698e91",
+     "withSha": "003a8ebab1",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A is a tree with orange foliage and falling leaves; B is a plain green tree."
+    }
+   ]
+  },
+  "voc:A1:der Winter": {
+   "status": "passed",
+   "sha": "325ef430e1",
+   "bytes": 2240,
+   "pencil": "coral",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "f6ffd258ef",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "moon",
+     "alt": [
+      "night",
+      "crescent"
+     ],
+     "de": "der Mond",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "325ef430e1",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "winter",
+     "alt": [
+      "snow",
+      "cold"
+     ],
+     "de": "der Winter",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schnee",
+     "round": 1,
+     "sha": "f6ffd258ef",
+     "withSha": "80d8c5c7bc",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a snowy fence and snowflakes, a snow scene; B is a bare tree with snow on its branches, which reads as the season"
+    },
+    {
+     "with": "voc:A1:der Schnee",
+     "round": 2,
+     "sha": "325ef430e1",
+     "withSha": "1024c55f8f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a snowfall onto a drift; B is a collection of winter things (snowflake, snowman, sled, mittens)."
+    }
+   ]
+  }
+ }
+}

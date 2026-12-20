@@ -1,0 +1,695 @@
+{
+ "chunk": "people-1",
+ "words": {
+  "voc:A1:das Kind": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A child is drawn as a girl or a boy: das Mädchen, der Junge."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Eltern": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Two parents are drawn with their children: die Familie."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Mama": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The same picture as die Mutter, the everyday word for it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Papa": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The same picture as der Vater, the everyday word for it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Oma": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The same picture as die Großmutter, the everyday word for it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Opa": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The same picture as der Großvater, the everyday word for it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Großeltern": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Two old people side by side are an old couple; with their grandchild they are die Familie."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mensch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Any person: a man or a woman, der Mann or die Frau."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der/die Erwachsene": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A grown-up is der Mann or die Frau."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Herr": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A gentleman is a man: der Mann."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Langschläfer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A late riser is someone asleep: schlafen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Stammbaum": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A family tree is a chart of faces and names."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:verheiratet": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Being married is a couple or a ring: das Paar, der Ring."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:heiraten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Marrying is the wedding: die Hochzeit."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Bruder": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Schwester": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Tochter": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Sohn": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Tante": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Onkel": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Neffe": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Enkel": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Geschwister": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Einzelkind": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Freund": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Partner": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der/die Verwandte": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der/die Bekannte": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:geschieden": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A relation, not a look: a boy is not a brother until someone else is in the picture."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mann": {
+   "status": "untested",
+   "sha": "7314da9a11",
+   "bytes": 1932,
+   "pencil": "sky",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "7314da9a11",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "man",
+     "alt": [
+      "boy",
+      "guy"
+     ],
+     "de": "der Mann",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Vater",
+     "round": 1,
+     "sha": "7314da9a11",
+     "withSha": "166567c1da",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a man with a child on his shoulders; B is a lone man."
+    },
+    {
+     "with": "voc:A1:der Junge",
+     "round": 1,
+     "sha": "7314da9a11",
+     "withSha": "36a900c820",
+     "pass": false,
+     "confidence": "guessing",
+     "why": "A is a shorter figure with short legs and a bigger head, so it looks younger. B is taller and longer-legged. The two are otherwise very similar."
+    }
+   ],
+   "todo": "test it beside der Junge"
+  },
+  "voc:A1:die Frau": {
+   "status": "passed",
+   "sha": "07e36d7608",
+   "bytes": 2003,
+   "pencil": "coral",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "07e36d7608",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "woman",
+     "alt": [
+      "girl",
+      "lady"
+     ],
+     "de": "die Frau",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Mutter",
+     "round": 1,
+     "sha": "07e36d7608",
+     "withSha": "e2cdaeb743",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a lone woman; B is a woman holding a baby."
+    },
+    {
+     "with": "voc:A1:das Mädchen",
+     "round": 1,
+     "sha": "07e36d7608",
+     "withSha": "ec252df31b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall adult figure in a dress. B is a smaller figure with pigtails holding a balloon."
+    }
+   ]
+  },
+  "voc:A1:das Mädchen": {
+   "status": "untested",
+   "sha": "ec252df31b",
+   "bytes": 2747,
+   "pencil": "coral",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "ec252df31b",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "girl",
+     "alt": [
+      "child",
+      "balloon"
+     ],
+     "de": "das Mädchen",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Junge",
+     "round": 1,
+     "sha": "ec252df31b",
+     "withSha": "36a900c820",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has short hair and trousers; B has pigtails, a dress and a balloon."
+    },
+    {
+     "with": "voc:A1:die Frau",
+     "round": 1,
+     "sha": "ec252df31b",
+     "withSha": "07e36d7608",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall adult figure in a dress. B is a smaller figure with pigtails holding a balloon."
+    }
+   ],
+   "todo": "test it beside der Junge"
+  },
+  "voc:A1:der Junge": {
+   "status": "untested",
+   "sha": "39c7c70ad2",
+   "bytes": 2133,
+   "pencil": "leaf",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "36a900c820",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "boy",
+     "alt": [
+      "child",
+      "person"
+     ],
+     "de": "der Junge",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Mädchen",
+     "round": 1,
+     "sha": "36a900c820",
+     "withSha": "ec252df31b",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has short hair and trousers; B has pigtails, a dress and a balloon."
+    },
+    {
+     "with": "voc:A1:der Mann",
+     "round": 1,
+     "sha": "36a900c820",
+     "withSha": "7314da9a11",
+     "pass": false,
+     "confidence": "guessing",
+     "why": "A is a shorter figure with short legs and a bigger head, so it looks younger. B is taller and longer-legged. The two are otherwise very similar."
+    }
+   ],
+   "todo": "redrawn since its test: test it again"
+  },
+  "voc:A1:das Baby": {
+   "status": "passed",
+   "sha": "2e592b365e",
+   "bytes": 1360,
+   "pencil": "skin1",
+   "share": 0.39,
+   "tries": [
+    {
+     "sha": "2e592b365e",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "baby",
+     "alt": [
+      "toddler",
+      "child"
+     ],
+     "de": "das Baby",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Mutter",
+     "round": 1,
+     "sha": "2e592b365e",
+     "withSha": "e2cdaeb743",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small seated figure with a rattle; B is a woman cradling an infant."
+    }
+   ]
+  },
+  "voc:A1:die Leute": {
+   "status": "passed",
+   "sha": "eb4d3d2681",
+   "bytes": 7031,
+   "pencil": "sky",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "eb4d3d2681",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "people",
+     "alt": [
+      "group",
+      "friends"
+     ],
+     "de": "die Leute",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Familie",
+     "round": 1,
+     "sha": "eb4d3d2681",
+     "withSha": "a366998fb0",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a man and woman holding hands with two children between them; B is a generic row of four adults of mixed types with no family structure."
+    }
+   ]
+  },
+  "voc:A1:die Familie": {
+   "status": "passed",
+   "sha": "a366998fb0",
+   "bytes": 6942,
+   "pencil": "coral",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "a366998fb0",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "family",
+     "alt": [
+      "parents",
+      "parents with children"
+     ],
+     "de": "die Familie",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Leute",
+     "round": 1,
+     "sha": "a366998fb0",
+     "withSha": "eb4d3d2681",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a man and woman holding hands with two children between them; B is a generic row of four adults of mixed types with no family structure."
+    }
+   ]
+  },
+  "voc:A1:die Mutter": {
+   "status": "passed",
+   "sha": "e2cdaeb743",
+   "bytes": 2895,
+   "pencil": "sky",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "e2cdaeb743",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "mother",
+     "alt": [
+      "mom",
+      "baby"
+     ],
+     "de": "die Mutter",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Frau",
+     "round": 1,
+     "sha": "e2cdaeb743",
+     "withSha": "07e36d7608",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a lone woman; B is a woman holding a baby."
+    },
+    {
+     "with": "voc:A1:das Baby",
+     "round": 1,
+     "sha": "e2cdaeb743",
+     "withSha": "2e592b365e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small seated figure with a rattle; B is a woman cradling an infant."
+    },
+    {
+     "with": "voc:A1:die Großmutter",
+     "round": 1,
+     "sha": "e2cdaeb743",
+     "withSha": "f575b93a5f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a woman holding a baby. B is an older woman with a hair bun and a cane, holding a child's hand."
+    }
+   ]
+  },
+  "voc:A1:der Vater": {
+   "status": "passed",
+   "sha": "166567c1da",
+   "bytes": 5055,
+   "pencil": "sky",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "166567c1da",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "father",
+     "alt": [
+      "dad",
+      "child on shoulders"
+     ],
+     "de": "der Vater",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Mann",
+     "round": 1,
+     "sha": "166567c1da",
+     "withSha": "7314da9a11",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a man with a child on his shoulders; B is a lone man."
+    },
+    {
+     "with": "voc:A1:der Großvater",
+     "round": 1,
+     "sha": "166567c1da",
+     "withSha": "a0c9e21fdc",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a man with a child on his shoulders. B is a grey-haired man with a cane, holding a child's hand."
+    }
+   ]
+  },
+  "voc:A1:die Großmutter": {
+   "status": "passed",
+   "sha": "f575b93a5f",
+   "bytes": 4106,
+   "pencil": "leaf",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "f575b93a5f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "grandmother",
+     "alt": [
+      "grandma",
+      "granddaughter"
+     ],
+     "de": "die Großmutter",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Mutter",
+     "round": 1,
+     "sha": "f575b93a5f",
+     "withSha": "e2cdaeb743",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a woman holding a baby. B is an older woman with a hair bun and a cane, holding a child's hand."
+    }
+   ]
+  },
+  "voc:A1:der Großvater": {
+   "status": "passed",
+   "sha": "a0c9e21fdc",
+   "bytes": 4089,
+   "pencil": "camel",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "a0c9e21fdc",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "grandfather",
+     "alt": [
+      "grandpa",
+      "old man"
+     ],
+     "de": "der Großvater",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Vater",
+     "round": 1,
+     "sha": "a0c9e21fdc",
+     "withSha": "166567c1da",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a man with a child on his shoulders. B is a grey-haired man with a cane, holding a child's hand."
+    }
+   ]
+  }
+ }
+}

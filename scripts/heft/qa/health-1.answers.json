@@ -1,0 +1,68 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against health-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "1d278d008d": "voc:A1:krank",
+  "2d9fcbfd49": "voc:A1:der Zahnarzt",
+  "2ddbfacdce": "voc:A1:der Zahn",
+  "7fa8e1bad4": "voc:A1:rauchen",
+  "a7b3ee7737": "voc:A1:das Herz",
+  "b07ce1d963": "voc:A1:schlafen",
+  "b45b46a500": "voc:A1:die Zigarette",
+  "bab8555413": "voc:A1:der Fuß",
+  "be1a1960fc": "voc:A1:der Arzt",
+  "c4ee18e95c": "voc:A1:die Ärztin",
+  "d3169ea66f": "voc:A1:träumen",
+  "f823736ab4": "voc:A1:die Hand"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "t4",
+   "model": "sonnet",
+   "replies": {
+    "2d9fcbfd49": {
+     "en": "dentist",
+     "alt": [
+      "dental hygienist",
+      "tooth doctor"
+     ],
+     "de": "der Zahnarzt"
+    },
+    "7fa8e1bad4": {
+     "en": "smoker",
+     "alt": [
+      "smoking",
+      "cigarette"
+     ],
+     "de": "der Raucher"
+    },
+    "bab8555413": {
+     "en": "foot",
+     "alt": [
+      "sock",
+      "barefoot"
+     ],
+     "de": "der Fuß"
+    },
+    "c4ee18e95c": {
+     "en": "doctor",
+     "alt": [
+      "nurse",
+      "physician"
+     ],
+     "de": "die Ärztin"
+    },
+    "d3169ea66f": {
+     "en": "dream",
+     "alt": [
+      "sleep",
+      "bed"
+     ],
+     "de": "der Traum"
+    }
+   }
+  }
+ ]
+}

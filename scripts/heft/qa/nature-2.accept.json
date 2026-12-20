@@ -1,0 +1,14 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A kind the German word covers counts where no other card names it: an oak or any leafy tree is der Baum, woods or woodland der Wald, a mountain lake der See, a pony or a mare das Pferd, a tabby der Katze's kind, a blue tit or songbird der Vogel. A daisy is das Gänseblümchen, a blossom die Blüte, a pond der Teich, a stream or brook der Bach, an ocean der Ozean, a beach der Strand, a coast die Küste, a wave die Welle, a boat das Boot, a puppy der Welpe, a kitten das Kätzchen, a donkey der Esel, a fir der Tannenbaum, a pine die Kiefer, a mountain der Berg, a landscape die Landschaft.",
+  "voc:A1:der Baum": { "en": ["tree", "leafy tree", "deciduous tree", "big tree", "green tree", "oak tree", "shade tree"], "de": ["Baum", "Laubbaum"] },
+  "voc:A1:der Wald": { "en": ["forest", "wood", "woods", "woodland", "forest trees"], "de": ["Wald"] },
+  "voc:A1:die Blume": { "en": ["flower", "wildflower", "wild flower", "pink flower", "garden flower"], "de": ["Blume"] },
+  "voc:A1:die Rose": { "en": ["rose", "red rose", "rose flower"], "de": ["Rose"] },
+  "voc:A1:der See": { "en": ["lake", "mountain lake", "lakeside", "lake shore", "lakeshore"], "de": ["See", "Bergsee"] },
+  "voc:A1:der Fluss": { "en": ["river", "riverbank", "river bank", "river valley", "winding river"], "de": ["Fluss"] },
+  "voc:A1:das Meer": { "en": ["sea", "the sea", "seascape", "open sea", "sea view", "seaside"], "de": ["Meer"] },
+  "voc:A1:der Hund": { "en": ["dog", "hound", "pet dog"], "de": ["Hund"] },
+  "voc:A1:die Katze": { "en": ["cat", "kitty", "tabby", "tabby cat", "ginger cat", "pet cat", "house cat"], "de": ["Katze", "Kater"] },
+  "voc:A1:der Vogel": { "en": ["bird", "songbird", "little bird", "small bird", "blue tit", "tit", "singing bird"], "de": ["Vogel", "Blaumeise", "Meise", "Singvogel"] },
+  "voc:A1:das Pferd": { "en": ["horse", "pony", "mare", "stallion"], "de": ["Pferd", "Pony", "Stute", "Hengst"] }
+}

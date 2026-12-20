@@ -1,0 +1,223 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against people-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "07e36d7608": "voc:A1:die Frau",
+  "166567c1da": "voc:A1:der Vater",
+  "2e592b365e": "voc:A1:das Baby",
+  "36a900c820": "voc:A1:der Junge",
+  "7314da9a11": "voc:A1:der Mann",
+  "a0c9e21fdc": "voc:A1:der Großvater",
+  "a366998fb0": "voc:A1:die Familie",
+  "e2cdaeb743": "voc:A1:die Mutter",
+  "eb4d3d2681": "voc:A1:die Leute",
+  "ec252df31b": "voc:A1:das Mädchen",
+  "f575b93a5f": "voc:A1:die Großmutter"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "t1",
+   "model": "sonnet",
+   "replies": {
+    "166567c1da": {
+     "en": "father",
+     "alt": [
+      "dad",
+      "child on shoulders"
+     ],
+     "de": "der Vater"
+    },
+    "36a900c820": {
+     "en": "boy",
+     "alt": [
+      "child",
+      "person"
+     ],
+     "de": "der Junge"
+    },
+    "a366998fb0": {
+     "en": "family",
+     "alt": [
+      "parents",
+      "parents with children"
+     ],
+     "de": "die Familie"
+    },
+    "e2cdaeb743": {
+     "en": "mother",
+     "alt": [
+      "mom",
+      "baby"
+     ],
+     "de": "die Mutter"
+    },
+    "ec252df31b": {
+     "en": "girl",
+     "alt": [
+      "child",
+      "balloon"
+     ],
+     "de": "das Mädchen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "t2",
+   "model": "sonnet",
+   "replies": {
+    "07e36d7608": {
+     "en": "woman",
+     "alt": [
+      "girl",
+      "lady"
+     ],
+     "de": "die Frau"
+    },
+    "2e592b365e": {
+     "en": "baby",
+     "alt": [
+      "toddler",
+      "child"
+     ],
+     "de": "das Baby"
+    },
+    "7314da9a11": {
+     "en": "man",
+     "alt": [
+      "boy",
+      "guy"
+     ],
+     "de": "der Mann"
+    },
+    "a0c9e21fdc": {
+     "en": "grandfather",
+     "alt": [
+      "grandpa",
+      "old man"
+     ],
+     "de": "der Großvater"
+    },
+    "eb4d3d2681": {
+     "en": "people",
+     "alt": [
+      "group",
+      "friends"
+     ],
+     "de": "die Leute"
+    },
+    "f575b93a5f": {
+     "en": "grandmother",
+     "alt": [
+      "grandma",
+      "granddaughter"
+     ],
+     "de": "die Großmutter"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "07e36d7608",
+     "B": "e2cdaeb743",
+     "reply": {
+      "A": "woman (die Frau)",
+      "B": "mother (die Mutter)",
+      "confidence": "sure",
+      "why": "A is a lone woman; B is a woman holding a baby."
+     }
+    },
+    "p2": {
+     "A": "166567c1da",
+     "B": "7314da9a11",
+     "reply": {
+      "A": "father (der Vater)",
+      "B": "man (der Mann)",
+      "confidence": "sure",
+      "why": "A is a man with a child on his shoulders; B is a lone man."
+     }
+    },
+    "p3": {
+     "A": "36a900c820",
+     "B": "ec252df31b",
+     "reply": {
+      "A": "boy (der Junge)",
+      "B": "girl (das Mädchen)",
+      "confidence": "fairly sure",
+      "why": "A has short hair and trousers; B has pigtails, a dress and a balloon."
+     }
+    },
+    "p4": {
+     "A": "a366998fb0",
+     "B": "eb4d3d2681",
+     "reply": {
+      "A": "family (die Familie)",
+      "B": "people (die Leute)",
+      "confidence": "fairly sure",
+      "why": "A shows a man and woman holding hands with two children between them; B is a generic row of four adults of mixed types with no family structure."
+     }
+    },
+    "p5": {
+     "A": "2e592b365e",
+     "B": "e2cdaeb743",
+     "reply": {
+      "A": "baby (das Baby)",
+      "B": "mother (die Mutter)",
+      "confidence": "sure",
+      "why": "A is a small seated figure with a rattle; B is a woman cradling an infant."
+     }
+    },
+    "p6": {
+     "A": "e2cdaeb743",
+     "B": "f575b93a5f",
+     "reply": {
+      "A": "mother (die Mutter)",
+      "B": "grandmother (die Großmutter)",
+      "confidence": "sure",
+      "why": "A is a woman holding a baby. B is an older woman with a hair bun and a cane, holding a child's hand."
+     }
+    },
+    "p7": {
+     "A": "166567c1da",
+     "B": "a0c9e21fdc",
+     "reply": {
+      "A": "father (der Vater)",
+      "B": "grandfather (der Großvater)",
+      "confidence": "fairly sure",
+      "why": "A is a man with a child on his shoulders. B is a grey-haired man with a cane, holding a child's hand."
+     }
+    },
+    "p8": {
+     "A": "07e36d7608",
+     "B": "ec252df31b",
+     "reply": {
+      "A": "woman (die Frau)",
+      "B": "girl (das Mädchen)",
+      "confidence": "sure",
+      "why": "A is a tall adult figure in a dress. B is a smaller figure with pigtails holding a balloon."
+     }
+    },
+    "p9": {
+     "A": "36a900c820",
+     "B": "7314da9a11",
+     "reply": {
+      "A": "boy (der Junge)",
+      "B": "man (der Mann)",
+      "confidence": "guessing",
+      "why": "A is a shorter figure with short legs and a bigger head, so it looks younger. B is taller and longer-legged. The two are otherwise very similar."
+     }
+    }
+   }
+  }
+ ]
+}

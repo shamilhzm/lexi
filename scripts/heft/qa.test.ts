@@ -46,6 +46,8 @@ describe('namesAny', () => {
     const accept = { a: { en: ['cupboard', 'wardrobe'], de: ['Schrank'] }, b: { en: ['wardrobe'], de: ['Kleiderschrank'] } };
     expect(toldApart({ A: 'cupboard (der Schrank)', B: 'wardrobe (der Kleiderschrank)' }, 'a', 'b', accept)).toBe(true);
     expect(toldApart({ A: 'wardrobe (der Kleiderschrank)', B: 'cupboard (der Schrank)' }, 'a', 'b', accept)).toBe(false);
+    expect(toldApart({ A: 'cupboard (der Schrank)', B: 'wardrobe (der Kleiderschrank)', confidence: 'guessing' }, 'a', 'b', accept)).toBe(false);
+    expect(toldApart({ A: 'cupboard (der Schrank)', B: 'wardrobe (der Kleiderschrank)', confidence: 'fairly sure' }, 'a', 'b', accept)).toBe(true);
   });
 });
 

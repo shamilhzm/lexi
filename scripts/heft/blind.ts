@@ -2,7 +2,7 @@
 // batches, and the confusable pairs, for every drawing with no test as it is now.
 //
 //   node scripts/heft/render.ts <chunk> --out <dir>      first: writes <dir>/<chunk>/blind/
-//   node scripts/heft/blind.ts <chunk> --out <dir> [--round 1] [--batch 9] [--retest 'das Auto|fahren']
+//   node scripts/heft/blind.ts <chunk> --out <dir> [--round 1] [--batch 9] [--retest 'das Auto|fahren'] [--again 'der Mond|der Stern']
 //
 // --retest shows a pair again with the drawings unchanged, for a pair tester whose own
 // reason contradicts its answer (it swapped A and B). Both tries stay in the log.
@@ -14,6 +14,8 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSyn
 import { join } from 'node:path';
 import { assess, label, shaOf } from './qa.ts';
 import { chunkNames, loadChunk, HERE } from './chunks.ts';
+// --again shows single drawings again unchanged, for a singles tester that swapped its own
+// keys (LESSONS, 2026-12-20): every try stays in the log.
 
 const args = process.argv.slice(2);
 const opt = (name: string, dflt: string) => { const i = args.indexOf(`--${name}`); return i >= 0 ? args[i + 1] : dflt; };
@@ -22,6 +24,7 @@ const out = opt('out', '');
 if (!chunk || !out) { console.error('usage: node scripts/heft/blind.ts <chunk> --out <dir> [--round n] [--batch n]'); process.exit(2); }
 const round = Number(opt('round', '1'));
 const size = Number(opt('batch', '9'));
+const again = opt('again', '').split('|').filter(Boolean).map((w) => `voc:A1:${w.trim()}`);
 const retest = opt('retest', '').split(';').filter(Boolean).map((p) => p.split('|').map((w) => `voc:A1:${w.trim()}`).sort().join('|'));
 
 const names = chunkNames().filter((n) => !n.startsWith('_'));
@@ -37,7 +40,7 @@ const png = (id: string) => {
 
 // Singles: drawings of this chunk never tested as they are now.
 const mine = [...where].filter(([, w]) => w.chunk === chunk).map(([id]) => id);
-const singles = mine.filter((id) => !verdicts.get(id)?.tries.some((t) => t.sha === where.get(id)!.sha));
+const singles = mine.filter((id) => again.includes(id) || !verdicts.get(id)?.tries.some((t) => t.sha === where.get(id)!.sha));
 
 // Pairs: both words drawn, one of them here, not yet tested with both drawings as they are.
 const pairs: [string, string][] = JSON.parse(readFileSync(join(HERE, 'qa', 'pairs.json'), 'utf8')).pairs;

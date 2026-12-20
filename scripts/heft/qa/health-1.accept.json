@@ -1,0 +1,152 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A molar is der Zahn's kind. A doctor is der Arzt as a man and die Ärztin as a woman; a medic or a physician names either. Smoke names rauchen (its en is to smoke; der Rauch is the smoke itself), and a dream names träumen (der Traum is the noun). A thermometer is das Thermometer, a fever das Fieber, a bed das Bett, sleeping schlafen, a toothbrush die Zahnbürste, a nurse die Krankenschwester, love die Liebe, a cold die Erkältung, a palm die Handfläche.",
+  "voc:A1:die Hand": {
+    "en": [
+      "hand",
+      "open hand",
+      "human hand",
+      "raised hand",
+      "right hand",
+      "left hand",
+      "hand palm"
+    ],
+    "de": [
+      "Hand"
+    ]
+  },
+  "voc:A1:der Fuß": {
+    "en": [
+      "foot",
+      "bare foot",
+      "barefoot",
+      "human foot",
+      "feet"
+    ],
+    "de": [
+      "Fuß"
+    ]
+  },
+  "voc:A1:der Zahn": {
+    "en": [
+      "tooth",
+      "teeth",
+      "molar",
+      "clean tooth",
+      "white tooth",
+      "shiny tooth",
+      "healthy tooth"
+    ],
+    "de": [
+      "Zahn",
+      "Backenzahn"
+    ]
+  },
+  "voc:A1:das Herz": {
+    "en": [
+      "heart",
+      "red heart",
+      "love heart",
+      "heart shape",
+      "heart symbol"
+    ],
+    "de": [
+      "Herz"
+    ]
+  },
+  "voc:A1:der Arzt": {
+    "en": [
+      "doctor",
+      "physician",
+      "male doctor",
+      "medic",
+      "man doctor"
+    ],
+    "de": [
+      "Arzt",
+      "Doktor"
+    ]
+  },
+  "voc:A1:die Ärztin": {
+    "en": [
+      "doctor",
+      "physician",
+      "female doctor",
+      "woman doctor",
+      "medic",
+      "lady doctor"
+    ],
+    "de": [
+      "Ärztin",
+      "Doktorin"
+    ]
+  },
+  "voc:A1:der Zahnarzt": {
+    "en": [
+      "dentist",
+      "dental",
+      "tooth doctor",
+      "dentist with tooth"
+    ],
+    "de": [
+      "Zahnarzt",
+      "Zahnärztin"
+    ]
+  },
+  "voc:A1:krank": {
+    "en": [
+      "sick",
+      "ill",
+      "illness",
+      "sickness",
+      "sick person",
+      "sick in bed",
+      "ill in bed",
+      "being sick",
+      "being ill",
+      "unwell"
+    ],
+    "de": [
+      "krank",
+      "Krankheit",
+      "krank sein"
+    ]
+  },
+  "voc:A1:rauchen": {
+    "en": [
+      "smoking",
+      "smoke",
+      "smoker",
+      "to smoke",
+      "man smoking",
+      "person smoking"
+    ],
+    "de": [
+      "rauchen",
+      "Raucher"
+    ]
+  },
+  "voc:A1:die Zigarette": {
+    "en": [
+      "cigarette",
+      "lit cigarette",
+      "burning cigarette",
+      "cig"
+    ],
+    "de": [
+      "Zigarette"
+    ]
+  },
+  "voc:A1:träumen": {
+    "en": [
+      "dream",
+      "dreaming",
+      "to dream",
+      "sweet dreams",
+      "dreamer"
+    ],
+    "de": [
+      "träumen",
+      "Traum"
+    ]
+  }
+}

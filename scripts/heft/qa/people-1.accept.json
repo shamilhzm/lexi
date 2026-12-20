@@ -1,0 +1,155 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A mother is die Mutter, and mum or mom names her too (die Mama has no picture of its own); so for dad, grandma and grandpa. The people in a row are die Leute, and die Menschen names them in German (der Mensch has no picture). A lady is die Dame, a crowd die Menge, a group die Gruppe, a toddler das Kleinkind, a couple das Paar, a grandson der Enkel, a granddaughter die Enkelin, grandparents die Großeltern, a daughter die Tochter, a son der Sohn, a balloon der Luftballon.",
+  "voc:A1:der Mann": {
+    "en": [
+      "man",
+      "husband",
+      "a man",
+      "young man",
+      "adult man",
+      "standing man"
+    ],
+    "de": [
+      "Mann"
+    ]
+  },
+  "voc:A1:die Frau": {
+    "en": [
+      "woman",
+      "wife",
+      "a woman",
+      "young woman",
+      "adult woman",
+      "standing woman"
+    ],
+    "de": [
+      "Frau"
+    ]
+  },
+  "voc:A1:das Mädchen": {
+    "en": [
+      "girl",
+      "little girl",
+      "young girl",
+      "girl with balloon",
+      "girl with a balloon"
+    ],
+    "de": [
+      "Mädchen"
+    ]
+  },
+  "voc:A1:der Junge": {
+    "en": [
+      "boy",
+      "little boy",
+      "young boy",
+      "schoolboy"
+    ],
+    "de": [
+      "Junge",
+      "Bub",
+      "Knabe"
+    ]
+  },
+  "voc:A1:das Baby": {
+    "en": [
+      "baby",
+      "baby girl",
+      "baby boy",
+      "little baby",
+      "infant"
+    ],
+    "de": [
+      "Baby"
+    ]
+  },
+  "voc:A1:die Leute": {
+    "en": [
+      "people",
+      "persons",
+      "group of people",
+      "four people",
+      "several people"
+    ],
+    "de": [
+      "Leute",
+      "Menschen"
+    ]
+  },
+  "voc:A1:die Familie": {
+    "en": [
+      "family",
+      "happy family",
+      "family of four",
+      "parents and children",
+      "family holding hands"
+    ],
+    "de": [
+      "Familie"
+    ]
+  },
+  "voc:A1:die Mutter": {
+    "en": [
+      "mother",
+      "mom",
+      "mum",
+      "mommy",
+      "mummy",
+      "mother and baby",
+      "mother with baby",
+      "mother and child",
+      "mother holding baby",
+      "new mother"
+    ],
+    "de": [
+      "Mutter",
+      "Mama",
+      "Mutti"
+    ]
+  },
+  "voc:A1:der Vater": {
+    "en": [
+      "father",
+      "dad",
+      "daddy",
+      "father and child",
+      "father and son",
+      "father and daughter",
+      "father with child",
+      "father carrying child"
+    ],
+    "de": [
+      "Vater",
+      "Papa",
+      "Vati"
+    ]
+  },
+  "voc:A1:die Großmutter": {
+    "en": [
+      "grandmother",
+      "grandma",
+      "granny",
+      "grandmother and granddaughter",
+      "grandmother with grandchild",
+      "grandmother and grandchild"
+    ],
+    "de": [
+      "Großmutter",
+      "Oma"
+    ]
+  },
+  "voc:A1:der Großvater": {
+    "en": [
+      "grandfather",
+      "grandpa",
+      "granddad",
+      "grandfather and grandson",
+      "grandfather with grandchild",
+      "grandfather and grandchild"
+    ],
+    "de": [
+      "Großvater",
+      "Opa"
+    ]
+  }
+}

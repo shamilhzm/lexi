@@ -1,0 +1,418 @@
+{
+ "chunk": "health-1",
+ "words": {
+  "voc:A1:das Auge": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A part of the face: the style draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mund": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A part of the face: the style draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Ohr": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A part of the face: the style draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Nase": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A part of the face: the style draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gesicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A part of the face: the style draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kopf": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A head with no face is a ball with hair; a tester names the person."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Arm": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A part of the figure, which a tester names as the whole person."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Bein": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A part of the figure, which a tester names as the whole person."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Bauch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A part of the figure, which a tester names as the whole person."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Rücken": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A part of the figure, which a tester names as the whole person."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Hals": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A part of the figure, which a tester names as the whole person."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Finger": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A finger alone reads as the hand, or as pointing: die Hand, zeigen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Haar": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Hair is on every figure; alone it reads as a wig or a brush."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gesund": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Healthy shows as sport or fruit, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Muskelkater": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sore muscles, pain, fear and stress show in a face, and the style draws none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wehtun": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sore muscles, pain, fear and stress show in a face, and the style draws none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Angst": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sore muscles, pain, fear and stress show in a face, and the style draws none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Stress": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sore muscles, pain, fear and stress show in a face, and the style draws none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Fieber": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A fever is a thermometer, which a tester names: das Thermometer."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:entspannen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Relaxing is lying in a hammock or a deckchair, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Patient": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A patient is an ill person in a doctor’s care: krank, der Arzt."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:behandeln (Arzt)": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Treating is the doctor at work: der Arzt."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Doktor": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The same picture as der Arzt, the standard word for it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Krankenschwester": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nurse is told from a doctor by a cap no nurse wears now, or by a cross that is a protected emblem."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:motivieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Termin": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "An appointment is a date and a time written down."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Hand": {
+   "status": "untested",
+   "sha": "f823736ab4",
+   "bytes": 1154,
+   "pencil": "skin2",
+   "share": 0.74,
+   "tries": [],
+   "pairs": [],
+   "todo": "test it blind"
+  },
+  "voc:A1:der Fuß": {
+   "status": "passed",
+   "sha": "bab8555413",
+   "bytes": 928,
+   "pencil": "skin2",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "bab8555413",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "foot",
+     "alt": [
+      "sock",
+      "barefoot"
+     ],
+     "de": "der Fuß",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Zahn": {
+   "status": "untested",
+   "sha": "2ddbfacdce",
+   "bytes": 675,
+   "pencil": "sky",
+   "share": 0.62,
+   "tries": [],
+   "pairs": [],
+   "todo": "test it blind"
+  },
+  "voc:A1:das Herz": {
+   "status": "untested",
+   "sha": "a7b3ee7737",
+   "bytes": 420,
+   "pencil": "brick",
+   "share": 1,
+   "tries": [],
+   "pairs": [],
+   "todo": "test it blind"
+  },
+  "voc:A1:der Arzt": {
+   "status": "untested",
+   "sha": "be1a1960fc",
+   "bytes": 1874,
+   "pencil": "sky",
+   "share": 0.59,
+   "tries": [],
+   "pairs": [],
+   "todo": "test it blind"
+  },
+  "voc:A1:die Ärztin": {
+   "status": "untested",
+   "sha": "c4ee18e95c",
+   "bytes": 2063,
+   "pencil": "sky",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "c4ee18e95c",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "doctor",
+     "alt": [
+      "nurse",
+      "physician"
+     ],
+     "de": "die Ärztin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "todo": "test it beside der Arzt"
+  },
+  "voc:A1:der Zahnarzt": {
+   "status": "untested",
+   "sha": "2d9fcbfd49",
+   "bytes": 2627,
+   "pencil": "sky",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "2d9fcbfd49",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "dentist",
+     "alt": [
+      "dental hygienist",
+      "tooth doctor"
+     ],
+     "de": "der Zahnarzt",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "todo": "test it beside der Arzt, der Zahn"
+  },
+  "voc:A1:krank": {
+   "status": "untested",
+   "sha": "1d278d008d",
+   "bytes": 1407,
+   "pencil": "leaf",
+   "share": 0.8,
+   "tries": [],
+   "pairs": [],
+   "todo": "test it blind"
+  },
+  "voc:A1:träumen": {
+   "status": "untested",
+   "sha": "d3169ea66f",
+   "bytes": 2364,
+   "pencil": "sky",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "d3169ea66f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "dream",
+     "alt": [
+      "sleep",
+      "bed"
+     ],
+     "de": "der Traum",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "todo": "test it beside schlafen"
+  },
+  "voc:A1:rauchen": {
+   "status": "untested",
+   "sha": "7fa8e1bad4",
+   "bytes": 1972,
+   "pencil": "brown",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "7fa8e1bad4",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "smoker",
+     "alt": [
+      "smoking",
+      "cigarette"
+     ],
+     "de": "der Raucher",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "todo": "test it beside die Zigarette"
+  },
+  "voc:A1:die Zigarette": {
+   "status": "untested",
+   "sha": "b45b46a500",
+   "bytes": 758,
+   "pencil": "graphite",
+   "share": 0.59,
+   "tries": [],
+   "pairs": [],
+   "todo": "test it blind"
+  }
+ }
+}

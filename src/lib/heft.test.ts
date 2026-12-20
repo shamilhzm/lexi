@@ -106,8 +106,8 @@ describe('the Heftskizze validator', () => {
   });
 
   it('caps size, layers, nodes and depth', () => {
-    bad(ink(`<path d="M10 10 ${'L20 20 '.repeat(800)}"/>`));
-    expect(HEFT_MAX_BYTES).toBe(4096);
+    bad(ink(`<path d="M10 10 ${'L20 20 '.repeat(1400)}"/>`));
+    expect(HEFT_MAX_BYTES).toBe(8192);
     bad(Array.from({ length: 9 }, () => ink('<path d="M10 10 H20"/>')).join(''));
     bad(ink('<path d="M10 10 H20"/>'.repeat(201)));
     bad('<g><g><g><g><g><path d="M10 10 H20"/></g></g></g></g></g>');

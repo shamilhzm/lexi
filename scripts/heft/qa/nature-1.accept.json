@@ -1,0 +1,16 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A kind the German word covers counts where no other card names it: a campfire or bonfire is das Feuer, heaven der Himmel, a crescent moon der Mond, autumn leaves der Herbst. A full moon is der Vollmond, a shooting star die Sternschnuppe, a snowflake die Schneeflocke, a flame die Flamme, sunshine der Sonnenschein, a breeze die Brise, snowy verschneit, a forest fire der Waldbrand, a landscape die Landschaft, clouds die Wolke, a weather forecast die Wettervorhersage, a weather report der Wetterbericht, windy windig, sunny sonnig, summer holidays die Sommerferien, das Frühjahr is spring too but is its own card.",
+  "voc:A1:die Sonne": { "en": ["sun", "the sun", "shining sun", "bright sun"], "de": ["Sonne"] },
+  "voc:A1:der Mond": { "en": ["moon", "crescent moon", "half moon", "moon and stars", "new moon", "night moon"], "de": ["Mond", "Halbmond", "Mondsichel"] },
+  "voc:A1:der Stern": { "en": ["star", "shining star", "bright star", "stars"], "de": ["Stern"] },
+  "voc:A1:der Himmel": { "en": ["sky", "skies", "blue sky", "heaven", "heavens"], "de": ["Himmel"] },
+  "voc:A1:der Regen": { "en": ["rain", "raining", "rainfall", "rain cloud", "rain clouds", "rainy cloud"], "de": ["Regen", "Regenwolke"] },
+  "voc:A1:der Schnee": { "en": ["snow", "snowfall", "snowing", "falling snow"], "de": ["Schnee", "Schneefall"] },
+  "voc:A1:der Wind": { "en": ["wind", "gust", "gust of wind", "gusts", "blowing wind", "wind gust"], "de": ["Wind", "Windstoß"] },
+  "voc:A1:das Wetter": { "en": ["weather", "weather types", "kinds of weather", "types of weather", "weather symbols", "weather icons", "weather conditions"], "de": ["Wetter"] },
+  "voc:A1:das Feuer": { "en": ["fire", "campfire", "camp fire", "bonfire", "fireplace fire", "open fire"], "de": ["Feuer", "Lagerfeuer"] },
+  "voc:A1:der Frühling": { "en": ["spring", "springtime", "spring time"], "de": ["Frühling"] },
+  "voc:A1:der Sommer": { "en": ["summer", "summertime", "summer time", "summer day"], "de": ["Sommer"] },
+  "voc:A1:der Herbst": { "en": ["autumn", "fall", "autumn leaves", "fall leaves", "autumn tree", "fall tree"], "de": ["Herbst"] },
+  "voc:A1:der Winter": { "en": ["winter", "wintertime", "winter time", "winter tree", "winter scene"], "de": ["Winter"] }
+}

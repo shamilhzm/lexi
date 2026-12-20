@@ -1,0 +1,430 @@
+{
+ "chunk": "nature-2",
+ "words": {
+  "voc:A1:das Tier": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An animal is any one of them: a dog would be der Hund, a horse das Pferd."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Baum": {
+   "status": "passed",
+   "sha": "003a8ebab1",
+   "bytes": 1860,
+   "pencil": "leaf",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "003a8ebab1",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tree",
+     "alt": [
+      "oak",
+      "bush"
+     ],
+     "de": "der Baum",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Herbst",
+     "round": 3,
+     "sha": "003a8ebab1",
+     "withSha": "9683698e91",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain green tree; B has orange foliage and falling leaves."
+    },
+    {
+     "with": "voc:A1:der Wald",
+     "round": 1,
+     "sha": "003a8ebab1",
+     "withSha": "d7820959b4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single tree; B is many trees grouped together."
+    },
+    {
+     "with": "voc:A1:der Herbst",
+     "round": 1,
+     "sha": "003a8ebab1",
+     "withSha": "9683698e91",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A is a tree with orange foliage and falling leaves; B is a plain green tree."
+    }
+   ]
+  },
+  "voc:A1:der Wald": {
+   "status": "passed",
+   "sha": "d7820959b4",
+   "bytes": 2482,
+   "pencil": "leaf",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "d7820959b4",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "dog",
+     "alt": [
+      "puppy",
+      "pet"
+     ],
+     "de": "der Hund",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "d7820959b4",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "forest",
+     "alt": [
+      "woods",
+      "trees"
+     ],
+     "de": "der Wald",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Baum",
+     "round": 1,
+     "sha": "d7820959b4",
+     "withSha": "003a8ebab1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single tree; B is many trees grouped together."
+    }
+   ]
+  },
+  "voc:A1:die Blume": {
+   "status": "passed",
+   "sha": "aae943de43",
+   "bytes": 1318,
+   "pencil": "coral",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "aae943de43",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "flower",
+     "alt": [
+      "blossom",
+      "plant"
+     ],
+     "de": "die Blume",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Rose",
+     "round": 1,
+     "sha": "aae943de43",
+     "withSha": "1c89aa6a29",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a spiral rosebud with thorns; B is a generic five-petal flower."
+    },
+    {
+     "with": "voc:A1:der Frühling",
+     "round": 1,
+     "sha": "aae943de43",
+     "withSha": "188b512ef6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a scene with blossoms, tulips, a bird and a sprout; B is a single flower."
+    }
+   ]
+  },
+  "voc:A1:die Rose": {
+   "status": "passed",
+   "sha": "1c89aa6a29",
+   "bytes": 1203,
+   "pencil": "brick",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "1c89aa6a29",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "rose",
+     "alt": [
+      "flower",
+      "peony"
+     ],
+     "de": "die Rose",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Blume",
+     "round": 1,
+     "sha": "1c89aa6a29",
+     "withSha": "aae943de43",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a spiral rosebud with thorns; B is a generic five-petal flower."
+    }
+   ]
+  },
+  "voc:A1:der See": {
+   "status": "passed",
+   "sha": "49094e0499",
+   "bytes": 1631,
+   "pencil": "leaf",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "49094e0499",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "lake",
+     "alt": [
+      "pond",
+      "landscape"
+     ],
+     "de": "der See",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Meer",
+     "round": 1,
+     "sha": "49094e0499",
+     "withSha": "aee89159c9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small pond-like water body ringed by land, trees and reeds; B is open water to the horizon with waves, a sailboat and gulls."
+    },
+    {
+     "with": "voc:A1:der Fluss",
+     "round": 1,
+     "sha": "49094e0499",
+     "withSha": "6eadf110e7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an enclosed oval water body; B is a winding ribbon of water that narrows into the distance."
+    },
+    {
+     "with": "voc:A1:der Fluss",
+     "round": 2,
+     "sha": "49094e0499",
+     "withSha": "33321940c3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a winding water channel running through the land; B is an enclosed oval pond with trees around it."
+    }
+   ]
+  },
+  "voc:A1:der Fluss": {
+   "status": "passed",
+   "sha": "33321940c3",
+   "bytes": 1326,
+   "pencil": "leaf",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "6eadf110e7",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "landscape",
+     "alt": [
+      "countryside",
+      "river"
+     ],
+     "de": "die Landschaft",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "33321940c3",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "river",
+     "alt": [
+      "stream",
+      "creek"
+     ],
+     "de": "der Fluss",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der See",
+     "round": 1,
+     "sha": "6eadf110e7",
+     "withSha": "49094e0499",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an enclosed oval water body; B is a winding ribbon of water that narrows into the distance."
+    },
+    {
+     "with": "voc:A1:der See",
+     "round": 2,
+     "sha": "33321940c3",
+     "withSha": "49094e0499",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a winding water channel running through the land; B is an enclosed oval pond with trees around it."
+    }
+   ]
+  },
+  "voc:A1:das Meer": {
+   "status": "passed",
+   "sha": "aee89159c9",
+   "bytes": 1531,
+   "pencil": "sky",
+   "share": 0.97,
+   "tries": [
+    {
+     "sha": "aee89159c9",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "sea",
+     "alt": [
+      "ocean",
+      "seaside"
+     ],
+     "de": "das Meer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der See",
+     "round": 1,
+     "sha": "aee89159c9",
+     "withSha": "49094e0499",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small pond-like water body ringed by land, trees and reeds; B is open water to the horizon with waves, a sailboat and gulls."
+    }
+   ]
+  },
+  "voc:A1:der Hund": {
+   "status": "passed",
+   "sha": "c70d76bdd3",
+   "bytes": 2150,
+   "pencil": "camel",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "c70d76bdd3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "forest",
+     "alt": [
+      "woods",
+      "trees"
+     ],
+     "de": "der Wald",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "c70d76bdd3",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "dog",
+     "alt": [
+      "puppy",
+      "hound"
+     ],
+     "de": "der Hund",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Katze": {
+   "status": "passed",
+   "sha": "721da0d0b7",
+   "bytes": 1824,
+   "pencil": "ochre",
+   "share": 0.99,
+   "tries": [
+    {
+     "sha": "721da0d0b7",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "cat",
+     "alt": [
+      "kitten",
+      "pet"
+     ],
+     "de": "die Katze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Vogel": {
+   "status": "passed",
+   "sha": "2644181dd3",
+   "bytes": 1441,
+   "pencil": "sky",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "2644181dd3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "bird",
+     "alt": [
+      "sparrow",
+      "songbird"
+     ],
+     "de": "der Vogel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Pferd": {
+   "status": "passed",
+   "sha": "955c7dc9f0",
+   "bytes": 2409,
+   "pencil": "camel",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "955c7dc9f0",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "horse",
+     "alt": [
+      "pony",
+      "foal"
+     ],
+     "de": "das Pferd",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

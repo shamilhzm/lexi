@@ -383,7 +383,8 @@ markup is set as SVG: that second pass is the security boundary.
   at most one decimal; `translate` only, and only on a `g`.
 - Ink stroke widths 1.3–5.5, pencil 2–10. Everything, including the pencil's slip,
   inside a margin of 4.
-- At most 4096 bytes, 8 layers, 3 pencils, 200 nodes, depth 4, printable ASCII.
+- At most 8192 bytes (two figures with a prop need about 5 KB), 8 layers, 3 pencils,
+  200 nodes, depth 4, printable ASCII.
 
 ### H9. The gates, chunk by chunk
 
@@ -398,8 +399,12 @@ markup is set as SVG: that second pass is the security boundary.
    each in English, with up to two alternatives, and in German with the article. A word
    passes when the first English answer or the German one names the card; alternatives
    never count, and the article is recorded but not scored. Confusable pairs are then
-   shown side by side with both words given. Paste the replies verbatim into
-   `<chunk>.answers.json`.
+   shown side by side with both words given; a pair the tester only guesses fails,
+   whichever way the guess falls. A tester opens one file at a time, in the order given,
+   and answers it before it opens the next (a pair: A, then B), because a tester that
+   opens a batch at once has swapped its own keys. Paste the replies verbatim into
+   `<chunk>.answers.json`. A pair added later holds back a word already shipped until
+   the pair is tested.
 5. **Redraw** a failure at most twice, each drawing tested by a fresh tester; a third
    failure is a `BLIND` skip.
 6. **Log and build:** `node scripts/heft/qa.ts <chunk>` writes `<chunk>.qa.json` and
