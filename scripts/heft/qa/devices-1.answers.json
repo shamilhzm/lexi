@@ -1,0 +1,233 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against devices-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "2bea87cbae": "voc:A1:der Computer",
+  "33a44d7450": "voc:A1:das Foto",
+  "3b7b99d4c8": "voc:A1:der Drucker",
+  "8066566301": "voc:A1:das Tablet",
+  "af8abe8c66": "voc:A1:der Laptop",
+  "bdddcc0ff9": "voc:A1:das Handy",
+  "c1a06c5478": "voc:A1:klicken",
+  "c986ece048": "voc:A1:das Fax",
+  "ca46be3c91": "voc:A1:der Fernseher",
+  "e8f9d482b6": "voc:A1:das Telefon",
+  "ef500190b2": "voc:A1:telefonieren",
+  "f28b08c1c8": "voc:A1:die Kamera",
+  "f39a981f3f": "voc:A1:fernsehen"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "2bea87cbae": {
+     "en": "computer",
+     "alt": [
+      "desktop computer",
+      "monitor"
+     ],
+     "de": "der Computer"
+    },
+    "3b7b99d4c8": {
+     "en": "printer",
+     "alt": [
+      "copier",
+      "photo printer"
+     ],
+     "de": "der Drucker"
+    },
+    "af8abe8c66": {
+     "en": "laptop",
+     "alt": [
+      "notebook",
+      "computer"
+     ],
+     "de": "der Laptop"
+    },
+    "bdddcc0ff9": {
+     "en": "smartphone",
+     "alt": [
+      "mobile phone",
+      "cell phone"
+     ],
+     "de": "das Handy"
+    },
+    "e8f9d482b6": {
+     "en": "telephone",
+     "alt": [
+      "landline phone",
+      "phone"
+     ],
+     "de": "das Telefon"
+    },
+    "f28b08c1c8": {
+     "en": "camera",
+     "alt": [
+      "photo camera",
+      "film camera"
+     ],
+     "de": "die Kamera"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b2",
+   "model": "sonnet",
+   "replies": {
+    "33a44d7450": {
+     "en": "photos",
+     "alt": [
+      "pictures",
+      "photo album"
+     ],
+     "de": "die Fotos"
+    },
+    "8066566301": {
+     "en": "tablet",
+     "alt": [
+      "iPad",
+      "touchscreen"
+     ],
+     "de": "das Tablet"
+    },
+    "c1a06c5478": {
+     "en": "click",
+     "alt": [
+      "website",
+      "browser"
+     ],
+     "de": "klicken"
+    },
+    "c986ece048": {
+     "en": "fax machine",
+     "alt": [
+      "telephone",
+      "printer"
+     ],
+     "de": "das Faxgerät"
+    },
+    "ef500190b2": {
+     "en": "phone call",
+     "alt": [
+      "mobile phone",
+      "talking on the phone"
+     ],
+     "de": "telefonieren"
+    },
+    "f39a981f3f": {
+     "en": "watch TV",
+     "alt": [
+      "television",
+      "remote control"
+     ],
+     "de": "fernsehen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "bdddcc0ff9",
+     "B": "e8f9d482b6",
+     "reply": {
+      "A": "mobile phone (das Handy)",
+      "B": "telephone (das Telefon)",
+      "confidence": "sure",
+      "why": "A is a smartphone with app icons; B is a corded landline with handset and keypad"
+     }
+    },
+    "p2": {
+     "A": "2bea87cbae",
+     "B": "af8abe8c66",
+     "reply": {
+      "A": "computer (der Computer)",
+      "B": "laptop (der Laptop)",
+      "confidence": "sure",
+      "why": "A is a desktop monitor with separate keyboard and mouse; B is a single folding laptop"
+     }
+    },
+    "p3": {
+     "A": "8066566301",
+     "B": "af8abe8c66",
+     "reply": {
+      "A": "tablet (das Tablet)",
+      "B": "laptop (der Laptop)",
+      "confidence": "sure",
+      "why": "A is a flat touchscreen slab with app icons, no keyboard; B is a laptop"
+     }
+    },
+    "p4": {
+     "A": "8066566301",
+     "B": "bdddcc0ff9",
+     "reply": {
+      "A": "tablet (das Tablet)",
+      "B": "mobile phone (das Handy)",
+      "confidence": "fairly sure",
+      "why": "A is a wide landscape slab; B is a small tilted phone shape"
+     }
+    },
+    "p5": {
+     "A": "3b7b99d4c8",
+     "B": "c986ece048",
+     "reply": {
+      "A": "printer (der Drucker)",
+      "B": "fax (das Fax)",
+      "confidence": "sure",
+      "why": "A has paper in and a printed picture out; B has a handset, keypad and a sheet feeding out"
+     }
+    },
+    "p6": {
+     "A": "c986ece048",
+     "B": "e8f9d482b6",
+     "reply": {
+      "A": "fax (das Fax)",
+      "B": "telephone (das Telefon)",
+      "confidence": "sure",
+      "why": "A is a box with keypad, paper sheet and a small handset; B is a classic phone with cord"
+     }
+    },
+    "p7": {
+     "A": "33a44d7450",
+     "B": "f28b08c1c8",
+     "reply": {
+      "A": "photo (das Foto)",
+      "B": "camera (die Kamera)",
+      "confidence": "sure",
+      "why": "A shows photo prints; B shows a camera with lens"
+     }
+    },
+    "p8": {
+     "A": "ca46be3c91",
+     "B": "f39a981f3f",
+     "reply": {
+      "A": "television set (der Fernseher)",
+      "B": "to watch TV (fernsehen)",
+      "confidence": "sure",
+      "why": "A is just a TV on a stand; B shows a person on a sofa with a remote watching TV"
+     }
+    },
+    "p9": {
+     "A": "2bea87cbae",
+     "B": "c1a06c5478",
+     "reply": {
+      "A": "computer (der Computer)",
+      "B": "to click (klicken)",
+      "confidence": "sure",
+      "why": "A is a computer with monitor, keyboard and mouse; B shows a cursor pressing a button in a window"
+     }
+    }
+   }
+  }
+ ]
+}

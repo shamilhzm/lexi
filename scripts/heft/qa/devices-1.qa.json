@@ -1,0 +1,616 @@
+{
+ "chunk": "devices-1",
+ "words": {
+  "voc:A1:das Smartphone": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The phone of das Handy: one picture cannot tell them apart."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anrufen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Calling looks like telefonieren in one frame."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Anruf": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A call is someone on the phone, which is telefonieren."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anklicken": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The click of klicken."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:drucken": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Printing is der Drucker at work."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Akku": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A rechargeable battery looks like any battery, which is die Batterie."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Bild": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A picture of a picture is whatever it shows: a painting (das Gemälde) or a photo (das Foto)."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:eingeben": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Entering is typing, and typing at a keyboard is read as working at it or as the keyboard (die Tastatur)."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:senden": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sending is a message leaving, and a message is its words."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Nachricht": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A message is its words."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Nachricht (SMS)": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A message is its words."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die E-Mail": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A message is its words."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Website": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A website is its page of words."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Telefonnummer": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A number or an address is its writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Handynummer": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A number or an address is its writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Vorwahl": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A number or an address is its writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die E-Mail-Adresse": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A number or an address is its writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Internet": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:funktionieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Telefon": {
+   "status": "passed",
+   "sha": "e8f9d482b6",
+   "bytes": 2923,
+   "pencil": "brick",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "e8f9d482b6",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "telephone",
+     "alt": [
+      "landline phone",
+      "phone"
+     ],
+     "de": "das Telefon",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Handy",
+     "round": 1,
+     "sha": "e8f9d482b6",
+     "withSha": "bdddcc0ff9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a smartphone with app icons; B is a corded landline with handset and keypad"
+    },
+    {
+     "with": "voc:A1:das Fax",
+     "round": 1,
+     "sha": "e8f9d482b6",
+     "withSha": "c986ece048",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a box with keypad, paper sheet and a small handset; B is a classic phone with cord"
+    }
+   ]
+  },
+  "voc:A1:das Handy": {
+   "status": "passed",
+   "sha": "bdddcc0ff9",
+   "bytes": 4075,
+   "pencil": "graphite",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "bdddcc0ff9",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "smartphone",
+     "alt": [
+      "mobile phone",
+      "cell phone"
+     ],
+     "de": "das Handy",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Telefon",
+     "round": 1,
+     "sha": "bdddcc0ff9",
+     "withSha": "e8f9d482b6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a smartphone with app icons; B is a corded landline with handset and keypad"
+    },
+    {
+     "with": "voc:A1:das Tablet",
+     "round": 1,
+     "sha": "bdddcc0ff9",
+     "withSha": "8066566301",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a wide landscape slab; B is a small tilted phone shape"
+    }
+   ]
+  },
+  "voc:A1:das Tablet": {
+   "status": "passed",
+   "sha": "8066566301",
+   "bytes": 2563,
+   "pencil": "graphite",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "8066566301",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tablet",
+     "alt": [
+      "iPad",
+      "touchscreen"
+     ],
+     "de": "das Tablet",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Laptop",
+     "round": 1,
+     "sha": "8066566301",
+     "withSha": "af8abe8c66",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a flat touchscreen slab with app icons, no keyboard; B is a laptop"
+    },
+    {
+     "with": "voc:A1:das Handy",
+     "round": 1,
+     "sha": "8066566301",
+     "withSha": "bdddcc0ff9",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a wide landscape slab; B is a small tilted phone shape"
+    }
+   ]
+  },
+  "voc:A1:der Computer": {
+   "status": "passed",
+   "sha": "2bea87cbae",
+   "bytes": 1877,
+   "pencil": "graphite",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "2bea87cbae",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "computer",
+     "alt": [
+      "desktop computer",
+      "monitor"
+     ],
+     "de": "der Computer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Laptop",
+     "round": 1,
+     "sha": "2bea87cbae",
+     "withSha": "af8abe8c66",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a desktop monitor with separate keyboard and mouse; B is a single folding laptop"
+    },
+    {
+     "with": "voc:A1:klicken",
+     "round": 1,
+     "sha": "2bea87cbae",
+     "withSha": "c1a06c5478",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a computer with monitor, keyboard and mouse; B shows a cursor pressing a button in a window"
+    }
+   ]
+  },
+  "voc:A1:der Laptop": {
+   "status": "passed",
+   "sha": "af8abe8c66",
+   "bytes": 1300,
+   "pencil": "graphite",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "af8abe8c66",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "laptop",
+     "alt": [
+      "notebook",
+      "computer"
+     ],
+     "de": "der Laptop",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Computer",
+     "round": 1,
+     "sha": "af8abe8c66",
+     "withSha": "2bea87cbae",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a desktop monitor with separate keyboard and mouse; B is a single folding laptop"
+    },
+    {
+     "with": "voc:A1:das Tablet",
+     "round": 1,
+     "sha": "af8abe8c66",
+     "withSha": "8066566301",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a flat touchscreen slab with app icons, no keyboard; B is a laptop"
+    }
+   ]
+  },
+  "voc:A1:die Kamera": {
+   "status": "passed",
+   "sha": "f28b08c1c8",
+   "bytes": 1174,
+   "pencil": "brown",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "f28b08c1c8",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "camera",
+     "alt": [
+      "photo camera",
+      "film camera"
+     ],
+     "de": "die Kamera",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Foto",
+     "round": 1,
+     "sha": "f28b08c1c8",
+     "withSha": "33a44d7450",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows photo prints; B shows a camera with lens"
+    }
+   ]
+  },
+  "voc:A1:das Foto": {
+   "status": "passed",
+   "sha": "33a44d7450",
+   "bytes": 2269,
+   "pencil": "sky",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "33a44d7450",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "photos",
+     "alt": [
+      "pictures",
+      "photo album"
+     ],
+     "de": "die Fotos",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kamera",
+     "round": 1,
+     "sha": "33a44d7450",
+     "withSha": "f28b08c1c8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows photo prints; B shows a camera with lens"
+    }
+   ]
+  },
+  "voc:A1:der Drucker": {
+   "status": "passed",
+   "sha": "3b7b99d4c8",
+   "bytes": 1089,
+   "pencil": "graphite",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "3b7b99d4c8",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "printer",
+     "alt": [
+      "copier",
+      "photo printer"
+     ],
+     "de": "der Drucker",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Fax",
+     "round": 1,
+     "sha": "3b7b99d4c8",
+     "withSha": "c986ece048",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has paper in and a printed picture out; B has a handset, keypad and a sheet feeding out"
+    }
+   ]
+  },
+  "voc:A1:das Fax": {
+   "status": "passed",
+   "sha": "c986ece048",
+   "bytes": 2787,
+   "pencil": "camel",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "c986ece048",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "fax machine",
+     "alt": [
+      "telephone",
+      "printer"
+     ],
+     "de": "das Faxgerät",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Drucker",
+     "round": 1,
+     "sha": "c986ece048",
+     "withSha": "3b7b99d4c8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has paper in and a printed picture out; B has a handset, keypad and a sheet feeding out"
+    },
+    {
+     "with": "voc:A1:das Telefon",
+     "round": 1,
+     "sha": "c986ece048",
+     "withSha": "e8f9d482b6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a box with keypad, paper sheet and a small handset; B is a classic phone with cord"
+    }
+   ]
+  },
+  "voc:A1:telefonieren": {
+   "status": "passed",
+   "sha": "ef500190b2",
+   "bytes": 2813,
+   "pencil": "ochre",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "ef500190b2",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "phone call",
+     "alt": [
+      "mobile phone",
+      "talking on the phone"
+     ],
+     "de": "telefonieren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:klicken": {
+   "status": "passed",
+   "sha": "c1a06c5478",
+   "bytes": 1081,
+   "pencil": "sky",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "c1a06c5478",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "click",
+     "alt": [
+      "website",
+      "browser"
+     ],
+     "de": "klicken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Computer",
+     "round": 1,
+     "sha": "c1a06c5478",
+     "withSha": "2bea87cbae",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a computer with monitor, keyboard and mouse; B shows a cursor pressing a button in a window"
+    }
+   ]
+  },
+  "voc:A1:fernsehen": {
+   "status": "passed",
+   "sha": "f39a981f3f",
+   "bytes": 2542,
+   "pencil": "sky",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "f39a981f3f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "watch TV",
+     "alt": [
+      "television",
+      "remote control"
+     ],
+     "de": "fernsehen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Fernseher",
+     "round": 1,
+     "sha": "f39a981f3f",
+     "withSha": "ca46be3c91",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is just a TV on a stand; B shows a person on a sofa with a remote watching TV"
+    }
+   ]
+  }
+ }
+}

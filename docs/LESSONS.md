@@ -697,6 +697,23 @@ an accepted verb has an agent noun, list it under the entry's `not`, fixed befor
 test like the rest.** `qa.ts` treats those terms as rivals, and `qa.test.ts` holds the
 case.
 
+### 2026-12-20 — the gender gate failed the batch on a base rate of zero
+
+**What was believed.** `gender.ts` compares the pencil predictor with "the base rate
+(always guess the commonest article)", as its header says.
+
+**What was true.** The code computed the base rate by leave-one-out as well: for each
+noun, the majority article among the *other* nouns. With 181 nouns at der 65, die 66,
+das 50, holding out a *die* noun leaves a tie (no guess) and holding out any other
+leaves *die* (wrong), so the base rate came out 0/181. The pencils' 73/181 then showed a
+"lift" of 40 points and failed the batch. Measured against the commonest article
+(66/181), the lift is 4 points, under the gate. Leave-one-out is right for the pencil
+predictor, which learns from the data. A constant guess learns nothing, and holding
+out one noun only pushes it away from that noun's class. With near-balanced classes
+that drives it to zero. **Rule: a baseline is the plain constant guess on the whole set.
+Leave-one-out applies only to a predictor that learns.** `gender.ts` now uses the
+commonest article's share, and `gender.test.ts` holds the near-tie.
+
 ---
 
 ## Class 3 — a lookup over data with duplicates

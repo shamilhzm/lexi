@@ -1,0 +1,15 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A kind the German word covers counts where no other card names it: a desk or landline phone is das Telefon, a smartphone das Handy (das Smartphone is skipped as the same object), an iPad a tablet, a desktop or PC der Computer, a notebook der Laptop, a polaroid das Foto, calling telefonieren (anrufen is skipped as the same picture). A bare landline is das Festnetz, a picture das Bild, a painting das Gemälde, a monitor der Monitor, a mouse die Maus, a TV der Fernseher.",
+  "voc:A1:das Telefon": { "en": ["telephone", "phone", "landline phone", "landline telephone", "desk phone", "desk telephone", "corded phone", "home phone", "house phone", "office phone", "telephone set", "old phone", "old-fashioned phone", "retro phone", "push-button phone"], "de": ["Telefon", "Festnetztelefon", "Tischtelefon"] },
+  "voc:A1:das Handy": { "en": ["mobile phone", "mobile", "cell phone", "cellphone", "cell", "mobile telephone", "smartphone", "smart phone"], "de": ["Handy", "Smartphone", "Mobiltelefon"] },
+  "voc:A1:das Tablet": { "en": ["tablet", "tablet computer", "ipad", "tablet pc"], "de": ["Tablet", "Tablet-PC", "Tabletcomputer"] },
+  "voc:A1:der Computer": { "en": ["computer", "desktop computer", "desktop pc", "pc", "personal computer", "home computer"], "de": ["Computer", "PC", "Rechner", "Desktop-Computer"] },
+  "voc:A1:der Laptop": { "en": ["laptop", "laptop computer", "notebook computer", "notebook"], "de": ["Laptop", "Notebook"] },
+  "voc:A1:die Kamera": { "en": ["camera", "digital camera", "photo camera", "film camera", "slr", "dslr", "slr camera", "dslr camera", "retro camera", "vintage camera"], "de": ["Kamera", "Fotoapparat", "Fotokamera", "Digitalkamera", "Spiegelreflexkamera"] },
+  "voc:A1:das Foto": { "en": ["photo", "photos", "photograph", "photographs", "polaroid", "polaroids", "polaroid photos", "snapshot", "snapshots", "photo prints", "prints", "instant photo", "instant photos"], "de": ["Foto", "Fotos", "Fotografie", "Polaroid"] },
+  "voc:A1:der Drucker": { "en": ["printer", "inkjet printer", "laser printer", "printing machine"], "de": ["Drucker", "Tintenstrahldrucker", "Laserdrucker"] },
+  "voc:A1:das Fax": { "en": ["fax", "fax machine", "facsimile", "telefax"], "de": ["Fax", "Faxgerät", "Telefax"] },
+  "voc:A1:telefonieren": { "en": ["talking on the phone", "on the phone", "phone call", "phone calls", "making a phone call", "make a phone call", "making a call", "telephone call", "telephoning", "phoning", "calling", "call", "on a call", "talking on a phone", "talking on the telephone"], "de": ["telefonieren", "telefoniert", "anrufen", "ruft an"] },
+  "voc:A1:klicken": { "en": ["click", "clicking", "clicks", "mouse click", "left click", "click the button", "clicking a button", "click on"], "de": ["klicken", "anklicken", "klickt"] },
+  "voc:A1:fernsehen": { "en": ["watching TV", "watch TV", "watches TV", "watching television", "watch television", "watching tv", "watching the TV", "watching a show", "watching a film on TV"], "de": ["fernsehen", "sieht fern", "fernschauen", "Fernsehen schauen"] }
+}

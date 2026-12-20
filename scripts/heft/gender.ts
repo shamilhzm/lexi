@@ -115,20 +115,21 @@ export function genderTable(rows: Row[], title: string): { lines: string[]; lift
   lines.push(`  ${'pencil'.padEnd(10)}${arts.map((a) => a.padStart(5)).join('')}`);
   for (const p of pencils) lines.push(`  ${p.padEnd(10)}${arts.map((a) => String(count(a, p) || '·').padStart(5)).join('')}`);
   lines.push(`  ${'all'.padEnd(10)}${arts.map((a) => String(rows.filter((r) => r.article === a).length).padStart(5)).join('')}`);
-  // Leave one out: the majority article among the others with the same pencil, else
-  // the majority article among all the others.
+  // Leave one out for the pencil: the majority article among the other nouns with the
+  // same pencil, else the commonest article. The base rate is the constant guess, the
+  // commonest article over all the nouns: a constant learns nothing, and holding one noun
+  // out only biases it against that noun's class (LESSONS, 2026-12-20).
   const majority = (rs: Row[]) => {
     const c = arts.map((a) => [a, rs.filter((r) => r.article === a).length] as const).sort((x, y) => y[1] - x[1]);
     return c[0][1] > c[1][1] ? c[0][0] : null;
   };
-  let hit = 0; let base = 0;
+  const tally = arts.map((a) => [a, rows.filter((r) => r.article === a).length] as const).sort((x, y) => y[1] - x[1]);
+  const common = tally[0]?.[0] ?? 'der'; const base = tally[0]?.[1] ?? 0;
+  let hit = 0;
   rows.forEach((r, i) => {
-    const others = rows.filter((_, k) => k !== i);
-    const g = majority(others);
-    const same = others.filter((o) => o.pencil === r.pencil);
-    const guess = (same.length ? majority(same) : null) ?? g;
+    const same = rows.filter((o, k) => k !== i && o.pencil === r.pencil);
+    const guess = (same.length ? majority(same) : null) ?? common;
     if (guess === r.article) hit++;
-    if (g === r.article) base++;
   });
   const n = rows.length;
   const lift = n ? (hit - base) / n : 0;

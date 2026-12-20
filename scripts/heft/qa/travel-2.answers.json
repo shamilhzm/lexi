@@ -6,6 +6,7 @@
   "0d8756677f": "voc:A1:der Fahrgast",
   "14254d60cf": "voc:A1:einsteigen",
   "183a852fc5": "voc:A1:der Reiseführer",
+  "3798ad3d44": "voc:A1:der Fahrgast",
   "3ac3b2523a": "voc:A1:reisen",
   "4f40c1cdf3": "voc:A1:der Tourist",
   "5174d7d671": "voc:A1:der Pass",
@@ -18,7 +19,8 @@
   "d1d8677136": "voc:A1:der Fahrgast",
   "d1e54d902b": "voc:A1:die Rezeption",
   "df1703e2fe": "voc:A1:der Pass",
-  "f33693255e": "voc:A1:die Fahrkarte"
+  "f33693255e": "voc:A1:die Fahrkarte",
+  "f3ffc3f977": "voc:A1:reisen"
  },
  "rounds": [
   {
@@ -306,6 +308,50 @@
       "B": "to travel (reisen)",
       "confidence": "sure",
       "why": "A is a figure in a sun hat holding a camera. B is a person pulling a suitcase with a plane overhead."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "3798ad3d44": {
+     "en": "ticket",
+     "alt": [
+      "passenger",
+      "train ride"
+     ],
+     "de": "die Fahrkarte"
+    },
+    "f3ffc3f977": {
+     "en": "travel",
+     "alt": [
+      "trip",
+      "flight"
+     ],
+     "de": "reisen"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "4f40c1cdf3",
+     "B": "f3ffc3f977",
+     "reply": {
+      "A": "tourist (der Tourist)",
+      "B": "to travel (reisen)",
+      "confidence": "fairly sure",
+      "why": "A is a figure with sun hat and camera, a typical tourist; B is a person pulling a suitcase with a plane overhead, the act of travelling"
      }
     }
    }

@@ -375,7 +375,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:der Park",
+     "round": 1,
+     "sha": "d3aa805856",
+     "withSha": "257efe8488",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a winding path and bench; B has flower bed, spade and hedge"
+    }
+   ]
   },
   "voc:A1:der Balkon": {
    "status": "passed",
@@ -772,7 +782,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:die Bibliothek",
+     "round": 1,
+     "sha": "613feeec35",
+     "withSha": "2668adefff",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has full bookshelves, ladder, reading table and lamp; B is a single small shelf with plant and boxes"
+    }
+   ]
   },
   "voc:A1:die Lampe": {
    "status": "passed",
@@ -864,7 +884,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:fernsehen",
+     "round": 1,
+     "sha": "ca46be3c91",
+     "withSha": "f39a981f3f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is just a TV on a stand; B shows a person on a sofa with a remote watching TV"
+    }
+   ]
   },
   "voc:A1:die Pinnwand": {
    "status": "passed",

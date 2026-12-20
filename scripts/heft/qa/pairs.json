@@ -244,6 +244,42 @@
     [
       "voc:A1:reisen",
       "voc:A1:der Tourist"
+    ],
+    [
+      "voc:A1:das Telefon",
+      "voc:A1:das Handy"
+    ],
+    [
+      "voc:A1:der Computer",
+      "voc:A1:der Laptop"
+    ],
+    [
+      "voc:A1:der Laptop",
+      "voc:A1:das Tablet"
+    ],
+    [
+      "voc:A1:das Tablet",
+      "voc:A1:das Handy"
+    ],
+    [
+      "voc:A1:der Drucker",
+      "voc:A1:das Fax"
+    ],
+    [
+      "voc:A1:das Telefon",
+      "voc:A1:das Fax"
+    ],
+    [
+      "voc:A1:die Kamera",
+      "voc:A1:das Foto"
+    ],
+    [
+      "voc:A1:fernsehen",
+      "voc:A1:der Fernseher"
+    ],
+    [
+      "voc:A1:klicken",
+      "voc:A1:der Computer"
     ]
   ]
 }

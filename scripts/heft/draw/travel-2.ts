@@ -171,26 +171,6 @@ const CASE_WHEELS: Pt[] = [[88, 170], [152, 170]];
 // People who travel.
 
 {
-  // The passenger: sitting in a bus seat facing us, holding up a ticket, the window
-  // behind, the straps overhead. Redraw 2: seen from the aisle among the seats, standing
-  // and then sitting, it was the vehicle ("standing on the train", "train").
-  const f = person(120, { skin: P.skin1, hair: 'curly', top: P.coral }, {
-    dy: 24, leftLeg: [[110, 143], [110, 170]], rightLeg: [[130, 143], [130, 170]],
-    left: [[99, 112], [110, 130]], right: [[146, 108], [150, 92]], hands: { right: true },
-  });
-  const TICKET = mapPath(roundRect(140, 70, 24, 15, 2), turn([152, 78], 8));
-  draw('der Fahrgast', picture(
-    pencil(path('M14 26 H226 V100 H14 Z', { fill: P.sky })),
-    pen(path('M14 26 H226 V100 H14 Z'), path('M62 26 V100 M178 26 V100', { 'stroke-width': 2 }), path('M6 12 H234', { 'stroke-width': 3.2 }),
-      path('M36 12 V20 M204 12 V20', { 'stroke-width': 2 }), circle(36, 26, 6, { fill: 'paper', 'stroke-width': 2 }), circle(204, 26, 6, { fill: 'paper', 'stroke-width': 2 }),
-      path(roundRect(84, 50, 72, 92, 14), { fill: 'paper' }), path('M78 136 H162 C166 136 168 139 168 143 V150 H72 V143 C72 139 74 136 78 136 Z', { fill: 'paper' }),
-      path('M86 150 V176 M154 150 V176', { 'stroke-width': 2.6 })),
-    ...layers3(f, { front: path('M6 176 H234', { 'stroke-width': 1.6 }) }),
-    pen(path(TICKET, { fill: 'paper', 'stroke-width': 2 }), path(mapPath('M145 76 H159 M145 81 H154', turn([152, 78], 8)), { 'stroke-width': 1.3 })),
-  ));
-}
-
-{
   // The tour guide: holding a little flag up high for the group to follow, the guidebook
   // open in the other hand, a badge on a lanyard.
   const f = person(104, { skin: P.skin2, hair: 'bun', top: P.leaf }, { right: [[128, 46], [132, 30]], left: [[82, 88], [90, 100]], hands: { right: true, left: true } });
@@ -309,6 +289,7 @@ const busDoor = () => [
 // ====================================================================================
 // Skipped, and why.
 
+skip('BLIND', 'Drawn three times: standing at a strap, seated among the seats, seated facing us with a ticket held up. The testers named the vehicle or the ticket ("standing on the train", "train", "ticket"), and passenger only as an alternative: a passenger is seen as where they ride.', 'der Fahrgast');
 skip('DOUBT', 'The ticket of die Fahrkarte.', 'das Ticket');
 skip('DOUBT', 'A ticket for a group looks like any ticket.', 'die Gruppenkarte');
 skip('DOUBT', 'A holiday is drawn as its beach or its mountains, and a tester names the place.', 'der Urlaub');

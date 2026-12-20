@@ -362,8 +362,8 @@
   },
   "voc:A1:der Fahrgast": {
    "status": "failed",
-   "sha": "0d8756677f",
-   "bytes": 3027,
+   "sha": "3798ad3d44",
+   "bytes": 2889,
    "pencil": "sky",
    "share": 0.85,
    "tries": [
@@ -392,10 +392,23 @@
      "de": "der Zug",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "3798ad3d44",
+     "round": 3,
+     "date": "2026-12-20",
+     "en": "ticket",
+     "alt": [
+      "passenger",
+      "train ride"
+     ],
+     "de": "die Fahrkarte",
+     "pass": false,
+     "article": "die"
     }
    ],
    "pairs": [],
-   "todo": "redraw it"
+   "todo": "3 drawings failed: skip it"
   },
   "voc:A1:der Reiseführer": {
    "status": "passed",
@@ -478,6 +491,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a figure in a sun hat holding a camera. B is a person pulling a suitcase with a plane overhead."
+    },
+    {
+     "with": "voc:A1:reisen",
+     "round": 3,
+     "sha": "4f40c1cdf3",
+     "withSha": "f3ffc3f977",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a figure with sun hat and camera, a typical tourist; B is a person pulling a suitcase with a plane overhead, the act of travelling"
     }
    ]
   },
@@ -579,9 +601,9 @@
    ]
   },
   "voc:A1:reisen": {
-   "status": "failed",
-   "sha": "b6733240ed",
-   "bytes": 2995,
+   "status": "passed",
+   "sha": "f3ffc3f977",
+   "bytes": 3756,
    "pencil": "brick",
    "share": 0.58,
    "tries": [
@@ -610,6 +632,19 @@
      "de": "die Reise",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "f3ffc3f977",
+     "round": 3,
+     "date": "2026-12-20",
+     "en": "travel",
+     "alt": [
+      "trip",
+      "flight"
+     ],
+     "de": "reisen",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -630,9 +665,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a figure in a sun hat holding a camera. B is a person pulling a suitcase with a plane overhead."
+    },
+    {
+     "with": "voc:A1:der Tourist",
+     "round": 3,
+     "sha": "f3ffc3f977",
+     "withSha": "4f40c1cdf3",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a figure with sun hat and camera, a typical tourist; B is a person pulling a suitcase with a plane overhead, the act of travelling"
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A1:die Rezeption": {
    "status": "passed",
