@@ -1,0 +1,314 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against travel-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "077586d6ef": "voc:A1:die Kinokarte",
+  "0907c2863d": "voc:A1:aussteigen",
+  "0d8756677f": "voc:A1:der Fahrgast",
+  "14254d60cf": "voc:A1:einsteigen",
+  "183a852fc5": "voc:A1:der Reiseführer",
+  "3ac3b2523a": "voc:A1:reisen",
+  "4f40c1cdf3": "voc:A1:der Tourist",
+  "5174d7d671": "voc:A1:der Pass",
+  "52e49605ad": "voc:A1:der Koffer",
+  "6daef07dbd": "voc:A1:der Ausweis",
+  "8234be084a": "voc:A1:die Kinokarte",
+  "8c3131bf3e": "voc:A1:das Gepäck",
+  "a626b9fe13": "voc:A1:aussteigen",
+  "b6733240ed": "voc:A1:reisen",
+  "d1d8677136": "voc:A1:der Fahrgast",
+  "d1e54d902b": "voc:A1:die Rezeption",
+  "df1703e2fe": "voc:A1:der Pass",
+  "f33693255e": "voc:A1:die Fahrkarte"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "0907c2863d": {
+     "en": "bus",
+     "alt": [
+      "get off",
+      "minibus"
+     ],
+     "de": "der Bus"
+    },
+    "183a852fc5": {
+     "en": "tour guide",
+     "alt": [
+      "guide",
+      "flag"
+     ],
+     "de": "der Reiseleiter"
+    },
+    "4f40c1cdf3": {
+     "en": "tourist",
+     "alt": [
+      "photographer",
+      "traveler"
+     ],
+     "de": "der Tourist"
+    },
+    "52e49605ad": {
+     "en": "suitcase",
+     "alt": [
+      "luggage",
+      "trolley"
+     ],
+     "de": "der Koffer"
+    },
+    "6daef07dbd": {
+     "en": "ID card",
+     "alt": [
+      "identity card",
+      "card"
+     ],
+     "de": "der Ausweis"
+    },
+    "d1d8677136": {
+     "en": "standing on the train",
+     "alt": [
+      "subway",
+      "bus"
+     ],
+     "de": "die U-Bahn"
+    },
+    "f33693255e": {
+     "en": "ticket",
+     "alt": [
+      "train ticket",
+      "pass"
+     ],
+     "de": "die Fahrkarte"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b2",
+   "model": "sonnet",
+   "replies": {
+    "14254d60cf": {
+     "en": "bus",
+     "alt": [
+      "get on the bus",
+      "boarding"
+     ],
+     "de": "einsteigen"
+    },
+    "3ac3b2523a": {
+     "en": "suitcase",
+     "alt": [
+      "luggage",
+      "travel"
+     ],
+     "de": "der Koffer"
+    },
+    "5174d7d671": {
+     "en": "ID card",
+     "alt": [
+      "identity card",
+      "passport"
+     ],
+     "de": "der Ausweis"
+    },
+    "8234be084a": {
+     "en": "ticket",
+     "alt": [
+      "movie ticket",
+      "cinema ticket"
+     ],
+     "de": "die Eintrittskarte"
+    },
+    "8c3131bf3e": {
+     "en": "luggage",
+     "alt": [
+      "bags",
+      "suitcases"
+     ],
+     "de": "das Gepäck"
+    },
+    "d1e54d902b": {
+     "en": "reception desk",
+     "alt": [
+      "front desk",
+      "hotel lobby"
+     ],
+     "de": "die Rezeption"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "52e49605ad",
+     "B": "8c3131bf3e",
+     "reply": {
+      "A": "suitcase (der Koffer)",
+      "B": "luggage (das Gepäck)",
+      "confidence": "sure",
+      "why": "A is a single rolling suitcase with a tag; B is a group of several bags (two suitcases and a duffel)."
+     }
+    },
+    "p2": {
+     "A": "5174d7d671",
+     "B": "6daef07dbd",
+     "reply": {
+      "A": "passport (der Pass)",
+      "B": "ID card (der Ausweis)",
+      "confidence": "fairly sure",
+      "why": "A looks like an open booklet with a photo page and stamps; B is a single plastic card with a photo and a chip."
+     }
+    },
+    "p3": {
+     "A": "8234be084a",
+     "B": "f33693255e",
+     "reply": {
+      "A": "cinema ticket (die Kinokarte)",
+      "B": "ticket (die Fahrkarte)",
+      "confidence": "sure",
+      "why": "A has a film strip and a star; B has a train icon."
+     }
+    },
+    "p4": {
+     "A": "0907c2863d",
+     "B": "14254d60cf",
+     "reply": {
+      "A": "to get off, get out (aussteigen)",
+      "B": "to get in or on (einsteigen)",
+      "confidence": "fairly sure",
+      "why": "In A the person is stepping out of the bus door onto the ground, away from the bus; in B the person is stepping up into the bus with a foot on the step and a hand on the door."
+     }
+    },
+    "p5": {
+     "A": "183a852fc5",
+     "B": "4f40c1cdf3",
+     "reply": {
+      "A": "tour guide (der Reiseführer)",
+      "B": "tourist (der Tourist)",
+      "confidence": "fairly sure",
+      "why": "A holds a flag and a book and wears a badge, like a guide; B wears a sun hat and holds a camera, like a tourist. The guidebook the word could also mean is not shown."
+     }
+    },
+    "p6": {
+     "A": "3ac3b2523a",
+     "B": "4f40c1cdf3",
+     "reply": {
+      "A": "to travel (reisen)",
+      "B": "tourist (der Tourist)",
+      "confidence": "sure",
+      "why": "A is a person walking and pulling a suitcase, which is an action; B is the standing tourist with a hat and camera."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "077586d6ef": {
+     "en": "movie ticket",
+     "alt": [
+      "ticket",
+      "cinema ticket"
+     ],
+     "de": "die Kinokarte"
+    },
+    "0d8756677f": {
+     "en": "train",
+     "alt": [
+      "bus",
+      "passenger"
+     ],
+     "de": "der Zug"
+    },
+    "a626b9fe13": {
+     "en": "getting off the bus",
+     "alt": [
+      "bus",
+      "get off"
+     ],
+     "de": "aussteigen"
+    },
+    "b6733240ed": {
+     "en": "trip",
+     "alt": [
+      "travel",
+      "suitcase"
+     ],
+     "de": "die Reise"
+    },
+    "df1703e2fe": {
+     "en": "passport",
+     "alt": [
+      "travel document",
+      "visa"
+     ],
+     "de": "der Reisepass"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "6daef07dbd",
+     "B": "df1703e2fe",
+     "reply": {
+      "A": "ID card (der Ausweis)",
+      "B": "passport (der Pass)",
+      "confidence": "sure",
+      "why": "A is a plastic card with photo, text lines and chip; B is an open booklet with travel stamps."
+     }
+    },
+    "p2": {
+     "A": "077586d6ef",
+     "B": "f33693255e",
+     "reply": {
+      "A": "cinema ticket (die Kinokarte)",
+      "B": "ticket (die Fahrkarte)",
+      "confidence": "sure",
+      "why": "A has a clapperboard and film strip with a star; B has a train icon on a perforated ticket."
+     }
+    },
+    "p3": {
+     "A": "14254d60cf",
+     "B": "a626b9fe13",
+     "reply": {
+      "A": "to get in or on (einsteigen)",
+      "B": "to get off, get out (aussteigen)",
+      "confidence": "fairly sure",
+      "why": "Both show a bus. In A the person faces the bus door and steps toward it. In B the person has their back to the bus and an arrow curves out and away, so they are leaving."
+     }
+    },
+    "p4": {
+     "A": "4f40c1cdf3",
+     "B": "b6733240ed",
+     "reply": {
+      "A": "tourist (der Tourist)",
+      "B": "to travel (reisen)",
+      "confidence": "sure",
+      "why": "A is a figure in a sun hat holding a camera. B is a person pulling a suitcase with a plane overhead."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 // Town 01: the places of a town, seen from the street or from inside. Buildings carry
-// no lettering, so each is told by what it does: the school by its bell, its clock and
-// the children's drawings in the windows, the hospital by its cross and the ambulance at
+// no lettering, so each is told by what it does: the school by the blackboards in its
+// windows and the children's sign by its door, the hospital by its cross and the ambulance at
 // the door, the hotel by its stars. People are not drawn small: a figure is always the
 // full height of the board, so these places stand empty.
 import {
@@ -123,28 +123,27 @@ const crown = (x: number, y: number, r: number) => circle(x, y, r);
 // Buildings that serve.
 
 {
-  // The school: a long building, the children's drawings stuck in every window, and in
-  // front the road sign that warns drivers of children. With a clock in its gable and a
-  // bell on the roof it was named a town hall.
-  const WALL = 'M50 94 H226 V176 H50 Z';
-  const ROOF = 'M44 96 L68 68 H208 L232 96 Z';
-  const XS = [58, 78, 98, 164, 184, 204]; const YS = [106, 138];
-  const WIN = rects(XS, YS, 14, 18);
-  const SHEETS = rects(XS.map((x) => x + 2), YS.map((y) => y + 3), 10, 12);
-  const SUN = (x: number, y: number) => d`M${x - 1.5} ${y} C${x - 1.5} ${y - 2} ${x + 1.5} ${y - 2} ${x + 1.5} ${y} C${x + 1.5} ${y + 2} ${x - 1.5} ${y + 2} ${x - 1.5} ${y} Z M${x} ${y - 5} V${y - 3.5} M${x} ${y + 3.5} V${y + 5} M${x - 5} ${y} H${x - 3.5} M${x + 3.5} ${y} H${x + 5}`;
-  const FLOWER = (x: number, y: number) => d`M${x - 2} ${y - 2} C${x - 2} ${y - 4.5} ${x + 2} ${y - 4.5} ${x + 2} ${y - 2} C${x + 2} ${y + 0.5} ${x - 2} ${y + 0.5} ${x - 2} ${y - 2} Z M${x} ${y} V${y + 5} M${x} ${y + 3} L${x + 2.5} ${y + 1.5}`;
-  const HOUSE = (x: number, y: number) => d`M${x - 3} ${y + 4} V${y} L${x} ${y - 3.5} L${x + 3} ${y} V${y + 4} Z`;
-  const TREE = (x: number, y: number) => d`M${x - 2.5} ${y - 1.5} C${x - 2.5} ${y - 5} ${x + 2.5} ${y - 5} ${x + 2.5} ${y - 1.5} C${x + 2.5} ${y + 1} ${x - 2.5} ${y + 1} ${x - 2.5} ${y - 1.5} Z M${x} ${y + 1} V${y + 5}`;
-  const ART = [SUN(65, 115), FLOWER(85, 115), HOUSE(105, 115), TREE(171, 115), SUN(191, 115), FLOWER(211, 115),
-    TREE(65, 147), HOUSE(85, 147), SUN(105, 147), FLOWER(171, 147), HOUSE(191, 147), TREE(211, 147)].join(' ');
-  const SIGN = 'M22 92 L37 120 H7 Z';
+  // The school: a long building whose big windows show the classrooms inside, a
+  // blackboard on each back wall, and the road sign that warns drivers of children. With
+  // a clock and a bell, and then with drawings in its windows, it was named a town hall.
+  const WALL = 'M34 72 H218 V176 H34 Z';
+  const XS = [44, 96, 150]; const W = 46;
+  const GLASS = rects(XS, [82], W, 34) + rects([44, 150], [128], W, 34);
+  const BOARDS = rects(XS.map((x) => x + 9), [88], 28, 16) + rects([53, 159], [134], 28, 16);
+  const chalk = [[67, 96], [119, 96], [173, 96], [67, 142], [173, 142]].map(([x, y], k) => [
+    d`M${x - 9} ${y + 3} L${x - 4} ${y - 4} L${x + 1} ${y + 3} Z`,
+    d`M${x + 3} ${y - 2} H${x + 10} M${x + 3} ${y + 2} H${x + 8}`,
+    d`M${x - 8} ${y - 4} C${x - 4} ${y - 7} ${x + 4} ${y - 7} ${x + 8} ${y - 4}`,
+  ][k % 3]).join(' ');
+  const SIGN = 'M20 100 L34 126 H6 Z';
   draw('die Schule', picture(
-    pencil(path(WALL, { fill: P.ochre }), path(ROOF, { fill: P.brick }), path(WIN, { fill: P.sky }), path(SIGN, { fill: 'none', stroke: P.brick, 'stroke-width': 5 })),
-    pen(path(WALL), path(ROOF), path(WIN, { 'stroke-width': 2 }), path(SHEETS, { fill: 'paper', 'stroke-width': 1.3 }), path(ART, { 'stroke-width': 1.3 }),
-      path('M124 176 V142 C124 132 152 132 152 142 V176 M138 134 V176', { fill: 'paper' }), path('M118 176 H158', { 'stroke-width': 2 }), path('M120 128 H156', { 'stroke-width': 2.6 }),
-      path('M22 176 V121', { 'stroke-width': 2.2 }), path(SIGN, { fill: 'paper', 'stroke-width': 1.6 }), path('M22 99 L32.5 117 H11.5 Z', { 'stroke-width': 1.3 }),
-      circle(19, 104.5, 1.6, { 'stroke-width': 1.4 }), path('M19 106.5 V111 L17 115 M19 111 L21 115 M19 108 L23 110', { 'stroke-width': 1.4 }),
-      circle(25.5, 107, 1.3, { 'stroke-width': 1.3 }), path('M25.5 108.6 V112 L24 115 M25.5 112 L27 115', { 'stroke-width': 1.3 }), ground(6, 234)),
+    pencil(path(WALL, { fill: P.ochre }), path(GLASS, { fill: P.sky }), path(BOARDS, { fill: P.graphite })),
+    pen(path('M28 72 H224 V64 H28 Z', { fill: 'paper' }), path(WALL), path(GLASS, { 'stroke-width': 2 }), path(BOARDS, { 'stroke-width': 1.6 }), path(chalk, { 'stroke-width': 1.3 }),
+      path('M99 176 V134 H141 V176 M120 134 V176', { fill: 'paper', 'stroke-width': 2 }), path('M94 128 H146', { 'stroke-width': 2.6 }),
+      path('M51 106 H89 M103 106 H141 M157 106 H195 M51 152 H89 M157 152 H195', { 'stroke-width': 2 }),
+      path('M20 176 V127', { 'stroke-width': 2.2 }), path(SIGN, { fill: 'paper', 'stroke-width': 2.2 }), path('M20 106 L29.5 123 H10.5 Z', { 'stroke-width': 1.3 }),
+      circle(17, 111.5, 1.6, { 'stroke-width': 1.4 }), path('M17 113.5 V118 L15 122 M17 118 L19 122 M17 115 L21 117', { 'stroke-width': 1.4 }),
+      circle(23.5, 114, 1.3, { 'stroke-width': 1.3 }), path('M23.5 115.6 V119 L22 122 M23.5 119 L25 122', { 'stroke-width': 1.3 }), ground(6, 234)),
   ));
 }
 
@@ -422,27 +421,6 @@ const crown = (x: number, y: number, r: number) => circle(x, y, r);
   ));
 }
 
-{
-  // The platform: a traveller waiting with a suitcase behind the yellow line, the edge
-  // running away under the canopy, the track below it and a train coming in. Without
-  // anyone waiting it was named a train station, which is der Bahnhof.
-  const who = { skin: P.skin2, hair: 'short' as const, top: P.sky };
-  const f = person(62, who, { right: [[78, 96], [84, 124]], left: [[48, 94], [46, 120]], hands: { right: true } });
-  const LINE = 'M118 190 H128 L169 80 H167 Z';
-  draw('der Bahnsteig', picture(
-    pencil(path(LINE, { fill: P.ochre }), path('M171 106 H199 V96 C199 91 193 88 185 88 C177 88 171 91 171 96 Z', { fill: P.sky })),
-    pen(path(LINE, { 'stroke-width': 1.3 }), path('M134 190 L171 80 M144 190 L172.5 82 L171 80', { 'stroke-width': 2 }),
-      path('M160 190 L175 84 M228 190 L181 84', { 'stroke-width': 2.2 }), path('M158 178 H224 M161 158 H214 M164 140 H205 M166 126 H198 M168 114 H193 M170 104 H189', { 'stroke-width': 1.3 }),
-      path('M6 8 L170 64', { 'stroke-width': 2.6 }), path('M106 176 V42 M128 130 V50 M146 112 V56 M158 98 V60', { 'stroke-width': 2.2 }),
-      path('M128 50 V54', { 'stroke-width': 1.6 }), circle(128, 62, 8, { fill: 'paper', 'stroke-width': 2 }), path(ticks(128, 62, 8), { 'stroke-width': 1.3 }),
-      path('M164 128 V100 C164 92 172 88 185 88 C198 88 206 92 206 100 V128 Z', { fill: 'paper' }), path('M171 106 H199 V96 C199 91 193 88 185 88 C177 88 171 91 171 96 Z', { 'stroke-width': 1.8 }),
-      circle(172, 120, 2.6, { fill: 'paper', 'stroke-width': 1.6 }), circle(198, 120, 2.6, { fill: 'paper', 'stroke-width': 1.6 }),
-      path('M6 176 H104', { 'stroke-width': 1.6 })),
-    ...[pen(f.back), pencil(f.fill), pen(f.front)],
-    pen(path(roundRect(78, 124, 22, 34, 3), { fill: 'paper' }), path('M84 124 V118 H94 V124', { 'stroke-width': 2 }), path('M78 136 H100', { 'stroke-width': 1.3 }),
-      circle(82, 160, 2.4, { fill: 'paper', 'stroke-width': 1.6 }), circle(96, 160, 2.4, { fill: 'paper', 'stroke-width': 1.6 })),
-  ));
-}
 
 {
   // The signpost: three arrow boards on a wooden post.
@@ -484,3 +462,4 @@ skip('DOUBT', 'A travel agency is a shop told by its posters\' words.', 'das Rei
 skip('ABSTRACT', 'Not a thing to draw.', 'der Ort', 'die Richtung', 'die Strecke');
 skip('TEXT', 'A compass point needs its letter.', 'der Westen');
 skip('RELATION', 'A direction of travel, not a thing: straight on, and back.', 'geradeaus', 'zurück');
+skip('BLIND', 'Drawn twice, empty and then with a traveller waiting behind the yellow line; both testers named the train station, which is der Bahnhof: a platform is seen as the station it belongs to.', 'der Bahnsteig');

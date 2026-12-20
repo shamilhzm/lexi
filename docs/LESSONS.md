@@ -676,6 +676,27 @@ and is either longer or spelled out in full, so the infinitive belongs to the ve
 where both words of a pair share a gloss (*der Schrank* is also a wardrobe), only the terms
 they don't share can tell them apart, so a shared term counts for neither.
 
+### 2026-12-20 — a pair tester swapped its own labels, and an ending made a person a verb
+
+**What was believed.** A failed pair means one of its two drawings is ambiguous, so
+one of them gets redrawn.
+
+**What was true.** For *das Auto* and *fahren* the tester labelled picture A "to drive"
+and B "car", but its reason ("a driver at the wheel, speed lines") described B, and the
+file hashes confirmed A was the parked car. The drawings were fine. The slip was in the
+label. **Rule: when a pair tester's reason contradicts its answer, retest the pair
+unchanged (`blind.ts --retest`) and keep both tries in the log.** Redrawing would have
+changed two drawings that read correctly. The retest told them apart, "sure".
+
+The same day, a reading of the scorer found it would pass *reisen* on the answer
+*traveler*. A term may take an ending, and *-er* is one (German *kleiner*, English
+*warmer*), so *travel + er* matched. The rival that should catch it, der/die Reisende,
+spells *traveller*, and the US spelling escapes. Any agent noun that is not a card of its
+own escapes the same way: *swimmer* for *schwimmen*, *runner* for *laufen*. **Rule: where
+an accepted verb has an agent noun, list it under the entry's `not`, fixed before the
+test like the rest.** `qa.ts` treats those terms as rivals, and `qa.test.ts` holds the
+case.
+
 ---
 
 ## Class 3 — a lookup over data with duplicates

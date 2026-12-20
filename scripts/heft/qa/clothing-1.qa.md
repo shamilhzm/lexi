@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from clothing-1.answers.json and clothing-1.accept.json. Do not edit by hand. -->
 
-25 drawn · **23 passed** · 2 failed · 0 untested · 8 skipped · 1 of them on a later drawing
+25 drawn · **24 passed** · 1 failed · 0 untested · 8 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -15,8 +15,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Hemd | shirt · das Hemd | ✓ | 1 | die Bluse ✓ sure; das T-Shirt ✓ sure | sky 100% | 1247 |
 | ✓ | die Bluse | blouse · die Bluse | ✓ | 1 | das Hemd ✓ sure | leaf 100% | 1129 |
 | ✓ | das T-Shirt | t-shirt · das T-Shirt | ✓ | 1 | das Hemd ✓ sure | ochre 100% | 595 |
-| ✗ | das Sweatshirt | sweater · der Pullover | ✗ der | 2 | der Pullover ✓ fairly sure | graphite 100% | 1597 |
-| ✓ | der Pullover | sweater · der Pullover | ✓ | 1 | das Sweatshirt ✓ fairly sure; das Sweatshirt ✓ fairly sure | brick 100% | 1358 |
+| ✗ | das Sweatshirt | sweater · der Pullover | ✗ der | 3 | der Pullover ✓ fairly sure | graphite 97% | 2097 |
+| ✓ | der Pullover | sweater · der Pullover | ✓ | 1 | das Sweatshirt ✓ fairly sure; das Sweatshirt ✓ fairly sure; das Sweatshirt ✓ fairly sure | brick 100% | 1358 |
 | ✓ | das Kleid | dress · das Kleid | ✓ | 1 | der Rock ✓ sure | coral 100% | 1272 |
 | ✓ | der Anzug | suit · der Anzug | ✓ | 1 | die Weste ✓ sure | graphite 100% | 1566 |
 | ✓ | die Weste | vest · die Weste | ✓ | 1 | der Anzug ✓ sure | brown 100% | 1114 |
@@ -25,8 +25,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Rock | skirt · der Rock | ✓ | 1 | das Kleid ✓ sure | ochre 100% | 573 |
 | ✓ | der Badeanzug | swimsuit · der Badeanzug | ✓ | 1 | – | coral 100% | 779 |
 | ✓ | der Schuh | shoe · der Schuh | ✓ | 1 | – | brown 62% | 1230 |
-| ✓ | die Socke | sock · die Socke | ✓ | 1 | der Strumpf ✓ fairly sure; der Strumpf ✓ fairly sure | ochre 83% | 990 |
-| ✗ | der Strumpf | sock · die Socke | ✗ die | 2 | die Socke ✓ fairly sure | graphite 100% | 1181 |
+| ✓ | die Socke | sock · die Socke | ✓ | 1 | der Strumpf ✓ fairly sure; der Strumpf ✓ fairly sure; der Strumpf ✓ sure | ochre 83% | 990 |
+| ✓ | der Strumpf | stockings · die Strümpfe | ✗ die | 3 | die Socke ✓ sure | graphite 100% | 2412 |
 | ✓ | der Gürtel | belt · der Gürtel | ✓ | 1 | – | brown 69% | 1103 |
 | ✓ | die Krawatte | tie · die Krawatte | ✓ | 1 | – | brick 89% | 640 |
 | ✓ | der Handschuh | gloves · die Handschuhe | ✗ die | 1 | – | leaf 87% | 2019 |
@@ -40,13 +40,12 @@ words given, and pass only if told apart with the drawings that ship.
 
 ## Open
 
-- **das Sweatshirt** (failed): redraw it.
-- **der Strumpf** (failed): redraw it.
+- **das Sweatshirt** (failed): 3 drawings failed: skip it.
 
 ## Redrawn after a blind failure
 
-- **das Sweatshirt**: round 1, drawing ac72454b21: “sweater” · der Pullover ✗ → round 2, drawing cfda751c8f: “sweater” · der Pullover ✗.
-- **der Strumpf**: round 1, drawing 63206ce024: “sock” · die Socke ✗ → round 2, drawing 464b634956: “sock” · die Socke ✗.
+- **das Sweatshirt**: round 1, drawing ac72454b21: “sweater” · der Pullover ✗ → round 2, drawing cfda751c8f: “sweater” · der Pullover ✗ → round 3, drawing 7d8e34c6b7: “sweater” · der Pullover ✗.
+- **der Strumpf**: round 1, drawing 63206ce024: “sock” · die Socke ✗ → round 2, drawing 464b634956: “sock” · die Socke ✗ → round 3, drawing a6ce5bc018: “stockings” · die Strümpfe ✓.
 - **die Tasche**: round 1, drawing c3e2e9bfc7: “handbag” · die Handtasche ✗ → round 2, drawing 57dab70f57: “bag” · die Tasche ✓.
 
 ## Skipped

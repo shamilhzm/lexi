@@ -118,6 +118,15 @@
    "tries": [],
    "pairs": []
   },
+  "voc:A1:der Bahnsteig": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "Drawn twice, empty and then with a traveller waiting behind the yellow line; both testers named the train station, which is der Bahnhof: a platform is seen as the station it belongs to."
+   },
+   "tries": [],
+   "pairs": []
+  },
   "voc:A1:die Straße": {
    "status": "passed",
    "sha": "f33e3b50d8",
@@ -139,7 +148,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:die Autobahn",
+     "round": 1,
+     "sha": "f33e3b50d8",
+     "withSha": "7836911b65",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has two carriageways with a central reservation, several cars and a motorway sign. B is a single road with lamps and trees."
+    }
+   ]
   },
   "voc:A1:die Stadt": {
    "status": "passed",
@@ -217,11 +236,11 @@
    ]
   },
   "voc:A1:die Schule": {
-   "status": "failed",
-   "sha": "d75c7342f5",
-   "bytes": 1780,
+   "status": "passed",
+   "sha": "1292e76d03",
+   "bytes": 1605,
    "pencil": "ochre",
-   "share": 0.63,
+   "share": 0.66,
    "tries": [
     {
      "sha": "d75c7342f5",
@@ -235,10 +254,35 @@
      "de": "das Rathaus",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "a9138534cf",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "town hall",
+     "alt": [
+      "building",
+      "school"
+     ],
+     "de": "das Rathaus",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "1292e76d03",
+     "round": 3,
+     "date": "2026-12-20",
+     "en": "school",
+     "alt": [
+      "office building",
+      "building"
+     ],
+     "de": "die Schule",
+     "pass": true,
+     "article": "die"
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A1:das Krankenhaus": {
    "status": "passed",
@@ -696,40 +740,6 @@
     }
    ],
    "pairs": []
-  },
-  "voc:A1:der Bahnsteig": {
-   "status": "failed",
-   "sha": "2cf6737fca",
-   "bytes": 1226,
-   "pencil": "graphite",
-   "share": 0.88,
-   "tries": [
-    {
-     "sha": "2cf6737fca",
-     "round": 1,
-     "date": "2026-12-18",
-     "en": "train station",
-     "alt": [
-      "subway platform",
-      "platform"
-     ],
-     "de": "der Bahnhof",
-     "pass": false,
-     "article": "der"
-    }
-   ],
-   "pairs": [
-    {
-     "with": "voc:A1:der Bahnhof",
-     "round": 1,
-     "sha": "2cf6737fca",
-     "withSha": "08dfc39a66",
-     "pass": true,
-     "confidence": "fairly sure",
-     "why": "A shows a hall with an arched roof and a clock; B shows the platform edge with a yellow line and the track"
-    }
-   ],
-   "todo": "redraw it"
   },
   "voc:A1:das Schild": {
    "status": "passed",

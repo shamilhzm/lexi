@@ -36,7 +36,10 @@ type Round =
   | { round: number; date: string; kind: 'single'; tester: string; replies: Record<string, Reply> }
   | { round: number; date: string; kind: 'pair'; tester: string; tests: Record<string, { A: string; B: string; reply: PairReply }> };
 interface Answers { key: Record<string, string>; rounds: Round[] }
-type Accept = Record<string, { en: string[]; de: string[] }>;
+/** The answers fixed before a test: `en` and `de` name the word, and `not` lists terms
+ *  that would pass on an ending but name something else (an agent noun: *traveler* for
+ *  reisen), which count as rivals. */
+type Accept = Record<string, { en: string[]; de: string[]; not?: string[] }>;
 
 export interface Try { sha: string; round: number; date: string; en: string; alt: string[]; de: string; pass: boolean; article: string | null }
 export interface PairTry { with: string; round: number; sha: string; withSha: string; pass: boolean; confidence: string; why: string }
@@ -111,6 +114,13 @@ function rivalsOf(id: string, terms: string[]): string[] {
   return [...out];
 }
 
+/** Does a single tester's reply name the word? Its English names an accepted term that
+ *  no rival covers (another card's longer term, or one the entry lists as `not`), or its
+ *  German names an accepted German term. */
+export function namesWord(rep: { en: string; de: string }, acc: Accept[string] | undefined, rivals: string[] = []): boolean {
+  return !!acc && (namesAny(rep.en, acc.en, [...rivals, ...(acc.not ?? [])]) || namesAny(rep.de, acc.de));
+}
+
 const termsOf = (a: Accept, id: string) => (a[id] ? [...a[id].en, ...a[id].de] : []);
 
 /** A pair is told apart when each answer names its own word and not the other. A term
@@ -157,7 +167,7 @@ export async function assess(only?: string[]): Promise<Verdict[]> {
             if (answers.key[h] !== id) continue;
             tries.push({
               sha: h, round: r.round, date: r.date, en: rep.en, alt: rep.alt ?? [], de: rep.de,
-              pass: !!acc && (namesAny(rep.en, acc.en, rivalsOf(id, acc.en)) || namesAny(rep.de, acc.de)),
+              pass: namesWord(rep, acc, acc ? rivalsOf(id, acc.en) : []),
               article: /^(der|die|das)\s/i.exec(rep.de.trim())?.[1].toLowerCase() ?? null,
             });
           }

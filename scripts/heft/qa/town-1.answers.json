@@ -3,6 +3,7 @@
  "key": {
   "08dfc39a66": "voc:A1:der Bahnhof",
   "09188c662c": "voc:A1:das Theater",
+  "1292e76d03": "voc:A1:die Schule",
   "15642dcb48": "voc:A1:der Platz",
   "1b536d4136": "voc:A1:das Hotel",
   "257efe8488": "voc:A1:der Park",
@@ -21,7 +22,9 @@
   "939feda520": "voc:A1:die Stadt",
   "98566bd6af": "voc:A1:die Apotheke",
   "9b03a6e6d0": "voc:A1:das Schwimmbad",
+  "a9138534cf": "voc:A1:die Schule",
   "aeb8f94789": "voc:A1:das Krankenhaus",
+  "b312135268": "voc:A1:der Bahnsteig",
   "d3aa805856": "voc:A1:der Garten",
   "d75c7342f5": "voc:A1:die Schule",
   "f152c56569": "voc:A1:die Kirche",
@@ -326,6 +329,67 @@
       "confidence": "sure",
       "why": "A shows many houses around a spire; B shows only a church building with tower and clock"
      }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "a9138534cf": {
+     "en": "town hall",
+     "alt": [
+      "building",
+      "school"
+     ],
+     "de": "das Rathaus"
+    },
+    "b312135268": {
+     "en": "train station",
+     "alt": [
+      "platform",
+      "traveler"
+     ],
+     "de": "der Bahnhof"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "08dfc39a66",
+     "B": "b312135268",
+     "reply": {
+      "A": "train station (der Bahnhof)",
+      "B": "platform (der Bahnsteig)",
+      "confidence": "fairly sure",
+      "why": "A shows a big arched station hall with a clock and a train. B shows a traveller with a suitcase at the platform edge, next to a safety line and the track."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "1292e76d03": {
+     "en": "school",
+     "alt": [
+      "office building",
+      "building"
+     ],
+     "de": "die Schule"
     }
    }
   }

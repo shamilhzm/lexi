@@ -2,7 +2,10 @@
 // batches, and the confusable pairs, for every drawing with no test as it is now.
 //
 //   node scripts/heft/render.ts <chunk> --out <dir>      first: writes <dir>/<chunk>/blind/
-//   node scripts/heft/blind.ts <chunk> --out <dir> [--round 1] [--batch 9]
+//   node scripts/heft/blind.ts <chunk> --out <dir> [--round 1] [--batch 9] [--retest 'das Auto|fahren']
+//
+// --retest shows a pair again with the drawings unchanged, for a pair tester whose own
+// reason contradicts its answer (it swapped A and B). Both tries stay in the log.
 //
 // Writes <dir>/<chunk>-r<round>/b<n>/<sha>.png, pairs/p<n>-A.png and -B.png, and plan.json
 // (the batches, which picture is A and which B, and the key from hash to card). Pair
@@ -19,6 +22,7 @@ const out = opt('out', '');
 if (!chunk || !out) { console.error('usage: node scripts/heft/blind.ts <chunk> --out <dir> [--round n] [--batch n]'); process.exit(2); }
 const round = Number(opt('round', '1'));
 const size = Number(opt('batch', '9'));
+const retest = opt('retest', '').split(';').filter(Boolean).map((p) => p.split('|').map((w) => `voc:A1:${w.trim()}`).sort().join('|'));
 
 const names = chunkNames().filter((n) => !n.startsWith('_'));
 const where = new Map<string, { chunk: string; sha: string }>();
@@ -40,7 +44,8 @@ const pairs: [string, string][] = JSON.parse(readFileSync(join(HERE, 'qa', 'pair
 const partner = new Map<string, Set<string>>();
 for (const [a, b] of pairs) { partner.set(a, (partner.get(a) ?? new Set()).add(b)); partner.set(b, (partner.get(b) ?? new Set()).add(a)); }
 const due = pairs.filter(([a, b]) => where.has(a) && where.has(b) && (where.get(a)!.chunk === chunk || where.get(b)!.chunk === chunk)
-  && !verdicts.get(a)?.pairs.some((p) => p.with === b && p.sha === where.get(a)!.sha && p.withSha === where.get(b)!.sha));
+  && (retest.includes([a, b].sort().join('|'))
+    || !verdicts.get(a)?.pairs.some((p) => p.with === b && p.sha === where.get(a)!.sha && p.withSha === where.get(b)!.sha)));
 
 // Batches: in hash order (an order that says nothing about the words), each word to the
 // smallest batch that holds none of its partners.

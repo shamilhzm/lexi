@@ -183,10 +183,10 @@
   },
   "voc:A1:das Sweatshirt": {
    "status": "failed",
-   "sha": "cfda751c8f",
-   "bytes": 1597,
+   "sha": "7d8e34c6b7",
+   "bytes": 2097,
    "pencil": "graphite",
-   "share": 1,
+   "share": 0.97,
    "tries": [
     {
      "sha": "ac72454b21",
@@ -213,6 +213,19 @@
      "de": "der Pullover",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "7d8e34c6b7",
+     "round": 3,
+     "date": "2026-12-20",
+     "en": "sweater",
+     "alt": [
+      "sweatshirt",
+      "jumper"
+     ],
+     "de": "der Pullover",
+     "pass": false,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -233,9 +246,18 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A is a knitted cable-pattern sweater; B is a grey sweatshirt with kangaroo pocket and ribbed cuffs"
+    },
+    {
+     "with": "voc:A1:der Pullover",
+     "round": 3,
+     "sha": "7d8e34c6b7",
+     "withSha": "12ce5487fd",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is knit with cable patterns and a turtleneck. B is grey jersey with a ribbed hem and a star print."
     }
    ],
-   "todo": "redraw it"
+   "todo": "3 drawings failed: skip it"
   },
   "voc:A1:der Pullover": {
    "status": "passed",
@@ -276,6 +298,15 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A is a knitted cable-pattern sweater; B is a grey sweatshirt with kangaroo pocket and ribbed cuffs"
+    },
+    {
+     "with": "voc:A1:das Sweatshirt",
+     "round": 3,
+     "sha": "12ce5487fd",
+     "withSha": "7d8e34c6b7",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is knit with cable patterns and a turtleneck. B is grey jersey with a ribbed hem and a star print."
     }
    ]
   },
@@ -562,13 +593,22 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A is a long thin leg-length stocking with a lace top; B is a short striped sock"
+    },
+    {
+     "with": "voc:A1:der Strumpf",
+     "round": 3,
+     "sha": "b47e443e7b",
+     "withSha": "a6ce5bc018",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pair of long, thigh-high stockings. B is one short striped sock."
     }
    ]
   },
   "voc:A1:der Strumpf": {
-   "status": "failed",
-   "sha": "464b634956",
-   "bytes": 1181,
+   "status": "passed",
+   "sha": "a6ce5bc018",
+   "bytes": 2412,
    "pencil": "graphite",
    "share": 1,
    "tries": [
@@ -597,6 +637,19 @@
      "de": "die Socke",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "a6ce5bc018",
+     "round": 3,
+     "date": "2026-12-20",
+     "en": "stockings",
+     "alt": [
+      "socks",
+      "tights"
+     ],
+     "de": "die Strümpfe",
+     "pass": true,
+     "article": "die"
     }
    ],
    "pairs": [
@@ -617,9 +670,17 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A is a long thin leg-length stocking with a lace top; B is a short striped sock"
+    },
+    {
+     "with": "voc:A1:die Socke",
+     "round": 3,
+     "sha": "a6ce5bc018",
+     "withSha": "b47e443e7b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pair of long, thigh-high stockings. B is one short striped sock."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A1:der Gürtel": {
    "status": "passed",

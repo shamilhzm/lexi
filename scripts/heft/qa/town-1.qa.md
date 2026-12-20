@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from town-1.answers.json and town-1.accept.json. Do not edit by hand. -->
 
-23 drawn · **21 passed** · 2 failed · 0 untested · 13 skipped
+22 drawn · **22 passed** · 0 failed · 0 untested · 14 skipped · 1 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -12,10 +12,10 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | die Straße | road · die Straße | ✓ | 1 | – | leaf 57% | 1214 |
+| ✓ | die Straße | road · die Straße | ✓ | 1 | die Autobahn ✓ fairly sure | leaf 57% | 1214 |
 | ✓ | die Stadt | city · die Stadt | ✓ | 1 | das Dorf ✓ sure | camel 46% | 2045 |
 | ✓ | das Dorf | village · das Dorf | ✓ | 1 | die Stadt ✓ sure; die Kirche ✓ sure | leaf 92% | 1583 |
-| ✗ | die Schule | town hall · das Rathaus | ✗ das | 1 | – | ochre 63% | 1780 |
+| ✓ | die Schule | school · die Schule | ✓ | 3 | – | ochre 66% | 1605 |
 | ✓ | das Krankenhaus | hospital · das Krankenhaus | ✓ | 1 | – | sky 88% | 2177 |
 | ✓ | die Kirche | church · die Kirche | ✓ | 1 | das Dorf ✓ sure | graphite 69% | 1240 |
 | ✓ | das Hotel | hotel · das Hotel | ✓ | 1 | – | camel 74% | 3236 |
@@ -32,14 +32,12 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Brücke | bridge · die Brücke | ✓ | 1 | – | sky 45% | 1552 |
 | ✓ | der Flughafen | airport · der Flughafen | ✓ | 1 | – | graphite 52% | 1254 |
 | ✓ | die Haltestelle | bus stop · die Bushaltestelle | ✓ | 1 | – | sky 89% | 877 |
-| ✗ | der Bahnsteig | train station · der Bahnhof | ✓ | 1 | der Bahnhof ✓ fairly sure | graphite 88% | 1226 |
 | ✓ | das Schild | signpost · der Wegweiser | ✗ der | 1 | – | camel 66% | 795 |
 | ✓ | das Büro | office · das Büro | ✓ | 1 | – | sky 59% | 1543 |
 
-## Open
+## Redrawn after a blind failure
 
-- **die Schule** (failed): redraw it.
-- **der Bahnsteig** (failed): redraw it.
+- **die Schule**: round 1, drawing d75c7342f5: “town hall” · das Rathaus ✗ → round 2, drawing a9138534cf: “town hall” · das Rathaus ✗ → round 3, drawing 1292e76d03: “school” · die Schule ✓.
 
 ## Skipped
 
@@ -56,22 +54,23 @@ words given, and pass only if told apart with the drawings that ship.
 - **der Westen** (TEXT): A compass point needs its letter.
 - **geradeaus** (RELATION): A direction of travel, not a thing: straight on, and back.
 - **zurück** (RELATION): A direction of travel, not a thing: straight on, and back.
+- **der Bahnsteig** (BLIND): Drawn twice, empty and then with a traveller waiting behind the yellow line; both testers named the train station, which is der Bahnhof: a platform is seen as the station it belongs to.
 
 ## Gender colour
 
 No pencil may predict the article (scripts/heft/gender.ts).
 
 ```
-chunk town-1: 23 nouns
+chunk town-1: 22 nouns
   pencil      der  die  das
   brick         ·    ·    1
   brown         ·    1    ·
   camel         1    3    2
-  graphite      2    1    ·
+  graphite      1    1    ·
   leaf          1    1    1
   ochre         ·    1    ·
   sky           ·    3    5
-  all           4   10    9
-  leave-one-out: pencil predicts 5/23, base rate 0/23, lift 22 points
+  all           3   10    9
+  leave-one-out: pencil predicts 5/22, base rate 0/22, lift 23 points
   next to a highlighter: sky→der 0/8 · coral→die 0/0 · leaf→das 1/3
 ```

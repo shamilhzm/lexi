@@ -1,0 +1,233 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A kind the German word covers counts where no other card names it: a trolley case is a Koffer, a pile of bags Gepäck, a movie ticket a Kinokarte, a guidebook or a tour leader a Reiseführer, boarding is einsteigen and alighting aussteigen. A holidaymaker is der Urlauber, a traveller der Reisende, a satchel der Schulranzen, an admission ticket die Eintrittskarte, entering betreten, an exit der Ausgang; the German Reisepass, Personalausweis, Passagier, Ticket and Empfang are cards of their own. A traveller is der/die Reisende, so traveler and traveller are listed as not for reisen. Added before round 3: the verb phrase go on a trip is reisen; trip alone is die Reise, and take a trip is verreisen.",
+  "voc:A1:der Koffer": {
+    "en": [
+      "suitcase",
+      "case",
+      "trolley case",
+      "rolling suitcase",
+      "wheeled suitcase",
+      "hard-shell suitcase",
+      "hardshell suitcase",
+      "roller suitcase"
+    ],
+    "de": [
+      "Koffer",
+      "Rollkoffer",
+      "Trolley",
+      "Hartschalenkoffer"
+    ]
+  },
+  "voc:A1:das Gepäck": {
+    "en": [
+      "luggage",
+      "baggage",
+      "bags",
+      "suitcases",
+      "pieces of luggage",
+      "pile of luggage",
+      "travel bags",
+      "luggage set"
+    ],
+    "de": [
+      "Gepäck",
+      "Reisegepäck",
+      "Gepäckstücke"
+    ]
+  },
+  "voc:A1:der Pass": {
+    "en": [
+      "passport",
+      "passport book",
+      "open passport"
+    ],
+    "de": [
+      "Pass"
+    ]
+  },
+  "voc:A1:der Ausweis": {
+    "en": [
+      "ID card",
+      "identity card",
+      "ID",
+      "identification card",
+      "identification",
+      "ID document",
+      "national ID card"
+    ],
+    "de": [
+      "Ausweis",
+      "Identitätskarte"
+    ]
+  },
+  "voc:A1:die Fahrkarte": {
+    "en": [
+      "ticket",
+      "train ticket",
+      "rail ticket",
+      "railway ticket",
+      "travel ticket",
+      "bus ticket",
+      "transit ticket",
+      "fare ticket"
+    ],
+    "de": [
+      "Fahrkarte",
+      "Fahrschein",
+      "Zugfahrkarte",
+      "Bahnfahrkarte"
+    ]
+  },
+  "voc:A1:die Kinokarte": {
+    "en": [
+      "cinema ticket",
+      "movie ticket",
+      "film ticket",
+      "cinema admission ticket"
+    ],
+    "de": [
+      "Kinokarte",
+      "Kinoticket"
+    ]
+  },
+  "voc:A1:der Fahrgast": {
+    "en": [
+      "passenger",
+      "bus passenger",
+      "tram passenger",
+      "train passenger",
+      "rider",
+      "straphanger"
+    ],
+    "de": [
+      "Fahrgast",
+      "Mitfahrer"
+    ]
+  },
+  "voc:A1:der Reiseführer": {
+    "en": [
+      "tour guide",
+      "guide",
+      "travel guide",
+      "tourist guide",
+      "tour leader",
+      "city guide",
+      "guidebook",
+      "tour group leader"
+    ],
+    "de": [
+      "Reiseführer",
+      "Reiseführerin",
+      "Fremdenführer",
+      "Fremdenführerin",
+      "Stadtführer",
+      "Stadtführerin",
+      "Reiseleiter",
+      "Reiseleiterin"
+    ]
+  },
+  "voc:A1:der Tourist": {
+    "en": [
+      "tourist",
+      "sightseer"
+    ],
+    "de": [
+      "Tourist",
+      "Touristin"
+    ]
+  },
+  "voc:A1:einsteigen": {
+    "en": [
+      "get on",
+      "getting on",
+      "gets on",
+      "get in",
+      "getting in",
+      "gets in",
+      "board",
+      "boarding",
+      "boards",
+      "step on",
+      "stepping on",
+      "step in",
+      "stepping in",
+      "climb in",
+      "climbing in",
+      "climb aboard"
+    ],
+    "de": [
+      "einsteigen",
+      "steigt ein",
+      "Einsteigen"
+    ]
+  },
+  "voc:A1:aussteigen": {
+    "en": [
+      "get off",
+      "getting off",
+      "gets off",
+      "get out",
+      "getting out",
+      "gets out",
+      "step off",
+      "stepping off",
+      "step out",
+      "stepping out",
+      "alight",
+      "alighting",
+      "disembark",
+      "disembarking"
+    ],
+    "de": [
+      "aussteigen",
+      "steigt aus",
+      "Aussteigen"
+    ]
+  },
+  "voc:A1:reisen": {
+    "en": [
+      "travel",
+      "travelling",
+      "traveling",
+      "travels",
+      "go on a trip",
+      "going on a trip",
+      "goes on a trip",
+      "go travelling",
+      "going travelling",
+      "go traveling",
+      "going traveling"
+    ],
+    "de": [
+      "reisen",
+      "Reisen",
+      "reist",
+      "unterwegs"
+    ],
+    "not": [
+      "traveler",
+      "traveller",
+      "travelers",
+      "travellers"
+    ]
+  },
+  "voc:A1:die Rezeption": {
+    "en": [
+      "reception",
+      "reception desk",
+      "front desk",
+      "hotel reception",
+      "check-in desk",
+      "check-in counter",
+      "front office",
+      "reception counter",
+      "hotel front desk"
+    ],
+    "de": [
+      "Rezeption",
+      "Hotelrezeption",
+      "Empfangstheke",
+      "Rezeptionstheke"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 // gate did not pass as it is.
 import { describe, it, expect } from 'vitest';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
-import { assess, namesAny, shaOf, toldApart } from './qa.ts';
+import { assess, namesAny, namesWord, shaOf, toldApart } from './qa.ts';
 
 describe('namesAny', () => {
   it('takes whole words with their endings', () => {
@@ -33,6 +33,14 @@ describe('namesAny', () => {
     expect(namesAny('to have breakfast (frühstücken)', verb, noun)).toBe(true);
     expect(namesAny('breakfast (das Frühstück)', verb, noun)).toBe(false);
     expect(namesAny('die Frühstücke', noun, verb)).toBe(true);
+  });
+  it('never takes an agent noun the entry lists as not', () => {
+    const reisen = { en: ['travel', 'travelling', 'traveling'], de: ['reisen'], not: ['traveler', 'traveller'] };
+    expect(namesWord({ en: 'traveler', de: 'der Reisende' }, reisen)).toBe(false);
+    expect(namesWord({ en: 'traveller', de: 'der Reisende' }, reisen)).toBe(false);
+    expect(namesWord({ en: 'travelling', de: '' }, reisen)).toBe(true);
+    expect(namesWord({ en: 'person with a suitcase', de: 'reisen' }, reisen)).toBe(true);
+    expect(namesWord({ en: 'travel', de: '' }, undefined)).toBe(false);
   });
   it('tells a pair apart by the terms its words do not share', () => {
     const accept = { a: { en: ['cupboard', 'wardrobe'], de: ['Schrank'] }, b: { en: ['wardrobe'], de: ['Kleiderschrank'] } };

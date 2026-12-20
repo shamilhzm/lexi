@@ -1,0 +1,286 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against travel-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0719dddcc1": "voc:A1:das Flugzeug",
+  "1724add823": "voc:A1:der Zug",
+  "1e0eff7424": "voc:A1:abfliegen",
+  "20bd72e32a": "voc:A1:die Straßenbahn",
+  "252df0d570": "voc:A1:das Zugrestaurant",
+  "4a822558ed": "voc:A1:das Auto",
+  "4cf17c90d1": "voc:A1:der Bus",
+  "61c6d7f4fe": "voc:A1:die U-Bahn",
+  "764dafd406": "voc:A1:das Taxi",
+  "7836911b65": "voc:A1:die Autobahn",
+  "8885b757d5": "voc:A1:das Autohaus",
+  "88c1e57c32": "voc:A1:die Kreuzung",
+  "b060a139da": "voc:A1:das Zugrestaurant",
+  "bed5cd1b65": "voc:A1:fahren",
+  "c335cbb3ad": "voc:A1:der LKW",
+  "e84fa52314": "voc:A1:das Schiff",
+  "f33e3b50d8": "voc:A1:die Straße",
+  "faf4ab6797": "voc:A1:abbiegen"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "0719dddcc1": {
+     "en": "airplane",
+     "alt": [
+      "plane",
+      "jet"
+     ],
+     "de": "das Flugzeug"
+    },
+    "20bd72e32a": {
+     "en": "tram",
+     "alt": [
+      "streetcar",
+      "train"
+     ],
+     "de": "die Straßenbahn"
+    },
+    "252df0d570": {
+     "en": "train compartment",
+     "alt": [
+      "dining car",
+      "train interior"
+     ],
+     "de": "das Zugabteil"
+    },
+    "4cf17c90d1": {
+     "en": "bus",
+     "alt": [
+      "coach",
+      "minibus"
+     ],
+     "de": "der Bus"
+    },
+    "61c6d7f4fe": {
+     "en": "subway",
+     "alt": [
+      "underground",
+      "metro"
+     ],
+     "de": "die U-Bahn"
+    },
+    "764dafd406": {
+     "en": "taxi",
+     "alt": [
+      "cab",
+      "car"
+     ],
+     "de": "das Taxi"
+    },
+    "bed5cd1b65": {
+     "en": "driving",
+     "alt": [
+      "convertible",
+      "car"
+     ],
+     "de": "fahren"
+    },
+    "e84fa52314": {
+     "en": "ship",
+     "alt": [
+      "ferry",
+      "boat"
+     ],
+     "de": "das Schiff"
+    },
+    "faf4ab6797": {
+     "en": "turn",
+     "alt": [
+      "turn right",
+      "intersection"
+     ],
+     "de": "abbiegen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b2",
+   "model": "sonnet",
+   "replies": {
+    "1724add823": {
+     "en": "train",
+     "alt": [
+      "tram",
+      "locomotive"
+     ],
+     "de": "der Zug"
+    },
+    "1e0eff7424": {
+     "en": "airplane",
+     "alt": [
+      "plane",
+      "takeoff"
+     ],
+     "de": "das Flugzeug"
+    },
+    "4a822558ed": {
+     "en": "car",
+     "alt": [
+      "hatchback",
+      "automobile"
+     ],
+     "de": "das Auto"
+    },
+    "7836911b65": {
+     "en": "highway",
+     "alt": [
+      "road",
+      "motorway"
+     ],
+     "de": "die Autobahn"
+    },
+    "8885b757d5": {
+     "en": "car dealership",
+     "alt": [
+      "garage",
+      "showroom"
+     ],
+     "de": "das Autohaus"
+    },
+    "88c1e57c32": {
+     "en": "intersection",
+     "alt": [
+      "crossroads",
+      "crossing"
+     ],
+     "de": "die Kreuzung"
+    },
+    "c335cbb3ad": {
+     "en": "truck",
+     "alt": [
+      "lorry",
+      "delivery truck"
+     ],
+     "de": "der Lastwagen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1724add823",
+     "B": "20bd72e32a",
+     "reply": {
+      "A": "train (der Zug)",
+      "B": "tram (die Straßenbahn)",
+      "confidence": "sure",
+      "why": "B has an overhead wire and pantograph, street-style track bed, and a short articulated body. A is a long, streamlined intercity train on rails."
+     }
+    },
+    "p2": {
+     "A": "1724add823",
+     "B": "61c6d7f4fe",
+     "reply": {
+      "A": "train (der Zug)",
+      "B": "underground (die U-Bahn)",
+      "confidence": "sure",
+      "why": "A is the same side-view train as in p1. B shows a train coming out of a tunnel under the ground, with the street above."
+     }
+    },
+    "p3": {
+     "A": "4a822558ed",
+     "B": "764dafd406",
+     "reply": {
+      "A": "car (das Auto)",
+      "B": "taxi (das Taxi)",
+      "confidence": "sure",
+      "why": "B has a roof sign with light rays. A is the plain car."
+     }
+    },
+    "p4": {
+     "A": "4a822558ed",
+     "B": "bed5cd1b65",
+     "reply": {
+      "A": "to drive (fahren)",
+      "B": "car (das Auto)",
+      "confidence": "sure",
+      "why": "A shows a person at the wheel with speed lines, so an action. B is a plain parked car."
+     }
+    },
+    "p5": {
+     "A": "0719dddcc1",
+     "B": "1e0eff7424",
+     "reply": {
+      "A": "airplane (das Flugzeug)",
+      "B": "to take off (abfliegen)",
+      "confidence": "sure",
+      "why": "A is a plane in level flight among clouds. B is nose-up leaving a runway, with the wheel just up."
+     }
+    },
+    "p6": {
+     "A": "88c1e57c32",
+     "B": "faf4ab6797",
+     "reply": {
+      "A": "crossroads (die Kreuzung)",
+      "B": "to turn off (abbiegen)",
+      "confidence": "sure",
+      "why": "A is a four-way crossing with zebra crossings. B shows a car with a turn arrow and indicator turning into a side road."
+     }
+    },
+    "p7": {
+     "A": "7836911b65",
+     "B": "f33e3b50d8",
+     "reply": {
+      "A": "motorway (die Autobahn)",
+      "B": "street (die Straße)",
+      "confidence": "fairly sure",
+      "why": "A has two carriageways with a central reservation, several cars and a motorway sign. B is a single road with lamps and trees."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "b060a139da": {
+     "en": "dining car",
+     "alt": [
+      "train compartment",
+      "restaurant"
+     ],
+     "de": "der Speisewagen"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "4a822558ed",
+     "B": "bed5cd1b65",
+     "reply": {
+      "A": "car (das Auto)",
+      "B": "to drive (fahren)",
+      "confidence": "sure",
+      "why": "A is a plain parked car; B has a driver at the wheel and speed lines."
+     }
+    }
+   }
+  }
+ ]
+}

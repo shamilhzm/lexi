@@ -1,0 +1,580 @@
+{
+ "chunk": "travel-1",
+ "words": {
+  "voc:A1:der Fahrer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A driver is drawn at the wheel, driving, which is fahren."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wegfahren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Driving away is fahren seen from behind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Probefahrt": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A test drive is driving, with nothing in the picture to say it is a test."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fliegen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Flying is drawn as whatever flies: a bird, or a plane, which is das Flugzeug."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die S-Bahn": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Told from any other train only by its letter, S."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Abfahrt": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A departure is read off the board, by its words and times."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Anschluss": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Bahn": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The train of der Zug, or the railway itself: one picture would teach only one of them."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:abfliegen": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "Drawn as the airliner nose up off the runway, wheels still down; the single tester named an aeroplane, which is das Flugzeug, and gave take-off only as an alternative: the verb is seen as the thing that does it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Auto": {
+   "status": "passed",
+   "sha": "4a822558ed",
+   "bytes": 1481,
+   "pencil": "coral",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "4a822558ed",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "car",
+     "alt": [
+      "hatchback",
+      "automobile"
+     ],
+     "de": "das Auto",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Taxi",
+     "round": 1,
+     "sha": "4a822558ed",
+     "withSha": "764dafd406",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a roof sign with light rays. A is the plain car."
+    },
+    {
+     "with": "voc:A1:fahren",
+     "round": 1,
+     "sha": "4a822558ed",
+     "withSha": "bed5cd1b65",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A shows a person at the wheel with speed lines, so an action. B is a plain parked car."
+    },
+    {
+     "with": "voc:A1:fahren",
+     "round": 2,
+     "sha": "4a822558ed",
+     "withSha": "bed5cd1b65",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain parked car; B has a driver at the wheel and speed lines."
+    }
+   ]
+  },
+  "voc:A1:das Taxi": {
+   "status": "passed",
+   "sha": "764dafd406",
+   "bytes": 1436,
+   "pencil": "sky",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "764dafd406",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "taxi",
+     "alt": [
+      "cab",
+      "car"
+     ],
+     "de": "das Taxi",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Auto",
+     "round": 1,
+     "sha": "764dafd406",
+     "withSha": "4a822558ed",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a roof sign with light rays. A is the plain car."
+    }
+   ]
+  },
+  "voc:A1:fahren": {
+   "status": "passed",
+   "sha": "bed5cd1b65",
+   "bytes": 3240,
+   "pencil": "coral",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "bed5cd1b65",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "driving",
+     "alt": [
+      "convertible",
+      "car"
+     ],
+     "de": "fahren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Auto",
+     "round": 1,
+     "sha": "bed5cd1b65",
+     "withSha": "4a822558ed",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A shows a person at the wheel with speed lines, so an action. B is a plain parked car."
+    },
+    {
+     "with": "voc:A1:das Auto",
+     "round": 2,
+     "sha": "bed5cd1b65",
+     "withSha": "4a822558ed",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain parked car; B has a driver at the wheel and speed lines."
+    }
+   ]
+  },
+  "voc:A1:der Bus": {
+   "status": "passed",
+   "sha": "4cf17c90d1",
+   "bytes": 1699,
+   "pencil": "ochre",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "4cf17c90d1",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "bus",
+     "alt": [
+      "coach",
+      "minibus"
+     ],
+     "de": "der Bus",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der LKW": {
+   "status": "passed",
+   "sha": "c335cbb3ad",
+   "bytes": 1294,
+   "pencil": "camel",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "c335cbb3ad",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "truck",
+     "alt": [
+      "lorry",
+      "delivery truck"
+     ],
+     "de": "der Lastwagen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Zug": {
+   "status": "passed",
+   "sha": "1724add823",
+   "bytes": 1832,
+   "pencil": "brick",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "1724add823",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "train",
+     "alt": [
+      "tram",
+      "locomotive"
+     ],
+     "de": "der Zug",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Straßenbahn",
+     "round": 1,
+     "sha": "1724add823",
+     "withSha": "20bd72e32a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has an overhead wire and pantograph, street-style track bed, and a short articulated body. A is a long, streamlined intercity train on rails."
+    },
+    {
+     "with": "voc:A1:die U-Bahn",
+     "round": 1,
+     "sha": "1724add823",
+     "withSha": "61c6d7f4fe",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is the same side-view train as in p1. B shows a train coming out of a tunnel under the ground, with the street above."
+    }
+   ]
+  },
+  "voc:A1:die Straßenbahn": {
+   "status": "passed",
+   "sha": "20bd72e32a",
+   "bytes": 2380,
+   "pencil": "camel",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "20bd72e32a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tram",
+     "alt": [
+      "streetcar",
+      "train"
+     ],
+     "de": "die Straßenbahn",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Zug",
+     "round": 1,
+     "sha": "20bd72e32a",
+     "withSha": "1724add823",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has an overhead wire and pantograph, street-style track bed, and a short articulated body. A is a long, streamlined intercity train on rails."
+    }
+   ]
+  },
+  "voc:A1:die U-Bahn": {
+   "status": "passed",
+   "sha": "61c6d7f4fe",
+   "bytes": 1536,
+   "pencil": "brown",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "61c6d7f4fe",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "subway",
+     "alt": [
+      "underground",
+      "metro"
+     ],
+     "de": "die U-Bahn",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Zug",
+     "round": 1,
+     "sha": "61c6d7f4fe",
+     "withSha": "1724add823",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is the same side-view train as in p1. B shows a train coming out of a tunnel under the ground, with the street above."
+    }
+   ]
+  },
+  "voc:A1:das Schiff": {
+   "status": "passed",
+   "sha": "e84fa52314",
+   "bytes": 2293,
+   "pencil": "sky",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "e84fa52314",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "ship",
+     "alt": [
+      "ferry",
+      "boat"
+     ],
+     "de": "das Schiff",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Flugzeug": {
+   "status": "passed",
+   "sha": "0719dddcc1",
+   "bytes": 2423,
+   "pencil": "coral",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "0719dddcc1",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "airplane",
+     "alt": [
+      "plane",
+      "jet"
+     ],
+     "de": "das Flugzeug",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:abfliegen",
+     "round": 1,
+     "sha": "0719dddcc1",
+     "withSha": "1e0eff7424",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plane in level flight among clouds. B is nose-up leaving a runway, with the wheel just up."
+    }
+   ]
+  },
+  "voc:A1:das Zugrestaurant": {
+   "status": "passed",
+   "sha": "b060a139da",
+   "bytes": 3342,
+   "pencil": "sky",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "252df0d570",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "train compartment",
+     "alt": [
+      "dining car",
+      "train interior"
+     ],
+     "de": "das Zugabteil",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "b060a139da",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "dining car",
+     "alt": [
+      "train compartment",
+      "restaurant"
+     ],
+     "de": "der Speisewagen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:das Autohaus": {
+   "status": "passed",
+   "sha": "8885b757d5",
+   "bytes": 3124,
+   "pencil": "sky",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "8885b757d5",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "car dealership",
+     "alt": [
+      "garage",
+      "showroom"
+     ],
+     "de": "das Autohaus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Autobahn": {
+   "status": "passed",
+   "sha": "7836911b65",
+   "bytes": 2101,
+   "pencil": "graphite",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "7836911b65",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "highway",
+     "alt": [
+      "road",
+      "motorway"
+     ],
+     "de": "die Autobahn",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Straße",
+     "round": 1,
+     "sha": "7836911b65",
+     "withSha": "f33e3b50d8",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has two carriageways with a central reservation, several cars and a motorway sign. B is a single road with lamps and trees."
+    }
+   ]
+  },
+  "voc:A1:die Kreuzung": {
+   "status": "passed",
+   "sha": "88c1e57c32",
+   "bytes": 2815,
+   "pencil": "leaf",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "88c1e57c32",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "intersection",
+     "alt": [
+      "crossroads",
+      "crossing"
+     ],
+     "de": "die Kreuzung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:abbiegen",
+     "round": 1,
+     "sha": "88c1e57c32",
+     "withSha": "faf4ab6797",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a four-way crossing with zebra crossings. B shows a car with a turn arrow and indicator turning into a side road."
+    }
+   ]
+  },
+  "voc:A1:abbiegen": {
+   "status": "passed",
+   "sha": "faf4ab6797",
+   "bytes": 1223,
+   "pencil": "leaf",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "faf4ab6797",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "turn",
+     "alt": [
+      "turn right",
+      "intersection"
+     ],
+     "de": "abbiegen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kreuzung",
+     "round": 1,
+     "sha": "faf4ab6797",
+     "withSha": "88c1e57c32",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a four-way crossing with zebra crossings. B shows a car with a turn arrow and indicator turning into a side road."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,661 @@
+{
+ "chunk": "travel-2",
+ "words": {
+  "voc:A1:das Ticket": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The ticket of die Fahrkarte."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Gruppenkarte": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A ticket for a group looks like any ticket."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Urlaub": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A holiday is drawn as its beach or its mountains, and a tester names the place."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Ausflug": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An outing is drawn as walking or the place it goes to."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ankommen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Arriving looks like getting off, or like walking, in one frame."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:besichtigen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Seeing the sights is der Tourist at work."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:übernachten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Staying the night is sleeping, in a bed."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Sehenswürdigkeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A sight is whichever landmark is drawn, and a tester names the landmark."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Halbpension": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Ausland": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:empfehlen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Not a thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Koffer": {
+   "status": "passed",
+   "sha": "52e49605ad",
+   "bytes": 1288,
+   "pencil": "brick",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "52e49605ad",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "suitcase",
+     "alt": [
+      "luggage",
+      "trolley"
+     ],
+     "de": "der Koffer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Gepäck",
+     "round": 1,
+     "sha": "52e49605ad",
+     "withSha": "8c3131bf3e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single rolling suitcase with a tag; B is a group of several bags (two suitcases and a duffel)."
+    }
+   ]
+  },
+  "voc:A1:das Gepäck": {
+   "status": "passed",
+   "sha": "8c3131bf3e",
+   "bytes": 2952,
+   "pencil": "brick",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "8c3131bf3e",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "luggage",
+     "alt": [
+      "bags",
+      "suitcases"
+     ],
+     "de": "das Gepäck",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Koffer",
+     "round": 1,
+     "sha": "8c3131bf3e",
+     "withSha": "52e49605ad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single rolling suitcase with a tag; B is a group of several bags (two suitcases and a duffel)."
+    }
+   ]
+  },
+  "voc:A1:der Pass": {
+   "status": "passed",
+   "sha": "df1703e2fe",
+   "bytes": 2300,
+   "pencil": "brick",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "5174d7d671",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "ID card",
+     "alt": [
+      "identity card",
+      "passport"
+     ],
+     "de": "der Ausweis",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "df1703e2fe",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "passport",
+     "alt": [
+      "travel document",
+      "visa"
+     ],
+     "de": "der Reisepass",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Ausweis",
+     "round": 1,
+     "sha": "5174d7d671",
+     "withSha": "6daef07dbd",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A looks like an open booklet with a photo page and stamps; B is a single plastic card with a photo and a chip."
+    },
+    {
+     "with": "voc:A1:der Ausweis",
+     "round": 2,
+     "sha": "df1703e2fe",
+     "withSha": "6daef07dbd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plastic card with photo, text lines and chip; B is an open booklet with travel stamps."
+    }
+   ]
+  },
+  "voc:A1:der Ausweis": {
+   "status": "passed",
+   "sha": "6daef07dbd",
+   "bytes": 1764,
+   "pencil": "sky",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "6daef07dbd",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "ID card",
+     "alt": [
+      "identity card",
+      "card"
+     ],
+     "de": "der Ausweis",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Pass",
+     "round": 1,
+     "sha": "6daef07dbd",
+     "withSha": "5174d7d671",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A looks like an open booklet with a photo page and stamps; B is a single plastic card with a photo and a chip."
+    },
+    {
+     "with": "voc:A1:der Pass",
+     "round": 2,
+     "sha": "6daef07dbd",
+     "withSha": "df1703e2fe",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plastic card with photo, text lines and chip; B is an open booklet with travel stamps."
+    }
+   ]
+  },
+  "voc:A1:die Fahrkarte": {
+   "status": "passed",
+   "sha": "f33693255e",
+   "bytes": 1877,
+   "pencil": "camel",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "f33693255e",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "ticket",
+     "alt": [
+      "train ticket",
+      "pass"
+     ],
+     "de": "die Fahrkarte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kinokarte",
+     "round": 1,
+     "sha": "f33693255e",
+     "withSha": "8234be084a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a film strip and a star; B has a train icon."
+    },
+    {
+     "with": "voc:A1:die Kinokarte",
+     "round": 2,
+     "sha": "f33693255e",
+     "withSha": "077586d6ef",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a clapperboard and film strip with a star; B has a train icon on a perforated ticket."
+    }
+   ]
+  },
+  "voc:A1:die Kinokarte": {
+   "status": "passed",
+   "sha": "077586d6ef",
+   "bytes": 2339,
+   "pencil": "brick",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "8234be084a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "ticket",
+     "alt": [
+      "movie ticket",
+      "cinema ticket"
+     ],
+     "de": "die Eintrittskarte",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "077586d6ef",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "movie ticket",
+     "alt": [
+      "ticket",
+      "cinema ticket"
+     ],
+     "de": "die Kinokarte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Fahrkarte",
+     "round": 1,
+     "sha": "8234be084a",
+     "withSha": "f33693255e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a film strip and a star; B has a train icon."
+    },
+    {
+     "with": "voc:A1:die Fahrkarte",
+     "round": 2,
+     "sha": "077586d6ef",
+     "withSha": "f33693255e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a clapperboard and film strip with a star; B has a train icon on a perforated ticket."
+    }
+   ]
+  },
+  "voc:A1:der Fahrgast": {
+   "status": "failed",
+   "sha": "0d8756677f",
+   "bytes": 3027,
+   "pencil": "sky",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "d1d8677136",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "standing on the train",
+     "alt": [
+      "subway",
+      "bus"
+     ],
+     "de": "die U-Bahn",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "0d8756677f",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "train",
+     "alt": [
+      "bus",
+      "passenger"
+     ],
+     "de": "der Zug",
+     "pass": false,
+     "article": "der"
+    }
+   ],
+   "pairs": [],
+   "todo": "redraw it"
+  },
+  "voc:A1:der Reiseführer": {
+   "status": "passed",
+   "sha": "183a852fc5",
+   "bytes": 2615,
+   "pencil": "leaf",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "183a852fc5",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tour guide",
+     "alt": [
+      "guide",
+      "flag"
+     ],
+     "de": "der Reiseleiter",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Tourist",
+     "round": 1,
+     "sha": "183a852fc5",
+     "withSha": "4f40c1cdf3",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A holds a flag and a book and wears a badge, like a guide; B wears a sun hat and holds a camera, like a tourist. The guidebook the word could also mean is not shown."
+    }
+   ]
+  },
+  "voc:A1:der Tourist": {
+   "status": "passed",
+   "sha": "4f40c1cdf3",
+   "bytes": 3329,
+   "pencil": "coral",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "4f40c1cdf3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "tourist",
+     "alt": [
+      "photographer",
+      "traveler"
+     ],
+     "de": "der Tourist",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Reiseführer",
+     "round": 1,
+     "sha": "4f40c1cdf3",
+     "withSha": "183a852fc5",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A holds a flag and a book and wears a badge, like a guide; B wears a sun hat and holds a camera, like a tourist. The guidebook the word could also mean is not shown."
+    },
+    {
+     "with": "voc:A1:reisen",
+     "round": 1,
+     "sha": "4f40c1cdf3",
+     "withSha": "3ac3b2523a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person walking and pulling a suitcase, which is an action; B is the standing tourist with a hat and camera."
+    },
+    {
+     "with": "voc:A1:reisen",
+     "round": 2,
+     "sha": "4f40c1cdf3",
+     "withSha": "b6733240ed",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a figure in a sun hat holding a camera. B is a person pulling a suitcase with a plane overhead."
+    }
+   ]
+  },
+  "voc:A1:einsteigen": {
+   "status": "passed",
+   "sha": "14254d60cf",
+   "bytes": 2608,
+   "pencil": "ochre",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "14254d60cf",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "bus",
+     "alt": [
+      "get on the bus",
+      "boarding"
+     ],
+     "de": "einsteigen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:aussteigen",
+     "round": 1,
+     "sha": "14254d60cf",
+     "withSha": "0907c2863d",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "In A the person is stepping out of the bus door onto the ground, away from the bus; in B the person is stepping up into the bus with a foot on the step and a hand on the door."
+    },
+    {
+     "with": "voc:A1:aussteigen",
+     "round": 2,
+     "sha": "14254d60cf",
+     "withSha": "a626b9fe13",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Both show a bus. In A the person faces the bus door and steps toward it. In B the person has their back to the bus and an arrow curves out and away, so they are leaving."
+    }
+   ]
+  },
+  "voc:A1:aussteigen": {
+   "status": "passed",
+   "sha": "a626b9fe13",
+   "bytes": 2869,
+   "pencil": "ochre",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "0907c2863d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "bus",
+     "alt": [
+      "get off",
+      "minibus"
+     ],
+     "de": "der Bus",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "a626b9fe13",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "getting off the bus",
+     "alt": [
+      "bus",
+      "get off"
+     ],
+     "de": "aussteigen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:einsteigen",
+     "round": 1,
+     "sha": "0907c2863d",
+     "withSha": "14254d60cf",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "In A the person is stepping out of the bus door onto the ground, away from the bus; in B the person is stepping up into the bus with a foot on the step and a hand on the door."
+    },
+    {
+     "with": "voc:A1:einsteigen",
+     "round": 2,
+     "sha": "a626b9fe13",
+     "withSha": "14254d60cf",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Both show a bus. In A the person faces the bus door and steps toward it. In B the person has their back to the bus and an arrow curves out and away, so they are leaving."
+    }
+   ]
+  },
+  "voc:A1:reisen": {
+   "status": "failed",
+   "sha": "b6733240ed",
+   "bytes": 2995,
+   "pencil": "brick",
+   "share": 0.58,
+   "tries": [
+    {
+     "sha": "3ac3b2523a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "suitcase",
+     "alt": [
+      "luggage",
+      "travel"
+     ],
+     "de": "der Koffer",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "b6733240ed",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "trip",
+     "alt": [
+      "travel",
+      "suitcase"
+     ],
+     "de": "die Reise",
+     "pass": false,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Tourist",
+     "round": 1,
+     "sha": "3ac3b2523a",
+     "withSha": "4f40c1cdf3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person walking and pulling a suitcase, which is an action; B is the standing tourist with a hat and camera."
+    },
+    {
+     "with": "voc:A1:der Tourist",
+     "round": 2,
+     "sha": "b6733240ed",
+     "withSha": "4f40c1cdf3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a figure in a sun hat holding a camera. B is a person pulling a suitcase with a plane overhead."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A1:die Rezeption": {
+   "status": "passed",
+   "sha": "d1e54d902b",
+   "bytes": 3072,
+   "pencil": "brown",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "d1e54d902b",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "reception desk",
+     "alt": [
+      "front desk",
+      "hotel lobby"
+     ],
+     "de": "die Rezeption",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

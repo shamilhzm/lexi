@@ -63,23 +63,6 @@ const clipHanger = (x0: number, x1: number, y: number) => [
   ));
 }
 
-{
-  // The sweatshirt: soft fleece that gathers above its ribbed cuffs and waistband, raglan
-  // seams, the little V under a ribbed crew neck, a star printed on the chest. Plain, and
-  // then with a pouch pocket, it was named a sweater, which is der Pullover.
-  const SWEAT = 'M80 62 C70 84 64 112 64 136 C64 142 70 146 76 144 L86 140 C90 120 90 104 91 92 C90 108 86 124 90 134 C96 140 108 142 120 142 C132 142 144 140 150 134 C154 124 150 108 149 92 C150 104 150 120 154 140 L164 144 C170 146 176 142 176 136 C176 112 170 84 160 62 C148 57 138 55 132 54 C128 58 112 58 108 54 C102 55 92 57 80 62 Z';
-  const CUFFS = 'M68 142 L84 140 L86 152 L70 154 Z M156 140 L172 142 L170 154 L154 152 Z';
-  const BAND = 'M92 136 C104 142 136 142 148 136 L148 152 C136 157 104 157 92 152 Z';
-  const STAR = 'M120 78 L124.1 87.6 L134.3 88.4 L126.6 95.1 L128.8 105.2 L120 99.8 L111.2 105.2 L113.4 95.1 L105.7 88.4 L115.9 87.6 Z';
-  draw('das Sweatshirt', picture(
-    pencil(path(SWEAT, { fill: P.graphite }), path(CUFFS, { fill: P.graphite }), path(BAND, { fill: P.graphite }), path(STAR, { fill: P.sky })),
-    pen(hanger(120, 38), path(SWEAT), path(CUFFS), path(BAND), path(STAR, { 'stroke-width': 1.6 }), path('M110 56 L90 92 M130 56 L150 92', { 'stroke-width': 1.6 }),
-      path('M104 54 C106 68 134 68 136 54', { 'stroke-width': 1.8 }), path('M108 56 C110 64 130 64 132 56', { 'stroke-width': 1.3 }), path('M116 61 L120 68 L124 61', { 'stroke-width': 1.6 }),
-      path('M72 142 L74 153 M76 141 L78 153 M80 141 L82 152 M160 141 L158 152 M164 141 L162 153 M168 142 L166 153', { 'stroke-width': 1.3 }),
-      path('M98 140 V153 M104 141 V155 M110 142 V155 M116 142 V156 M122 142 V156 M128 142 V155 M134 141 V155 M140 140 V154', { 'stroke-width': 1.3 }),
-      path('M74 128 C78 132 80 136 80 140 M166 128 C162 132 160 136 160 140 M96 124 C100 130 104 134 108 140 M144 124 C140 130 136 134 132 140', { 'stroke-width': 1.3 })),
-  ));
-}
 
 {
   // The jumper: knitted, three cables down the front, a rolled collar.
@@ -379,3 +362,4 @@ skip('DOUBT', 'Trying on is putting on (anziehen) in front of a mirror; the pict
 skip('ABSTRACT', 'Whether clothes fit is a judgement, not a thing.', 'passen');
 skip('DOUBT', 'The trousers of die Hose; whose they are is not in the picture.', 'die Herrenhose');
 skip('ABSTRACT', 'A season\'s fashion is not one thing to draw.', 'die Sommermode');
+skip('BLIND', 'Drawn three times, plain, with a pouch pocket, and with a printed star and gathered cuffs; every single tester named a sweater, which is der Pullover, though each pair tester told the two apart.', 'das Sweatshirt');

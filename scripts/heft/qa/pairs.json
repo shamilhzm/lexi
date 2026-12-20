@@ -192,6 +192,58 @@
     [
       "voc:A1:die Kirche",
       "voc:A1:das Dorf"
+    ],
+    [
+      "voc:A1:der Zug",
+      "voc:A1:die Straßenbahn"
+    ],
+    [
+      "voc:A1:der Zug",
+      "voc:A1:die U-Bahn"
+    ],
+    [
+      "voc:A1:das Auto",
+      "voc:A1:das Taxi"
+    ],
+    [
+      "voc:A1:das Auto",
+      "voc:A1:fahren"
+    ],
+    [
+      "voc:A1:das Flugzeug",
+      "voc:A1:abfliegen"
+    ],
+    [
+      "voc:A1:die Kreuzung",
+      "voc:A1:abbiegen"
+    ],
+    [
+      "voc:A1:die Straße",
+      "voc:A1:die Autobahn"
+    ],
+    [
+      "voc:A1:der Koffer",
+      "voc:A1:das Gepäck"
+    ],
+    [
+      "voc:A1:der Pass",
+      "voc:A1:der Ausweis"
+    ],
+    [
+      "voc:A1:die Fahrkarte",
+      "voc:A1:die Kinokarte"
+    ],
+    [
+      "voc:A1:einsteigen",
+      "voc:A1:aussteigen"
+    ],
+    [
+      "voc:A1:der Tourist",
+      "voc:A1:der Reiseführer"
+    ],
+    [
+      "voc:A1:reisen",
+      "voc:A1:der Tourist"
     ]
   ]
 }

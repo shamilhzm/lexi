@@ -1,0 +1,19 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A kind the German word covers counts where no other card names it: a hatchback is an Auto, an airliner a Flugzeug, a steamer a Schiff, a railcar a Zug, a streetcar a Straßenbahn, a freeway an Autobahn. A coach is der Coach, a ferry die Fähre, a boat das Boot, a driver der Fahrer, a departure die Abfahrt, a crossing der Übergang, a turn into a street einbiegen; the German Lastwagen, Pkw, Tram, Speisewagen and Flieger are cards of their own.",
+  "voc:A1:das Auto": { "en": ["car", "hatchback", "small car", "compact car", "automobile", "auto"], "de": ["Auto", "Kleinwagen", "Kompaktwagen"] },
+  "voc:A1:das Taxi": { "en": ["taxi", "cab", "taxicab", "taxi cab"], "de": ["Taxi"] },
+  "voc:A1:fahren": { "en": ["drive", "driving", "drives", "ride", "riding", "motoring", "go for a drive"], "de": ["fahren", "Auto fahren", "autofahren", "fährt"] },
+  "voc:A1:der Bus": { "en": ["bus", "city bus", "single-decker", "single decker bus", "public bus", "transit bus"], "de": ["Bus", "Stadtbus", "Linienbus", "Omnibus"] },
+  "voc:A1:der LKW": { "en": ["truck", "lorry", "box truck", "delivery truck", "cargo truck", "moving truck", "heavy goods vehicle", "rigid truck"], "de": ["LKW", "Lkw", "Laster", "Lastkraftwagen"] },
+  "voc:A1:der Zug": { "en": ["train", "railcar", "regional train", "passenger train", "commuter train", "express train", "high-speed train", "intercity train", "electric train"], "de": ["Zug", "Regionalzug", "Triebwagen", "Regionalbahn", "Nahverkehrszug", "Personenzug", "Triebzug"] },
+  "voc:A1:die Straßenbahn": { "en": ["tram", "streetcar", "trolley", "tramcar", "trolley car", "light rail", "light rail vehicle"], "de": ["Straßenbahn", "Trambahn"] },
+  "voc:A1:die U-Bahn": { "en": ["underground", "subway", "metro", "tube", "underground train", "subway train", "metro train", "underground railway"], "de": ["U-Bahn", "Untergrundbahn", "Metro"] },
+  "voc:A1:das Schiff": { "en": ["ship", "passenger ship", "cruise ship", "steamer", "steamship", "ocean liner", "liner", "cruise liner"], "de": ["Schiff", "Passagierschiff", "Kreuzfahrtschiff", "Dampfer", "Dampfschiff"] },
+  "voc:A1:das Flugzeug": { "en": ["airplane", "aeroplane", "plane", "aircraft", "airliner", "jet", "passenger plane", "passenger jet", "jet plane", "jetliner"], "de": ["Flugzeug", "Passagierflugzeug", "Verkehrsflugzeug"] },
+  "voc:A1:abfliegen": { "en": ["take off", "takeoff", "take-off", "taking off", "takes off", "lift off", "liftoff", "lift-off", "lifting off", "fly off", "flying off"], "de": ["abfliegen", "Abflug", "Start", "abheben"] },
+  "voc:A1:das Zugrestaurant": { "en": ["dining car", "restaurant car", "buffet car", "dining carriage", "diner car", "train restaurant", "restaurant carriage", "dining coach"], "de": ["Zugrestaurant", "Bordrestaurant", "Bordbistro"] },
+  "voc:A1:das Autohaus": { "en": ["car dealership", "dealership", "car showroom", "showroom", "car dealer", "car dealer's", "auto dealership", "car salesroom", "auto showroom"], "de": ["Autohaus", "Autohändler", "Ausstellungsraum"] },
+  "voc:A1:die Autobahn": { "en": ["motorway", "highway", "freeway", "autobahn", "expressway", "interstate", "dual carriageway", "divided highway"], "de": ["Autobahn", "Schnellstraße"] },
+  "voc:A1:die Kreuzung": { "en": ["crossroads", "intersection", "junction", "road junction", "crossroad", "four-way intersection", "road intersection"], "de": ["Kreuzung", "Straßenkreuzung"] },
+  "voc:A1:abbiegen": { "en": ["turn", "turning", "turns", "turn off", "turning off", "right turn", "turn right", "turning right"], "de": ["abbiegen", "rechts abbiegen", "Abbiegen", "abbiegt"] }
+}

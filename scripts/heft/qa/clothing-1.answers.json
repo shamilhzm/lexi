@@ -17,8 +17,10 @@
   "63206ce024": "voc:A1:der Strumpf",
   "6415a60dbe": "voc:A1:der Badeanzug",
   "69add14229": "voc:A1:der Schuh",
+  "7d8e34c6b7": "voc:A1:das Sweatshirt",
   "87259a5b1a": "voc:A1:der Anzug",
   "a3af9719f3": "voc:A1:die Krawatte",
+  "a6ce5bc018": "voc:A1:der Strumpf",
   "ac72454b21": "voc:A1:das Sweatshirt",
   "b47e443e7b": "voc:A1:die Socke",
   "c31fc57c02": "voc:A1:der Schal",
@@ -415,6 +417,60 @@
       "B": "sock (die Socke)",
       "confidence": "fairly sure",
       "why": "A is a long thin leg-length stocking with a lace top; B is a short striped sock"
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "b1",
+   "model": "sonnet",
+   "replies": {
+    "7d8e34c6b7": {
+     "en": "sweater",
+     "alt": [
+      "sweatshirt",
+      "jumper"
+     ],
+     "de": "der Pullover"
+    },
+    "a6ce5bc018": {
+     "en": "stockings",
+     "alt": [
+      "socks",
+      "tights"
+     ],
+     "de": "die Strümpfe"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "12ce5487fd",
+     "B": "7d8e34c6b7",
+     "reply": {
+      "A": "sweater (der Pullover)",
+      "B": "sweatshirt (das Sweatshirt)",
+      "confidence": "fairly sure",
+      "why": "A is knit with cable patterns and a turtleneck. B is grey jersey with a ribbed hem and a star print."
+     }
+    },
+    "p2": {
+     "A": "a6ce5bc018",
+     "B": "b47e443e7b",
+     "reply": {
+      "A": "stocking (der Strumpf)",
+      "B": "sock (die Socke)",
+      "confidence": "sure",
+      "why": "A is a pair of long, thigh-high stockings. B is one short striped sock."
      }
     }
    }
