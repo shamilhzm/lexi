@@ -261,6 +261,12 @@ canvas: a Königsblau fountain-pen line over coloured pencil, as if drawn in the
 own Heft. Each picture must be good enough that a learner would happily see it a hundred
 times.*
 
+**Status (2026-12-21).** A1 is done. Of its 1,258 cards, 353 are drawn and passed every
+gate, and 905 have no picture, each with its reason: 761 skipped by name in a chunk and
+144 by part of speech (DOUBT 307, ABSTRACT 185, FUNCTION 100, TIME 76, TEXT 61, PHRASE 60,
+NUMBER 58, RELATION 29, FACE 24, BLIND 5). A2 has the four words the pilot-01 pictograms
+drew: *der Berg*, *der Regenschirm*, *die Kerze*, *springen*. 357 pictures ship.
+
 - [H1. What it is for, and where it appears](#h1-what-it-is-for-and-where-it-appears)
 - [H2. The board and the line](#h2-the-board-and-the-line)
 - [H3. The pencil box](#h3-the-pencil-box)
@@ -434,13 +440,20 @@ From the 24-word pilot (`scripts/heft/qa/pilot.qa.md`):
 - `public/data/heft/<level>.json` (card id → stored picture), `index.json` (levels and
   counts) and `LICENSE.txt` (CC0, AI-drawn), all written by `scripts/heft/build.ts`. One
   file per level, fetched the first time a word of that level shows its picture; never in
-  the worker's install list (`scripts/budget.ts` fails the build if it is). The pilot's
-  A1 file measured 48,649 bytes raw and 9,821 gzipped.
-- `src/components/Heft.tsx` loads, validates and renders a picture with the ink as the
-  accent and the paper as the surface it sits on, so die Tafel needs nothing more.
+  the worker's install list (`scripts/budget.ts` fails the build if it is), and in the
+  offline download's (`lib/offline.ts`). On 2026-12-21 A1 measured 684,901 bytes raw and
+  140,418 gzipped, A2 7,174 and 1,712.
+- `src/components/Heft.tsx` loads and validates a picture, then draws it once, with the
+  ink as the accent and the paper as the surface it sits on: the document goes through an
+  image onto a canvas and out as a PNG, which the slot shows. It draws a picture when it
+  comes within a screen and a half of the view, one at a time, keeps the last 64, and
+  draws again when the theme changes. Die Tafel needs nothing more.
 - **Frames.** Drawn inline, the filters cost a frame each time a picture scrolls in: on
   the iPhone SE simulator, a feed-like page of the 24 pilot pictures dropped 22 frames
-  over 20 ms in 23 slots (worst 48 ms), and none with the filters stripped. Rendered once
-  to a bitmap ahead of the scroll, the same pictures dropped one (worst 24 ms), with the
-  look unchanged. So the app is to render each picture once, to a bitmap, ahead of the
-  scroll: not built yet (BACKLOG).
+  over 20 ms in 23 slots (worst 48 ms, p99 32), and none with the filters stripped. Drawn
+  once to a PNG, the same page dropped one (worst 24 ms, p99 18), with the look unchanged.
+- **Sizes.** The feed: the viewport's height less 520 px (the bars, a noun with its
+  article line, the gap and 16 px of air, measured at 375 px wide), at most 260 px wide,
+  and nothing below 96 px, the size every picture was reviewed at; Safari on an iPhone SE
+  (549 px tall) shows none. The full entry: 180 px, down to 120 on a short screen, so its
+  actions stay above the tab bar. The card's back: 104–150 px, in the answer's margin.

@@ -11,6 +11,42 @@ it is already built.
 
 ---
 
+### 2026-12-21 · Heftskizzen: Lexi's A1 words, drawn
+
+**Why.** Lexi was nearly all type, and the 51 pictograms of pilot 01 were icons rather
+than pictures; as a recipe, adjectives had failed blind. On 2026-12-16 the owner chose
+style B from three on the comparison canvas: a Königsblau fountain-pen line over coloured
+pencil, each picture good enough that a learner would happily see it a hundred times
+(`docs/PICTOGRAMS.md`, Part II).
+
+- **357 pictures** in `public/data/heft/`: every A1 card that could be drawn and passed
+  (353 of 1,258), and the four A2 words the pictograms had drawn (*der Berg*, *der
+  Regenschirm*, *die Kerze*, *springen*). The other 905 A1 cards have no picture, each
+  with its reason; the commonest are DOUBT (307), ABSTRACT (185) and FUNCTION (100). The
+  pictograms no longer render, and `public/data/picto/` stays.
+- **Every picture passed the gates:** the validator (`src/lib/heft.ts`); a gender table
+  per chunk and for the batch, where a pencil predicts the article for 120 of 280 nouns
+  against 110 for the commonest article, a lift of 4 points where 10 fails; and blind
+  recognition by fresh subagents, with the accepted answers fixed before each test and
+  242 confusable pairs shown side by side. Each round of the log names its tester's
+  model. A picture that failed was redrawn at most twice; five never passed and are
+  skipped as BLIND. Every try is in `scripts/heft/qa/`.
+- **Three surfaces:** the feed slot, the full entry (*AI-drawn*) and the card's back in
+  Üben, in the answer's right margin. Never a card's front, a drill, a unit's test,
+  Prüfung or a dictionary entry. The ink and the paper follow the theme. The "Was ist
+  das?" picture drill is not built: it waits for the owner.
+- **Drawn once, shown as an image.** Inline, the SVG filters cost frames: on the iPhone SE
+  simulator a feed-like page ran at a p99 of 32 ms, with 9 frames over 34 ms. Drawn once
+  to a PNG, it ran at 18 ms with none, as with the filters stripped.
+- **Sized for the smallest phone.** The feed shows no picture below 96 px, so Safari on an
+  iPhone SE shows none there; the entry and the back still do (LESSONS, 2026-12-21).
+- **Weight.** One file per level, fetched when a word of that level first shows its
+  picture, never at boot or in the worker's install list: A1 is 140,418 bytes gzipped,
+  A2 1,712. No dependency added.
+- **Licence.** CC0, AI-drawn, with a provenance file per chunk (ATTRIBUTIONS).
+
+---
+
 ### 2026-12-14 · Tier 1 of the backlog: the checks and the wrong data
 
 **Why.** The triage put nine items first because each was a check that could not see or

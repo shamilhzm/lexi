@@ -322,6 +322,25 @@ order of magnitude apart in value. **Measure before you rank, not just before yo
 report** — and re-measure a finding before fixing it, because fixing the wrong one
 costs a day and closes the ticket.
 
+### 2026-12-21 — the feed's picture was sized by a reserve I guessed, and the SE got a smudge
+
+The feed slot gives its Heftskizze the viewport's height less what the word needs,
+`min(260px, (100dvh − 520px) × 1.2)`, and the 520 was an estimate, checked on a large
+phone only. Safari on an iPhone SE is 549 px tall, so the picture came out 34 px wide
+(28 px tall): a drawing reviewed at 96 px and up, shown as a smudge. Measured over 143
+slots at 375 px wide, a word without its article line needs 329 px and a noun with it
+362, inside bars of 56 and 74 px, so a noun needs 504 with the picture's gap, and the
+520 keeps 16 px of air. The estimate was close; what was missing was a floor. A noun's
+slot on the SE leaves 45 px of height, and no reserve would have made a picture there
+worth seeing. The first wiring had also drawn the feed's picture 240 px wide rather than
+260: a width given as a CSS expression can't be read by script, and the component had
+fallen back to the board's width.
+
+**Rule:** a picture that shares a screen with text is sized against measured heights on
+the smallest phone, and it has a floor: below the size it was reviewed at, it is not
+shown. The feed's is 96 px, so the SE in Safari shows none, and the entry and the card's
+back still do. A size written as CSS travels with the pixel width to draw at (`px`).
+
 ---
 
 ## Class 2 — the check was the bug
@@ -676,6 +695,42 @@ and is either longer or spelled out in full, so the infinitive belongs to the ve
 where both words of a pair share a gloss (*der Schrank* is also a wardrobe), only the terms
 they don't share can tell them apart, so a shared term counts for neither.
 
+### 2026-12-20 — pair partners shared a singles batch whenever the round was small
+
+`blind.ts` promises that the two words of a confusable pair never share a singles batch,
+so that no tester names one picture by ruling out the other. It counted the batches
+first, from the number of singles alone, and put a word whose partners filled every
+batch into the smallest one anyway. A round of nine singles or fewer has one batch, so
+every pair in it was shown together: a script found eight batches like that, seven of
+them already answered (der Computer and der Laptop, das Handy and das Telefon, das
+Wetter and der Schnee, der Schnee and der Winter, der Frühling and der Sommer, der Junge
+and das Mädchen, der Reiseführer and der Tourist), some perhaps paired only later.
+
+**Rule:** a word that no batch can take opens a new batch. The words those seven batches
+showed together are tested again as singles, apart, and both tries stay in the log.
+
+### 2026-12-20 — a layer that was one straight line drew nothing
+
+The till's screen stood on a post, and the post was the only shape in its ink layer: a
+vertical line. The picture validated and rendered without it. The renderer runs every
+layer through a filter whose region is the layer's own box plus 4%, and a vertical
+line's box has no width, so the region was empty and the filter drew nothing. The
+validator checked every shape against the board but never a layer's box.
+
+**Rule:** the validator now refuses a layer whose box has no width or no height. A lone
+straight line joins a layer that has other shapes in it.
+
+### 2026-12-20 — I accepted the agent noun the rule says to refuse
+
+The health chunk's accepted answers listed *smoker* for rauchen and *dreamer* for
+träumen, and *sick person* for krank, two weeks of practice after the rule above said
+that an agent noun goes under `not`. Der Raucher and der/die Kranke are cards of their
+own. A tester then named the smoking figure "smoker", and the answer passed.
+
+**Rule:** before a chunk's first test, read each verb's and adjective's accepted list
+for a person noun. The fix came after the answer, so it only ever tightens: rauchen's
+"smoker" now fails, and rauchen is redrawn.
+
 ### 2026-12-20 — the scorer passed a pair the tester said it guessed
 
 The pair tester put der Junge and der Mann the right way round and called it a guess:
@@ -762,6 +817,65 @@ out one noun only pushes it away from that noun's class. With near-balanced clas
 that drives it to zero. **Rule: a baseline is the plain constant guess on the whole set.
 Leave-one-out applies only to a predictor that learns.** `gender.ts` now uses the
 commonest article's share, and `gender.test.ts` holds the near-tie.
+
+### 2026-12-21 — an accepted answer was another drawn card, and no pair put the two side by side
+
+*alt*'s accepted German listed *kaputt*, an A1 card with a drawing of its own, and a
+tester named the old shoe "worn-out shoe (kaputt)". The answer passed on its English,
+but the German said the two pictures could be taken for each other, and no pair test
+had shown them together. A script over every accept file found the same gap for *die
+Postkarte* (which accepts *Karte*) and for *der Lehrer* and *die Lehrerin* (each accepts
+the other); its fifth hit, *Essen* for *die Lebensmittel*, was the script folding case,
+since the noun is not the verb *essen*. The same retest named the full glass "wet
+(nass)", another drawn card, though it had passed as "full" before.
+
+Each became a pair, and three were told apart. The fourth, *der Lehrer* with *die
+Lehrerin*, failed though the tester put each on the right picture: the scorer drops the
+German two words share, and each had accepted the other's.
+
+**Rule:** an accepted German word is never another drawn card's word: two drawn cards
+are two pictures, and a pair test, not the accepted list, shows whether they are
+confused. *kaputt*, *Karte*, *Lehrer* and *Lehrerin* came off the lists, and *voll* with
+*nass* became a pair as well. `qa.test.ts` checks it, case and all.
+
+### 2026-12-21 — a retest put a relation word among nouns, and the tester named the object
+
+A retest round packed the redrawn pictures of seven chunks into one singles batch. *vor*
+(a ball before a box) sat among a shoe, a notebook and a kiosk with no other relation
+picture beside it, and the tester named the box; the old shoe, among nouns, was named
+"shoe". Every other relation word and adjective in those chunks had passed beside
+pictures of its own chunk, so the retest asked these two a harder question than their
+first test asked the rest. The pair tests of the same drawings were told apart, sure.
+
+**Rule:** a singles retest keeps a word among pictures of its own chunk, none of them
+its partner, as its first test had it; `--again` adds them. Every try stays in the log.
+
+### 2026-12-21 — a pair failed on the gloss I gave the tester
+
+A pair tester is given both words with a gloss each and answers "<English> (<German>)",
+echoing the labels it was given. For *einkaufen* the gloss was the card's own English,
+"to shop, to buy groceries", and *groceries* is an accepted answer for its partner, *die
+Lebensmittel*. The tester put each word on the right picture, "sure", and said why (a
+person pushing a trolley; a still life of milk, bread and cheese), but its answer for
+the trolley echoed the gloss, so the scorer found both words in it and failed the pair.
+The English half of a pair answer is my own gloss coming back, so it can only be as
+distinct as the glosses are. The German half is the word the tester chose, and two
+cards never share one.
+
+**Rule:** `toldApart` reads the German in the brackets first. When each answer names
+one of the two words there, and not the same one, that decides the pair; only when the
+German is missing or names neither does the English decide. `qa.test.ts` holds the case.
+
+### 2026-12-21 — a tool written for A1 spelled the level into its options
+
+`blind.ts --again` and `--retest` turned each bare word into `voc:A1:<word>`, and the
+scratch script that writes the pair testers' sheets looked glosses up the same way. The
+first A2 round, the four redrawn pictograms, came out of it with empty glosses on its
+pair sheet, which I caught before sending it. An A2 word given to `--again` would have
+matched no card and been left out of the round without a word.
+
+**Rule:** a tool that takes a bare word resolves it against the cards it holds and
+stops when it finds none or two. It never builds an id from a level it assumes.
 
 ---
 
@@ -911,6 +1025,27 @@ style question. Fix it at the anchor ([VISION.md](VISION.md)) and let the others
 - **The README described a UI that had been replaced.** A left sidebar (`TopBar` had
   replaced it), three destinations (four), four drill types (ten), and no mention of the
   exam surface at all. *(2026-08-13.)*
+
+### 2026-12-21 — "shift the whole body" moved only the parts I hadn't placed
+
+The kit's `FrontPose.dy` said it shifts the whole body. It shifts the default body: the
+arm and leg points a pose gives are absolute and stay where they are. I drew *springen*
+as a star jump with `dy: −20` and limb points placed as if they would move with it, and
+the legs stretched from the lifted hips down to the ground. The review at 260 px caught it.
+
+**Rule:** the comment now says what the code does. Before you trust a parameter's doc,
+read the lines that use the parameter.
+
+### 2026-12-21 — the licence promised a provenance file per chunk, and two chunks had one
+
+`public/data/heft/LICENSE.txt`, written by `build.ts`, sends a reader to
+`scripts/heft/qa/<chunk>.meta.json` for each chunk's author and brief, as ATTRIBUTIONS asks
+of generated media. The pilot and *food-1* had one; the other twenty-one chunks, drawn
+afterwards, had none, and nothing checked. The tester's model was never missing: each
+round names it in `<chunk>.answers.json`.
+
+**Rule:** a file that a licence or a manifest points to is checked to exist, by a test.
+`qa.test.ts` now fails on a drawn chunk without its `meta.json`.
 
 ---
 
@@ -3660,3 +3795,18 @@ said 2,778 cards; it counted *Berufen* and *Vaters*, cases that are not nominati
 plurals, and was the check's bug.
 **Rule:** a reason for leaving a form out is a fact as well, and it needs a source.
 Where the page lists a form without comment, store it after the form taught.
+
+## A preview server serves the checkout it was started in *(added 2026-12-21)*
+
+The persona drive for the Heftskizzen opened `lexi-clean` on the simulator and found no
+picture on any surface. That server's root is the main checkout, which has none; the
+work was in a worktree. Building the worktree with `npx vite build --base ./ --outDir
+art/heftskizze/probe.local/app` (ignored) put its production build under the served root,
+and the server serves it as static files at
+`/lexi/.claude/worktrees/<name>/art/heftskizze/probe.local/app/index.html`. A base of
+`/lexi/@fs/…` loaded React twice; a base of `/lexi/.claude/…` was prefixed with `/lexi`
+again and 404ed.
+
+**Rule:** before driving a change, check that the page runs the code with the change in
+it. To drive a worktree from a running server, build it with `--base ./` into an ignored
+folder under that server's root, and build again after every edit.

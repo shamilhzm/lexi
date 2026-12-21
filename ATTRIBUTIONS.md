@@ -328,6 +328,13 @@ commented on before that keeps the comment, labelled as AI, on the learner's dev
   claimed); the batch manifest `scripts/corpus/picto/pilot-01.meta.json` (author model,
   grammar, prompt, date) beside the per-asset rows and the blind-recognition record; and
   *AI-drawn* where the learner meets them (the full entry, and the legal page).
+- **Heftskizzen** *(2026-12-21)* — the pictures that replaced the pictograms, shipped
+  under the same rules: `public/data/heft/` with its own `LICENSE.txt` (CC0 1.0,
+  AI-generated, no rights claimed), written by `scripts/heft/build.ts`. The drawings are
+  code (`scripts/heft/draw/<chunk>.ts`), so there is no seed; each chunk's
+  `scripts/heft/qa/<chunk>.meta.json` names the author model and the brief, and its
+  `answers.json` every blind tester's model and reply. *AI-drawn* on the full entry and
+  the legal page.
 - *(Retired 2026-11-26, with every voice: kept as history.)* **Walk mode's audio is not shipped media.** It is synthesised on the learner's device
   from the words on the walk, with Piper "Thorsten" (German; Thorsten-Voice, CC0) and
   Piper "Cori" (English; trained on public-domain LibriVox recordings). Nothing is

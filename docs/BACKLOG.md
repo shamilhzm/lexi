@@ -932,9 +932,10 @@
 > 1. *Build, tier 3. Re-measured 2026-12-14: *Leben* and *Lokal* read as their nouns now; *Elend* reads as the adjective, and there is no noun card.* **Capitalised nouns resolve to a same-spelled verb/adjective card.** *das Leben*,
 >    *das Lokal*, *das Elend* cannot pass the gate's example check because the matcher sends
 >    *Leben* to `leben`. A reading-meter bug as much as a gate one. · M, `lib/matcher.ts`
-> 2. *Build, tier 5.* **Pictograms, next batch:** ~300 concrete A1–B1 nouns and common verbs under the same
->    gate; a new adjective recipe (contrast pairs failed blind 5 of 8); the render checks
->    (§10.3 ink and holes, §10.5 collisions) as a script. · M, `docs/PICTOGRAMS.md`
+> 2. *Build, tier 5. A1 shipped 2026-12-21 (CHANGELOG).* **Heftskizzen, A2:** the rest of A2 under the same hand and gates
+>    (`docs/PICTOGRAMS.md`, Part II). Open beside it: Safari on an iPhone SE shows no
+>    picture in the feed, since a noun's slot leaves 45 px of height there; a smaller
+>    headword on a word with a picture would make room, and has not been tried. · M
 > 3. ~~**Walk mode, after the device test:**~~ Dead 2026-12-14: walk mode went with Hören. show which voices are already cached before the
 >    download; a stall timer on voice downloads; UI/UX's proposal that locked-screen grades
 >    be confirmed on next unlock, if the device test shows accidental presses. · S–M

@@ -57,6 +57,7 @@ it is either shipped or superseded by this file.
 - [11. Gotchas that cost us time](#11-gotchas-that-cost-us-time)
 - [Verifying a token change](#verifying-a-token-change)
 - [12. The shell is the frame; everything else moves inside it](#12-the-shell-is-the-frame-everything-else-moves-inside-it-2026-09-06)
+- [13. Pictures: the Heftskizze](#13-pictures-the-heftskizze-2026-12-21)
 
 *Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
 
@@ -1197,3 +1198,26 @@ and opens at the top; going back finds the list where you were reading it.
 `flex`, and the icon that led the line stacks above it — which is what the *why this
 card* line did on every viewport under 700pt. `design-rules.test.ts` refuses the
 combination.
+
+## 13. Pictures: the Heftskizze *(2026-12-21)*
+
+A word's picture is a Heftskizze: a Königsblau fountain-pen line over coloured pencil, as
+if drawn in the learner's own Heft. `docs/PICTOGRAMS.md`, Part II, is the hand and its
+gates; this is how it sits in the interface.
+
+- **The meaning, above the word and never instead of it,** and only where the learner
+  already has the meaning: the feed slot, the full entry (captioned *AI-drawn*) and the
+  card's back in Üben, in the answer's right margin. Never a card's front, a drill, a
+  unit's test, Prüfung or a dictionary entry, where it would answer the question the
+  screen asks. A word without one shows no picture.
+- **Its colours are its own.** The ink is the accent (lifted on die Tafel) and the paper is
+  the surface it sits on. Its twelve pencils leave out the article highlighters
+  (`#bfe0ff`, `#ffc8de`, `#bdeccd`) and the key yellow (`#ffe45e`): a picture must not
+  say *der*, *die* or *das*, or look like the one primary thing, and a gate checks that no
+  pencil predicts the article.
+- **The text keeps its room.** In the feed the picture takes the height the word leaves,
+  up to 260 px, and is not shown below 96 px, the size every picture was reviewed at. On
+  the entry it gives way from 180 to 120 px on a short screen. It is `aria-hidden`: the
+  word is the content.
+- **Drawn once.** Its filters cost frames when set inline, so `components/Heft.tsx` draws
+  each picture once per theme to an image.
