@@ -1,0 +1,178 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A student is der Student (skipped) and der Schüler alike, an equal span, so it is accepted for the pupils. A waiter is der Kellner (A2), an equal span, and die Kellnerin's own card gives it. A test is der Test (skipped), an equal span. A conference is die Konferenz (B1), an equal span; a team is das Team, which is not accepted. A boy is der Junge, a girl das Mädchen, a man der Mann, a cook der Koch, a till die Kasse, bread das Brot, a table der Tisch, an office das Büro, a clock die Uhr: none is accepted.",
+  "voc:A1:der Bauer": {
+    "en": [
+      "farmer",
+      "farmers",
+      "peasant",
+      "farm worker",
+      "farmhand",
+      "farm hand",
+      "male farmer"
+    ],
+    "de": [
+      "Bauer",
+      "Landwirt",
+      "Bauer mit Heugabel"
+    ]
+  },
+  "voc:A1:der Bäcker": {
+    "en": [
+      "baker",
+      "bakers",
+      "baking bread",
+      "bread baker",
+      "baker at the oven",
+      "master baker"
+    ],
+    "de": [
+      "Bäcker",
+      "Bäckermeister"
+    ],
+    "not": [
+      "pizza",
+      "pizza maker",
+      "pizza chef"
+    ]
+  },
+  "voc:A1:die Kellnerin": {
+    "en": [
+      "waitress",
+      "waiter",
+      "server",
+      "barmaid",
+      "waitress with tray",
+      "serving staff",
+      "waiting staff"
+    ],
+    "de": [
+      "Kellnerin",
+      "Bedienung",
+      "Kellner",
+      "Servicekraft"
+    ]
+  },
+  "voc:A1:der Kassierer": {
+    "en": [
+      "cashier",
+      "checkout clerk",
+      "checkout assistant",
+      "checkout operator",
+      "till operator",
+      "cashier at the till",
+      "cashiers"
+    ],
+    "de": [
+      "Kassierer",
+      "Kassiererin",
+      "Kassenkraft"
+    ]
+  },
+  "voc:A1:der Schüler": {
+    "en": [
+      "pupil",
+      "student",
+      "schoolboy",
+      "school boy",
+      "schoolchild",
+      "school child",
+      "schoolkid",
+      "school kid",
+      "pupils",
+      "students"
+    ],
+    "de": [
+      "Schüler",
+      "Schuljunge",
+      "Schulkind"
+    ]
+  },
+  "voc:A1:die Schülerin": {
+    "en": [
+      "schoolgirl",
+      "school girl",
+      "pupil",
+      "student",
+      "schoolchild",
+      "school child",
+      "schoolkid",
+      "school kid",
+      "female student",
+      "girl student"
+    ],
+    "de": [
+      "Schülerin",
+      "Schulmädchen",
+      "Schulkind"
+    ]
+  },
+  "voc:A1:der König": {
+    "en": [
+      "king",
+      "monarch",
+      "kings",
+      "ruler"
+    ],
+    "de": [
+      "König",
+      "Monarch"
+    ]
+  },
+  "voc:A1:die Prüfung": {
+    "en": [
+      "exam",
+      "test",
+      "examination",
+      "exams",
+      "tests",
+      "taking an exam",
+      "taking a test",
+      "written exam",
+      "written test",
+      "exam hall"
+    ],
+    "de": [
+      "Prüfung",
+      "Test",
+      "Klausur",
+      "Klassenarbeit",
+      "Examen"
+    ]
+  },
+  "voc:A1:das Meeting": {
+    "en": [
+      "meeting",
+      "business meeting",
+      "team meeting",
+      "office meeting",
+      "conference",
+      "meetings",
+      "work meeting",
+      "staff meeting"
+    ],
+    "de": [
+      "Meeting",
+      "Besprechung",
+      "Sitzung",
+      "Konferenz",
+      "Treffen"
+    ]
+  },
+  "voc:A1:die Gartenmöbel": {
+    "en": [
+      "garden furniture",
+      "patio furniture",
+      "outdoor furniture",
+      "patio set",
+      "garden set",
+      "bistro set",
+      "lawn furniture",
+      "patio"
+    ],
+    "de": [
+      "Gartenmöbel",
+      "Terrassenmöbel",
+      "Gartengarnitur"
+    ]
+  }
+}

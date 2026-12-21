@@ -1,0 +1,1779 @@
+{
+ "chunk": "adjectives-1",
+ "words": {
+  "voc:A1:groß": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:klein": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lang": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kurz": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:hoch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:breit": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:eng": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dick": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schwer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:leicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:weit": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fern": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A size, a length or a weight is seen only against another of its kind."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schnell": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A speed is seen only against another: a fast thing is named as the car, a slow one as the snail."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:langsam": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A speed is seen only against another: a fast thing is named as the car, a slow one as the snail."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:jung": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Young is a baby or a child, which a tester names as the baby or the child."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:müde": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:traurig": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:glücklich": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:hungrig": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lecker": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zufrieden": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:begeistert": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lustig": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:langweilig": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sympathisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:freundlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nett": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lieb": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:höflich": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:herzlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:stressig": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "A feeling or a manner shows in the face, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:beige": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "No pencil in the box has this colour."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lila": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "No pencil in the box has this colour."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:rosa": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "No pencil in the box has this colour."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:türkis": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "No pencil in the box has this colour."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:pink": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "No pencil in the box has this colour."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:hellblau": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Light blue is the sky pencil, which is the picture of blau."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schwarz": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The ink is blue and the paper is the page: no pencil is black or white."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:weiß": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The ink is blue and the paper is the page: no pencil is black or white."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bunt": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Three pencils cannot make a picture colourful."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:teuer": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A price is a figure on a tag."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:billig": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A price is a figure on a tag."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:warm": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Warm sits between heiß and kalt; a picture of it reads as hot or sunny."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dunkel": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Dark and bright are a night or a lamp, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:hell": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Dark and bright are a night or a lamp, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:laut": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A sound has no picture; a loudspeaker or a finger on the lips is named for itself."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:leise": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A sound has no picture; a loudspeaker or a finger on the lips is named for itself."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ruhig": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A sound has no picture; a loudspeaker or a finger on the lips is named for itself."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:offen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An open or a closed door is named as a door."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:geschlossen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An open or a closed door is named as a door."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:geöffnet": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An open or a closed door is named as a door."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:süß": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Sweet is sweets or a kitten, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:blond": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Blond is someone with fair hair, whom a tester names as a woman or a man."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:halb": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Half is half an apple or a cake, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:tot": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A dead thing is a sad picture to meet a hundred times."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:deutsch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:englisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:europäisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ausländisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:Deutschland": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:Österreich": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Schweiz": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:Frankreich": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:England": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die USA": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:China": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:Polen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A nation is a flag, which is an emblem, or an outline that needs a map round it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Europäer": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A European or a foreigner is one only against a home."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Ausländer": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A European or a foreigner is one only against a home."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gut": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schlecht": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schön": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:richtig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wichtig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:interessant": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:möglich": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:natürlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:toll": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:separat": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:korrekt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erlaubt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:optimal": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wunderbar": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ziemlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ledig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bekannt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fremd": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einfach": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:selbstständig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:beliebt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:modern": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:pünktlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vorsichtig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:alle": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ganz": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:genau": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:letzte": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:klar": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:normal": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:eilig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bar": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fertig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:frei": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gebraucht": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:automatisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anstrengend": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kulturell": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dort": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A word that points or negates has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A word that points or negates has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erst": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A word that points or negates has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:rot": {
+   "status": "passed",
+   "sha": "9934240c90",
+   "bytes": 1939,
+   "pencil": "brick",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "d5c904f80d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "orange",
+     "alt": [
+      "red",
+      "rust"
+     ],
+     "de": "orange",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "9934240c90",
+     "round": 2,
+     "date": "2026-12-21",
+     "en": "red",
+     "alt": [
+      "balloon",
+      "ladybug"
+     ],
+     "de": "rot",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:braun",
+     "round": 1,
+     "sha": "d5c904f80d",
+     "withSha": "79938fb553",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a muddy brown; B is a warmer orange-red, so it reads as red."
+    },
+    {
+     "with": "voc:A1:braun",
+     "round": 2,
+     "sha": "9934240c90",
+     "withSha": "79938fb553",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a balloon, a ball and a mug all in brown; B shows a balloon, a strawberry and a ladybird in red."
+    }
+   ]
+  },
+  "voc:A1:blau": {
+   "status": "passed",
+   "sha": "96385f190d",
+   "bytes": 1291,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "96385f190d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "blue",
+     "alt": [
+      "light blue",
+      "balloon"
+     ],
+     "de": "blau",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:grau",
+     "round": 1,
+     "sha": "96385f190d",
+     "withSha": "a020cc1d93",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is light blue; B is neutral grey."
+    },
+    {
+     "with": "voc:A1:grün",
+     "round": 1,
+     "sha": "96385f190d",
+     "withSha": "08643dcf01",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is green; B is blue."
+    }
+   ]
+  },
+  "voc:A1:grün": {
+   "status": "passed",
+   "sha": "08643dcf01",
+   "bytes": 1291,
+   "pencil": "leaf",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "08643dcf01",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "green",
+     "alt": [
+      "lime",
+      "olive"
+     ],
+     "de": "grün",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:blau",
+     "round": 1,
+     "sha": "08643dcf01",
+     "withSha": "96385f190d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is green; B is blue."
+    }
+   ]
+  },
+  "voc:A1:gelb": {
+   "status": "passed",
+   "sha": "6c9683c632",
+   "bytes": 1291,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "6c9683c632",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "yellow",
+     "alt": [
+      "gold",
+      "mustard"
+     ],
+     "de": "gelb",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:braun",
+     "round": 1,
+     "sha": "6c9683c632",
+     "withSha": "79938fb553",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is golden yellow; B is brown."
+    }
+   ]
+  },
+  "voc:A1:braun": {
+   "status": "passed",
+   "sha": "79938fb553",
+   "bytes": 1291,
+   "pencil": "brown",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "79938fb553",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "brown",
+     "alt": [
+      "round",
+      "chocolate"
+     ],
+     "de": "braun",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:rot",
+     "round": 1,
+     "sha": "79938fb553",
+     "withSha": "d5c904f80d",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a muddy brown; B is a warmer orange-red, so it reads as red."
+    },
+    {
+     "with": "voc:A1:gelb",
+     "round": 1,
+     "sha": "79938fb553",
+     "withSha": "6c9683c632",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is golden yellow; B is brown."
+    },
+    {
+     "with": "voc:A1:rot",
+     "round": 2,
+     "sha": "79938fb553",
+     "withSha": "9934240c90",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a balloon, a ball and a mug all in brown; B shows a balloon, a strawberry and a ladybird in red."
+    }
+   ]
+  },
+  "voc:A1:grau": {
+   "status": "passed",
+   "sha": "a020cc1d93",
+   "bytes": 1291,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "a020cc1d93",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "gray",
+     "alt": [
+      "silver",
+      "metal"
+     ],
+     "de": "grau",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:blau",
+     "round": 1,
+     "sha": "a020cc1d93",
+     "withSha": "96385f190d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is light blue; B is neutral grey."
+    }
+   ]
+  },
+  "voc:A1:die Farbe": {
+   "status": "passed",
+   "sha": "913165a357",
+   "bytes": 1983,
+   "pencil": "sky",
+   "share": 0.37,
+   "tries": [
+    {
+     "sha": "913165a357",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "paint",
+     "alt": [
+      "colors",
+      "paint buckets"
+     ],
+     "de": "die Farbe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:malen",
+     "round": 1,
+     "sha": "913165a357",
+     "withSha": "87a21fcccf",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is an easel and canvas with a brush; B is paint pots in different colours."
+    }
+   ]
+  },
+  "voc:A1:voll": {
+   "status": "passed",
+   "sha": "8a4b2ab166",
+   "bytes": 1261,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "8a4b2ab166",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "full",
+     "alt": [
+      "overflowing",
+      "wet"
+     ],
+     "de": "voll",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "8a4b2ab166",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "wet",
+     "alt": [
+      "full",
+      "overflowing"
+     ],
+     "de": "nass",
+     "pass": false,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:leer",
+     "round": 1,
+     "sha": "8a4b2ab166",
+     "withSha": "33d8ae60ca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: empty glass and tipped bottle with one drip; B: glass filled and overflowing."
+    },
+    {
+     "with": "voc:A1:das Wasser",
+     "round": 1,
+     "sha": "8a4b2ab166",
+     "withSha": "d0c3a26a41",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: glass brimming over with spills, which shows fullness; B: glass with water and a drop, which shows water itself."
+    },
+    {
+     "with": "voc:A1:nass",
+     "round": 4,
+     "sha": "8a4b2ab166",
+     "withSha": "b27673ab36",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a glass brimming and spilling over. B is shoes standing in a puddle with drops on them."
+    }
+   ]
+  },
+  "voc:A1:leer": {
+   "status": "passed",
+   "sha": "33d8ae60ca",
+   "bytes": 1092,
+   "pencil": "graphite",
+   "share": 0.99,
+   "tries": [
+    {
+     "sha": "33d8ae60ca",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "empty",
+     "alt": [
+      "spilled",
+      "dry"
+     ],
+     "de": "leer",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:voll",
+     "round": 1,
+     "sha": "33d8ae60ca",
+     "withSha": "8a4b2ab166",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: empty glass and tipped bottle with one drip; B: glass filled and overflowing."
+    },
+    {
+     "with": "voc:A1:die Flasche",
+     "round": 1,
+     "sha": "33d8ae60ca",
+     "withSha": "dcb02998b1",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: empty glass and tipped empty bottle; B: a single upright green bottle with a cap, which is the object itself."
+    },
+    {
+     "with": "voc:A1:das Glas",
+     "round": 1,
+     "sha": "33d8ae60ca",
+     "withSha": "95d6e86c12",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: empty glass and bottle, with the bottle tipped over; B: one plain glass holding a little water, which shows the object."
+    }
+   ]
+  },
+  "voc:A1:alt": {
+   "status": "passed",
+   "sha": "204be0f7f6",
+   "bytes": 2112,
+   "pencil": "sky",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "d274e88e7c",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "brown",
+     "alt": [
+      "shoe",
+      "dirty"
+     ],
+     "de": "braun",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "204be0f7f6",
+     "round": 2,
+     "date": "2026-12-21",
+     "en": "shoe",
+     "alt": [
+      "sneaker",
+      "trainer"
+     ],
+     "de": "der Schuh",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "204be0f7f6",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "worn-out shoe",
+     "alt": [
+      "old",
+      "broken"
+     ],
+     "de": "kaputt",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:neu",
+     "round": 1,
+     "sha": "d274e88e7c",
+     "withSha": "1d92c12bad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: clean shoe with price tag and sparkles; B: worn, patched, brown shoe with a hole and a split sole."
+    },
+    {
+     "with": "voc:A1:der Schuh",
+     "round": 1,
+     "sha": "d274e88e7c",
+     "withSha": "69add14229",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a plain intact shoe; B has a patch, a hole and a peeling sole, so worn out."
+    },
+    {
+     "with": "voc:A1:neu",
+     "round": 2,
+     "sha": "204be0f7f6",
+     "withSha": "1d92c12bad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a clean shoe with sparkles and a price tag; B is a worn shoe with a patch, a hole and a sole coming off."
+    },
+    {
+     "with": "voc:A1:der Schuh",
+     "round": 2,
+     "sha": "204be0f7f6",
+     "withSha": "69add14229",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a battered shoe with a patch and a loose sole; B is a neat, ordinary leather shoe with a shadow."
+    },
+    {
+     "with": "voc:A1:kaputt",
+     "round": 4,
+     "sha": "204be0f7f6",
+     "withSha": "b13980495b",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a worn, patched shoe with a loose sole, which reads as old. B is a phone with a shattered screen and glass bits, which reads as broken."
+    }
+   ]
+  },
+  "voc:A1:neu": {
+   "status": "passed",
+   "sha": "1d92c12bad",
+   "bytes": 2038,
+   "pencil": "sky",
+   "share": 0.97,
+   "tries": [
+    {
+     "sha": "1d92c12bad",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "new",
+     "alt": [
+      "clean",
+      "shoe"
+     ],
+     "de": "neu",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:alt",
+     "round": 1,
+     "sha": "1d92c12bad",
+     "withSha": "d274e88e7c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: clean shoe with price tag and sparkles; B: worn, patched, brown shoe with a hole and a split sole."
+    },
+    {
+     "with": "voc:A1:der Schuh",
+     "round": 1,
+     "sha": "1d92c12bad",
+     "withSha": "69add14229",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: shoe with price tag and sparkles, which reads as new; B: plain brown leather shoe, just the object."
+    },
+    {
+     "with": "voc:A1:nass",
+     "round": 1,
+     "sha": "1d92c12bad",
+     "withSha": "b27673ab36",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a shiny shoe with sparkles and a price tag; B is shoes in a puddle with water drops."
+    },
+    {
+     "with": "voc:A1:sauber",
+     "round": 1,
+     "sha": "1d92c12bad",
+     "withSha": "e0296e96ef",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a shoe with a price tag, so new; B is a sparkling plate, so clean. Both have sparkles, but the tag settles it."
+    },
+    {
+     "with": "voc:A1:alt",
+     "round": 2,
+     "sha": "1d92c12bad",
+     "withSha": "204be0f7f6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a clean shoe with sparkles and a price tag; B is a worn shoe with a patch, a hole and a sole coming off."
+    }
+   ]
+  },
+  "voc:A1:sauber": {
+   "status": "passed",
+   "sha": "e0296e96ef",
+   "bytes": 1239,
+   "pencil": "sky",
+   "share": 0.97,
+   "tries": [
+    {
+     "sha": "e0296e96ef",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "clean",
+     "alt": [
+      "shiny",
+      "plate"
+     ],
+     "de": "sauber",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:schmutzig",
+     "round": 1,
+     "sha": "e0296e96ef",
+     "withSha": "3c87a71124",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: plate with food scraps, a fork and flies; B: spotless plate with sparkles."
+    },
+    {
+     "with": "voc:A1:der Teller",
+     "round": 1,
+     "sha": "e0296e96ef",
+     "withSha": "159e404f4c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain plate; B is a plate with sparkles."
+    },
+    {
+     "with": "voc:A1:neu",
+     "round": 1,
+     "sha": "e0296e96ef",
+     "withSha": "1d92c12bad",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a shoe with a price tag, so new; B is a sparkling plate, so clean. Both have sparkles, but the tag settles it."
+    }
+   ]
+  },
+  "voc:A1:schmutzig": {
+   "status": "passed",
+   "sha": "3c87a71124",
+   "bytes": 1414,
+   "pencil": "sky",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "3c87a71124",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "dirty",
+     "alt": [
+      "leftovers",
+      "empty"
+     ],
+     "de": "schmutzig",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "3c87a71124",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "dirty plate",
+     "alt": [
+      "leftovers",
+      "empty"
+     ],
+     "de": "schmutzig",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:sauber",
+     "round": 1,
+     "sha": "3c87a71124",
+     "withSha": "e0296e96ef",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: plate with food scraps, a fork and flies; B: spotless plate with sparkles."
+    },
+    {
+     "with": "voc:A1:der Teller",
+     "round": 1,
+     "sha": "3c87a71124",
+     "withSha": "159e404f4c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain plate; B has food remains, crumbs and flies."
+    }
+   ]
+  },
+  "voc:A1:heiß": {
+   "status": "passed",
+   "sha": "403ac3016a",
+   "bytes": 2713,
+   "pencil": "coral",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "403ac3016a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "hot",
+     "alt": [
+      "sweaty",
+      "sunny"
+     ],
+     "de": "heiß",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "403ac3016a",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "hot",
+     "alt": [
+      "sweaty",
+      "sunny"
+     ],
+     "de": "heiß",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:kalt",
+     "round": 1,
+     "sha": "403ac3016a",
+     "withSha": "6cf3c52fb8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: sun and a sweating person; B: snowflakes and a bundled, shivering person."
+    },
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 2,
+     "sha": "403ac3016a",
+     "withSha": "705da0d268",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sweating person under a hot sun; B is a collection of summer items: sun, ice cream, sunglasses and a beach ball."
+    },
+    {
+     "with": "voc:A1:die Sonne",
+     "round": 4,
+     "sha": "403ac3016a",
+     "withSha": "7e9c94f701",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sweating person under the sun with heat waves; B is the sun alone."
+    },
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 4,
+     "sha": "403ac3016a",
+     "withSha": "705da0d268",
+     "pass": false,
+     "confidence": "guessing",
+     "why": "A is a person sweating in the heat; B is a summer set with sun, ice cream, sunglasses and a beach ball. Hot and summer overlap, so I went with the sweating person for hot and the summer-items set for summer."
+    }
+   ]
+  },
+  "voc:A1:gemütlich": {
+   "status": "passed",
+   "sha": "4dc7ee3e5e",
+   "bytes": 1596,
+   "pencil": "camel",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "4dc7ee3e5e",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "cozy",
+     "alt": [
+      "comfortable",
+      "warm"
+     ],
+     "de": "gemütlich",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "4dc7ee3e5e",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "cozy",
+     "alt": [
+      "comfortable",
+      "warm"
+     ],
+     "de": "gemütlich",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sessel",
+     "round": 1,
+     "sha": "4dc7ee3e5e",
+     "withSha": "4d0ee1ba7b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bare armchair; B is an armchair with a blanket, a lamp and a steaming mug."
+    }
+   ]
+  }
+ }
+}

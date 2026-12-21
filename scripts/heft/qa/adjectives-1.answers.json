@@ -1,0 +1,524 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against adjectives-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "08643dcf01": "voc:A1:grün",
+  "159e404f4c": "voc:A1:der Teller",
+  "1d92c12bad": "voc:A1:neu",
+  "204be0f7f6": "voc:A1:alt",
+  "33d8ae60ca": "voc:A1:leer",
+  "3c87a71124": "voc:A1:schmutzig",
+  "403ac3016a": "voc:A1:heiß",
+  "4d0ee1ba7b": "voc:A1:der Sessel",
+  "4dc7ee3e5e": "voc:A1:gemütlich",
+  "69add14229": "voc:A1:der Schuh",
+  "6c9683c632": "voc:A1:gelb",
+  "6cf3c52fb8": "voc:A1:kalt",
+  "705da0d268": "voc:A1:der Sommer",
+  "79938fb553": "voc:A1:braun",
+  "7e9c94f701": "voc:A1:die Sonne",
+  "87a21fcccf": "voc:A1:malen",
+  "8a4b2ab166": "voc:A1:voll",
+  "913165a357": "voc:A1:die Farbe",
+  "95d6e86c12": "voc:A1:das Glas",
+  "96385f190d": "voc:A1:blau",
+  "9934240c90": "voc:A1:rot",
+  "a020cc1d93": "voc:A1:grau",
+  "b13980495b": "voc:A1:kaputt",
+  "b27673ab36": "voc:A1:nass",
+  "d0c3a26a41": "voc:A1:das Wasser",
+  "d274e88e7c": "voc:A1:alt",
+  "d5c904f80d": "voc:A1:rot",
+  "dcb02998b1": "voc:A1:die Flasche",
+  "e0296e96ef": "voc:A1:sauber"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T7",
+   "model": "sonnet",
+   "replies": {
+    "08643dcf01": {
+     "en": "green",
+     "alt": [
+      "lime",
+      "olive"
+     ],
+     "de": "grün"
+    },
+    "33d8ae60ca": {
+     "en": "empty",
+     "alt": [
+      "spilled",
+      "dry"
+     ],
+     "de": "leer"
+    },
+    "403ac3016a": {
+     "en": "hot",
+     "alt": [
+      "sweaty",
+      "sunny"
+     ],
+     "de": "heiß"
+    },
+    "6c9683c632": {
+     "en": "yellow",
+     "alt": [
+      "gold",
+      "mustard"
+     ],
+     "de": "gelb"
+    },
+    "913165a357": {
+     "en": "paint",
+     "alt": [
+      "colors",
+      "paint buckets"
+     ],
+     "de": "die Farbe"
+    },
+    "a020cc1d93": {
+     "en": "gray",
+     "alt": [
+      "silver",
+      "metal"
+     ],
+     "de": "grau"
+    },
+    "d274e88e7c": {
+     "en": "brown",
+     "alt": [
+      "shoe",
+      "dirty"
+     ],
+     "de": "braun"
+    },
+    "d5c904f80d": {
+     "en": "orange",
+     "alt": [
+      "red",
+      "rust"
+     ],
+     "de": "orange"
+    },
+    "e0296e96ef": {
+     "en": "clean",
+     "alt": [
+      "shiny",
+      "plate"
+     ],
+     "de": "sauber"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T12",
+   "model": "sonnet",
+   "replies": {
+    "1d92c12bad": {
+     "en": "new",
+     "alt": [
+      "clean",
+      "shoe"
+     ],
+     "de": "neu"
+    },
+    "3c87a71124": {
+     "en": "dirty",
+     "alt": [
+      "leftovers",
+      "empty"
+     ],
+     "de": "schmutzig"
+    },
+    "4dc7ee3e5e": {
+     "en": "cozy",
+     "alt": [
+      "comfortable",
+      "warm"
+     ],
+     "de": "gemütlich"
+    },
+    "79938fb553": {
+     "en": "brown",
+     "alt": [
+      "round",
+      "chocolate"
+     ],
+     "de": "braun"
+    },
+    "8a4b2ab166": {
+     "en": "full",
+     "alt": [
+      "overflowing",
+      "wet"
+     ],
+     "de": "voll"
+    },
+    "96385f190d": {
+     "en": "blue",
+     "alt": [
+      "light blue",
+      "balloon"
+     ],
+     "de": "blau"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P13",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "33d8ae60ca",
+     "B": "8a4b2ab166",
+     "reply": {
+      "A": "empty (leer)",
+      "B": "full (voll)",
+      "confidence": "sure",
+      "why": "A: empty glass and tipped bottle with one drip; B: glass filled and overflowing."
+     }
+    },
+    "p2": {
+     "A": "1d92c12bad",
+     "B": "d274e88e7c",
+     "reply": {
+      "A": "new (neu)",
+      "B": "old (alt)",
+      "confidence": "sure",
+      "why": "A: clean shoe with price tag and sparkles; B: worn, patched, brown shoe with a hole and a split sole."
+     }
+    },
+    "p3": {
+     "A": "3c87a71124",
+     "B": "e0296e96ef",
+     "reply": {
+      "A": "dirty (schmutzig)",
+      "B": "clean (sauber)",
+      "confidence": "sure",
+      "why": "A: plate with food scraps, a fork and flies; B: spotless plate with sparkles."
+     }
+    },
+    "p4": {
+     "A": "403ac3016a",
+     "B": "6cf3c52fb8",
+     "reply": {
+      "A": "hot (heiß)",
+      "B": "cold (kalt)",
+      "confidence": "sure",
+      "why": "A: sun and a sweating person; B: snowflakes and a bundled, shivering person."
+     }
+    },
+    "p5": {
+     "A": "79938fb553",
+     "B": "d5c904f80d",
+     "reply": {
+      "A": "brown (braun)",
+      "B": "red (rot)",
+      "confidence": "fairly sure",
+      "why": "A is a muddy brown; B is a warmer orange-red, so it reads as red."
+     }
+    },
+    "p6": {
+     "A": "96385f190d",
+     "B": "a020cc1d93",
+     "reply": {
+      "A": "blue (blau)",
+      "B": "grey (grau)",
+      "confidence": "sure",
+      "why": "A is light blue; B is neutral grey."
+     }
+    },
+    "p7": {
+     "A": "08643dcf01",
+     "B": "96385f190d",
+     "reply": {
+      "A": "green (grün)",
+      "B": "blue (blau)",
+      "confidence": "sure",
+      "why": "A is green; B is blue."
+     }
+    },
+    "p8": {
+     "A": "6c9683c632",
+     "B": "79938fb553",
+     "reply": {
+      "A": "yellow (gelb)",
+      "B": "brown (braun)",
+      "confidence": "sure",
+      "why": "A is golden yellow; B is brown."
+     }
+    },
+    "p10": {
+     "A": "8a4b2ab166",
+     "B": "d0c3a26a41",
+     "reply": {
+      "A": "full (voll)",
+      "B": "water (das Wasser)",
+      "confidence": "fairly sure",
+      "why": "A: glass brimming over with spills, which shows fullness; B: glass with water and a drop, which shows water itself."
+     }
+    },
+    "p11": {
+     "A": "33d8ae60ca",
+     "B": "dcb02998b1",
+     "reply": {
+      "A": "empty (leer)",
+      "B": "bottle (die Flasche)",
+      "confidence": "fairly sure",
+      "why": "A: empty glass and tipped empty bottle; B: a single upright green bottle with a cap, which is the object itself."
+     }
+    },
+    "p12": {
+     "A": "33d8ae60ca",
+     "B": "95d6e86c12",
+     "reply": {
+      "A": "empty (leer)",
+      "B": "glass (das Glas)",
+      "confidence": "fairly sure",
+      "why": "A: empty glass and bottle, with the bottle tipped over; B: one plain glass holding a little water, which shows the object."
+     }
+    },
+    "p13": {
+     "A": "1d92c12bad",
+     "B": "69add14229",
+     "reply": {
+      "A": "new (neu)",
+      "B": "shoe (der Schuh)",
+      "confidence": "fairly sure",
+      "why": "A: shoe with price tag and sparkles, which reads as new; B: plain brown leather shoe, just the object."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P14",
+   "model": "sonnet",
+   "tests": {
+    "p14": {
+     "A": "69add14229",
+     "B": "d274e88e7c",
+     "reply": {
+      "A": "shoe (der Schuh)",
+      "B": "old (alt)",
+      "confidence": "fairly sure",
+      "why": "A is a plain intact shoe; B has a patch, a hole and a peeling sole, so worn out."
+     }
+    },
+    "p15": {
+     "A": "1d92c12bad",
+     "B": "b27673ab36",
+     "reply": {
+      "A": "new (neu)",
+      "B": "wet (nass)",
+      "confidence": "sure",
+      "why": "A is a shiny shoe with sparkles and a price tag; B is shoes in a puddle with water drops."
+     }
+    },
+    "p16": {
+     "A": "159e404f4c",
+     "B": "e0296e96ef",
+     "reply": {
+      "A": "plate (der Teller)",
+      "B": "clean (sauber)",
+      "confidence": "sure",
+      "why": "A is a plain plate; B is a plate with sparkles."
+     }
+    },
+    "p17": {
+     "A": "159e404f4c",
+     "B": "3c87a71124",
+     "reply": {
+      "A": "plate (der Teller)",
+      "B": "dirty (schmutzig)",
+      "confidence": "sure",
+      "why": "A is a plain plate; B has food remains, crumbs and flies."
+     }
+    },
+    "p18": {
+     "A": "1d92c12bad",
+     "B": "e0296e96ef",
+     "reply": {
+      "A": "new (neu)",
+      "B": "clean (sauber)",
+      "confidence": "fairly sure",
+      "why": "A is a shoe with a price tag, so new; B is a sparkling plate, so clean. Both have sparkles, but the tag settles it."
+     }
+    },
+    "p21": {
+     "A": "4d0ee1ba7b",
+     "B": "4dc7ee3e5e",
+     "reply": {
+      "A": "armchair (der Sessel)",
+      "B": "cosy (gemütlich)",
+      "confidence": "sure",
+      "why": "A is a bare armchair; B is an armchair with a blanket, a lamp and a steaming mug."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "204be0f7f6": {
+     "en": "shoe",
+     "alt": [
+      "sneaker",
+      "trainer"
+     ],
+     "de": "der Schuh"
+    },
+    "9934240c90": {
+     "en": "red",
+     "alt": [
+      "balloon",
+      "ladybug"
+     ],
+     "de": "rot"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P17",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1d92c12bad",
+     "B": "204be0f7f6",
+     "reply": {
+      "A": "new (neu)",
+      "B": "old (alt)",
+      "confidence": "sure",
+      "why": "A is a clean shoe with sparkles and a price tag; B is a worn shoe with a patch, a hole and a sole coming off."
+     }
+    },
+    "p2": {
+     "A": "79938fb553",
+     "B": "9934240c90",
+     "reply": {
+      "A": "brown (braun)",
+      "B": "red (rot)",
+      "confidence": "sure",
+      "why": "A shows a balloon, a ball and a mug all in brown; B shows a balloon, a strawberry and a ladybird in red."
+     }
+    },
+    "p3": {
+     "A": "204be0f7f6",
+     "B": "69add14229",
+     "reply": {
+      "A": "old (alt)",
+      "B": "shoe (der Schuh)",
+      "confidence": "sure",
+      "why": "A is a battered shoe with a patch and a loose sole; B is a neat, ordinary leather shoe with a shadow."
+     }
+    },
+    "p4": {
+     "A": "403ac3016a",
+     "B": "705da0d268",
+     "reply": {
+      "A": "hot (heiß)",
+      "B": "summer (der Sommer)",
+      "confidence": "sure",
+      "why": "A is a sweating person under a hot sun; B is a collection of summer items: sun, ice cream, sunglasses and a beach ball."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T22",
+   "model": "sonnet",
+   "replies": {
+    "204be0f7f6": {
+     "en": "worn-out shoe",
+     "alt": [
+      "old",
+      "broken"
+     ],
+     "de": "kaputt"
+    },
+    "3c87a71124": {
+     "en": "dirty plate",
+     "alt": [
+      "leftovers",
+      "empty"
+     ],
+     "de": "schmutzig"
+    },
+    "403ac3016a": {
+     "en": "hot",
+     "alt": [
+      "sweaty",
+      "sunny"
+     ],
+     "de": "heiß"
+    },
+    "4dc7ee3e5e": {
+     "en": "cozy",
+     "alt": [
+      "comfortable",
+      "warm"
+     ],
+     "de": "gemütlich"
+    },
+    "8a4b2ab166": {
+     "en": "wet",
+     "alt": [
+      "full",
+      "overflowing"
+     ],
+     "de": "nass"
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P19",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "204be0f7f6",
+     "B": "b13980495b",
+     "reply": {
+      "A": "old (alt)",
+      "B": "broken (kaputt)",
+      "confidence": "fairly sure",
+      "why": "A is a worn, patched shoe with a loose sole, which reads as old. B is a phone with a shattered screen and glass bits, which reads as broken."
+     }
+    },
+    "p2": {
+     "A": "8a4b2ab166",
+     "B": "b27673ab36",
+     "reply": {
+      "A": "full (voll)",
+      "B": "wet (nass)",
+      "confidence": "fairly sure",
+      "why": "A is a glass brimming and spilling over. B is shoes standing in a puddle with drops on them."
+     }
+    }
+   }
+  }
+ ]
+}

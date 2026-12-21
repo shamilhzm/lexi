@@ -1,0 +1,377 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against time-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "003a8ebab1": "voc:A1:der Baum",
+  "0f102919e3": "voc:A1:vor",
+  "10e2c36a9e": "voc:A1:der Mond",
+  "325ef430e1": "voc:A1:der Winter",
+  "39620c57a3": "voc:A1:vor",
+  "518f4f8f18": "voc:A1:der Stern",
+  "5376313e0f": "voc:A1:der Ball",
+  "5f4ca57c2a": "voc:A1:in",
+  "5fb9d1027e": "voc:A1:links",
+  "61e99d82cb": "voc:A1:der Himmel",
+  "644ac2f745": "voc:A1:der Tisch",
+  "6b8747d923": "voc:A1:daneben",
+  "705da0d268": "voc:A1:der Sommer",
+  "7ae26872d3": "voc:A1:die Nacht",
+  "7fa5dbd42f": "voc:A1:über",
+  "8092bd64c2": "voc:A1:die Schachtel",
+  "9683698e91": "voc:A1:der Herbst",
+  "9a2b30d04b": "voc:A1:rechts",
+  "a9349434e8": "voc:A1:unter",
+  "c4e845ffc7": "voc:A1:auf",
+  "d6035eeca0": "voc:A1:die Jahreszeit",
+  "dbebab8d3a": "voc:A1:zwischen",
+  "e9968526b3": "voc:A1:hinten",
+  "faf4ab6797": "voc:A1:abbiegen"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T16",
+   "model": "sonnet",
+   "replies": {
+    "0f102919e3": {
+     "en": "next to",
+     "alt": [
+      "beside",
+      "box"
+     ],
+     "de": "neben"
+    },
+    "5fb9d1027e": {
+     "en": "left",
+     "alt": [
+      "to the left",
+      "pointing"
+     ],
+     "de": "links"
+    },
+    "7ae26872d3": {
+     "en": "night",
+     "alt": [
+      "night sky",
+      "evening"
+     ],
+     "de": "die Nacht"
+    },
+    "a9349434e8": {
+     "en": "under",
+     "alt": [
+      "below",
+      "beneath"
+     ],
+     "de": "unter"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T17",
+   "model": "sonnet",
+   "replies": {
+    "5f4ca57c2a": {
+     "en": "in",
+     "alt": [
+      "inside",
+      "box"
+     ],
+     "de": "in"
+    },
+    "6b8747d923": {
+     "en": "next to",
+     "alt": [
+      "beside",
+      "by"
+     ],
+     "de": "neben"
+    },
+    "7fa5dbd42f": {
+     "en": "over",
+     "alt": [
+      "above",
+      "ball over table"
+     ],
+     "de": "über"
+    },
+    "9a2b30d04b": {
+     "en": "right",
+     "alt": [
+      "pointing",
+      "that way"
+     ],
+     "de": "rechts"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T18",
+   "model": "sonnet",
+   "replies": {
+    "c4e845ffc7": {
+     "en": "on",
+     "alt": [
+      "above",
+      "ball on box"
+     ],
+     "de": "auf"
+    },
+    "d6035eeca0": {
+     "en": "seasons",
+     "alt": [
+      "year",
+      "tree through the year"
+     ],
+     "de": "das Jahr"
+    },
+    "dbebab8d3a": {
+     "en": "between",
+     "alt": [
+      "middle",
+      "ball between boxes"
+     ],
+     "de": "zwischen"
+    },
+    "e9968526b3": {
+     "en": "behind",
+     "alt": [
+      "hidden",
+      "ball behind box"
+     ],
+     "de": "hinter"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P15",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "a9349434e8",
+     "B": "c4e845ffc7",
+     "reply": {
+      "A": "under (unter)",
+      "B": "on (auf)",
+      "confidence": "sure",
+      "why": "A shows a ball beneath a table; B shows a ball on top of a box."
+     }
+    },
+    "p2": {
+     "A": "5f4ca57c2a",
+     "B": "c4e845ffc7",
+     "reply": {
+      "A": "in (in)",
+      "B": "on (auf)",
+      "confidence": "sure",
+      "why": "A shows a ball inside an open box; B shows a ball on top of a closed box."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P16",
+   "model": "sonnet",
+   "tests": {
+    "p3": {
+     "A": "7fa5dbd42f",
+     "B": "c4e845ffc7",
+     "reply": {
+      "A": "over (über)",
+      "B": "on (auf)",
+      "confidence": "sure",
+      "why": "A: ball floats above table with a gap; B: ball rests on top of box."
+     }
+    },
+    "p4": {
+     "A": "7fa5dbd42f",
+     "B": "a9349434e8",
+     "reply": {
+      "A": "over (über)",
+      "B": "under (unter)",
+      "confidence": "sure",
+      "why": "A: ball above the table; B: ball beneath the tabletop."
+     }
+    },
+    "p5": {
+     "A": "0f102919e3",
+     "B": "e9968526b3",
+     "reply": {
+      "A": "in front of (vor)",
+      "B": "behind (hinten)",
+      "confidence": "fairly sure",
+      "why": "A: ball sits in front of the box, lower and closer; B: ball is hidden behind the box, only its top peeks out."
+     }
+    },
+    "p6": {
+     "A": "0f102919e3",
+     "B": "6b8747d923",
+     "reply": {
+      "A": "in front of (vor)",
+      "B": "next to it (daneben)",
+      "confidence": "fairly sure",
+      "why": "A: ball in front of the box, overlapping; B: ball beside the box at the same depth."
+     }
+    },
+    "p7": {
+     "A": "6b8747d923",
+     "B": "dbebab8d3a",
+     "reply": {
+      "A": "next to it (daneben)",
+      "B": "between (zwischen)",
+      "confidence": "sure",
+      "why": "A: ball beside one box; B: ball in the gap between two boxes."
+     }
+    },
+    "p10": {
+     "A": "644ac2f745",
+     "B": "a9349434e8",
+     "reply": {
+      "A": "table (der Tisch)",
+      "B": "under (unter)",
+      "confidence": "sure",
+      "why": "A: just a table; B: ball under the table."
+     }
+    },
+    "p12": {
+     "A": "5fb9d1027e",
+     "B": "9a2b30d04b",
+     "reply": {
+      "A": "left (links)",
+      "B": "right (rechts)",
+      "confidence": "sure",
+      "why": "A: arrow and arm point to the left of the picture; B: both point right."
+     }
+    },
+    "p13": {
+     "A": "5fb9d1027e",
+     "B": "faf4ab6797",
+     "reply": {
+      "A": "left (links)",
+      "B": "to turn off (abbiegen)",
+      "confidence": "sure",
+      "why": "A: person pointing left with arrow; B: car turning at a junction onto a side road."
+     }
+    },
+    "p18": {
+     "A": "003a8ebab1",
+     "B": "d6035eeca0",
+     "reply": {
+      "A": "tree (der Baum)",
+      "B": "season (die Jahreszeit)",
+      "confidence": "sure",
+      "why": "A: a single tree; B: the same tree in four panels, blossom, green, autumn, bare."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "39620c57a3": {
+     "en": "box",
+     "alt": [
+      "cube",
+      "ball"
+     ],
+     "de": "der Würfel"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P18",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "39620c57a3",
+     "B": "e9968526b3",
+     "reply": {
+      "A": "in front of (vor)",
+      "B": "behind (hinten)",
+      "confidence": "sure",
+      "why": "In A the ball sits in front of the box; in B the ball is hidden behind it."
+     }
+    },
+    "p2": {
+     "A": "39620c57a3",
+     "B": "6b8747d923",
+     "reply": {
+      "A": "in front of (vor)",
+      "B": "next to it (daneben)",
+      "confidence": "sure",
+      "why": "A has the ball in front of the box; B has the ball side by side with the box."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T21",
+   "model": "sonnet",
+   "replies": {
+    "39620c57a3": {
+     "en": "in front of",
+     "alt": [
+      "ball",
+      "next to"
+     ],
+     "de": "vor"
+    },
+    "5f4ca57c2a": {
+     "en": "in",
+     "alt": [
+      "inside",
+      "box"
+     ],
+     "de": "in"
+    },
+    "9a2b30d04b": {
+     "en": "right",
+     "alt": [
+      "pointing",
+      "direction"
+     ],
+     "de": "rechts"
+    },
+    "a9349434e8": {
+     "en": "under",
+     "alt": [
+      "below",
+      "beneath"
+     ],
+     "de": "unter"
+    },
+    "dbebab8d3a": {
+     "en": "between",
+     "alt": [
+      "in the middle",
+      "among"
+     ],
+     "de": "zwischen"
+    }
+   }
+  }
+ ]
+}

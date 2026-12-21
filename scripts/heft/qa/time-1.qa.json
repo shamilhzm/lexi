@@ -1,0 +1,2045 @@
+{
+ "chunk": "time-1",
+ "words": {
+  "voc:A1:der Tag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Woche": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Monat": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Jahr": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Zeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:heute": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:morgen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Stunde": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Minute": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Morgen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Abend": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gestern": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Uhrzeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Wochentag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Vormittag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Wochenende": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Datum": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Feiertag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:später": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Moment": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zurzeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Anfang": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:enden": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lange": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Sekunde": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Nachmittag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:früher": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Mitternacht": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mittag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Werktag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:übermorgen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vorgestern": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schon": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:noch": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:täglich": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:früh": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:spät": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Montag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Dienstag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mittwoch": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Donnerstag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Freitag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Samstag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Sonntag": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Januar": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Februar": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der März": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der April": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mai": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Juni": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Juli": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der August": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der September": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Oktober": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der November": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Dezember": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:immer": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:oft": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:manchmal": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:selten": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nie": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:jetzt": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dann": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bald": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sofort": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:endlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wieder": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einmal": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:meist": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A time of day, a day, a week, a month or a year is a clock, a calendar or a sky, which a tester names as the clock, the calendar or the sun."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Zahl": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Prozent": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Meter": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Zentimeter": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kilometer": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erste": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zweite": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dritte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vierte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fünfte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sechste": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:siebte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:achte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:neunte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zehnte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Hälfte": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Viertel": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number, an order or a measure is a figure."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wo": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wann": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wie": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:warum": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:woher": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wohin": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:seit": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ab": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bis": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:von": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zu": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:aus": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mit": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nach": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bei": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ohne": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:für": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gegen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:an": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:durch": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:hier": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:auch": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gern": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vielleicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:leider": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sogar": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wirklich": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zum Glück": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:hoffentlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gern — lieber": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mal": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nur": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sehr": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:so": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bisschen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mehr": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:weiter": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:weg": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A question word, a preposition of time or direction, or an adverb of degree or mood has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:oben": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Up and down, near and far, many and few are seen only against their opposite."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:unten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Up and down, near and far, many and few are seen only against their opposite."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:weit": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Up and down, near and far, many and few are seen only against their opposite."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nah": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Up and down, near and far, many and few are seen only against their opposite."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:viel": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Up and down, near and far, many and few are seen only against their opposite."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wenig": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Up and down, near and far, many and few are seen only against their opposite."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:draußen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Outside, a corner and the middle are a whole scene, named for the scene."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Ecke": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Outside, a corner and the middle are a whole scene, named for the scene."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Mitte": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Outside, a corner and the middle are a whole scene, named for the scene."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:zusammen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Together and alone are two people or one, named as the people."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:allein": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Together and alone are two people or one, named as the people."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Wort": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A word, a mark of right or wrong, or an engaged sign is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:falsch": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A word, a mark of right or wrong, or an engaged sign is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:besetzt": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A word, a mark of right or wrong, or an engaged sign is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Ende": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Geschichte": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Hilfe": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Nationalität": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schwierig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gleich": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Lösung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Vorsicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Gruß": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Dank": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Aussage": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gültig": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:willkommen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Vorschlag": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Leben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Ergebnis": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:auf": {
+   "status": "passed",
+   "sha": "c4e845ffc7",
+   "bytes": 826,
+   "pencil": "camel",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "c4e845ffc7",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "on",
+     "alt": [
+      "above",
+      "ball on box"
+     ],
+     "de": "auf",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Schachtel",
+     "round": 1,
+     "sha": "c4e845ffc7",
+     "withSha": "8092bd64c2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a box alone; B has a ball sitting on top of the box."
+    },
+    {
+     "with": "voc:A1:unter",
+     "round": 1,
+     "sha": "c4e845ffc7",
+     "withSha": "a9349434e8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball beneath a table; B shows a ball on top of a box."
+    },
+    {
+     "with": "voc:A1:in",
+     "round": 1,
+     "sha": "c4e845ffc7",
+     "withSha": "5f4ca57c2a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball inside an open box; B shows a ball on top of a closed box."
+    },
+    {
+     "with": "voc:A1:über",
+     "round": 1,
+     "sha": "c4e845ffc7",
+     "withSha": "7fa5dbd42f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: ball floats above table with a gap; B: ball rests on top of box."
+    }
+   ]
+  },
+  "voc:A1:in": {
+   "status": "passed",
+   "sha": "5f4ca57c2a",
+   "bytes": 1059,
+   "pencil": "camel",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "5f4ca57c2a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "in",
+     "alt": [
+      "inside",
+      "box"
+     ],
+     "de": "in",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "5f4ca57c2a",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "in",
+     "alt": [
+      "inside",
+      "box"
+     ],
+     "de": "in",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Schachtel",
+     "round": 1,
+     "sha": "5f4ca57c2a",
+     "withSha": "8092bd64c2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a ball inside an open box, the preposition in. B is an open box alone, the object."
+    },
+    {
+     "with": "voc:A1:auf",
+     "round": 1,
+     "sha": "5f4ca57c2a",
+     "withSha": "c4e845ffc7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball inside an open box; B shows a ball on top of a closed box."
+    }
+   ]
+  },
+  "voc:A1:zwischen": {
+   "status": "passed",
+   "sha": "dbebab8d3a",
+   "bytes": 1228,
+   "pencil": "camel",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "dbebab8d3a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "between",
+     "alt": [
+      "middle",
+      "ball between boxes"
+     ],
+     "de": "zwischen",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "dbebab8d3a",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "between",
+     "alt": [
+      "in the middle",
+      "among"
+     ],
+     "de": "zwischen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:daneben",
+     "round": 1,
+     "sha": "dbebab8d3a",
+     "withSha": "6b8747d923",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: ball beside one box; B: ball in the gap between two boxes."
+    }
+   ]
+  },
+  "voc:A1:hinten": {
+   "status": "passed",
+   "sha": "e9968526b3",
+   "bytes": 983,
+   "pencil": "camel",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "e9968526b3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "behind",
+     "alt": [
+      "hidden",
+      "ball behind box"
+     ],
+     "de": "hinter",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:vor",
+     "round": 1,
+     "sha": "e9968526b3",
+     "withSha": "0f102919e3",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: ball sits in front of the box, lower and closer; B: ball is hidden behind the box, only its top peeks out."
+    },
+    {
+     "with": "voc:A1:vor",
+     "round": 2,
+     "sha": "e9968526b3",
+     "withSha": "39620c57a3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "In A the ball sits in front of the box; in B the ball is hidden behind it."
+    }
+   ]
+  },
+  "voc:A1:vor": {
+   "status": "passed",
+   "sha": "39620c57a3",
+   "bytes": 823,
+   "pencil": "camel",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "0f102919e3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "next to",
+     "alt": [
+      "beside",
+      "box"
+     ],
+     "de": "neben",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "39620c57a3",
+     "round": 2,
+     "date": "2026-12-21",
+     "en": "box",
+     "alt": [
+      "cube",
+      "ball"
+     ],
+     "de": "der Würfel",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "39620c57a3",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "in front of",
+     "alt": [
+      "ball",
+      "next to"
+     ],
+     "de": "vor",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:hinten",
+     "round": 1,
+     "sha": "0f102919e3",
+     "withSha": "e9968526b3",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: ball sits in front of the box, lower and closer; B: ball is hidden behind the box, only its top peeks out."
+    },
+    {
+     "with": "voc:A1:daneben",
+     "round": 1,
+     "sha": "0f102919e3",
+     "withSha": "6b8747d923",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: ball in front of the box, overlapping; B: ball beside the box at the same depth."
+    },
+    {
+     "with": "voc:A1:hinten",
+     "round": 2,
+     "sha": "39620c57a3",
+     "withSha": "e9968526b3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "In A the ball sits in front of the box; in B the ball is hidden behind it."
+    },
+    {
+     "with": "voc:A1:daneben",
+     "round": 2,
+     "sha": "39620c57a3",
+     "withSha": "6b8747d923",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has the ball in front of the box; B has the ball side by side with the box."
+    }
+   ]
+  },
+  "voc:A1:daneben": {
+   "status": "passed",
+   "sha": "6b8747d923",
+   "bytes": 887,
+   "pencil": "camel",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "6b8747d923",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "next to",
+     "alt": [
+      "beside",
+      "by"
+     ],
+     "de": "neben",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:vor",
+     "round": 1,
+     "sha": "6b8747d923",
+     "withSha": "0f102919e3",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: ball in front of the box, overlapping; B: ball beside the box at the same depth."
+    },
+    {
+     "with": "voc:A1:zwischen",
+     "round": 1,
+     "sha": "6b8747d923",
+     "withSha": "dbebab8d3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: ball beside one box; B: ball in the gap between two boxes."
+    },
+    {
+     "with": "voc:A1:vor",
+     "round": 2,
+     "sha": "6b8747d923",
+     "withSha": "39620c57a3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has the ball in front of the box; B has the ball side by side with the box."
+    }
+   ]
+  },
+  "voc:A1:unter": {
+   "status": "passed",
+   "sha": "a9349434e8",
+   "bytes": 807,
+   "pencil": "camel",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "a9349434e8",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "under",
+     "alt": [
+      "below",
+      "beneath"
+     ],
+     "de": "unter",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "a9349434e8",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "under",
+     "alt": [
+      "below",
+      "beneath"
+     ],
+     "de": "unter",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:auf",
+     "round": 1,
+     "sha": "a9349434e8",
+     "withSha": "c4e845ffc7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball beneath a table; B shows a ball on top of a box."
+    },
+    {
+     "with": "voc:A1:über",
+     "round": 1,
+     "sha": "a9349434e8",
+     "withSha": "7fa5dbd42f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: ball above the table; B: ball beneath the tabletop."
+    },
+    {
+     "with": "voc:A1:der Tisch",
+     "round": 1,
+     "sha": "a9349434e8",
+     "withSha": "644ac2f745",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: just a table; B: ball under the table."
+    }
+   ]
+  },
+  "voc:A1:über": {
+   "status": "passed",
+   "sha": "7fa5dbd42f",
+   "bytes": 793,
+   "pencil": "camel",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "7fa5dbd42f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "over",
+     "alt": [
+      "above",
+      "ball over table"
+     ],
+     "de": "über",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Ball",
+     "round": 1,
+     "sha": "7fa5dbd42f",
+     "withSha": "5376313e0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a ball alone. B shows a ball above a table."
+    },
+    {
+     "with": "voc:A1:auf",
+     "round": 1,
+     "sha": "7fa5dbd42f",
+     "withSha": "c4e845ffc7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: ball floats above table with a gap; B: ball rests on top of box."
+    },
+    {
+     "with": "voc:A1:unter",
+     "round": 1,
+     "sha": "7fa5dbd42f",
+     "withSha": "a9349434e8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: ball above the table; B: ball beneath the tabletop."
+    }
+   ]
+  },
+  "voc:A1:links": {
+   "status": "passed",
+   "sha": "5fb9d1027e",
+   "bytes": 2378,
+   "pencil": "sky",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "5fb9d1027e",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "left",
+     "alt": [
+      "to the left",
+      "pointing"
+     ],
+     "de": "links",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:rechts",
+     "round": 1,
+     "sha": "5fb9d1027e",
+     "withSha": "9a2b30d04b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: arrow and arm point to the left of the picture; B: both point right."
+    },
+    {
+     "with": "voc:A1:abbiegen",
+     "round": 1,
+     "sha": "5fb9d1027e",
+     "withSha": "faf4ab6797",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: person pointing left with arrow; B: car turning at a junction onto a side road."
+    }
+   ]
+  },
+  "voc:A1:rechts": {
+   "status": "passed",
+   "sha": "9a2b30d04b",
+   "bytes": 2395,
+   "pencil": "sky",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "9a2b30d04b",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "right",
+     "alt": [
+      "pointing",
+      "that way"
+     ],
+     "de": "rechts",
+     "pass": true,
+     "article": null
+    },
+    {
+     "sha": "9a2b30d04b",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "right",
+     "alt": [
+      "pointing",
+      "direction"
+     ],
+     "de": "rechts",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:links",
+     "round": 1,
+     "sha": "9a2b30d04b",
+     "withSha": "5fb9d1027e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: arrow and arm point to the left of the picture; B: both point right."
+    }
+   ]
+  },
+  "voc:A1:die Nacht": {
+   "status": "passed",
+   "sha": "7ae26872d3",
+   "bytes": 3136,
+   "pencil": "graphite",
+   "share": 0.96,
+   "tries": [
+    {
+     "sha": "7ae26872d3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "night",
+     "alt": [
+      "night sky",
+      "evening"
+     ],
+     "de": "die Nacht",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Mond",
+     "round": 4,
+     "sha": "7ae26872d3",
+     "withSha": "10e2c36a9e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a crescent moon alone; B is a night scene with houses, stars and a moon."
+    },
+    {
+     "with": "voc:A1:der Stern",
+     "round": 4,
+     "sha": "7ae26872d3",
+     "withSha": "518f4f8f18",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single large star; B is a night town scene."
+    },
+    {
+     "with": "voc:A1:der Himmel",
+     "round": 4,
+     "sha": "7ae26872d3",
+     "withSha": "61e99d82cb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a daytime blue sky with clouds and birds; B is a dark sky with a moon and stars over houses."
+    }
+   ]
+  },
+  "voc:A1:die Jahreszeit": {
+   "status": "passed",
+   "sha": "d6035eeca0",
+   "bytes": 2316,
+   "pencil": "ochre",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "d6035eeca0",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "seasons",
+     "alt": [
+      "year",
+      "tree through the year"
+     ],
+     "de": "das Jahr",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sommer",
+     "round": 4,
+     "sha": "d6035eeca0",
+     "withSha": "705da0d268",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a set of summer items (sun, ice cream, sunglasses, ball); B shows a tree through four seasons, which fits the general word for season."
+    },
+    {
+     "with": "voc:A1:der Herbst",
+     "round": 4,
+     "sha": "d6035eeca0",
+     "withSha": "9683698e91",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is one tree with orange foliage and falling leaves; B is four panels of one tree through the year."
+    },
+    {
+     "with": "voc:A1:der Winter",
+     "round": 4,
+     "sha": "d6035eeca0",
+     "withSha": "325ef430e1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows snowflake, snowman, sled and mittens; B shows the four-panel tree cycle."
+    },
+    {
+     "with": "voc:A1:der Baum",
+     "round": 1,
+     "sha": "d6035eeca0",
+     "withSha": "003a8ebab1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: a single tree; B: the same tree in four panels, blossom, green, autumn, bare."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,924 @@
+{
+ "chunk": "money-1",
+ "words": {
+  "voc:A1:zahlen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Paying is bezahlen, the same act."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kaufen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Buying is shopping or paying: einkaufen, bezahlen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:verkaufen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Selling is a stall-holder with a customer, which a tester names as the market."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Einkauf": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Shopping, as a noun, is the act: einkaufen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Preis": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A price is figures on a tag."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gramm": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A unit of measure is a figure on a scale."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Pfund": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A unit of measure is a figure on a scale."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Liter": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A unit of measure is a figure on a scale."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Kilo": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A unit of measure is a figure on a scale."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Stück": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A piece is a piece of anything, which a tester names as the thing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Packung": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A packet is a box: die Schachtel."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Einkaufszettel": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A shopping list is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Einkaufsliste": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A shopping list is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Größe": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A size is a figure on a label."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:günstig": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Good value is a price, which is figures."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Konto": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:überweisen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Produkt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Angebot": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Rabatt": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A discount and a special offer are figures on a sign."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Angebot (Laden)": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A discount and a special offer are figures on a sign."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Euro": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A currency is its sign and the figures on its coins."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Cent": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A currency is its sign and the figures on its coins."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Prospekt": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A brochure is print."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kunde": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A customer is one only beside the shop."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Laden": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A shop is das Geschäft, drawn already."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Halle": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A hall is a big room, which a tester names as a room or a gym."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Oktoberfest": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The Oktoberfest is beer and pretzels, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Geld": {
+   "status": "passed",
+   "sha": "0703c0c722",
+   "bytes": 1706,
+   "pencil": "leaf",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "0703c0c722",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "money",
+     "alt": [
+      "cash",
+      "banknotes"
+     ],
+     "de": "das Geld",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:bezahlen",
+     "round": 1,
+     "sha": "0703c0c722",
+     "withSha": "17c5740d87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows banknotes and coins; B shows paying at a card terminal."
+    }
+   ]
+  },
+  "voc:A1:die Kreditkarte": {
+   "status": "passed",
+   "sha": "d8edde1844",
+   "bytes": 1905,
+   "pencil": "sky",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "d8edde1844",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "credit card",
+     "alt": [
+      "bank card",
+      "card"
+     ],
+     "de": "die Karte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:bezahlen",
+     "round": 1,
+     "sha": "d8edde1844",
+     "withSha": "17c5740d87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a card held to a payment terminal; B is just the card."
+    },
+    {
+     "with": "voc:A1:die Karte",
+     "round": 1,
+     "sha": "d8edde1844",
+     "withSha": "2f5bd9dd54",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is playing cards; B is a bank card with a chip and contactless symbol."
+    }
+   ]
+  },
+  "voc:A1:die Kasse": {
+   "status": "passed",
+   "sha": "f0639a739d",
+   "bytes": 1727,
+   "pencil": "graphite",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "f0639a739d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "cash register",
+     "alt": [
+      "till",
+      "checkout"
+     ],
+     "de": "die Kasse",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Automat",
+     "round": 1,
+     "sha": "f0639a739d",
+     "withSha": "67407c67e3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a vending machine with bottles and a coin slot; B is a till with keys, a display and coins."
+    },
+    {
+     "with": "voc:A1:der Kassierer",
+     "round": 1,
+     "sha": "f0639a739d",
+     "withSha": "3befd7ebcc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person at a counter with a register; B is the register alone."
+    }
+   ]
+  },
+  "voc:A1:die Dose": {
+   "status": "passed",
+   "sha": "c591a3d27c",
+   "bytes": 741,
+   "pencil": "graphite",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "c591a3d27c",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "can",
+     "alt": [
+      "tin",
+      "battery"
+     ],
+     "de": "die Dose",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Flasche",
+     "round": 1,
+     "sha": "c591a3d27c",
+     "withSha": "dcb02998b1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cylindrical can with a pull-tab; B is a green bottle with a swing-top."
+    }
+   ]
+  },
+  "voc:A1:die Tüte": {
+   "status": "passed",
+   "sha": "c5faa51189",
+   "bytes": 628,
+   "pencil": "camel",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "c5faa51189",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "paper bag",
+     "alt": [
+      "bag",
+      "carrier bag"
+     ],
+     "de": "die Tüte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Tasche",
+     "round": 1,
+     "sha": "c5faa51189",
+     "withSha": "57dab70f57",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a handled shopping bag with a baguette; B is a plain paper bag with a crimped top."
+    }
+   ]
+  },
+  "voc:A1:die Schachtel": {
+   "status": "passed",
+   "sha": "8092bd64c2",
+   "bytes": 512,
+   "pencil": "camel",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "8092bd64c2",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "box",
+     "alt": [
+      "chest",
+      "crate"
+     ],
+     "de": "die Kiste",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:in",
+     "round": 1,
+     "sha": "8092bd64c2",
+     "withSha": "5f4ca57c2a",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a ball inside an open box, the preposition in. B is an open box alone, the object."
+    },
+    {
+     "with": "voc:A1:auf",
+     "round": 1,
+     "sha": "8092bd64c2",
+     "withSha": "c4e845ffc7",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a box alone; B has a ball sitting on top of the box."
+    },
+    {
+     "with": "voc:A1:das Geschenk",
+     "round": 1,
+     "sha": "8092bd64c2",
+     "withSha": "0da10684f3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a gift with a ribbon bow; B is a plain cardboard box with an open lid."
+    }
+   ]
+  },
+  "voc:A1:die Lebensmittel": {
+   "status": "passed",
+   "sha": "83c24e5058",
+   "bytes": 1436,
+   "pencil": "camel",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "83c24e5058",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "groceries",
+     "alt": [
+      "food",
+      "shopping"
+     ],
+     "de": "die Lebensmittel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:einkaufen",
+     "round": 1,
+     "sha": "83c24e5058",
+     "withSha": "3f41193ba7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person pushing a cart with food; B is a still life of milk, bread, cheese and an apple."
+    }
+   ]
+  },
+  "voc:A1:der Automat": {
+   "status": "passed",
+   "sha": "67407c67e3",
+   "bytes": 1070,
+   "pencil": "coral",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "67407c67e3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "vending machine",
+     "alt": [
+      "drinks machine",
+      "dispenser"
+     ],
+     "de": "der Automat",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kasse",
+     "round": 1,
+     "sha": "67407c67e3",
+     "withSha": "f0639a739d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a vending machine with bottles and a coin slot; B is a till with keys, a display and coins."
+    }
+   ]
+  },
+  "voc:A1:der Kiosk": {
+   "status": "passed",
+   "sha": "645f9d19cb",
+   "bytes": 2302,
+   "pencil": "camel",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "3709e5bd07",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "shop",
+     "alt": [
+      "kiosk",
+      "store"
+     ],
+     "de": "der Laden",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "645f9d19cb",
+     "round": 2,
+     "date": "2026-12-21",
+     "en": "kiosk",
+     "alt": [
+      "stall",
+      "booth"
+     ],
+     "de": "der Kiosk",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Geschäft",
+     "round": 1,
+     "sha": "3709e5bd07",
+     "withSha": "6ef1a61f87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small booth with newspapers and magazines; B is the shopfront with a door and window display."
+    },
+    {
+     "with": "voc:A1:das Geschäft",
+     "round": 2,
+     "sha": "645f9d19cb",
+     "withSha": "6ef1a61f87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small booth with a vendor and newspapers; B is a shop front with a striped awning and a display window of goods."
+    },
+    {
+     "with": "voc:A1:die Zeitung",
+     "round": 2,
+     "sha": "645f9d19cb",
+     "withSha": "a063c3dd0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stall with a vendor; B is a newspaper page with a headline and a photo."
+    },
+    {
+     "with": "voc:A1:die Zeitung",
+     "round": 1,
+     "sha": "3709e5bd07",
+     "withSha": "a063c3dd0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small striped-awning stand with papers on display; B is a newspaper page."
+    }
+   ]
+  },
+  "voc:A1:der Supermarkt": {
+   "status": "passed",
+   "sha": "dfcedb3ccb",
+   "bytes": 3840,
+   "pencil": "ochre",
+   "share": 0.38,
+   "tries": [
+    {
+     "sha": "dfcedb3ccb",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "supermarket",
+     "alt": [
+      "grocery store",
+      "shopping cart"
+     ],
+     "de": "der Supermarkt",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:einkaufen",
+     "round": 1,
+     "sha": "dfcedb3ccb",
+     "withSha": "3f41193ba7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person pushing a cart (activity); B is a shelf aisle with a cart (place)."
+    },
+    {
+     "with": "voc:A1:das Geschäft",
+     "round": 1,
+     "sha": "dfcedb3ccb",
+     "withSha": "6ef1a61f87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small shop with an awning and goods in the window; B is stocked supermarket shelves with a cart."
+    },
+    {
+     "with": "voc:A1:der Kassierer",
+     "round": 1,
+     "sha": "dfcedb3ccb",
+     "withSha": "3befd7ebcc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person behind a checkout counter; B is shelves of goods with a shopping cart."
+    }
+   ]
+  },
+  "voc:A1:der Markt": {
+   "status": "passed",
+   "sha": "a15de94525",
+   "bytes": 2257,
+   "pencil": "camel",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "a15de94525",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "market",
+     "alt": [
+      "market stalls",
+      "stands"
+     ],
+     "de": "der Markt",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Geschäft",
+     "round": 1,
+     "sha": "a15de94525",
+     "withSha": "6ef1a61f87",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a storefront with a door and window; B is open market stalls with produce crates."
+    }
+   ]
+  },
+  "voc:A1:das Restaurant": {
+   "status": "passed",
+   "sha": "e2d2617017",
+   "bytes": 838,
+   "pencil": "sky",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "e2d2617017",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "restaurant",
+     "alt": [
+      "dinner",
+      "table setting"
+     ],
+     "de": "das Restaurant",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Café",
+     "round": 1,
+     "sha": "e2d2617017",
+     "withSha": "e151bf0002",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has an awning, a small table, a coffee cup and a chair. B shows a cloche, fork, wine glass and a tablecloth, a formal meal."
+    },
+    {
+     "with": "voc:A1:die Kellnerin",
+     "round": 1,
+     "sha": "e2d2617017",
+     "withSha": "0237ee49e4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person carrying a tray with a drink; B is a table setting with a cloche and wine glass."
+    }
+   ]
+  },
+  "voc:A1:das Café": {
+   "status": "passed",
+   "sha": "e151bf0002",
+   "bytes": 1370,
+   "pencil": "coral",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "e151bf0002",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "cafe",
+     "alt": [
+      "coffee shop",
+      "terrace"
+     ],
+     "de": "das Café",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kaffee",
+     "round": 1,
+     "sha": "e151bf0002",
+     "withSha": "5107051acf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a steaming cup of coffee; B is an awning-covered café with a table, cup and cake."
+    },
+    {
+     "with": "voc:A1:das Restaurant",
+     "round": 1,
+     "sha": "e151bf0002",
+     "withSha": "e2d2617017",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has an awning, a small table, a coffee cup and a chair. B shows a cloche, fork, wine glass and a tablecloth, a formal meal."
+    },
+    {
+     "with": "voc:A1:die Gartenmöbel",
+     "round": 1,
+     "sha": "e151bf0002",
+     "withSha": "4c047a6db3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a patio table, chairs and parasol on grass; B has an awning and a coffee cup with cake on a table."
+    }
+   ]
+  },
+  "voc:A1:die Polizei": {
+   "status": "passed",
+   "sha": "87151cc09b",
+   "bytes": 1116,
+   "pencil": "sky",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "87151cc09b",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "police car",
+     "alt": [
+      "taxi",
+      "car"
+     ],
+     "de": "das Polizeiauto",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Auto",
+     "round": 1,
+     "sha": "87151cc09b",
+     "withSha": "4a822558ed",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a car with a flashing light on the roof, a police car; A is a plain car."
+    }
+   ]
+  },
+  "voc:A1:einkaufen": {
+   "status": "passed",
+   "sha": "3f41193ba7",
+   "bytes": 2488,
+   "pencil": "camel",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "3f41193ba7",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "shopping cart",
+     "alt": [
+      "shopping",
+      "supermarket"
+     ],
+     "de": "der Einkaufswagen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Lebensmittel",
+     "round": 1,
+     "sha": "3f41193ba7",
+     "withSha": "83c24e5058",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person pushing a cart with food; B is a still life of milk, bread, cheese and an apple."
+    },
+    {
+     "with": "voc:A1:der Supermarkt",
+     "round": 1,
+     "sha": "3f41193ba7",
+     "withSha": "dfcedb3ccb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person pushing a cart (activity); B is a shelf aisle with a cart (place)."
+    }
+   ]
+  },
+  "voc:A1:bezahlen": {
+   "status": "passed",
+   "sha": "17c5740d87",
+   "bytes": 1990,
+   "pencil": "graphite",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "17c5740d87",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "card payment",
+     "alt": [
+      "card reader",
+      "credit card"
+     ],
+     "de": "die Kartenzahlung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kreditkarte",
+     "round": 1,
+     "sha": "17c5740d87",
+     "withSha": "d8edde1844",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a card held to a payment terminal; B is just the card."
+    },
+    {
+     "with": "voc:A1:das Geld",
+     "round": 1,
+     "sha": "17c5740d87",
+     "withSha": "0703c0c722",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows banknotes and coins; B shows paying at a card terminal."
+    }
+   ]
+  }
+ }
+}

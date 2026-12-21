@@ -1,0 +1,186 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A preposition passes on its own sense: inside is innen and drinnen (A2), in between dazwischen (A2), behind hinter (A2), next to neben (A2), below unten, above oben, at night nachts (A2), each an equal span and accepted. In front of it is davor and under it darunter, longer spans, and they fail. A ball, a box, a table, a person, an arrow, a moon, a house or a tree is never accepted.",
+  "voc:A1:auf": {
+    "en": [
+      "on",
+      "on top",
+      "on top of",
+      "onto",
+      "upon",
+      "on the box",
+      "on top of the box"
+    ],
+    "de": [
+      "auf",
+      "oben auf"
+    ]
+  },
+  "voc:A1:in": {
+    "en": [
+      "in",
+      "inside",
+      "into",
+      "in the box",
+      "inside the box",
+      "within"
+    ],
+    "de": [
+      "in",
+      "drin",
+      "drinnen",
+      "hinein"
+    ]
+  },
+  "voc:A1:zwischen": {
+    "en": [
+      "between",
+      "in between",
+      "between the boxes",
+      "between two boxes"
+    ],
+    "de": [
+      "zwischen",
+      "dazwischen"
+    ]
+  },
+  "voc:A1:hinten": {
+    "en": [
+      "behind",
+      "at the back",
+      "in the back",
+      "hidden behind",
+      "behind the box"
+    ],
+    "de": [
+      "hinten",
+      "hinter",
+      "dahinter"
+    ]
+  },
+  "voc:A1:vor": {
+    "en": [
+      "in front of",
+      "in front",
+      "before",
+      "in front of the box",
+      "ahead of"
+    ],
+    "de": [
+      "vor",
+      "vorne",
+      "davor"
+    ]
+  },
+  "voc:A1:daneben": {
+    "en": [
+      "next to",
+      "beside",
+      "next to it",
+      "beside it",
+      "by",
+      "alongside",
+      "next to the box",
+      "beside the box"
+    ],
+    "de": [
+      "daneben",
+      "neben",
+      "nebenan"
+    ]
+  },
+  "voc:A1:unter": {
+    "en": [
+      "under",
+      "underneath",
+      "beneath",
+      "below",
+      "under the table",
+      "underneath the table"
+    ],
+    "de": [
+      "unter",
+      "darunter",
+      "unten"
+    ]
+  },
+  "voc:A1:über": {
+    "en": [
+      "over",
+      "above",
+      "over the table",
+      "above the table",
+      "overhead"
+    ],
+    "de": [
+      "über",
+      "darüber",
+      "oben"
+    ]
+  },
+  "voc:A1:links": {
+    "en": [
+      "left",
+      "to the left",
+      "on the left",
+      "pointing left",
+      "go left",
+      "turn left",
+      "leftward",
+      "left side"
+    ],
+    "de": [
+      "links",
+      "nach links"
+    ]
+  },
+  "voc:A1:rechts": {
+    "en": [
+      "right",
+      "to the right",
+      "on the right",
+      "pointing right",
+      "go right",
+      "turn right",
+      "rightward",
+      "right side"
+    ],
+    "de": [
+      "rechts",
+      "nach rechts"
+    ]
+  },
+  "voc:A1:die Nacht": {
+    "en": [
+      "night",
+      "nighttime",
+      "night time",
+      "at night",
+      "night sky",
+      "the night",
+      "night in town",
+      "night scene"
+    ],
+    "de": [
+      "Nacht",
+      "nachts",
+      "Nachthimmel"
+    ]
+  },
+  "voc:A1:die Jahreszeit": {
+    "en": [
+      "seasons",
+      "season",
+      "four seasons",
+      "the four seasons",
+      "the seasons",
+      "seasons of the year",
+      "changing seasons",
+      "time of year"
+    ],
+    "de": [
+      "Jahreszeit",
+      "Jahreszeiten",
+      "die vier Jahreszeiten"
+    ]
+  }
+}

@@ -1,0 +1,553 @@
+{
+ "chunk": "sport-1",
+ "words": {
+  "voc:A1:das Team": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The same picture as die Mannschaft; das Team is the word for a team at work too."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gewinnen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Winning is the winner on the podium: der Sieger."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Sieg": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Winning is the winner on the podium: der Sieger."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Training": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Training is the sport itself: der Sport."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:trainieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Training is the sport itself: der Sport."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Spieler": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A player is named for the game: der Fußball, die Mannschaft."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Fan": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A fan is a scarf and a flag, and in English the word is also a machine that blows air."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Rekord": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A record is a number."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Spiel": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A game is a board game or a match: each is its own word."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:joggen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Jogging is running, which a tester names: laufen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Fahrradtour": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A bike tour is a cyclist, which a tester names: das Fahrrad, Rad fahren."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Ziel": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A goal is a target, a finish line or a destination; the football goal is das Tor."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Fitnessstudio": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A gym is its machines and weights, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Ball": {
+   "status": "passed",
+   "sha": "5376313e0f",
+   "bytes": 501,
+   "pencil": "coral",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "5376313e0f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "ball",
+     "alt": [
+      "beach ball",
+      "sphere"
+     ],
+     "de": "der Ball",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Fußball",
+     "round": 1,
+     "sha": "5376313e0f",
+     "withSha": "bfb2963d89",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "B has black pentagon panels and grass, which is a soccer ball. A is a generic striped ball."
+    },
+    {
+     "with": "voc:A1:spielen",
+     "round": 1,
+     "sha": "5376313e0f",
+     "withSha": "5be7046add",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a ball alone. B shows two people tossing a ball between them."
+    },
+    {
+     "with": "voc:A1:über",
+     "round": 1,
+     "sha": "5376313e0f",
+     "withSha": "7fa5dbd42f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a ball alone. B shows a ball above a table."
+    }
+   ]
+  },
+  "voc:A1:der Fußball": {
+   "status": "passed",
+   "sha": "bfb2963d89",
+   "bytes": 1367,
+   "pencil": "graphite",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "bfb2963d89",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "football",
+     "alt": [
+      "soccer ball",
+      "soccer"
+     ],
+     "de": "der Fußball",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Ball",
+     "round": 1,
+     "sha": "bfb2963d89",
+     "withSha": "5376313e0f",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "B has black pentagon panels and grass, which is a soccer ball. A is a generic striped ball."
+    },
+    {
+     "with": "voc:A1:der Sport",
+     "round": 1,
+     "sha": "bfb2963d89",
+     "withSha": "e79d272cd0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single football. B is an assortment of sports gear: football, tennis racket and ball, dumbbell."
+    }
+   ]
+  },
+  "voc:A1:schwimmen": {
+   "status": "passed",
+   "sha": "3b07c0a71a",
+   "bytes": 1112,
+   "pencil": "sky",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "3b07c0a71a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "swimming",
+     "alt": [
+      "swimmer",
+      "pool"
+     ],
+     "de": "schwimmen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:tauchen",
+     "round": 1,
+     "sha": "3b07c0a71a",
+     "withSha": "f76c1019d8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a swimmer at the surface doing a crawl stroke. B shows a scuba diver underwater with bubbles."
+    },
+    {
+     "with": "voc:A1:das Schwimmbad",
+     "round": 1,
+     "sha": "3b07c0a71a",
+     "withSha": "9b03a6e6d0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person swimming; B shows a pool with lane lines and a ladder."
+    }
+   ]
+  },
+  "voc:A1:wandern (Freizeit)": {
+   "status": "passed",
+   "sha": "d42e8bb713",
+   "bytes": 2035,
+   "pencil": "leaf",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "d42e8bb713",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "hiking",
+     "alt": [
+      "hiker",
+      "walk"
+     ],
+     "de": "wandern",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:laufen",
+     "round": 1,
+     "sha": "d42e8bb713",
+     "withSha": "79566786b0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person running with speed lines. B shows a hiker with a backpack, hat and pole on a hill."
+    }
+   ]
+  },
+  "voc:A1:reiten": {
+   "status": "passed",
+   "sha": "1537a88e56",
+   "bytes": 3436,
+   "pencil": "camel",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "1537a88e56",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "horse riding",
+     "alt": [
+      "rider",
+      "horse"
+     ],
+     "de": "reiten",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Pferd",
+     "round": 1,
+     "sha": "1537a88e56",
+     "withSha": "955c7dc9f0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a rider with reins on the horse; B is the horse alone."
+    }
+   ]
+  },
+  "voc:A1:rudern": {
+   "status": "passed",
+   "sha": "c113fe5e8b",
+   "bytes": 2154,
+   "pencil": "brown",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "c113fe5e8b",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "rowing",
+     "alt": [
+      "boat",
+      "row boat"
+     ],
+     "de": "rudern",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Schiff",
+     "round": 1,
+     "sha": "c113fe5e8b",
+     "withSha": "e84fa52314",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person in a small boat with an oar. B shows a large ship with a funnel."
+    }
+   ]
+  },
+  "voc:A1:tauchen": {
+   "status": "passed",
+   "sha": "f76c1019d8",
+   "bytes": 2456,
+   "pencil": "sky",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "f76c1019d8",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "diving",
+     "alt": [
+      "scuba diver",
+      "swimming"
+     ],
+     "de": "tauchen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:schwimmen",
+     "round": 1,
+     "sha": "f76c1019d8",
+     "withSha": "3b07c0a71a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a swimmer at the surface doing a crawl stroke. B shows a scuba diver underwater with bubbles."
+    }
+   ]
+  },
+  "voc:A1:turnen": {
+   "status": "passed",
+   "sha": "18c59c38ee",
+   "bytes": 1649,
+   "pencil": "sky",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "18c59c38ee",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "handstand",
+     "alt": [
+      "gymnastics",
+      "yoga"
+     ],
+     "de": "der Handstand",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:der Sport": {
+   "status": "passed",
+   "sha": "e79d272cd0",
+   "bytes": 1811,
+   "pencil": "graphite",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "e79d272cd0",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "sports equipment",
+     "alt": [
+      "sport",
+      "gym"
+     ],
+     "de": "der Sport",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Fußball",
+     "round": 1,
+     "sha": "e79d272cd0",
+     "withSha": "bfb2963d89",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single football. B is an assortment of sports gear: football, tennis racket and ball, dumbbell."
+    }
+   ]
+  },
+  "voc:A1:die Mannschaft": {
+   "status": "passed",
+   "sha": "cdd896745f",
+   "bytes": 5668,
+   "pencil": "coral",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "cdd896745f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "team",
+     "alt": [
+      "football players",
+      "soccer team"
+     ],
+     "de": "die Mannschaft",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Leute",
+     "round": 2,
+     "sha": "cdd896745f",
+     "withSha": "eb4d3d2681",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows matching orange shirts and a football; B shows a mixed group in different clothes."
+    },
+    {
+     "with": "voc:A1:der Sieger",
+     "round": 1,
+     "sha": "cdd896745f",
+     "withSha": "3d57d2e486",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person on a podium with a medal and raised arms. B shows a group of three in matching shirts with a football."
+    }
+   ]
+  },
+  "voc:A1:der Sieger": {
+   "status": "passed",
+   "sha": "3d57d2e486",
+   "bytes": 2781,
+   "pencil": "coral",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "3d57d2e486",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "winner",
+     "alt": [
+      "podium",
+      "champion"
+     ],
+     "de": "der Sieger",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Mannschaft",
+     "round": 1,
+     "sha": "3d57d2e486",
+     "withSha": "cdd896745f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person on a podium with a medal and raised arms. B shows a group of three in matching shirts with a football."
+    }
+   ]
+  },
+  "voc:A1:spielen": {
+   "status": "passed",
+   "sha": "5be7046add",
+   "bytes": 4177,
+   "pencil": "coral",
+   "share": 0.41,
+   "tries": [
+    {
+     "sha": "5be7046add",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "playing catch",
+     "alt": [
+      "throw",
+      "ball game"
+     ],
+     "de": "werfen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Ball",
+     "round": 1,
+     "sha": "5be7046add",
+     "withSha": "5376313e0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a ball alone. B shows two people tossing a ball between them."
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,158 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A birthday cake is der Geburtstag (a cake alone is der Kuchen). Cheers and a toast name anstoßen (prost is its own card, and names the same act). A mirror ball names die Disco, which is the club it hangs in. A drawing names malen, whose en is to paint, draw. A cake is der Kuchen, a celebration das Fest or die Feier, a bride die Braut, a couple das Paar, a basket der Korb, champagne der Champagner, a glass das Glas, wine der Wein, a canvas die Leinwand, art die Kunst, a painter der Maler, a bench or a bank die Bank, a theatre das Theater.",
+  "voc:A1:der Geburtstag": {
+    "en": [
+      "birthday",
+      "birthday cake",
+      "happy birthday",
+      "birthday party",
+      "birthday celebration"
+    ],
+    "de": [
+      "Geburtstag",
+      "Geburtstagskuchen",
+      "Geburtstagstorte",
+      "Geburtstagsfeier"
+    ]
+  },
+  "voc:A1:das Geschenk": {
+    "en": [
+      "present",
+      "gift",
+      "gift box",
+      "present box",
+      "wrapped gift",
+      "wrapped present",
+      "birthday present",
+      "christmas present"
+    ],
+    "de": [
+      "Geschenk",
+      "Geschenkbox",
+      "Geschenkpaket"
+    ]
+  },
+  "voc:A1:die Hochzeit": {
+    "en": [
+      "wedding",
+      "wedding couple",
+      "bride and groom",
+      "marriage",
+      "wedding day",
+      "newlyweds",
+      "getting married"
+    ],
+    "de": [
+      "Hochzeit",
+      "Brautpaar",
+      "Hochzeitspaar"
+    ]
+  },
+  "voc:A1:die Party": {
+    "en": [
+      "party",
+      "party decorations",
+      "party decoration",
+      "house party",
+      "party time"
+    ],
+    "de": [
+      "Party",
+      "Fete"
+    ]
+  },
+  "voc:A1:anstoßen": {
+    "en": [
+      "toast",
+      "toasting",
+      "cheers",
+      "clinking glasses",
+      "clink glasses",
+      "clinking",
+      "making a toast",
+      "raise a glass"
+    ],
+    "de": [
+      "anstoßen",
+      "Prost",
+      "zuprosten"
+    ]
+  },
+  "voc:A1:das Picknick": {
+    "en": [
+      "picnic",
+      "picnic basket",
+      "picnic blanket"
+    ],
+    "de": [
+      "Picknick",
+      "Picknickkorb"
+    ]
+  },
+  "voc:A1:tanzen": {
+    "en": [
+      "dance",
+      "dancing",
+      "to dance",
+      "dancing woman",
+      "woman dancing",
+      "girl dancing"
+    ],
+    "de": [
+      "tanzen",
+      "Tanz"
+    ],
+    "not": [
+      "dancer",
+      "dancers"
+    ]
+  },
+  "voc:A1:die Disco": {
+    "en": [
+      "disco",
+      "disco ball",
+      "mirror ball",
+      "nightclub",
+      "club",
+      "disco light",
+      "disco lights",
+      "discotheque"
+    ],
+    "de": [
+      "Disco",
+      "Disko",
+      "Diskothek",
+      "Discokugel",
+      "Diskokugel"
+    ]
+  },
+  "voc:A1:malen": {
+    "en": [
+      "painting",
+      "paint",
+      "to paint",
+      "drawing",
+      "draw",
+      "to draw"
+    ],
+    "de": [
+      "malen",
+      "Malen",
+      "zeichnen"
+    ],
+    "not": [
+      "painter",
+      "painters"
+    ]
+  },
+  "voc:A1:das Museum": {
+    "en": [
+      "museum",
+      "art museum",
+      "museum building"
+    ],
+    "de": [
+      "Museum"
+    ]
+  }
+}

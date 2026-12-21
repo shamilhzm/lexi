@@ -1,0 +1,454 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against objects-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "00ca16aeca": "voc:A1:der Kugelschreiber",
+  "077586d6ef": "voc:A1:die Kinokarte",
+  "0a47ee81be": "voc:A1:das Papier",
+  "16a6ba61b6": "voc:A1:die Lampe",
+  "1887b28241": "voc:A1:das Buch",
+  "2d45ec1643": "voc:A1:das Kino",
+  "2f5bd9dd54": "voc:A1:die Karte",
+  "33a44d7450": "voc:A1:das Foto",
+  "3709e5bd07": "voc:A1:der Kiosk",
+  "540fef6d66": "voc:A1:der Brief",
+  "55078e7f1d": "voc:A1:der Kalender",
+  "55536f6b19": "voc:A1:der Radiergummi",
+  "6374193dbb": "voc:A1:denken",
+  "645f9d19cb": "voc:A1:der Kiosk",
+  "6f2976b5cf": "voc:A1:tanzen",
+  "73fc08ece3": "voc:A1:die Musik",
+  "9204f33414": "voc:A1:der Bleistift",
+  "a063c3dd0f": "voc:A1:die Zeitung",
+  "afb3fe609c": "voc:A1:das Heft",
+  "b61fdb839d": "voc:A1:das Radio",
+  "bb40975795": "voc:A1:schreiben",
+  "d465f46fc4": "voc:A1:die Postkarte",
+  "d8edde1844": "voc:A1:die Kreditkarte",
+  "de55936a64": "voc:A1:die Briefmarke",
+  "e78099c21f": "voc:A1:die Idee",
+  "ef3170428a": "voc:A1:das Heft",
+  "f93c27d2f9": "voc:A1:der Film",
+  "fbeeb4d4f1": "voc:A1:hören"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T15",
+   "model": "sonnet",
+   "replies": {
+    "00ca16aeca": {
+     "en": "pen",
+     "alt": [
+      "ballpoint",
+      "writing"
+     ],
+     "de": "der Kugelschreiber"
+    },
+    "2f5bd9dd54": {
+     "en": "playing cards",
+     "alt": [
+      "cards",
+      "card game"
+     ],
+     "de": "die Spielkarten"
+    },
+    "55078e7f1d": {
+     "en": "calendar",
+     "alt": [
+      "date",
+      "schedule"
+     ],
+     "de": "der Kalender"
+    },
+    "73fc08ece3": {
+     "en": "music",
+     "alt": [
+      "sheet music",
+      "notes"
+     ],
+     "de": "die Musik"
+    },
+    "de55936a64": {
+     "en": "stamp",
+     "alt": [
+      "postage stamp",
+      "postmark"
+     ],
+     "de": "die Briefmarke"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T16",
+   "model": "sonnet",
+   "replies": {
+    "0a47ee81be": {
+     "en": "papers",
+     "alt": [
+      "documents",
+      "sheets"
+     ],
+     "de": "die Papiere"
+    },
+    "540fef6d66": {
+     "en": "letter",
+     "alt": [
+      "envelope",
+      "mail"
+     ],
+     "de": "der Brief"
+    },
+    "55536f6b19": {
+     "en": "eraser",
+     "alt": [
+      "rubber",
+      "block"
+     ],
+     "de": "der Radiergummi"
+    },
+    "b61fdb839d": {
+     "en": "radio",
+     "alt": [
+      "boombox",
+      "stereo"
+     ],
+     "de": "das Radio"
+    },
+    "e78099c21f": {
+     "en": "idea",
+     "alt": [
+      "inspiration",
+      "light bulb"
+     ],
+     "de": "die Idee"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T17",
+   "model": "sonnet",
+   "replies": {
+    "9204f33414": {
+     "en": "pencil",
+     "alt": [
+      "writing",
+      "draw"
+     ],
+     "de": "der Bleistift"
+    },
+    "a063c3dd0f": {
+     "en": "newspaper",
+     "alt": [
+      "news",
+      "magazine"
+     ],
+     "de": "die Zeitung"
+    },
+    "afb3fe609c": {
+     "en": "book",
+     "alt": [
+      "notebook",
+      "diary"
+     ],
+     "de": "das Buch"
+    },
+    "d465f46fc4": {
+     "en": "postcard",
+     "alt": [
+      "card",
+      "letter"
+     ],
+     "de": "die Postkarte"
+    },
+    "f93c27d2f9": {
+     "en": "film",
+     "alt": [
+      "movie",
+      "film reel"
+     ],
+     "de": "der Film"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P8",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "00ca16aeca",
+     "B": "9204f33414",
+     "reply": {
+      "A": "ballpoint pen (der Kugelschreiber)",
+      "B": "pencil (der Bleistift)",
+      "confidence": "sure",
+      "why": "A is a blue clicker pen with a pocket clip. B is a wooden pencil with an eraser."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P9",
+   "model": "sonnet",
+   "tests": {
+    "p2": {
+     "A": "55536f6b19",
+     "B": "9204f33414",
+     "reply": {
+      "A": "eraser (der Radiergummi)",
+      "B": "pencil (der Bleistift)",
+      "confidence": "sure",
+      "why": "A is a pink/blue rubber block with crumbs; B is a pencil with a pink eraser end and a line."
+     }
+    },
+    "p3": {
+     "A": "1887b28241",
+     "B": "afb3fe609c",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "exercise book (das Heft)",
+      "confidence": "fairly sure",
+      "why": "A is a closed hardcover with a bookmark; B is an open ruled notebook with margin lines and handwriting."
+     }
+    },
+    "p4": {
+     "A": "0a47ee81be",
+     "B": "afb3fe609c",
+     "reply": {
+      "A": "paper (das Papier)",
+      "B": "exercise book (das Heft)",
+      "confidence": "sure",
+      "why": "A is a stack of blank sheets; B is a ruled open notebook."
+     }
+    },
+    "p5": {
+     "A": "540fef6d66",
+     "B": "de55936a64",
+     "reply": {
+      "A": "letter (der Brief)",
+      "B": "stamp (die Briefmarke)",
+      "confidence": "sure",
+      "why": "A is an envelope with a letter sticking out; B is a perforated stamp with a postmark."
+     }
+    },
+    "p6": {
+     "A": "d465f46fc4",
+     "B": "de55936a64",
+     "reply": {
+      "A": "postcard (die Postkarte)",
+      "B": "stamp (die Briefmarke)",
+      "confidence": "sure",
+      "why": "A shows a postcard with a picture and an address side; B is a single stamp with a postmark."
+     }
+    },
+    "p8": {
+     "A": "1887b28241",
+     "B": "a063c3dd0f",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "newspaper (die Zeitung)",
+      "confidence": "sure",
+      "why": "A is a closed bound book with a bookmark; B is a newspaper page with headline, columns and photo."
+     }
+    },
+    "p9": {
+     "A": "2d45ec1643",
+     "B": "f93c27d2f9",
+     "reply": {
+      "A": "cinema (das Kino)",
+      "B": "film (der Film)",
+      "confidence": "sure",
+      "why": "A shows a screen, seats and an audience; B shows a film reel and filmstrip."
+     }
+    },
+    "p10": {
+     "A": "73fc08ece3",
+     "B": "b61fdb839d",
+     "reply": {
+      "A": "music (die Musik)",
+      "B": "radio (das Radio)",
+      "confidence": "sure",
+      "why": "A is a music staff with notes; B is a radio with an antenna, dial and sound waves."
+     }
+    },
+    "p13": {
+     "A": "16a6ba61b6",
+     "B": "e78099c21f",
+     "reply": {
+      "A": "lamp (die Lampe)",
+      "B": "idea (die Idee)",
+      "confidence": "sure",
+      "why": "A is a table lamp with a shade; B is a person with a light bulb overhead."
+     }
+    },
+    "p14": {
+     "A": "2f5bd9dd54",
+     "B": "d8edde1844",
+     "reply": {
+      "A": "card (die Karte)",
+      "B": "credit card (die Kreditkarte)",
+      "confidence": "sure",
+      "why": "A is playing cards; B is a bank card with a chip and contactless symbol."
+     }
+    },
+    "p15": {
+     "A": "3709e5bd07",
+     "B": "a063c3dd0f",
+     "reply": {
+      "A": "kiosk (der Kiosk)",
+      "B": "newspaper (die Zeitung)",
+      "confidence": "sure",
+      "why": "A is a small striped-awning stand with papers on display; B is a newspaper page."
+     }
+    },
+    "p16": {
+     "A": "00ca16aeca",
+     "B": "bb40975795",
+     "reply": {
+      "A": "ballpoint pen (der Kugelschreiber)",
+      "B": "to write (schreiben)",
+      "confidence": "sure",
+      "why": "A is a pen object with a squiggle; B shows a hand writing on a page."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P10",
+   "model": "sonnet",
+   "tests": {
+    "p17": {
+     "A": "540fef6d66",
+     "B": "bb40975795",
+     "reply": {
+      "A": "letter (der Brief)",
+      "B": "to write (schreiben)",
+      "confidence": "sure",
+      "why": "A is an envelope with a letter; B is a hand writing with a pen on paper."
+     }
+    },
+    "p18": {
+     "A": "afb3fe609c",
+     "B": "bb40975795",
+     "reply": {
+      "A": "exercise book (das Heft)",
+      "B": "to write (schreiben)",
+      "confidence": "sure",
+      "why": "A is an open ruled notebook; B is a hand with a pen writing."
+     }
+    },
+    "p19": {
+     "A": "73fc08ece3",
+     "B": "fbeeb4d4f1",
+     "reply": {
+      "A": "music (die Musik)",
+      "B": "to hear (hören)",
+      "confidence": "sure",
+      "why": "A shows a staff with notes and a clef; B is a person with a hand at the ear and sound waves."
+     }
+    },
+    "p20": {
+     "A": "6374193dbb",
+     "B": "e78099c21f",
+     "reply": {
+      "A": "to think (denken)",
+      "B": "idea (die Idee)",
+      "confidence": "sure",
+      "why": "A is a person with a thought bubble; B is a lightbulb over a person."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "ef3170428a": {
+     "en": "notebook",
+     "alt": [
+      "exercise book",
+      "book"
+     ],
+     "de": "das Heft"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P17",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1887b28241",
+     "B": "ef3170428a",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "exercise book (das Heft)",
+      "confidence": "sure",
+      "why": "A is a thick hardcover book with a bookmark; B is a thin soft notebook with a label and a squared-grid page."
+     }
+    },
+    "p2": {
+     "A": "0a47ee81be",
+     "B": "ef3170428a",
+     "reply": {
+      "A": "paper (das Papier)",
+      "B": "exercise book (das Heft)",
+      "confidence": "sure",
+      "why": "A is a stack of loose sheets; B is a notebook with a label and a grid page."
+     }
+    },
+    "p4": {
+     "A": "bb40975795",
+     "B": "ef3170428a",
+     "reply": {
+      "A": "to write (schreiben)",
+      "B": "exercise book (das Heft)",
+      "confidence": "sure",
+      "why": "A is a hand with a pen writing on a page; B is a notebook object."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P19",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2f5bd9dd54",
+     "B": "d465f46fc4",
+     "reply": {
+      "A": "card (Karte)",
+      "B": "postcard (Postkarte)",
+      "confidence": "sure",
+      "why": "A shows playing cards. B shows a postcard with a stamp, address lines and a scenic picture."
+     }
+    }
+   }
+  }
+ ]
+}

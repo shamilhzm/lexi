@@ -1,0 +1,279 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A colour passes only on its own name: light blue is hellblau, light grey hellgrau, orange orange, gold golden, each a card of its own, so a longer name fails. Brand new is brandneu (B1), an equal span, and is accepted for neu. Heat is die Hitze (B1), an equal span, and is accepted for heiß. Comfortable is bequem (A2) and is not accepted for gemütlich; shiny and sparkling are not accepted for sauber, because neu sparkles too. A glass, a bottle, a shoe, a plate, a sun, an armchair, a balloon, a ball or a mug is never accepted.",
+  "voc:A1:rot": {
+    "en": [
+      "red",
+      "reds",
+      "red things",
+      "red objects",
+      "all red",
+      "the colour red",
+      "the color red"
+    ],
+    "de": [
+      "rot",
+      "rote Sachen"
+    ]
+  },
+  "voc:A1:blau": {
+    "en": [
+      "blue",
+      "blues",
+      "blue things",
+      "blue objects",
+      "all blue",
+      "the colour blue",
+      "the color blue"
+    ],
+    "de": [
+      "blau",
+      "blaue Sachen"
+    ]
+  },
+  "voc:A1:grün": {
+    "en": [
+      "green",
+      "greens",
+      "green things",
+      "green objects",
+      "all green",
+      "the colour green",
+      "the color green"
+    ],
+    "de": [
+      "grün",
+      "grüne Sachen"
+    ]
+  },
+  "voc:A1:gelb": {
+    "en": [
+      "yellow",
+      "yellows",
+      "yellow things",
+      "yellow objects",
+      "all yellow",
+      "the colour yellow",
+      "the color yellow"
+    ],
+    "de": [
+      "gelb",
+      "gelbe Sachen"
+    ]
+  },
+  "voc:A1:braun": {
+    "en": [
+      "brown",
+      "browns",
+      "brown things",
+      "brown objects",
+      "all brown",
+      "the colour brown",
+      "the color brown"
+    ],
+    "de": [
+      "braun",
+      "braune Sachen"
+    ]
+  },
+  "voc:A1:grau": {
+    "en": [
+      "grey",
+      "gray",
+      "greys",
+      "grays",
+      "grey things",
+      "gray things",
+      "grey objects",
+      "gray objects",
+      "all grey",
+      "all gray",
+      "the colour grey",
+      "the color gray"
+    ],
+    "de": [
+      "grau",
+      "graue Sachen"
+    ]
+  },
+  "voc:A1:die Farbe": {
+    "en": [
+      "paint",
+      "paints",
+      "colour",
+      "color",
+      "colours",
+      "colors",
+      "paint pots",
+      "paint cans",
+      "paint tins",
+      "paint buckets",
+      "tins of paint",
+      "cans of paint",
+      "pots of paint"
+    ],
+    "de": [
+      "Farbe",
+      "Farben",
+      "Farbtöpfe",
+      "Farbeimer",
+      "Farbdosen",
+      "Wandfarbe"
+    ]
+  },
+  "voc:A1:voll": {
+    "en": [
+      "full",
+      "overflowing",
+      "brimming",
+      "full to the brim",
+      "filled to the brim",
+      "too full",
+      "overfull",
+      "overfilled",
+      "full glass",
+      "filled"
+    ],
+    "de": [
+      "voll",
+      "übervoll",
+      "randvoll",
+      "überlaufen",
+      "überläuft"
+    ]
+  },
+  "voc:A1:leer": {
+    "en": [
+      "empty",
+      "empty glass",
+      "empty bottle",
+      "empty glass and bottle",
+      "nothing left",
+      "emptied"
+    ],
+    "de": [
+      "leer",
+      "ausgetrunken",
+      "geleert"
+    ]
+  },
+  "voc:A1:alt": {
+    "en": [
+      "old",
+      "worn",
+      "worn out",
+      "worn-out",
+      "shabby",
+      "tattered",
+      "battered",
+      "ragged",
+      "old shoe",
+      "old boot",
+      "old sneaker",
+      "holey"
+    ],
+    "de": [
+      "alt",
+      "abgetragen",
+      "ausgelatscht",
+      "abgenutzt"
+    ]
+  },
+  "voc:A1:neu": {
+    "en": [
+      "new",
+      "brand new",
+      "brand-new",
+      "new shoe",
+      "new shoes",
+      "new sneaker",
+      "unused",
+      "never worn",
+      "shiny new"
+    ],
+    "de": [
+      "neu",
+      "brandneu",
+      "nagelneu"
+    ]
+  },
+  "voc:A1:sauber": {
+    "en": [
+      "clean",
+      "spotless",
+      "sparkling clean",
+      "squeaky clean",
+      "cleaned",
+      "washed",
+      "clean plate",
+      "freshly washed"
+    ],
+    "de": [
+      "sauber",
+      "blitzsauber",
+      "rein",
+      "gespült",
+      "geputzt"
+    ]
+  },
+  "voc:A1:schmutzig": {
+    "en": [
+      "dirty",
+      "filthy",
+      "messy",
+      "unwashed",
+      "grimy",
+      "soiled",
+      "dirty plate",
+      "dirty dishes",
+      "dirty dish"
+    ],
+    "de": [
+      "schmutzig",
+      "dreckig",
+      "verschmutzt",
+      "ungespült"
+    ]
+  },
+  "voc:A1:heiß": {
+    "en": [
+      "hot",
+      "heat",
+      "hot day",
+      "hot weather",
+      "heatwave",
+      "heat wave",
+      "boiling",
+      "scorching",
+      "sweltering",
+      "too hot",
+      "very hot"
+    ],
+    "de": [
+      "heiß",
+      "Hitze",
+      "schwitzen",
+      "warm"
+    ]
+  },
+  "voc:A1:gemütlich": {
+    "en": [
+      "cosy",
+      "cozy",
+      "comfy",
+      "snug",
+      "homely",
+      "homey",
+      "hygge",
+      "cosiness",
+      "coziness",
+      "cosy corner",
+      "cozy corner"
+    ],
+    "de": [
+      "gemütlich",
+      "Gemütlichkeit",
+      "behaglich",
+      "kuschelig"
+    ]
+  }
+}

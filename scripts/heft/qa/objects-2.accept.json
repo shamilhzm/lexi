@@ -1,0 +1,245 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A pen is der Kugelschreiber and a pencil der Bleistift (der Stift is skipped, so neither rivals it). A sheet of paper is das Blatt (A2) and is accepted for das Papier: a picture of paper is sheets of it. An envelope is der Umschlag, mail die Post, a rubber stamp der Stempel, a light bulb die Glühbirne, a card game das Kartenspiel, a photo das Foto, a ticket die Karte only as die Kinokarte, a book das Buch, a notebook das Notizbuch (accepted for das Heft: an exercise book is one).",
+  "voc:A1:der Bleistift": {
+    "en": [
+      "pencil",
+      "lead pencil",
+      "yellow pencil",
+      "graphite pencil",
+      "pencil writing"
+    ],
+    "de": [
+      "Bleistift",
+      "Stift"
+    ]
+  },
+  "voc:A1:der Kugelschreiber": {
+    "en": [
+      "pen",
+      "ballpoint pen",
+      "ballpoint",
+      "ball pen",
+      "biro",
+      "click pen",
+      "ink pen",
+      "pen writing"
+    ],
+    "de": [
+      "Kugelschreiber",
+      "Kuli",
+      "Stift"
+    ]
+  },
+  "voc:A1:der Radiergummi": {
+    "en": [
+      "eraser",
+      "rubber",
+      "rubber eraser",
+      "pencil eraser",
+      "erasing",
+      "rubbing out",
+      "erase"
+    ],
+    "de": [
+      "Radiergummi",
+      "Radierer"
+    ]
+  },
+  "voc:A1:das Heft": {
+    "en": [
+      "exercise book",
+      "notebook",
+      "copybook",
+      "workbook",
+      "school notebook",
+      "writing book",
+      "lined notebook",
+      "open notebook",
+      "exercise books"
+    ],
+    "de": [
+      "Heft",
+      "Schulheft",
+      "Notizheft",
+      "Notizbuch"
+    ]
+  },
+  "voc:A1:das Papier": {
+    "en": [
+      "paper",
+      "papers",
+      "sheets of paper",
+      "sheet of paper",
+      "paper sheets",
+      "blank paper",
+      "blank sheets",
+      "stack of paper",
+      "pile of paper",
+      "pieces of paper"
+    ],
+    "de": [
+      "Papier",
+      "Papierblätter",
+      "Blatt Papier",
+      "Blätter"
+    ]
+  },
+  "voc:A1:der Brief": {
+    "en": [
+      "letter",
+      "letters",
+      "a letter",
+      "letter in envelope",
+      "letter and envelope",
+      "handwritten letter"
+    ],
+    "de": [
+      "Brief"
+    ]
+  },
+  "voc:A1:die Briefmarke": {
+    "en": [
+      "stamp",
+      "postage stamp",
+      "stamps",
+      "postage",
+      "stamped"
+    ],
+    "de": [
+      "Briefmarke",
+      "Marke"
+    ]
+  },
+  "voc:A1:die Postkarte": {
+    "en": [
+      "postcard",
+      "postcards",
+      "post card",
+      "picture postcard",
+      "post cards"
+    ],
+    "de": [
+      "Postkarte",
+      "Ansichtskarte"
+    ]
+  },
+  "voc:A1:die Zeitung": {
+    "en": [
+      "newspaper",
+      "newspapers",
+      "news paper",
+      "daily paper",
+      "the news"
+    ],
+    "de": [
+      "Zeitung",
+      "Tageszeitung"
+    ]
+  },
+  "voc:A1:die Musik": {
+    "en": [
+      "music",
+      "musical notes",
+      "music notes",
+      "notes",
+      "sheet music",
+      "melody",
+      "musical score",
+      "score",
+      "tune",
+      "musical"
+    ],
+    "de": [
+      "Musik",
+      "Noten",
+      "Melodie"
+    ]
+  },
+  "voc:A1:der Film": {
+    "en": [
+      "film",
+      "film reel",
+      "movie",
+      "movies",
+      "film strip",
+      "filmstrip",
+      "reel of film",
+      "film roll",
+      "roll of film",
+      "cinema film"
+    ],
+    "de": [
+      "Film",
+      "Filmrolle",
+      "Filmspule"
+    ]
+  },
+  "voc:A1:das Radio": {
+    "en": [
+      "radio",
+      "old radio",
+      "retro radio",
+      "radio set",
+      "transistor radio",
+      "portable radio",
+      "vintage radio"
+    ],
+    "de": [
+      "Radio",
+      "Radiogerät"
+    ]
+  },
+  "voc:A1:die Karte": {
+    "en": [
+      "cards",
+      "playing cards",
+      "card",
+      "deck of cards",
+      "hand of cards",
+      "playing card"
+    ],
+    "de": [
+      "Karte",
+      "Karten",
+      "Spielkarten",
+      "Spielkarte"
+    ]
+  },
+  "voc:A1:der Kalender": {
+    "en": [
+      "calendar",
+      "wall calendar",
+      "calender",
+      "monthly calendar",
+      "calendar page"
+    ],
+    "de": [
+      "Kalender",
+      "Wandkalender"
+    ]
+  },
+  "voc:A1:die Idee": {
+    "en": [
+      "idea",
+      "an idea",
+      "bright idea",
+      "good idea",
+      "new idea",
+      "eureka",
+      "inspiration",
+      "lightbulb moment",
+      "light bulb moment",
+      "having an idea"
+    ],
+    "de": [
+      "Idee",
+      "Einfall",
+      "Geistesblitz"
+    ],
+    "not": [
+      "light bulb",
+      "lightbulb",
+      "bulb"
+    ]
+  }
+}

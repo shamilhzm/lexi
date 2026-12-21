@@ -1,0 +1,265 @@
+{
+  "_rule": "Fixed before the test, from en and syn. Agent nouns go in not: an eater, a worker, a student, a writer, a listener. Sit down is hinsetzen (A2), an equal span, and is accepted for sitzen. Fix is beheben and festlegen (B1, B2), equal spans, and is accepted for reparieren. Barbecue and grill are der Grill (B1) and die Grillparty (A2), equal spans, and are accepted for grillen. Wake up is aufwachen (A2) and is not accepted for aufstehen; relax is entspannen (A1) and sleep is schlafen, neither accepted for liegen; read is lesen and homework die Hausaufgabe, neither accepted for lernen; listening to music is Musik hören and is not accepted for hören.",
+  "voc:A1:essen": {
+    "en": [
+      "eat",
+      "eating",
+      "eats",
+      "eat soup",
+      "eating soup",
+      "having soup",
+      "having a meal",
+      "eating a meal"
+    ],
+    "de": [
+      "essen",
+      "Suppe essen",
+      "isst"
+    ],
+    "not": [
+      "eater"
+    ]
+  },
+  "voc:A1:arbeiten": {
+    "en": [
+      "work",
+      "working",
+      "works",
+      "at work",
+      "office work",
+      "working on a laptop",
+      "working at a computer",
+      "work on a computer",
+      "working at a desk"
+    ],
+    "de": [
+      "arbeiten",
+      "arbeitet",
+      "am Laptop arbeiten"
+    ],
+    "not": [
+      "worker",
+      "workers"
+    ]
+  },
+  "voc:A1:lernen": {
+    "en": [
+      "study",
+      "studying",
+      "studies",
+      "learn",
+      "learning",
+      "revise",
+      "revising",
+      "studying hard",
+      "studying at a desk"
+    ],
+    "de": [
+      "lernen",
+      "lernt",
+      "studieren"
+    ],
+    "not": [
+      "student",
+      "students",
+      "learner"
+    ]
+  },
+  "voc:A1:schreiben": {
+    "en": [
+      "write",
+      "writing",
+      "writes",
+      "handwriting",
+      "writing by hand",
+      "writing a letter",
+      "writing on paper",
+      "hand writing"
+    ],
+    "de": [
+      "schreiben",
+      "schreibt",
+      "Handschrift"
+    ],
+    "not": [
+      "writer"
+    ]
+  },
+  "voc:A1:sitzen": {
+    "en": [
+      "sit",
+      "sitting",
+      "sits",
+      "seated",
+      "sit down",
+      "sitting down",
+      "sitting on a chair",
+      "sitting upright"
+    ],
+    "de": [
+      "sitzen",
+      "sitzt",
+      "hinsetzen"
+    ]
+  },
+  "voc:A1:liegen": {
+    "en": [
+      "lie",
+      "lying",
+      "lies",
+      "lie down",
+      "lying down",
+      "laying",
+      "laying down",
+      "lay down",
+      "lying on the floor",
+      "lying on a mat"
+    ],
+    "de": [
+      "liegen",
+      "liegt",
+      "hinlegen"
+    ]
+  },
+  "voc:A1:aufstehen": {
+    "en": [
+      "get up",
+      "getting up",
+      "gets up",
+      "get out of bed",
+      "getting out of bed",
+      "rise",
+      "rising",
+      "stand up",
+      "standing up"
+    ],
+    "de": [
+      "aufstehen",
+      "steht auf"
+    ]
+  },
+  "voc:A1:hören": {
+    "en": [
+      "listen",
+      "listening",
+      "listens",
+      "hear",
+      "hearing",
+      "hears",
+      "listening carefully",
+      "trying to hear"
+    ],
+    "de": [
+      "hören",
+      "zuhören",
+      "hört",
+      "lauschen"
+    ],
+    "not": [
+      "listener"
+    ]
+  },
+  "voc:A1:riechen": {
+    "en": [
+      "smell",
+      "smelling",
+      "smells",
+      "sniff",
+      "sniffing",
+      "smelling a flower",
+      "smell a flower",
+      "smell the flower"
+    ],
+    "de": [
+      "riechen",
+      "riecht",
+      "schnuppern",
+      "an der Blume riechen"
+    ]
+  },
+  "voc:A1:suchen": {
+    "en": [
+      "search",
+      "searching",
+      "searches",
+      "look for",
+      "looking for",
+      "search for",
+      "searching for something",
+      "looking for something",
+      "seek",
+      "seeking"
+    ],
+    "de": [
+      "suchen",
+      "sucht",
+      "die Suche"
+    ],
+    "not": [
+      "searcher"
+    ]
+  },
+  "voc:A1:reparieren": {
+    "en": [
+      "repair",
+      "repairing",
+      "repairs",
+      "fix",
+      "fixing",
+      "mend",
+      "mending",
+      "fixing a bike",
+      "repairing a bike",
+      "bike repair",
+      "fix a bike"
+    ],
+    "de": [
+      "reparieren",
+      "repariert",
+      "Fahrrad reparieren",
+      "die Reparatur"
+    ],
+    "not": [
+      "repairman",
+      "mechanic"
+    ]
+  },
+  "voc:A1:grillen": {
+    "en": [
+      "grill",
+      "grilling",
+      "barbecue",
+      "barbecuing",
+      "bbq",
+      "barbeque",
+      "grilling sausages",
+      "cookout"
+    ],
+    "de": [
+      "grillen",
+      "grillt",
+      "Grill",
+      "Würstchen grillen"
+    ]
+  },
+  "voc:A1:denken": {
+    "en": [
+      "think",
+      "thinking",
+      "thinks",
+      "deep in thought",
+      "thinking hard",
+      "pondering",
+      "ponder"
+    ],
+    "de": [
+      "denken",
+      "nachdenken",
+      "denkt",
+      "überlegen"
+    ],
+    "not": [
+      "thinker"
+    ]
+  }
+}

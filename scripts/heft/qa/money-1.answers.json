@@ -1,0 +1,437 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against money-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0237ee49e4": "voc:A1:die Kellnerin",
+  "0703c0c722": "voc:A1:das Geld",
+  "0da10684f3": "voc:A1:das Geschenk",
+  "17c5740d87": "voc:A1:bezahlen",
+  "2f5bd9dd54": "voc:A1:die Karte",
+  "3709e5bd07": "voc:A1:der Kiosk",
+  "3befd7ebcc": "voc:A1:der Kassierer",
+  "3f41193ba7": "voc:A1:einkaufen",
+  "4a822558ed": "voc:A1:das Auto",
+  "4c047a6db3": "voc:A1:die Gartenmöbel",
+  "5107051acf": "voc:A1:der Kaffee",
+  "57dab70f57": "voc:A1:die Tasche",
+  "5f4ca57c2a": "voc:A1:in",
+  "645f9d19cb": "voc:A1:der Kiosk",
+  "67407c67e3": "voc:A1:der Automat",
+  "6ef1a61f87": "voc:A1:das Geschäft",
+  "8092bd64c2": "voc:A1:die Schachtel",
+  "83c24e5058": "voc:A1:die Lebensmittel",
+  "87151cc09b": "voc:A1:die Polizei",
+  "a063c3dd0f": "voc:A1:die Zeitung",
+  "a15de94525": "voc:A1:der Markt",
+  "c4e845ffc7": "voc:A1:auf",
+  "c591a3d27c": "voc:A1:die Dose",
+  "c5faa51189": "voc:A1:die Tüte",
+  "d8edde1844": "voc:A1:die Kreditkarte",
+  "dcb02998b1": "voc:A1:die Flasche",
+  "dfcedb3ccb": "voc:A1:der Supermarkt",
+  "e151bf0002": "voc:A1:das Café",
+  "e2d2617017": "voc:A1:das Restaurant",
+  "f0639a739d": "voc:A1:die Kasse"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T6",
+   "model": "sonnet",
+   "replies": {
+    "0703c0c722": {
+     "en": "money",
+     "alt": [
+      "cash",
+      "banknotes"
+     ],
+     "de": "das Geld"
+    },
+    "3709e5bd07": {
+     "en": "shop",
+     "alt": [
+      "kiosk",
+      "store"
+     ],
+     "de": "der Laden"
+    },
+    "67407c67e3": {
+     "en": "vending machine",
+     "alt": [
+      "drinks machine",
+      "dispenser"
+     ],
+     "de": "der Automat"
+    },
+    "83c24e5058": {
+     "en": "groceries",
+     "alt": [
+      "food",
+      "shopping"
+     ],
+     "de": "die Lebensmittel"
+    },
+    "a15de94525": {
+     "en": "market",
+     "alt": [
+      "market stalls",
+      "stands"
+     ],
+     "de": "der Markt"
+    },
+    "c5faa51189": {
+     "en": "paper bag",
+     "alt": [
+      "bag",
+      "carrier bag"
+     ],
+     "de": "die Tüte"
+    },
+    "d8edde1844": {
+     "en": "credit card",
+     "alt": [
+      "bank card",
+      "card"
+     ],
+     "de": "die Karte"
+    },
+    "dfcedb3ccb": {
+     "en": "supermarket",
+     "alt": [
+      "grocery store",
+      "shopping cart"
+     ],
+     "de": "der Supermarkt"
+    },
+    "e2d2617017": {
+     "en": "restaurant",
+     "alt": [
+      "dinner",
+      "table setting"
+     ],
+     "de": "das Restaurant"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T8",
+   "model": "sonnet",
+   "replies": {
+    "17c5740d87": {
+     "en": "card payment",
+     "alt": [
+      "card reader",
+      "credit card"
+     ],
+     "de": "die Kartenzahlung"
+    },
+    "3f41193ba7": {
+     "en": "shopping cart",
+     "alt": [
+      "shopping",
+      "supermarket"
+     ],
+     "de": "der Einkaufswagen"
+    },
+    "8092bd64c2": {
+     "en": "box",
+     "alt": [
+      "chest",
+      "crate"
+     ],
+     "de": "die Kiste"
+    },
+    "87151cc09b": {
+     "en": "police car",
+     "alt": [
+      "taxi",
+      "car"
+     ],
+     "de": "das Polizeiauto"
+    },
+    "c591a3d27c": {
+     "en": "can",
+     "alt": [
+      "tin",
+      "battery"
+     ],
+     "de": "die Dose"
+    },
+    "e151bf0002": {
+     "en": "cafe",
+     "alt": [
+      "coffee shop",
+      "terrace"
+     ],
+     "de": "das Café"
+    },
+    "f0639a739d": {
+     "en": "cash register",
+     "alt": [
+      "till",
+      "checkout"
+     ],
+     "de": "die Kasse"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P10",
+   "model": "sonnet",
+   "tests": {
+    "p2": {
+     "A": "17c5740d87",
+     "B": "d8edde1844",
+     "reply": {
+      "A": "to pay (bezahlen)",
+      "B": "credit card (die Kreditkarte)",
+      "confidence": "sure",
+      "why": "A shows a card held to a payment terminal; B is just the card."
+     }
+    },
+    "p3": {
+     "A": "0703c0c722",
+     "B": "17c5740d87",
+     "reply": {
+      "A": "money (das Geld)",
+      "B": "to pay (bezahlen)",
+      "confidence": "sure",
+      "why": "A shows banknotes and coins; B shows paying at a card terminal."
+     }
+    },
+    "p4": {
+     "A": "57dab70f57",
+     "B": "c5faa51189",
+     "reply": {
+      "A": "bag (die Tasche)",
+      "B": "bag (paper/plastic) (die Tüte)",
+      "confidence": "fairly sure",
+      "why": "A is a handled shopping bag with a baguette; B is a plain paper bag with a crimped top."
+     }
+    },
+    "p6": {
+     "A": "3f41193ba7",
+     "B": "83c24e5058",
+     "reply": {
+      "A": "to shop, to buy groceries (einkaufen)",
+      "B": "groceries, food (die Lebensmittel)",
+      "confidence": "sure",
+      "why": "A is a person pushing a cart with food; B is a still life of milk, bread, cheese and an apple."
+     }
+    },
+    "p7": {
+     "A": "3f41193ba7",
+     "B": "dfcedb3ccb",
+     "reply": {
+      "A": "to shop, to buy groceries (einkaufen)",
+      "B": "supermarket (der Supermarkt)",
+      "confidence": "sure",
+      "why": "A is a person pushing a cart (activity); B is a shelf aisle with a cart (place)."
+     }
+    },
+    "p8": {
+     "A": "6ef1a61f87",
+     "B": "dfcedb3ccb",
+     "reply": {
+      "A": "shop (das Geschäft)",
+      "B": "supermarket (der Supermarkt)",
+      "confidence": "sure",
+      "why": "A is a small shop with an awning and goods in the window; B is stocked supermarket shelves with a cart."
+     }
+    },
+    "p9": {
+     "A": "6ef1a61f87",
+     "B": "a15de94525",
+     "reply": {
+      "A": "shop (das Geschäft)",
+      "B": "market (der Markt)",
+      "confidence": "sure",
+      "why": "A is a storefront with a door and window; B is open market stalls with produce crates."
+     }
+    },
+    "p10": {
+     "A": "3709e5bd07",
+     "B": "6ef1a61f87",
+     "reply": {
+      "A": "kiosk, newsstand (der Kiosk)",
+      "B": "shop (das Geschäft)",
+      "confidence": "sure",
+      "why": "A is a small booth with newspapers and magazines; B is the shopfront with a door and window display."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P11",
+   "model": "sonnet",
+   "tests": {
+    "p12": {
+     "A": "5107051acf",
+     "B": "e151bf0002",
+     "reply": {
+      "A": "coffee (der Kaffee)",
+      "B": "café (das Café)",
+      "confidence": "sure",
+      "why": "A is a steaming cup of coffee; B is an awning-covered café with a table, cup and cake."
+     }
+    },
+    "p13": {
+     "A": "e151bf0002",
+     "B": "e2d2617017",
+     "reply": {
+      "A": "café (das Café)",
+      "B": "restaurant (das Restaurant)",
+      "confidence": "sure",
+      "why": "A has an awning, a small table, a coffee cup and a chair. B shows a cloche, fork, wine glass and a tablecloth, a formal meal."
+     }
+    },
+    "p14": {
+     "A": "4a822558ed",
+     "B": "87151cc09b",
+     "reply": {
+      "A": "car (das Auto)",
+      "B": "police (die Polizei)",
+      "confidence": "sure",
+      "why": "B is a car with a flashing light on the roof, a police car; A is a plain car."
+     }
+    },
+    "p15": {
+     "A": "67407c67e3",
+     "B": "f0639a739d",
+     "reply": {
+      "A": "machine, vending machine (der Automat)",
+      "B": "checkout, cash register (die Kasse)",
+      "confidence": "sure",
+      "why": "A is a vending machine with bottles and a coin slot; B is a till with keys, a display and coins."
+     }
+    },
+    "p16": {
+     "A": "c591a3d27c",
+     "B": "dcb02998b1",
+     "reply": {
+      "A": "can, tin (die Dose)",
+      "B": "bottle (die Flasche)",
+      "confidence": "sure",
+      "why": "A is a cylindrical can with a pull-tab; B is a green bottle with a swing-top."
+     }
+    },
+    "p17": {
+     "A": "0237ee49e4",
+     "B": "e2d2617017",
+     "reply": {
+      "A": "waitress, waiter (die Kellnerin)",
+      "B": "restaurant (das Restaurant)",
+      "confidence": "sure",
+      "why": "A is a person carrying a tray with a drink; B is a table setting with a cloche and wine glass."
+     }
+    },
+    "p18": {
+     "A": "3befd7ebcc",
+     "B": "f0639a739d",
+     "reply": {
+      "A": "cashier (der Kassierer)",
+      "B": "checkout, cash register (die Kasse)",
+      "confidence": "sure",
+      "why": "A is a person at a counter with a register; B is the register alone."
+     }
+    },
+    "p19": {
+     "A": "3befd7ebcc",
+     "B": "dfcedb3ccb",
+     "reply": {
+      "A": "cashier (der Kassierer)",
+      "B": "supermarket (der Supermarkt)",
+      "confidence": "sure",
+      "why": "A is a person behind a checkout counter; B is shelves of goods with a shopping cart."
+     }
+    },
+    "p20": {
+     "A": "4c047a6db3",
+     "B": "e151bf0002",
+     "reply": {
+      "A": "garden furniture (die Gartenmöbel)",
+      "B": "café (das Café)",
+      "confidence": "sure",
+      "why": "A is a patio table, chairs and parasol on grass; B has an awning and a coffee cup with cake on a table."
+     }
+    },
+    "p21": {
+     "A": "5f4ca57c2a",
+     "B": "8092bd64c2",
+     "reply": {
+      "A": "in / inside (in)",
+      "B": "box (die Schachtel)",
+      "confidence": "fairly sure",
+      "why": "A shows a ball inside an open box, the preposition in. B is an open box alone, the object."
+     }
+    },
+    "p22": {
+     "A": "8092bd64c2",
+     "B": "c4e845ffc7",
+     "reply": {
+      "A": "box (die Schachtel)",
+      "B": "on / on top of (auf)",
+      "confidence": "fairly sure",
+      "why": "A is a box alone; B has a ball sitting on top of the box."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "645f9d19cb": {
+     "en": "kiosk",
+     "alt": [
+      "stall",
+      "booth"
+     ],
+     "de": "der Kiosk"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P17",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "645f9d19cb",
+     "B": "6ef1a61f87",
+     "reply": {
+      "A": "kiosk (der Kiosk)",
+      "B": "shop (das Geschäft)",
+      "confidence": "sure",
+      "why": "A is a small booth with a vendor and newspapers; B is a shop front with a striped awning and a display window of goods."
+     }
+    },
+    "p2": {
+     "A": "645f9d19cb",
+     "B": "a063c3dd0f",
+     "reply": {
+      "A": "kiosk (der Kiosk)",
+      "B": "newspaper (die Zeitung)",
+      "confidence": "sure",
+      "why": "A is a stall with a vendor; B is a newspaper page with a headline and a photo."
+     }
+    }
+   }
+  }
+ ]
+}

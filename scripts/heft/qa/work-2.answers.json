@@ -1,0 +1,281 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against work-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0237ee49e4": "voc:A1:die Kellnerin",
+  "14baa56e09": "voc:A1:das Meeting",
+  "31dfe9689e": "voc:A1:der Schüler",
+  "39c7c70ad2": "voc:A1:der Junge",
+  "3befd7ebcc": "voc:A1:der Kassierer",
+  "42f3f4f481": "voc:A1:die Prüfung",
+  "4c047a6db3": "voc:A1:die Gartenmöbel",
+  "5514e99730": "voc:A1:die Schülerin",
+  "6716b38058": "voc:A1:die Bäckerei",
+  "7314da9a11": "voc:A1:der Mann",
+  "86363354ce": "voc:A1:das Büro",
+  "8879e0ee4b": "voc:A1:der Stuhl",
+  "98fe603709": "voc:A1:die Uhr",
+  "a504f6e167": "voc:A1:das Bier",
+  "af8abe8c66": "voc:A1:der Laptop",
+  "b79b3394d2": "voc:A1:lernen",
+  "bd9f8b8a19": "voc:A1:der Bäcker",
+  "d3aa805856": "voc:A1:der Garten",
+  "dfcedb3ccb": "voc:A1:der Supermarkt",
+  "e151bf0002": "voc:A1:das Café",
+  "e208cc8b86": "voc:A1:der Bauer",
+  "e2d2617017": "voc:A1:das Restaurant",
+  "e3e9e1d305": "voc:A1:der Koch",
+  "ec252df31b": "voc:A1:das Mädchen",
+  "f0639a739d": "voc:A1:die Kasse",
+  "f4c3d89456": "voc:A1:das Brot",
+  "f6dd5858c8": "voc:A1:der Lehrer",
+  "ffec84622a": "voc:A1:der König"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T18",
+   "model": "sonnet",
+   "replies": {
+    "0237ee49e4": {
+     "en": "waitress",
+     "alt": [
+      "waiter",
+      "server"
+     ],
+     "de": "die Kellnerin"
+    },
+    "31dfe9689e": {
+     "en": "student",
+     "alt": [
+      "pupil",
+      "classroom"
+     ],
+     "de": "der Schüler"
+    },
+    "4c047a6db3": {
+     "en": "patio set",
+     "alt": [
+      "garden table",
+      "terrace"
+     ],
+     "de": "die Terrasse"
+    },
+    "bd9f8b8a19": {
+     "en": "baker",
+     "alt": [
+      "bakery",
+      "oven"
+     ],
+     "de": "der Bäcker"
+    },
+    "e208cc8b86": {
+     "en": "farmer",
+     "alt": [
+      "hay",
+      "pitchfork"
+     ],
+     "de": "der Bauer"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T19",
+   "model": "sonnet",
+   "replies": {
+    "14baa56e09": {
+     "en": "meeting",
+     "alt": [
+      "team",
+      "panel"
+     ],
+     "de": "die Besprechung"
+    },
+    "3befd7ebcc": {
+     "en": "cashier",
+     "alt": [
+      "shop assistant",
+      "checkout"
+     ],
+     "de": "der Kassierer"
+    },
+    "42f3f4f481": {
+     "en": "exam",
+     "alt": [
+      "test",
+      "classroom"
+     ],
+     "de": "die Prüfung"
+    },
+    "5514e99730": {
+     "en": "student",
+     "alt": [
+      "pupil",
+      "schoolgirl"
+     ],
+     "de": "die Schülerin"
+    },
+    "ffec84622a": {
+     "en": "king",
+     "alt": [
+      "monarch",
+      "ruler"
+     ],
+     "de": "der König"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P11",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "31dfe9689e",
+     "B": "5514e99730",
+     "reply": {
+      "A": "student (der Schüler)",
+      "B": "schoolgirl, pupil, student (die Schülerin)",
+      "confidence": "fairly sure",
+      "why": "Same scene; A is a short-haired figure in orange, B has long hair and is in green, so B reads as the girl."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P12",
+   "model": "sonnet",
+   "tests": {
+    "p4": {
+     "A": "31dfe9689e",
+     "B": "f6dd5858c8",
+     "reply": {
+      "A": "student (der Schüler)",
+      "B": "teacher (der Lehrer)",
+      "confidence": "sure",
+      "why": "A: child at desk raising hand with school bag; B: adult pointing at a chalkboard"
+     }
+    },
+    "p5": {
+     "A": "31dfe9689e",
+     "B": "42f3f4f481",
+     "reply": {
+      "A": "student (der Schüler)",
+      "B": "exam, test (die Prüfung)",
+      "confidence": "fairly sure",
+      "why": "A: single pupil with raised hand and bag; B: two people writing silently at separate desks under a wall clock, like an exam"
+     }
+    },
+    "p6": {
+     "A": "42f3f4f481",
+     "B": "98fe603709",
+     "reply": {
+      "A": "exam, test (die Prüfung)",
+      "B": "clock (die Uhr)",
+      "confidence": "sure",
+      "why": "B is a clock alone; A is an exam scene with a clock on the wall"
+     }
+    },
+    "p7": {
+     "A": "14baa56e09",
+     "B": "86363354ce",
+     "reply": {
+      "A": "meeting (das Meeting)",
+      "B": "office (das Büro)",
+      "confidence": "sure",
+      "why": "A: three people at a table with papers and laptop; B: desk with monitor, chair, filing cabinet, plant"
+     }
+    },
+    "p9": {
+     "A": "6716b38058",
+     "B": "bd9f8b8a19",
+     "reply": {
+      "A": "bakery (die Bäckerei)",
+      "B": "baker (der Bäcker)",
+      "confidence": "sure",
+      "why": "A: shop counter with shelves of bread and rolls; B: person in a baker's hat with a peel at an oven"
+     }
+    },
+    "p10": {
+     "A": "bd9f8b8a19",
+     "B": "e3e9e1d305",
+     "reply": {
+      "A": "baker (der Bäcker)",
+      "B": "cook, chef (der Koch)",
+      "confidence": "sure",
+      "why": "A: baker with oven and bread loaf; B: chef in a tall toque stirring a pot"
+     }
+    },
+    "p11": {
+     "A": "bd9f8b8a19",
+     "B": "f4c3d89456",
+     "reply": {
+      "A": "baker (der Bäcker)",
+      "B": "bread (das Brot)",
+      "confidence": "sure",
+      "why": "A: person at a bread oven; B: loaf with a slice on a board"
+     }
+    },
+    "p13": {
+     "A": "0237ee49e4",
+     "B": "a504f6e167",
+     "reply": {
+      "A": "waitress, waiter (die Kellnerin)",
+      "B": "beer (das Bier)",
+      "confidence": "sure",
+      "why": "A: person with an apron carrying a tray of drinks; B: foamy beer mug"
+     }
+    },
+    "p18": {
+     "A": "4c047a6db3",
+     "B": "d3aa805856",
+     "reply": {
+      "A": "garden furniture (die Gartenmöbel)",
+      "B": "garden (der Garten)",
+      "confidence": "sure",
+      "why": "A: table, chairs and parasol; B: tree, flower bed, shrub, spade, grass"
+     }
+    },
+    "p20": {
+     "A": "4c047a6db3",
+     "B": "8879e0ee4b",
+     "reply": {
+      "A": "garden furniture (die Gartenmöbel)",
+      "B": "chair (der Stuhl)",
+      "confidence": "sure",
+      "why": "A: outdoor table set with parasol; B: a single chair"
+     }
+    },
+    "p21": {
+     "A": "31dfe9689e",
+     "B": "b79b3394d2",
+     "reply": {
+      "A": "student (der Schüler)",
+      "B": "to learn, to study (lernen)",
+      "confidence": "fairly sure",
+      "why": "A: pupil with raised hand and school bag; B: person bent over a book with note-taking and a stack of books, an activity"
+     }
+    },
+    "p22": {
+     "A": "42f3f4f481",
+     "B": "b79b3394d2",
+     "reply": {
+      "A": "exam, test (die Prüfung)",
+      "B": "to learn, to study (lernen)",
+      "confidence": "fairly sure",
+      "why": "A: two people writing at separate desks under a clock, a test; B: one person studying with a book stack"
+     }
+    }
+   }
+  }
+ ]
+}

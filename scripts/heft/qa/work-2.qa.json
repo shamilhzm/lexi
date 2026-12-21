@@ -1,0 +1,1154 @@
+{
+ "chunk": "work-2",
+ "words": {
+  "voc:A1:der Kollege": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A colleague, a boss, an employee or an owner is one only beside the others."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Chef": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A colleague, a boss, an employee or an owner is one only beside the others."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Mitarbeiter": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A colleague, a boss, an employee or an owner is one only beside the others."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Inhaber": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A colleague, a boss, an employee or an owner is one only beside the others."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Freundin": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A girlfriend is one only beside her partner."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Firma": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A company is an office building, which a tester names as an office: das Büro."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Test": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A test is the exam: die Prüfung."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Besprechung": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A meeting, again: das Meeting."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:unterrichten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Teaching is the teacher at the board: der Lehrer."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Note": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A mark is a figure on a page."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Aufgabe": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Übung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Fehler": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Zeitmanagement": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Job": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Stelle": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Praktikum": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:jobben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:arbeitslos": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Arbeitsplatz": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Arbeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:verdienen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Studienfach": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Stipendium": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Studium": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Beispiel": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Situation": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Regel": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Verabredung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:absagen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Entschuldigung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Kinderbetreuung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Pause": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A break is a coffee cup or a bench, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Feierabend": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A break is a coffee cup or a bench, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kurs": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Unterricht": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Klasse": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Sprachschule": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Intensivkurs": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Vorlesung (Uni)": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Schwimmkurs": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course and lessons are a classroom, which a tester names as a class."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Stift": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A pen or a pencil: der Kugelschreiber, der Bleistift."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Verkäufer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A salesperson behind a counter is named by the shop, not the job."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Verkäuferin": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A salesperson behind a counter is named by the shop, not the job."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Programmierer": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Someone at a computer is named as working; nothing tells this job from another."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Webentwickler": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Someone at a computer is named as working; nothing tells this job from another."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Informatiker": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Someone at a computer is named as working; nothing tells this job from another."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Jurist": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A lawyer, an architect, an engineer and a chemist are a suit, plans, a helmet and flasks, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Architekt": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A lawyer, an architect, an engineer and a chemist are a suit, plans, a helmet and flasks, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Architektin": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A lawyer, an architect, an engineer and a chemist are a suit, plans, a helmet and flasks, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Ingenieur": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A lawyer, an architect, an engineer and a chemist are a suit, plans, a helmet and flasks, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Ingenieurin": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A lawyer, an architect, an engineer and a chemist are a suit, plans, a helmet and flasks, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Chemiker": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A lawyer, an architect, an engineer and a chemist are a suit, plans, a helmet and flasks, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Wirt": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A landlord is a barman, which a tester names as a bar."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Schauspieler (Beruf)": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An actor is a stage, which a tester names as the theatre: das Theater."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Student": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A student at university looks like a pupil: der Schüler."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Studentin": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A student at university looks like a pupil: der Schüler."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:studieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A student at university looks like a pupil: der Schüler."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Professor": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A professor is a lecturer at a board, which a tester names as a teacher."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Professorin": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A professor is a lecturer at a board, which a tester names as a teacher."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Universität": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A university is a big building, which a tester names as a museum or a school."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Mensa": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A university is a big building, which a tester names as a museum or a school."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Studierendenwohnheim": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A university is a big building, which a tester names as a museum or a school."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Hochschulsport": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A university is a big building, which a tester names as a museum or a school."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Stundenplan": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A timetable is a grid of writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Mathematik": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Mathematics is figures and signs."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Mittagsmenü": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A lunch menu is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Hausaufgabe": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Homework is a child at a desk, which a tester names as studying: lernen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kindergarten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A kindergarten is a playground, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Babysitter": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A babysitter, a temp and a beginner are someone with a child or at work, which a tester names as the child or the work."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Aushilfe": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A babysitter, a temp and a beginner are someone with a child or at work, which a tester names as the child or the work."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Anfänger": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A babysitter, a temp and a beginner are someone with a child or at work, which a tester names as the child or the work."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Gartentisch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A garden table is the garden furniture: die Gartenmöbel."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Person": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A person is anyone: der Mann, die Frau."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Welt": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The world is a globe, which a tester names as the earth: die Erde."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der/die Jugendliche": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A teenager is a young person, which a tester names as a boy or a girl."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Bauer": {
+   "status": "passed",
+   "sha": "e208cc8b86",
+   "bytes": 2359,
+   "pencil": "ochre",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "e208cc8b86",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "farmer",
+     "alt": [
+      "hay",
+      "pitchfork"
+     ],
+     "de": "der Bauer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Mann",
+     "round": 2,
+     "sha": "e208cc8b86",
+     "withSha": "7314da9a11",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a straw hat, pitchfork and hay bale; A is a plain adult."
+    }
+   ]
+  },
+  "voc:A1:der Bäcker": {
+   "status": "passed",
+   "sha": "bd9f8b8a19",
+   "bytes": 2406,
+   "pencil": "brick",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "bd9f8b8a19",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "baker",
+     "alt": [
+      "bakery",
+      "oven"
+     ],
+     "de": "der Bäcker",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Bäckerei",
+     "round": 1,
+     "sha": "bd9f8b8a19",
+     "withSha": "6716b38058",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: shop counter with shelves of bread and rolls; B: person in a baker's hat with a peel at an oven"
+    },
+    {
+     "with": "voc:A1:der Koch",
+     "round": 1,
+     "sha": "bd9f8b8a19",
+     "withSha": "e3e9e1d305",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: baker with oven and bread loaf; B: chef in a tall toque stirring a pot"
+    },
+    {
+     "with": "voc:A1:das Brot",
+     "round": 1,
+     "sha": "bd9f8b8a19",
+     "withSha": "f4c3d89456",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: person at a bread oven; B: loaf with a slice on a board"
+    }
+   ]
+  },
+  "voc:A1:die Kellnerin": {
+   "status": "passed",
+   "sha": "0237ee49e4",
+   "bytes": 2499,
+   "pencil": "coral",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "0237ee49e4",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "waitress",
+     "alt": [
+      "waiter",
+      "server"
+     ],
+     "de": "die Kellnerin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Restaurant",
+     "round": 1,
+     "sha": "0237ee49e4",
+     "withSha": "e2d2617017",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person carrying a tray with a drink; B is a table setting with a cloche and wine glass."
+    },
+    {
+     "with": "voc:A1:das Bier",
+     "round": 1,
+     "sha": "0237ee49e4",
+     "withSha": "a504f6e167",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: person with an apron carrying a tray of drinks; B: foamy beer mug"
+    }
+   ]
+  },
+  "voc:A1:der Kassierer": {
+   "status": "passed",
+   "sha": "3befd7ebcc",
+   "bytes": 2588,
+   "pencil": "sky",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "3befd7ebcc",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "cashier",
+     "alt": [
+      "shop assistant",
+      "checkout"
+     ],
+     "de": "der Kassierer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kasse",
+     "round": 1,
+     "sha": "3befd7ebcc",
+     "withSha": "f0639a739d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person at a counter with a register; B is the register alone."
+    },
+    {
+     "with": "voc:A1:der Supermarkt",
+     "round": 1,
+     "sha": "3befd7ebcc",
+     "withSha": "dfcedb3ccb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person behind a checkout counter; B is shelves of goods with a shopping cart."
+    }
+   ]
+  },
+  "voc:A1:der Schüler": {
+   "status": "passed",
+   "sha": "31dfe9689e",
+   "bytes": 2855,
+   "pencil": "coral",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "31dfe9689e",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "student",
+     "alt": [
+      "pupil",
+      "classroom"
+     ],
+     "de": "der Schüler",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Junge",
+     "round": 2,
+     "sha": "31dfe9689e",
+     "withSha": "39c7c70ad2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is at a desk with a school bag and a raised hand; B is a plain waving boy."
+    },
+    {
+     "with": "voc:A1:der Junge",
+     "round": 3,
+     "sha": "31dfe9689e",
+     "withSha": "a9a721e422",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a raised hand at a school desk with a backpack; B is a plain standing child."
+    },
+    {
+     "with": "voc:A1:die Schülerin",
+     "round": 1,
+     "sha": "31dfe9689e",
+     "withSha": "5514e99730",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Same scene; A is a short-haired figure in orange, B has long hair and is in green, so B reads as the girl."
+    },
+    {
+     "with": "voc:A1:der Lehrer",
+     "round": 1,
+     "sha": "31dfe9689e",
+     "withSha": "f6dd5858c8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: child at desk raising hand with school bag; B: adult pointing at a chalkboard"
+    },
+    {
+     "with": "voc:A1:die Prüfung",
+     "round": 1,
+     "sha": "31dfe9689e",
+     "withSha": "42f3f4f481",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: single pupil with raised hand and bag; B: two people writing silently at separate desks under a wall clock, like an exam"
+    },
+    {
+     "with": "voc:A1:lernen",
+     "round": 1,
+     "sha": "31dfe9689e",
+     "withSha": "b79b3394d2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: pupil with raised hand and school bag; B: person bent over a book with note-taking and a stack of books, an activity"
+    }
+   ]
+  },
+  "voc:A1:die Schülerin": {
+   "status": "passed",
+   "sha": "5514e99730",
+   "bytes": 3044,
+   "pencil": "leaf",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "5514e99730",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "student",
+     "alt": [
+      "pupil",
+      "schoolgirl"
+     ],
+     "de": "die Schülerin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Mädchen",
+     "round": 2,
+     "sha": "5514e99730",
+     "withSha": "ec252df31b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a girl at a desk with a satchel and a raised hand; B is a girl with a balloon."
+    },
+    {
+     "with": "voc:A1:der Schüler",
+     "round": 1,
+     "sha": "5514e99730",
+     "withSha": "31dfe9689e",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Same scene; A is a short-haired figure in orange, B has long hair and is in green, so B reads as the girl."
+    }
+   ]
+  },
+  "voc:A1:der König": {
+   "status": "passed",
+   "sha": "ffec84622a",
+   "bytes": 2500,
+   "pencil": "coral",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "ffec84622a",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "king",
+     "alt": [
+      "monarch",
+      "ruler"
+     ],
+     "de": "der König",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Mann",
+     "round": 2,
+     "sha": "ffec84622a",
+     "withSha": "7314da9a11",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a crown, robe and sceptre; A is a plain adult."
+    }
+   ]
+  },
+  "voc:A1:die Prüfung": {
+   "status": "passed",
+   "sha": "42f3f4f481",
+   "bytes": 4313,
+   "pencil": "sky",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "42f3f4f481",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "exam",
+     "alt": [
+      "test",
+      "classroom"
+     ],
+     "de": "die Prüfung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schüler",
+     "round": 1,
+     "sha": "42f3f4f481",
+     "withSha": "31dfe9689e",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: single pupil with raised hand and bag; B: two people writing silently at separate desks under a wall clock, like an exam"
+    },
+    {
+     "with": "voc:A1:die Uhr",
+     "round": 1,
+     "sha": "42f3f4f481",
+     "withSha": "98fe603709",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a clock alone; A is an exam scene with a clock on the wall"
+    },
+    {
+     "with": "voc:A1:lernen",
+     "round": 1,
+     "sha": "42f3f4f481",
+     "withSha": "b79b3394d2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: two people writing at separate desks under a clock, a test; B: one person studying with a book stack"
+    }
+   ]
+  },
+  "voc:A1:das Meeting": {
+   "status": "passed",
+   "sha": "14baa56e09",
+   "bytes": 5912,
+   "pencil": "sky",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "14baa56e09",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "meeting",
+     "alt": [
+      "team",
+      "panel"
+     ],
+     "de": "die Besprechung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Laptop",
+     "round": 2,
+     "sha": "14baa56e09",
+     "withSha": "af8abe8c66",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is people seated around a table with papers and one laptop; B is a laptop on its own."
+    },
+    {
+     "with": "voc:A1:das Büro",
+     "round": 1,
+     "sha": "14baa56e09",
+     "withSha": "86363354ce",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: three people at a table with papers and laptop; B: desk with monitor, chair, filing cabinet, plant"
+    }
+   ]
+  },
+  "voc:A1:die Gartenmöbel": {
+   "status": "passed",
+   "sha": "4c047a6db3",
+   "bytes": 1072,
+   "pencil": "leaf",
+   "share": 0.58,
+   "tries": [
+    {
+     "sha": "4c047a6db3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "patio set",
+     "alt": [
+      "garden table",
+      "terrace"
+     ],
+     "de": "die Terrasse",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Café",
+     "round": 1,
+     "sha": "4c047a6db3",
+     "withSha": "e151bf0002",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a patio table, chairs and parasol on grass; B has an awning and a coffee cup with cake on a table."
+    },
+    {
+     "with": "voc:A1:der Garten",
+     "round": 1,
+     "sha": "4c047a6db3",
+     "withSha": "d3aa805856",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: table, chairs and parasol; B: tree, flower bed, shrub, spade, grass"
+    },
+    {
+     "with": "voc:A1:der Stuhl",
+     "round": 1,
+     "sha": "4c047a6db3",
+     "withSha": "8879e0ee4b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: outdoor table set with parasol; B: a single chair"
+    }
+   ]
+  }
+ }
+}

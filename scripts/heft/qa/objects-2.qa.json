@@ -1,0 +1,1376 @@
+{
+ "chunk": "objects-2",
+ "words": {
+  "voc:A1:der Satz": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Adresse": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Anzeige": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:buchstabieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Anleitung": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Überschrift": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Notiz": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Liste": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Text": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Buchstabe": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Anrede": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Absender": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Formular": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ausfüllen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Familienname": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Anmeldeformular": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Name": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Vorname": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Nachname": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ankreuzen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "Writing itself, and the style draws no letters."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Nummer": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number is digits."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Hausnummer": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number is digits."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Postleitzahl": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number is digits."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Zimmernummer": {
+   "status": "skipped",
+   "skip": {
+    "code": "NUMBER",
+    "why": "A number is digits."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Frage": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Antwort": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Problem": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Plan": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:beschreiben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:informieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Anweisung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Beschreibung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Bitte": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Neuigkeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Vorteil": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Thema": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bedeuten": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vermuten": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Information": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Teil": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bitten": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kriegen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:genug": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Beruf": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Sprache": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Heimat": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Staatsangehörigkeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Wohnort": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Muttersprache (L1)": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Anmeldung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:beantragen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Familienstand": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Geburtsort": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Alter": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:geboren": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Zeitungsartikel": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A newspaper article is the newspaper: die Zeitung."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Kopie": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A copy is a second sheet that looks like the first, which a tester names as paper."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erzählen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Telling and explaining are someone talking, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erklären": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Telling and explaining are someone talking, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Empfänger": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A recipient is one only beside the sender."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Schalter": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Der Schalter is a counter and a switch, and a tester names either as itself."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Ansage": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An announcement is a loudspeaker, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Durchsage": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An announcement is a loudspeaker, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Glückwunsch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Congratulations are a handshake or flowers, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:aufschreiben": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Writing something down is writing: schreiben."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gewicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A weight is a scale, which a tester names: die Waage."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gespräch": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A conversation is two people talking, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kursleiter": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A course leader is a teacher: der Lehrer."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Fernsehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Television is the set: der Fernseher."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Bogen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Der Bogen is an arc, a bow and a sheet; no one picture is all three."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Schwarze Brett": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "The notice board is die Pinnwand, drawn already."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Land": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A country, as a place, is a landscape a tester names as fields or a farm."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:unterschreiben": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Signing is a pen on a form, which a tester names as writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Beamte": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An official and customs are a uniform at a desk, which a tester names as police."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Zoll": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An official and customs are a uniform at a desk, which a tester names as police."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:männlich": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Male and female are symbols, which the style does not draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:weiblich": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Male and female are symbols, which the style does not draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:verboten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Forbidden is a sign, and a sign names what it forbids."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Bleistift": {
+   "status": "passed",
+   "sha": "9204f33414",
+   "bytes": 920,
+   "pencil": "ochre",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "9204f33414",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "pencil",
+     "alt": [
+      "writing",
+      "draw"
+     ],
+     "de": "der Bleistift",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kugelschreiber",
+     "round": 1,
+     "sha": "9204f33414",
+     "withSha": "00ca16aeca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a blue clicker pen with a pocket clip. B is a wooden pencil with an eraser."
+    },
+    {
+     "with": "voc:A1:der Radiergummi",
+     "round": 1,
+     "sha": "9204f33414",
+     "withSha": "55536f6b19",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pink/blue rubber block with crumbs; B is a pencil with a pink eraser end and a line."
+    }
+   ]
+  },
+  "voc:A1:der Kugelschreiber": {
+   "status": "passed",
+   "sha": "00ca16aeca",
+   "bytes": 1094,
+   "pencil": "sky",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "00ca16aeca",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "pen",
+     "alt": [
+      "ballpoint",
+      "writing"
+     ],
+     "de": "der Kugelschreiber",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Bleistift",
+     "round": 1,
+     "sha": "00ca16aeca",
+     "withSha": "9204f33414",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a blue clicker pen with a pocket clip. B is a wooden pencil with an eraser."
+    },
+    {
+     "with": "voc:A1:schreiben",
+     "round": 1,
+     "sha": "00ca16aeca",
+     "withSha": "bb40975795",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pen object with a squiggle; B shows a hand writing on a page."
+    }
+   ]
+  },
+  "voc:A1:der Radiergummi": {
+   "status": "passed",
+   "sha": "55536f6b19",
+   "bytes": 804,
+   "pencil": "coral",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "55536f6b19",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "eraser",
+     "alt": [
+      "rubber",
+      "block"
+     ],
+     "de": "der Radiergummi",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Bleistift",
+     "round": 1,
+     "sha": "55536f6b19",
+     "withSha": "9204f33414",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pink/blue rubber block with crumbs; B is a pencil with a pink eraser end and a line."
+    }
+   ]
+  },
+  "voc:A1:das Heft": {
+   "status": "passed",
+   "sha": "ef3170428a",
+   "bytes": 1688,
+   "pencil": "coral",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "afb3fe609c",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "book",
+     "alt": [
+      "notebook",
+      "diary"
+     ],
+     "de": "das Buch",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "ef3170428a",
+     "round": 2,
+     "date": "2026-12-21",
+     "en": "notebook",
+     "alt": [
+      "exercise book",
+      "book"
+     ],
+     "de": "das Heft",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Buch",
+     "round": 1,
+     "sha": "afb3fe609c",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a closed hardcover with a bookmark; B is an open ruled notebook with margin lines and handwriting."
+    },
+    {
+     "with": "voc:A1:das Papier",
+     "round": 1,
+     "sha": "afb3fe609c",
+     "withSha": "0a47ee81be",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of blank sheets; B is a ruled open notebook."
+    },
+    {
+     "with": "voc:A1:schreiben",
+     "round": 1,
+     "sha": "afb3fe609c",
+     "withSha": "bb40975795",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an open ruled notebook; B is a hand with a pen writing."
+    },
+    {
+     "with": "voc:A1:das Buch",
+     "round": 2,
+     "sha": "ef3170428a",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a thick hardcover book with a bookmark; B is a thin soft notebook with a label and a squared-grid page."
+    },
+    {
+     "with": "voc:A1:das Papier",
+     "round": 2,
+     "sha": "ef3170428a",
+     "withSha": "0a47ee81be",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of loose sheets; B is a notebook with a label and a grid page."
+    },
+    {
+     "with": "voc:A1:schreiben",
+     "round": 2,
+     "sha": "ef3170428a",
+     "withSha": "bb40975795",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a hand with a pen writing on a page; B is a notebook object."
+    }
+   ]
+  },
+  "voc:A1:das Papier": {
+   "status": "passed",
+   "sha": "0a47ee81be",
+   "bytes": 460,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "0a47ee81be",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "papers",
+     "alt": [
+      "documents",
+      "sheets"
+     ],
+     "de": "die Papiere",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Heft",
+     "round": 1,
+     "sha": "0a47ee81be",
+     "withSha": "afb3fe609c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of blank sheets; B is a ruled open notebook."
+    },
+    {
+     "with": "voc:A1:das Heft",
+     "round": 2,
+     "sha": "0a47ee81be",
+     "withSha": "ef3170428a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of loose sheets; B is a notebook with a label and a grid page."
+    }
+   ]
+  },
+  "voc:A1:der Brief": {
+   "status": "passed",
+   "sha": "540fef6d66",
+   "bytes": 1575,
+   "pencil": "camel",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "540fef6d66",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "letter",
+     "alt": [
+      "envelope",
+      "mail"
+     ],
+     "de": "der Brief",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Briefmarke",
+     "round": 1,
+     "sha": "540fef6d66",
+     "withSha": "de55936a64",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an envelope with a letter sticking out; B is a perforated stamp with a postmark."
+    },
+    {
+     "with": "voc:A1:schreiben",
+     "round": 1,
+     "sha": "540fef6d66",
+     "withSha": "bb40975795",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an envelope with a letter; B is a hand writing with a pen on paper."
+    }
+   ]
+  },
+  "voc:A1:die Briefmarke": {
+   "status": "passed",
+   "sha": "de55936a64",
+   "bytes": 3065,
+   "pencil": "sky",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "de55936a64",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "stamp",
+     "alt": [
+      "postage stamp",
+      "postmark"
+     ],
+     "de": "die Briefmarke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Brief",
+     "round": 1,
+     "sha": "de55936a64",
+     "withSha": "540fef6d66",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an envelope with a letter sticking out; B is a perforated stamp with a postmark."
+    },
+    {
+     "with": "voc:A1:die Postkarte",
+     "round": 1,
+     "sha": "de55936a64",
+     "withSha": "d465f46fc4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a postcard with a picture and an address side; B is a single stamp with a postmark."
+    }
+   ]
+  },
+  "voc:A1:die Postkarte": {
+   "status": "passed",
+   "sha": "d465f46fc4",
+   "bytes": 2261,
+   "pencil": "sky",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "d465f46fc4",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "postcard",
+     "alt": [
+      "card",
+      "letter"
+     ],
+     "de": "die Postkarte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Foto",
+     "round": 2,
+     "sha": "d465f46fc4",
+     "withSha": "33a44d7450",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a set of instant-photo prints; B has a stamp, address lines and handwriting on a card with a picture on the back."
+    },
+    {
+     "with": "voc:A1:die Briefmarke",
+     "round": 1,
+     "sha": "d465f46fc4",
+     "withSha": "de55936a64",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a postcard with a picture and an address side; B is a single stamp with a postmark."
+    },
+    {
+     "with": "voc:A1:die Karte",
+     "round": 3,
+     "sha": "d465f46fc4",
+     "withSha": "2f5bd9dd54",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows playing cards. B shows a postcard with a stamp, address lines and a scenic picture."
+    }
+   ]
+  },
+  "voc:A1:die Zeitung": {
+   "status": "passed",
+   "sha": "a063c3dd0f",
+   "bytes": 830,
+   "pencil": "sky",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "a063c3dd0f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "newspaper",
+     "alt": [
+      "news",
+      "magazine"
+     ],
+     "de": "die Zeitung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kiosk",
+     "round": 2,
+     "sha": "a063c3dd0f",
+     "withSha": "645f9d19cb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stall with a vendor; B is a newspaper page with a headline and a photo."
+    },
+    {
+     "with": "voc:A1:das Buch",
+     "round": 1,
+     "sha": "a063c3dd0f",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a closed bound book with a bookmark; B is a newspaper page with headline, columns and photo."
+    },
+    {
+     "with": "voc:A1:der Kiosk",
+     "round": 1,
+     "sha": "a063c3dd0f",
+     "withSha": "3709e5bd07",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small striped-awning stand with papers on display; B is a newspaper page."
+    }
+   ]
+  },
+  "voc:A1:die Musik": {
+   "status": "passed",
+   "sha": "73fc08ece3",
+   "bytes": 1207,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "73fc08ece3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "music",
+     "alt": [
+      "sheet music",
+      "notes"
+     ],
+     "de": "die Musik",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Radio",
+     "round": 1,
+     "sha": "73fc08ece3",
+     "withSha": "b61fdb839d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a music staff with notes; B is a radio with an antenna, dial and sound waves."
+    },
+    {
+     "with": "voc:A1:hören",
+     "round": 1,
+     "sha": "73fc08ece3",
+     "withSha": "fbeeb4d4f1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a staff with notes and a clef; B is a person with a hand at the ear and sound waves."
+    },
+    {
+     "with": "voc:A1:tanzen",
+     "round": 1,
+     "sha": "73fc08ece3",
+     "withSha": "6f2976b5cf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a dancing person; B is a music staff with notes."
+    }
+   ]
+  },
+  "voc:A1:der Film": {
+   "status": "passed",
+   "sha": "f93c27d2f9",
+   "bytes": 1759,
+   "pencil": "graphite",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "f93c27d2f9",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "film",
+     "alt": [
+      "movie",
+      "film reel"
+     ],
+     "de": "der Film",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Kino",
+     "round": 1,
+     "sha": "f93c27d2f9",
+     "withSha": "2d45ec1643",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a screen, seats and an audience; B shows a film reel and filmstrip."
+    }
+   ]
+  },
+  "voc:A1:das Radio": {
+   "status": "passed",
+   "sha": "b61fdb839d",
+   "bytes": 1264,
+   "pencil": "coral",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "b61fdb839d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "radio",
+     "alt": [
+      "boombox",
+      "stereo"
+     ],
+     "de": "das Radio",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Musik",
+     "round": 1,
+     "sha": "b61fdb839d",
+     "withSha": "73fc08ece3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a music staff with notes; B is a radio with an antenna, dial and sound waves."
+    }
+   ]
+  },
+  "voc:A1:die Karte": {
+   "status": "passed",
+   "sha": "2f5bd9dd54",
+   "bytes": 2292,
+   "pencil": "sky",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "2f5bd9dd54",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "playing cards",
+     "alt": [
+      "cards",
+      "card game"
+     ],
+     "de": "die Spielkarten",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kreditkarte",
+     "round": 1,
+     "sha": "2f5bd9dd54",
+     "withSha": "d8edde1844",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is playing cards; B is a bank card with a chip and contactless symbol."
+    },
+    {
+     "with": "voc:A1:die Postkarte",
+     "round": 3,
+     "sha": "2f5bd9dd54",
+     "withSha": "d465f46fc4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows playing cards. B shows a postcard with a stamp, address lines and a scenic picture."
+    },
+    {
+     "with": "voc:A1:die Kinokarte",
+     "round": 4,
+     "sha": "2f5bd9dd54",
+     "withSha": "077586d6ef",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a ticket with a clapperboard and film strip; B is playing cards."
+    }
+   ]
+  },
+  "voc:A1:der Kalender": {
+   "status": "passed",
+   "sha": "55078e7f1d",
+   "bytes": 1026,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "55078e7f1d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "calendar",
+     "alt": [
+      "date",
+      "schedule"
+     ],
+     "de": "der Kalender",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Idee": {
+   "status": "passed",
+   "sha": "e78099c21f",
+   "bytes": 2898,
+   "pencil": "ochre",
+   "share": 0.58,
+   "tries": [
+    {
+     "sha": "e78099c21f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "idea",
+     "alt": [
+      "inspiration",
+      "light bulb"
+     ],
+     "de": "die Idee",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Lampe",
+     "round": 1,
+     "sha": "e78099c21f",
+     "withSha": "16a6ba61b6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a table lamp with a shade; B is a person with a light bulb overhead."
+    },
+    {
+     "with": "voc:A1:denken",
+     "round": 1,
+     "sha": "e78099c21f",
+     "withSha": "6374193dbb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person with a thought bubble; B is a lightbulb over a person."
+    }
+   ]
+  }
+ }
+}

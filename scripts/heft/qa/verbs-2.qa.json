@@ -1,0 +1,1346 @@
+{
+ "chunk": "verbs-2",
+ "words": {
+  "voc:A1:sein": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:haben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:werden": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:machen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:tun": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:heißen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:finden": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:verstehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wissen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kennen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:glauben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:brauchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bleiben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gehören": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gefallen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fehlen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erlauben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:stattfinden": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erreichen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:erledigen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:aussehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:versuchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ausprobieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:vergessen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bekommen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:benutzen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:planen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:organisieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anbieten": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:abgeben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:danken": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wiederholen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:leben": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "A verb of being, having, knowing or meaning has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:beginnen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "Beginning, stopping and lasting are moments in time, not things to see."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anfangen": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "Beginning, stopping and lasting are moments in time, not things to see."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:starten": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "Beginning, stopping and lasting are moments in time, not things to see."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:aufhören": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "Beginning, stopping and lasting are moments in time, not things to see."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dauern": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "Beginning, stopping and lasting are moments in time, not things to see."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kosten": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A cost is a figure on a tag."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:können": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A modal verb has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wollen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A modal verb has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mögen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A modal verb has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sollen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A modal verb has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:müssen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A modal verb has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:dürfen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FUNCTION",
+    "why": "A modal verb has no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:stehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Every figure stands: standing is no picture of its own."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "FACE",
+    "why": "Seeing is the eyes, and Heftskizze draws no faces."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sprechen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Speaking, asking, answering and saying are two people and their bubbles, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sagen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Speaking, asking, answering and saying are two people and their bubbles, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:fragen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Speaking, asking, answering and saying are two people and their bubbles, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:antworten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Speaking, asking, answering and saying are two people and their bubbles, which a tester names as talking."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:geben": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:nehmen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:bringen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:holen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mitbringen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mitnehmen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:abholen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Giving, taking, bringing and fetching are one picture seen from two sides."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kommen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Coming, meeting, visiting and coming along are two people at a door, named as the visit."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:treffen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Coming, meeting, visiting and coming along are two people at a door, named as the visit."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:besuchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Coming, meeting, visiting and coming along are two people at a door, named as the visit."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mitkommen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Coming, meeting, visiting and coming along are two people at a door, named as the visit."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wohnen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Living somewhere is a house, which a tester names as the house."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:helfen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Helping takes two, and a tester names the fall or the lift instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:öffnen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Opening and closing are a door or a box, named for the door or the box."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:aufmachen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Opening and closing are a door or a box, named for the door or the box."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schließen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Opening and closing are a door or a box, named for the door or the box."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:tragen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Carrying is the moving box (umziehen), the child on the shoulders (der Vater) or the shopping (einkaufen), each drawn for its own word."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:warten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Waiting is someone at a stop or looking at a watch, which a tester names as the stop or the time."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:drücken": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Pressing, switching and turning are a finger on a button, named as the button or the light."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:anmachen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Pressing, switching and turning are a finger on a button, named as the button or the light."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einschalten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Pressing, switching and turning are a finger on a button, named as the button or the light."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:ausmachen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Pressing, switching and turning are a finger on a button, named as the button or the light."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:umdrehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Pressing, switching and turning are a finger on a button, named as the button or the light."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:festhalten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Holding on and holding are a hand on a rail, named as the rail."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:halten": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Holding on and holding are a hand on a rail, named as the rail."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:füllen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Filling is pouring, and sending is posting: a tester names the jug or the letter."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:schicken": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Filling is pouring, and sending is posting: a tester names the jug or the letter."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kopieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Copying is a copier, which a tester names as a printer."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:aufpassen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Paying attention is a face."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lieben": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Love is a heart, which a tester names as the heart, or a hug, which is umarmen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:essen": {
+   "status": "passed",
+   "sha": "c3d27040a5",
+   "bytes": 2596,
+   "pencil": "sky",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "c3d27040a5",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "eat",
+     "alt": [
+      "soup",
+      "dine"
+     ],
+     "de": "essen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:trinken",
+     "round": 1,
+     "sha": "c3d27040a5",
+     "withSha": "dd5024b097",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person at a table with a steaming bowl, hand to mouth; B is a person tipping a bottle to the mouth."
+    },
+    {
+     "with": "voc:A1:kochen",
+     "round": 1,
+     "sha": "c3d27040a5",
+     "withSha": "1ea2fd8538",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person stirring a pot on a stove; B is a person eating at a table."
+    },
+    {
+     "with": "voc:A1:die Suppe",
+     "round": 1,
+     "sha": "c3d27040a5",
+     "withSha": "24d19dd110",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a steaming bowl with a spoon; B is a person eating at a table."
+    }
+   ]
+  },
+  "voc:A1:arbeiten": {
+   "status": "passed",
+   "sha": "ef6ab05eaa",
+   "bytes": 2157,
+   "pencil": "camel",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "ef6ab05eaa",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "work",
+     "alt": [
+      "type",
+      "use a computer"
+     ],
+     "de": "arbeiten",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Laptop",
+     "round": 2,
+     "sha": "ef6ab05eaa",
+     "withSha": "af8abe8c66",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is the laptop object alone; B is a person typing at a desk."
+    },
+    {
+     "with": "voc:A1:das Büro",
+     "round": 1,
+     "sha": "ef6ab05eaa",
+     "withSha": "86363354ce",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty desk with a monitor, chair and filing cabinet; B is a person typing on a laptop."
+    },
+    {
+     "with": "voc:A1:lernen",
+     "round": 1,
+     "sha": "ef6ab05eaa",
+     "withSha": "b79b3394d2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a person writing in a notebook next to a stack of books; B is a person at a laptop with a mug."
+    }
+   ]
+  },
+  "voc:A1:lernen": {
+   "status": "passed",
+   "sha": "b79b3394d2",
+   "bytes": 2321,
+   "pencil": "leaf",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "b79b3394d2",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "study",
+     "alt": [
+      "write",
+      "learn"
+     ],
+     "de": "lernen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:arbeiten",
+     "round": 1,
+     "sha": "b79b3394d2",
+     "withSha": "ef6ab05eaa",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a person writing in a notebook next to a stack of books; B is a person at a laptop with a mug."
+    },
+    {
+     "with": "voc:A1:lesen",
+     "round": 1,
+     "sha": "b79b3394d2",
+     "withSha": "2f5c07fbe4",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a person holding an open book; B is a person at a desk with notebook and book stack."
+    },
+    {
+     "with": "voc:A1:der Schüler",
+     "round": 1,
+     "sha": "b79b3394d2",
+     "withSha": "31dfe9689e",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: pupil with raised hand and school bag; B: person bent over a book with note-taking and a stack of books, an activity"
+    },
+    {
+     "with": "voc:A1:die Prüfung",
+     "round": 1,
+     "sha": "b79b3394d2",
+     "withSha": "42f3f4f481",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: two people writing at separate desks under a clock, a test; B: one person studying with a book stack"
+    }
+   ]
+  },
+  "voc:A1:schreiben": {
+   "status": "passed",
+   "sha": "bb40975795",
+   "bytes": 3348,
+   "pencil": "coral",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "bb40975795",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "write",
+     "alt": [
+      "fill in",
+      "note"
+     ],
+     "de": "schreiben",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kugelschreiber",
+     "round": 1,
+     "sha": "bb40975795",
+     "withSha": "00ca16aeca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pen object with a squiggle; B shows a hand writing on a page."
+    },
+    {
+     "with": "voc:A1:der Brief",
+     "round": 1,
+     "sha": "bb40975795",
+     "withSha": "540fef6d66",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an envelope with a letter; B is a hand writing with a pen on paper."
+    },
+    {
+     "with": "voc:A1:das Heft",
+     "round": 1,
+     "sha": "bb40975795",
+     "withSha": "afb3fe609c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an open ruled notebook; B is a hand with a pen writing."
+    },
+    {
+     "with": "voc:A1:das Heft",
+     "round": 2,
+     "sha": "bb40975795",
+     "withSha": "ef3170428a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a hand with a pen writing on a page; B is a notebook object."
+    }
+   ]
+  },
+  "voc:A1:sitzen": {
+   "status": "passed",
+   "sha": "b04558c8fb",
+   "bytes": 1823,
+   "pencil": "brown",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "b04558c8fb",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "sit",
+     "alt": [
+      "wait",
+      "sit down"
+     ],
+     "de": "sitzen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Stuhl",
+     "round": 1,
+     "sha": "b04558c8fb",
+     "withSha": "8879e0ee4b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty chair; B is a person seated on a chair."
+    },
+    {
+     "with": "voc:A1:liegen",
+     "round": 1,
+     "sha": "b04558c8fb",
+     "withSha": "89538309d2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person lying flat; B shows a person sitting on a chair."
+    }
+   ]
+  },
+  "voc:A1:liegen": {
+   "status": "passed",
+   "sha": "89538309d2",
+   "bytes": 1520,
+   "pencil": "coral",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "89538309d2",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "lie",
+     "alt": [
+      "lie down",
+      "rest"
+     ],
+     "de": "liegen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:schlafen",
+     "round": 1,
+     "sha": "89538309d2",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a person lying awake on a mat with knee raised; B is a person under a blanket in bed with moon and stars, so sleeping."
+    },
+    {
+     "with": "voc:A1:sitzen",
+     "round": 1,
+     "sha": "89538309d2",
+     "withSha": "b04558c8fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person lying flat; B shows a person sitting on a chair."
+    }
+   ]
+  },
+  "voc:A1:aufstehen": {
+   "status": "passed",
+   "sha": "532590ef56",
+   "bytes": 2192,
+   "pencil": "sky",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "09ac0d6f76",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "wake up",
+     "alt": [
+      "stretch",
+      "get up"
+     ],
+     "de": "aufwachen",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "532590ef56",
+     "round": 2,
+     "date": "2026-12-21",
+     "en": "stand up",
+     "alt": [
+      "get up",
+      "sit down"
+     ],
+     "de": "aufstehen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:schlafen",
+     "round": 1,
+     "sha": "09ac0d6f76",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person stretching beside a ringing alarm clock; B is a person asleep in bed at night."
+    },
+    {
+     "with": "voc:A1:das Bett",
+     "round": 1,
+     "sha": "09ac0d6f76",
+     "withSha": "c402dabf5e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person stretching on the edge of a bed with an alarm clock; B is an empty bed."
+    },
+    {
+     "with": "voc:A1:schlafen",
+     "round": 2,
+     "sha": "532590ef56",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person rising from the bed; B shows a person lying under a blanket at night with moon and stars."
+    },
+    {
+     "with": "voc:A1:das Bett",
+     "round": 2,
+     "sha": "532590ef56",
+     "withSha": "c402dabf5e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person standing up beside the bed; B shows an empty bed alone."
+    }
+   ]
+  },
+  "voc:A1:hören": {
+   "status": "passed",
+   "sha": "fbeeb4d4f1",
+   "bytes": 2203,
+   "pencil": "leaf",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "fbeeb4d4f1",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "listen",
+     "alt": [
+      "hear",
+      "phone"
+     ],
+     "de": "hören",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:telefonieren",
+     "round": 2,
+     "sha": "fbeeb4d4f1",
+     "withSha": "ef500190b2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A holds a phone to the ear with sound waves; B has a hand cupped to the ear with waves coming in and no phone."
+    },
+    {
+     "with": "voc:A1:die Musik",
+     "round": 1,
+     "sha": "fbeeb4d4f1",
+     "withSha": "73fc08ece3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a staff with notes and a clef; B is a person with a hand at the ear and sound waves."
+    }
+   ]
+  },
+  "voc:A1:riechen": {
+   "status": "passed",
+   "sha": "2993550f49",
+   "bytes": 2343,
+   "pencil": "leaf",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "2993550f49",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "smell",
+     "alt": [
+      "sniff",
+      "flower"
+     ],
+     "de": "riechen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Blume",
+     "round": 1,
+     "sha": "2993550f49",
+     "withSha": "aae943de43",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person sniffing a flower with scent wiggles; B is a plain flower."
+    }
+   ]
+  },
+  "voc:A1:suchen": {
+   "status": "passed",
+   "sha": "3a29750ea4",
+   "bytes": 1772,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "3a29750ea4",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "search",
+     "alt": [
+      "look for",
+      "examine"
+     ],
+     "de": "suchen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:reparieren": {
+   "status": "passed",
+   "sha": "cfaaf2a43f",
+   "bytes": 2681,
+   "pencil": "sky",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "cfaaf2a43f",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "repair",
+     "alt": [
+      "fix",
+      "bike repair"
+     ],
+     "de": "reparieren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:kaputt",
+     "round": 1,
+     "sha": "cfaaf2a43f",
+     "withSha": "b13980495b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a smartphone with a cracked screen and shards; B is a person working on an upside-down bicycle."
+    },
+    {
+     "with": "voc:A1:das Fahrrad",
+     "round": 1,
+     "sha": "cfaaf2a43f",
+     "withSha": "47e45f4704",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain bicycle; B is a person fixing an upside-down bike."
+    }
+   ]
+  },
+  "voc:A1:grillen": {
+   "status": "passed",
+   "sha": "486509bb52",
+   "bytes": 2446,
+   "pencil": "graphite",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "486509bb52",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "grill",
+     "alt": [
+      "barbecue",
+      "cook"
+     ],
+     "de": "grillen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Picknick",
+     "round": 1,
+     "sha": "486509bb52",
+     "withSha": "ce187e3608",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person with tongs at a barbecue grill; B shows a blanket with a basket and an apple."
+    },
+    {
+     "with": "voc:A1:kochen",
+     "round": 1,
+     "sha": "486509bb52",
+     "withSha": "1ea2fd8538",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person at a stove stirring a steaming pot; B is a person at a barbecue grill with tongs."
+    },
+    {
+     "with": "voc:A1:die Wurst",
+     "round": 1,
+     "sha": "486509bb52",
+     "withSha": "f0713a41fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person grilling at a barbecue; B is sausages on a plate."
+    }
+   ]
+  },
+  "voc:A1:denken": {
+   "status": "passed",
+   "sha": "6374193dbb",
+   "bytes": 1833,
+   "pencil": "sky",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "6374193dbb",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "think",
+     "alt": [
+      "wonder",
+      "imagine"
+     ],
+     "de": "denken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:träumen",
+     "round": 2,
+     "sha": "6374193dbb",
+     "withSha": "d3169ea66f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a standing person with a hand at the chin and an empty thought bubble; B is a sleeper in bed with a boat in the bubble."
+    },
+    {
+     "with": "voc:A1:die Idee",
+     "round": 1,
+     "sha": "6374193dbb",
+     "withSha": "e78099c21f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person with a thought bubble; B is a lightbulb over a person."
+    }
+   ]
+  }
+ }
+}

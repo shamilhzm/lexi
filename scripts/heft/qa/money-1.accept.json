@@ -1,0 +1,279 @@
+{
+  "_rule": "Fixed before the test, from en and syn. Cash is das Bargeld (A2) and is accepted for das Geld: a picture of money is cash. A payment is die Zahlung (A2) and is accepted for bezahlen: the act is the payment. A card alone is die Karte, a bag with handles die Tasche, a present das Geschenk, a shop das Geschäft, coffee der Kaffee, a car das Auto, a shopping trolley der Einkaufswagen, a cashier der Kassierer, a waiter der Kellner, a police officer der Polizist. Agent nouns go in not.",
+  "voc:A1:das Geld": {
+    "en": [
+      "money",
+      "cash",
+      "banknotes",
+      "bank notes",
+      "bills",
+      "notes and coins",
+      "coins and notes",
+      "paper money",
+      "currency"
+    ],
+    "de": [
+      "Geld",
+      "Bargeld",
+      "Geldscheine",
+      "Scheine"
+    ]
+  },
+  "voc:A1:die Kreditkarte": {
+    "en": [
+      "credit card",
+      "bank card",
+      "debit card",
+      "payment card",
+      "contactless card",
+      "credit cards",
+      "ec card"
+    ],
+    "de": [
+      "Kreditkarte",
+      "EC-Karte",
+      "Bankkarte",
+      "Girokarte"
+    ]
+  },
+  "voc:A1:die Kasse": {
+    "en": [
+      "cash register",
+      "till",
+      "register",
+      "checkout",
+      "cash desk",
+      "point of sale",
+      "cash till"
+    ],
+    "de": [
+      "Kasse",
+      "Registrierkasse",
+      "Ladenkasse"
+    ]
+  },
+  "voc:A1:die Dose": {
+    "en": [
+      "can",
+      "tin",
+      "tin can",
+      "canned food",
+      "tinned food",
+      "can of food",
+      "food can",
+      "soup can",
+      "cans"
+    ],
+    "de": [
+      "Dose",
+      "Konservendose",
+      "Büchse",
+      "Blechdose"
+    ]
+  },
+  "voc:A1:die Tüte": {
+    "en": [
+      "paper bag",
+      "bag",
+      "brown bag",
+      "brown paper bag",
+      "shopping bag",
+      "lunch bag",
+      "grocery bag"
+    ],
+    "de": [
+      "Tüte",
+      "Papiertüte",
+      "Einkaufstüte"
+    ]
+  },
+  "voc:A1:die Schachtel": {
+    "en": [
+      "box",
+      "small box",
+      "cardboard box",
+      "open box",
+      "empty box",
+      "little box",
+      "carton"
+    ],
+    "de": [
+      "Schachtel",
+      "Karton",
+      "Kiste",
+      "Box"
+    ]
+  },
+  "voc:A1:die Lebensmittel": {
+    "en": [
+      "groceries",
+      "food",
+      "foodstuffs",
+      "food items",
+      "provisions",
+      "grocery",
+      "groceries shopping"
+    ],
+    "de": [
+      "Lebensmittel",
+      "Essen",
+      "Einkäufe"
+    ]
+  },
+  "voc:A1:der Automat": {
+    "en": [
+      "vending machine",
+      "snack machine",
+      "drinks machine",
+      "drink machine",
+      "soda machine",
+      "vending",
+      "machine"
+    ],
+    "de": [
+      "Automat",
+      "Getränkeautomat",
+      "Snackautomat",
+      "Verkaufsautomat"
+    ]
+  },
+  "voc:A1:der Kiosk": {
+    "en": [
+      "kiosk",
+      "newsstand",
+      "news stand",
+      "newspaper stand",
+      "newsagent",
+      "newsagents",
+      "news kiosk"
+    ],
+    "de": [
+      "Kiosk",
+      "Zeitungskiosk",
+      "Bude",
+      "Trafik"
+    ]
+  },
+  "voc:A1:der Supermarkt": {
+    "en": [
+      "supermarket",
+      "grocery store",
+      "supermarket aisle",
+      "supermarket shelves",
+      "grocery"
+    ],
+    "de": [
+      "Supermarkt",
+      "Lebensmittelgeschäft"
+    ]
+  },
+  "voc:A1:der Markt": {
+    "en": [
+      "market",
+      "marketplace",
+      "market stalls",
+      "market stall",
+      "farmers market",
+      "farmer's market",
+      "street market",
+      "fruit market",
+      "food market"
+    ],
+    "de": [
+      "Markt",
+      "Wochenmarkt",
+      "Marktstand",
+      "Bauernmarkt"
+    ]
+  },
+  "voc:A1:das Restaurant": {
+    "en": [
+      "restaurant",
+      "fine dining",
+      "dining",
+      "restaurant table",
+      "eating out"
+    ],
+    "de": [
+      "Restaurant",
+      "Lokal",
+      "Gaststätte"
+    ]
+  },
+  "voc:A1:das Café": {
+    "en": [
+      "café",
+      "cafe",
+      "coffee shop",
+      "coffeehouse",
+      "coffee house",
+      "bistro",
+      "cafés",
+      "cafes",
+      "street cafe"
+    ],
+    "de": [
+      "Café",
+      "Kaffeehaus",
+      "Cafe"
+    ]
+  },
+  "voc:A1:die Polizei": {
+    "en": [
+      "police",
+      "police car",
+      "police vehicle",
+      "patrol car",
+      "cop car",
+      "police cars"
+    ],
+    "de": [
+      "Polizei",
+      "Polizeiauto",
+      "Streifenwagen",
+      "Polizeiwagen"
+    ]
+  },
+  "voc:A1:einkaufen": {
+    "en": [
+      "shopping",
+      "to shop",
+      "shop",
+      "go shopping",
+      "going shopping",
+      "grocery shopping",
+      "buying groceries",
+      "food shopping",
+      "doing the shopping"
+    ],
+    "de": [
+      "einkaufen",
+      "Einkaufen",
+      "einkaufen gehen"
+    ],
+    "not": [
+      "shopper",
+      "shoppers",
+      "customer"
+    ]
+  },
+  "voc:A1:bezahlen": {
+    "en": [
+      "pay",
+      "paying",
+      "to pay",
+      "payment",
+      "card payment",
+      "contactless payment",
+      "paying by card",
+      "pay by card",
+      "paying with card"
+    ],
+    "de": [
+      "bezahlen",
+      "zahlen",
+      "Bezahlung",
+      "Kartenzahlung"
+    ]
+  }
+}

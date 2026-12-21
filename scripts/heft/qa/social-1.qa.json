@@ -1,0 +1,721 @@
+{
+ "chunk": "social-1",
+ "words": {
+  "voc:A1:feiern": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Celebrating is a party: die Party."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Einladung": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "An invitation is a card with writing on it."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:einladen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Inviting is a card or a call: die Einladung."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lächeln": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A smile and a laugh are faces, and the style draws none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:lachen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A smile and a laugh are faces, and the style draws none."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:gratulieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Congratulating is a handshake or flowers, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sich vorstellen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Introducing oneself is a handshake, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:sich kümmern": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Taking care of someone is helping: helfen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Glück": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Luck is a four-leaf clover or a horseshoe, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:kennenlernen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Getting to know someone is a handshake: treffen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Wiedersehen": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A reunion is a hug, which a tester names instead."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Gast": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A guest, a member or a partner is one only beside the host, the club or the other partner."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Mitglied": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A guest, a member or a partner is one only beside the host, the club or the other partner."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Partnerin": {
+   "status": "skipped",
+   "skip": {
+    "code": "RELATION",
+    "why": "A guest, a member or a partner is one only beside the host, the club or the other partner."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:mitmachen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Interesse": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Kontakt": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Wunsch": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:entschuldigen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:wünschen": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Verein": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gefühl": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Hobby": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Freizeit": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Spaß": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Veranstaltung": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "No thing to draw."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Künstler": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An artist is a painter at an easel, which a tester names: der Maler, malen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Kunst": {
+   "status": "skipped",
+   "skip": {
+    "code": "ABSTRACT",
+    "why": "Art is any work of it: das Bild, malen."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Roman": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A novel is a book: das Buch."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Gedicht": {
+   "status": "skipped",
+   "skip": {
+    "code": "TEXT",
+    "why": "A poem is writing."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Lied": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A song is notes, which a tester names as music: die Musik."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Schriftsteller": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A writer is someone writing: schreiben."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Hörspiel": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A radio play is a radio: das Radio."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:das Publikum": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "An audience is rows of people facing a stage: das Theater."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Premiere": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A premiere is a cinema or a theatre: das Kino, das Theater."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:inszenieren": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Staging a play is the theatre: das Theater."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Eintritt": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Admission is a ticket: die Eintrittskarte."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:die Führung": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A guided tour is a group behind a guide, which a tester names as tourists."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A1:der Geburtstag": {
+   "status": "passed",
+   "sha": "f32c2699d1",
+   "bytes": 1850,
+   "pencil": "camel",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "f32c2699d1",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "birthday cake",
+     "alt": [
+      "cake",
+      "birthday"
+     ],
+     "de": "der Geburtstag",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Kerze",
+     "round": 1,
+     "sha": "f32c2699d1",
+     "withSha": "4652dc7822",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single candle; B is a cake with four lit candles and confetti."
+    },
+    {
+     "with": "voc:A1:der Kuchen",
+     "round": 1,
+     "sha": "f32c2699d1",
+     "withSha": "c28ad1a776",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a plain cake with a slice cut out; B is a cake with candles, which suggests a birthday."
+    },
+    {
+     "with": "voc:A1:die Party",
+     "round": 1,
+     "sha": "f32c2699d1",
+     "withSha": "97db09ad64",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has balloons, bunting and confetti; B is a cake with candles."
+    }
+   ]
+  },
+  "voc:A1:das Geschenk": {
+   "status": "passed",
+   "sha": "0da10684f3",
+   "bytes": 795,
+   "pencil": "coral",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "0da10684f3",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "gift",
+     "alt": [
+      "present",
+      "surprise"
+     ],
+     "de": "das Geschenk",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Schachtel",
+     "round": 1,
+     "sha": "0da10684f3",
+     "withSha": "8092bd64c2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a gift with a ribbon bow; B is a plain cardboard box with an open lid."
+    }
+   ]
+  },
+  "voc:A1:die Hochzeit": {
+   "status": "passed",
+   "sha": "f35482acf6",
+   "bytes": 4518,
+   "pencil": "graphite",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "f35482acf6",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "wedding",
+     "alt": [
+      "married couple",
+      "bride and groom"
+     ],
+     "de": "die Hochzeit",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A1:die Party": {
+   "status": "passed",
+   "sha": "97db09ad64",
+   "bytes": 2776,
+   "pencil": "coral",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "97db09ad64",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "party",
+     "alt": [
+      "celebration",
+      "birthday"
+     ],
+     "de": "die Party",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Geburtstag",
+     "round": 1,
+     "sha": "97db09ad64",
+     "withSha": "f32c2699d1",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has balloons, bunting and confetti; B is a cake with candles."
+    },
+    {
+     "with": "voc:A1:die Disco",
+     "round": 1,
+     "sha": "97db09ad64",
+     "withSha": "fecfe06b82",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has balloons and bunting; B is a mirror ball with light beams."
+    }
+   ]
+  },
+  "voc:A1:anstoßen": {
+   "status": "passed",
+   "sha": "7daf5f1a8d",
+   "bytes": 2310,
+   "pencil": "ochre",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "7daf5f1a8d",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "cheers",
+     "alt": [
+      "toast",
+      "celebration"
+     ],
+     "de": "Prost",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Glas",
+     "round": 1,
+     "sha": "7daf5f1a8d",
+     "withSha": "95d6e86c12",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two hands clinking glasses; B is a single plain drinking glass."
+    }
+   ]
+  },
+  "voc:A1:das Picknick": {
+   "status": "passed",
+   "sha": "ce187e3608",
+   "bytes": 1017,
+   "pencil": "coral",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "ce187e3608",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "picnic",
+     "alt": [
+      "blanket",
+      "basket"
+     ],
+     "de": "das Picknick",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:grillen",
+     "round": 1,
+     "sha": "ce187e3608",
+     "withSha": "486509bb52",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person with tongs at a barbecue grill; B shows a blanket with a basket and an apple."
+    }
+   ]
+  },
+  "voc:A1:tanzen": {
+   "status": "passed",
+   "sha": "6f2976b5cf",
+   "bytes": 2316,
+   "pencil": "coral",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "6f2976b5cf",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "dance",
+     "alt": [
+      "music",
+      "party"
+     ],
+     "de": "tanzen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:springen",
+     "round": 1,
+     "sha": "6f2976b5cf",
+     "withSha": "206b8e50e9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a figure airborne with arms raised; B is a figure with music notes and arms swung out."
+    },
+    {
+     "with": "voc:A1:die Disco",
+     "round": 1,
+     "sha": "6f2976b5cf",
+     "withSha": "fecfe06b82",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person dancing with music notes; B is a mirror ball."
+    },
+    {
+     "with": "voc:A1:die Musik",
+     "round": 1,
+     "sha": "6f2976b5cf",
+     "withSha": "73fc08ece3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a dancing person; B is a music staff with notes."
+    }
+   ]
+  },
+  "voc:A1:die Disco": {
+   "status": "passed",
+   "sha": "fecfe06b82",
+   "bytes": 776,
+   "pencil": "graphite",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "fecfe06b82",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "disco ball",
+     "alt": [
+      "party",
+      "disco"
+     ],
+     "de": "die Disco",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Party",
+     "round": 1,
+     "sha": "fecfe06b82",
+     "withSha": "97db09ad64",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has balloons and bunting; B is a mirror ball with light beams."
+    },
+    {
+     "with": "voc:A1:tanzen",
+     "round": 1,
+     "sha": "fecfe06b82",
+     "withSha": "6f2976b5cf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person dancing with music notes; B is a mirror ball."
+    }
+   ]
+  },
+  "voc:A1:malen": {
+   "status": "passed",
+   "sha": "87a21fcccf",
+   "bytes": 791,
+   "pencil": "leaf",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "87a21fcccf",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "painting",
+     "alt": [
+      "easel",
+      "art"
+     ],
+     "de": "das Gemälde",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Farbe",
+     "round": 1,
+     "sha": "87a21fcccf",
+     "withSha": "913165a357",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is an easel and canvas with a brush; B is paint pots in different colours."
+    }
+   ]
+  },
+  "voc:A1:das Museum": {
+   "status": "passed",
+   "sha": "2af4ecc0b6",
+   "bytes": 1101,
+   "pencil": "graphite",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "2af4ecc0b6",
+     "round": 1,
+     "date": "2026-12-20",
+     "en": "museum",
+     "alt": [
+      "temple",
+      "bank"
+     ],
+     "de": "das Museum",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Theater",
+     "round": 1,
+     "sha": "2af4ecc0b6",
+     "withSha": "09188c662c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stage with curtains and an audience; B is a columned building with banners."
+    }
+   ]
+  }
+ }
+}

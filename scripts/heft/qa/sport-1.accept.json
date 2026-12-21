@@ -1,0 +1,226 @@
+{
+  "_rule": "Fixed before the test, from en and syn. Agent nouns go in not (swimmer, hiker, rider, rower, diver, gymnast, player): each is its own card or names the person, not the act. A ball alone is der Ball and a football der Fußball; a medal is die Medaille, a victory der Sieg, a podium das Podium, equipment die Ausrüstung, a boat das Boot, a horse das Pferd, a fish der Fisch, a throw werfen.",
+  "voc:A1:der Ball": {
+    "en": [
+      "ball",
+      "beach ball",
+      "rubber ball",
+      "bouncy ball",
+      "toy ball",
+      "red ball"
+    ],
+    "de": [
+      "Ball",
+      "Wasserball",
+      "Gummiball"
+    ]
+  },
+  "voc:A1:der Fußball": {
+    "en": [
+      "football",
+      "soccer ball",
+      "soccer",
+      "footballs"
+    ],
+    "de": [
+      "Fußball"
+    ]
+  },
+  "voc:A1:schwimmen": {
+    "en": [
+      "swim",
+      "swimming",
+      "to swim",
+      "front crawl",
+      "crawl"
+    ],
+    "de": [
+      "schwimmen",
+      "Schwimmen",
+      "kraulen"
+    ],
+    "not": [
+      "swimmer",
+      "swimmers"
+    ]
+  },
+  "voc:A1:wandern (Freizeit)": {
+    "en": [
+      "hike",
+      "hiking",
+      "to hike",
+      "trekking",
+      "hillwalking",
+      "walking in the hills",
+      "mountain walking",
+      "rambling"
+    ],
+    "de": [
+      "wandern",
+      "Wandern",
+      "Wanderung"
+    ],
+    "not": [
+      "hiker",
+      "hikers",
+      "wanderer"
+    ]
+  },
+  "voc:A1:reiten": {
+    "en": [
+      "ride",
+      "riding",
+      "to ride",
+      "horse riding",
+      "horseback riding",
+      "riding a horse",
+      "equestrian",
+      "horse rider"
+    ],
+    "de": [
+      "reiten",
+      "Reiten",
+      "Reiter"
+    ],
+    "not": [
+      "rider"
+    ]
+  },
+  "voc:A1:rudern": {
+    "en": [
+      "row",
+      "rowing",
+      "to row",
+      "rowing boat",
+      "rowboat",
+      "row boat"
+    ],
+    "de": [
+      "rudern",
+      "Rudern",
+      "Ruderboot"
+    ],
+    "not": [
+      "rower",
+      "rowers"
+    ]
+  },
+  "voc:A1:tauchen": {
+    "en": [
+      "dive",
+      "diving",
+      "to dive",
+      "scuba diving",
+      "scuba",
+      "snorkelling",
+      "snorkeling",
+      "deep sea diving"
+    ],
+    "de": [
+      "tauchen",
+      "Tauchen"
+    ],
+    "not": [
+      "diver",
+      "divers",
+      "scuba diver"
+    ]
+  },
+  "voc:A1:turnen": {
+    "en": [
+      "gymnastics",
+      "handstand",
+      "doing a handstand",
+      "to do gymnastics",
+      "acrobatics",
+      "tumbling"
+    ],
+    "de": [
+      "turnen",
+      "Turnen",
+      "Handstand",
+      "Gymnastik"
+    ],
+    "not": [
+      "gymnast",
+      "gymnasts",
+      "acrobat"
+    ]
+  },
+  "voc:A1:der Sport": {
+    "en": [
+      "sport",
+      "sports",
+      "sports equipment",
+      "sports gear",
+      "sporting goods",
+      "sports kit",
+      "exercise",
+      "fitness"
+    ],
+    "de": [
+      "Sport",
+      "Sportgeräte",
+      "Sportausrüstung"
+    ]
+  },
+  "voc:A1:die Mannschaft": {
+    "en": [
+      "team",
+      "football team",
+      "soccer team",
+      "sports team",
+      "squad",
+      "teammates",
+      "team players"
+    ],
+    "de": [
+      "Mannschaft",
+      "Team",
+      "Fußballmannschaft"
+    ]
+  },
+  "voc:A1:der Sieger": {
+    "en": [
+      "winner",
+      "champion",
+      "the winner",
+      "first place",
+      "winning",
+      "number one",
+      "gold medalist",
+      "gold medallist"
+    ],
+    "de": [
+      "Sieger",
+      "Siegerin",
+      "Gewinner",
+      "Champion"
+    ]
+  },
+  "voc:A1:spielen": {
+    "en": [
+      "play",
+      "playing",
+      "to play",
+      "play catch",
+      "playing catch",
+      "playing ball",
+      "play ball",
+      "children playing",
+      "kids playing",
+      "game of catch",
+      "catch"
+    ],
+    "de": [
+      "spielen",
+      "Spielen",
+      "Ball spielen",
+      "Fangen spielen"
+    ],
+    "not": [
+      "player",
+      "players"
+    ]
+  }
+}

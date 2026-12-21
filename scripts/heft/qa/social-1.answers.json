@@ -1,0 +1,249 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against social-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "09188c662c": "voc:A1:das Theater",
+  "0da10684f3": "voc:A1:das Geschenk",
+  "2af4ecc0b6": "voc:A1:das Museum",
+  "486509bb52": "voc:A1:grillen",
+  "6f2976b5cf": "voc:A1:tanzen",
+  "73fc08ece3": "voc:A1:die Musik",
+  "7daf5f1a8d": "voc:A1:anstoßen",
+  "8092bd64c2": "voc:A1:die Schachtel",
+  "87a21fcccf": "voc:A1:malen",
+  "913165a357": "voc:A1:die Farbe",
+  "95d6e86c12": "voc:A1:das Glas",
+  "97db09ad64": "voc:A1:die Party",
+  "c28ad1a776": "voc:A1:der Kuchen",
+  "ce187e3608": "voc:A1:das Picknick",
+  "f32c2699d1": "voc:A1:der Geburtstag",
+  "f35482acf6": "voc:A1:die Hochzeit",
+  "fecfe06b82": "voc:A1:die Disco"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T13",
+   "model": "sonnet",
+   "replies": {
+    "fecfe06b82": {
+     "en": "disco ball",
+     "alt": [
+      "party",
+      "disco"
+     ],
+     "de": "die Disco"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T14",
+   "model": "sonnet",
+   "replies": {
+    "0da10684f3": {
+     "en": "gift",
+     "alt": [
+      "present",
+      "surprise"
+     ],
+     "de": "das Geschenk"
+    },
+    "6f2976b5cf": {
+     "en": "dance",
+     "alt": [
+      "music",
+      "party"
+     ],
+     "de": "tanzen"
+    },
+    "87a21fcccf": {
+     "en": "painting",
+     "alt": [
+      "easel",
+      "art"
+     ],
+     "de": "das Gemälde"
+    },
+    "ce187e3608": {
+     "en": "picnic",
+     "alt": [
+      "blanket",
+      "basket"
+     ],
+     "de": "das Picknick"
+    },
+    "f32c2699d1": {
+     "en": "birthday cake",
+     "alt": [
+      "cake",
+      "birthday"
+     ],
+     "de": "der Geburtstag"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T15",
+   "model": "sonnet",
+   "replies": {
+    "2af4ecc0b6": {
+     "en": "museum",
+     "alt": [
+      "temple",
+      "bank"
+     ],
+     "de": "das Museum"
+    },
+    "7daf5f1a8d": {
+     "en": "cheers",
+     "alt": [
+      "toast",
+      "celebration"
+     ],
+     "de": "Prost"
+    },
+    "97db09ad64": {
+     "en": "party",
+     "alt": [
+      "celebration",
+      "birthday"
+     ],
+     "de": "die Party"
+    },
+    "f35482acf6": {
+     "en": "wedding",
+     "alt": [
+      "married couple",
+      "bride and groom"
+     ],
+     "de": "die Hochzeit"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P7",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "c28ad1a776",
+     "B": "f32c2699d1",
+     "reply": {
+      "A": "cake (der Kuchen)",
+      "B": "birthday (der Geburtstag)",
+      "confidence": "fairly sure",
+      "why": "A is a plain cake with a slice cut out; B is a cake with candles, which suggests a birthday."
+     }
+    },
+    "p2": {
+     "A": "97db09ad64",
+     "B": "f32c2699d1",
+     "reply": {
+      "A": "party (die Party)",
+      "B": "birthday (der Geburtstag)",
+      "confidence": "fairly sure",
+      "why": "A has balloons, bunting and confetti; B is a cake with candles."
+     }
+    },
+    "p3": {
+     "A": "7daf5f1a8d",
+     "B": "95d6e86c12",
+     "reply": {
+      "A": "to toast (anstoßen)",
+      "B": "glass (das Glas)",
+      "confidence": "sure",
+      "why": "A shows two hands clinking glasses; B is a single plain drinking glass."
+     }
+    },
+    "p4": {
+     "A": "97db09ad64",
+     "B": "fecfe06b82",
+     "reply": {
+      "A": "party (die Party)",
+      "B": "disco (die Disco)",
+      "confidence": "sure",
+      "why": "A has balloons and bunting; B is a mirror ball with light beams."
+     }
+    },
+    "p5": {
+     "A": "6f2976b5cf",
+     "B": "fecfe06b82",
+     "reply": {
+      "A": "to dance (tanzen)",
+      "B": "disco (die Disco)",
+      "confidence": "sure",
+      "why": "A is a person dancing with music notes; B is a mirror ball."
+     }
+    },
+    "p6": {
+     "A": "09188c662c",
+     "B": "2af4ecc0b6",
+     "reply": {
+      "A": "theatre (das Theater)",
+      "B": "museum (das Museum)",
+      "confidence": "sure",
+      "why": "A is a stage with curtains and an audience; B is a columned building with banners."
+     }
+    },
+    "p7": {
+     "A": "6f2976b5cf",
+     "B": "73fc08ece3",
+     "reply": {
+      "A": "to dance (tanzen)",
+      "B": "music (die Musik)",
+      "confidence": "sure",
+      "why": "A is a dancing person; B is a music staff with notes."
+     }
+    },
+    "p8": {
+     "A": "0da10684f3",
+     "B": "8092bd64c2",
+     "reply": {
+      "A": "present (das Geschenk)",
+      "B": "box (die Schachtel)",
+      "confidence": "sure",
+      "why": "A is a gift with a ribbon bow; B is a plain cardboard box with an open lid."
+     }
+    },
+    "p9": {
+     "A": "87a21fcccf",
+     "B": "913165a357",
+     "reply": {
+      "A": "to paint (malen)",
+      "B": "colour (die Farbe)",
+      "confidence": "fairly sure",
+      "why": "A is an easel and canvas with a brush; B is paint pots in different colours."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P8",
+   "model": "sonnet",
+   "tests": {
+    "p10": {
+     "A": "486509bb52",
+     "B": "ce187e3608",
+     "reply": {
+      "A": "grill with a person cooking (grillen)",
+      "B": "picnic blanket with basket and apple (das Picknick)",
+      "confidence": "sure",
+      "why": "A shows a person with tongs at a barbecue grill; B shows a blanket with a basket and an apple."
+     }
+    }
+   }
+  }
+ ]
+}

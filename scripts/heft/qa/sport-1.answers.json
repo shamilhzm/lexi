@@ -1,0 +1,248 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against sport-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "1537a88e56": "voc:A1:reiten",
+  "18c59c38ee": "voc:A1:turnen",
+  "3b07c0a71a": "voc:A1:schwimmen",
+  "3d57d2e486": "voc:A1:der Sieger",
+  "5376313e0f": "voc:A1:der Ball",
+  "5be7046add": "voc:A1:spielen",
+  "79566786b0": "voc:A1:laufen",
+  "7fa5dbd42f": "voc:A1:über",
+  "955c7dc9f0": "voc:A1:das Pferd",
+  "9b03a6e6d0": "voc:A1:das Schwimmbad",
+  "bfb2963d89": "voc:A1:der Fußball",
+  "c113fe5e8b": "voc:A1:rudern",
+  "cdd896745f": "voc:A1:die Mannschaft",
+  "d42e8bb713": "voc:A1:wandern (Freizeit)",
+  "e79d272cd0": "voc:A1:der Sport",
+  "e84fa52314": "voc:A1:das Schiff",
+  "eb4d3d2681": "voc:A1:die Leute",
+  "f76c1019d8": "voc:A1:tauchen"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T10",
+   "model": "sonnet",
+   "replies": {
+    "1537a88e56": {
+     "en": "horse riding",
+     "alt": [
+      "rider",
+      "horse"
+     ],
+     "de": "reiten"
+    },
+    "3b07c0a71a": {
+     "en": "swimming",
+     "alt": [
+      "swimmer",
+      "pool"
+     ],
+     "de": "schwimmen"
+    },
+    "5376313e0f": {
+     "en": "ball",
+     "alt": [
+      "beach ball",
+      "sphere"
+     ],
+     "de": "der Ball"
+    },
+    "c113fe5e8b": {
+     "en": "rowing",
+     "alt": [
+      "boat",
+      "row boat"
+     ],
+     "de": "rudern"
+    },
+    "cdd896745f": {
+     "en": "team",
+     "alt": [
+      "football players",
+      "soccer team"
+     ],
+     "de": "die Mannschaft"
+    },
+    "e79d272cd0": {
+     "en": "sports equipment",
+     "alt": [
+      "sport",
+      "gym"
+     ],
+     "de": "der Sport"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T11",
+   "model": "sonnet",
+   "replies": {
+    "18c59c38ee": {
+     "en": "handstand",
+     "alt": [
+      "gymnastics",
+      "yoga"
+     ],
+     "de": "der Handstand"
+    },
+    "3d57d2e486": {
+     "en": "winner",
+     "alt": [
+      "podium",
+      "champion"
+     ],
+     "de": "der Sieger"
+    },
+    "5be7046add": {
+     "en": "playing catch",
+     "alt": [
+      "throw",
+      "ball game"
+     ],
+     "de": "werfen"
+    },
+    "bfb2963d89": {
+     "en": "football",
+     "alt": [
+      "soccer ball",
+      "soccer"
+     ],
+     "de": "der Fußball"
+    },
+    "d42e8bb713": {
+     "en": "hiking",
+     "alt": [
+      "hiker",
+      "walk"
+     ],
+     "de": "wandern"
+    },
+    "f76c1019d8": {
+     "en": "diving",
+     "alt": [
+      "scuba diver",
+      "swimming"
+     ],
+     "de": "tauchen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P8",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "5376313e0f",
+     "B": "bfb2963d89",
+     "reply": {
+      "A": "plain ball (der Ball)",
+      "B": "football (der Fußball)",
+      "confidence": "fairly sure",
+      "why": "B has black pentagon panels and grass, which is a soccer ball. A is a generic striped ball."
+     }
+    },
+    "p2": {
+     "A": "1537a88e56",
+     "B": "955c7dc9f0",
+     "reply": {
+      "A": "riding a horse (reiten)",
+      "B": "horse (das Pferd)",
+      "confidence": "sure",
+      "why": "A has a rider with reins on the horse; B is the horse alone."
+     }
+    },
+    "p3": {
+     "A": "3b07c0a71a",
+     "B": "f76c1019d8",
+     "reply": {
+      "A": "swimming (schwimmen)",
+      "B": "diving (tauchen)",
+      "confidence": "sure",
+      "why": "A shows a swimmer at the surface doing a crawl stroke. B shows a scuba diver underwater with bubbles."
+     }
+    },
+    "p4": {
+     "A": "3b07c0a71a",
+     "B": "9b03a6e6d0",
+     "reply": {
+      "A": "swimming (schwimmen)",
+      "B": "swimming pool (das Schwimmbad)",
+      "confidence": "sure",
+      "why": "A shows a person swimming; B shows a pool with lane lines and a ladder."
+     }
+    },
+    "p5": {
+     "A": "c113fe5e8b",
+     "B": "e84fa52314",
+     "reply": {
+      "A": "rowing (rudern)",
+      "B": "ship (das Schiff)",
+      "confidence": "sure",
+      "why": "A shows a person in a small boat with an oar. B shows a large ship with a funnel."
+     }
+    },
+    "p6": {
+     "A": "bfb2963d89",
+     "B": "e79d272cd0",
+     "reply": {
+      "A": "football (der Fußball)",
+      "B": "sport (der Sport)",
+      "confidence": "sure",
+      "why": "A is a single football. B is an assortment of sports gear: football, tennis racket and ball, dumbbell."
+     }
+    },
+    "p8": {
+     "A": "3d57d2e486",
+     "B": "cdd896745f",
+     "reply": {
+      "A": "winner (der Sieger)",
+      "B": "team (die Mannschaft)",
+      "confidence": "sure",
+      "why": "A shows a person on a podium with a medal and raised arms. B shows a group of three in matching shirts with a football."
+     }
+    },
+    "p9": {
+     "A": "5376313e0f",
+     "B": "5be7046add",
+     "reply": {
+      "A": "ball (der Ball)",
+      "B": "to play (spielen)",
+      "confidence": "sure",
+      "why": "A is a ball alone. B shows two people tossing a ball between them."
+     }
+    },
+    "p10": {
+     "A": "79566786b0",
+     "B": "d42e8bb713",
+     "reply": {
+      "A": "to run (laufen)",
+      "B": "to hike (wandern)",
+      "confidence": "sure",
+      "why": "A shows a person running with speed lines. B shows a hiker with a backpack, hat and pole on a hill."
+     }
+    },
+    "p11": {
+     "A": "5376313e0f",
+     "B": "7fa5dbd42f",
+     "reply": {
+      "A": "ball (der Ball)",
+      "B": "over (über)",
+      "confidence": "sure",
+      "why": "A is a ball alone. B shows a ball above a table."
+     }
+    }
+   }
+  }
+ ]
+}

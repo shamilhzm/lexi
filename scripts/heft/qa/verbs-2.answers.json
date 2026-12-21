@@ -1,0 +1,391 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against verbs-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "00ca16aeca": "voc:A1:der Kugelschreiber",
+  "09ac0d6f76": "voc:A1:aufstehen",
+  "1ea2fd8538": "voc:A1:kochen",
+  "24d19dd110": "voc:A1:die Suppe",
+  "2993550f49": "voc:A1:riechen",
+  "2f5c07fbe4": "voc:A1:lesen",
+  "31dfe9689e": "voc:A1:der Schüler",
+  "3a29750ea4": "voc:A1:suchen",
+  "42f3f4f481": "voc:A1:die Prüfung",
+  "47e45f4704": "voc:A1:das Fahrrad",
+  "486509bb52": "voc:A1:grillen",
+  "532590ef56": "voc:A1:aufstehen",
+  "540fef6d66": "voc:A1:der Brief",
+  "6374193dbb": "voc:A1:denken",
+  "73fc08ece3": "voc:A1:die Musik",
+  "86363354ce": "voc:A1:das Büro",
+  "8879e0ee4b": "voc:A1:der Stuhl",
+  "89538309d2": "voc:A1:liegen",
+  "aae943de43": "voc:A1:die Blume",
+  "af8abe8c66": "voc:A1:der Laptop",
+  "afb3fe609c": "voc:A1:das Heft",
+  "b04558c8fb": "voc:A1:sitzen",
+  "b07ce1d963": "voc:A1:schlafen",
+  "b13980495b": "voc:A1:kaputt",
+  "b79b3394d2": "voc:A1:lernen",
+  "bb40975795": "voc:A1:schreiben",
+  "c3d27040a5": "voc:A1:essen",
+  "c402dabf5e": "voc:A1:das Bett",
+  "ce187e3608": "voc:A1:das Picknick",
+  "cfaaf2a43f": "voc:A1:reparieren",
+  "d3169ea66f": "voc:A1:träumen",
+  "dd5024b097": "voc:A1:trinken",
+  "e78099c21f": "voc:A1:die Idee",
+  "ef3170428a": "voc:A1:das Heft",
+  "ef500190b2": "voc:A1:telefonieren",
+  "ef6ab05eaa": "voc:A1:arbeiten",
+  "f0713a41fb": "voc:A1:die Wurst",
+  "fbeeb4d4f1": "voc:A1:hören"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T9",
+   "model": "sonnet",
+   "replies": {
+    "09ac0d6f76": {
+     "en": "wake up",
+     "alt": [
+      "stretch",
+      "get up"
+     ],
+     "de": "aufwachen"
+    },
+    "3a29750ea4": {
+     "en": "search",
+     "alt": [
+      "look for",
+      "examine"
+     ],
+     "de": "suchen"
+    },
+    "6374193dbb": {
+     "en": "think",
+     "alt": [
+      "wonder",
+      "imagine"
+     ],
+     "de": "denken"
+    },
+    "b04558c8fb": {
+     "en": "sit",
+     "alt": [
+      "wait",
+      "sit down"
+     ],
+     "de": "sitzen"
+    },
+    "bb40975795": {
+     "en": "write",
+     "alt": [
+      "fill in",
+      "note"
+     ],
+     "de": "schreiben"
+    },
+    "cfaaf2a43f": {
+     "en": "repair",
+     "alt": [
+      "fix",
+      "bike repair"
+     ],
+     "de": "reparieren"
+    },
+    "ef6ab05eaa": {
+     "en": "work",
+     "alt": [
+      "type",
+      "use a computer"
+     ],
+     "de": "arbeiten"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T13",
+   "model": "sonnet",
+   "replies": {
+    "2993550f49": {
+     "en": "smell",
+     "alt": [
+      "sniff",
+      "flower"
+     ],
+     "de": "riechen"
+    },
+    "486509bb52": {
+     "en": "grill",
+     "alt": [
+      "barbecue",
+      "cook"
+     ],
+     "de": "grillen"
+    },
+    "89538309d2": {
+     "en": "lie",
+     "alt": [
+      "lie down",
+      "rest"
+     ],
+     "de": "liegen"
+    },
+    "b79b3394d2": {
+     "en": "study",
+     "alt": [
+      "write",
+      "learn"
+     ],
+     "de": "lernen"
+    },
+    "c3d27040a5": {
+     "en": "eat",
+     "alt": [
+      "soup",
+      "dine"
+     ],
+     "de": "essen"
+    },
+    "fbeeb4d4f1": {
+     "en": "listen",
+     "alt": [
+      "hear",
+      "phone"
+     ],
+     "de": "hören"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P14",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "c3d27040a5",
+     "B": "dd5024b097",
+     "reply": {
+      "A": "to eat (essen)",
+      "B": "to drink (trinken)",
+      "confidence": "sure",
+      "why": "A is a person at a table with a steaming bowl, hand to mouth; B is a person tipping a bottle to the mouth."
+     }
+    },
+    "p2": {
+     "A": "1ea2fd8538",
+     "B": "c3d27040a5",
+     "reply": {
+      "A": "to cook (kochen)",
+      "B": "to eat (essen)",
+      "confidence": "sure",
+      "why": "A is a person stirring a pot on a stove; B is a person eating at a table."
+     }
+    },
+    "p3": {
+     "A": "24d19dd110",
+     "B": "c3d27040a5",
+     "reply": {
+      "A": "soup (die Suppe)",
+      "B": "to eat (essen)",
+      "confidence": "sure",
+      "why": "A is a steaming bowl with a spoon; B is a person eating at a table."
+     }
+    },
+    "p4": {
+     "A": "86363354ce",
+     "B": "ef6ab05eaa",
+     "reply": {
+      "A": "office (das Büro)",
+      "B": "to work (arbeiten)",
+      "confidence": "sure",
+      "why": "A is an empty desk with a monitor, chair and filing cabinet; B is a person typing on a laptop."
+     }
+    },
+    "p6": {
+     "A": "b79b3394d2",
+     "B": "ef6ab05eaa",
+     "reply": {
+      "A": "to learn, to study (lernen)",
+      "B": "to work (arbeiten)",
+      "confidence": "fairly sure",
+      "why": "A is a person writing in a notebook next to a stack of books; B is a person at a laptop with a mug."
+     }
+    },
+    "p7": {
+     "A": "2f5c07fbe4",
+     "B": "b79b3394d2",
+     "reply": {
+      "A": "to read (lesen)",
+      "B": "to learn, to study (lernen)",
+      "confidence": "fairly sure",
+      "why": "A is a person holding an open book; B is a person at a desk with notebook and book stack."
+     }
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P15",
+   "model": "sonnet",
+   "tests": {
+    "p13": {
+     "A": "8879e0ee4b",
+     "B": "b04558c8fb",
+     "reply": {
+      "A": "chair (der Stuhl)",
+      "B": "to sit (sitzen)",
+      "confidence": "sure",
+      "why": "A is an empty chair; B is a person seated on a chair."
+     }
+    },
+    "p14": {
+     "A": "89538309d2",
+     "B": "b07ce1d963",
+     "reply": {
+      "A": "to lie (liegen)",
+      "B": "to sleep (schlafen)",
+      "confidence": "fairly sure",
+      "why": "A is a person lying awake on a mat with knee raised; B is a person under a blanket in bed with moon and stars, so sleeping."
+     }
+    },
+    "p15": {
+     "A": "89538309d2",
+     "B": "b04558c8fb",
+     "reply": {
+      "A": "to lie (liegen)",
+      "B": "to sit (sitzen)",
+      "confidence": "sure",
+      "why": "A shows a person lying flat; B shows a person sitting on a chair."
+     }
+    },
+    "p16": {
+     "A": "09ac0d6f76",
+     "B": "b07ce1d963",
+     "reply": {
+      "A": "to get up (aufstehen)",
+      "B": "to sleep (schlafen)",
+      "confidence": "sure",
+      "why": "A is a person stretching beside a ringing alarm clock; B is a person asleep in bed at night."
+     }
+    },
+    "p17": {
+     "A": "09ac0d6f76",
+     "B": "c402dabf5e",
+     "reply": {
+      "A": "to get up (aufstehen)",
+      "B": "bed (das Bett)",
+      "confidence": "sure",
+      "why": "A is a person stretching on the edge of a bed with an alarm clock; B is an empty bed."
+     }
+    },
+    "p20": {
+     "A": "2993550f49",
+     "B": "aae943de43",
+     "reply": {
+      "A": "to smell (riechen)",
+      "B": "flower (die Blume)",
+      "confidence": "sure",
+      "why": "A is a person sniffing a flower with scent wiggles; B is a plain flower."
+     }
+    },
+    "p21": {
+     "A": "b13980495b",
+     "B": "cfaaf2a43f",
+     "reply": {
+      "A": "broken (kaputt)",
+      "B": "to repair (reparieren)",
+      "confidence": "sure",
+      "why": "A is a smartphone with a cracked screen and shards; B is a person working on an upside-down bicycle."
+     }
+    },
+    "p22": {
+     "A": "47e45f4704",
+     "B": "cfaaf2a43f",
+     "reply": {
+      "A": "bicycle (das Fahrrad)",
+      "B": "to repair (reparieren)",
+      "confidence": "sure",
+      "why": "A is a plain bicycle; B is a person fixing an upside-down bike."
+     }
+    },
+    "p23": {
+     "A": "1ea2fd8538",
+     "B": "486509bb52",
+     "reply": {
+      "A": "to cook (kochen)",
+      "B": "to grill (grillen)",
+      "confidence": "sure",
+      "why": "A is a person at a stove stirring a steaming pot; B is a person at a barbecue grill with tongs."
+     }
+    },
+    "p24": {
+     "A": "486509bb52",
+     "B": "f0713a41fb",
+     "reply": {
+      "A": "to grill (grillen)",
+      "B": "sausage (die Wurst)",
+      "confidence": "sure",
+      "why": "A is a person grilling at a barbecue; B is sausages on a plate."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "532590ef56": {
+     "en": "stand up",
+     "alt": [
+      "get up",
+      "sit down"
+     ],
+     "de": "aufstehen"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P18",
+   "model": "sonnet",
+   "tests": {
+    "p2": {
+     "A": "532590ef56",
+     "B": "b07ce1d963",
+     "reply": {
+      "A": "to get up (aufstehen)",
+      "B": "to sleep (schlafen)",
+      "confidence": "sure",
+      "why": "A shows a person rising from the bed; B shows a person lying under a blanket at night with moon and stars."
+     }
+    },
+    "p3": {
+     "A": "532590ef56",
+     "B": "c402dabf5e",
+     "reply": {
+      "A": "to get up (aufstehen)",
+      "B": "bed (das Bett)",
+      "confidence": "sure",
+      "why": "A shows a person standing up beside the bed; B shows an empty bed alone."
+     }
+    }
+   }
+  }
+ ]
+}
