@@ -13,6 +13,15 @@ it is already built.
 
 ### 2026-12-21 · Heftskizzen: Lexi's A1 words, drawn
 
+**Live as `9b30263`** (2026-12-21, built 14:39:56Z). `main` was fast-forwarded from
+production's `f14cd5d` on the owner's word, after CI's checks passed in order on a git clone
+of the commit (129 test files, 3,659 tests; the budget, with the A1 pictures at 137.1 of
+320 KB; `corpus:validate --strict`) and Vercel had built the same commit as a preview. An
+iPhone 17 Pro simulator holding `f14cd5d` found the new build under Settings, *Check for
+updates*, and moved onto it; the entry for *der Kuchen* drew its picture there, as a
+`blob:` image the production header's `img-src` allows. `version.json` names `9b30263`;
+this paragraph came after it.
+
 **Why.** Lexi was nearly all type, and the 51 pictograms of pilot 01 were icons rather
 than pictures; as a recipe, adjectives had failed blind. On 2026-12-16 the owner chose
 style B from three on the comparison canvas: a Königsblau fountain-pen line over coloured
