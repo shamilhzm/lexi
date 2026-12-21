@@ -23,7 +23,7 @@ import { placementLevel, isSaved, toggleSaved } from '../store.ts';
 import { haptic } from '../lib/ui.ts';
 import { WORDS } from '../data/index.ts';
 import { GenderTerm, RevealBlock, ExampleList, TermList, FalseFriendNote, TransferNote, CardSource } from './Reveal.tsx';
-import Picto from './Picto.tsx';
+import Heft from './Heft.tsx';
 import Kicker from './ui/Kicker.tsx';
 import ReportFlag from './ReportFlag.tsx';
 import type { Word } from '../types.ts';
@@ -77,7 +77,11 @@ export function WordEntry({ word, onPractise, stack = false }: {
           face, same gender ink — so the sheet reads as the same object opened
           rather than as a different page about it. */}
       <div className="text-center">
-        <Picto id={word.id} size={120} className="mb-2" caption="AI-drawn" />
+        {/* The word's Heftskizze, where it has one (docs/PICTOGRAMS.md, Part II). The
+            caption says what made it: a reader who stops here may wonder. 180px, and
+            down to 120 on a short screen, so the entry's actions stay above the tab
+            bar: on an iPhone SE in Safari (549px tall) the full size hid them. */}
+        <Heft id={word.id} width="clamp(120px, calc((100dvh - 444px) * 1.2), 180px)" px={180} className="mb-2" caption="AI-drawn" />
         <GenderTerm term={word.term} gender={word.gender} swash fit stack={stack}
           className="headword hw-entry font-bold leading-tight" />
         {word.ipa && (

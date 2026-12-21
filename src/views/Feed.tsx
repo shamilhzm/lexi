@@ -56,7 +56,7 @@ import { cardForTerm } from '../data/byTerm.ts';
 import { gruss, tageszeit } from '../data/gruss.ts';
 import { flyToUeben } from '../lib/flight.ts';
 import { freqRankOf } from '../lib/freq.ts';
-import Picto from '../components/Picto.tsx';
+import Heft from '../components/Heft.tsx';
 import Button from '../components/ui/Button.tsx';
 import WordDetail from '../components/WordDetail.tsx';
 import { topLayer } from '../components/Layer.tsx';
@@ -712,6 +712,17 @@ function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) =
   );
 }
 
+/** The slot's Heftskizze: as wide as a noun's slot leaves room for, and never past 260px.
+ *  The viewport less 520px: the bars (56 + 74), the word with its article line (362)
+ *  and the gap under the picture (12), measured at 375px wide *(2026-12-21)*, and 16px
+ *  of air, so a noun's slot still centres rather than touching both bars. */
+const HEFT_FIT = 'min(260px, calc((100dvh - 520px) * 1.2))';
+/** `clamp` as a switch: nothing below 96px, the size every drawing was reviewed at, and
+ *  `size` from there (the ×999 ramp is under a pixel wide). Safari on an iPhone SE is
+ *  549px tall, where the picture would be 34px: a smudge, so the slot shows none, and
+ *  the entry and the card's back still do (LESSONS, 2026-12-21). */
+const heftOn = (size: string) => `clamp(0px, calc((${HEFT_FIT} - 95px) * 999), ${size})`;
+
 /** One word, one screenful.
  *
  *  `content-visibility: auto` on the section is what makes a long list cheap: the
@@ -826,9 +837,12 @@ function Slot({ word, at, version, onInfo, onDrill, onAnnounce, onSaved, watch }
           )}
         </span>
 
-        {/* The pictogram, where a word has one that passed blind recognition —
-            a mnemonic above the word, never a substitute for it (DESIGN §13). */}
-        <Picto id={word.id} className="mb-3" />
+        {/* The word's Heftskizze, where it has one that passed blind recognition:
+            the meaning in a picture, above the word and never instead of it
+            (docs/PICTOGRAMS.md, Part II). Its height gives way first on a short
+            screen, so the word, the meaning and the example keep their room, and
+            below a legible size it goes, with its gap (`heftOn`). */}
+        <Heft id={word.id} className="w-full" style={{ marginBottom: heftOn('0.75rem') }} width={heftOn(HEFT_FIT)} px={260} />
 
         {/* The headword. `lang="de"` and gender ink on the article — the single
             most useful mark on a German card, and the reason this is not just a

@@ -1,5 +1,9 @@
 // A word's pictogram — the mnemonic mark, never the meaning.
 //
+// **Nothing renders this since 2026-12-21**: the Heftskizzen replaced the pictograms
+// on every surface (`components/Heft.tsx`), and a word without one shows no picture.
+// The component and `public/data/picto/` stay, so going back is one import.
+//
 // Rendered where a learner *reads* a word (the feed, the full entry) and nowhere a
 // word is *tested*: a picture on a review front or a gender drill would answer the
 // question it asks. The asset has no colour of its own; it takes the page's ink,

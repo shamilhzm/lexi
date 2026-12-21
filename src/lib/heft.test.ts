@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { PENCILS, HEFT_MAX_BYTES, validateHeft, inspectHeft, heftSvg, heftDocument } from './heft.ts';
+import { PENCILS, HEFT_MAX_BYTES, validateHeft, inspectHeft, heftDocument } from './heft.ts';
 
 const C = PENCILS;
 // The smallest picture there is: one pencil layer, one ink layer.
@@ -59,7 +59,7 @@ describe('the Heftskizze validator', () => {
   });
 
   it('allows only a translate, and only on a group', () => {
-    expect(validateHeft(`<g transform="translate(4 -6)"><path d="M10 20 H30"/></g>`)).toEqual([]);
+    expect(validateHeft(`<g transform="translate(4 -6)"><path d="M10 20 H30 V30"/></g>`)).toEqual([]);
     bad('<g transform="rotate(30)"><path d="M10 20 H30"/></g>');
     bad('<g transform="scale(2)"><path d="M10 20 H30"/></g>');
     bad('<g transform="matrix(1 0 0 1 0 0)"><path d="M10 20 H30"/></g>');
@@ -103,6 +103,10 @@ describe('the Heftskizze validator', () => {
     bad(`<g><rect x="200" y="160" width="35" height="35" fill="${C.camel}"/></g>`);
     // A translate moves the box, and the check follows it.
     bad('<g transform="translate(200 0)"><path d="M10 20 H60"/></g>');
+    // A layer that is one straight line has a box with no width, and the filter draws nothing.
+    bad(ink('<path d="M156 68 V88"/>'));
+    bad(ink('<path d="M20 40 H90 M100 40 H120"/>'));
+    expect(validateHeft(ink('<path d="M156 68 V88 M150 90 H170"/>'))).toEqual([]);
   });
 
   it('caps size, layers, nodes and depth', () => {
@@ -115,24 +119,19 @@ describe('the Heftskizze validator', () => {
 });
 
 describe('the renderer', () => {
-  it('wraps each layer in the shared filters and leaves the ink to the host', () => {
-    const svg = heftSvg(OK, { paper: 'var(--color-bg)' });
-    expect(svg).toContain('aria-hidden="true"');
-    expect(svg).toContain('filter="url(#hs-pencil)" transform="translate(2 2)"');
-    expect(svg).toContain('filter="url(#hs-ink)" fill="none" stroke="currentColor"');
-    expect(svg).not.toContain('<filter');   // defined once per document, never per picture
+  it('wraps each layer in the shared filters, in the ink it is given', () => {
+    const doc = heftDocument(OK, { ink: '#aebbff', paper: '#16181d', ground: 'none' });
+    expect(doc).toContain('<filter id="hs-ink"');
+    expect(doc).toContain('<filter id="hs-pencil"');
+    expect(doc).toContain('filter="url(#hs-pencil)" transform="translate(2 2)"');
+    expect(doc).toContain('filter="url(#hs-ink)" fill="none" stroke="#aebbff"');
+    expect(doc).toContain('<rect width="240" height="200" fill="none"/>'); // the app's: no ground
   });
 
   it('swaps the paper token for the host surface', () => {
-    const svg = heftSvg(ink('<path d="M10 10 H20 V20 Z" fill="paper"/>'), { paper: 'var(--color-card)' });
-    expect(svg).toContain('style="fill:var(--color-card)"');
-    expect(svg).not.toContain('fill="paper"');
-  });
-
-  it('makes a standalone document for review, with its own filters', () => {
-    const doc = heftDocument(OK);
-    expect(doc).toContain('<filter id="hs-ink"');
-    expect(doc).toContain('<filter id="hs-pencil"');
+    const doc = heftDocument(ink('<path d="M10 10 H20 V20 Z" fill="paper"/>'), { paper: '#252830', ground: 'none' });
+    expect(doc).toContain('style="fill:#252830"');
+    expect(doc).not.toContain('fill="paper"');
   });
 });
 

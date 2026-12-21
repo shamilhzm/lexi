@@ -1,7 +1,7 @@
 // Word pictograms — the grammar's machine half.
 //
 // A pictogram is a claim about meaning, so it passes a gate the way a gloss does
-// (DESIGN §13, drafted by the panel review, 2026-09-25). This file is that gate's
+// (docs/PICTOGRAMS.md, Part I, drafted by the panel review, 2026-09-25). This file is that gate's
 // deterministic part: an allowlist and a geometry check that every pictogram must
 // pass **twice** — when a batch is built (`scripts/corpus/picto-build.ts`) and again
 // at runtime, immediately before the markup is set as SVG. The runtime pass is the

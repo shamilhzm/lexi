@@ -5,19 +5,19 @@
 // machine half, and it is three things:
 //
 //   1. **The pencil box.** Twelve pencils and nothing else. The ink is never written
-//      into a picture: it is the host's `currentColor`, so die Tafel (the dark theme)
-//      draws every picture in its own accent and no picture needs a second drawing.
+//      into a picture: the app inks it in the theme's accent when it draws it
+//      (`components/Heft.tsx`), so die Tafel (the dark theme) draws every picture in
+//      its own accent and no picture needs a second drawing.
 //   2. **The gate's deterministic part.** `validateHeft` runs when a batch is built
 //      (`scripts/heft/build.ts`) and again in the app, immediately before the markup
-//      is set as SVG. The runtime pass is the security boundary, as `validatePicto`'s
-//      is: `inner` reaches the DOM as markup, and nothing survives it except `g`,
-//      `path`, `circle`, `ellipse` and `rect` with plain geometry, the box's pencils,
-//      the paper token and a translate.
+//      becomes an SVG. The runtime pass is the security boundary, as `validatePicto`'s
+//      is: nothing survives it except `g`, `path`, `circle`, `ellipse` and `rect` with
+//      plain geometry, the box's pencils, the paper token and a translate.
 //   3. **The renderer.** A picture is stored as layers. A layer that names a pencil is
 //      coloured pencil: the renderer offsets it by (2, 2) and runs it through the shared
 //      `pencil` filter, so the colour slips the line the way real pencil does. Every
 //      other layer is ink: the shared `ink` filter gives it the pen's wobble. The two
-//      filters are defined once per document (`HEFT_FILTERS`), never per picture.
+//      filters (`HEFT_FILTERS`) are defined once per document, never per picture.
 //
 // Nothing here knows German: a second language pair draws with the same box.
 
@@ -238,6 +238,9 @@ export function inspectHeft(inner: string): HeftReport {
   let box: [number, number, number, number] | null = null;
   const lo = HEFT_MARGIN; const hiX = HEFT_W - HEFT_MARGIN; const hiY = HEFT_H - HEFT_MARGIN;
 
+  // Each layer's own box: the renderer's filter region is that box plus 4%, so a layer
+  // with no width or no height (one straight line) draws nothing.
+  let layerBox: [number, number, number, number] | null = null;
   const visit = (n: Node, w: Walk) => {
     const a = n.attrs;
     const allowed = new Set([...GEOMETRY[n.tag], ...PAINT, ...(n.tag === 'g' ? ['transform'] : [])]);
@@ -282,13 +285,17 @@ export function inspectHeft(inner: string): HeftReport {
       errs.push(`<${n.tag}> at ${n.at} leaves the board (${b.map((v) => Math.round(v)).join(', ')})`);
     }
     box = box ? [Math.min(box[0], b[0]), Math.min(box[1], b[1]), Math.max(box[2], b[2]), Math.max(box[3], b[3])] : b;
+    layerBox = layerBox ? [Math.min(layerBox[0], b[0]), Math.min(layerBox[1], b[1]), Math.max(layerBox[2], b[2]), Math.max(layerBox[3], b[3])] : b;
   };
 
   for (const layer of top) {
     if (layer.tag !== 'g') { errs.push(`<${layer.tag}> at the top level: a picture is a list of <g> layers`); continue; }
     const kind = kindOf(layer);
     report.layers.push(kind);
+    layerBox = null;
     visit(layer, { kind, dx: 0, dy: 0 });
+    const lb = layerBox as [number, number, number, number] | null;
+    if (lb && (lb[2] - lb[0] < 1 || lb[3] - lb[1] < 1)) errs.push(`layer ${report.layers.length} is one straight line: the filter needs a box with width and height`);
   }
   if (pencils.size > HEFT_MAX_PENCILS) errs.push(`${pencils.size} pencils (max ${HEFT_MAX_PENCILS})`);
   report.pencils = [...pencils];
@@ -338,15 +345,10 @@ export function heftLayers(inner: string, o: Pick<HeftRender, 'paper' | 'ink'> =
       + `${markup.replace(/ fill="paper"/g, ` style="fill:${paper}"`)}</g>`).join('');
 }
 
-/** The picture as an inline `<svg>` for the app: the filters it names are defined once
- *  in the document (`HEFT_FILTERS`). Assumes `inner` passed `validateHeft`. */
-export function heftSvg(inner: string, o: HeftRender = {}): string {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${HEFT_W} ${HEFT_H}" width="${o.width ?? HEFT_W}" height="${o.height ?? HEFT_H}" `
-    + `aria-hidden="true" focusable="false">${heftLayers(inner, o)}</svg>`;
-}
-
-/** A standalone file — its own filters, a painted ground — for review sheets and
- *  blind recognition. Never used by the app. */
+/** A standalone document with its own filters. The app draws it once to a bitmap,
+ *  on a ground of `none` with the ink and paper of the theme (`components/Heft.tsx`:
+ *  set inline, the filters cost frames on every paint); review sheets and blind
+ *  recognition paint a ground. Assumes `inner` passed `validateHeft`. */
 export function heftDocument(inner: string, o: HeftRender & { ground?: string } = {}): string {
   const ground = o.ground ?? o.paper ?? '#ffffff';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${HEFT_W} ${HEFT_H}" width="${o.width ?? HEFT_W}" height="${o.height ?? HEFT_H}">`

@@ -33,6 +33,7 @@ import { valencyOf, valencyLabel } from '../lib/valency.ts';
 import { FOCUS } from '../lib/focus.ts';
 import { WORDS } from '../data/index.ts';
 import { Illustration } from '../lib/illustration.tsx';
+import Heft from '../components/Heft.tsx';
 import SessionRecap, { type RecapData } from '../components/SessionRecap.tsx';
 import MiniSky from '../components/MiniSky.tsx';
 import InstallNudge from '../components/InstallNudge.tsx';
@@ -831,10 +832,19 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
                     </IconButton>
                   </span>
                 </div>
-                <span className="headword hw-answer font-bold text-accent leading-tight break-words">{card.en}</span>
-                <Kicker className="block mt-1.5">
-                  {card.pos} · {card.level}{card.field ? ` · ${card.field}` : ''}
-                </Kicker>
+                {/* The word's Heftskizze, in the entry's right margin *(2026-12-21)*:
+                    the answer keeps the left edge, and the picture sits beside it the
+                    way a doodle sits beside a word in a vocabulary notebook. Only on
+                    the back: on the front it would answer the question.
+                    `flow-root` keeps the float out of the blocks below. */}
+                <div className="flow-root">
+                  <Heft id={card.id} width="clamp(104px, 32vw, 150px)" px={150} paper="var(--color-card)"
+                    className="float-right ml-3 mb-1" />
+                  <span className="block headword hw-answer font-bold text-accent leading-tight break-words">{card.en}</span>
+                  <Kicker className="block mt-1.5">
+                    {card.pos} · {card.level}{card.field ? ` · ${card.field}` : ''}
+                  </Kicker>
+                </div>
                 {card.def && (
                   <RevealBlock label="Definition">
                     <p className="text-txt text-sm leading-relaxed whitespace-pre-line">{card.def}</p>
