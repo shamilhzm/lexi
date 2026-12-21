@@ -24,13 +24,23 @@ const out = opt('out', '');
 if (!chunk || !out) { console.error('usage: node scripts/heft/blind.ts <chunk> --out <dir> [--round n] [--batch n]'); process.exit(2); }
 const round = Number(opt('round', '1'));
 const size = Number(opt('batch', '9'));
-const again = opt('again', '').split('|').filter(Boolean).map((w) => `voc:A1:${w.trim()}`);
-const retest = opt('retest', '').split(';').filter(Boolean).map((p) => p.split('|').map((w) => `voc:A1:${w.trim()}`).sort().join('|'));
 
 const names = chunkNames().filter((n) => !n.startsWith('_'));
 const where = new Map<string, { chunk: string; sha: string }>();
 for (const n of names) for (const [id, inner] of Object.entries((await loadChunk(n)).drawings)) where.set(id, { chunk: n, sha: shaOf(inner) });
 const verdicts = new Map((await assess()).map((v) => [v.id, v]));
+// --again and --retest name words bare. Each resolves to the one drawn card with that
+// term, this chunk's first; none or two stops the round (LESSONS, 2026-12-21: these once
+// spelled `voc:A1:`, and an A2 word matched nothing and was left out without a word).
+const idOf = (word: string) => {
+  const hits = [...where.keys()].filter((id) => id.split(':').slice(2).join(':') === word.trim());
+  const here = hits.filter((id) => where.get(id)!.chunk === chunk);
+  const pick = here.length === 1 ? here : hits;
+  if (pick.length !== 1) throw new Error(`${word.trim()}: ${pick.length ? 'drawn at two levels' : 'no drawing has this word'}`);
+  return pick[0];
+};
+const again = opt('again', '').split('|').filter(Boolean).map(idOf);
+const retest = opt('retest', '').split(';').filter(Boolean).map((p) => p.split('|').map(idOf).sort().join('|'));
 const png = (id: string) => {
   const w = where.get(id)!;
   const f = join(out, w.chunk, 'blind', `${w.sha}.png`);
@@ -51,12 +61,14 @@ const due = pairs.filter(([a, b]) => where.has(a) && where.has(b) && (where.get(
     || !verdicts.get(a)?.pairs.some((p) => p.with === b && p.sha === where.get(a)!.sha && p.withSha === where.get(b)!.sha)));
 
 // Batches: in hash order (an order that says nothing about the words), each word to the
-// smallest batch that holds none of its partners.
+// smallest batch that holds none of its partners; a word no batch can take opens a new
+// one (LESSONS, 2026-12-20: a small round once put every pair in its one batch).
 const n = Math.max(1, Math.ceil(singles.length / size));
 const batches: string[][] = Array.from({ length: n }, () => []);
 for (const id of [...singles].sort((a, b) => where.get(a)!.sha.localeCompare(where.get(b)!.sha))) {
   const ok = batches.filter((b) => b.length < size + 1 && !b.some((x) => partner.get(id)?.has(x)));
-  (ok.length ? ok : batches).sort((a, b) => a.length - b.length)[0].push(id);
+  if (ok.length) ok.sort((a, b) => a.length - b.length)[0].push(id);
+  else batches.push([id]);
 }
 
 const dir = join(out, `${chunk}-r${round}`);

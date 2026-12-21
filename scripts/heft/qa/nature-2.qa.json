@@ -58,6 +58,15 @@
      "pass": false,
      "confidence": "sure",
      "why": "A is a tree with orange foliage and falling leaves; B is a plain green tree."
+    },
+    {
+     "with": "voc:A1:die Jahreszeit",
+     "round": 1,
+     "sha": "003a8ebab1",
+     "withSha": "d6035eeca0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: a single tree; B: the same tree in four panels, blossom, green, autumn, bare."
     }
    ]
   },
@@ -146,6 +155,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a scene with blossoms, tulips, a bird and a sprout; B is a single flower."
+    },
+    {
+     "with": "voc:A1:riechen",
+     "round": 1,
+     "sha": "aae943de43",
+     "withSha": "2993550f49",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person sniffing a flower with scent wiggles; B is a plain flower."
     }
    ]
   },
@@ -204,6 +222,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Berg",
+     "round": 1,
+     "sha": "49094e0499",
+     "withSha": "8ab61d603b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pond among trees and hills; B is rocky snow-capped peaks."
+    },
     {
      "with": "voc:A1:das Meer",
      "round": 1,
@@ -424,7 +451,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:reiten",
+     "round": 1,
+     "sha": "955c7dc9f0",
+     "withSha": "1537a88e56",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a rider with reins on the horse; B is the horse alone."
+    }
+   ]
   }
  }
 }

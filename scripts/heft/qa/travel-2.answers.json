@@ -6,6 +6,7 @@
   "0d8756677f": "voc:A1:der Fahrgast",
   "14254d60cf": "voc:A1:einsteigen",
   "183a852fc5": "voc:A1:der Reiseführer",
+  "2f5bd9dd54": "voc:A1:die Karte",
   "3798ad3d44": "voc:A1:der Fahrgast",
   "3ac3b2523a": "voc:A1:reisen",
   "4f40c1cdf3": "voc:A1:der Tourist",
@@ -352,6 +353,59 @@
       "B": "to travel (reisen)",
       "confidence": "fairly sure",
       "why": "A is a figure with sun hat and camera, a typical tourist; B is a person pulling a suitcase with a plane overhead, the act of travelling"
+     }
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T13",
+   "model": "sonnet",
+   "replies": {
+    "183a852fc5": {
+     "en": "tour guide",
+     "alt": [
+      "guide",
+      "tourist guide"
+     ],
+     "de": "der Reiseleiter"
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T19",
+   "model": "sonnet",
+   "replies": {
+    "4f40c1cdf3": {
+     "en": "tourist",
+     "alt": [
+      "photographer",
+      "traveler"
+     ],
+     "de": "der Tourist"
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P7",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "077586d6ef",
+     "B": "2f5bd9dd54",
+     "reply": {
+      "A": "cinema ticket (die Kinokarte)",
+      "B": "card (die Karte)",
+      "confidence": "sure",
+      "why": "A is a ticket with a clapperboard and film strip; B is playing cards."
      }
     }
    }

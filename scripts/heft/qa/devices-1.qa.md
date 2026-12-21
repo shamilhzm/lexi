@@ -16,12 +16,12 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Handy | smartphone · das Handy | ✓ | 1 | das Telefon ✓ sure; das Tablet ✓ fairly sure | graphite 61% | 4075 |
 | ✓ | das Tablet | tablet · das Tablet | ✓ | 1 | der Laptop ✓ sure; das Handy ✓ fairly sure | graphite 59% | 2563 |
 | ✓ | der Computer | computer · der Computer | ✓ | 1 | der Laptop ✓ sure; klicken ✓ sure | graphite 63% | 1877 |
-| ✓ | der Laptop | laptop · der Laptop | ✓ | 1 | der Computer ✓ sure; das Tablet ✓ sure | graphite 68% | 1300 |
+| ✓ | der Laptop | laptop · der Laptop | ✓ | 1 | der Computer ✓ sure; das Tablet ✓ sure; das Meeting ✓ sure; arbeiten ✓ sure | graphite 68% | 1300 |
 | ✓ | die Kamera | camera · die Kamera | ✓ | 1 | das Foto ✓ sure | brown 55% | 1174 |
-| ✓ | das Foto | photos · die Fotos | ✗ die | 1 | die Kamera ✓ sure | sky 81% | 2269 |
+| ✓ | das Foto | photos · die Fotos | ✗ die | 1 | die Kamera ✓ sure; die Postkarte ✓ sure | sky 81% | 2269 |
 | ✓ | der Drucker | printer · der Drucker | ✓ | 1 | das Fax ✓ sure | graphite 86% | 1089 |
 | ✓ | das Fax | fax machine · das Faxgerät | ✓ | 1 | der Drucker ✓ sure; das Telefon ✓ sure | camel 93% | 2787 |
-| ✓ | telefonieren | phone call · telefonieren | – | 1 | – | ochre 70% | 2813 |
+| ✓ | telefonieren | phone call · telefonieren | – | 1 | hören ✓ fairly sure | ochre 70% | 2813 |
 | ✓ | klicken | click · klicken | – | 1 | der Computer ✓ sure | sky 89% | 1081 |
 | ✓ | fernsehen | watch TV · fernsehen | – | 1 | der Fernseher ✓ sure | sky 63% | 2542 |
 

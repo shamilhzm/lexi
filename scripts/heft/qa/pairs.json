@@ -392,6 +392,582 @@
     [
       "voc:A1:krank",
       "voc:A1:schlafen"
+    ],
+    [
+      "voc:A1:der Geburtstag",
+      "voc:A1:der Kuchen"
+    ],
+    [
+      "voc:A1:der Geburtstag",
+      "voc:A1:die Party"
+    ],
+    [
+      "voc:A1:anstoßen",
+      "voc:A1:das Glas"
+    ],
+    [
+      "voc:A1:die Disco",
+      "voc:A1:die Party"
+    ],
+    [
+      "voc:A1:tanzen",
+      "voc:A1:die Disco"
+    ],
+    [
+      "voc:A1:das Museum",
+      "voc:A1:das Theater"
+    ],
+    [
+      "voc:A1:der Ball",
+      "voc:A1:der Fußball"
+    ],
+    [
+      "voc:A1:reiten",
+      "voc:A1:das Pferd"
+    ],
+    [
+      "voc:A1:schwimmen",
+      "voc:A1:tauchen"
+    ],
+    [
+      "voc:A1:schwimmen",
+      "voc:A1:das Schwimmbad"
+    ],
+    [
+      "voc:A1:rudern",
+      "voc:A1:das Schiff"
+    ],
+    [
+      "voc:A1:der Sport",
+      "voc:A1:der Fußball"
+    ],
+    [
+      "voc:A1:die Mannschaft",
+      "voc:A1:die Leute"
+    ],
+    [
+      "voc:A1:der Sieger",
+      "voc:A1:die Mannschaft"
+    ],
+    [
+      "voc:A1:spielen",
+      "voc:A1:der Ball"
+    ],
+    [
+      "voc:A1:wandern (Freizeit)",
+      "voc:A1:laufen"
+    ],
+    [
+      "voc:A1:der Bleistift",
+      "voc:A1:der Kugelschreiber"
+    ],
+    [
+      "voc:A1:der Bleistift",
+      "voc:A1:der Radiergummi"
+    ],
+    [
+      "voc:A1:das Heft",
+      "voc:A1:das Buch"
+    ],
+    [
+      "voc:A1:das Papier",
+      "voc:A1:das Heft"
+    ],
+    [
+      "voc:A1:der Brief",
+      "voc:A1:die Briefmarke"
+    ],
+    [
+      "voc:A1:die Briefmarke",
+      "voc:A1:die Postkarte"
+    ],
+    [
+      "voc:A1:die Postkarte",
+      "voc:A1:das Foto"
+    ],
+    [
+      "voc:A1:die Zeitung",
+      "voc:A1:das Buch"
+    ],
+    [
+      "voc:A1:der Film",
+      "voc:A1:das Kino"
+    ],
+    [
+      "voc:A1:das Radio",
+      "voc:A1:die Musik"
+    ],
+    [
+      "voc:A1:die Musik",
+      "voc:A1:tanzen"
+    ],
+    [
+      "voc:A1:die Karte",
+      "voc:A1:die Kinokarte"
+    ],
+    [
+      "voc:A1:die Idee",
+      "voc:A1:die Lampe"
+    ],
+    [
+      "voc:A1:die Kreditkarte",
+      "voc:A1:die Karte"
+    ],
+    [
+      "voc:A1:bezahlen",
+      "voc:A1:die Kreditkarte"
+    ],
+    [
+      "voc:A1:bezahlen",
+      "voc:A1:das Geld"
+    ],
+    [
+      "voc:A1:die Tüte",
+      "voc:A1:die Tasche"
+    ],
+    [
+      "voc:A1:die Schachtel",
+      "voc:A1:das Geschenk"
+    ],
+    [
+      "voc:A1:die Lebensmittel",
+      "voc:A1:einkaufen"
+    ],
+    [
+      "voc:A1:der Supermarkt",
+      "voc:A1:einkaufen"
+    ],
+    [
+      "voc:A1:der Supermarkt",
+      "voc:A1:das Geschäft"
+    ],
+    [
+      "voc:A1:der Markt",
+      "voc:A1:das Geschäft"
+    ],
+    [
+      "voc:A1:der Kiosk",
+      "voc:A1:das Geschäft"
+    ],
+    [
+      "voc:A1:der Kiosk",
+      "voc:A1:die Zeitung"
+    ],
+    [
+      "voc:A1:das Café",
+      "voc:A1:der Kaffee"
+    ],
+    [
+      "voc:A1:das Café",
+      "voc:A1:das Restaurant"
+    ],
+    [
+      "voc:A1:die Polizei",
+      "voc:A1:das Auto"
+    ],
+    [
+      "voc:A1:die Kasse",
+      "voc:A1:der Automat"
+    ],
+    [
+      "voc:A1:die Dose",
+      "voc:A1:die Flasche"
+    ],
+    [
+      "voc:A1:der Schüler",
+      "voc:A1:die Schülerin"
+    ],
+    [
+      "voc:A1:der Schüler",
+      "voc:A1:der Junge"
+    ],
+    [
+      "voc:A1:die Schülerin",
+      "voc:A1:das Mädchen"
+    ],
+    [
+      "voc:A1:der Schüler",
+      "voc:A1:der Lehrer"
+    ],
+    [
+      "voc:A1:die Prüfung",
+      "voc:A1:der Schüler"
+    ],
+    [
+      "voc:A1:die Prüfung",
+      "voc:A1:die Uhr"
+    ],
+    [
+      "voc:A1:das Meeting",
+      "voc:A1:das Büro"
+    ],
+    [
+      "voc:A1:das Meeting",
+      "voc:A1:der Laptop"
+    ],
+    [
+      "voc:A1:der Bäcker",
+      "voc:A1:die Bäckerei"
+    ],
+    [
+      "voc:A1:der Bäcker",
+      "voc:A1:der Koch"
+    ],
+    [
+      "voc:A1:der Bäcker",
+      "voc:A1:das Brot"
+    ],
+    [
+      "voc:A1:die Kellnerin",
+      "voc:A1:das Restaurant"
+    ],
+    [
+      "voc:A1:die Kellnerin",
+      "voc:A1:das Bier"
+    ],
+    [
+      "voc:A1:der Kassierer",
+      "voc:A1:die Kasse"
+    ],
+    [
+      "voc:A1:der Kassierer",
+      "voc:A1:der Supermarkt"
+    ],
+    [
+      "voc:A1:der Bauer",
+      "voc:A1:der Mann"
+    ],
+    [
+      "voc:A1:der König",
+      "voc:A1:der Mann"
+    ],
+    [
+      "voc:A1:die Gartenmöbel",
+      "voc:A1:der Garten"
+    ],
+    [
+      "voc:A1:die Gartenmöbel",
+      "voc:A1:das Café"
+    ],
+    [
+      "voc:A1:die Gartenmöbel",
+      "voc:A1:der Stuhl"
+    ],
+    [
+      "voc:A1:voll",
+      "voc:A1:leer"
+    ],
+    [
+      "voc:A1:alt",
+      "voc:A1:neu"
+    ],
+    [
+      "voc:A1:sauber",
+      "voc:A1:schmutzig"
+    ],
+    [
+      "voc:A1:heiß",
+      "voc:A1:kalt"
+    ],
+    [
+      "voc:A1:rot",
+      "voc:A1:braun"
+    ],
+    [
+      "voc:A1:blau",
+      "voc:A1:grau"
+    ],
+    [
+      "voc:A1:grün",
+      "voc:A1:blau"
+    ],
+    [
+      "voc:A1:gelb",
+      "voc:A1:braun"
+    ],
+    [
+      "voc:A1:die Farbe",
+      "voc:A1:malen"
+    ],
+    [
+      "voc:A1:voll",
+      "voc:A1:das Wasser"
+    ],
+    [
+      "voc:A1:leer",
+      "voc:A1:die Flasche"
+    ],
+    [
+      "voc:A1:leer",
+      "voc:A1:das Glas"
+    ],
+    [
+      "voc:A1:neu",
+      "voc:A1:der Schuh"
+    ],
+    [
+      "voc:A1:alt",
+      "voc:A1:der Schuh"
+    ],
+    [
+      "voc:A1:neu",
+      "voc:A1:nass"
+    ],
+    [
+      "voc:A1:sauber",
+      "voc:A1:der Teller"
+    ],
+    [
+      "voc:A1:schmutzig",
+      "voc:A1:der Teller"
+    ],
+    [
+      "voc:A1:sauber",
+      "voc:A1:neu"
+    ],
+    [
+      "voc:A1:heiß",
+      "voc:A1:die Sonne"
+    ],
+    [
+      "voc:A1:heiß",
+      "voc:A1:der Sommer"
+    ],
+    [
+      "voc:A1:gemütlich",
+      "voc:A1:der Sessel"
+    ],
+    [
+      "voc:A1:essen",
+      "voc:A1:trinken"
+    ],
+    [
+      "voc:A1:essen",
+      "voc:A1:kochen"
+    ],
+    [
+      "voc:A1:essen",
+      "voc:A1:die Suppe"
+    ],
+    [
+      "voc:A1:arbeiten",
+      "voc:A1:das Büro"
+    ],
+    [
+      "voc:A1:arbeiten",
+      "voc:A1:der Laptop"
+    ],
+    [
+      "voc:A1:arbeiten",
+      "voc:A1:lernen"
+    ],
+    [
+      "voc:A1:lernen",
+      "voc:A1:lesen"
+    ],
+    [
+      "voc:A1:lernen",
+      "voc:A1:der Schüler"
+    ],
+    [
+      "voc:A1:lernen",
+      "voc:A1:die Prüfung"
+    ],
+    [
+      "voc:A1:schreiben",
+      "voc:A1:der Kugelschreiber"
+    ],
+    [
+      "voc:A1:schreiben",
+      "voc:A1:der Brief"
+    ],
+    [
+      "voc:A1:schreiben",
+      "voc:A1:das Heft"
+    ],
+    [
+      "voc:A1:sitzen",
+      "voc:A1:der Stuhl"
+    ],
+    [
+      "voc:A1:liegen",
+      "voc:A1:schlafen"
+    ],
+    [
+      "voc:A1:liegen",
+      "voc:A1:sitzen"
+    ],
+    [
+      "voc:A1:aufstehen",
+      "voc:A1:schlafen"
+    ],
+    [
+      "voc:A1:aufstehen",
+      "voc:A1:das Bett"
+    ],
+    [
+      "voc:A1:hören",
+      "voc:A1:die Musik"
+    ],
+    [
+      "voc:A1:hören",
+      "voc:A1:telefonieren"
+    ],
+    [
+      "voc:A1:riechen",
+      "voc:A1:die Blume"
+    ],
+    [
+      "voc:A1:reparieren",
+      "voc:A1:kaputt"
+    ],
+    [
+      "voc:A1:reparieren",
+      "voc:A1:das Fahrrad"
+    ],
+    [
+      "voc:A1:grillen",
+      "voc:A1:kochen"
+    ],
+    [
+      "voc:A1:grillen",
+      "voc:A1:die Wurst"
+    ],
+    [
+      "voc:A1:grillen",
+      "voc:A1:das Picknick"
+    ],
+    [
+      "voc:A1:denken",
+      "voc:A1:die Idee"
+    ],
+    [
+      "voc:A1:denken",
+      "voc:A1:träumen"
+    ],
+    [
+      "voc:A1:auf",
+      "voc:A1:unter"
+    ],
+    [
+      "voc:A1:auf",
+      "voc:A1:in"
+    ],
+    [
+      "voc:A1:auf",
+      "voc:A1:über"
+    ],
+    [
+      "voc:A1:unter",
+      "voc:A1:über"
+    ],
+    [
+      "voc:A1:vor",
+      "voc:A1:hinten"
+    ],
+    [
+      "voc:A1:vor",
+      "voc:A1:daneben"
+    ],
+    [
+      "voc:A1:daneben",
+      "voc:A1:zwischen"
+    ],
+    [
+      "voc:A1:in",
+      "voc:A1:die Schachtel"
+    ],
+    [
+      "voc:A1:auf",
+      "voc:A1:die Schachtel"
+    ],
+    [
+      "voc:A1:unter",
+      "voc:A1:der Tisch"
+    ],
+    [
+      "voc:A1:über",
+      "voc:A1:der Ball"
+    ],
+    [
+      "voc:A1:links",
+      "voc:A1:rechts"
+    ],
+    [
+      "voc:A1:links",
+      "voc:A1:abbiegen"
+    ],
+    [
+      "voc:A1:die Nacht",
+      "voc:A1:der Mond"
+    ],
+    [
+      "voc:A1:die Nacht",
+      "voc:A1:der Stern"
+    ],
+    [
+      "voc:A1:die Nacht",
+      "voc:A1:der Himmel"
+    ],
+    [
+      "voc:A1:die Jahreszeit",
+      "voc:A1:der Sommer"
+    ],
+    [
+      "voc:A1:die Jahreszeit",
+      "voc:A1:der Baum"
+    ],
+    [
+      "voc:A1:die Jahreszeit",
+      "voc:A1:der Herbst"
+    ],
+    [
+      "voc:A1:die Jahreszeit",
+      "voc:A1:der Winter"
+    ],
+    [
+      "voc:A1:alt",
+      "voc:A1:kaputt"
+    ],
+    [
+      "voc:A1:voll",
+      "voc:A1:nass"
+    ],
+    [
+      "voc:A1:die Postkarte",
+      "voc:A1:die Karte"
+    ],
+    [
+      "voc:A1:der Lehrer",
+      "voc:A1:die Lehrerin"
+    ],
+    [
+      "voc:A2:der Berg",
+      "voc:A1:der See"
+    ],
+    [
+      "voc:A2:der Regenschirm",
+      "voc:A1:der Regen"
+    ],
+    [
+      "voc:A2:die Kerze",
+      "voc:A1:das Feuer"
+    ],
+    [
+      "voc:A2:die Kerze",
+      "voc:A1:der Geburtstag"
+    ],
+    [
+      "voc:A2:die Kerze",
+      "voc:A1:die Lampe"
+    ],
+    [
+      "voc:A2:springen",
+      "voc:A1:laufen"
+    ],
+    [
+      "voc:A2:springen",
+      "voc:A1:tanzen"
     ]
   ]
 }

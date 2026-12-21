@@ -236,14 +236,27 @@
    "pairs": []
   },
   "voc:A1:die Hand": {
-   "status": "untested",
+   "status": "passed",
    "sha": "f823736ab4",
    "bytes": 1154,
    "pencil": "skin2",
    "share": 0.74,
-   "tries": [],
-   "pairs": [],
-   "todo": "test it blind"
+   "tries": [
+    {
+     "sha": "f823736ab4",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "hand",
+     "alt": [
+      "palm",
+      "high five"
+     ],
+     "de": "die Hand",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
   },
   "voc:A1:der Fuß": {
    "status": "passed",
@@ -269,37 +282,105 @@
    "pairs": []
   },
   "voc:A1:der Zahn": {
-   "status": "untested",
+   "status": "passed",
    "sha": "2ddbfacdce",
    "bytes": 675,
    "pencil": "sky",
    "share": 0.62,
-   "tries": [],
-   "pairs": [],
-   "todo": "test it blind"
+   "tries": [
+    {
+     "sha": "2ddbfacdce",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "tooth",
+     "alt": [
+      "dentist",
+      "dental care"
+     ],
+     "de": "der Zahn",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Zahnarzt",
+     "round": 2,
+     "sha": "2ddbfacdce",
+     "withSha": "2d9fcbfd49",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is just a tooth; A is a person with a tooth and a mirror."
+    }
+   ]
   },
   "voc:A1:das Herz": {
-   "status": "untested",
+   "status": "passed",
    "sha": "a7b3ee7737",
    "bytes": 420,
    "pencil": "brick",
    "share": 1,
-   "tries": [],
-   "pairs": [],
-   "todo": "test it blind"
+   "tries": [
+    {
+     "sha": "a7b3ee7737",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "heart",
+     "alt": [
+      "love",
+      "health"
+     ],
+     "de": "das Herz",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
   },
   "voc:A1:der Arzt": {
-   "status": "untested",
+   "status": "passed",
    "sha": "be1a1960fc",
    "bytes": 1874,
    "pencil": "sky",
    "share": 0.59,
-   "tries": [],
-   "pairs": [],
-   "todo": "test it blind"
+   "tries": [
+    {
+     "sha": "be1a1960fc",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "doctor",
+     "alt": [
+      "physician",
+      "nurse"
+     ],
+     "de": "der Arzt",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Ärztin",
+     "round": 2,
+     "sha": "be1a1960fc",
+     "withSha": "c4ee18e95c",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Both have a white coat and stethoscope; B has long hair, A has short hair."
+    },
+    {
+     "with": "voc:A1:der Zahnarzt",
+     "round": 2,
+     "sha": "be1a1960fc",
+     "withSha": "2d9fcbfd49",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A holds a tooth and a dental mirror; B has a stethoscope."
+    }
+   ]
   },
   "voc:A1:die Ärztin": {
-   "status": "untested",
+   "status": "passed",
    "sha": "c4ee18e95c",
    "bytes": 2063,
    "pencil": "sky",
@@ -319,11 +400,20 @@
      "article": "die"
     }
    ],
-   "pairs": [],
-   "todo": "test it beside der Arzt"
+   "pairs": [
+    {
+     "with": "voc:A1:der Arzt",
+     "round": 2,
+     "sha": "c4ee18e95c",
+     "withSha": "be1a1960fc",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Both have a white coat and stethoscope; B has long hair, A has short hair."
+    }
+   ]
   },
   "voc:A1:der Zahnarzt": {
-   "status": "untested",
+   "status": "passed",
    "sha": "2d9fcbfd49",
    "bytes": 2627,
    "pencil": "sky",
@@ -343,21 +433,84 @@
      "article": "der"
     }
    ],
-   "pairs": [],
-   "todo": "test it beside der Arzt, der Zahn"
+   "pairs": [
+    {
+     "with": "voc:A1:der Arzt",
+     "round": 2,
+     "sha": "2d9fcbfd49",
+     "withSha": "be1a1960fc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A holds a tooth and a dental mirror; B has a stethoscope."
+    },
+    {
+     "with": "voc:A1:der Zahn",
+     "round": 2,
+     "sha": "2d9fcbfd49",
+     "withSha": "2ddbfacdce",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is just a tooth; A is a person with a tooth and a mirror."
+    }
+   ]
   },
   "voc:A1:krank": {
-   "status": "untested",
-   "sha": "1d278d008d",
-   "bytes": 1407,
+   "status": "passed",
+   "sha": "37023c361d",
+   "bytes": 1863,
    "pencil": "leaf",
-   "share": 0.8,
-   "tries": [],
-   "pairs": [],
-   "todo": "test it blind"
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "1d278d008d",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "fever",
+     "alt": [
+      "sick",
+      "illness"
+     ],
+     "de": "das Fieber",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "37023c361d",
+     "round": 3,
+     "date": "2026-12-21",
+     "en": "sick",
+     "alt": [
+      "ill",
+      "bed rest"
+     ],
+     "de": "krank",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:schlafen",
+     "round": 2,
+     "sha": "1d278d008d",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a thermometer in the mouth and a blanket; B shows a person asleep in bed under a moon and stars."
+    },
+    {
+     "with": "voc:A1:schlafen",
+     "round": 3,
+     "sha": "37023c361d",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person in bed with a cold pack on the forehead and medicine on the table; B is a person sleeping under a moon and stars."
+    }
+   ]
   },
   "voc:A1:träumen": {
-   "status": "untested",
+   "status": "passed",
    "sha": "d3169ea66f",
    "bytes": 2364,
    "pencil": "sky",
@@ -377,15 +530,33 @@
      "article": "der"
     }
    ],
-   "pairs": [],
-   "todo": "test it beside schlafen"
+   "pairs": [
+    {
+     "with": "voc:A1:schlafen",
+     "round": 2,
+     "sha": "d3169ea66f",
+     "withSha": "b07ce1d963",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person asleep in bed under a moon; B adds a thought bubble with a boat."
+    },
+    {
+     "with": "voc:A1:denken",
+     "round": 2,
+     "sha": "d3169ea66f",
+     "withSha": "6374193dbb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a standing person with a hand at the chin and an empty thought bubble; B is a sleeper in bed with a boat in the bubble."
+    }
+   ]
   },
   "voc:A1:rauchen": {
-   "status": "untested",
-   "sha": "7fa8e1bad4",
-   "bytes": 1972,
-   "pencil": "brown",
-   "share": 0.47,
+   "status": "passed",
+   "sha": "2ced870012",
+   "bytes": 1001,
+   "pencil": "coral",
+   "share": 0.43,
    "tries": [
     {
      "sha": "7fa8e1bad4",
@@ -397,22 +568,67 @@
       "cigarette"
      ],
      "de": "der Raucher",
-     "pass": true,
+     "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "2ced870012",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "smoking",
+     "alt": [
+      "cigarette",
+      "smoker"
+     ],
+     "de": "rauchen",
+     "pass": true,
+     "article": null
     }
    ],
-   "pairs": [],
-   "todo": "test it beside die Zigarette"
+   "pairs": [
+    {
+     "with": "voc:A1:die Zigarette",
+     "round": 2,
+     "sha": "2ced870012",
+     "withSha": "b45b46a500",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person smoking, the action; B is the cigarette object alone."
+    }
+   ]
   },
   "voc:A1:die Zigarette": {
-   "status": "untested",
+   "status": "passed",
    "sha": "b45b46a500",
    "bytes": 758,
    "pencil": "graphite",
    "share": 0.59,
-   "tries": [],
-   "pairs": [],
-   "todo": "test it blind"
+   "tries": [
+    {
+     "sha": "b45b46a500",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "cigarette",
+     "alt": [
+      "smoking",
+      "smoke"
+     ],
+     "de": "die Zigarette",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:rauchen",
+     "round": 2,
+     "sha": "b45b46a500",
+     "withSha": "2ced870012",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person smoking, the action; B is the cigarette object alone."
+    }
+   ]
   }
  }
 }

@@ -114,6 +114,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:voll",
+     "round": 1,
+     "sha": "d0c3a26a41",
+     "withSha": "8a4b2ab166",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: glass brimming over with spills, which shows fullness; B: glass with water and a drop, which shows water itself."
+    },
+    {
      "with": "voc:A1:das Glas",
      "round": 1,
      "sha": "d0c3a26a41",
@@ -163,6 +172,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "B has a teapot and a tea-bag tag over the cup rim; A is steaming brown coffee"
+    },
+    {
+     "with": "voc:A1:das Café",
+     "round": 1,
+     "sha": "5107051acf",
+     "withSha": "e151bf0002",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a steaming cup of coffee; B is an awning-covered café with a table, cup and cake."
     }
    ]
   },
@@ -351,7 +369,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:die Kellnerin",
+     "round": 1,
+     "sha": "a504f6e167",
+     "withSha": "0237ee49e4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: person with an apron carrying a tray of drinks; B: foamy beer mug"
+    }
+   ]
   },
   "voc:A1:die Cola": {
    "status": "passed",
@@ -430,7 +458,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:essen",
+     "round": 1,
+     "sha": "24d19dd110",
+     "withSha": "c3d27040a5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a steaming bowl with a spoon; B is a person eating at a table."
+    }
+   ]
   },
   "voc:A1:der Kuchen": {
    "status": "passed",
@@ -453,7 +491,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:der Geburtstag",
+     "round": 1,
+     "sha": "c28ad1a776",
+     "withSha": "f32c2699d1",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a plain cake with a slice cut out; B is a cake with candles, which suggests a birthday."
+    }
+   ]
   },
   "voc:A1:die Pizza": {
    "status": "passed",
@@ -597,7 +645,26 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:sauber",
+     "round": 1,
+     "sha": "159e404f4c",
+     "withSha": "e0296e96ef",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain plate; B is a plate with sparkles."
+    },
+    {
+     "with": "voc:A1:schmutzig",
+     "round": 1,
+     "sha": "159e404f4c",
+     "withSha": "3c87a71124",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain plate; B has food remains, crumbs and flies."
+    }
+   ]
   },
   "voc:A1:das Messer": {
    "status": "passed",
@@ -691,6 +758,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:leer",
+     "round": 1,
+     "sha": "dcb02998b1",
+     "withSha": "33d8ae60ca",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: empty glass and tipped empty bottle; B: a single upright green bottle with a cap, which is the object itself."
+    },
+    {
      "with": "voc:A1:der Wein",
      "round": 1,
      "sha": "dcb02998b1",
@@ -698,6 +774,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has wine in a stemmed glass beside a labelled bottle; B is a bare bottle, though its swing-top could read as a beer bottle"
+    },
+    {
+     "with": "voc:A1:die Dose",
+     "round": 1,
+     "sha": "dcb02998b1",
+     "withSha": "c591a3d27c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cylindrical can with a pull-tab; B is a green bottle with a swing-top."
     }
    ]
   },

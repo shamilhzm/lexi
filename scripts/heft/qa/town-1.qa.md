@@ -19,13 +19,13 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Krankenhaus | hospital · das Krankenhaus | ✓ | 1 | – | sky 88% | 2177 |
 | ✓ | die Kirche | church · die Kirche | ✓ | 1 | das Dorf ✓ sure | graphite 69% | 1240 |
 | ✓ | das Hotel | hotel · das Hotel | ✓ | 1 | – | camel 74% | 3236 |
-| ✓ | das Geschäft | shop · der Laden | ✗ der | 1 | die Bäckerei ✓ sure | sky 70% | 2478 |
-| ✓ | die Bäckerei | bakery · die Bäckerei | ✓ | 1 | das Geschäft ✓ sure | brown 52% | 2009 |
+| ✓ | das Geschäft | shop · der Laden | ✗ der | 1 | der Supermarkt ✓ sure; der Markt ✓ sure; der Kiosk ✓ sure; der Kiosk ✓ sure; die Bäckerei ✓ sure | sky 70% | 2478 |
+| ✓ | die Bäckerei | bakery · die Bäckerei | ✓ | 1 | das Geschäft ✓ sure; der Bäcker ✓ sure | brown 52% | 2009 |
 | ✓ | die Apotheke | pharmacy · die Apotheke | ✓ | 1 | – | camel 68% | 2490 |
-| ✓ | das Kino | cinema · das Kino | ✓ | 1 | das Theater ✓ fairly sure | sky 45% | 3192 |
-| ✓ | das Theater | theater · das Theater | ✓ | 1 | das Kino ✓ fairly sure | brick 85% | 1718 |
+| ✓ | das Kino | cinema · das Kino | ✓ | 1 | der Film ✓ sure; das Theater ✓ fairly sure | sky 45% | 3192 |
+| ✓ | das Theater | theater · das Theater | ✓ | 1 | das Museum ✓ sure; das Kino ✓ fairly sure | brick 85% | 1718 |
 | ✓ | die Bibliothek | library · die Bibliothek | ✓ | 1 | das Regal ✓ sure | sky 36% | 3405 |
-| ✓ | das Schwimmbad | swimming pool · das Schwimmbad | ✓ | 1 | – | sky 100% | 2407 |
+| ✓ | das Schwimmbad | swimming pool · das Schwimmbad | ✓ | 1 | schwimmen ✓ sure | sky 100% | 2407 |
 | ✓ | der Park | park · der Park | ✓ | 1 | der Garten ✓ sure; die Bank ✓ sure | leaf 94% | 1216 |
 | ✓ | die Bank | bench · die Bank | ✓ | 1 | der Park ✓ sure | camel 72% | 820 |
 | ✓ | der Platz | town square · der Marktplatz | ✓ | 1 | – | camel 90% | 1969 |
@@ -33,7 +33,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Flughafen | airport · der Flughafen | ✓ | 1 | – | graphite 52% | 1254 |
 | ✓ | die Haltestelle | bus stop · die Bushaltestelle | ✓ | 1 | – | sky 89% | 877 |
 | ✓ | das Schild | signpost · der Wegweiser | ✗ der | 1 | – | camel 66% | 795 |
-| ✓ | das Büro | office · das Büro | ✓ | 1 | – | sky 59% | 1543 |
+| ✓ | das Büro | office · das Büro | ✓ | 1 | arbeiten ✓ sure; das Meeting ✓ sure | sky 59% | 1543 |
 
 ## Redrawn after a blind failure
 
@@ -71,6 +71,6 @@ chunk town-1: 22 nouns
   ochre         ·    1    ·
   sky           ·    3    5
   all           3   10    9
-  leave-one-out: pencil predicts 5/22, base rate 0/22, lift 23 points
+  leave-one-out: pencil predicts 11/22, base rate 10/22, lift 5 points
   next to a highlighter: sky→der 0/8 · coral→die 0/0 · leaf→das 1/3
 ```

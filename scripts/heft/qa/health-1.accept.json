@@ -1,5 +1,5 @@
 {
-  "_rule": "Fixed before the test, from en and syn. A molar is der Zahn's kind. A doctor is der Arzt as a man and die Ärztin as a woman; a medic or a physician names either. Smoke names rauchen (its en is to smoke; der Rauch is the smoke itself), and a dream names träumen (der Traum is the noun). A thermometer is das Thermometer, a fever das Fieber, a bed das Bett, sleeping schlafen, a toothbrush die Zahnbürste, a nurse die Krankenschwester, love die Liebe, a cold die Erkältung, a palm die Handfläche.",
+  "_rule": "Fixed before the test, from en and syn. A molar is der Zahn's kind. A doctor is der Arzt as a man and die Ärztin as a woman; a medic or a physician names either. Smoke names rauchen, and a smoker does not (der Raucher) (its en is to smoke; der Rauch is the smoke itself), and a dream names träumen (der Traum is the noun). A thermometer is das Thermometer, a fever das Fieber, a bed das Bett, sleeping schlafen, a toothbrush die Zahnbürste, a nurse die Krankenschwester, love die Liebe, a cold die Erkältung, a palm die Handfläche.",
   "voc:A1:die Hand": {
     "en": [
       "hand",
@@ -98,7 +98,6 @@
       "ill",
       "illness",
       "sickness",
-      "sick person",
       "sick in bed",
       "ill in bed",
       "being sick",
@@ -109,20 +108,26 @@
       "krank",
       "Krankheit",
       "krank sein"
+    ],
+    "not": [
+      "sick person",
+      "patient"
     ]
   },
   "voc:A1:rauchen": {
     "en": [
       "smoking",
       "smoke",
-      "smoker",
       "to smoke",
       "man smoking",
       "person smoking"
     ],
     "de": [
-      "rauchen",
-      "Raucher"
+      "rauchen"
+    ],
+    "not": [
+      "smoker",
+      "smokers"
     ]
   },
   "voc:A1:die Zigarette": {
@@ -141,12 +146,15 @@
       "dream",
       "dreaming",
       "to dream",
-      "sweet dreams",
-      "dreamer"
+      "sweet dreams"
     ],
     "de": [
       "träumen",
       "Traum"
+    ],
+    "not": [
+      "dreamer",
+      "dreamers"
     ]
   }
 }

@@ -31,7 +31,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | wischen | mop · wischen | – | 1 | putzen ✓ fairly sure | ochre 45% | 2376 |
 | ✓ | aufräumen | tidy up · aufräumen | – | 1 | umziehen ✓ sure | camel 69% | 2170 |
 | ✓ | umziehen | moving · umziehen | – | 1 | aufräumen ✓ sure | camel 73% | 2407 |
-| ✓ | kochen | cooking · kochen | – | 2 | der Koch ✓ fairly sure | brick 54% | 2341 |
+| ✓ | kochen | cooking · kochen | – | 2 | der Koch ✓ fairly sure; essen ✓ sure; grillen ✓ sure | brick 54% | 2341 |
 | ✓ | waschen | wash · waschen | – | 1 | – | skin1 79% | 2003 |
 
 ## Redrawn after a blind failure

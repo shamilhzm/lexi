@@ -1,6 +1,7 @@
 {
  "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against devices-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
  "key": {
+  "14baa56e09": "voc:A1:das Meeting",
   "2bea87cbae": "voc:A1:der Computer",
   "33a44d7450": "voc:A1:das Foto",
   "3b7b99d4c8": "voc:A1:der Drucker",
@@ -10,10 +11,13 @@
   "c1a06c5478": "voc:A1:klicken",
   "c986ece048": "voc:A1:das Fax",
   "ca46be3c91": "voc:A1:der Fernseher",
+  "d465f46fc4": "voc:A1:die Postkarte",
   "e8f9d482b6": "voc:A1:das Telefon",
   "ef500190b2": "voc:A1:telefonieren",
+  "ef6ab05eaa": "voc:A1:arbeiten",
   "f28b08c1c8": "voc:A1:die Kamera",
-  "f39a981f3f": "voc:A1:fernsehen"
+  "f39a981f3f": "voc:A1:fernsehen",
+  "fbeeb4d4f1": "voc:A1:hören"
  },
  "rounds": [
   {
@@ -225,6 +229,105 @@
       "B": "to click (klicken)",
       "confidence": "sure",
       "why": "A is a computer with monitor, keyboard and mouse; B shows a cursor pressing a button in a window"
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T8",
+   "model": "sonnet",
+   "replies": {
+    "2bea87cbae": {
+     "en": "computer",
+     "alt": [
+      "desktop computer",
+      "monitor"
+     ],
+     "de": "der Computer"
+    },
+    "bdddcc0ff9": {
+     "en": "smartphone",
+     "alt": [
+      "phone",
+      "mobile phone"
+     ],
+     "de": "das Handy"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T12",
+   "model": "sonnet",
+   "replies": {
+    "af8abe8c66": {
+     "en": "laptop",
+     "alt": [
+      "computer",
+      "notebook"
+     ],
+     "de": "der Laptop"
+    },
+    "e8f9d482b6": {
+     "en": "telephone",
+     "alt": [
+      "phone",
+      "landline"
+     ],
+     "de": "das Telefon"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P6",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "33a44d7450",
+     "B": "d465f46fc4",
+     "reply": {
+      "A": "photo (das Foto)",
+      "B": "postcard (die Postkarte)",
+      "confidence": "sure",
+      "why": "A is a set of instant-photo prints; B has a stamp, address lines and handwriting on a card with a picture on the back."
+     }
+    },
+    "p2": {
+     "A": "14baa56e09",
+     "B": "af8abe8c66",
+     "reply": {
+      "A": "meeting (das Meeting)",
+      "B": "laptop (der Laptop)",
+      "confidence": "sure",
+      "why": "A is people seated around a table with papers and one laptop; B is a laptop on its own."
+     }
+    },
+    "p3": {
+     "A": "af8abe8c66",
+     "B": "ef6ab05eaa",
+     "reply": {
+      "A": "laptop (der Laptop)",
+      "B": "to work (arbeiten)",
+      "confidence": "sure",
+      "why": "A is the laptop object alone; B is a person typing at a desk."
+     }
+    },
+    "p4": {
+     "A": "ef500190b2",
+     "B": "fbeeb4d4f1",
+     "reply": {
+      "A": "to make a phone call (telefonieren)",
+      "B": "to hear (hören)",
+      "confidence": "fairly sure",
+      "why": "A holds a phone to the ear with sound waves; B has a hand cupped to the ear with waves coming in and no phone."
      }
     }
    }

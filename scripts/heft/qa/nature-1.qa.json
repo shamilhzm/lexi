@@ -103,6 +103,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a sun with summer items (sunglasses, ice cream, beach ball); B is just the sun."
+    },
+    {
+     "with": "voc:A1:heiß",
+     "round": 4,
+     "sha": "7e9c94f701",
+     "withSha": "403ac3016a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sweating person under the sun with heat waves; B is the sun alone."
     }
    ]
   },
@@ -171,6 +180,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a crescent with craters; B is a five-pointed star with rays."
+    },
+    {
+     "with": "voc:A1:die Nacht",
+     "round": 4,
+     "sha": "10e2c36a9e",
+     "withSha": "7ae26872d3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a crescent moon alone; B is a night scene with houses, stars and a moon."
     }
    ]
   },
@@ -213,6 +231,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a crescent with craters; B is a five-pointed star with rays."
+    },
+    {
+     "with": "voc:A1:die Nacht",
+     "round": 4,
+     "sha": "518f4f8f18",
+     "withSha": "7ae26872d3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single large star; B is a night town scene."
     }
    ]
   },
@@ -237,7 +264,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:die Nacht",
+     "round": 4,
+     "sha": "61e99d82cb",
+     "withSha": "7ae26872d3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a daytime blue sky with clouds and birds; B is a dark sky with a moon and stars over houses."
+    }
+   ]
   },
   "voc:A1:der Regen": {
    "status": "passed",
@@ -261,6 +298,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Regenschirm",
+     "round": 1,
+     "sha": "8180a241b5",
+     "withSha": "22d29437fc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows an umbrella with drops around it; B is a rain cloud with falling drops and puddles."
+    },
     {
      "with": "voc:A1:das Wetter",
      "round": 1,
@@ -300,6 +346,19 @@
      "alt": [
       "snowfall",
       "snowy weather"
+     ],
+     "de": "der Schnee",
+     "pass": true,
+     "article": "der"
+    },
+    {
+     "sha": "1024c55f8f",
+     "round": 4,
+     "date": "2026-12-20",
+     "en": "snow",
+     "alt": [
+      "snowfall",
+      "winter"
      ],
      "de": "der Schnee",
      "pass": true,
@@ -397,6 +456,19 @@
      "de": "das Wetter",
      "pass": true,
      "article": "das"
+    },
+    {
+     "sha": "6ae096973f",
+     "round": 4,
+     "date": "2026-12-20",
+     "en": "weather",
+     "alt": [
+      "seasons",
+      "climate"
+     ],
+     "de": "das Wetter",
+     "pass": true,
+     "article": "das"
     }
    ],
    "pairs": [
@@ -450,7 +522,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Kerze",
+     "round": 1,
+     "sha": "d754195b1a",
+     "withSha": "4652dc7822",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a candle on a saucer; B is a campfire of logs with large flames."
+    }
+   ]
   },
   "voc:A1:der Frühling": {
    "status": "passed",
@@ -479,6 +561,19 @@
      "en": "spring",
      "alt": [
       "garden",
+      "nature"
+     ],
+     "de": "der Frühling",
+     "pass": true,
+     "article": "der"
+    },
+    {
+     "sha": "188b512ef6",
+     "round": 4,
+     "date": "2026-12-20",
+     "en": "spring",
+     "alt": [
+      "flowers",
       "nature"
      ],
      "de": "der Frühling",
@@ -548,9 +643,31 @@
      "de": "der Sommer",
      "pass": true,
      "article": "der"
+    },
+    {
+     "sha": "705da0d268",
+     "round": 4,
+     "date": "2026-12-20",
+     "en": "summer",
+     "alt": [
+      "holiday",
+      "beach"
+     ],
+     "de": "der Sommer",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A1:heiß",
+     "round": 2,
+     "sha": "705da0d268",
+     "withSha": "403ac3016a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a sweating person under a hot sun; B is a collection of summer items: sun, ice cream, sunglasses and a beach ball."
+    },
     {
      "with": "voc:A1:die Sonne",
      "round": 1,
@@ -586,6 +703,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows blossoms, tulips, a singing bird and a sprout; B shows a sun, ice cream, sunglasses and a beach ball."
+    },
+    {
+     "with": "voc:A1:heiß",
+     "round": 4,
+     "sha": "705da0d268",
+     "withSha": "403ac3016a",
+     "pass": false,
+     "confidence": "guessing",
+     "why": "A is a person sweating in the heat; B is a summer set with sun, ice cream, sunglasses and a beach ball. Hot and summer overlap, so I went with the sweating person for hot and the summer-items set for summer."
+    },
+    {
+     "with": "voc:A1:die Jahreszeit",
+     "round": 4,
+     "sha": "705da0d268",
+     "withSha": "d6035eeca0",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a set of summer items (sun, ice cream, sunglasses, ball); B shows a tree through four seasons, which fits the general word for season."
     }
    ]
   },
@@ -630,6 +765,15 @@
      "why": "A is a plain green tree; B has orange foliage and falling leaves."
     },
     {
+     "with": "voc:A1:die Jahreszeit",
+     "round": 4,
+     "sha": "9683698e91",
+     "withSha": "d6035eeca0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is one tree with orange foliage and falling leaves; B is four panels of one tree through the year."
+    },
+    {
      "with": "voc:A1:der Baum",
      "round": 1,
      "sha": "9683698e91",
@@ -672,6 +816,19 @@
      "de": "der Winter",
      "pass": true,
      "article": "der"
+    },
+    {
+     "sha": "325ef430e1",
+     "round": 4,
+     "date": "2026-12-20",
+     "en": "winter",
+     "alt": [
+      "snow",
+      "cold"
+     ],
+     "de": "der Winter",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -692,6 +849,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a snowfall onto a drift; B is a collection of winter things (snowflake, snowman, sled, mittens)."
+    },
+    {
+     "with": "voc:A1:die Jahreszeit",
+     "round": 4,
+     "sha": "325ef430e1",
+     "withSha": "d6035eeca0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows snowflake, snowman, sled and mittens; B shows the four-panel tree cycle."
     }
    ]
   }

@@ -192,7 +192,8 @@ export interface FrontPose {
   /** knee, ankle. Straight legs by default. */
   leftLeg?: [Pt, Pt];
   rightLeg?: [Pt, Pt];
-  /** Shift the whole body (sitting lowers it). */
+  /** Shift the default body (sitting lowers it). Arm and leg points given here are
+   *  absolute and do not move with it (LESSONS, 2026-12-21). */
   dy?: number;
   /** Draw a skin dot for a hand that holds something. */
   hands?: { left?: boolean; right?: boolean };
@@ -408,13 +409,14 @@ export const layers3 = (f: FigureParts, extra: { back?: string; fill?: string; f
 // The hand, for an object shown held: a fist seen from the side, knuckles up, the
 // thumb over the grip. 26 wide and 20 tall; (x, y) is the middle of the grip.
 
-export function hand(x: number, y: number, skin: string, face: 1 | -1 = 1): { fill: string; ink: string } {
+export function hand(x: number, y: number, skin: string, face: 1 | -1 = 1): { mask: string; fill: string; ink: string } {
   const X = (dx: number) => x + dx * face;
   const fist = d`M${X(-13)} ${y - 4} C${X(-12)} ${y - 11} ${X(-4)} ${y - 12} ${X(2)} ${y - 11} C${X(8)} ${y - 11} ${X(13)} ${y - 8} ${X(13)} ${y - 2} C${X(13)} ${y + 5} ${X(9)} ${y + 9} ${X(2)} ${y + 9} C${X(-5)} ${y + 9} ${X(-11)} ${y + 6} ${X(-13)} ${y + 2} Z`;
   const cuff = d`M${X(-13)} ${y - 4} C${X(-18)} ${y - 4} ${X(-24)} ${y - 3} ${X(-28)} ${y - 2} M${X(-13)} ${y + 2} C${X(-18)} ${y + 3} ${X(-24)} ${y + 4} ${X(-28)} ${y + 5}`;
   const fingers = d`M${X(3)} ${y - 11} C${X(1)} ${y - 6} ${X(1)} ${y - 2} ${X(3)} ${y + 1} M${X(8)} ${y - 9} C${X(6)} ${y - 5} ${X(6)} ${y - 1} ${X(8)} ${y + 2}`;
   const thumb = d`M${X(-7)} ${y - 3} C${X(-2)} ${y - 5} ${X(5)} ${y - 4} ${X(8)} ${y - 1}`;
   return {
+    mask: path(fist, { fill: 'paper', stroke: 'none' }),
     fill: path(fist, { fill: skin }),
     ink: path(fist) + path(cuff) + path(fingers, { 'stroke-width': 1.6 }) + path(thumb, { 'stroke-width': 1.8 }),
   };

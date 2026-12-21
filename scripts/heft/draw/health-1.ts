@@ -1,7 +1,7 @@
 // Health 01: the hand, the foot, a tooth, the heart; the doctor, the dentist; being ill,
 // smoking and dreaming. A part of the face is skipped (the style draws no faces), and so
 // is a part of the figure that a tester would name as the whole person.
-import { P, d, path, circle, rect, pen, pencil, picture, ground, shadow, person, figure, sideHair, layers3, mapPath, turn, roundRect, gleam, shift } from '../kit.ts';
+import { P, d, path, circle, ellipse, rect, pen, pencil, picture, ground, shadow, person, figure, sideHair, layers3, mapPath, turn, roundRect, gleam, shift } from '../kit.ts';
 import type { Pt } from '../kit.ts';
 import type { Skip } from '../chunks.ts';
 
@@ -119,9 +119,10 @@ function inBed(skin: string, blanket: string, extra = '') {
 }
 
 {
-  // Ill in bed, seen close: the head on the pillow, a cold cloth on the forehead, a
-  // thermometer in the mouth, the blanket to the chin. The whole bed, as in schlafen,
-  // left the thermometer too small to see at 96 px.
+  // Ill in bed, seen close (drawing 2): the head on the pillow, a cold cloth on the
+  // forehead, the blanket to the chin; on the bedside table behind, a glass of water, a
+  // medicine bottle and two pills. The whole bed, as in schlafen, was too small to read
+  // at 96 px; drawing 1 had a thermometer in the mouth, and alone it was named "fever".
   const H: Pt = [90, 104]; const k = 28 / 12;
   const up = turn(H, -90);
   const big = (dd: string) => mapPath(mapPath(dd, ([x, y]) => [H[0] + (x - H[0]) * k, H[1] + (y - H[1]) * k]), up);
@@ -129,12 +130,19 @@ function inBed(skin: string, blanket: string, extra = '') {
   const PILLOW_C = 'M14 120 C10 92 30 80 84 80 C136 80 152 92 150 120 C148 138 126 144 84 144 C42 144 16 140 14 120 Z';
   const BED = 'M112 120 C116 100 132 92 152 96 C178 92 210 94 232 100 L232 190 L98 190 C102 170 106 140 112 120 Z';
   const CLOTH = 'M60 94 C63 80 76 72 92 72 L94 82 C81 82 71 89 70 98 Z';
-  const THERMO = 'M108.3 86.6 L152.3 48.6 C155 46 150 40 147.7 43.4 L103.7 81.4 Z';
+  const TOP = 'M154 72 H230 V80 H154 Z';
+  const GLASS = 'M164 44 L167 72 H181 L184 44 Z';
+  const WATER = 'M165.3 56 L167 72 H181 L182.7 56 Z';
+  const BOTTLE = 'M192 72 V56 C192 52 195 50 198 50 V46 H206 V50 C209 50 212 52 212 56 V72 Z';
   draw('krank', picture(
-    pen(path(PILLOW_C, { fill: 'paper' }), path('M30 132 C50 138 70 140 90 140', { 'stroke-width': 1.3 }), circle(H[0], H[1], 28, { fill: 'paper' })),
+    pen(path('M160 80 V100 M224 80 V100', { 'stroke-width': 4 }), path(TOP, { fill: 'paper' })),
+    pencil(path(WATER, { fill: P.sky })),
+    pen(path(GLASS, { fill: 'none' }), path('M166 48 H182', { 'stroke-width': 1.3 }), path(BOTTLE, { fill: 'paper' }), path('M196 40 H208 V46 H196 Z', { fill: 'paper', 'stroke-width': 2 }),
+      path('M196 59 H208 V67 H196 Z', { 'stroke-width': 1.6 }), path('M199 63 H205', { 'stroke-width': 1.3 }),
+      ellipse(218, 69, 4.5, 3, { fill: 'paper', 'stroke-width': 1.8 }), ellipse(225, 74, 4.5, 3, { fill: 'paper', 'stroke-width': 1.8 }),
+      path(PILLOW_C, { fill: 'paper' }), path('M30 132 C50 138 70 140 90 140', { 'stroke-width': 1.3 }), circle(H[0], H[1], 28, { fill: 'paper' })),
     pencil(circle(H[0], H[1], 28, { fill: P.skin1 }), path(CLOTH, { fill: P.sky })),
     pen(circle(H[0], H[1], 28), path(CAP, { fill: 'paper' }), path(CLOTH, { fill: 'none' }), path('M66 92 C70 84 78 79 88 78', { 'stroke-width': 1.3 }),
-      path(THERMO, { fill: 'paper', 'stroke-width': 2 }), path('M122.7 69.6 L124.5 71.7 M127.2 65.7 L129 67.8 M131.8 61.7 L133.6 63.8 M136.3 57.8 L138.1 59.9', { 'stroke-width': 1.3 }),
       path(BED, { fill: 'paper' })),
     pencil(path(BED, { fill: P.leaf })),
     pen(path(BED), path('M132 118 C150 112 190 112 230 118 M150 140 V186 M196 136 V186', { 'stroke-width': 1.3 })),
@@ -156,20 +164,21 @@ function inBed(skin: string, blanket: string, extra = '') {
 // Smoking, and the cigarette.
 
 {
-  // Smoking: the hand at the mouth, the cigarette held out, its smoke rising.
-  const hand: Pt = [140, 56];
-  const f = figure({
-    head: [124, 43], neck: [120, 57], hip: [116, 104],
-    farArm: [[118, 62], [112, 84], [110, 104]], nearArm: [[122, 62], [147, 82], hand],
-    farLeg: [[114, 104], [112, 136], [108, 168]], nearLeg: [[118, 104], [124, 136], [126, 168]],
-    hands: { near: false },
-  }, { skin: P.skin2, hair: 'short', hairPencil: P.brown, top: P.coral, trousers: P.brown });
-  const CIG = 'M137 51 L157 46 L158 50 L138 55 Z';
+  // Smoking (drawing 2), seen close: the head in profile, the cigarette at the lips, the
+  // smoke rising. The whole figure (drawing 1) was named "smoker",
+  // which is der Raucher.
+  const C: Pt = [96, 88]; const k = 34 / 12;
+  const CAP = mapPath(sideHair(C, 'short', 1).cap, ([x, y]) => [C[0] + (x - C[0]) * k, C[1] + (y - C[1]) * k]);
+  const BUST = 'M44 192 C46 166 62 148 84 144 L110 144 C134 148 150 166 154 192 Z';
+  const CIG = 'M126.6 109 L168.6 101 L167.4 95 L125.4 103 Z';
+  const EMBER = 'M163.6 101.9 L168.6 101 L167.4 95 L162.4 95.9 Z';
   draw('rauchen', picture(
-    ...layers3(f, { front: ground(84, 160) }),
-    pencil(circle(hand[0], hand[1], 4, { fill: P.skin2 }), path('M155 46.5 L157 46 L158 50 L156 50.5 Z', { fill: P.coral })),
-    pen(path(CIG, { fill: 'paper', 'stroke-width': 1.6 }), circle(hand[0], hand[1], 4),
-      path('M160 44 C154 36 166 30 160 22 C156 16 162 10 168 8 M166 42 C172 36 170 30 176 24', { 'stroke-width': 1.6 })),
+    pen(path('M82 114 L80 146 M108 118 L110 146')),
+    pencil(path(BUST, { fill: P.coral }), circle(C[0], C[1], 34, { fill: P.skin2 }), path(CAP, { fill: P.brown })),
+    pen(path(BUST, { fill: 'none' }), path('M84 144 C90 150 102 150 110 144', { 'stroke-width': 1.6 }), circle(C[0], C[1], 34), path(CAP)),
+    pen(path(CIG, { fill: 'paper', 'stroke-width': 1.6 }),
+      path('M170 92 C164 82 178 74 170 62 C164 52 174 42 180 34 M178 94 C184 86 180 78 188 70', { 'stroke-width': 1.8 })),
+    pencil(path(EMBER, { fill: P.coral })),
   ));
 }
 

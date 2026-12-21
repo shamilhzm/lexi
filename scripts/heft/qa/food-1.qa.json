@@ -491,6 +491,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows two small round rolls on a plate, each with one score, while B shows a large loaf with several scores and a cut slice showing the crumb on a board."
+    },
+    {
+     "with": "voc:A1:der Bäcker",
+     "round": 1,
+     "sha": "f4c3d89456",
+     "withSha": "bd9f8b8a19",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: person at a bread oven; B: loaf with a slice on a board"
     }
    ]
   },
@@ -584,7 +593,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:grillen",
+     "round": 1,
+     "sha": "f0713a41fb",
+     "withSha": "486509bb52",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person grilling at a barbecue; B is sausages on a plate."
+    }
+   ]
   },
   "voc:A1:der Schinken": {
    "status": "passed",

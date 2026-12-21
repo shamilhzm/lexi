@@ -7,10 +7,12 @@
   "188b512ef6": "voc:A1:der Frühling",
   "325ef430e1": "voc:A1:der Winter",
   "3983079b0c": "voc:A1:der Wind",
+  "403ac3016a": "voc:A1:heiß",
   "518f4f8f18": "voc:A1:der Stern",
   "61e99d82cb": "voc:A1:der Himmel",
   "6ae096973f": "voc:A1:das Wetter",
   "705da0d268": "voc:A1:der Sommer",
+  "7ae26872d3": "voc:A1:die Nacht",
   "7e9c94f701": "voc:A1:die Sonne",
   "80d8c5c7bc": "voc:A1:der Schnee",
   "8180a241b5": "voc:A1:der Regen",
@@ -18,6 +20,7 @@
   "aae943de43": "voc:A1:die Blume",
   "aea7baead1": "voc:A1:der Frühling",
   "ca54a490ee": "voc:A1:der Sommer",
+  "d6035eeca0": "voc:A1:die Jahreszeit",
   "d754195b1a": "voc:A1:das Feuer",
   "ee31ebda2b": "voc:A1:der Mond",
   "f6ffd258ef": "voc:A1:der Winter"
@@ -373,6 +376,162 @@
       "B": "weather (das Wetter)",
       "confidence": "sure",
       "why": "A is a snowing cloud over snow on the ground; B is a grid of sun, rain, snow and wind symbols."
+     }
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T9",
+   "model": "sonnet",
+   "replies": {
+    "1024c55f8f": {
+     "en": "snow",
+     "alt": [
+      "snowfall",
+      "winter"
+     ],
+     "de": "der Schnee"
+    },
+    "188b512ef6": {
+     "en": "spring",
+     "alt": [
+      "flowers",
+      "nature"
+     ],
+     "de": "der Frühling"
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T11",
+   "model": "sonnet",
+   "replies": {
+    "325ef430e1": {
+     "en": "winter",
+     "alt": [
+      "snow",
+      "cold"
+     ],
+     "de": "der Winter"
+    },
+    "6ae096973f": {
+     "en": "weather",
+     "alt": [
+      "seasons",
+      "climate"
+     ],
+     "de": "das Wetter"
+    },
+    "705da0d268": {
+     "en": "summer",
+     "alt": [
+      "holiday",
+      "beach"
+     ],
+     "de": "der Sommer"
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P6",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "403ac3016a",
+     "B": "7e9c94f701",
+     "reply": {
+      "A": "hot (heiß)",
+      "B": "sun (die Sonne)",
+      "confidence": "sure",
+      "why": "A is a sweating person under the sun with heat waves; B is the sun alone."
+     }
+    },
+    "p2": {
+     "A": "403ac3016a",
+     "B": "705da0d268",
+     "reply": {
+      "A": "summer (der Sommer)",
+      "B": "hot (heiß)",
+      "confidence": "guessing",
+      "why": "A is a person sweating in the heat; B is a summer set with sun, ice cream, sunglasses and a beach ball. Hot and summer overlap, so I went with the sweating person for hot and the summer-items set for summer."
+     }
+    },
+    "p3": {
+     "A": "10e2c36a9e",
+     "B": "7ae26872d3",
+     "reply": {
+      "A": "moon (der Mond)",
+      "B": "night (die Nacht)",
+      "confidence": "sure",
+      "why": "A is a crescent moon alone; B is a night scene with houses, stars and a moon."
+     }
+    },
+    "p4": {
+     "A": "518f4f8f18",
+     "B": "7ae26872d3",
+     "reply": {
+      "A": "star (der Stern)",
+      "B": "night (die Nacht)",
+      "confidence": "sure",
+      "why": "A is a single large star; B is a night town scene."
+     }
+    },
+    "p5": {
+     "A": "61e99d82cb",
+     "B": "7ae26872d3",
+     "reply": {
+      "A": "sky (der Himmel)",
+      "B": "night (die Nacht)",
+      "confidence": "sure",
+      "why": "A is a daytime blue sky with clouds and birds; B is a dark sky with a moon and stars over houses."
+     }
+    },
+    "p6": {
+     "A": "705da0d268",
+     "B": "d6035eeca0",
+     "reply": {
+      "A": "summer (der Sommer)",
+      "B": "season (die Jahreszeit)",
+      "confidence": "fairly sure",
+      "why": "A is a set of summer items (sun, ice cream, sunglasses, ball); B shows a tree through four seasons, which fits the general word for season."
+     }
+    }
+   }
+  },
+  {
+   "round": 4,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P7",
+   "model": "sonnet",
+   "tests": {
+    "p7": {
+     "A": "9683698e91",
+     "B": "d6035eeca0",
+     "reply": {
+      "A": "autumn (der Herbst)",
+      "B": "season (die Jahreszeit)",
+      "confidence": "sure",
+      "why": "A is one tree with orange foliage and falling leaves; B is four panels of one tree through the year."
+     }
+    },
+    "p8": {
+     "A": "325ef430e1",
+     "B": "d6035eeca0",
+     "reply": {
+      "A": "winter (der Winter)",
+      "B": "season (die Jahreszeit)",
+      "confidence": "sure",
+      "why": "A shows snowflake, snowman, sled and mittens; B shows the four-panel tree cycle."
      }
     }
    }

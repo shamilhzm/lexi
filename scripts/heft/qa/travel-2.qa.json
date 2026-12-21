@@ -1,6 +1,15 @@
 {
  "chunk": "travel-2",
  "words": {
+  "voc:A1:der Fahrgast": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "Drawn three times: standing at a strap, seated among the seats, seated facing us with a ticket held up. The testers named the vehicle or the ticket (\"standing on the train\", \"train\", \"ticket\"), and passenger only as an alternative: a passenger is seen as where they ride."
+   },
+   "tries": [],
+   "pairs": []
+  },
   "voc:A1:das Ticket": {
    "status": "skipped",
    "skip": {
@@ -357,58 +366,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has a clapperboard and film strip with a star; B has a train icon on a perforated ticket."
+    },
+    {
+     "with": "voc:A1:die Karte",
+     "round": 4,
+     "sha": "077586d6ef",
+     "withSha": "2f5bd9dd54",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a ticket with a clapperboard and film strip; B is playing cards."
     }
    ]
-  },
-  "voc:A1:der Fahrgast": {
-   "status": "failed",
-   "sha": "3798ad3d44",
-   "bytes": 2889,
-   "pencil": "sky",
-   "share": 0.85,
-   "tries": [
-    {
-     "sha": "d1d8677136",
-     "round": 1,
-     "date": "2026-12-20",
-     "en": "standing on the train",
-     "alt": [
-      "subway",
-      "bus"
-     ],
-     "de": "die U-Bahn",
-     "pass": false,
-     "article": "die"
-    },
-    {
-     "sha": "0d8756677f",
-     "round": 2,
-     "date": "2026-12-20",
-     "en": "train",
-     "alt": [
-      "bus",
-      "passenger"
-     ],
-     "de": "der Zug",
-     "pass": false,
-     "article": "der"
-    },
-    {
-     "sha": "3798ad3d44",
-     "round": 3,
-     "date": "2026-12-20",
-     "en": "ticket",
-     "alt": [
-      "passenger",
-      "train ride"
-     ],
-     "de": "die Fahrkarte",
-     "pass": false,
-     "article": "die"
-    }
-   ],
-   "pairs": [],
-   "todo": "3 drawings failed: skip it"
   },
   "voc:A1:der Reiseführer": {
    "status": "passed",
@@ -425,6 +393,19 @@
      "alt": [
       "guide",
       "flag"
+     ],
+     "de": "der Reiseleiter",
+     "pass": true,
+     "article": "der"
+    },
+    {
+     "sha": "183a852fc5",
+     "round": 4,
+     "date": "2026-12-20",
+     "en": "tour guide",
+     "alt": [
+      "guide",
+      "tourist guide"
      ],
      "de": "der Reiseleiter",
      "pass": true,
@@ -453,6 +434,19 @@
     {
      "sha": "4f40c1cdf3",
      "round": 1,
+     "date": "2026-12-20",
+     "en": "tourist",
+     "alt": [
+      "photographer",
+      "traveler"
+     ],
+     "de": "der Tourist",
+     "pass": true,
+     "article": "der"
+    },
+    {
+     "sha": "4f40c1cdf3",
+     "round": 4,
      "date": "2026-12-20",
      "en": "tourist",
      "alt": [

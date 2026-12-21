@@ -2,8 +2,11 @@
  "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against health-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
  "key": {
   "1d278d008d": "voc:A1:krank",
+  "2ced870012": "voc:A1:rauchen",
   "2d9fcbfd49": "voc:A1:der Zahnarzt",
   "2ddbfacdce": "voc:A1:der Zahn",
+  "37023c361d": "voc:A1:krank",
+  "6374193dbb": "voc:A1:denken",
   "7fa8e1bad4": "voc:A1:rauchen",
   "a7b3ee7737": "voc:A1:das Herz",
   "b07ce1d963": "voc:A1:schlafen",
@@ -61,6 +64,204 @@
       "bed"
      ],
      "de": "der Traum"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T10",
+   "model": "sonnet",
+   "replies": {
+    "b45b46a500": {
+     "en": "cigarette",
+     "alt": [
+      "smoking",
+      "smoke"
+     ],
+     "de": "die Zigarette"
+    },
+    "be1a1960fc": {
+     "en": "doctor",
+     "alt": [
+      "physician",
+      "nurse"
+     ],
+     "de": "der Arzt"
+    },
+    "f823736ab4": {
+     "en": "hand",
+     "alt": [
+      "palm",
+      "high five"
+     ],
+     "de": "die Hand"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T14",
+   "model": "sonnet",
+   "replies": {
+    "1d278d008d": {
+     "en": "fever",
+     "alt": [
+      "sick",
+      "illness"
+     ],
+     "de": "das Fieber"
+    },
+    "2ced870012": {
+     "en": "smoking",
+     "alt": [
+      "cigarette",
+      "smoker"
+     ],
+     "de": "rauchen"
+    },
+    "2ddbfacdce": {
+     "en": "tooth",
+     "alt": [
+      "dentist",
+      "dental care"
+     ],
+     "de": "der Zahn"
+    },
+    "a7b3ee7737": {
+     "en": "heart",
+     "alt": [
+      "love",
+      "health"
+     ],
+     "de": "das Herz"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P5",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "be1a1960fc",
+     "B": "c4ee18e95c",
+     "reply": {
+      "A": "doctor, a man (der Arzt)",
+      "B": "doctor, a woman (die Ärztin)",
+      "confidence": "fairly sure",
+      "why": "Both have a white coat and stethoscope; B has long hair, A has short hair."
+     }
+    },
+    "p2": {
+     "A": "2d9fcbfd49",
+     "B": "be1a1960fc",
+     "reply": {
+      "A": "dentist (der Zahnarzt)",
+      "B": "doctor (der Arzt)",
+      "confidence": "sure",
+      "why": "A holds a tooth and a dental mirror; B has a stethoscope."
+     }
+    },
+    "p3": {
+     "A": "2d9fcbfd49",
+     "B": "2ddbfacdce",
+     "reply": {
+      "A": "dentist (der Zahnarzt)",
+      "B": "tooth (der Zahn)",
+      "confidence": "sure",
+      "why": "B is just a tooth; A is a person with a tooth and a mirror."
+     }
+    },
+    "p4": {
+     "A": "2ced870012",
+     "B": "b45b46a500",
+     "reply": {
+      "A": "to smoke (rauchen)",
+      "B": "cigarette (die Zigarette)",
+      "confidence": "sure",
+      "why": "A is a person smoking, the action; B is the cigarette object alone."
+     }
+    },
+    "p5": {
+     "A": "b07ce1d963",
+     "B": "d3169ea66f",
+     "reply": {
+      "A": "to sleep (schlafen)",
+      "B": "to dream (träumen)",
+      "confidence": "sure",
+      "why": "A shows a person asleep in bed under a moon; B adds a thought bubble with a boat."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P6",
+   "model": "sonnet",
+   "tests": {
+    "p6": {
+     "A": "1d278d008d",
+     "B": "b07ce1d963",
+     "reply": {
+      "A": "ill (krank)",
+      "B": "to sleep (schlafen)",
+      "confidence": "sure",
+      "why": "A has a thermometer in the mouth and a blanket; B shows a person asleep in bed under a moon and stars."
+     }
+    },
+    "p7": {
+     "A": "6374193dbb",
+     "B": "d3169ea66f",
+     "reply": {
+      "A": "to think (denken)",
+      "B": "to dream (träumen)",
+      "confidence": "sure",
+      "why": "A is a standing person with a hand at the chin and an empty thought bubble; B is a sleeper in bed with a boat in the bubble."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "37023c361d": {
+     "en": "sick",
+     "alt": [
+      "ill",
+      "bed rest"
+     ],
+     "de": "krank"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P17",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "37023c361d",
+     "B": "b07ce1d963",
+     "reply": {
+      "A": "ill (krank)",
+      "B": "to sleep (schlafen)",
+      "confidence": "sure",
+      "why": "A is a person in bed with a cold pack on the forehead and medicine on the table; B is a person sleeping under a moon and stars."
+     }
     }
    }
   }

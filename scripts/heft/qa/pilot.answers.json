@@ -1,74 +1,385 @@
 {
-  "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent. A single tester opened only the hash-named 480 px PNGs it was given (white ground, no caption) and gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de). A pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against pilot.accept.json, which was fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
-  "key": {
-    "77dd857749": "voc:A1:der Mantel",
-    "5c65c09175": "voc:A1:die Jacke",
-    "8646bdc141": "voc:A1:die Tasse",
-    "c6811f1505": "voc:A1:die Tasse",
-    "624b5ce28e": "voc:A1:das Glas",
-    "95d6e86c12": "voc:A1:das Glas",
-    "8879e0ee4b": "voc:A1:der Stuhl",
-    "4d0ee1ba7b": "voc:A1:der Sessel",
-    "ce8b77dd15": "voc:A1:das Brötchen",
-    "20b1418101": "voc:A1:das Brötchen",
-    "1d6040f529": "voc:A1:das Fenster",
-    "4095e4262f": "voc:A1:der Schlüssel",
-    "98fe603709": "voc:A1:die Uhr",
-    "47e45f4704": "voc:A1:das Fahrrad",
-    "f6dd5858c8": "voc:A1:der Lehrer",
-    "57e35ecf02": "voc:A1:die Lehrerin",
-    "e3e9e1d305": "voc:A1:der Koch",
-    "08dfc39a66": "voc:A1:der Bahnhof",
-    "de46eb2cce": "voc:A1:die Küche",
-    "457c6f0ba1": "voc:A1:gehen",
-    "79566786b0": "voc:A1:laufen",
-    "b07ce1d963": "voc:A1:schlafen",
-    "dd5024b097": "voc:A1:trinken",
-    "2f5c07fbe4": "voc:A1:lesen",
-    "b27673ab36": "voc:A1:nass",
-    "6cf3c52fb8": "voc:A1:kalt",
-    "b13980495b": "voc:A1:kaputt"
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent. A single tester opened only the hash-named 480 px PNGs it was given (white ground, no caption) and gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de). A pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against pilot.accept.json, which was fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "08dfc39a66": "voc:A1:der Bahnhof",
+  "1d6040f529": "voc:A1:das Fenster",
+  "204be0f7f6": "voc:A1:alt",
+  "20b1418101": "voc:A1:das Brötchen",
+  "2f5c07fbe4": "voc:A1:lesen",
+  "4095e4262f": "voc:A1:der Schlüssel",
+  "457c6f0ba1": "voc:A1:gehen",
+  "47e45f4704": "voc:A1:das Fahrrad",
+  "4d0ee1ba7b": "voc:A1:der Sessel",
+  "57e35ecf02": "voc:A1:die Lehrerin",
+  "5c65c09175": "voc:A1:die Jacke",
+  "624b5ce28e": "voc:A1:das Glas",
+  "6cf3c52fb8": "voc:A1:kalt",
+  "77dd857749": "voc:A1:der Mantel",
+  "79566786b0": "voc:A1:laufen",
+  "8646bdc141": "voc:A1:die Tasse",
+  "8879e0ee4b": "voc:A1:der Stuhl",
+  "8a4b2ab166": "voc:A1:voll",
+  "95d6e86c12": "voc:A1:das Glas",
+  "98fe603709": "voc:A1:die Uhr",
+  "b07ce1d963": "voc:A1:schlafen",
+  "b13980495b": "voc:A1:kaputt",
+  "b27673ab36": "voc:A1:nass",
+  "c6811f1505": "voc:A1:die Tasse",
+  "ce8b77dd15": "voc:A1:das Brötchen",
+  "dd5024b097": "voc:A1:trinken",
+  "de46eb2cce": "voc:A1:die Küche",
+  "e3e9e1d305": "voc:A1:der Koch",
+  "f6dd5858c8": "voc:A1:der Lehrer"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b1",
+   "replies": {
+    "1d6040f529": {
+     "en": "window",
+     "alt": [
+      "curtain",
+      "windowsill"
+     ],
+     "de": "das Fenster"
+    },
+    "457c6f0ba1": {
+     "en": "to walk",
+     "alt": [
+      "to go for a walk",
+      "woman"
+     ],
+     "de": "gehen"
+    },
+    "77dd857749": {
+     "en": "coat",
+     "alt": [
+      "jacket",
+      "clothes hanger"
+     ],
+     "de": "der Mantel"
+    },
+    "8646bdc141": {
+     "en": "coffee",
+     "alt": [
+      "cup",
+      "hot"
+     ],
+     "de": "der Kaffee"
+    },
+    "b27673ab36": {
+     "en": "wet",
+     "alt": [
+      "shoes",
+      "puddle"
+     ],
+     "de": "nass"
+    },
+    "f6dd5858c8": {
+     "en": "teacher",
+     "alt": [
+      "to teach",
+      "blackboard"
+     ],
+     "de": "der Lehrer"
+    }
+   }
   },
-  "rounds": [
-    { "round": 1, "date": "2026-12-16", "kind": "single", "tester": "b1", "replies": {
-      "1d6040f529": { "en": "window", "alt": ["curtain", "windowsill"], "de": "das Fenster" },
-      "457c6f0ba1": { "en": "to walk", "alt": ["to go for a walk", "woman"], "de": "gehen" },
-      "77dd857749": { "en": "coat", "alt": ["jacket", "clothes hanger"], "de": "der Mantel" },
-      "8646bdc141": { "en": "coffee", "alt": ["cup", "hot"], "de": "der Kaffee" },
-      "b27673ab36": { "en": "wet", "alt": ["shoes", "puddle"], "de": "nass" },
-      "f6dd5858c8": { "en": "teacher", "alt": ["to teach", "blackboard"], "de": "der Lehrer" } } },
-    { "round": 1, "date": "2026-12-16", "kind": "single", "tester": "b2", "replies": {
-      "5c65c09175": { "en": "jacket", "alt": ["coat", "clothes"], "de": "die Jacke" },
-      "6cf3c52fb8": { "en": "cold", "alt": ["freeze", "winter"], "de": "kalt" },
-      "8879e0ee4b": { "en": "chair", "alt": ["seat", "sit"], "de": "der Stuhl" },
-      "98fe603709": { "en": "clock", "alt": ["time", "hour"], "de": "die Uhr" },
-      "b07ce1d963": { "en": "sleep", "alt": ["bed", "night"], "de": "schlafen" },
-      "ce8b77dd15": { "en": "bread", "alt": ["bread roll", "loaf"], "de": "das Brot" } } },
-    { "round": 1, "date": "2026-12-16", "kind": "single", "tester": "b3", "replies": {
-      "4095e4262f": { "en": "key", "alt": ["key ring", "to lock"], "de": "der Schlüssel" },
-      "57e35ecf02": { "en": "teacher", "alt": ["to teach", "blackboard"], "de": "die Lehrerin" },
-      "624b5ce28e": { "en": "water", "alt": ["glass", "sparkling water"], "de": "das Wasser" },
-      "b13980495b": { "en": "broken", "alt": ["to break", "mobile phone"], "de": "kaputt" },
-      "dd5024b097": { "en": "to drink", "alt": ["bottle", "thirsty"], "de": "trinken" },
-      "e3e9e1d305": { "en": "cook (chef)", "alt": ["to cook", "kitchen"], "de": "der Koch" } } },
-    { "round": 1, "date": "2026-12-16", "kind": "single", "tester": "b4", "replies": {
-      "08dfc39a66": { "en": "train station", "alt": ["platform", "train"], "de": "der Bahnhof" },
-      "2f5c07fbe4": { "en": "to read", "alt": ["book", "to study"], "de": "lesen" },
-      "47e45f4704": { "en": "bicycle", "alt": ["bike", "to cycle"], "de": "das Fahrrad" },
-      "4d0ee1ba7b": { "en": "armchair", "alt": ["sofa", "chair"], "de": "der Sessel" },
-      "79566786b0": { "en": "to run", "alt": ["fast", "to jog"], "de": "laufen" },
-      "de46eb2cce": { "en": "kitchen", "alt": ["to cook", "stove"], "de": "die Küche" } } },
-    { "round": 1, "date": "2026-12-16", "kind": "pair", "tester": "pairs", "tests": {
-      "p1": { "A": "5c65c09175", "B": "77dd857749", "reply": { "A": "jacket (die Jacke)", "B": "coat (der Mantel)", "confidence": "sure", "why": "A is a zipped garment with a ribbed hem that ends level with the cuffs, while B has lapels, two rows of buttons and a belt, and its hem falls well below the cuffs." } },
-      "p2": { "A": "8646bdc141", "B": "624b5ce28e", "reply": { "A": "cup (die Tasse)", "B": "glass (das Glas)", "confidence": "sure", "why": "A has a handle, a saucer and a steaming hot drink, while B is a clear handleless tumbler of bubbly water." } },
-      "p3": { "A": "8879e0ee4b", "B": "4d0ee1ba7b", "reply": { "A": "chair (der Stuhl)", "B": "armchair (der Sessel)", "confidence": "sure", "why": "A is a plain wooden chair with a slatted back and no arms, while B is padded and upholstered with thick armrests and a seat cushion." } },
-      "p4": { "A": "79566786b0", "B": "457c6f0ba1", "reply": { "A": "to run (laufen)", "B": "to walk (gehen)", "confidence": "sure", "why": "A leans forward with bent, pumping arms, both feet off the ground and speed lines behind, while B is upright with both feet on the ground and arms at the sides." } } } },
-    { "round": 2, "date": "2026-12-16", "kind": "single", "tester": "r1", "replies": {
-      "20b1418101": { "en": "bread roll", "alt": ["bread", "bun"], "de": "das Brötchen" },
-      "c6811f1505": { "en": "cup", "alt": ["teacup", "coffee"], "de": "die Tasse" } } },
-    { "round": 2, "date": "2026-12-16", "kind": "single", "tester": "r2", "replies": {
-      "95d6e86c12": { "en": "glass", "alt": ["empty", "water"], "de": "das Glas" } } },
-    { "round": 2, "date": "2026-12-16", "kind": "pair", "tester": "q", "tests": {
-      "q1": { "A": "95d6e86c12", "B": "c6811f1505", "reply": { "A": "glass (das Glas)", "B": "cup (die Tasse)", "confidence": "sure", "why": "A is a tall see-through tumbler with no handle, shine marks and a little water in the bottom, while B is a rounded cup with a handle on a saucer, with a spoon." } } } }
-  ]
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b2",
+   "replies": {
+    "5c65c09175": {
+     "en": "jacket",
+     "alt": [
+      "coat",
+      "clothes"
+     ],
+     "de": "die Jacke"
+    },
+    "6cf3c52fb8": {
+     "en": "cold",
+     "alt": [
+      "freeze",
+      "winter"
+     ],
+     "de": "kalt"
+    },
+    "8879e0ee4b": {
+     "en": "chair",
+     "alt": [
+      "seat",
+      "sit"
+     ],
+     "de": "der Stuhl"
+    },
+    "98fe603709": {
+     "en": "clock",
+     "alt": [
+      "time",
+      "hour"
+     ],
+     "de": "die Uhr"
+    },
+    "b07ce1d963": {
+     "en": "sleep",
+     "alt": [
+      "bed",
+      "night"
+     ],
+     "de": "schlafen"
+    },
+    "ce8b77dd15": {
+     "en": "bread",
+     "alt": [
+      "bread roll",
+      "loaf"
+     ],
+     "de": "das Brot"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b3",
+   "replies": {
+    "4095e4262f": {
+     "en": "key",
+     "alt": [
+      "key ring",
+      "to lock"
+     ],
+     "de": "der Schlüssel"
+    },
+    "57e35ecf02": {
+     "en": "teacher",
+     "alt": [
+      "to teach",
+      "blackboard"
+     ],
+     "de": "die Lehrerin"
+    },
+    "624b5ce28e": {
+     "en": "water",
+     "alt": [
+      "glass",
+      "sparkling water"
+     ],
+     "de": "das Wasser"
+    },
+    "b13980495b": {
+     "en": "broken",
+     "alt": [
+      "to break",
+      "mobile phone"
+     ],
+     "de": "kaputt"
+    },
+    "dd5024b097": {
+     "en": "to drink",
+     "alt": [
+      "bottle",
+      "thirsty"
+     ],
+     "de": "trinken"
+    },
+    "e3e9e1d305": {
+     "en": "cook (chef)",
+     "alt": [
+      "to cook",
+      "kitchen"
+     ],
+     "de": "der Koch"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "b4",
+   "replies": {
+    "08dfc39a66": {
+     "en": "train station",
+     "alt": [
+      "platform",
+      "train"
+     ],
+     "de": "der Bahnhof"
+    },
+    "2f5c07fbe4": {
+     "en": "to read",
+     "alt": [
+      "book",
+      "to study"
+     ],
+     "de": "lesen"
+    },
+    "47e45f4704": {
+     "en": "bicycle",
+     "alt": [
+      "bike",
+      "to cycle"
+     ],
+     "de": "das Fahrrad"
+    },
+    "4d0ee1ba7b": {
+     "en": "armchair",
+     "alt": [
+      "sofa",
+      "chair"
+     ],
+     "de": "der Sessel"
+    },
+    "79566786b0": {
+     "en": "to run",
+     "alt": [
+      "fast",
+      "to jog"
+     ],
+     "de": "laufen"
+    },
+    "de46eb2cce": {
+     "en": "kitchen",
+     "alt": [
+      "to cook",
+      "stove"
+     ],
+     "de": "die Küche"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-16",
+   "kind": "pair",
+   "tester": "pairs",
+   "tests": {
+    "p1": {
+     "A": "5c65c09175",
+     "B": "77dd857749",
+     "reply": {
+      "A": "jacket (die Jacke)",
+      "B": "coat (der Mantel)",
+      "confidence": "sure",
+      "why": "A is a zipped garment with a ribbed hem that ends level with the cuffs, while B has lapels, two rows of buttons and a belt, and its hem falls well below the cuffs."
+     }
+    },
+    "p2": {
+     "A": "8646bdc141",
+     "B": "624b5ce28e",
+     "reply": {
+      "A": "cup (die Tasse)",
+      "B": "glass (das Glas)",
+      "confidence": "sure",
+      "why": "A has a handle, a saucer and a steaming hot drink, while B is a clear handleless tumbler of bubbly water."
+     }
+    },
+    "p3": {
+     "A": "8879e0ee4b",
+     "B": "4d0ee1ba7b",
+     "reply": {
+      "A": "chair (der Stuhl)",
+      "B": "armchair (der Sessel)",
+      "confidence": "sure",
+      "why": "A is a plain wooden chair with a slatted back and no arms, while B is padded and upholstered with thick armrests and a seat cushion."
+     }
+    },
+    "p4": {
+     "A": "79566786b0",
+     "B": "457c6f0ba1",
+     "reply": {
+      "A": "to run (laufen)",
+      "B": "to walk (gehen)",
+      "confidence": "sure",
+      "why": "A leans forward with bent, pumping arms, both feet off the ground and speed lines behind, while B is upright with both feet on the ground and arms at the sides."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "r1",
+   "replies": {
+    "20b1418101": {
+     "en": "bread roll",
+     "alt": [
+      "bread",
+      "bun"
+     ],
+     "de": "das Brötchen"
+    },
+    "c6811f1505": {
+     "en": "cup",
+     "alt": [
+      "teacup",
+      "coffee"
+     ],
+     "de": "die Tasse"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-16",
+   "kind": "single",
+   "tester": "r2",
+   "replies": {
+    "95d6e86c12": {
+     "en": "glass",
+     "alt": [
+      "empty",
+      "water"
+     ],
+     "de": "das Glas"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-16",
+   "kind": "pair",
+   "tester": "q",
+   "tests": {
+    "q1": {
+     "A": "95d6e86c12",
+     "B": "c6811f1505",
+     "reply": {
+      "A": "glass (das Glas)",
+      "B": "cup (die Tasse)",
+      "confidence": "sure",
+      "why": "A is a tall see-through tumbler with no handle, shine marks and a little water in the bottom, while B is a rounded cup with a handle on a saucer, with a spoon."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P19",
+   "model": "sonnet",
+   "tests": {
+    "p3": {
+     "A": "57e35ecf02",
+     "B": "f6dd5858c8",
+     "reply": {
+      "A": "female teacher (Lehrerin)",
+      "B": "teacher (Lehrer)",
+      "confidence": "fairly sure",
+      "why": "Both are at the board. A has long hair and B has short hair with a beard, so A reads as female and B as male."
+     }
+    }
+   }
+  }
+ ]
 }

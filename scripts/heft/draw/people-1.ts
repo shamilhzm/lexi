@@ -48,10 +48,12 @@ const fig = (f: FigureParts, front = '') => layers3(f, { front });
 }
 
 {
-  // The boy (drawing 2): a child in a striped T-shirt and shorts, waving. Drawing 1 wore
-  // the man's sky-blue shirt, and side by side the two were told apart only by a guess.
-  const B = child(120, { skin: P.skin4, hair: 'short', hairPencil: P.brown, top: P.leaf, trousers: P.brown, shorts: true }, { right: [[146, 52], [152, 34]], hands: { right: true }, sleeves: 'short' }, 1.35);
-  draw('der Junge', picture(...fig(B, `${path('M106 96 H134 M105 104 H135 M106 112 H134', { 'stroke-width': 1.6 })}${path('M165 44 C169 41 171 37 171 33 M167 54 C172 52 175 49 177 45', { 'stroke-width': 1.6 })}${ground(80, 160)}`)));
+  // The boy (drawing 3, the last): a child in a striped T-shirt and shorts, his arms at
+  // his sides. Drawing 1 stood so but wore the man's sky-blue shirt, and side by side the
+  // two were told apart only by a guess; drawing 2 wore the stripes but waved, and alone
+  // it was named "wave".
+  const B = child(120, { skin: P.skin4, hair: 'short', hairPencil: P.brown, top: P.leaf, trousers: P.brown, shorts: true }, { sleeves: 'short' }, 1.35);
+  draw('der Junge', picture(...fig(B, `${path('M106 96 H134 M105 104 H135 M106 112 H134', { 'stroke-width': 1.6 })}${ground(80, 160)}`)));
 }
 
 {

@@ -105,6 +105,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:die Polizei",
+     "round": 1,
+     "sha": "4a822558ed",
+     "withSha": "87151cc09b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a car with a flashing light on the roof, a police car; A is a plain car."
+    },
+    {
      "with": "voc:A1:das Taxi",
      "round": 1,
      "sha": "4a822558ed",
@@ -383,7 +392,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:rudern",
+     "round": 1,
+     "sha": "e84fa52314",
+     "withSha": "c113fe5e8b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person in a small boat with an oar. B shows a large ship with a funnel."
+    }
+   ]
   },
   "voc:A1:das Flugzeug": {
    "status": "passed",
@@ -565,6 +584,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A1:links",
+     "round": 1,
+     "sha": "faf4ab6797",
+     "withSha": "5fb9d1027e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: person pointing left with arrow; B: car turning at a junction onto a side road."
+    },
     {
      "with": "voc:A1:die Kreuzung",
      "round": 1,

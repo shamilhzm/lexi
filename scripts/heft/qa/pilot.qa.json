@@ -168,6 +168,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:leer",
+     "round": 1,
+     "sha": "95d6e86c12",
+     "withSha": "33d8ae60ca",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: empty glass and bottle, with the bottle tipped over; B: one plain glass holding a little water, which shows the object."
+    },
+    {
      "with": "voc:A1:das Wasser",
      "round": 1,
      "sha": "95d6e86c12",
@@ -193,6 +202,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a tall see-through tumbler with no handle, shine marks and a little water in the bottom, while B is a rounded cup with a handle on a saucer, with a spoon."
+    },
+    {
+     "with": "voc:A1:anstoßen",
+     "round": 1,
+     "sha": "95d6e86c12",
+     "withSha": "7daf5f1a8d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two hands clinking glasses; B is a single plain drinking glass."
     }
    ],
    "note": "Round 1 named the tumbler of bubbly water \"water\". Redrawn empty: a tinted base and light down its side."
@@ -274,6 +292,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a plain wooden chair with a slatted back and no arms, while B is padded and upholstered with thick armrests and a seat cushion."
+    },
+    {
+     "with": "voc:A1:sitzen",
+     "round": 1,
+     "sha": "8879e0ee4b",
+     "withSha": "b04558c8fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty chair; B is a person seated on a chair."
+    },
+    {
+     "with": "voc:A1:die Gartenmöbel",
+     "round": 1,
+     "sha": "8879e0ee4b",
+     "withSha": "4c047a6db3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: outdoor table set with parasol; B: a single chair"
     }
    ]
   },
@@ -299,6 +335,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A1:gemütlich",
+     "round": 1,
+     "sha": "4d0ee1ba7b",
+     "withSha": "4dc7ee3e5e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bare armchair; B is an armchair with a blanket, a lamp and a steaming mug."
+    },
+    {
+     "with": "voc:A1:das Sofa",
+     "round": 1,
+     "sha": "4d0ee1ba7b",
+     "withSha": "a3f129a790",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A seats one; B is a two-seater with a cushion."
+    },
     {
      "with": "voc:A1:der Stuhl",
      "round": 1,
@@ -378,7 +432,17 @@
      "article": "die"
     }
    ],
-   "pairs": [],
+   "pairs": [
+    {
+     "with": "voc:A1:die Prüfung",
+     "round": 1,
+     "sha": "98fe603709",
+     "withSha": "42f3f4f481",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a clock alone; A is an exam scene with a clock on the wall"
+    }
+   ],
    "note": "Two glints on the glass read as extra ticks; removed."
   },
   "voc:A1:das Fahrrad": {
@@ -402,7 +466,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:reparieren",
+     "round": 1,
+     "sha": "47e45f4704",
+     "withSha": "cfaaf2a43f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain bicycle; B is a person fixing an upside-down bike."
+    }
+   ]
   },
   "voc:A1:der Bahnhof": {
    "status": "passed",
@@ -425,7 +499,26 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:der Bahnsteig",
+     "round": 1,
+     "sha": "08dfc39a66",
+     "withSha": "2cf6737fca",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a hall with an arched roof and a clock; B shows the platform edge with a yellow line and the track"
+    },
+    {
+     "with": "voc:A1:der Bahnsteig",
+     "round": 2,
+     "sha": "08dfc39a66",
+     "withSha": "b312135268",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a big arched station hall with a clock and a train. B shows a traveller with a suitcase at the platform edge, next to a safety line and the track."
+    }
+   ]
   },
   "voc:A1:die Küche": {
    "status": "passed",
@@ -471,7 +564,26 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:die Lehrerin",
+     "round": 3,
+     "sha": "f6dd5858c8",
+     "withSha": "57e35ecf02",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Both are at the board. A has long hair and B has short hair with a beard, so A reads as female and B as male."
+    },
+    {
+     "with": "voc:A1:der Schüler",
+     "round": 1,
+     "sha": "f6dd5858c8",
+     "withSha": "31dfe9689e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: child at desk raising hand with school bag; B: adult pointing at a chalkboard"
+    }
+   ]
   },
   "voc:A1:die Lehrerin": {
    "status": "passed",
@@ -494,7 +606,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:der Lehrer",
+     "round": 3,
+     "sha": "57e35ecf02",
+     "withSha": "f6dd5858c8",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "Both are at the board. A has long hair and B has short hair with a beard, so A reads as female and B as male."
+    }
+   ]
   },
   "voc:A1:der Koch": {
    "status": "passed",
@@ -517,7 +639,35 @@
      "article": "der"
     }
    ],
-   "pairs": [],
+   "pairs": [
+    {
+     "with": "voc:A1:kochen",
+     "round": 1,
+     "sha": "e3e9e1d305",
+     "withSha": "88b99d2f89",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "B faces us in full chef's whites (tall hat, double-breasted jacket), so it reads as the person; A is side-on, stirring a pot at a stove, so it reads as the action. A also seems to wear a small chef's hat, which weakens the contrast."
+    },
+    {
+     "with": "voc:A1:kochen",
+     "round": 2,
+     "sha": "e3e9e1d305",
+     "withSha": "1ea2fd8538",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a person stirring a pot at a stove, an action scene; B shows a figure in a chef's hat and jacket at a counter, which is the occupation."
+    },
+    {
+     "with": "voc:A1:der Bäcker",
+     "round": 1,
+     "sha": "e3e9e1d305",
+     "withSha": "bd9f8b8a19",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: baker with oven and bread loaf; B: chef in a tall toque stirring a pot"
+    }
+   ],
    "note": "His shoes showed under the counter; the legs now end behind it."
   },
   "voc:A1:gehen": {
@@ -577,6 +727,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:springen",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "206b8e50e9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a figure off the ground with arms up; B is a figure striding with speed lines."
+    },
+    {
      "with": "voc:A1:gehen",
      "round": 1,
      "sha": "79566786b0",
@@ -584,6 +743,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A leans forward with bent, pumping arms, both feet off the ground and speed lines behind, while B is upright with both feet on the ground and arms at the sides."
+    },
+    {
+     "with": "voc:A1:wandern (Freizeit)",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "d42e8bb713",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person running with speed lines. B shows a hiker with a backpack, hat and pole on a hill."
     }
    ]
   },
@@ -608,7 +776,71 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:träumen",
+     "round": 2,
+     "sha": "b07ce1d963",
+     "withSha": "d3169ea66f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person asleep in bed under a moon; B adds a thought bubble with a boat."
+    },
+    {
+     "with": "voc:A1:krank",
+     "round": 2,
+     "sha": "b07ce1d963",
+     "withSha": "1d278d008d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a thermometer in the mouth and a blanket; B shows a person asleep in bed under a moon and stars."
+    },
+    {
+     "with": "voc:A1:krank",
+     "round": 3,
+     "sha": "b07ce1d963",
+     "withSha": "37023c361d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person in bed with a cold pack on the forehead and medicine on the table; B is a person sleeping under a moon and stars."
+    },
+    {
+     "with": "voc:A1:das Bett",
+     "round": 1,
+     "sha": "b07ce1d963",
+     "withSha": "c402dabf5e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a person asleep under the blanket, with a moon and stars; B is the same bed, empty."
+    },
+    {
+     "with": "voc:A1:liegen",
+     "round": 1,
+     "sha": "b07ce1d963",
+     "withSha": "89538309d2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a person lying awake on a mat with knee raised; B is a person under a blanket in bed with moon and stars, so sleeping."
+    },
+    {
+     "with": "voc:A1:aufstehen",
+     "round": 1,
+     "sha": "b07ce1d963",
+     "withSha": "09ac0d6f76",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person stretching beside a ringing alarm clock; B is a person asleep in bed at night."
+    },
+    {
+     "with": "voc:A1:aufstehen",
+     "round": 2,
+     "sha": "b07ce1d963",
+     "withSha": "532590ef56",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person rising from the bed; B shows a person lying under a blanket at night with moon and stars."
+    }
+   ]
   },
   "voc:A1:trinken": {
    "status": "passed",
@@ -631,7 +863,17 @@
      "article": null
     }
    ],
-   "pairs": [],
+   "pairs": [
+    {
+     "with": "voc:A1:essen",
+     "round": 1,
+     "sha": "dd5024b097",
+     "withSha": "c3d27040a5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person at a table with a steaming bowl, hand to mouth; B is a person tipping a bottle to the mouth."
+    }
+   ],
    "note": "On the sheet a glass at the mouth read as a phone or a camera held to the face, at any size. A bottle tipped up, the head back, reads as drinking."
   },
   "voc:A1:lesen": {
@@ -655,7 +897,17 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:lernen",
+     "round": 1,
+     "sha": "2f5c07fbe4",
+     "withSha": "b79b3394d2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a person holding an open book; B is a person at a desk with notebook and book stack."
+    }
+   ]
   },
   "voc:A1:nass": {
    "status": "passed",
@@ -678,7 +930,26 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:neu",
+     "round": 1,
+     "sha": "b27673ab36",
+     "withSha": "1d92c12bad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a shiny shoe with sparkles and a price tag; B is shoes in a puddle with water drops."
+    },
+    {
+     "with": "voc:A1:voll",
+     "round": 4,
+     "sha": "b27673ab36",
+     "withSha": "8a4b2ab166",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a glass brimming and spilling over. B is shoes standing in a puddle with drops on them."
+    }
+   ]
   },
   "voc:A1:kalt": {
    "status": "passed",
@@ -701,7 +972,17 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:heiß",
+     "round": 1,
+     "sha": "6cf3c52fb8",
+     "withSha": "403ac3016a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: sun and a sweating person; B: snowflakes and a bundled, shivering person."
+    }
+   ]
   },
   "voc:A1:kaputt": {
    "status": "passed",
@@ -724,7 +1005,26 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:alt",
+     "round": 4,
+     "sha": "b13980495b",
+     "withSha": "204be0f7f6",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a worn, patched shoe with a loose sole, which reads as old. B is a phone with a shattered screen and glass bits, which reads as broken."
+    },
+    {
+     "with": "voc:A1:reparieren",
+     "round": 1,
+     "sha": "b13980495b",
+     "withSha": "cfaaf2a43f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a smartphone with a cracked screen and shards; B is a person working on an upside-down bicycle."
+    }
+   ]
   }
  }
 }

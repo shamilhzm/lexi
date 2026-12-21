@@ -73,6 +73,15 @@
    "tries": [],
    "pairs": []
   },
+  "voc:A1:das Sweatshirt": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "Drawn three times, plain, with a pouch pocket, and with a printed star and gathered cuffs; every single tester named a sweater, which is der Pullover, though each pair tester told the two apart."
+   },
+   "tries": [],
+   "pairs": []
+  },
   "voc:A1:das Hemd": {
    "status": "passed",
    "sha": "c7492acc78",
@@ -180,84 +189,6 @@
      "why": "A is a long-sleeved buttoned collared shirt; B is a short-sleeved plain tee."
     }
    ]
-  },
-  "voc:A1:das Sweatshirt": {
-   "status": "failed",
-   "sha": "7d8e34c6b7",
-   "bytes": 2097,
-   "pencil": "graphite",
-   "share": 0.97,
-   "tries": [
-    {
-     "sha": "ac72454b21",
-     "round": 1,
-     "date": "2026-12-18",
-     "en": "sweater",
-     "alt": [
-      "jumper",
-      "sweatshirt"
-     ],
-     "de": "der Pullover",
-     "pass": false,
-     "article": "der"
-    },
-    {
-     "sha": "cfda751c8f",
-     "round": 2,
-     "date": "2026-12-18",
-     "en": "sweater",
-     "alt": [
-      "sweatshirt",
-      "hoodie"
-     ],
-     "de": "der Pullover",
-     "pass": false,
-     "article": "der"
-    },
-    {
-     "sha": "7d8e34c6b7",
-     "round": 3,
-     "date": "2026-12-20",
-     "en": "sweater",
-     "alt": [
-      "sweatshirt",
-      "jumper"
-     ],
-     "de": "der Pullover",
-     "pass": false,
-     "article": "der"
-    }
-   ],
-   "pairs": [
-    {
-     "with": "voc:A1:der Pullover",
-     "round": 1,
-     "sha": "ac72454b21",
-     "withSha": "12ce5487fd",
-     "pass": true,
-     "confidence": "fairly sure",
-     "why": "A is a cable-knit orange jumper with a turtleneck; B is a plain grey crewneck with ribbed cuffs and a V insert, like a sweatshirt."
-    },
-    {
-     "with": "voc:A1:der Pullover",
-     "round": 2,
-     "sha": "cfda751c8f",
-     "withSha": "12ce5487fd",
-     "pass": true,
-     "confidence": "fairly sure",
-     "why": "A is a knitted cable-pattern sweater; B is a grey sweatshirt with kangaroo pocket and ribbed cuffs"
-    },
-    {
-     "with": "voc:A1:der Pullover",
-     "round": 3,
-     "sha": "7d8e34c6b7",
-     "withSha": "12ce5487fd",
-     "pass": true,
-     "confidence": "fairly sure",
-     "why": "A is knit with cable patterns and a turtleneck. B is grey jersey with a ribbed hem and a star print."
-    }
-   ],
-   "todo": "3 drawings failed: skip it"
   },
   "voc:A1:der Pullover": {
    "status": "passed",
@@ -552,7 +483,35 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:neu",
+     "round": 1,
+     "sha": "69add14229",
+     "withSha": "1d92c12bad",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A: shoe with price tag and sparkles, which reads as new; B: plain brown leather shoe, just the object."
+    },
+    {
+     "with": "voc:A1:alt",
+     "round": 1,
+     "sha": "69add14229",
+     "withSha": "d274e88e7c",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a plain intact shoe; B has a patch, a hole and a peeling sole, so worn out."
+    },
+    {
+     "with": "voc:A1:alt",
+     "round": 2,
+     "sha": "69add14229",
+     "withSha": "204be0f7f6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a battered shoe with a patch and a loose sole; B is a neat, ordinary leather shoe with a shadow."
+    }
+   ]
   },
   "voc:A1:die Socke": {
    "status": "passed",
@@ -897,7 +856,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:die Tüte",
+     "round": 1,
+     "sha": "57dab70f57",
+     "withSha": "c5faa51189",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a handled shopping bag with a baguette; B is a plain paper bag with a crimped top."
+    }
+   ]
   },
   "voc:A1:die Wolle": {
    "status": "passed",

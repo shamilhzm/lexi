@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from health-1.answers.json and health-1.accept.json. Do not edit by hand. -->
 
-11 drawn · **1 passed** · 0 failed · 10 untested · 26 skipped
+11 drawn · **11 passed** · 0 failed · 0 untested · 26 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -12,30 +12,22 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| … | die Hand | – | (none) | – | – | skin2 74% | 1154 |
+| ✓ | die Hand | hand · die Hand | ✓ | 1 | – | skin2 74% | 1154 |
 | ✓ | der Fuß | foot · der Fuß | ✓ | 1 | – | skin2 68% | 928 |
-| … | der Zahn | – | (none) | – | – | sky 62% | 675 |
-| … | das Herz | – | (none) | – | – | brick 100% | 420 |
-| … | der Arzt | – | (none) | – | – | sky 59% | 1874 |
-| … | die Ärztin | doctor · die Ärztin | ✓ | 1 | – | sky 40% | 2063 |
-| … | der Zahnarzt | dentist · der Zahnarzt | ✓ | 1 | – | sky 53% | 2627 |
-| … | krank | – | – | – | – | leaf 80% | 1407 |
-| … | träumen | dream · der Traum | – | 1 | – | sky 56% | 2364 |
-| … | rauchen | smoker · der Raucher | – | 1 | – | brown 47% | 1972 |
-| … | die Zigarette | – | (none) | – | – | graphite 59% | 758 |
+| ✓ | der Zahn | tooth · der Zahn | ✓ | 1 | der Zahnarzt ✓ sure | sky 62% | 675 |
+| ✓ | das Herz | heart · das Herz | ✓ | 1 | – | brick 100% | 420 |
+| ✓ | der Arzt | doctor · der Arzt | ✓ | 1 | die Ärztin ✓ fairly sure; der Zahnarzt ✓ sure | sky 59% | 1874 |
+| ✓ | die Ärztin | doctor · die Ärztin | ✓ | 1 | der Arzt ✓ fairly sure | sky 40% | 2063 |
+| ✓ | der Zahnarzt | dentist · der Zahnarzt | ✓ | 1 | der Arzt ✓ sure; der Zahn ✓ sure | sky 53% | 2627 |
+| ✓ | krank | sick · krank | – | 2 | schlafen ✓ sure | leaf 79% | 1863 |
+| ✓ | träumen | dream · der Traum | – | 1 | schlafen ✓ sure; denken ✓ sure | sky 56% | 2364 |
+| ✓ | rauchen | smoking · rauchen | – | 2 | die Zigarette ✓ sure | coral 43% | 1001 |
+| ✓ | die Zigarette | cigarette · die Zigarette | ✓ | 1 | rauchen ✓ sure | graphite 59% | 758 |
 
-## Open
+## Redrawn after a blind failure
 
-- **die Hand** (untested): test it blind.
-- **der Zahn** (untested): test it blind.
-- **das Herz** (untested): test it blind.
-- **der Arzt** (untested): test it blind.
-- **die Ärztin** (untested): test it beside der Arzt.
-- **der Zahnarzt** (untested): test it beside der Arzt, der Zahn.
-- **krank** (untested): test it blind.
-- **träumen** (untested): test it beside schlafen.
-- **rauchen** (untested): test it beside die Zigarette.
-- **die Zigarette** (untested): test it blind.
+- **krank**: round 2, drawing 1d278d008d: “fever” · das Fieber ✗ → round 3, drawing 37023c361d: “sick” · krank ✓.
+- **rauchen**: round 1, drawing 7fa8e1bad4: “smoker” · der Raucher ✗ → round 2, drawing 2ced870012: “smoking” · rauchen ✓.
 
 ## Skipped
 

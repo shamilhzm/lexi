@@ -130,6 +130,16 @@ const termsOf = (a: Accept, id: string) => (a[id] ? [...a[id].en, ...a[id].de] :
 export function toldApart(r: PairReply, a: string, b: string, accept: Accept): boolean {
   if (/guess/i.test(r.confidence ?? '')) return false;
   const both = (t: string[], u: string[]) => t.filter((x) => !u.some((y) => y.toLowerCase() === x.toLowerCase()));
+  // The German in the brackets is the word the tester chose; its English may only echo
+  // the gloss it was given, and a gloss can hold the partner's answer (LESSONS, 2026-12-21).
+  const da = both(accept[a]?.de ?? [], accept[b]?.de ?? []); const db = both(accept[b]?.de ?? [], accept[a]?.de ?? []);
+  const chose = (answer: string): 'a' | 'b' | null => {
+    const g = /\(([^()]*)\)\s*$/.exec(answer ?? '')?.[1] ?? '';
+    const na = namesAny(g, da, db); const nb = namesAny(g, db, da);
+    return na === nb ? null : na ? 'a' : 'b';
+  };
+  const ca = chose(r.A); const cb = chose(r.B);
+  if (ca && cb) return ca === 'a' && cb === 'b';
   const ta = both(termsOf(accept, a), termsOf(accept, b)); const tb = both(termsOf(accept, b), termsOf(accept, a));
   return namesAny(r.A, ta, tb) && !namesAny(r.A, tb, ta) && namesAny(r.B, tb, ta) && !namesAny(r.B, ta, tb);
 }

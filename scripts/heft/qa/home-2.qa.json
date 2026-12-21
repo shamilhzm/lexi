@@ -704,6 +704,24 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A shows a person stirring a pot at a stove, an action scene; B shows a figure in a chef's hat and jacket at a counter, which is the occupation."
+    },
+    {
+     "with": "voc:A1:essen",
+     "round": 1,
+     "sha": "1ea2fd8538",
+     "withSha": "c3d27040a5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person stirring a pot on a stove; B is a person eating at a table."
+    },
+    {
+     "with": "voc:A1:grillen",
+     "round": 1,
+     "sha": "1ea2fd8538",
+     "withSha": "486509bb52",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person at a stove stirring a steaming pot; B is a person at a barbecue grill with tongs."
     }
    ]
   },

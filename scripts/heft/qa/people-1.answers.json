@@ -4,14 +4,21 @@
   "07e36d7608": "voc:A1:die Frau",
   "166567c1da": "voc:A1:der Vater",
   "2e592b365e": "voc:A1:das Baby",
+  "31dfe9689e": "voc:A1:der Schüler",
   "36a900c820": "voc:A1:der Junge",
+  "39c7c70ad2": "voc:A1:der Junge",
+  "5514e99730": "voc:A1:die Schülerin",
   "7314da9a11": "voc:A1:der Mann",
   "a0c9e21fdc": "voc:A1:der Großvater",
   "a366998fb0": "voc:A1:die Familie",
+  "a9a721e422": "voc:A1:der Junge",
+  "cdd896745f": "voc:A1:die Mannschaft",
+  "e208cc8b86": "voc:A1:der Bauer",
   "e2cdaeb743": "voc:A1:die Mutter",
   "eb4d3d2681": "voc:A1:die Leute",
   "ec252df31b": "voc:A1:das Mädchen",
-  "f575b93a5f": "voc:A1:die Großmutter"
+  "f575b93a5f": "voc:A1:die Großmutter",
+  "ffec84622a": "voc:A1:der König"
  },
  "rounds": [
   {
@@ -215,6 +222,184 @@
       "B": "man (der Mann)",
       "confidence": "guessing",
       "why": "A is a shorter figure with short legs and a bigger head, so it looks younger. B is taller and longer-legged. The two are otherwise very similar."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T12",
+   "model": "sonnet",
+   "replies": {
+    "39c7c70ad2": {
+     "en": "wave",
+     "alt": [
+      "hello",
+      "person"
+     ],
+     "de": "winken"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "single",
+   "tester": "T13",
+   "model": "sonnet",
+   "replies": {
+    "ec252df31b": {
+     "en": "girl",
+     "alt": [
+      "child",
+      "balloon"
+     ],
+     "de": "das Mädchen"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-20",
+   "kind": "pair",
+   "tester": "P5",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "39c7c70ad2",
+     "B": "ec252df31b",
+     "reply": {
+      "A": "boy (der Junge)",
+      "B": "girl (das Mädchen)",
+      "confidence": "sure",
+      "why": "B has a dress, pigtails and a balloon; A has short hair, striped shirt and trousers."
+     }
+    },
+    "p2": {
+     "A": "39c7c70ad2",
+     "B": "7314da9a11",
+     "reply": {
+      "A": "boy (der Junge)",
+      "B": "man (der Mann)",
+      "confidence": "fairly sure",
+      "why": "A is the small waving figure in a striped shirt; B is the taller, plain adult figure standing at ease."
+     }
+    },
+    "p3": {
+     "A": "cdd896745f",
+     "B": "eb4d3d2681",
+     "reply": {
+      "A": "team (die Mannschaft)",
+      "B": "people (die Leute)",
+      "confidence": "sure",
+      "why": "A shows matching orange shirts and a football; B shows a mixed group in different clothes."
+     }
+    },
+    "p4": {
+     "A": "31dfe9689e",
+     "B": "39c7c70ad2",
+     "reply": {
+      "A": "student (der Schüler)",
+      "B": "boy (der Junge)",
+      "confidence": "sure",
+      "why": "A is at a desk with a school bag and a raised hand; B is a plain waving boy."
+     }
+    },
+    "p5": {
+     "A": "5514e99730",
+     "B": "ec252df31b",
+     "reply": {
+      "A": "schoolgirl (die Schülerin)",
+      "B": "girl (das Mädchen)",
+      "confidence": "sure",
+      "why": "A shows a girl at a desk with a satchel and a raised hand; B is a girl with a balloon."
+     }
+    },
+    "p6": {
+     "A": "7314da9a11",
+     "B": "e208cc8b86",
+     "reply": {
+      "A": "man (der Mann)",
+      "B": "farmer (der Bauer)",
+      "confidence": "sure",
+      "why": "B has a straw hat, pitchfork and hay bale; A is a plain adult."
+     }
+    },
+    "p7": {
+     "A": "7314da9a11",
+     "B": "ffec84622a",
+     "reply": {
+      "A": "man (der Mann)",
+      "B": "king (der König)",
+      "confidence": "sure",
+      "why": "B has a crown, robe and sceptre; A is a plain adult."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T20",
+   "model": "sonnet",
+   "replies": {
+    "a9a721e422": {
+     "en": "boy",
+     "alt": [
+      "child",
+      "person"
+     ],
+     "de": "der Junge"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P18",
+   "model": "sonnet",
+   "tests": {
+    "p3": {
+     "A": "31dfe9689e",
+     "B": "a9a721e422",
+     "reply": {
+      "A": "student (der Schüler)",
+      "B": "boy (der Junge)",
+      "confidence": "sure",
+      "why": "A has a raised hand at a school desk with a backpack; B is a plain standing child."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P17",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "a9a721e422",
+     "B": "ec252df31b",
+     "reply": {
+      "A": "boy (der Junge)",
+      "B": "girl (das Mädchen)",
+      "confidence": "sure",
+      "why": "B has pigtails, a dress and a balloon; A has short hair, a striped shirt and trousers."
+     }
+    },
+    "p2": {
+     "A": "7314da9a11",
+     "B": "a9a721e422",
+     "reply": {
+      "A": "man (der Mann)",
+      "B": "boy (der Junge)",
+      "confidence": "fairly sure",
+      "why": "A is a taller figure in a plain blue sweater with long legs; B is the same striped-shirt, shorter-legged child figure as the boy in the previous pair."
      }
     }
    }

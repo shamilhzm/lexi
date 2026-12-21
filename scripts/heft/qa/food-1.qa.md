@@ -25,11 +25,11 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Bohne | green beans · die Bohne | ✓ | 1 | – | leaf 85% | 3425 |
 | ✓ | das Obst | fruit · das Obst | ✓ | 1 | das Gemüse ✓ sure | brick 52% | 2594 |
 | ✓ | das Gemüse | vegetables · das Gemüse | ✓ | 1 | das Obst ✓ sure | leaf 59% | 1936 |
-| ✓ | das Brot | bread · das Brot | ✓ | 1 | das Brötchen ✓ sure | camel 79% | 1759 |
+| ✓ | das Brot | bread · das Brot | ✓ | 1 | das Brötchen ✓ sure; der Bäcker ✓ sure | camel 79% | 1759 |
 | ✓ | der Käse | cheese · der Käse | ✓ | 1 | – | ochre 88% | 1226 |
 | ✓ | das Ei | egg · das Ei | ✓ | 1 | – | camel 60% | 1212 |
 | ✓ | die Butter | butter · die Butter | ✓ | 1 | – | sky 54% | 1653 |
-| ✓ | die Wurst | sausage · die Wurst | ✓ | 1 | – | camel 75% | 1035 |
+| ✓ | die Wurst | sausage · die Wurst | ✓ | 1 | grillen ✓ sure | camel 75% | 1035 |
 | ✓ | der Schinken | ham · der Schinken | ✓ | 1 | das Fleisch ✓ fairly sure | brick 61% | 1565 |
 | ✓ | das Fleisch | meat · das Fleisch | ✓ | 1 | der Schinken ✓ fairly sure; das Hähnchen ✓ sure | brick 56% | 1348 |
 | ✓ | der Fisch | fish · der Fisch | ✓ | 1 | – | graphite 53% | 1621 |

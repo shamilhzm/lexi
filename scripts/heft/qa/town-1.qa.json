@@ -386,6 +386,42 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:der Supermarkt",
+     "round": 1,
+     "sha": "6ef1a61f87",
+     "withSha": "dfcedb3ccb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small shop with an awning and goods in the window; B is stocked supermarket shelves with a cart."
+    },
+    {
+     "with": "voc:A1:der Markt",
+     "round": 1,
+     "sha": "6ef1a61f87",
+     "withSha": "a15de94525",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a storefront with a door and window; B is open market stalls with produce crates."
+    },
+    {
+     "with": "voc:A1:der Kiosk",
+     "round": 1,
+     "sha": "6ef1a61f87",
+     "withSha": "3709e5bd07",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small booth with newspapers and magazines; B is the shopfront with a door and window display."
+    },
+    {
+     "with": "voc:A1:der Kiosk",
+     "round": 2,
+     "sha": "6ef1a61f87",
+     "withSha": "645f9d19cb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a small booth with a vendor and newspapers; B is a shop front with a striped awning and a display window of goods."
+    },
+    {
      "with": "voc:A1:die Bäckerei",
      "round": 1,
      "sha": "6ef1a61f87",
@@ -426,6 +462,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has bread, rolls and pretzels on shelves; B is a generic storefront with an awning and a mixed window display"
+    },
+    {
+     "with": "voc:A1:der Bäcker",
+     "round": 1,
+     "sha": "6716b38058",
+     "withSha": "bd9f8b8a19",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: shop counter with shelves of bread and rolls; B: person in a baker's hat with a peel at an oven"
     }
    ]
   },
@@ -475,6 +520,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A1:der Film",
+     "round": 1,
+     "sha": "2d45ec1643",
+     "withSha": "f93c27d2f9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a screen, seats and an audience; B shows a film reel and filmstrip."
+    },
+    {
      "with": "voc:A1:das Theater",
      "round": 1,
      "sha": "2d45ec1643",
@@ -507,6 +561,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A1:das Museum",
+     "round": 1,
+     "sha": "09188c662c",
+     "withSha": "2af4ecc0b6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stage with curtains and an audience; B is a columned building with banners."
+    },
     {
      "with": "voc:A1:das Kino",
      "round": 1,
@@ -572,7 +635,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:schwimmen",
+     "round": 1,
+     "sha": "9b03a6e6d0",
+     "withSha": "3b07c0a71a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person swimming; B shows a pool with lane lines and a ladder."
+    }
+   ]
   },
   "voc:A1:der Park": {
    "status": "passed",
@@ -785,7 +858,26 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:arbeiten",
+     "round": 1,
+     "sha": "86363354ce",
+     "withSha": "ef6ab05eaa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty desk with a monitor, chair and filing cabinet; B is a person typing on a laptop."
+    },
+    {
+     "with": "voc:A1:das Meeting",
+     "round": 1,
+     "sha": "86363354ce",
+     "withSha": "14baa56e09",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: three people at a table with papers and laptop; B: desk with monitor, chair, filing cabinet, plant"
+    }
+   ]
   }
  }
 }

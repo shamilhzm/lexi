@@ -384,6 +384,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has a winding path and bench; B has flower bed, spade and hedge"
+    },
+    {
+     "with": "voc:A1:die Gartenmöbel",
+     "round": 1,
+     "sha": "d3aa805856",
+     "withSha": "4c047a6db3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: table, chairs and parasol; B: tree, flower bed, shrub, spade, grass"
     }
    ]
   },
@@ -509,6 +518,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has a drawer unit, desk lamp, paper and pen pot; B is a bare four-legged table."
+    },
+    {
+     "with": "voc:A1:unter",
+     "round": 1,
+     "sha": "644ac2f745",
+     "withSha": "a9349434e8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A: just a table; B: ball under the table."
     }
    ]
   },
@@ -584,6 +602,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has a person asleep under the blanket, with a moon and stars; B is the same bed, empty."
+    },
+    {
+     "with": "voc:A1:aufstehen",
+     "round": 1,
+     "sha": "c402dabf5e",
+     "withSha": "09ac0d6f76",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person stretching on the edge of a bed with an alarm clock; B is an empty bed."
+    },
+    {
+     "with": "voc:A1:aufstehen",
+     "round": 2,
+     "sha": "c402dabf5e",
+     "withSha": "532590ef56",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person standing up beside the bed; B shows an empty bed alone."
     }
    ]
   },
@@ -815,7 +851,26 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Kerze",
+     "round": 1,
+     "sha": "16a6ba61b6",
+     "withSha": "4652dc7822",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a table lamp with a shade and light rays; B is a wax candle with a flame."
+    },
+    {
+     "with": "voc:A1:die Idee",
+     "round": 1,
+     "sha": "16a6ba61b6",
+     "withSha": "e78099c21f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a table lamp with a shade; B is a person with a light bulb overhead."
+    }
+   ]
   },
   "voc:A1:der Spiegel": {
    "status": "passed",
@@ -940,7 +995,35 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:das Heft",
+     "round": 1,
+     "sha": "1887b28241",
+     "withSha": "afb3fe609c",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a closed hardcover with a bookmark; B is an open ruled notebook with margin lines and handwriting."
+    },
+    {
+     "with": "voc:A1:die Zeitung",
+     "round": 1,
+     "sha": "1887b28241",
+     "withSha": "a063c3dd0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a closed bound book with a bookmark; B is a newspaper page with headline, columns and photo."
+    },
+    {
+     "with": "voc:A1:das Heft",
+     "round": 2,
+     "sha": "1887b28241",
+     "withSha": "ef3170428a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a thick hardcover book with a bookmark; B is a thin soft notebook with a label and a squared-grid page."
+    }
+   ]
   },
   "voc:A1:das Holz": {
    "status": "passed",

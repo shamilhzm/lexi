@@ -191,6 +191,19 @@
      "de": "das Telefon",
      "pass": true,
      "article": "das"
+    },
+    {
+     "sha": "e8f9d482b6",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "telephone",
+     "alt": [
+      "phone",
+      "landline"
+     ],
+     "de": "das Telefon",
+     "pass": true,
+     "article": "das"
     }
    ],
    "pairs": [
@@ -229,6 +242,19 @@
      "alt": [
       "mobile phone",
       "cell phone"
+     ],
+     "de": "das Handy",
+     "pass": true,
+     "article": "das"
+    },
+    {
+     "sha": "bdddcc0ff9",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "smartphone",
+     "alt": [
+      "phone",
+      "mobile phone"
      ],
      "de": "das Handy",
      "pass": true,
@@ -317,6 +343,19 @@
      "de": "der Computer",
      "pass": true,
      "article": "der"
+    },
+    {
+     "sha": "2bea87cbae",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "computer",
+     "alt": [
+      "desktop computer",
+      "monitor"
+     ],
+     "de": "der Computer",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -359,6 +398,19 @@
      "de": "der Laptop",
      "pass": true,
      "article": "der"
+    },
+    {
+     "sha": "af8abe8c66",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "laptop",
+     "alt": [
+      "computer",
+      "notebook"
+     ],
+     "de": "der Laptop",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -379,6 +431,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a flat touchscreen slab with app icons, no keyboard; B is a laptop"
+    },
+    {
+     "with": "voc:A1:das Meeting",
+     "round": 2,
+     "sha": "af8abe8c66",
+     "withSha": "14baa56e09",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is people seated around a table with papers and one laptop; B is a laptop on its own."
+    },
+    {
+     "with": "voc:A1:arbeiten",
+     "round": 2,
+     "sha": "af8abe8c66",
+     "withSha": "ef6ab05eaa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is the laptop object alone; B is a person typing at a desk."
     }
    ]
   },
@@ -445,6 +515,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows photo prints; B shows a camera with lens"
+    },
+    {
+     "with": "voc:A1:die Postkarte",
+     "round": 2,
+     "sha": "33a44d7450",
+     "withSha": "d465f46fc4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a set of instant-photo prints; B has a stamp, address lines and handwriting on a card with a picture on the back."
     }
    ]
   },
@@ -544,7 +623,17 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A1:hören",
+     "round": 2,
+     "sha": "ef500190b2",
+     "withSha": "fbeeb4d4f1",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A holds a phone to the ear with sound waves; B has a hand cupped to the ear with waves coming in and no phone."
+    }
+   ]
   },
   "voc:A1:klicken": {
    "status": "passed",

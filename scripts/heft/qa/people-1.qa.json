@@ -263,7 +263,7 @@
    "pairs": []
   },
   "voc:A1:der Mann": {
-   "status": "untested",
+   "status": "passed",
    "sha": "7314da9a11",
    "bytes": 1932,
    "pencil": "sky",
@@ -301,9 +301,44 @@
      "pass": false,
      "confidence": "guessing",
      "why": "A is a shorter figure with short legs and a bigger head, so it looks younger. B is taller and longer-legged. The two are otherwise very similar."
+    },
+    {
+     "with": "voc:A1:der Junge",
+     "round": 2,
+     "sha": "7314da9a11",
+     "withSha": "39c7c70ad2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is the small waving figure in a striped shirt; B is the taller, plain adult figure standing at ease."
+    },
+    {
+     "with": "voc:A1:der Bauer",
+     "round": 2,
+     "sha": "7314da9a11",
+     "withSha": "e208cc8b86",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a straw hat, pitchfork and hay bale; A is a plain adult."
+    },
+    {
+     "with": "voc:A1:der König",
+     "round": 2,
+     "sha": "7314da9a11",
+     "withSha": "ffec84622a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a crown, robe and sceptre; A is a plain adult."
+    },
+    {
+     "with": "voc:A1:der Junge",
+     "round": 3,
+     "sha": "7314da9a11",
+     "withSha": "a9a721e422",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a taller figure in a plain blue sweater with long legs; B is the same striped-shirt, shorter-legged child figure as the boy in the previous pair."
     }
-   ],
-   "todo": "test it beside der Junge"
+   ]
   },
   "voc:A1:die Frau": {
    "status": "passed",
@@ -348,7 +383,7 @@
    ]
   },
   "voc:A1:das Mädchen": {
-   "status": "untested",
+   "status": "passed",
    "sha": "ec252df31b",
    "bytes": 2747,
    "pencil": "coral",
@@ -357,6 +392,19 @@
     {
      "sha": "ec252df31b",
      "round": 1,
+     "date": "2026-12-20",
+     "en": "girl",
+     "alt": [
+      "child",
+      "balloon"
+     ],
+     "de": "das Mädchen",
+     "pass": true,
+     "article": "das"
+    },
+    {
+     "sha": "ec252df31b",
+     "round": 2,
      "date": "2026-12-20",
      "en": "girl",
      "alt": [
@@ -386,14 +434,40 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a tall adult figure in a dress. B is a smaller figure with pigtails holding a balloon."
+    },
+    {
+     "with": "voc:A1:der Junge",
+     "round": 2,
+     "sha": "ec252df31b",
+     "withSha": "39c7c70ad2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a dress, pigtails and a balloon; A has short hair, striped shirt and trousers."
+    },
+    {
+     "with": "voc:A1:die Schülerin",
+     "round": 2,
+     "sha": "ec252df31b",
+     "withSha": "5514e99730",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a girl at a desk with a satchel and a raised hand; B is a girl with a balloon."
+    },
+    {
+     "with": "voc:A1:der Junge",
+     "round": 3,
+     "sha": "ec252df31b",
+     "withSha": "a9a721e422",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has pigtails, a dress and a balloon; A has short hair, a striped shirt and trousers."
     }
-   ],
-   "todo": "test it beside der Junge"
+   ]
   },
   "voc:A1:der Junge": {
-   "status": "untested",
-   "sha": "39c7c70ad2",
-   "bytes": 2133,
+   "status": "passed",
+   "sha": "a9a721e422",
+   "bytes": 1931,
    "pencil": "leaf",
    "share": 0.47,
    "tries": [
@@ -401,6 +475,32 @@
      "sha": "36a900c820",
      "round": 1,
      "date": "2026-12-20",
+     "en": "boy",
+     "alt": [
+      "child",
+      "person"
+     ],
+     "de": "der Junge",
+     "pass": true,
+     "article": "der"
+    },
+    {
+     "sha": "39c7c70ad2",
+     "round": 2,
+     "date": "2026-12-20",
+     "en": "wave",
+     "alt": [
+      "hello",
+      "person"
+     ],
+     "de": "winken",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "a9a721e422",
+     "round": 3,
+     "date": "2026-12-21",
      "en": "boy",
      "alt": [
       "child",
@@ -429,9 +529,62 @@
      "pass": false,
      "confidence": "guessing",
      "why": "A is a shorter figure with short legs and a bigger head, so it looks younger. B is taller and longer-legged. The two are otherwise very similar."
+    },
+    {
+     "with": "voc:A1:das Mädchen",
+     "round": 2,
+     "sha": "39c7c70ad2",
+     "withSha": "ec252df31b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a dress, pigtails and a balloon; A has short hair, striped shirt and trousers."
+    },
+    {
+     "with": "voc:A1:der Mann",
+     "round": 2,
+     "sha": "39c7c70ad2",
+     "withSha": "7314da9a11",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is the small waving figure in a striped shirt; B is the taller, plain adult figure standing at ease."
+    },
+    {
+     "with": "voc:A1:der Schüler",
+     "round": 2,
+     "sha": "39c7c70ad2",
+     "withSha": "31dfe9689e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is at a desk with a school bag and a raised hand; B is a plain waving boy."
+    },
+    {
+     "with": "voc:A1:der Schüler",
+     "round": 3,
+     "sha": "a9a721e422",
+     "withSha": "31dfe9689e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a raised hand at a school desk with a backpack; B is a plain standing child."
+    },
+    {
+     "with": "voc:A1:das Mädchen",
+     "round": 3,
+     "sha": "a9a721e422",
+     "withSha": "ec252df31b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has pigtails, a dress and a balloon; A has short hair, a striped shirt and trousers."
+    },
+    {
+     "with": "voc:A1:der Mann",
+     "round": 3,
+     "sha": "a9a721e422",
+     "withSha": "7314da9a11",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a taller figure in a plain blue sweater with long legs; B is the same striped-shirt, shorter-legged child figure as the boy in the previous pair."
     }
-   ],
-   "todo": "redrawn since its test: test it again"
+   ]
   },
   "voc:A1:das Baby": {
    "status": "passed",
@@ -496,6 +649,15 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A shows a man and woman holding hands with two children between them; B is a generic row of four adults of mixed types with no family structure."
+    },
+    {
+     "with": "voc:A1:die Mannschaft",
+     "round": 2,
+     "sha": "eb4d3d2681",
+     "withSha": "cdd896745f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows matching orange shirts and a football; B shows a mixed group in different clothes."
     }
    ]
   },

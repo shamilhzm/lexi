@@ -15,27 +15,27 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Mantel | coat · der Mantel | ✓ | 1 | die Jacke ✓ sure | camel 100% | 1074 |
 | ✓ | die Jacke | jacket · die Jacke | ✓ | 1 | der Mantel ✓ sure | leaf 100% | 1599 |
 | ✓ | die Tasse | cup · die Tasse | ✓ | 2 | der Kaffee ✓ sure; das Glas ✓ sure | sky 62% | 694 |
-| ✓ | das Glas | glass · das Glas | ✓ | 2 | das Wasser ✓ sure; die Tasse ✓ sure | sky 55% | 478 |
+| ✓ | das Glas | glass · das Glas | ✓ | 2 | leer ✓ fairly sure; das Wasser ✓ sure; die Tasse ✓ sure; anstoßen ✓ sure | sky 55% | 478 |
 | ✓ | das Brötchen | bread roll · das Brötchen | ✓ | 2 | das Brot ✓ sure | camel 83% | 1527 |
-| ✓ | der Stuhl | chair · der Stuhl | ✓ | 1 | der Sessel ✓ sure | brown 88% | 1037 |
-| ✓ | der Sessel | armchair · der Sessel | ✓ | 1 | der Stuhl ✓ sure | coral 93% | 2043 |
+| ✓ | der Stuhl | chair · der Stuhl | ✓ | 1 | der Sessel ✓ sure; sitzen ✓ sure; die Gartenmöbel ✓ sure | brown 88% | 1037 |
+| ✓ | der Sessel | armchair · der Sessel | ✓ | 1 | gemütlich ✓ sure; das Sofa ✓ sure; der Stuhl ✓ sure | coral 93% | 2043 |
 | ✓ | das Fenster | window · das Fenster | ✓ | 1 | – | coral 56% | 2386 |
 | ✓ | der Schlüssel | key · der Schlüssel | ✓ | 1 | – | coral 59% | 1829 |
-| ✓ | die Uhr | clock · die Uhr | ✓ | 1 | – | brick 100% | 873 |
-| ✓ | das Fahrrad | bicycle · das Fahrrad | ✓ | 1 | – | graphite 64% | 1418 |
-| ✓ | der Bahnhof | train station · der Bahnhof | ✓ | 1 | – | sky 56% | 1789 |
+| ✓ | die Uhr | clock · die Uhr | ✓ | 1 | die Prüfung ✓ sure | brick 100% | 873 |
+| ✓ | das Fahrrad | bicycle · das Fahrrad | ✓ | 1 | reparieren ✓ sure | graphite 64% | 1418 |
+| ✓ | der Bahnhof | train station · der Bahnhof | ✓ | 1 | der Bahnsteig ✓ fairly sure; der Bahnsteig ✓ fairly sure | sky 56% | 1789 |
 | ✓ | die Küche | kitchen · die Küche | ✓ | 1 | – | graphite 65% | 1454 |
-| ✓ | der Lehrer | teacher · der Lehrer | ✓ | 1 | – | leaf 67% | 2856 |
-| ✓ | die Lehrerin | teacher · die Lehrerin | ✓ | 1 | – | leaf 67% | 2956 |
-| ✓ | der Koch | cook (chef) · der Koch | ✓ | 1 | – | camel 41% | 2720 |
+| ✓ | der Lehrer | teacher · der Lehrer | ✓ | 1 | die Lehrerin ✓ fairly sure; der Schüler ✓ sure | leaf 67% | 2856 |
+| ✓ | die Lehrerin | teacher · die Lehrerin | ✓ | 1 | der Lehrer ✓ fairly sure | leaf 67% | 2956 |
+| ✓ | der Koch | cook (chef) · der Koch | ✓ | 1 | kochen ✓ fairly sure; kochen ✓ fairly sure; der Bäcker ✓ sure | camel 41% | 2720 |
 | ✓ | gehen | to walk · gehen | – | 1 | laufen ✓ sure | leaf 57% | 1820 |
-| ✓ | laufen | to run · laufen | – | 1 | gehen ✓ sure | coral 51% | 1619 |
-| ✓ | schlafen | sleep · schlafen | – | 1 | – | sky 56% | 2025 |
-| ✓ | trinken | to drink · trinken | – | 1 | – | sky 44% | 2367 |
-| ✓ | lesen | to read · lesen | – | 1 | – | coral 55% | 2914 |
-| ✓ | nass | wet · nass | – | 1 | – | coral 63% | 2451 |
-| ✓ | kalt | cold · kalt | – | 1 | – | sky 70% | 3808 |
-| ✓ | kaputt | broken · kaputt | – | 1 | – | graphite 63% | 1861 |
+| ✓ | laufen | to run · laufen | – | 1 | springen ✓ sure; gehen ✓ sure; wandern (Freizeit) ✓ sure | coral 51% | 1619 |
+| ✓ | schlafen | sleep · schlafen | – | 1 | träumen ✓ sure; krank ✓ sure; krank ✓ sure; das Bett ✓ sure; liegen ✓ fairly sure; aufstehen ✓ sure; aufstehen ✓ sure | sky 56% | 2025 |
+| ✓ | trinken | to drink · trinken | – | 1 | essen ✓ sure | sky 44% | 2367 |
+| ✓ | lesen | to read · lesen | – | 1 | lernen ✓ fairly sure | coral 55% | 2914 |
+| ✓ | nass | wet · nass | – | 1 | neu ✓ sure; voll ✓ fairly sure | coral 63% | 2451 |
+| ✓ | kalt | cold · kalt | – | 1 | heiß ✓ sure | sky 70% | 3808 |
+| ✓ | kaputt | broken · kaputt | – | 1 | alt ✓ fairly sure; reparieren ✓ sure | graphite 63% | 1861 |
 
 ## Redrawn after a blind failure
 
