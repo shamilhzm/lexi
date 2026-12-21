@@ -1,0 +1,164 @@
+{
+ "chunk": "a2-1",
+ "words": {
+  "voc:A2:der Berg": {
+   "status": "passed",
+   "sha": "8ab61d603b",
+   "bytes": 1384,
+   "pencil": "graphite",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "8ab61d603b",
+     "round": 1,
+     "date": "2026-12-21",
+     "en": "mountains",
+     "alt": [
+      "mountain",
+      "landscape"
+     ],
+     "de": "die Berge",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der See",
+     "round": 1,
+     "sha": "8ab61d603b",
+     "withSha": "49094e0499",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pond among trees and hills; B is rocky snow-capped peaks."
+    }
+   ]
+  },
+  "voc:A2:der Regenschirm": {
+   "status": "passed",
+   "sha": "22d29437fc",
+   "bytes": 2201,
+   "pencil": "coral",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "22d29437fc",
+     "round": 1,
+     "date": "2026-12-21",
+     "en": "umbrella",
+     "alt": [
+      "rain",
+      "rainy weather"
+     ],
+     "de": "der Regenschirm",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Regen",
+     "round": 1,
+     "sha": "22d29437fc",
+     "withSha": "8180a241b5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows an umbrella with drops around it; B is a rain cloud with falling drops and puddles."
+    }
+   ]
+  },
+  "voc:A2:die Kerze": {
+   "status": "passed",
+   "sha": "4652dc7822",
+   "bytes": 1199,
+   "pencil": "graphite",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "4652dc7822",
+     "round": 1,
+     "date": "2026-12-21",
+     "en": "candle",
+     "alt": [
+      "flame",
+      "light"
+     ],
+     "de": "die Kerze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Feuer",
+     "round": 1,
+     "sha": "4652dc7822",
+     "withSha": "d754195b1a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a candle on a saucer; B is a campfire of logs with large flames."
+    },
+    {
+     "with": "voc:A1:der Geburtstag",
+     "round": 1,
+     "sha": "4652dc7822",
+     "withSha": "f32c2699d1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single candle; B is a cake with four lit candles and confetti."
+    },
+    {
+     "with": "voc:A1:die Lampe",
+     "round": 1,
+     "sha": "4652dc7822",
+     "withSha": "16a6ba61b6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a table lamp with a shade and light rays; B is a wax candle with a flame."
+    }
+   ]
+  },
+  "voc:A2:springen": {
+   "status": "passed",
+   "sha": "206b8e50e9",
+   "bytes": 1962,
+   "pencil": "sky",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "206b8e50e9",
+     "round": 1,
+     "date": "2026-12-21",
+     "en": "jump",
+     "alt": [
+      "cheer",
+      "celebrate"
+     ],
+     "de": "springen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:laufen",
+     "round": 1,
+     "sha": "206b8e50e9",
+     "withSha": "79566786b0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a figure off the ground with arms up; B is a figure striding with speed lines."
+    },
+    {
+     "with": "voc:A1:tanzen",
+     "round": 1,
+     "sha": "206b8e50e9",
+     "withSha": "6f2976b5cf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a figure airborne with arms raised; B is a figure with music notes and arms swung out."
+    }
+   ]
+  }
+ }
+}

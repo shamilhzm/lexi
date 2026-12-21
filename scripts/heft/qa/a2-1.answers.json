@@ -1,0 +1,138 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "16a6ba61b6": "voc:A1:die Lampe",
+  "206b8e50e9": "voc:A2:springen",
+  "22d29437fc": "voc:A2:der Regenschirm",
+  "4652dc7822": "voc:A2:die Kerze",
+  "49094e0499": "voc:A1:der See",
+  "6f2976b5cf": "voc:A1:tanzen",
+  "79566786b0": "voc:A1:laufen",
+  "8180a241b5": "voc:A1:der Regen",
+  "8ab61d603b": "voc:A2:der Berg",
+  "d754195b1a": "voc:A1:das Feuer",
+  "f32c2699d1": "voc:A1:der Geburtstag"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "single",
+   "tester": "T23",
+   "model": "sonnet",
+   "replies": {
+    "206b8e50e9": {
+     "en": "jump",
+     "alt": [
+      "cheer",
+      "celebrate"
+     ],
+     "de": "springen"
+    },
+    "22d29437fc": {
+     "en": "umbrella",
+     "alt": [
+      "rain",
+      "rainy weather"
+     ],
+     "de": "der Regenschirm"
+    },
+    "4652dc7822": {
+     "en": "candle",
+     "alt": [
+      "flame",
+      "light"
+     ],
+     "de": "die Kerze"
+    },
+    "8ab61d603b": {
+     "en": "mountains",
+     "alt": [
+      "mountain",
+      "landscape"
+     ],
+     "de": "die Berge"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-21",
+   "kind": "pair",
+   "tester": "P20",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "49094e0499",
+     "B": "8ab61d603b",
+     "reply": {
+      "A": "lake (der See)",
+      "B": "mountain (der Berg)",
+      "confidence": "sure",
+      "why": "A is a pond among trees and hills; B is rocky snow-capped peaks."
+     }
+    },
+    "p2": {
+     "A": "22d29437fc",
+     "B": "8180a241b5",
+     "reply": {
+      "A": "umbrella (der Regenschirm)",
+      "B": "rain (der Regen)",
+      "confidence": "sure",
+      "why": "A shows an umbrella with drops around it; B is a rain cloud with falling drops and puddles."
+     }
+    },
+    "p3": {
+     "A": "4652dc7822",
+     "B": "d754195b1a",
+     "reply": {
+      "A": "candle (die Kerze)",
+      "B": "fire (das Feuer)",
+      "confidence": "sure",
+      "why": "A is a candle on a saucer; B is a campfire of logs with large flames."
+     }
+    },
+    "p4": {
+     "A": "4652dc7822",
+     "B": "f32c2699d1",
+     "reply": {
+      "A": "candle (die Kerze)",
+      "B": "birthday (der Geburtstag)",
+      "confidence": "sure",
+      "why": "A is a single candle; B is a cake with four lit candles and confetti."
+     }
+    },
+    "p5": {
+     "A": "16a6ba61b6",
+     "B": "4652dc7822",
+     "reply": {
+      "A": "lamp (die Lampe)",
+      "B": "candle (die Kerze)",
+      "confidence": "sure",
+      "why": "A is a table lamp with a shade and light rays; B is a wax candle with a flame."
+     }
+    },
+    "p6": {
+     "A": "206b8e50e9",
+     "B": "79566786b0",
+     "reply": {
+      "A": "to jump (springen)",
+      "B": "to run, to walk (laufen)",
+      "confidence": "sure",
+      "why": "A is a figure off the ground with arms up; B is a figure striding with speed lines."
+     }
+    },
+    "p7": {
+     "A": "206b8e50e9",
+     "B": "6f2976b5cf",
+     "reply": {
+      "A": "to jump (springen)",
+      "B": "to dance (tanzen)",
+      "confidence": "sure",
+      "why": "A is a figure airborne with arms raised; B is a figure with music notes and arms swung out."
+     }
+    }
+   }
+  }
+ ]
+}

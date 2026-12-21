@@ -1,0 +1,10 @@
+{
+ "chunk": "a2-1",
+ "date": "2026-12-21",
+ "author": "Claude (claude-opus-5-5), in an authoring session",
+ "guide": "docs/PICTOGRAMS.md, Part II (Heftskizze)",
+ "prompt": "The owner's brief of 2026-12-16: redraw, as Heftskizzen, the four A2 words the pilot-01 pictograms had drawn, applied word by word with the kit in scripts/heft/kit.ts. The drawings are code (scripts/heft/draw/a2-1.ts): nothing was sampled, so there is no seed.",
+ "testers": "fresh general-purpose subagents (Claude), batches of up to nine pictures and pairs side by side; each opened only the PNGs it was given (laid out by scripts/heft/blind.ts). Each round in a2-1.answers.json names its model where it was not the session's own.",
+ "qa": "a2-1.qa.json",
+ "licence": "CC0 1.0 (public/data/heft/LICENSE.txt)"
+}

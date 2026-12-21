@@ -1,0 +1,53 @@
+{
+  "_rule": "Fixed before the test, from en and syn. A hill is der Hügel, a peak der Gipfel, the Alps die Alpen and a mountain range das Gebirge, each a card of its own, and they fail for der Berg. An umbrella is der Regenschirm or der Schirm (A2, an equal span, accepted); rain is der Regen and fails. A candle passes lit or burning; a flame is die Flamme (B1), fire das Feuer and light das Licht, and they fail. To jump is springen, and a jump, der Sprung (A2), is its equal span; to hop is hüpfen (B1) and fails. A person, a shoe or the ground is never accepted for the verb.",
+  "voc:A2:der Berg": {
+    "en": [
+      "mountain",
+      "snowy mountain",
+      "snow-capped mountain",
+      "mountain peak"
+    ],
+    "de": [
+      "Berg",
+      "Bergspitze"
+    ]
+  },
+  "voc:A2:der Regenschirm": {
+    "en": [
+      "umbrella",
+      "open umbrella",
+      "brolly"
+    ],
+    "de": [
+      "Regenschirm",
+      "Schirm"
+    ]
+  },
+  "voc:A2:die Kerze": {
+    "en": [
+      "candle",
+      "lit candle",
+      "burning candle",
+      "candlelight"
+    ],
+    "de": [
+      "Kerze",
+      "Kerzenlicht"
+    ]
+  },
+  "voc:A2:springen": {
+    "en": [
+      "jump",
+      "jumping",
+      "jump up",
+      "jumping up",
+      "leap",
+      "leaping",
+      "star jump"
+    ],
+    "de": [
+      "springen",
+      "hochspringen"
+    ]
+  }
+}
