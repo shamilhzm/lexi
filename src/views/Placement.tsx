@@ -141,20 +141,22 @@ export default function Placement({ onDone }: { onDone: () => void }) {
   if (result) {
     // The reveal is the emotional peak of onboarding — the first moment the app
     // tells the learner something about themselves. It used to render flat while
-    // the session recap had five separate entrances.
+    // the session recap had five separate entrances. Each one only translates
+    // (DESIGN §7): a stalled entrance stays on its first frame, so the result
+    // must be readable and full size there.
     return (
       <div className="w-full max-w-[520px] mx-auto">
         <Card pad="none" className="px-6 py-10 text-center">
-          <motion.div initial={{ scale: 0.4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
+          <motion.div initial={{ y: 10 }} animate={{ y: 0 }}
             transition={{ type: 'spring', stiffness: 420, damping: 18 }}
             className="grid place-items-center w-[56px] h-[56px] rounded-full mx-auto mb-4" style={{ background: 'var(--color-green-d)' }}>
             <GraduationCap className="text-green" />
           </motion.div>
           <Kicker tone="accent" className="block mb-1">Your level</Kicker>
-          <motion.div initial={{ scale: 0.6, opacity: 0 }} animate={{ scale: 1, opacity: 1 }}
+          <motion.div initial={{ y: 10 }} animate={{ y: 0 }}
             transition={{ type: 'spring', stiffness: 480, damping: 16, delay: 0.08 }}
             className="font-mono font-bold text-6xl leading-none text-accent mb-3">{result}</motion.div>
-          <motion.p initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }}
+          <motion.p initial={{ y: 6 }} animate={{ y: 0 }} transition={{ delay: 0.2 }}
             className="text-dim text-base mb-6">
             {seeded > 0
               ? <>Seeded {seeded} word{seeded === 1 ? '' : 's'} you already know, and focused Lexi on {result === 'A1' ? 'A1' : <>A1–{result}</>}. You can change the level filter anytime.</>
@@ -164,7 +166,7 @@ export default function Placement({ onDone }: { onDone: () => void }) {
               to know it changed the result, and a learner who ticked enough that
               nothing was seeded would otherwise just find an empty queue. */}
           {note && (
-            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.3 }}
+            <motion.p initial={{ y: 6 }} animate={{ y: 0 }} transition={{ delay: 0.3 }}
               className="text-dim text-2xs leading-relaxed mb-6 -mt-3 max-w-[34ch] mx-auto">
               {note}
             </motion.p>
@@ -201,7 +203,7 @@ export default function Placement({ onDone }: { onDone: () => void }) {
           the live region is what makes each new prompt reach a screen reader. */}
       {/* The word is German — say so, or a screen reader reads it in English. */}
       <Card as={motion.div} pad="none" key={probe.id}
-        initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}
+        initial={{ y: 8 }} animate={{ y: 0 }}
         role="status" aria-live="polite"
         className="px-6 py-12 text-center mb-4">
         {/* The German in the headword face, as everywhere a word is put to the
