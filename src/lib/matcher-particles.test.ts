@@ -6,7 +6,7 @@ const w = (term: string, pos: Word['pos'], over: Partial<Word> = {}): Word => ({
   id: term, term, en: '', pos, level: 'A1', gender: null, plural: null,
   ipa: null, def: null, syn: [], ant: [], ex: [], field: 'Test', kind: 'word', ...over,
 });
-const verbs = ['anfangen', 'angleichen', 'ausbessern', 'ausfallen', 'arbeiten', 'gehen', 'ausgehen', 'kommen', 'halten', 'festhalten', 'machen', 'spielen', 'leeren', 'ausleeren'];
+const verbs = ['anfangen', 'angleichen', 'ausbessern', 'ausfallen', 'arbeiten', 'gehen', 'ausgehen', 'kommen', 'halten', 'festhalten', 'machen', 'spielen', 'leeren', 'ausleeren', 'ausarbeiten', 'gutmachen', 'anspielen'];
 const corpus: Word[] = [
   ...verbs.map((t) => w(t, 'verb')),
   w('gleich', 'adjective'), w('gut', 'adjective'), w('leer', 'adjective'),
@@ -44,5 +44,32 @@ describe('a particle goes to the clause’s verb, not to an adverb spelled like 
   });
   it('looks no further than the conjunction that joins two verbs', () => {
     expect(read('Ich gehe in den Keller und leere den Eimer aus.', 'leere')).toBe('ausleeren');
+  });
+});
+
+describe('a circumposition or a fixed phrase closes its clause, and no particle does', () => {
+  it('reads von zu Hause aus as the place, not as ausarbeiten', () => {
+    const s = 'Ich arbeite von zu Hause aus.';
+    expect(read(s, 'arbeite')).toBe('arbeiten');
+    expect(read(s, 'aus')).not.toBe('ausarbeiten');
+  });
+  it('knows ausarbeiten takes no von, whatever stands between it and aus', () => {
+    expect(read('Ich arbeite gern mobil vom Laptop aus.', 'arbeite')).toBe('arbeiten');
+    expect(read('Er arbeitet den Plan aus.', 'arbeitet')).toBe('ausarbeiten');
+    expect(read('Er arbeitet den Plan von Grund auf aus.', 'arbeitet')).toBe('ausarbeiten');
+  });
+  it('reads von Anfang an as from the start, not as anspielen', () => {
+    const s = 'Der Neuzugang spielte von Anfang an.';
+    expect(read(s, 'spielte')).toBe('spielen');
+  });
+  it('keeps von ... aus for the verb that takes it', () => {
+    expect(read('Ich gehe von einem Erfolg aus.', 'gehe')).toBe('ausgehen');
+    expect(read('Alle Gewalt geht vom Volke aus.', 'geht')).toBe('ausgehen');
+  });
+  it('reads mach’s gut as a farewell, and gutmachen only beside wieder', () => {
+    expect(read('Mach’s gut!', 'Mach')).toBe('machen');
+    expect(read('Mach’s gut!', 'gut')).toBe('gut');
+    expect(read('Die Kräuter machen die Soße richtig gut.', 'machen')).toBe('machen');
+    expect(read('Er macht den Schaden wieder gut.', 'macht')).toBe('gutmachen');
   });
 });

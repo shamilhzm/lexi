@@ -86,6 +86,20 @@ const NO_SLOTS: ReadonlySet<string> = new Set();
 type SepEntry = { word: Word; particle: string };
 /** Words that join two clauses without a comma, each with its own verb. */
 const COORDINATOR = new Set(['und', 'oder', 'aber', 'sondern', 'denn']);
+/** What stands between *von* and the word that closes a circumposition: *von
+ *  Anfang an*, *von klein auf*, *von zu Hause aus*. The word after it is the
+ *  second half of *von*, not a verb's particle. Fixed phrases only, because *von
+ *  einem Erfolg aus* belongs to `ausgehen`. */
+const CIRCUMPOSITION: Record<string, ReadonlySet<string>> = {
+  an: new Set(['anfang', 'beginn', 'anbeginn', 'geburt', 'kindheit', 'jugend', 'klein', 'jetzt', 'nun', 'da',
+    'heute', 'morgen']),
+  auf: new Set(['klein', 'kind', 'grund', 'jugend']),
+  aus: new Set(['haus', 'hause', 'natur', 'mir', 'dir', 'sich', 'uns', 'euch', 'hier', 'dort', 'da', 'oben',
+    'unten', 'grund']),
+};
+/** Verbs that cannot take a phrase with *von* before their particle, so that one
+ *  before *aus* is a circumposition: *Ich arbeite vom Laptop aus* is `arbeiten`. */
+const NO_VON = new Set(['ausarbeiten']);
 /** Marks a particle slot written with a capital: inside a sentence that is a noun. */
 const CAP = '^';
 /** A separable verb's particle closes this clause. A capital inside the sentence is a
@@ -1512,9 +1526,18 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       const prov: { viaCompound: boolean; particle?: string } = { viaCompound: false };
       const next = i + 1 < sentenceEnd(i) ? toks[i + 1].text : '';
       const ce = Math.min(cEnd[i], i + 1 + REACH);
+      const inCircumposition = (j: number): boolean => {
+        const set = CIRCUMPOSITION[lower[j]];
+        if (!set || j - 2 < cStart[i] || !set.has(lower[j - 1])) return false;
+        return lower[j - 2] === 'von' || (lower[j - 2] === 'zu' && j - 3 >= cStart[i] && lower[j - 3] === 'von');
+      };
+      /** *von*, or *von zu*, directly before the phrase that `aus` closes. */
+      const afterVon = (j: number): boolean => j - 2 >= cStart[i]
+        && (lower[j - 2] === 'von' || lower[j - 2] === 'vom' || (j - 3 >= cStart[i] && lower[j - 3] === 'von' && lower[j - 2] === 'zu'));
       const slots = new Set<string>();
       for (let j = i + 1; j < ce; j++) {
         if (j !== ce - 1 && !CLAUSE_JOIN.has(toks[j + 1].text.toLowerCase())) continue;
+        if (inCircumposition(j)) continue;
         const t = toks[j].text;
         slots.add(t[0] !== t[0].toLowerCase() ? CAP + t.toLowerCase() : t.toLowerCase());
       }
@@ -1534,7 +1557,15 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         }
         return false;
       };
-      const barred = (e: SepEntry): boolean => alsoNoVerb(lower[i]) && takenElsewhere(e.particle);
+      const barred = (e: SepEntry): boolean => {
+        // *gutmachen* is to make amends, and apart it is *wieder gut*; *mach's
+        // gut* and *macht die Soße richtig gut* are `machen` and `gut`.
+        const clause = lower.slice(cStart[i], Math.min(cEnd[i], i + 1 + REACH));
+        if (e.word.term === 'gutmachen' && !clause.includes('wieder')) return true;
+        const last = Math.min(cEnd[i], i + 1 + REACH) - 1;
+        if (NO_VON.has(e.word.term) && lower[last] === e.particle && afterVon(last)) return true;
+        return alsoNoVerb(lower[i]) && takenElsewhere(e.particle);
+      };
       const own = claimed.get(i);
       const head = heads.get(i);
       const perfekt = (closes(i, ce) && lower.slice(cStart[i], i).some((t) => HABEN.has(t)))
