@@ -79,3 +79,21 @@ describe('the linking -er does not eat the head’s own Er-', () => {
     expect(read(m, 'Schwiegersohn', 'Schwiegersohn')).toBe('der Sohn');
   });
 });
+
+describe('a longer head beats a short one that leaves no word before it', () => {
+  const n = (term: string, plural: string) => w(term, 'noun', { gender: term.slice(0, 3) as Word['gender'], plural });
+  const m = buildMatcher([
+    n('die Jagd', 'die Jagden'), n('das Flugzeug', 'die Flugzeuge'), n('der Flug', 'die Flüge'), n('das Zeug', 'die Zeuge'),
+    n('der Versuch', 'die Versuche'), n('das Tier', 'die Tiere'), n('der Stier', 'die Stiere'),
+    n('der Wandel', 'nur Singular'), n('die Wand', 'die Wände'), n('der Stern', 'die Sterne'), n('die Elster', 'die Elstern'),
+  ]);
+  it('heads Jagdflugzeug with Flugzeug', () => {
+    expect(read(m, 'Jagdflugzeug', 'Jagdflugzeug')).toBe('das Flugzeug');
+  });
+  it('never takes the linking letter into the head', () => {
+    expect(read(m, 'Versuchstier', 'Versuchstier')).toBe('das Tier');
+  });
+  it('keeps the short head after a first word that is a card', () => {
+    expect(read(m, 'Wandelstern', 'Wandelstern')).toBe('der Stern');
+  });
+});

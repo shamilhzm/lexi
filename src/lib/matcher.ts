@@ -1423,7 +1423,13 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   function splitCompound(lc: string, depth: number): Word | null {
     if (depth > 1 || lc.length < 6) return null;
     // Shortest known head first — German puts the head last, and *Bundes|amt* is
-    // right where *Bunde|samt* is not.
+    // right where *Bunde|samt* is not. But where the word before the short head is
+    // no noun card (*Jagdflug*), a longer head after one that is beats it
+    // *(2026-12-22)*: *Jagd|flugzeug* is a plane,
+    // not *Jagdflug|zeug*, and *Grund|nahrungsmittel* is food. Only a head that
+    // reaches into the shorter split's first word counts, so a linking letter is
+    // never read as the head's own (*Versuchs|tier*, not *Versuch|stier*).
+    let first: { head: Word; stemLength: number } | null = null;
     for (let cut = lc.length - 3; cut >= 3; cut--) {
       const tail = lc.slice(cut);
       if (!elementOk(tail)) continue;
@@ -1447,10 +1453,17 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         // noun: *Schaden|ersatz* headed *der Satz*, past *der Ersatz* (2026-12-22).
         if (fuge === 'er' && !erPlural.has(stem) && index.get(`er${tail}`)?.pos === 'noun') continue;
         if (!fuge && pluralOnly.has(stem) && /[aiouy]s$/.test(stem)) continue;
-        if (index.get(stem) || adjIndex.get(stem) || splitCompound(stem, depth + 1)) return head;
+        if (first) {
+          if (cut < first.stemLength && (nounHead.has(stem) || adjIndex.has(stem))) return head;
+        } else if (index.get(stem) || adjIndex.get(stem) || splitCompound(stem, depth + 1)) {
+          // A first word that is a card of its own settles it: *Wandel|stern*.
+          if (depth > 0 || nounHead.has(stem)) return head;
+          first = { head, stemLength: stem.length };
+          break;
+        }
       }
     }
-    return null;
+    return first?.head ?? null;
   }
 
   /** Is `lc` also spelled like a word that is no verb: *gleich*, *besser*, *leere*?

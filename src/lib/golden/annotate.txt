@@ -1023,7 +1023,7 @@ Beim	Zwiebelschneiden	muss=müssen	ich=ich	immer=immer	weinen=weinen
 Schneide=schneiden	die	Zwiebel=die Zwiebel	in=in	feine=fein	Ringe=der Ring
 Ich=ich	esse=essen	gern=gern	Reis=der Reis
 Zum	Fisch=der Fisch	gibt=geben	es=es gibt + A	Reis=der Reis	und=und	Gemüse=das Gemüse
-In=in	vielen=viel	Ländern=das Land	ist=sein	Reis=der Reis	das	wichtigste=wichtig	Grundnahrungsmittel~das Mittel
+In=in	vielen=viel	Ländern=das Land	ist=sein	Reis=der Reis	das	wichtigste=wichtig	Grundnahrungsmittel~das Nahrungsmittel
 Zum	Curry	passt=passen	weißer=weiß	Reis=der Reis
 Der	Reis=der Reis	muss=müssen	zwanzig=zwanzig	Minuten=die Minute	kochen=kochen
 Ich=ich	esse=essen	gern=gern	Nudeln=die Nudel
@@ -1127,7 +1127,7 @@ Den	ganzen=ganz	Tag=der Tag	am	Schreibtisch=der Schreibtisch	zu=zu	sitzen=sitzen
 Das	Buch=das Buch	liegt=liegen	auf=auf	dem	Tisch=der Tisch
 Die	Stadt=die Stadt	liegt=liegen	am	Meer=das Meer
 Am	Sonntag=der Sonntag	bleibe=bleiben	ich=ich	gern=gern	lange=lange	im	Bett=das Bett	liegen=liegen
-Der	deutsche=deutsch	Energieverbrauch~der Rauch	lag=liegen	in=in	den	ersten=erste	drei=drei	Monaten=der Monat	des	Jahres=das Jahr	rund=rund	zwei=zwei	Prozent=das Prozent	unter=unter	dem	Niveau=das Niveau	des	Vorjahreszeitraumes~der Raum
+Der	deutsche=deutsch	Energieverbrauch~der Verbrauch	lag=liegen	in=in	den	ersten=erste	drei=drei	Monaten=der Monat	des	Jahres=das Jahr	rund=rund	zwei=zwei	Prozent=das Prozent	unter=unter	dem	Niveau=das Niveau	des	Vorjahreszeitraumes~der Zeitraum
 Das	Kind=das Kind	läuft=laufen	schnell=schnell
 Jeden	Morgen=der Morgen	laufe=laufen	ich=ich	im	Park=der Park
 Bis=bis	zum	Bahnhof=der Bahnhof	kann=können	man=man	gut=gut	zu=zu	Fuß=der Fuß	laufen=laufen
@@ -4247,7 +4247,7 @@ Die	Proben=die Probe	werden=werden	im	Labor=das Labor	untersucht=untersuchen
 Im	Labor=das Labor	herrschen=herrschen	strenge=streng	Sicherheitsregeln~die Regel
 Der	Wissenschaftler=der Wissenschaftler	forscht=forschen	an=an	einem	Impfstoff=der Impfstoff
 Wissenschaftler=der Wissenschaftler	aus=aus	aller=alle	Welt=die Welt	arbeiten=zusammenarbeiten	zusammen=zusammenarbeiten
-Die	Wissenschaftler=der Wissenschaftler	veröffentlichten=veröffentlichen	ihre	Ergebnisse=das Ergebnis	in=in	einer	Fachzeitschrift~die Schrift
+Die	Wissenschaftler=der Wissenschaftler	veröffentlichten=veröffentlichen	ihre	Ergebnisse=das Ergebnis	in=in	einer	Fachzeitschrift~die Zeitschrift
 Die	Wissenschaftler=der Wissenschaftler	untersuchen=untersuchen	die	Ursachen=die Ursache	der	Krankheit=die Krankheit
 Der	Wissenschaftler=der Wissenschaftler	veröffentlichte=veröffentlichen	seine	Ergebnisse=das Ergebnis
 Das	Experiment=das Experiment	war=sein	erfolgreich=erfolgreich
@@ -5411,7 +5411,7 @@ Die	Regierung=die Regierung	steht=stehen	wegen=wegen + G	der	Steuerpläne~der Pl
 Die	Regierung=die Regierung	sah=sehen	sich=sich	gezwungen=zwingen	ihre	Entscheidung=die Entscheidung	öffentlich=öffentlich	zu=zu	rechtfertigen=rechtfertigen
 Das	neue=neu	Gesetz=das Gesetz	gilt=gelten	ab=ab	Januar=der Januar
 Niemand=niemand	steht=stehen	über=über	dem	Gesetz=das Gesetz
-Das	Gesetz=das Gesetz	lässt=lassen	in=in	diesem=dieser	Punkt=der Punkt	einen	erheblichen=erheblich	Auslegungsspielraum~der Raum
+Das	Gesetz=das Gesetz	lässt=lassen	in=in	diesem=dieser	Punkt=der Punkt	einen	erheblichen=erheblich	Auslegungsspielraum~der Spielraum
 Das	Gesetz=das Gesetz	tritt=treten	am	ersten=erste	Januar=der Januar	in=in	Kraft=die Kraft
 Alle=alle	Menschen=der Mensch	sind=sein	vor=vor	dem	Gesetz=das Gesetz	gleich=gleich
 Gouverneur=der Gouverneur	Dannel	P	Malloy	hat=haben	ein	entsprechendes=entsprechend	Gesetz=das Gesetz	unterzeichnet=unterzeichnen	Connecticut	erkennt=anerkennen	damit=damit	Weißkopf~der Kopf	als=als	ersten=erste	Motorflieger~der Flieger	der	Geschichte=die Geschichte	an=anerkennen
@@ -5599,7 +5599,7 @@ Während=während	der	Probezeit=die Probezeit	kann=können	man=man	leichter=leic
 Er=er	bewährte=sich bewähren	sich=sich	in=in	der	Probezeit=die Probezeit	und=und	wurde=werden	fest=fest	übernommen=übernehmen
 Die	Probezeit=die Probezeit	dauert=dauern	bei=bei	uns=uns	sechs=sechs	Monate=der Monat
 Auch=auch	mit=mit	Verbesserungsvorschlägen~der Vorschlag	halten=halten	sich=sich	neue=neu	Mitarbeiter=der Mitarbeiter	während=während	der	Probezeit=die Probezeit	deswegen=deswegen	lieber=gern	zurück=zurück
-In=in	der	Probezeit=die Probezeit	wird=werden	festgestellt=feststellen	ob=ob	die	Schülerin=die Schülerin	oder=oder	der	Schüler=der Schüler	den	Anforderungen=die Anforderung	der	Fachoberschule~die Schule	bzw	der	Berufsoberschule~die Schule	gewachsen=wachsen	ist=sein
+In=in	der	Probezeit=die Probezeit	wird=werden	festgestellt=feststellen	ob=ob	die	Schülerin=die Schülerin	oder=oder	der	Schüler=der Schüler	den	Anforderungen=die Anforderung	der	Fachoberschule~die Oberschule	bzw	der	Berufsoberschule~die Oberschule	gewachsen=wachsen	ist=sein
 Die	Firma=die Firma	hat=haben	mehrere=mehrere	Standorte=der Standort	in=in	Europa
 Der	Standort=der Standort	entscheidet=entscheiden	oft=oft	über=über	den	Erfolg=der Erfolg	eines	Geschäfts=das Geschäft
 Die	Wahl=die Wahl	des	Standorts=der Standort	hängt=abhängen von + D	von=von	zahlreichen=zahlreich	Faktoren=der Faktor	ab=abhängen von + D
@@ -6977,7 +6977,7 @@ Wegen=wegen + G	des	Wetters=das Wetter	wurde=werden	das	Fest=das Fest	abgesagt=a
 Kurzfristig=kurzfristig	abzusagen=absagen	gilt=gelten als + N	als=als	unhöflich=unhöflich
 Die	vier=vier	Jahreszeiten=die Jahreszeit	sind=sein	Frühling=der Frühling	Sommer=der Sommer	Herbst=der Herbst	und=und	Winter=der Winter
 Der	Frühling=der Frühling	ist=sein	meine=mein	liebste=lieb	Jahreszeit=die Jahreszeit
-Der	Herbst=der Herbst	ist=sein	meine=mein	Lieblingsjahreszeit~die Zeit
+Der	Herbst=der Herbst	ist=sein	meine=mein	Lieblingsjahreszeit~die Jahreszeit
 In=in	jeder=jeder	Jahreszeit=die Jahreszeit	sieht=aussehen	der	Park=der Park	anders=anders	aus=aussehen
 Die	vier=vier	Jahreszeiten=die Jahreszeit	prägen=prägen	das	Leben=das Leben	auf=auf	dem	Land=das Land
 Die	Besprechung=die Besprechung	beginnt=beginnen	um=um	neun=neun	Uhr=die Uhr
@@ -7969,7 +7969,7 @@ Der	zweite=zweite	Bildungsweg=der Bildungsweg	ermöglichte=ermöglichen	ihr=ihr	
 Sie=sie	holte=nachholen	den	Abschluss=der Abschluss	auf=auf	dem	zweiten=zweite	Bildungsweg=der Bildungsweg	nach=nachholen
 Die	Bewerbungsfrist=die Bewerbungsfrist	endet=enden	am	Juli=der Juli
 Die	Bewerbungsfrist=die Bewerbungsfrist	wurde=werden	um=um	zwei=zwei	Wochen=die Woche	verlängert=verlängern
-Nach=nach	dem	Unfall=der Unfall	machte=machen	er=er	eine	Umschulung=die Umschulung	zum	Bürokaufmann~der Mann
+Nach=nach	dem	Unfall=der Unfall	machte=machen	er=er	eine	Umschulung=die Umschulung	zum	Bürokaufmann~der Kaufmann
 Eine	Umschulung=die Umschulung	eröffnet=eröffnen	neue=neu	berufliche=beruflich	Wege=der Weg
 Ein	Fernstudium~das Studium	erfordert=erfordern	viel=viel	Selbstdisziplin=die Selbstdisziplin
 In=in	ihrem	Buch=das Buch	Dinge=das Ding	geregelt=regeln	kriegen=kriegen	ohne=ohne	einen	Funken=der Funke	Selbstdisziplin=die Selbstdisziplin	heilt=heilen	Kathrin	Passig	Ihr=ihr	schlechtes=schlecht	Gewissen=das Gewissen	wegen=wegen + G	Aufschieberitis
@@ -8205,7 +8205,7 @@ Was=was	als=als	mutig=mutig	gilt=gelten als + N	hängt=abhängen von + D	stark=s
 Die	städtische=städtisch	Lebensweise=die Lebensweise	unterscheidet=unterscheiden	sich=sich	stark=stark	vom	Dorfleben
 Eine	bewusste=bewusst	Lebensweise=die Lebensweise	senkt=senken	das	Krankheitsrisiko~das Risiko	deutlich=deutlich
 Die	Kluft=die Kluft	zwischen=zwischen	Arm=der Arm	und=und	Reich=reich	vertieft=vertiefen	sich=sich
-Eine	kulturelle=kulturell	Kluft=die Kluft	trennt=sich trennen	die	beiden	Landesteile~die Eile
+Eine	kulturelle=kulturell	Kluft=die Kluft	trennt=sich trennen	die	beiden	Landesteile~der Teil
 Über=über	die	Jahre=das Jahr	hatten=haben	sich=sich	Vater=der Vater	und=und	Sohn=der Sohn	entfremdet=sich entfremden
 Durch=durch	die	Jahre=das Jahr	im	Ausland=das Ausland	entfremdete=sich entfremden	er=er	sich=sich	seiner	Heimat=die Heimat
 Die	Lehrjahre	in=in	Paris	waren=sein	für=für	ihr=ihr	Werk=das Werk	prägend=prägend
@@ -8405,7 +8405,7 @@ Wer=wer	alles=alle	in=in	die	Cloud=die Cloud	legt=legen	gibt=abgeben	Kontrolle=d
 Dank=dank	Verschlüsselung=die Verschlüsselung	bleiben=bleiben	die	Nachrichten=die Nachricht	geheim=geheim
 Ohne=ohne	Ende-zu-Ende-Verschlüsselung	ist=sein	der	Dienst=der Dienst	hier=hier	nicht=nicht	zulässig=zulässig
 Die	Digitalisierung=die Digitalisierung	hat=haben	den	Wandel=der Wandel	enorm=enorm	beschleunigt=beschleunigen
-Der	Zug=der Zug	beschleunigt=beschleunigen	auf=auf	über=über	zweihundert	Stundenkilometer~der Meter
+Der	Zug=der Zug	beschleunigt=beschleunigen	auf=auf	über=über	zweihundert	Stundenkilometer~der Kilometer
 Die	Entdeckung=die Entdeckung	galt=gelten als + N	als=als	bahnbrechend=bahnbrechend	für=für	die	Medizin=die Medizin
 Ihre	Arbeit=die Arbeit	über=über	Zellalterung	war=sein	bahnbrechend=bahnbrechend
 Die	Prognosen=die Prognose	für=für	das	nächste=nah	Jahrzehnt=das Jahrzehnt	gehen=gehen	weit=weit	auseinander=auseinander
@@ -8714,7 +8714,7 @@ Hecken=die Hecke	und=und	Wiesen=die Wiese	erhöhen=erhöhen	die	Artenvielfalt=di
 Klimaschutz=der Klimaschutz	bedeutet=bedeuten	nicht=nicht	nur=nur	Verzicht=der Verzicht
 Der	freiwillige=freiwillig	Verzicht=der Verzicht	auf=auf	das	Auto=das Auto	fällt=fällen	vielen=viel	schwer=schwer
 Wir=wir	wollen=wollen	unseren	Fleischkonsum~der Konsum	deutlich=deutlich	reduzieren=reduzieren
-Die	Firma=die Firma	will=wollen	ihren	Papierverbrauch~der Rauch	halbieren
+Die	Firma=die Firma	will=wollen	ihren	Papierverbrauch~der Verbrauch	halbieren
 Glas=das Glas	Papier=das Papier	und=und	Plastik=das Plastik	werden=werden	getrennt=getrennt	recycelt=recyceln
 Alte=alt	Handys=das Handy	sollte=sollen	man=man	fachgerecht	recyceln=recyceln
 Gute=gut	Englischkenntnisse~die Kenntnis	sind=sein	in=in	dieser=dieser	Branche=die Branche	unerlässlich=unerlässlich
@@ -8775,7 +8775,7 @@ Der	Aktienmarkt=der Aktienmarkt	reagierte=reagieren	nervös=nervös	auf=auf	die	
 Am	Aktienmarkt=der Aktienmarkt	herrschte=herrschen	den	ganzen=ganz	Tag=der Tag	Unsicherheit=die Unsicherheit
 Die	Konjunktur=die Konjunktur	schwächt	sich=sich	spürbar=spürbar	ab=ab
 Die	Konjunktur=die Konjunktur	zieht=ziehen nach + D	nach=nach	der	Krise=die Krise	langsam=langsam	wieder=wieder	an=an
-Wegen=wegen + G	eines	Lieferengpasses=der Lieferengpass	fehlen=fehlen	wichtige=wichtig	Bauteile~die Eile
+Wegen=wegen + G	eines	Lieferengpasses=der Lieferengpass	fehlen=fehlen	wichtige=wichtig	Bauteile~der Teil
 Ein	Lieferengpass=der Lieferengpass	verzögerte=verzögern	die	Produktion=die Produktion	um=um	Wochen=die Woche
 Heute=heute	habe=haben	ich=ich	das	Inhaltsverzeichnis=das Inhaltsverzeichnis	angelegt=anlegen
 Leg=anlegen	den	Dominostein	doch=doch	dort=dort	an=anlegen
@@ -9996,7 +9996,7 @@ Die	rosa=rosa	Farbe=die Farbe	kommt=kommen	von=von	der	Nahrung=die Nahrung	des	F
 Ameisen=die Ameise	leben=leben	in=in	großen=groß	Kolonien=die Kolonie
 Eine	einzelne=einzeln	Ameise=die Ameise	trägt=tragen	viel=viel	mehr=mehr	als=als	ihr=ihr	Gewicht=das Gewicht
 Der	Gepard=der Gepard	ist=sein	das	schnellste=schnell	Landtier~das Tier	der	Welt=die Welt
-Der	Gepard=der Gepard	erreicht=erreichen	über=über	hundert=hundert	Stundenkilometer~der Meter
+Der	Gepard=der Gepard	erreicht=erreichen	über=über	hundert=hundert	Stundenkilometer~der Kilometer
 Zum	Steak=das Steak	gibt=geben	es=es gibt + A	einen	frischen=frisch	Salat=der Salat
 Der	Salat=der Salat	ist=sein	mit=mit	einem	leichten=leicht	Dressing	angemacht=anmachen
 Nach=nach	der	Arbeit=die Arbeit	trinkt=trinken	er=er	gern=gern	ein	Bier=das Bier
@@ -13445,7 +13445,7 @@ Es=es	würde=werden	eh=eh	keiner	glauben=glauben
 Er=er	lernte=lernen	jeden	Tag=der Tag	eineinhalb=eineinhalb	Stunden=die Stunde	lang=lang
 Der	Film=der Film	dauert=dauern	eineinhalb=eineinhalb	Stunden=die Stunde
 Vor=vor	dem	Rathaus=das Rathaus	weht=wehen	die	Flagge=die Flagge
-Zum	Nationalfeiertag~der Tag	hängen=hängen	überall=überall	Flaggen=die Flagge
+Zum	Nationalfeiertag~der Feiertag	hängen=hängen	überall=überall	Flaggen=die Flagge
 Tom	füllt=füllen	das	Glas=das Glas	mit=mit	Wasser=das Wasser
 Tom	füllte=füllen	den	Kessel
 Füll=füllen	das	Wasser=das Wasser	bitte=bitte	in=in	die	Flasche=die Flasche
@@ -13567,7 +13567,7 @@ Ich=ich	kann=können	kein=kein	Risiko=das Risiko	eingehen=eingehen
 Was=was	ist=sein	deine	Empfehlung=die Empfehlung
 Danke=danke	für=für	Ihre	Empfehlung=die Empfehlung
 Das	Endspiel=das Endspiel	wurde=werden	auf=auf	morgen=morgen	verschoben=verschieben
-Tom	sieht=ansehen	sich=sich	das	Endspiel=das Endspiel	der	Fußballweltmeisterschaft~die Meisterschaft	an=ansehen
+Tom	sieht=ansehen	sich=sich	das	Endspiel=das Endspiel	der	Fußballweltmeisterschaft~die Weltmeisterschaft	an=ansehen
 Toms	Mißerfolg	führte=führen	zu=zu	seiner	Entlassung=die Entlassung
 Für=für	Tom	war=sein	die	Entlassung=die Entlassung	ein	unerwarteter=unerwartet	Schock=der Schock
 Erdgas=das Erdgas	ist=sein	ein	wichtiger=wichtig	Rohstoff=der Rohstoff
@@ -15879,7 +15879,7 @@ Hast=haben	du=du	den	Videoclip=der Videoclip	gesehen=sehen
 Der	Videoclip=der Videoclip	ist=sein	total=total	witzig=witzig
 In=in	dem	Videoclip=der Videoclip	tanzen=tanzen	die	Sänger=der Sänger	auf=auf	der	Straße=die Straße
 Welche	Musikrichtung=die Musikrichtung	magst=mögen	du=du
-Jazz=der Jazz	ist=sein	meine=mein	Lieblingsmusikrichtung~die Richtung
+Jazz=der Jazz	ist=sein	meine=mein	Lieblingsmusikrichtung~die Musikrichtung
 Zu=zu	diesem=dieser	Konzert=das Konzert	gehören=gehören zu + D	viele=viel	Musikrichtungen=die Musikrichtung
 Das	Musikvideo=das Musikvideo	ist=sein	neu=neu
 Silbermond~der Mond	hat=haben	ein	neues=neu	Musikvideo=das Musikvideo
@@ -16215,7 +16215,7 @@ Wegen=wegen + G	der	Baustelle=die Baustelle	gibt=geben	es=es gibt + A	einen	Stau
 Die	Baustelle=die Baustelle	ist=sein	bis=bis	Juni=der Juni	gesperrt=sperren
 Wegen=wegen + G	der	Baustelle=die Baustelle	gibt=geben	es=es gibt + A	einen	Umweg=der Umweg
 Auf=auf	der	Baustelle=die Baustelle	muss=müssen	man=man	einen	Helm=der Helm	tragen=tragen
-Die	Digitalisierung=die Digitalisierung	der	Schulen=die Schule	bleibt=bleiben	eine	Dauerbaustelle~die Stelle
+Die	Digitalisierung=die Digitalisierung	der	Schulen=die Schule	bleibt=bleiben	eine	Dauerbaustelle~die Baustelle
 Die	Ampel=die Ampel	ist=sein	rot=rot
 An=an	der	Ampel=die Ampel	rechts=rechts	abbiegen=abbiegen
 Warte=warten	bis=bis	die	Ampel=die Ampel	grün=grün	wird=werden
@@ -21622,7 +21622,7 @@ Der	Arzt=der Arzt	untersucht=untersuchen	routinemäßig=routinemäßig	den	Blutd
 Wir=wir	machen=machen	Urlaub=der Urlaub	in=in	einem	kleinen=klein	Badeort=der Badeort
 Der	Badeort=der Badeort	ist=sein	im	Sommer=der Sommer	voll=voll
 Im	Bad=das Bad	fehlt=fehlen	eine	Kachel=die Kachel
-Auf=auf	dem	Startbildschirm~der Schirm	ist=sein	jede	App=die App	eine	Kachel=die Kachel
+Auf=auf	dem	Startbildschirm~der Bildschirm	ist=sein	jede	App=die App	eine	Kachel=die Kachel
 Auf=auf	dem	Hemd=das Hemd	ist=sein	ein	Klecks=der Klecks	Ketchup
 Gib=geben	einen	Klecks=der Klecks	Sahne=die Sahne	dazu=dazu
 Mach=aufmachen	das	Fenster=das Fenster	auf=aufmachen	dann=dann	gibt=geben	es=es gibt + A	Durchzug=der Durchzug
