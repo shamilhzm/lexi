@@ -644,10 +644,13 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
     genderRuled = true;
   });
   let pluralRuled = false;
+  let ipaRuled = false;
   // A dash is the page speaking, so a ruling may not fill over it.
   const oneGender = c.gender ?? (facts.genders.size === 1 ? [...facts.genders][0] : null);
   if (!facts.plurals.length && !(wt && statesNoPlural(wt, oneGender))) fill('plural', (r) => { facts.plurals.push(stripArticle(r.value)); pluralRuled = true; });
-  if (!facts.ipa) fill('ipa', (r) => { facts.ipa = r.value; });
+  if (!facts.ipa) fill('ipa', (r) => { facts.ipa = r.value; ipaRuled = true; });
+  /** Where a fact the card takes came from: the two must never read alike. */
+  const from = (byRuling: boolean) => (byRuling ? 'from the ruling' : 'from dictionary');
 
   // --- part of speech ---
   const attested = new Set([...facts.pos].map((p) => POS_MAP[p]).filter(Boolean));
@@ -681,7 +684,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
         reasons.push(`dictionary attests ${[...facts.genders].join('/')} — state the gender explicitly`);
       } else {
         gender = [...facts.genders][0];
-        notes.push(`gender ${gender} from dictionary`);
+        notes.push(`gender ${gender} ${from(genderRuled)}`);
       }
     } else if (genderRuled) notes.push(`gender ${gender} matches the ruling; the dictionary states none`);
     else notes.push(`gender ${gender} confirmed (page also attests ${[...facts.genders].join('/')})`);
@@ -716,7 +719,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
       notes.push(`plurals attested (${facts.plurals.join(' / ')}), but ${taught.unsure} — left unset`);
     } else if (!plural && taught.forms.length) {
       plural = whole;
-      notes.push(`plural "${plural}" from dictionary`);
+      notes.push(`plural "${plural}" ${from(pluralRuled)}`);
     } else if (!plural) {
       notes.push(`plurals attested (${facts.plurals.join(' / ')}), none of them unqualified — left unset`);
     } else if (!taught.unsure && taught.forms.length > stated.length
@@ -744,7 +747,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
     notes.push('IPA chosen from the page\'s two verb sections');
   } else if (!ipa && verbIpas.length > 1) {
     notes.push(`two verbs on this page (${verbIpas.join(' · ')}) — IPA withheld; state the one this card teaches`);
-  } else if (!ipa && facts.ipa) { ipa = facts.ipa; notes.push('IPA from dictionary'); }
+  } else if (!ipa && facts.ipa) { ipa = facts.ipa; notes.push(`IPA ${from(ipaRuled)}`); }
 
   // --- gloss sanity ---
   const gloss = (c.en || '').trim();

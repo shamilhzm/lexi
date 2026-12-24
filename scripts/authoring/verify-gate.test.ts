@@ -158,3 +158,23 @@ describe('a reflexive verb is checked as a verb', () => {
       .toMatch(/a reflexive verb/);
   });
 });
+
+describe('a ruled fact is reported as ruled', () => {
+  const ruling = (field: string, value: string) => `die Präparation\t${field}\t${value}\tWikidata L869016\t2026-12-14`;
+  const rulings = parseRulings([
+    ruling('gender', 'die'), ruling('plural', 'die Präparationen'), ruling('pos', 'noun'), ruling('ipa', 'pʁɛpaʁaˈt͡si̯oːn'),
+  ].join('\n'));
+  const praeparation = card({
+    term: 'die Präparation', en: 'preparation of a specimen',
+    ex: [{ de: 'Die Präparation dauert lange.', en: 'It takes long.' }, { de: 'Er lernt die Präparation.', en: 'He learns it.' }],
+  });
+
+  it('never says the dictionary supplied it', async () => {
+    const v = await verify(praeparation, new Set(), [], rulings);
+    expect(v.reasons).toEqual([]);
+    expect(v.notes.join(' | ')).not.toMatch(/from dictionary/);
+    expect(v.notes).toEqual(expect.arrayContaining([
+      'gender die from the ruling', 'plural "die Präparationen" from the ruling', 'IPA from the ruling',
+    ]));
+  });
+});
