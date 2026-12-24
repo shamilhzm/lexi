@@ -30,7 +30,8 @@
   "dabf144ba3": "voc:A2:das Sandwich",
   "f0713a41fb": "voc:A1:die Wurst",
   "f54e97f3f1": "voc:A2:der Pfannkuchen",
-  "f876715514": "voc:A1:das Fleisch"
+  "f876715514": "voc:A1:das Fleisch",
+  "f9bece86c7": "voc:A2:der Schokoladenkuchen"
  },
  "rounds": [
   {
@@ -374,6 +375,42 @@
       "B": "gateau, layer cake (die Torte)",
       "confidence": "sure",
       "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r3-b1",
+   "model": "sonnet",
+   "replies": {
+    "f9bece86c7": {
+     "en": "cake",
+     "alt": [
+      "chocolate cake",
+      "piece of cake"
+     ],
+     "de": "der Kuchen"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r3-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2070b465d6",
+     "B": "f9bece86c7",
+     "reply": {
+      "A": "gateau, layer cake (die Torte)",
+      "B": "chocolate cake (der Schokoladenkuchen)",
+      "confidence": "sure",
+      "why": "A is a tall layered cake with decorations on a stand, while B is a brown chocolate slice topped with a piece of chocolate bar."
      }
     }
    }

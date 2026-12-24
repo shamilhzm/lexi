@@ -5,13 +5,13 @@
 // dark slice; cherries hang in a pair, the plum is cut to its stone.
 import {
   P, d, path, circle, ellipse, rect, pen, pencil, picture, shadow, mapPath, place,
-  plate, board, gleam, steam, drop, roundRect, onEllipse, arc, type Pt,
+  plate, board, gleam, roundRect, onEllipse, arc, type Pt,
 } from '../kit.ts';
 import { chunkOf } from '../chunks.ts';
 
 const c = chunkOf('A2');
 export const { drawings, skips, notes } = c;
-const { draw } = c;
+const { draw, skip } = c;
 
 const P2 = (p: Pt) => d`${p[0]} ${p[1]}`;
 const lay = (dd: string, to: Pt, deg = 0) => mapPath(dd, place(to, deg));
@@ -102,25 +102,7 @@ const fine = { 'stroke-width': 1.3 };
   ));
 }
 
-{
-  // A pair of long slim frankfurters, still joined by their twist, lifted in tongs out of
-  // a steaming pot.
-  const L = 'M94 50 C74 52 62 76 62 114 C62 128 82 128 82 114 C82 88 90 70 104 66 C116 62 108 48 94 50 Z';
-  const R = mirror(L);
-  const LINK = 'M108 58 C112 50 118 50 120 56 C122 62 128 62 132 56 M108 56 C112 62 118 62 120 56 C122 50 128 50 132 58';
-  const POT = 'M46 142 L194 142 L188 170 C187 174 184 176 178 176 L62 176 C56 176 53 174 52 170 Z';
-  const EARS = 'M47 148 C32 146 32 162 50 160 M193 148 C208 146 208 162 190 160';
-  draw('das Würstchen', picture(
-    pencil(path(POT, { fill: P.graphite }), ellipse(120, 142, 66, 8, { fill: P.sky })),
-    pen(path(POT), ellipse(120, 142, 74, 11), ellipse(120, 142, 66, 8, thin), path(EARS, { 'stroke-width': 4 }),
-      path('M66 142 C70 139 90 139 94 142 M146 142 C150 139 170 139 174 142', thin), steam(46, 124, 9), steam(194, 124, 9)),
-    pencil(path(L, { fill: P.coral }), path(R, { fill: P.coral }), drop(72, 129, 0.7, { fill: P.sky }), drop(168, 129, 0.7, { fill: P.sky })),
-    pen(path(L), path(R), gleam(76, 72, 68, 104, 3), gleam(166, 72, 174, 104, 3), drop(72, 129, 0.7), drop(168, 129, 0.7),
-      path(LINK, { 'stroke-width': 2.2 })),
-    pen(path('M104 16 L117 50 M136 16 L123 50 M104 16 C104 4 136 4 136 16', { 'stroke-width': 5 }),
-      path('M114 46 L112 62 M126 46 L128 62', { 'stroke-width': 4 })),
-  ));
-}
+skip('BLIND', 'drawn on a plate with mustard and lifted out of the pot with tongs; both testers said *sausage*, which is die Wurst. A third try, tiny ones beside a big one, was too poor to test. Beside die Wurst it was told apart.', 'das Würstchen');
 
 {
   // A breaded schnitzel over the plate, with a wheel of lemon and parsley.
@@ -213,7 +195,6 @@ const fine = { 'stroke-width': 1.3 };
   const bands = [band(a1, b1, 0.2, 0.42), band(a1, b1, 0.64, 0.86), band(a0, b0, 0.2, 0.42), band(a0, b0, 0.64, 0.86)];
   const tops = [150, 190, 230, 270, 310, 350, 30].map((a) => onEllipse(120, 74, 58, 15.5, a));
   const DRIP = `M44 74${arc(...T, 180, 112)} L${P2([a1[0], a1[1] + 8])} C84 106 88 96 76 96 C70 98 74 110 66 108 C60 104 62 94 54 92 C48 92 46 88 44 86 Z M${P2(a0)}${arc(...T, 62, 0)} L196 86 C190 88 190 104 182 102 C176 100 180 92 170 96 C164 100 166 108 ${P2([a0[0], a0[1] + 10])} Z`;
-  const STAND = 'M24 130 C24 146 74 160 120 160 C166 160 216 146 216 130 L216 134 C216 150 166 166 120 166 C74 166 24 150 24 134 Z';
   draw('die Torte', picture(
     pen(ellipse(120, 132, 98, 29, paper), path('M110 160 C112 168 104 172 88 175 L152 175 C136 172 128 168 130 160', paper)),
     pen(path(TOP, paper), path(SIDE, paper), path(CUTL, paper), path(CUTR, paper)),
@@ -225,36 +206,7 @@ const fine = { 'stroke-width': 1.3 };
   ));
 }
 
-{
-  // A whole chocolate cake under running glaze, one slice gone and dark inside; in front
-  // a bar of chocolate, its wrapper peeled back and a corner broken off.
-  const T = [100, 48, 78, 25] as const; const B = [100, 106, 78, 25] as const;
-  const a1 = onEllipse(...T, 128); const a0 = onEllipse(...T, 82);
-  const b1 = onEllipse(...B, 128); const b0 = onEllipse(...B, 82);
-  const TOP = `M${P2(a1)}${arc(...T, 128, 442)} L100 48 Z`;
-  const SIDE = `M22 48 L22 106${arc(...B, 180, 128)} L${P2(a1)}${arc(...T, 128, 180)} Z M178 48 L178 106${arc(...B, 0, 82)} L${P2(a0)}${arc(...T, 82, 0)} Z`;
-  const CUTL = `M${P2(a1)} L100 48 L100 106 L${P2(b1)} Z`;
-  const CUTR = `M${P2(a0)} L100 48 L100 106 L${P2(b0)} Z`;
-  // The glaze's lower edge on the side, left of the gap and right of it.
-  const DRIPS = `M22 62 C26 60 27 84 34 84 C41 84 38 68 44 70 C48 72 48 80 ${P2([a1[0], a1[1] + 12])} M${P2([a0[0], a0[1] + 14])} C116 84 114 100 122 100 C130 100 127 74 135 74 C143 74 140 88 148 86 C156 84 152 62 160 64 C168 66 166 78 172 74 C176 70 176 62 178 60`;
-  const tilt = (dd: string) => lay(dd, [160, 148], -9);
-  const BAR = tilt('M-60 -8 L-50 -12 L-48 -22 L-38 -20 L-34 -30 L52 -30 L52 30 L-60 30 Z');
-  const SQUARES = ['M-54 4 L-32 4 L-32 24 L-54 24 Z', 'M-26 4 L-4 4 L-4 24 L-26 24 Z', 'M-26 -24 L-4 -24 L-4 -4 L-26 -4 Z'].map(tilt).join(' ');
-  const WRAP = tilt('M10 -32 L54 -32 C57 -32 58 -30 58 -28 L58 28 C58 30 57 32 54 32 L10 32 Z');
-  const FOIL = tilt('M10 -32 L-1 -23 L8 -14 L-2 -4 L9 6 L-1 16 L7 24 L2 32 L18 32 L18 -32 Z');
-  const BIT = lay('M-13 -11 L11 -13 L7 -2 L15 3 L11 13 L-13 13 Z', [68, 168], -16);
-  draw('der Schokoladenkuchen', picture(
-    pencil(path(SIDE, { fill: P.brown }), path(TOP, { fill: P.brown }), path(CUTL, { fill: P.brown }), path(CUTR, { fill: P.brown })),
-    pen(path(SIDE), path(TOP), path(CUTL), path(CUTR), path(DRIPS),
-      path('M66 68 L82 74 M66 84 L82 90 M66 100 L78 104 M104 74 L108 72 M104 90 L108 88', fine),
-      gleam(46, 38, 88, 30, 3), path('M118 30 C136 32 152 38 160 46', thin)),
-    pen(path(BAR, paper), path(BIT, paper)),
-    pencil(path(BAR, { fill: P.brown }), path(BIT, { fill: P.brown })),
-    pen(path(BAR), path(SQUARES, thin), path(BIT), path(FOIL, paper), path(WRAP, paper)),
-    pencil(path(FOIL, { fill: P.graphite }), path(WRAP, { fill: P.coral })),
-    pen(path(FOIL), path(WRAP), path(tilt('M27 -32 L27 32 M48 -32 L48 32'), thin)),
-  ));
-}
+skip('BLIND', 'drawn as a slice, as a whole cake with a bar of chocolate, and as a slice with a square of chocolate and curls on it; the testers said *cake*, *chocolate* and *cake*, with *chocolate cake* only second. Beside die Torte it was told apart.', 'der Schokoladenkuchen');
 
 {
   // A chocolate-chip cookie with a bite out of it, a Butterkeks leaning behind.

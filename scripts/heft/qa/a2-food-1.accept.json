@@ -5,7 +5,7 @@
   "voc:A2:das Sandwich": {"en": ["sandwich", "club sandwich"], "de": ["Sandwich", "Clubsandwich"]},
   "voc:A2:der Toast": {"en": ["toast", "slice of toast", "toasted bread"], "de": ["Toast", "Toastbrot"]},
   "voc:A2:die Pommes": {"en": ["chips", "french fries", "fries"], "de": ["Pommes", "Pommes frites", "Fritten"]},
-  "voc:A2:das Würstchen": {"en": ["frankfurter", "wiener", "small sausage", "frankfurter sausage", "hot dog sausage"], "de": ["Würstchen", "Wiener", "Frankfurter", "Wiener Würstchen"]},
+  "voc:A2:das Würstchen": {"en": ["small sausages", "little sausage", "little sausages", "mini sausage", "mini sausages", "cocktail sausage", "cocktail sausages", "frankfurter", "wiener", "small sausage", "frankfurter sausage", "hot dog sausage"], "de": ["Würstchen", "Wiener", "Frankfurter", "Wiener Würstchen"]},
   "voc:A2:das Schnitzel": {"en": ["schnitzel", "cutlet", "breaded cutlet", "escalope"], "de": ["Schnitzel", "Wiener Schnitzel"]},
   "voc:A2:das Steak": {"en": ["steak", "beefsteak"], "de": ["Steak", "Beefsteak", "Rindersteak"]},
   "voc:A2:das Hackfleisch": {"en": ["minced meat", "mince", "ground meat", "ground beef", "minced beef"], "de": ["Hackfleisch", "Gehacktes", "Hack", "Faschiertes", "Hackepeter", "Mett"]},

@@ -1,6 +1,24 @@
 {
  "chunk": "a2-food-1",
  "words": {
+  "voc:A2:das Würstchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "drawn on a plate with mustard and lifted out of the pot with tongs; both testers said *sausage*, which is die Wurst. A third try, tiny ones beside a big one, was too poor to test. Beside die Wurst it was told apart."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A2:der Schokoladenkuchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "drawn as a slice, as a whole cake with a bar of chocolate, and as a slice with a square of chocolate and curls on it; the testers said *cake*, *chocolate* and *cake*, with *chocolate cake* only second. Beside die Torte it was told apart."
+   },
+   "tries": [],
+   "pairs": []
+  },
   "voc:A2:die Brezel": {
    "status": "passed",
    "sha": "18e4c2c8b7",
@@ -113,62 +131,6 @@
     }
    ],
    "pairs": []
-  },
-  "voc:A2:das Würstchen": {
-   "status": "failed",
-   "sha": "0949eed5da",
-   "bytes": 2131,
-   "pencil": "graphite",
-   "share": 0.49,
-   "tries": [
-    {
-     "sha": "66d91c930f",
-     "round": 1,
-     "date": "2026-12-25",
-     "en": "sausage",
-     "alt": [
-      "sausages with mustard",
-      "frankfurters"
-     ],
-     "de": "die Wurst",
-     "pass": false,
-     "article": "die"
-    },
-    {
-     "sha": "0949eed5da",
-     "round": 2,
-     "date": "2026-12-25",
-     "en": "sausage",
-     "alt": [
-      "boiled sausages",
-      "frankfurter"
-     ],
-     "de": "die Wurst",
-     "pass": false,
-     "article": "die"
-    }
-   ],
-   "pairs": [
-    {
-     "with": "voc:A1:die Wurst",
-     "round": 1,
-     "sha": "66d91c930f",
-     "withSha": "f0713a41fb",
-     "pass": true,
-     "confidence": "fairly sure",
-     "why": "A shows thin pink frankfurters with mustard, while B shows thicker grilled sausages."
-    },
-    {
-     "with": "voc:A1:die Wurst",
-     "round": 2,
-     "sha": "0949eed5da",
-     "withSha": "f0713a41fb",
-     "pass": true,
-     "confidence": "fairly sure",
-     "why": "A shows a linked pair of thin sausages lifted from hot water, as frankfurters are served, while B shows grilled sausages on a plate."
-    }
-   ],
-   "todo": "redraw it"
   },
   "voc:A2:das Schnitzel": {
    "status": "passed",
@@ -339,64 +301,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
+    },
+    {
+     "with": "voc:A2:der Schokoladenkuchen",
+     "round": 3,
+     "sha": "2070b465d6",
+     "withSha": "f9bece86c7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall layered cake with decorations on a stand, while B is a brown chocolate slice topped with a piece of chocolate bar."
     }
    ]
-  },
-  "voc:A2:der Schokoladenkuchen": {
-   "status": "failed",
-   "sha": "01267b55f8",
-   "bytes": 3251,
-   "pencil": "brown",
-   "share": 0.84,
-   "tries": [
-    {
-     "sha": "09e8514004",
-     "round": 1,
-     "date": "2026-12-25",
-     "en": "cake",
-     "alt": [
-      "slice of cake",
-      "chocolate cake"
-     ],
-     "de": "der Kuchen",
-     "pass": false,
-     "article": "der"
-    },
-    {
-     "sha": "01267b55f8",
-     "round": 2,
-     "date": "2026-12-25",
-     "en": "chocolate",
-     "alt": [
-      "chocolate cake",
-      "cake"
-     ],
-     "de": "die Schokolade",
-     "pass": false,
-     "article": "die"
-    }
-   ],
-   "pairs": [
-    {
-     "with": "voc:A2:die Torte",
-     "round": 1,
-     "sha": "09e8514004",
-     "withSha": "2070b465d6",
-     "pass": true,
-     "confidence": "sure",
-     "why": "A is brown with chocolate icing and a chocolate piece on top, while B is a decorated layer cake."
-    },
-    {
-     "with": "voc:A2:die Torte",
-     "round": 2,
-     "sha": "01267b55f8",
-     "withSha": "2070b465d6",
-     "pass": true,
-     "confidence": "sure",
-     "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
-    }
-   ],
-   "todo": "redraw it"
   },
   "voc:A2:der Keks": {
    "status": "passed",
