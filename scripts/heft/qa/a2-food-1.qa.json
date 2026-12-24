@@ -116,10 +116,10 @@
   },
   "voc:A2:das Würstchen": {
    "status": "failed",
-   "sha": "66d91c930f",
-   "bytes": 1317,
-   "pencil": "coral",
-   "share": 0.89,
+   "sha": "0949eed5da",
+   "bytes": 2131,
+   "pencil": "graphite",
+   "share": 0.49,
    "tries": [
     {
      "sha": "66d91c930f",
@@ -129,6 +129,19 @@
      "alt": [
       "sausages with mustard",
       "frankfurters"
+     ],
+     "de": "die Wurst",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "0949eed5da",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "sausage",
+     "alt": [
+      "boiled sausages",
+      "frankfurter"
      ],
      "de": "die Wurst",
      "pass": false,
@@ -144,6 +157,15 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A shows thin pink frankfurters with mustard, while B shows thicker grilled sausages."
+    },
+    {
+     "with": "voc:A1:die Wurst",
+     "round": 2,
+     "sha": "0949eed5da",
+     "withSha": "f0713a41fb",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a linked pair of thin sausages lifted from hot water, as frankfurters are served, while B shows grilled sausages on a plate."
     }
    ],
    "todo": "redraw it"
@@ -308,15 +330,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is brown with chocolate icing and a chocolate piece on top, while B is a decorated layer cake."
+    },
+    {
+     "with": "voc:A2:der Schokoladenkuchen",
+     "round": 2,
+     "sha": "2070b465d6",
+     "withSha": "01267b55f8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
     }
    ]
   },
   "voc:A2:der Schokoladenkuchen": {
    "status": "failed",
-   "sha": "09e8514004",
-   "bytes": 2847,
+   "sha": "01267b55f8",
+   "bytes": 3251,
    "pencil": "brown",
-   "share": 0.92,
+   "share": 0.84,
    "tries": [
     {
      "sha": "09e8514004",
@@ -330,6 +361,19 @@
      "de": "der Kuchen",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "01267b55f8",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "chocolate",
+     "alt": [
+      "chocolate cake",
+      "cake"
+     ],
+     "de": "die Schokolade",
+     "pass": false,
+     "article": "die"
     }
    ],
    "pairs": [
@@ -341,6 +385,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is brown with chocolate icing and a chocolate piece on top, while B is a decorated layer cake."
+    },
+    {
+     "with": "voc:A2:die Torte",
+     "round": 2,
+     "sha": "01267b55f8",
+     "withSha": "2070b465d6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
     }
    ],
    "todo": "redraw it"

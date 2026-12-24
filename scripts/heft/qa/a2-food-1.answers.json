@@ -1,7 +1,9 @@
 {
  "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-food-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
  "key": {
+  "01267b55f8": "voc:A2:der Schokoladenkuchen",
   "05eb885754": "voc:A2:die Kirsche",
+  "0949eed5da": "voc:A2:das Würstchen",
   "09e8514004": "voc:A2:der Schokoladenkuchen",
   "0f02025ee9": "voc:A2:das Hackfleisch",
   "11f57b599a": "voc:A2:die Ananas",
@@ -318,6 +320,60 @@
       "B": "apple (der Apfel)",
       "confidence": "sure",
       "why": "A shows two cherries on joined stems, while B is a single apple."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "01267b55f8": {
+     "en": "chocolate",
+     "alt": [
+      "chocolate cake",
+      "cake"
+     ],
+     "de": "die Schokolade"
+    },
+    "0949eed5da": {
+     "en": "sausage",
+     "alt": [
+      "boiled sausages",
+      "frankfurter"
+     ],
+     "de": "die Wurst"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "0949eed5da",
+     "B": "f0713a41fb",
+     "reply": {
+      "A": "small sausage, frankfurter (das Würstchen)",
+      "B": "sausage (die Wurst)",
+      "confidence": "fairly sure",
+      "why": "A shows a linked pair of thin sausages lifted from hot water, as frankfurters are served, while B shows grilled sausages on a plate."
+     }
+    },
+    "p2": {
+     "A": "01267b55f8",
+     "B": "2070b465d6",
+     "reply": {
+      "A": "chocolate cake (der Schokoladenkuchen)",
+      "B": "gateau, layer cake (die Torte)",
+      "confidence": "sure",
+      "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
      }
     }
    }

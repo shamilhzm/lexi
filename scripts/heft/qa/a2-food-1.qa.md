@@ -17,13 +17,13 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Sandwich | sandwich · das Sandwich | ✓ | 1 | – | camel 68% | 1547 |
 | ✓ | der Toast | toast · der Toast | ✓ | 1 | – | graphite 43% | 2188 |
 | ✓ | die Pommes | fries · die Pommes frites | ✓ | 1 | – | ochre 71% | 3413 |
-| ✗ | das Würstchen | sausage · die Wurst | ✗ die | 1 | die Wurst ✓ fairly sure | coral 89% | 1317 |
+| ✗ | das Würstchen | sausage · die Wurst | ✗ die | 2 | die Wurst ✓ fairly sure | graphite 49% | 2131 |
 | ✓ | das Schnitzel | schnitzel · das Schnitzel | ✓ | 1 | das Steak ✓ sure | camel 80% | 2282 |
 | ✓ | das Steak | steak · das Steak | ✓ | 1 | das Schnitzel ✓ sure; das Fleisch ✓ sure | brown 58% | 1707 |
 | ✓ | das Hackfleisch | minced meat · das Hackfleisch | ✓ | 1 | – | coral 51% | 2958 |
 | ✓ | der Pfannkuchen | pancakes · der Pfannkuchen | ✓ | 1 | – | camel 77% | 1911 |
-| ✓ | die Torte | cake · die Torte | ✓ | 1 | der Kuchen ✓ sure; der Schokoladenkuchen ✓ sure | camel 51% | 4132 |
-| ✗ | der Schokoladenkuchen | cake · der Kuchen | ✓ | 1 | die Torte ✓ sure | brown 92% | 2847 |
+| ✓ | die Torte | cake · die Torte | ✓ | 1 | der Kuchen ✓ sure; der Schokoladenkuchen ✓ sure; der Schokoladenkuchen ✓ sure | camel 51% | 4132 |
+| ✗ | der Schokoladenkuchen | chocolate · die Schokolade | ✗ die | 2 | die Torte ✓ sure | brown 84% | 3251 |
 | ✓ | der Keks | cookies · der Keks | ✓ | 1 | – | camel 86% | 4230 |
 | ✓ | die Süßigkeit | sweets · die Süßigkeiten | ✓ | 1 | – | coral 57% | 2655 |
 | ✓ | der Kaugummi | bubble gum · der Kaugummi | ✓ | 1 | – | coral 67% | 1127 |
@@ -42,6 +42,11 @@ words given, and pass only if told apart with the drawings that ship.
 - **das Würstchen** (failed): redraw it.
 - **der Schokoladenkuchen** (failed): redraw it.
 
+## Redrawn after a blind failure
+
+- **das Würstchen**: round 1, drawing 66d91c930f: “sausage” · die Wurst ✗ → round 2, drawing 0949eed5da: “sausage” · die Wurst ✗.
+- **der Schokoladenkuchen**: round 1, drawing 09e8514004: “cake” · der Kuchen ✗ → round 2, drawing 01267b55f8: “chocolate” · die Schokolade ✗.
+
 ## Skipped
 
 None in this chunk.
@@ -56,12 +61,12 @@ chunk a2-food-1: 24 nouns
   brick         ·    1    ·
   brown         2    2    1
   camel         3    2    2
-  coral         1    1    2
-  graphite      1    ·    ·
+  coral         1    1    1
+  graphite      1    ·    1
   leaf          ·    2    ·
   ochre         ·    3    ·
   sky           ·    1    ·
   all           7   12    5
-  leave-one-out: pencil predicts 7/24, base rate 12/24, lift -21 points
-  next to a highlighter: sky→der 0/1 · coral→die 1/4 · leaf→das 0/2
+  leave-one-out: pencil predicts 8/24, base rate 12/24, lift -17 points
+  next to a highlighter: sky→der 0/1 · coral→die 1/3 · leaf→das 0/2
 ```
