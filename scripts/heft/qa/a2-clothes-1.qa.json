@@ -1,0 +1,794 @@
+{
+ "chunk": "a2-clothes-1",
+ "words": {
+  "voc:A2:der Ärmel": {
+   "status": "passed",
+   "sha": "1790251ced",
+   "bytes": 1869,
+   "pencil": "sky",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "1790251ced",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sleeve",
+     "alt": [
+      "shirt sleeve",
+      "arm"
+     ],
+     "de": "der Ärmel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Kragen",
+     "round": 1,
+     "sha": "1790251ced",
+     "withSha": "19e6dfdd73",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the sleeve of a shirt and B highlights the collar."
+    }
+   ]
+  },
+  "voc:A2:der Kragen": {
+   "status": "passed",
+   "sha": "19e6dfdd73",
+   "bytes": 1515,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "19e6dfdd73",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "collar",
+     "alt": [
+      "shirt collar",
+      "shirt"
+     ],
+     "de": "der Kragen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Ärmel",
+     "round": 1,
+     "sha": "19e6dfdd73",
+     "withSha": "1790251ced",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the sleeve of a shirt and B highlights the collar."
+    }
+   ]
+  },
+  "voc:A2:der Knopf": {
+   "status": "passed",
+   "sha": "0efac9b1cc",
+   "bytes": 742,
+   "pencil": "brick",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "0efac9b1cc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "button",
+     "alt": [
+      "sewing button"
+     ],
+     "de": "der Knopf",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Lederjacke": {
+   "status": "passed",
+   "sha": "4f2e70ee82",
+   "bytes": 1767,
+   "pencil": "brown",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "4f2e70ee82",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "leather jacket",
+     "alt": [
+      "jacket",
+      "biker jacket"
+     ],
+     "de": "die Lederjacke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Jacke",
+     "round": 1,
+     "sha": "4f2e70ee82",
+     "withSha": "5c65c09175",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brown biker jacket with lapels and a belt, while B is a plain zip jacket."
+    },
+    {
+     "with": "voc:A2:die Regenjacke",
+     "round": 1,
+     "sha": "4f2e70ee82",
+     "withSha": "8c2aadf48c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a hooded yellow coat among raindrops and A is a brown biker jacket."
+    }
+   ]
+  },
+  "voc:A2:die Regenjacke": {
+   "status": "passed",
+   "sha": "8c2aadf48c",
+   "bytes": 2823,
+   "pencil": "ochre",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "8c2aadf48c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "raincoat",
+     "alt": [
+      "rain jacket"
+     ],
+     "de": "die Regenjacke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Lederjacke",
+     "round": 1,
+     "sha": "8c2aadf48c",
+     "withSha": "4f2e70ee82",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a hooded yellow coat among raindrops and A is a brown biker jacket."
+    }
+   ]
+  },
+  "voc:A2:die Sandale": {
+   "status": "passed",
+   "sha": "a24ce3daef",
+   "bytes": 1884,
+   "pencil": "brown",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "a24ce3daef",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sandal",
+     "alt": [
+      "sandals",
+      "shoe"
+     ],
+     "de": "die Sandale",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Hausschuh",
+     "round": 1,
+     "sha": "a24ce3daef",
+     "withSha": "d07a67dfb9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has open buckled straps and B is a pair of fluffy indoor slippers."
+    }
+   ]
+  },
+  "voc:A2:der Stiefel": {
+   "status": "passed",
+   "sha": "c2d1e021aa",
+   "bytes": 1607,
+   "pencil": "brown",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "c2d1e021aa",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "boot",
+     "alt": [
+      "winter boot",
+      "lined boot"
+     ],
+     "de": "der Stiefel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schuh",
+     "round": 1,
+     "sha": "c2d1e021aa",
+     "withSha": "69add14229",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B rises high above the ankle while A is a low laced shoe."
+    }
+   ]
+  },
+  "voc:A2:der Turnschuh": {
+   "status": "passed",
+   "sha": "82cf71f325",
+   "bytes": 1514,
+   "pencil": "sky",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "82cf71f325",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sneaker",
+     "alt": [
+      "shoe",
+      "trainer"
+     ],
+     "de": "der Turnschuh",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schuh",
+     "round": 1,
+     "sha": "82cf71f325",
+     "withSha": "69add14229",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a thick sporty sole and stripe, while A is a plain leather shoe."
+    }
+   ]
+  },
+  "voc:A2:der Hausschuh": {
+   "status": "passed",
+   "sha": "d07a67dfb9",
+   "bytes": 3650,
+   "pencil": "coral",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "d07a67dfb9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "slippers",
+     "alt": [
+      "house shoes",
+      "slipper"
+     ],
+     "de": "der Hausschuh",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Sandale",
+     "round": 1,
+     "sha": "d07a67dfb9",
+     "withSha": "a24ce3daef",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has open buckled straps and B is a pair of fluffy indoor slippers."
+    }
+   ]
+  },
+  "voc:A2:der Schlafanzug": {
+   "status": "passed",
+   "sha": "1f0ee835e7",
+   "bytes": 2130,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "1f0ee835e7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pyjamas",
+     "alt": [
+      "sleepwear",
+      "nightwear"
+     ],
+     "de": "der Schlafanzug",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Anzug",
+     "round": 1,
+     "sha": "1f0ee835e7",
+     "withSha": "87259a5b1a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a two-piece with moon prints and B is a formal jacket with trousers."
+    }
+   ]
+  },
+  "voc:A2:das Nachthemd": {
+   "status": "passed",
+   "sha": "b4b9a2cfbb",
+   "bytes": 2214,
+   "pencil": "coral",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "b4b9a2cfbb",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "nightgown",
+     "alt": [
+      "nightdress",
+      "nightie"
+     ],
+     "de": "das Nachthemd",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Kleid",
+     "round": 1,
+     "sha": "b4b9a2cfbb",
+     "withSha": "5c72c3a859",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is shown with a moon and stars, marking it as nightwear."
+    }
+   ]
+  },
+  "voc:A2:die Unterhose": {
+   "status": "passed",
+   "sha": "e96d1d6884",
+   "bytes": 959,
+   "pencil": "graphite",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "e96d1d6884",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "underpants",
+     "alt": [
+      "briefs",
+      "underwear"
+     ],
+     "de": "die Unterhose",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Badehose",
+     "round": 1,
+     "sha": "e96d1d6884",
+     "withSha": "c36295efe4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has fish and water, while B is a pair of briefs."
+    }
+   ]
+  },
+  "voc:A2:die Badehose": {
+   "status": "passed",
+   "sha": "c36295efe4",
+   "bytes": 1705,
+   "pencil": "coral",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "c36295efe4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "swimming trunks",
+     "alt": [
+      "swim shorts"
+     ],
+     "de": "die Badehose",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Unterhose",
+     "round": 1,
+     "sha": "c36295efe4",
+     "withSha": "e96d1d6884",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has fish and water, while B is a pair of briefs."
+    }
+   ]
+  },
+  "voc:A2:gestreift": {
+   "status": "failed",
+   "sha": "8f3d381967",
+   "bytes": 1272,
+   "pencil": "leaf",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "8f3d381967",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "shirt",
+     "alt": [
+      "striped shirt",
+      "striped"
+     ],
+     "de": "das Hemd",
+     "pass": false,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:kariert",
+     "round": 1,
+     "sha": "8f3d381967",
+     "withSha": "a2027bdc2d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has vertical stripes and B has a crossing check pattern."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A2:kariert": {
+   "status": "failed",
+   "sha": "a2027bdc2d",
+   "bytes": 2504,
+   "pencil": "coral",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "a2027bdc2d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "shirt",
+     "alt": [
+      "checked shirt",
+      "plaid shirt"
+     ],
+     "de": "das Hemd",
+     "pass": false,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:gestreift",
+     "round": 1,
+     "sha": "a2027bdc2d",
+     "withSha": "8f3d381967",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has vertical stripes and B has a crossing check pattern."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A2:das Dirndl": {
+   "status": "passed",
+   "sha": "998ccda547",
+   "bytes": 1606,
+   "pencil": "leaf",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "998ccda547",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "dirndl",
+     "alt": [
+      "traditional dress",
+      "dress"
+     ],
+     "de": "das Dirndl",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Tracht",
+     "round": 1,
+     "sha": "998ccda547",
+     "withSha": "b12cb0a7ad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single dirndl, while B shows lederhosen and a dirndl together as traditional dress."
+    }
+   ]
+  },
+  "voc:A2:die Tracht": {
+   "status": "passed",
+   "sha": "b12cb0a7ad",
+   "bytes": 2822,
+   "pencil": "leaf",
+   "share": 0.44,
+   "tries": [
+    {
+     "sha": "b12cb0a7ad",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "traditional costume",
+     "alt": [
+      "lederhosen and dirndl",
+      "national dress"
+     ],
+     "de": "die Tracht",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Dirndl",
+     "round": 1,
+     "sha": "b12cb0a7ad",
+     "withSha": "998ccda547",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single dirndl, while B shows lederhosen and a dirndl together as traditional dress."
+    }
+   ]
+  },
+  "voc:A2:das Kostüm": {
+   "status": "passed",
+   "sha": "66b7a3e106",
+   "bytes": 2583,
+   "pencil": "sky",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "66b7a3e106",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "costume",
+     "alt": [
+      "clown costume",
+      "fancy dress"
+     ],
+     "de": "das Kostüm",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Maske",
+     "round": 1,
+     "sha": "66b7a3e106",
+     "withSha": "0a3be355c5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an eye mask and B is a clown outfit with a hat."
+    }
+   ]
+  },
+  "voc:A2:die Maske": {
+   "status": "passed",
+   "sha": "0a3be355c5",
+   "bytes": 1713,
+   "pencil": "coral",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "0a3be355c5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "mask",
+     "alt": [
+      "carnival mask",
+      "costume"
+     ],
+     "de": "die Maske",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Kostüm",
+     "round": 1,
+     "sha": "0a3be355c5",
+     "withSha": "66b7a3e106",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an eye mask and B is a clown outfit with a hat."
+    }
+   ]
+  },
+  "voc:A2:die Sonnenbrille": {
+   "status": "passed",
+   "sha": "c4237e2ee4",
+   "bytes": 956,
+   "pencil": "brown",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "c4237e2ee4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sunglasses",
+     "alt": [
+      "glasses",
+      "shades"
+     ],
+     "de": "die Sonnenbrille",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Brille",
+     "round": 1,
+     "sha": "c4237e2ee4",
+     "withSha": "46b1afb25a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has tinted lenses and a sun above it, while A has clear lenses."
+    }
+   ]
+  },
+  "voc:A2:der Ring": {
+   "status": "passed",
+   "sha": "8fc10aec64",
+   "bytes": 998,
+   "pencil": "ochre",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "8fc10aec64",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ring",
+     "alt": [
+      "diamond ring",
+      "jewellery"
+     ],
+     "de": "der Ring",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Ohrring",
+     "round": 1,
+     "sha": "8fc10aec64",
+     "withSha": "c860a43bcb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a finger ring with a stone and B is a pair of hooked earrings."
+    }
+   ]
+  },
+  "voc:A2:der Ohrring": {
+   "status": "passed",
+   "sha": "c860a43bcb",
+   "bytes": 933,
+   "pencil": "sky",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "c860a43bcb",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "earrings",
+     "alt": [
+      "jewellery"
+     ],
+     "de": "der Ohrring",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Ring",
+     "round": 1,
+     "sha": "c860a43bcb",
+     "withSha": "8fc10aec64",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a finger ring with a stone and B is a pair of hooked earrings."
+    }
+   ]
+  },
+  "voc:A2:die Kette": {
+   "status": "passed",
+   "sha": "662448e1dc",
+   "bytes": 4213,
+   "pencil": "graphite",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "662448e1dc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "necklace",
+     "alt": [
+      "chain",
+      "jewellery"
+     ],
+     "de": "die Halskette",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Schmuck",
+     "round": 1,
+     "sha": "662448e1dc",
+     "withSha": "43e464ec3e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a box of assorted pieces and B is a single chain on a bust."
+    }
+   ]
+  },
+  "voc:A2:der Schmuck": {
+   "status": "passed",
+   "sha": "43e464ec3e",
+   "bytes": 2209,
+   "pencil": "brick",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "43e464ec3e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "jewellery",
+     "alt": [
+      "jewellery box",
+      "jewels"
+     ],
+     "de": "der Schmuck",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Kette",
+     "round": 1,
+     "sha": "43e464ec3e",
+     "withSha": "662448e1dc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a box of assorted pieces and B is a single chain on a bust."
+    }
+   ]
+  }
+ }
+}
