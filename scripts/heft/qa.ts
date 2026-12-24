@@ -135,11 +135,6 @@ export function toldApart(r: PairReply, a: string, b: string, accept: Accept): b
   const da = both(accept[a]?.de ?? [], accept[b]?.de ?? []); const db = both(accept[b]?.de ?? [], accept[a]?.de ?? []);
   const chose = (answer: string): 'a' | 'b' | null => {
     const g = /\(([^()]*)\)\s*$/.exec(answer ?? '')?.[1] ?? '';
-    // The card's own headword decides before any list: der Karton and die Schachtel each
-    // accept the other as a name, and the shared terms are left out below.
-    const own = g.trim().toLowerCase();
-    if (own === label(a).toLowerCase()) return 'a';
-    if (own === label(b).toLowerCase()) return 'b';
     const na = namesAny(g, da, db); const nb = namesAny(g, db, da);
     return na === nb ? null : na ? 'a' : 'b';
   };

@@ -15,7 +15,7 @@
   "voc:A2:die Waage": {"en": ["scales", "scale", "kitchen scales", "kitchen scale", "weighing scales"], "de": ["Waage", "Küchenwaage"]},
   "voc:A2:wiegen": {"en": ["to weigh", "weigh", "weighing", "weighing oneself"], "de": ["wiegen", "sich wiegen", "abwiegen"]},
   "voc:A2:die Kiste": {"en": ["crate", "box", "chest", "wooden crate", "wooden box", "case"], "de": ["Kiste", "Holzkiste", "Kasten", "Box"]},
-  "voc:A2:der Karton": {"en": ["carton", "cardboard box", "box", "cardboard carton"], "de": ["Karton", "Pappkarton", "Pappschachtel", "Schachtel", "Box"]},
+  "voc:A2:der Karton": {"en": ["carton", "cardboard box", "box", "cardboard carton"], "de": ["Karton", "Pappkarton", "Pappschachtel", "Box"]},
   "voc:A2:der Korb": {"en": ["basket", "baskets", "wicker basket"], "de": ["Korb"]},
   "voc:A2:das Mehl": {"en": ["flour", "bag of flour", "flour bag"], "de": ["Mehl"]},
   "voc:A2:der Pfeffer": {"en": ["pepper", "peppercorns", "ground pepper"], "de": ["Pfeffer"]},

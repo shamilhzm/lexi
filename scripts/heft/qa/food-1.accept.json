@@ -17,7 +17,7 @@
   "voc:A1:der Käse": { "en": ["cheese", "emmental", "emmentaler"], "de": ["Käse", "Emmentaler", "Emmental"] },
   "voc:A1:das Ei": { "en": ["egg", "eggs"], "de": ["Ei", "Eier", "Frühstücksei"] },
   "voc:A1:die Butter": { "en": ["butter"], "de": ["Butter"] },
-  "voc:A1:die Wurst": { "en": ["sausage", "bratwurst", "wurst"], "de": ["Wurst", "Würste", "Bratwurst", "Bratwürste", "Würstchen"] },
+  "voc:A1:die Wurst": { "en": ["sausage", "bratwurst", "wurst"], "de": ["Wurst", "Würste", "Bratwurst", "Bratwürste"] },
   "voc:A1:der Schinken": { "en": ["ham", "gammon", "prosciutto"], "de": ["Schinken", "Schinkenkeule"] },
   "voc:A1:das Fleisch": { "en": ["meat", "meats"], "de": ["Fleisch", "Fleischsorten"] },
   "voc:A1:der Fisch": { "en": ["fish"], "de": ["Fisch"] },
