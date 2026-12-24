@@ -26,6 +26,7 @@ import { useStore } from '../useStore.ts';
 import { useKurs } from '../lib/kurs-store.ts';
 import Kicker from '../components/ui/Kicker.tsx';
 import UebenSwitch from '../components/UebenSwitch.tsx';
+import LibraryBand from './library/LibraryBand.tsx';
 import { fmt } from '../lib/ui.ts';
 import { ALL_LEVELS, type CEFR, type Target } from '../types.ts';
 
@@ -56,14 +57,16 @@ const known = (x: Unit) => {
   return ws.length ? ws.filter((w) => statusOf(w.id) === 'known').length / ws.length : 0;
 };
 
-export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }: {
+export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, onLibrary, onStudy }: {
   level: CEFR;
   /** The unit open, by id; unknown ids show the level. */
   unit?: string;
   onLevel: (l: CEFR) => void;
   onUnit: (id: string | undefined) => void;
-  /** The other half of Üben: the day's session. */
+  /** The other parts of Üben: the day's session, and the plan. */
   onToday: () => void;
+  onPlan: () => void;
+  onLibrary: (book?: string) => void;
   onStudy: (t: Target) => void;
 }) {
   useStore();
@@ -101,7 +104,7 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
   return (
     <div className="w-full max-w-[760px] mx-auto">
       {/* No back arrow: the course is a half of a door, not a depth under one. */}
-      <UebenSwitch at="kurs" onGo={(h) => { if (h === 'heute') onToday(); }} className="mt-[9px] mb-4" />
+      <UebenSwitch at="kurs" onGo={(h) => { if (h === 'heute') onToday(); if (h === 'plan') onPlan(); }} className="mt-[9px] mb-4" />
 
       <Kicker className="block mb-0.5">Kurs · {level}</Kicker>
       {/* `hyphens-auto`: at an accessibility text size *Selbstständig* is wider than
@@ -191,6 +194,8 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
           <UnitRow key={x.id} n={k + 1} unit={x} next={x === suggested} onOpen={() => onUnit(x.id)} />
         ))}
       </ol>
+
+      <LibraryBand onOpen={onLibrary} />
 
       <p className="text-2xs text-dim mt-5 max-w-[60ch]">
         Every unit is open. Films and chapters explain and never grade. Only Üben grades, and only the words you choose to learn.

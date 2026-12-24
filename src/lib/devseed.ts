@@ -260,6 +260,20 @@ export const PERSONAS: Record<string, Persona> = {
     looksAt: 'the caught-up state — nothing due, fresh words offered rather than forced',
     build: make({ level: 'A2', filter: ['A1', 'A2'], counts: [400, 0, 0], streak: 9, name: 'Sam' }),
   },
+  plan: {
+    name: '12 · C2 in a year, three weeks in',
+    looksAt: 'the Stundenplan: today, the week, the ruler; the library with a book in hand',
+    build: () => {
+      const base = make({ level: 'A2', filter: ['A1', 'A2'], counts: [1250, 60, 90], streak: 21, name: 'Noor' })();
+      base.settings['lexi.goal.v1'] = JSON.stringify({ level: 'C2', date: localDayKey(-344) });
+      base.settings['lexi.plan.v1'] = JSON.stringify({
+        on: { since: localDayKey(21), met: 0, week: 6, hoeren: 30, sprechen: 15 },
+        log: Object.fromEntries([0, 1, 2, 3, 5].map((d) => [localDayKey(d), { lesen: d ? 340 : 120, ...(d % 2 ? { hoeren: 30 } : {}), ...(d > 1 ? { sprechen: 15 } : {}) }])),
+      });
+      base.settings['lexi.library.v1'] = JSON.stringify({ maerchen: { at: 4, done: [0, 1, 2, 3], t: Date.now() } });
+      return base;
+    },
+  },
   // *clear* still offers the day's new words, so no persona reached Heute's empty
   // state, and its Kurs band went undriven on two passes (2026-12-01).
   empty: {

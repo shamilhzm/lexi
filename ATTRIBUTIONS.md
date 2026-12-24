@@ -198,6 +198,24 @@ cheap the first time and invisible the second.
   rather than assumed, because a ranking is closer to fact than to expression and is
   still somebody's work. VISION open decision 2a says that call is made out loud.
 
+### 7. Project Gutenberg — the library's books *(2026-12-25)*
+
+- **URL:** https://www.gutenberg.org
+- **What ships:** `public/data/library/*.json`, eighteen German texts by Kafka, Storm,
+  Fontane, Zweig, Rilke, the Grimms, Spyri, Freud, Einstein and Thomas Mann, cut into
+  pages of about 300 words. The shelf, with each book's Gutenberg number, author's
+  death and year of printing, is `scripts/library/books.ts`.
+- **Status:** public domain in both places that matter here. Every author died in 1955
+  or earlier (EU: life plus seventy years), and every text was printed before 1931
+  (US). `src/library.test.ts` holds every row to both.
+- **What was changed:** the transcriber's notes, title pages and adverts are gone, long
+  works carry chosen sections only where the shelf says so, and the old *ß* is respelled
+  as today's *ss* after a short vowel (*daß* → *dass*) by a listed set of stems
+  (`scripts/library/spelling.ts`). No other word is altered, and nothing is translated.
+- **Terms:** Project Gutenberg's licence covers its name and its own files. The files
+  here are the underlying public-domain texts without its header, licence text or name,
+  which its terms allow. Credit is given here because the transcribers earned it.
+
 ## The brain map (`#/brain`) — *retired 2026-09-05, nothing below ships*
 
 The observatory went with the refocus (VISION); `three` left `package.json` and
@@ -354,7 +372,8 @@ Leipzig Corpora Collection as above. `public/data/freq.json` is under the same
 licence and for a second reason: it is derived from the Kernwortschatz ranking
 (source 6), which is itself CC BY-SA 4.0. The **application code** stays **MIT**.
 `LICENSE-DATA.md` extends the same licence to every file in `public/data/`, since
-`lex/`, `detail/` and `inflections.json` carry Wiktionary material too.
+`lex/`, `detail/` and `inflections.json` carry Wiktionary material too. `library/` is the
+exception: its texts are in the public domain and stay there (source 7).
 
 ## Provenance
 

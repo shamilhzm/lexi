@@ -29,6 +29,7 @@ import { quizResults } from '../../lib/exam-store.ts';
 import { journal } from '../../lib/reader/library.ts';
 import { chapterRead, testKey, useKurs, writingId } from '../../lib/kurs-store.ts';
 import { estimateMinutes } from '../../session.ts';
+import { READ_WPM } from '../../lib/plan.ts';
 import { loadDetailFor } from '../../data/detail.ts';
 import { filmsSeen, statusOf } from '../../store.ts';
 import { useStore } from '../../useStore.ts';
@@ -37,24 +38,25 @@ import type { Target, Word } from '../../types.ts';
 
 export const STRAND_LABEL = { kern: 'Kern', beruf: 'Beruf', hochschule: 'Hochschule' } as const;
 
-/** Reading speed for a chapter, words a minute, by level: a learner reads a text
- *  pitched at their level slowly, tapping words. An estimate, said as one. */
-const WPM = { A1: 35, A2: 50, B1: 65, B2: 80, C1: 95, C2: 110 } as const;
 const WRITE_MIN = 15;
 const TEST_N = 15;
 
 const met = (w: Word) => statusOf(w.id) !== 'new';
 const known = (ws: Word[]) => (ws.length ? ws.filter((w) => statusOf(w.id) === 'known').length / ws.length : 0);
 
-/** About how long a unit takes the first time through, in minutes: the film, the
- *  chapter, a first sitting of every lesson, the writing and the test. Reviews come
- *  back in Heute afterwards and are not counted here. */
-export function unitMinutes(unit: Unit): number {
+/** A unit's minutes beside its lessons: the film, the chapter read at the level's pace,
+ *  the writing and the test. */
+export function otherMinutes(unit: Unit): number {
   const film = unit.film ? FILM_INDEX[unit.film]?.minutes ?? 0 : 0;
   const story = CHAPTERS[unit.id];
-  const read = story ? Math.max(5, Math.round(story.words / WPM[unit.level]) + 3) : 0;
-  const lessons = lessonsOf(unit).reduce((n, l) => n + estimateMinutes(l.cards.length), 0);
-  return film + read + lessons + (story ? WRITE_MIN : 0) + 6;
+  const read = story ? Math.max(5, Math.round(story.words / READ_WPM[unit.level]) + 3) : 0;
+  return film + read + (story ? WRITE_MIN : 0) + 6;
+}
+
+/** About how long a unit takes the first time through, in minutes: those, and a first
+ *  sitting of every lesson. Reviews come back in Heute afterwards and are not counted. */
+export function unitMinutes(unit: Unit): number {
+  return otherMinutes(unit) + lessonsOf(unit).reduce((n, l) => n + estimateMinutes(l.cards.length), 0);
 }
 
 export const hours = (min: number) => (min < 90 ? `${Math.max(5, Math.round(min / 5) * 5)} min` : `${Math.round(min / 60)} h`);

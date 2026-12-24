@@ -47,3 +47,6 @@ scripts/authoring/batches/inputs/
 
 # The Mac app (npm run mac:build). A build product, like dist/.
 /build/
+
+# The library: source texts are fetched, only the built pages ship.
+scripts/library/data/

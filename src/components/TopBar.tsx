@@ -97,10 +97,11 @@ export const NAV: { id: View; label: string; icon: LucideIcon }[] = [
   { id: 'progress', label: 'Fortschritt', icon: TrendingUp },
 ];
 
-/** The door a surface belongs to, for the tab that lights. The course is the half of
- *  Üben beside the day's session (2026-11-27), and the text scanner is opened from
- *  Themen, so each lights the door it lives behind rather than none. */
-export const doorOf = (v: View): View => (v === 'kurs' ? 'session' : v === 'text' ? 'words' : v);
+/** The door a surface belongs to, for the tab that lights. The course, the plan and the
+ *  library are parts of Üben beside the day's session (2026-11-27, 2026-12-25), and the
+ *  text scanner is opened from Themen, so each lights the door it lives behind rather
+ *  than none. */
+export const doorOf = (v: View): View => (v === 'kurs' || v === 'plan' || v === 'bibliothek' ? 'session' : v === 'text' ? 'words' : v);
 
 /** The day's goal.
  *

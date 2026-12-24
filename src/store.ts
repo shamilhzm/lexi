@@ -10,6 +10,7 @@ import { logReview, dropLastReview, loadLedger, replaceLedger, type ReviewEvent 
 import type { Word, GroupStat, SectorStat, Target, CEFR } from './types.ts';
 import { ALL_LEVELS } from './types.ts';
 import { FOCUS, visibleMode } from './lib/focus.ts';
+import { plan, newPerDay, studyDays } from './lib/plan-store.ts';
 import type { Region } from './data/jetzt.ts';
 
 const CARDS_KEY = 'lexi.cards.v1';
@@ -46,6 +47,39 @@ export function pace(): Pace {
   const v = localStorage.getItem(PACE_KEY);
   return v === 'gentle' || v === 'intense' ? v : 'steady';
 }
+/** The day's two caps: the plan's when the learner has one, the pace's otherwise.
+ *
+ *  **A plan lifts the ceiling** *(2026-12-25)*. Hidden at *steady*, the pace meets about
+ *  2,000 cards in a year, so a learner who came for more could not have it however long
+ *  they sat (`scripts/corpus/path50k-load.ts`). With a plan the new words are what its
+ *  date asks for, and every due review is served: a review the scheduler asked for and
+ *  the app withheld is the one thing that makes a fast pace fail. */
+function dayCaps(): { fresh: number; due: number } {
+  const g = planGoal();
+  return g ? { fresh: g.perDay, due: Infinity } : PACE[pace()];
+}
+
+/** What the plan asks of today, or null without one (or once its date has passed).
+ *  `left` counts the words from the learner's level to the goal that are still unmet at
+ *  the start of today, so the day's figure does not shrink as the day is worked off. */
+export function planGoal(): { perDay: number; left: number; goal: Goal } | null {
+  const p = plan(), g = p && goal();
+  if (!p || !g) return null;
+  const today = todayKey();
+  if (studyDays(today, g.date, p.week) <= 0) return null;
+  const left = unmetTo(g.level) + introducedToday();
+  return { perDay: newPerDay(left, today, g.date, p.week), left, goal: g };
+}
+
+/** Words of one level not yet met. */
+export function unmetAt(level: CEFR): number {
+  return WORDS.reduce((n, w) => n + (w.level === level && statusOf(w.id) === 'new' ? 1 : 0), 0);
+}
+/** Words not yet met, from the level the learner is working at up to `level`. */
+function unmetTo(level: CEFR): number {
+  return ALL_LEVELS.slice(ALL_LEVELS.indexOf(studyLevel()), ALL_LEVELS.indexOf(level) + 1).reduce((n, l) => n + unmetAt(l), 0);
+}
+
 export function setPace(p: Pace) {
   try { localStorage.setItem(PACE_KEY, p); } catch { /* */ }
   emit();
@@ -459,6 +493,28 @@ export function setLevels(next: Set<CEFR>) {
 }
 const inLevels = (w: Word) => levelFilter.has(w.level);
 
+/** Open the levels of a lesson the learner chose to study.
+ *
+ *  Placement sets the filter to the levels up to its own, and the course is open at
+ *  every level. A learner placed at A1 who went on to the A2 units met A2 words that
+ *  *Heute* then never brought back: its reviews are drawn from the filter, and nothing
+ *  widened it *(found 2026-12-25)*. Studying a lesson is a later and plainer
+ *  instruction than the placement was. Narrowing the filter afterwards still holds. */
+export function includeLevels(ids: readonly string[]): void {
+  const add = ids.map((id) => BY_ID.get(id)?.level).filter((l): l is CEFR => !!l && !levelFilter.has(l));
+  if (add.length) setLevels(new Set([...levelFilter, ...add]));
+}
+
+/** The levels *Heute* takes new words from first: the unbroken run up from the lowest
+ *  one in the filter. A C1 lesson studied out of curiosity adds C1 for its reviews, and
+ *  must not start serving an A1 learner C1 words. */
+function climbing(): Set<CEFR> {
+  const lo = ALL_LEVELS.findIndex((l) => levelFilter.has(l));
+  const out = new Set<CEFR>();
+  for (let i = lo; i >= 0 && i < ALL_LEVELS.length && levelFilter.has(ALL_LEVELS[i]); i++) out.add(ALL_LEVELS[i]);
+  return out;
+}
+
 // ---- card status ---------------------------------------------------------
 export type Status = 'new' | 'learning' | 'known';
 export function statusOf(id: string): Status {
@@ -561,7 +617,7 @@ function poolFor(target: Target): Word[] {
 }
 
 /** Build a study queue: due reviews first (oldest due), then fresh cards. */
-export function buildSession(target: Target, maxNew = PACE[pace()].fresh): Word[] {
+export function buildSession(target: Target, maxNew = dayCaps().fresh): Word[] {
   const pool = poolFor(target);
   const now = Date.now();
   const dueReview: { w: Word; due: number }[] = [];
@@ -651,7 +707,7 @@ const BACKLOG_CLOSES_FRESH = 2;
  *  closed to everything but saved words only when the backlog passes
  *  `BACKLOG_CLOSES_FRESH` days of the pace's due serving. */
 export function freshBudget(dueTotal: number): { saved: number; other: number; introduced: number; closed: boolean } {
-  const p = PACE[pace()];
+  const p = dayCaps();
   const introduced = introducedToday();
   const left = Math.max(0, p.fresh - introduced);
   const closed = dueTotal > BACKLOG_CLOSES_FRESH * p.due;
@@ -685,7 +741,7 @@ export function buildBriefing(): Briefing {
   }
   dueReview.sort((a, b) => a.due - b.due);
   // Oldest-first slice of the backlog; the rest waits for tomorrow's briefing.
-  const served = dueReview.slice(0, PACE[pace()].due);
+  const served = dueReview.slice(0, dayCaps().due);
 
   const budget = freshBudget(dueReview.length);
   const savedIds: string[] = [];
@@ -714,6 +770,11 @@ export function buildBriefing(): Briefing {
   }
   // What the saved words spent comes off everything else's share.
   budget.other = Math.max(0, budget.other - savedIds.length);
+  // **With a plan, *Heute* is reviews and saved words, and the course teaches the new
+  // ones** *(2026-12-25)*. The plan's day is one lesson after another in the course's
+  // order, each with its film and chapter; words drawn here from the weakest sector
+  // would spend that budget on words from units the learner has not opened.
+  if (planGoal()) budget.other = 0;
 
   // Then the words you kept stopping on.
   //
@@ -740,10 +801,12 @@ export function buildBriefing(): Briefing {
     if (freshIds.length > before) weak.push('words you kept stopping on');
   }
 
-  for (const s of weakestSectors(6)) {
+  const sectors = weakestSectors(6);
+  const run = climbing();
+  for (const pass of [true, false]) for (const s of sectors) {
     if (want() <= 0) break;
     const newCards = (WORDS_BY_SECTOR.get(s.name) ?? [])
-      .filter((w) => inLevels(w) && statusOf(w.id) === 'new' && !freshIds.includes(w.id) && !savedIds.includes(w.id))
+      .filter((w) => inLevels(w) && run.has(w.level) === pass && statusOf(w.id) === 'new' && !freshIds.includes(w.id) && !savedIds.includes(w.id))
       // Within a sector, teach the commonest words first. Same reasoning as
       // firstRunIds: the sector and the level are both coarse, and this is the one
       // ordering signal that says which of two equally-eligible A2 nouns the
@@ -1807,10 +1870,50 @@ export function placementLevel(): CEFR | null {
  *  Lowest in-filter level rather than highest: a learner who has told us nothing is
  *  far likelier to be a beginner than a near-native, and being offered A1 when you
  *  are C1 costs a tap, while the reverse costs the whole first impression. */
+const firstLevel = (): CEFR => placementLevel() ?? ALL_LEVELS.find((l) => levelFilter.has(l)) ?? 'A1';
+
+/** How much of a level has to be met before the next one is the learner's level. Not
+ *  all of it: a handful of words skipped in passing should not hold a level open. */
+export const LEVEL_DONE = 0.95;
+
+let levelMemo: { version: number; done: Set<CEFR> } | null = null;
+/** The levels whose words the learner has met, all but a few of them. */
+function doneLevels(): Set<CEFR> {
+  if (levelMemo?.version === version) return levelMemo.done;
+  const all = new Map<CEFR, number>(), met = new Map<CEFR, number>();
+  for (const w of WORDS) {
+    all.set(w.level, (all.get(w.level) ?? 0) + 1);
+    if (statusOf(w.id) !== 'new') met.set(w.level, (met.get(w.level) ?? 0) + 1);
+  }
+  const done = new Set(ALL_LEVELS.filter((l) => (all.get(l) ?? 0) > 0 && (met.get(l) ?? 0) / (all.get(l) ?? 1) >= LEVEL_DONE));
+  levelMemo = { version, done };
+  return done;
+}
+
+/** The level the learner is working at: where they were placed, or began, and then up
+ *  one each time a level's words are met.
+ *
+ *  **It used to be the placement for good** *(until 2026-12-25)*. Nothing moved it but
+ *  sitting the test again, so a learner who finished A1 found the course, the recap's
+ *  *next in your course* and the exam room still opening at A1. */
 export function studyLevel(): CEFR {
-  const placed = placementLevel();
-  if (placed) return placed;
-  return ALL_LEVELS.find((l) => levelFilter.has(l)) ?? 'A1';
+  const done = doneLevels();
+  const from = ALL_LEVELS.indexOf(firstLevel());
+  return ALL_LEVELS.slice(from).find((l) => !done.has(l)) ?? 'C2';
+}
+
+/** A level just finished: open the next one to *Heute* and say which, once.
+ *
+ *  Without it a learner placed at A1 who had met every A1 word reached *All clear* and
+ *  stayed there, because the filter the placement set never grew. */
+export function levelUp(): { finished: CEFR; next: CEFR } | null {
+  const done = doneLevels();
+  const top = [...ALL_LEVELS].reverse().find((l) => levelFilter.has(l));
+  if (!top || !done.has(top)) return null;
+  const next = ALL_LEVELS[ALL_LEVELS.indexOf(top) + 1];
+  if (!next) return null;
+  setLevels(new Set([...levelFilter, next]));
+  return { finished: top, next };
 }
 export function setPlacementLevel(l: CEFR | null) {
   if (l) localStorage.setItem(PLACEMENT_KEY, l); else localStorage.removeItem(PLACEMENT_KEY);
@@ -2301,6 +2404,9 @@ const SETTING_KEYS = [
   'lexi.focus.v1', 'lexi.pace.v1',
   // The course: films watched (2026-11-19), chapters read (2026-11-28).
   'lexi.films.v1', 'lexi.kurs.v1',
+  // The plan and the reading, listening and speaking log; the library's bookmarks (both
+  // 2026-12-25).
+  'lexi.plan.v1', 'lexi.library.v1',
   // The exam room's sittings and short-test bests (restored 2026-11-26). A sitting
   // is an afternoon of the learner's own work — the letter they wrote is in it.
   // Literal keys, not imports: lib/exam-store.ts is a lazy chunk.

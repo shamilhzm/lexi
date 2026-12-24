@@ -1,7 +1,7 @@
 Lexi word data — licence and credits
 ====================================
 
-The files in this folder are licensed under Creative Commons
+The files in this folder, except library/, are licensed under Creative Commons
 Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
 https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
@@ -23,6 +23,10 @@ checked) from:
   https://github.com/ynsrc/german-categorized-wordlist
 - Hermit Dave, FrequencyWords (OpenSubtitles/OPUS) — CC BY-SA 4.0
   https://github.com/hermitdave/FrequencyWords
+
+library/ holds German books in the public domain (authors who died in 1955 or
+earlier, texts printed before 1931), from transcriptions made for Project
+Gutenberg. Only the old ß was respelled. No licence applies to them.
 
 Full record: https://github.com/shamilhzm/lexi/blob/main/ATTRIBUTIONS.md
 The application code is MIT: https://github.com/shamilhzm/lexi/blob/main/LICENSE
