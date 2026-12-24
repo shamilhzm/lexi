@@ -493,6 +493,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Torte",
+     "round": 1,
+     "sha": "c28ad1a776",
+     "withSha": "2070b465d6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a decorated layered cake on a stand, while B is a plain sponge cake."
+    },
+    {
      "with": "voc:A1:der Geburtstag",
      "round": 1,
      "sha": "c28ad1a776",
@@ -646,6 +655,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Geschirr",
+     "round": 1,
+     "sha": "159e404f4c",
+     "withSha": "140099b2aa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a set of plates, bowls and cups, while B is a single plate."
+    },
     {
      "with": "voc:A1:sauber",
      "round": 1,

@@ -24,6 +24,7 @@
   "c3d27040a5": "voc:A1:essen",
   "c46fc6340d": "voc:A2:das Tierheim",
   "c474af54ac": "voc:A2:der Esel",
+  "c5e55fe4a8": "voc:A2:das Kätzchen",
   "c616863185": "voc:A2:der Zoo",
   "c70d76bdd3": "voc:A1:der Hund",
   "cd0b942a6a": "voc:A2:das Schwein",
@@ -31,6 +32,7 @@
   "dc85c22448": "voc:A2:das Nest",
   "f7088f0073": "voc:A2:bellen",
   "f71a8f82d4": "voc:A2:das Kätzchen",
+  "f786ed3284": "voc:A2:das Insekt",
   "fb2a4a371e": "voc:A2:die Maus"
  },
  "rounds": [
@@ -371,6 +373,60 @@
       "B": "flower (die Blume)",
       "confidence": "sure",
       "why": "A has a large seed disc and many yellow petals, while B is a simple five-petal flower."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "c5e55fe4a8": {
+     "en": "kitten",
+     "alt": [
+      "young animal",
+      "baby cat"
+     ],
+     "de": "das Kätzchen"
+    },
+    "f786ed3284": {
+     "en": "insect",
+     "alt": [
+      "bugs",
+      "insects"
+     ],
+     "de": "das Insekt"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "721da0d0b7",
+     "B": "c5e55fe4a8",
+     "reply": {
+      "A": "cat (die Katze)",
+      "B": "kitten (das Kätzchen)",
+      "confidence": "sure",
+      "why": "A shows a single grown cat, while B highlights a small big-eyed kitten beside a faded adult."
+     }
+    },
+    "p2": {
+     "A": "75707a2429",
+     "B": "f786ed3284",
+     "reply": {
+      "A": "bee (die Biene)",
+      "B": "insect (das Insekt)",
+      "confidence": "sure",
+      "why": "A is a striped flying bee, while B shows several different kinds of insects as a category."
      }
     }
    }

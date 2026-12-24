@@ -216,6 +216,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Bauernhof",
+     "round": 1,
+     "sha": "48fb38289e",
+     "withSha": "481377cdcf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a barn, silo, cow and hen, while B has many houses around a church."
+    },
+    {
      "with": "voc:A1:die Stadt",
      "round": 1,
      "sha": "48fb38289e",

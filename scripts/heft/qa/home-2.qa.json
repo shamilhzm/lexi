@@ -221,7 +221,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Ofen",
+     "round": 1,
+     "sha": "0ebe872baa",
+     "withSha": "6a873c7f5b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a kitchen cooker with hobs and a pot, while B is a wood-burning stove with flames and logs."
+    }
+   ]
   },
   "voc:A1:der Geschirrspüler": {
    "status": "passed",
@@ -432,6 +442,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Korb",
+     "round": 1,
+     "sha": "762fc6d01d",
+     "withSha": "c7a14b1230",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A holds clothes, while B is a plain basket with a handle."
+    },
+    {
      "with": "voc:A1:die Wäsche",
      "round": 1,
      "sha": "762fc6d01d",
@@ -495,7 +514,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Mülleimer",
+     "round": 1,
+     "sha": "56556d27d9",
+     "withSha": "b23224cec9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a handled pail of water, while B is a pedal bin receiving rubbish."
+    }
+   ]
   },
   "voc:A1:der Müll": {
    "status": "passed",
@@ -687,6 +716,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:probieren",
+     "round": 1,
+     "sha": "1ea2fd8538",
+     "withSha": "6b36ee498b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone stirring a pot on a stove, while B shows someone tasting from a spoon."
+    },
     {
      "with": "voc:A1:der Koch",
      "round": 1,

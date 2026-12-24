@@ -360,6 +360,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Tierarzt",
+     "round": 1,
+     "sha": "be1a1960fc",
+     "withSha": "16565de4e6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person in a coat examining a dog on a table, while B shows only a person with a stethoscope."
+    },
+    {
      "with": "voc:A1:die Ärztin",
      "round": 2,
      "sha": "be1a1960fc",

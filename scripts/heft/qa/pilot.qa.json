@@ -434,6 +434,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Wecker",
+     "round": 1,
+     "sha": "98fe603709",
+     "withSha": "f55484d23e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has bells and ringing lines, while A is a plain clock."
+    },
+    {
      "with": "voc:A1:die Prüfung",
      "round": 1,
      "sha": "98fe603709",
@@ -467,6 +476,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Radfahrer",
+     "round": 1,
+     "sha": "47e45f4704",
+     "withSha": "ea9452f01b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bicycle alone, while B has a person riding it."
+    },
+    {
+     "with": "voc:A2:der Radfahrer",
+     "round": 2,
+     "sha": "47e45f4704",
+     "withSha": "6fe9fa7040",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a bicycle alone, while B shows a helmeted person riding one."
+    },
     {
      "with": "voc:A1:reparieren",
      "round": 1,

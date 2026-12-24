@@ -12,7 +12,7 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | essen | eat · essen | – | 1 | trinken ✓ sure; kochen ✓ sure; die Suppe ✓ sure | sky 75% | 2596 |
+| ✓ | essen | eat · essen | – | 1 | fressen ✓ sure; trinken ✓ sure; kochen ✓ sure; die Suppe ✓ sure | sky 75% | 2596 |
 | ✓ | arbeiten | work · arbeiten | – | 1 | der Laptop ✓ sure; das Büro ✓ sure; lernen ✓ fairly sure | camel 47% | 2157 |
 | ✓ | lernen | study · lernen | – | 1 | arbeiten ✓ fairly sure; lesen ✓ fairly sure; der Schüler ✓ fairly sure; die Prüfung ✓ fairly sure | leaf 45% | 2321 |
 | ✓ | schreiben | write · schreiben | – | 1 | der Kugelschreiber ✓ sure; der Brief ✓ sure; das Heft ✓ sure; das Heft ✓ sure | coral 57% | 3348 |

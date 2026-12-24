@@ -459,6 +459,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Karton",
+     "round": 1,
+     "sha": "8092bd64c2",
+     "withSha": "2078c5eb3a",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a large shipping carton with flaps and tape, while B is a small box with a hinged lid."
+    },
+    {
      "with": "voc:A1:in",
      "round": 1,
      "sha": "8092bd64c2",

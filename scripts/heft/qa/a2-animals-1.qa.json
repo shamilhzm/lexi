@@ -271,6 +271,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a striped bee, while B is a generic beetle with six legs."
+    },
+    {
+     "with": "voc:A2:das Insekt",
+     "round": 2,
+     "sha": "75707a2429",
+     "withSha": "f786ed3284",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a striped flying bee, while B shows several different kinds of insects as a category."
     }
    ]
   },
@@ -308,11 +317,11 @@
    ]
   },
   "voc:A2:das Insekt": {
-   "status": "failed",
-   "sha": "cf0a566696",
-   "bytes": 1550,
-   "pencil": "leaf",
-   "share": 0.8,
+   "status": "passed",
+   "sha": "f786ed3284",
+   "bytes": 4025,
+   "pencil": "sky",
+   "share": 0.43,
    "tries": [
     {
      "sha": "cf0a566696",
@@ -326,6 +335,19 @@
      "de": "der Käfer",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "f786ed3284",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "insect",
+     "alt": [
+      "bugs",
+      "insects"
+     ],
+     "de": "das Insekt",
+     "pass": true,
+     "article": "das"
     }
    ],
    "pairs": [
@@ -337,9 +359,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a striped bee, while B is a generic beetle with six legs."
+    },
+    {
+     "with": "voc:A2:die Biene",
+     "round": 2,
+     "sha": "f786ed3284",
+     "withSha": "75707a2429",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a striped flying bee, while B shows several different kinds of insects as a category."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:das Nest": {
    "status": "passed",
@@ -365,11 +395,11 @@
    "pairs": []
   },
   "voc:A2:das Kätzchen": {
-   "status": "failed",
-   "sha": "f71a8f82d4",
-   "bytes": 2732,
+   "status": "passed",
+   "sha": "c5e55fe4a8",
+   "bytes": 3932,
    "pencil": "graphite",
-   "share": 0.83,
+   "share": 0.97,
    "tries": [
     {
      "sha": "f71a8f82d4",
@@ -383,6 +413,19 @@
      "de": "die Katze",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "c5e55fe4a8",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "kitten",
+     "alt": [
+      "young animal",
+      "baby cat"
+     ],
+     "de": "das Kätzchen",
+     "pass": true,
+     "article": "das"
     }
    ],
    "pairs": [
@@ -394,9 +437,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "B has a big head, small body and plays with a ball of yarn, while A sits like an adult cat."
+    },
+    {
+     "with": "voc:A1:die Katze",
+     "round": 2,
+     "sha": "c5e55fe4a8",
+     "withSha": "721da0d0b7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single grown cat, while B highlights a small big-eyed kitten beside a faded adult."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:die Schlange": {
    "status": "passed",

@@ -14,7 +14,7 @@ words given, and pass only if told apart with the drawings that ship.
 |---|---|---|---|---|---|---|---|
 | ✓ | die Straße | road · die Straße | ✓ | 1 | die Autobahn ✓ fairly sure | leaf 57% | 1214 |
 | ✓ | die Stadt | city · die Stadt | ✓ | 1 | das Dorf ✓ sure | camel 46% | 2045 |
-| ✓ | das Dorf | village · das Dorf | ✓ | 1 | die Stadt ✓ sure; die Kirche ✓ sure | leaf 92% | 1583 |
+| ✓ | das Dorf | village · das Dorf | ✓ | 1 | der Bauernhof ✓ sure; die Stadt ✓ sure; die Kirche ✓ sure | leaf 92% | 1583 |
 | ✓ | die Schule | school · die Schule | ✓ | 3 | – | ochre 66% | 1605 |
 | ✓ | das Krankenhaus | hospital · das Krankenhaus | ✓ | 1 | – | sky 88% | 2177 |
 | ✓ | die Kirche | church · die Kirche | ✓ | 1 | das Dorf ✓ sure | graphite 69% | 1240 |

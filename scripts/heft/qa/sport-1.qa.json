@@ -539,6 +539,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:werfen",
+     "round": 1,
+     "sha": "5be7046add",
+     "withSha": "e99614890a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two children playing ball together, while B shows one person's throwing motion."
+    },
+    {
      "with": "voc:A1:der Ball",
      "round": 1,
      "sha": "5be7046add",

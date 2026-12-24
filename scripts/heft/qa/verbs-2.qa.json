@@ -753,6 +753,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:fressen",
+     "round": 1,
+     "sha": "c3d27040a5",
+     "withSha": "1adccffe70",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows an animal eating from a bowl, while B shows a person eating at a table."
+    },
+    {
      "with": "voc:A1:trinken",
      "round": 1,
      "sha": "c3d27040a5",

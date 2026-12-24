@@ -21,8 +21,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Sessel | armchair · der Sessel | ✓ | 1 | gemütlich ✓ sure; das Sofa ✓ sure; der Stuhl ✓ sure | coral 93% | 2043 |
 | ✓ | das Fenster | window · das Fenster | ✓ | 1 | – | coral 56% | 2386 |
 | ✓ | der Schlüssel | key · der Schlüssel | ✓ | 1 | – | coral 59% | 1829 |
-| ✓ | die Uhr | clock · die Uhr | ✓ | 1 | die Prüfung ✓ sure | brick 100% | 873 |
-| ✓ | das Fahrrad | bicycle · das Fahrrad | ✓ | 1 | reparieren ✓ sure | graphite 64% | 1418 |
+| ✓ | die Uhr | clock · die Uhr | ✓ | 1 | der Wecker ✓ sure; die Prüfung ✓ sure | brick 100% | 873 |
+| ✓ | das Fahrrad | bicycle · das Fahrrad | ✓ | 1 | der Radfahrer ✓ sure; der Radfahrer ✓ sure; reparieren ✓ sure | graphite 64% | 1418 |
 | ✓ | der Bahnhof | train station · der Bahnhof | ✓ | 1 | der Bahnsteig ✓ fairly sure; der Bahnsteig ✓ fairly sure | sky 56% | 1789 |
 | ✓ | die Küche | kitchen · die Küche | ✓ | 1 | – | graphite 65% | 1454 |
 | ✓ | der Lehrer | teacher · der Lehrer | ✓ | 1 | die Lehrerin ✓ fairly sure; der Schüler ✓ sure | leaf 67% | 2856 |

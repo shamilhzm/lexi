@@ -23,7 +23,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Sport | sports equipment · der Sport | ✓ | 1 | der Fußball ✓ sure | graphite 61% | 1811 |
 | ✓ | die Mannschaft | team · die Mannschaft | ✓ | 1 | die Leute ✓ sure; der Sieger ✓ sure | coral 75% | 5668 |
 | ✓ | der Sieger | winner · der Sieger | ✓ | 1 | die Mannschaft ✓ sure | coral 73% | 2781 |
-| ✓ | spielen | playing catch · werfen | – | 1 | der Ball ✓ sure | coral 41% | 4177 |
+| ✓ | spielen | playing catch · werfen | – | 1 | werfen ✓ sure; der Ball ✓ sure | coral 41% | 4177 |
 
 ## Skipped
 

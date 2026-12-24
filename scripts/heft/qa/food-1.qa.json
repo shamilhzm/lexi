@@ -141,6 +141,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Kirsche",
+     "round": 1,
+     "sha": "26aa95f05a",
+     "withSha": "05eb885754",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two cherries on joined stems, while B is a single apple."
+    },
+    {
      "with": "voc:A1:die Tomate",
      "round": 1,
      "sha": "26aa95f05a",
@@ -595,6 +604,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Würstchen",
+     "round": 1,
+     "sha": "f0713a41fb",
+     "withSha": "66d91c930f",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows thin pink frankfurters with mustard, while B shows thicker grilled sausages."
+    },
+    {
      "with": "voc:A1:grillen",
      "round": 1,
      "sha": "f0713a41fb",
@@ -660,6 +678,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Steak",
+     "round": 1,
+     "sha": "f876715514",
+     "withSha": "9008d6681f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single grilled cut, while B shows an assortment of raw meats."
+    },
     {
      "with": "voc:A1:der Schinken",
      "round": 1,
@@ -775,6 +802,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Mehl",
+     "round": 1,
+     "sha": "c0ddf477d0",
+     "withSha": "8f30822303",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bag marked with a wheat ear, and B shows sugar cubes."
+    },
+    {
      "with": "voc:A1:das Salz",
      "round": 1,
      "sha": "c0ddf477d0",
@@ -808,6 +844,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Pfeffer",
+     "round": 1,
+     "sha": "d8d6541b3a",
+     "withSha": "430f48c914",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pepper mill with peppercorns, and B is a salt shaker with white grains."
+    },
     {
      "with": "voc:A1:der Zucker",
      "round": 1,

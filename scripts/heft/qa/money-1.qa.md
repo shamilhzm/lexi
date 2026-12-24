@@ -17,7 +17,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Kasse | cash register · die Kasse | ✓ | 1 | der Automat ✓ sure; der Kassierer ✓ sure | graphite 72% | 1727 |
 | ✓ | die Dose | can · die Dose | ✓ | 1 | die Flasche ✓ sure | graphite 69% | 741 |
 | ✓ | die Tüte | paper bag · die Tüte | ✓ | 1 | die Tasche ✓ fairly sure | camel 93% | 628 |
-| ✓ | die Schachtel | box · die Kiste | ✓ | 1 | in ✓ fairly sure; auf ✓ fairly sure; das Geschenk ✓ sure | camel 83% | 512 |
+| ✓ | die Schachtel | box · die Kiste | ✓ | 1 | der Karton ✓ fairly sure; in ✓ fairly sure; auf ✓ fairly sure; das Geschenk ✓ sure | camel 83% | 512 |
 | ✓ | die Lebensmittel | groceries · die Lebensmittel | ✓ | 1 | einkaufen ✓ sure | camel 45% | 1436 |
 | ✓ | der Automat | vending machine · der Automat | ✓ | 1 | die Kasse ✓ sure | coral 69% | 1070 |
 | ✓ | der Kiosk | kiosk · der Kiosk | ✓ | 2 | das Geschäft ✓ sure; die Zeitung ✓ sure | camel 84% | 2302 |

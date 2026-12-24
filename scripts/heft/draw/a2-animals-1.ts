@@ -3,7 +3,7 @@
 // one feature that names it (the duck's curled tail, the donkey's ears, the rat's bare
 // tail); a single ringed dot is its eye, as in A1.
 import {
-  P, path, circle, ellipse, rect, pen, pencil, picture, ground, shadow, person, layers3,
+  P, path, circle, ellipse, rect, pen, pencil, picture, ground, shadow, person, layers3, scaled,
 } from '../kit.ts';
 import { chunkOf } from '../chunks.ts';
 
@@ -220,19 +220,28 @@ const tuft = (x: number, y = 176, k = 1) => `M${x - 6 * k} ${y - 9 * k} L${x} ${
 }
 
 {
-  // The insect: a green beetle from above, six jointed legs, feelers, a split back.
-  const SHELL = 'M120 78 C146 78 160 100 160 128 C160 158 142 180 120 180 C98 180 80 158 80 128 C80 100 94 78 120 78 Z';
-  const THORAX = 'M94 90 C96 66 108 58 120 58 C132 58 144 66 146 90 C130 82 110 82 94 90 Z';
-  const HEAD = 'M106 62 C104 46 112 38 120 38 C128 38 136 46 134 62 C128 58 112 58 106 62 Z';
+  // The insects: a page of a field guide, four small ones seen from above, heads up: a
+  // beetle, an ant, a fly and a dragonfly. One alone was named by its species.
+  const SHELL = 'M64 40 C80 40 88 54 88 68 C88 84 78 94 64 94 C50 94 40 84 40 68 C40 54 48 40 64 40 Z';
+  const BHEAD = 'M54 42 C52 30 58 24 64 24 C70 24 76 30 74 42 C68 39 60 39 54 42 Z';
+  const ANT = 'M176 22 C184 22 187 28 187 33 C187 39 182 43 176 43 C170 43 165 39 165 33 C165 28 168 22 176 22 Z M176 45 C182 45 184 51 184 55 C184 61 180 64 176 64 C172 64 168 61 168 55 C168 51 170 45 176 45 Z M176 66 C186 66 191 75 191 82 C191 91 184 96 176 96 C168 96 161 91 161 82 C161 75 166 66 176 66 Z';
+  const FWINGS = 'M56 134 C36 132 14 148 16 164 C22 176 46 162 60 142 Z M72 134 C92 132 114 148 112 164 C106 176 82 162 68 142 Z';
+  const FBODY = 'M64 130 C74 130 78 140 76 154 C74 168 70 176 64 176 C58 176 54 168 52 154 C50 140 54 130 64 130 Z';
+  const EYES = 'M54 112 C46 112 42 122 48 128 C55 133 63 128 62 121 C62 116 59 112 54 112 Z M74 112 C82 112 86 122 80 128 C73 133 65 128 66 121 C66 116 69 112 74 112 Z';
+  const DWINGS = 'M172 128 C154 112 126 108 122 118 C122 128 148 134 172 134 Z M180 128 C198 112 226 108 230 118 C230 128 204 134 180 134 Z M172 138 C152 138 128 148 128 156 C132 166 156 154 173 143 Z M180 138 C200 138 224 148 224 156 C220 166 196 154 179 143 Z';
+  const DBODY = 'M171 134 C171 126 181 126 181 134 C181 148 179 168 176 186 C173 168 171 148 171 134 Z';
   draw('das Insekt', picture(
-    pen(path('M96 84 L70 70 L58 44 M144 84 L170 70 L182 44 M84 118 L56 114 L36 130 M156 118 L184 114 L204 130 M88 148 L62 160 L52 186 M152 148 L178 160 L188 186', { 'stroke-width': 4.5 }),
-      path('M110 44 C104 24 90 16 76 20 M130 44 C136 24 150 16 164 20', { 'stroke-width': 2.6 }),
-      circle(76, 20, 3, { fill: 'paper' }), circle(164, 20, 3, { fill: 'paper' }),
-      path(HEAD, { fill: 'paper' }), path(THORAX, { fill: 'paper' }), path(SHELL, { fill: 'paper' })),
-    pencil(path(SHELL, { fill: P.leaf }), path(`${HEAD} ${THORAX}`, { fill: P.brown })),
-    pen(path(SHELL), path(THORAX), path(HEAD), path('M120 82 V180', { 'stroke-width': 2.2 }),
-      path('M94 108 C90 120 90 134 92 144 M146 108 C150 120 150 134 148 144', fine),
-      circle(111, 50, 2.6, { fill: 'paper', 'stroke-width': 2 }), circle(129, 50, 2.6, { fill: 'paper', 'stroke-width': 2 })),
+    pen(path('M46 52 L32 46 L26 34 M42 68 L26 68 L16 76 M46 82 L32 90 L30 102 M82 52 L96 46 L102 34 M86 68 L102 68 L112 76 M82 82 L96 90 L98 102', { 'stroke-width': 3.5 }),
+      path('M169 50 L154 42 L148 28 M168 55 L150 58 L142 70 M170 60 L156 76 L154 94 M183 50 L198 42 L204 28 M184 55 L202 58 L210 70 M182 60 L196 76 L198 94', { 'stroke-width': 3 }),
+      path('M60 26 C56 16 48 12 42 16 M68 26 C72 16 80 12 86 16 M171 23 L164 14 L152 14 M181 23 L188 14 L200 14', { 'stroke-width': 2.2 }),
+      path('M54 136 L40 130 L34 118 M52 148 L36 148 L24 140 M55 160 L44 168 L42 182 M74 136 L88 130 L94 118 M76 148 L92 148 L104 140 M73 160 L84 168 L86 182', { 'stroke-width': 2.6 }),
+      path(SHELL, { fill: 'paper' }), path(BHEAD, { fill: 'paper' }), path(FBODY, { fill: 'paper' })),
+    pencil(path(SHELL, { fill: P.leaf }), path(`${BHEAD} ${ANT} ${FBODY}`, { fill: P.brown }), path(`${DWINGS} ${FWINGS}`, { fill: P.sky }), path(`${DBODY} ${EYES}`, { fill: P.leaf })),
+    pen(path(SHELL), path('M64 40 V94', { 'stroke-width': 2 }), path(BHEAD), path(ANT), path(FBODY), path(FWINGS, { 'stroke-width': 2 }),
+      path('M55 152 C60 155 68 155 73 152 M56 163 C60 165 68 165 72 163', fine),       path(EYES, { 'stroke-width': 2 })),
+    pen(path(DWINGS, { 'stroke-width': 2 }), path('M168 131 C154 124 140 120 128 120 M184 131 C198 124 212 120 224 120 M168 142 L136 156 M184 142 L216 156', fine),
+      path(DBODY, { 'stroke-width': 2.2 }), path('M172 148 H180 M173 158 H179 M174 168 H178', fine), circle(176, 123, 8, { fill: 'paper', 'stroke-width': 2.2 }),
+      circle(172, 120, 2, { 'stroke-width': 2.4 }), circle(180, 120, 2, { 'stroke-width': 2.4 })),
   ));
 }
 
@@ -257,25 +266,26 @@ const tuft = (x: number, y = 176, k = 1) => `M${x - 6 * k} ${y - 9 * k} L${x} ${
 }
 
 {
-  // The kitten: all head and eyes, lying in a pounce, a paw on a ball of wool.
-  const BODY = 'M42 150 C40 122 62 106 90 112 C104 116 112 126 118 140 L128 170 C132 176 126 176 118 176 L60 176 C48 172 43 162 42 150 Z';
-  const HEAD = 'M82 98 C80 84 84 76 86 70 L84 40 L108 56 C116 54 124 54 132 56 L154 40 L152 70 C158 78 162 90 158 102 C152 120 136 126 118 126 C98 126 84 116 82 98 Z';
-  const EARS = 'M89 64 L88 48 L102 58 Z M149 64 L150 48 L136 58 Z';
-  const TAIL = 'M48 158 C28 156 18 138 24 112 C28 96 42 98 40 110 C36 130 40 142 54 144 Z';
-  const PAW = 'M122 148 C136 142 150 144 160 152 C164 160 156 166 150 164 C140 162 128 164 120 166 Z';
+  // The kitten: tiny beside its mother, who is left as plain ink and looks down at it. All
+  // head, short legs, a thin tail straight up.
+  const MUM = 'M46 176 C24 164 22 126 38 106 C50 90 62 80 66 66 C58 56 58 42 62 34 L62 10 L80 24 C88 22 96 24 102 28 L122 18 L118 40 C124 52 120 66 108 72 C106 76 108 80 110 86 C118 100 118 116 116 130 L116 166 C122 168 126 172 126 176 L102 176 L100 134 C96 144 90 152 84 158 C92 162 100 168 100 176 Z';
+  const MTAIL = 'M46 176 C30 182 10 176 10 162 C10 152 20 150 24 156 C24 164 32 168 42 168';
+  const BODY = 'M160 140 C152 148 150 162 152 170 C150 174 150 178 154 178 L168 178 C170 174 170 170 170 166 L184 166 C184 170 184 176 186 178 L200 178 C204 178 204 174 202 170 C204 160 202 148 194 140 Z';
+  const HEAD = 'M147 116 C146 106 150 100 152 96 L148 70 L168 86 C174 84 182 84 188 86 L208 70 L204 96 C208 102 212 110 210 120 C206 138 194 144 178 144 C162 144 149 134 147 116 Z';
+  const TAIL = 'M198 160 C212 158 214 142 212 124 C211 114 210 108 214 102 C220 98 224 104 221 110 C220 124 226 150 214 164 C210 170 204 170 200 170 Z';
+  const EARS = 'M153 93 L152 79 L163 89 Z M193 89 L204 79 L202 94 Z';
+  const small = (m: string) => scaled(0.8, [190, 179], m);
   draw('das Kätzchen', picture(
-    pen(path(TAIL, { fill: 'paper' }), path(BODY, { fill: 'paper' }), circle(180, 150, 26, { fill: 'paper' })),
-    pencil(path(`${TAIL} ${BODY}`, { fill: P.graphite }), circle(180, 150, 26, { fill: P.coral })),
-    pen(path(TAIL), path(BODY), circle(180, 150, 26),
-      path('M158 138 C172 140 188 152 196 170 M164 130 C180 132 198 144 204 156 M156 154 C168 154 178 164 182 175 M160 164 C166 140 184 128 196 130', thin),
-      path('M202 164 C214 170 206 180 222 176', { 'stroke-width': 2 }),
-      path(PAW, { fill: 'paper' }), path(HEAD, { fill: 'paper' })),
-    pencil(path(HEAD, { fill: P.graphite }), path(PAW, { fill: P.graphite }), path(EARS, { fill: P.coral })),
-    pen(path(HEAD), path(EARS, fine), path(PAW), path('M152 156 L156 162 M145 154 L148 161', fine),
-      circle(104, 90, 6, { fill: 'paper', 'stroke-width': 2 }), circle(136, 90, 6, { fill: 'paper', 'stroke-width': 2 }), circle(105, 91, 2.5, { 'stroke-width': 3 }), circle(135, 91, 2.5, { 'stroke-width': 3 }),
-      path('M116 102 H124 L120 106 Z M120 106 C118 112 113 112 111 110 M120 106 C122 112 127 112 129 110', thin),
-      path('M94 102 L66 98 M94 108 L68 114 M146 102 L174 98 M146 108 L172 114 M116 58 L117 66 M124 58 L123 66', fine),
-      path('M76 176 C74 156 90 146 106 152', thin), ground(20, 222)),
+    pen(path(MTAIL), path(MUM, { fill: 'paper' }), path('M67 17 L68 30 L77 26 M115 24 L108 30 L116 36', thin),
+      path('M84 46 C87 49 91 49 94 47 M104 50 C107 52 110 51 112 48', { 'stroke-width': 2.4 }), path('M102 57 H108 L105 61 Z M105 61 C103 65 99 65 97 63 M105 61 C107 65 110 64 111 62', thin),
+      path('M90 58 L70 56 M90 63 L72 68 M116 58 L132 54 M115 63 L130 68', fine), path('M46 160 C46 138 64 130 80 138 C88 144 90 152 84 158', thin),
+      small(`${path(TAIL, { fill: 'paper' })}${path(BODY, { fill: 'paper' })}${path(HEAD, { fill: 'paper' })}`)),
+    pencil(small(path(`${TAIL} ${BODY} ${HEAD}`, { fill: P.graphite }) + path(EARS, { fill: P.coral }))),
+    pen(small([path(TAIL), path(BODY), path(HEAD), path(EARS, fine),
+      circle(166, 112, 7, { fill: 'paper', 'stroke-width': 2 }), circle(192, 112, 7, { fill: 'paper', 'stroke-width': 2 }), circle(167, 111, 3, { 'stroke-width': 3.4 }), circle(191, 111, 3, { 'stroke-width': 3.4 }),
+      path('M175 124 H183 L179 128 Z M179 128 C178 133 173 133 171 131 M179 128 C180 133 185 133 187 131', thin),
+      path('M158 124 L134 120 M158 129 L136 136 M200 124 L224 120 M200 129 L222 136 M175 88 L176 96 M183 88 L182 96', fine),
+      path('M172 152 V166 M182 152 V166', thin)].join('')), ground(8, 232, 179)),
   ));
 }
 

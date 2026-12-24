@@ -139,6 +139,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Sonnenblume",
+     "round": 1,
+     "sha": "aae943de43",
+     "withSha": "20479c08b3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a large seed disc and many yellow petals, while B is a simple five-petal flower."
+    },
+    {
      "with": "voc:A1:die Rose",
      "round": 1,
      "sha": "aae943de43",
@@ -382,7 +391,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:bellen",
+     "round": 1,
+     "sha": "c70d76bdd3",
+     "withSha": "f7088f0073",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows an open mouth with sound waves, while A is a dog just standing."
+    }
+   ]
   },
   "voc:A1:die Katze": {
    "status": "passed",
@@ -405,7 +424,26 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:das Kätzchen",
+     "round": 1,
+     "sha": "721da0d0b7",
+     "withSha": "f71a8f82d4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a big head, small body and plays with a ball of yarn, while A sits like an adult cat."
+    },
+    {
+     "with": "voc:A2:das Kätzchen",
+     "round": 2,
+     "sha": "721da0d0b7",
+     "withSha": "c5e55fe4a8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single grown cat, while B highlights a small big-eyed kitten beside a faded adult."
+    }
+   ]
   },
   "voc:A1:der Vogel": {
    "status": "passed",
@@ -452,6 +490,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Esel",
+     "round": 1,
+     "sha": "955c7dc9f0",
+     "withSha": "c474af54ac",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has very long ears, a white muzzle and a tufted tail, while A has short ears and a full tail."
+    },
     {
      "with": "voc:A1:reiten",
      "round": 1,

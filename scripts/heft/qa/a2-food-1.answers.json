@@ -1,0 +1,326 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-food-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "05eb885754": "voc:A2:die Kirsche",
+  "09e8514004": "voc:A2:der Schokoladenkuchen",
+  "0f02025ee9": "voc:A2:das Hackfleisch",
+  "11f57b599a": "voc:A2:die Ananas",
+  "18024bcd38": "voc:A2:der Burger",
+  "18e4c2c8b7": "voc:A2:die Brezel",
+  "1efdb91d68": "voc:A2:der Keks",
+  "2070b465d6": "voc:A2:die Torte",
+  "26aa95f05a": "voc:A1:der Apfel",
+  "2f270c8673": "voc:A2:der Pilz",
+  "4c775f46d8": "voc:A2:die Zitrone",
+  "66d91c930f": "voc:A2:das Würstchen",
+  "6a3b79c7e9": "voc:A2:der Toast",
+  "6c037e20cd": "voc:A2:die Pflaume",
+  "7536c1c4a1": "voc:A2:der Kaugummi",
+  "7d6c9098d7": "voc:A2:die Traube",
+  "8390c9aed0": "voc:A2:die Vanille",
+  "9008d6681f": "voc:A2:das Steak",
+  "97ee8ee488": "voc:A2:die Olive",
+  "b0652596bb": "voc:A2:die Pommes",
+  "b6cbabc05e": "voc:A2:die Nuss",
+  "c25211558d": "voc:A2:das Schnitzel",
+  "c28ad1a776": "voc:A1:der Kuchen",
+  "d98f9a18e3": "voc:A2:die Süßigkeit",
+  "dabf144ba3": "voc:A2:das Sandwich",
+  "f0713a41fb": "voc:A1:die Wurst",
+  "f54e97f3f1": "voc:A2:der Pfannkuchen",
+  "f876715514": "voc:A1:das Fleisch"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "05eb885754": {
+     "en": "cherries",
+     "alt": [
+      "cherry",
+      "fruit"
+     ],
+     "de": "die Kirsche"
+    },
+    "11f57b599a": {
+     "en": "pineapple",
+     "alt": [
+      "fruit"
+     ],
+     "de": "die Ananas"
+    },
+    "1efdb91d68": {
+     "en": "cookies",
+     "alt": [
+      "biscuit",
+      "cookie"
+     ],
+     "de": "der Keks"
+    },
+    "4c775f46d8": {
+     "en": "lemon",
+     "alt": [
+      "citrus fruit"
+     ],
+     "de": "die Zitrone"
+    },
+    "7536c1c4a1": {
+     "en": "bubble gum",
+     "alt": [
+      "to blow a bubble",
+      "chewing gum"
+     ],
+     "de": "der Kaugummi"
+    },
+    "8390c9aed0": {
+     "en": "vanilla",
+     "alt": [
+      "vanilla pod",
+      "spice"
+     ],
+     "de": "die Vanille"
+    },
+    "b0652596bb": {
+     "en": "fries",
+     "alt": [
+      "chips",
+      "French fries"
+     ],
+     "de": "die Pommes frites"
+    },
+    "d98f9a18e3": {
+     "en": "sweets",
+     "alt": [
+      "candy",
+      "lollipop"
+     ],
+     "de": "die Süßigkeiten"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "09e8514004": {
+     "en": "cake",
+     "alt": [
+      "slice of cake",
+      "chocolate cake"
+     ],
+     "de": "der Kuchen"
+    },
+    "18024bcd38": {
+     "en": "hamburger",
+     "alt": [
+      "burger"
+     ],
+     "de": "der Hamburger"
+    },
+    "2f270c8673": {
+     "en": "mushroom",
+     "alt": [
+      "porcini"
+     ],
+     "de": "der Pilz"
+    },
+    "66d91c930f": {
+     "en": "sausage",
+     "alt": [
+      "sausages with mustard",
+      "frankfurters"
+     ],
+     "de": "die Wurst"
+    },
+    "6c037e20cd": {
+     "en": "plum",
+     "alt": [
+      "damson"
+     ],
+     "de": "die Pflaume"
+    },
+    "9008d6681f": {
+     "en": "steak",
+     "alt": [
+      "meat",
+      "roast"
+     ],
+     "de": "das Steak"
+    },
+    "b6cbabc05e": {
+     "en": "walnut",
+     "alt": [
+      "nut"
+     ],
+     "de": "die Walnuss"
+    },
+    "dabf144ba3": {
+     "en": "sandwich",
+     "alt": [
+      "club sandwich"
+     ],
+     "de": "das Sandwich"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "0f02025ee9": {
+     "en": "minced meat",
+     "alt": [
+      "ground beef",
+      "noodle bake"
+     ],
+     "de": "das Hackfleisch"
+    },
+    "18e4c2c8b7": {
+     "en": "pretzel",
+     "alt": [
+      "soft pretzel",
+      "pastry"
+     ],
+     "de": "die Brezel"
+    },
+    "2070b465d6": {
+     "en": "cake",
+     "alt": [
+      "gateau",
+      "layer cake"
+     ],
+     "de": "die Torte"
+    },
+    "6a3b79c7e9": {
+     "en": "toast",
+     "alt": [
+      "slice of bread",
+      "toaster"
+     ],
+     "de": "der Toast"
+    },
+    "7d6c9098d7": {
+     "en": "grapes",
+     "alt": [
+      "grape",
+      "bunch of grapes"
+     ],
+     "de": "die Traube"
+    },
+    "97ee8ee488": {
+     "en": "olive",
+     "alt": [
+      "olives",
+      "olive branch"
+     ],
+     "de": "die Olive"
+    },
+    "c25211558d": {
+     "en": "schnitzel",
+     "alt": [
+      "cutlet",
+      "breaded escalope"
+     ],
+     "de": "das Schnitzel"
+    },
+    "f54e97f3f1": {
+     "en": "pancakes",
+     "alt": [
+      "pancake",
+      "stack of pancakes"
+     ],
+     "de": "der Pfannkuchen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "66d91c930f",
+     "B": "f0713a41fb",
+     "reply": {
+      "A": "small sausage, frankfurter (das Würstchen)",
+      "B": "sausage (die Wurst)",
+      "confidence": "fairly sure",
+      "why": "A shows thin pink frankfurters with mustard, while B shows thicker grilled sausages."
+     }
+    },
+    "p2": {
+     "A": "9008d6681f",
+     "B": "c25211558d",
+     "reply": {
+      "A": "steak (das Steak)",
+      "B": "schnitzel, cutlet (das Schnitzel)",
+      "confidence": "sure",
+      "why": "A has grill marks and a pink cut face, while B is a breaded flat piece with lemon."
+     }
+    },
+    "p3": {
+     "A": "9008d6681f",
+     "B": "f876715514",
+     "reply": {
+      "A": "steak (das Steak)",
+      "B": "meat (das Fleisch)",
+      "confidence": "sure",
+      "why": "A is a single grilled cut, while B shows an assortment of raw meats."
+     }
+    },
+    "p4": {
+     "A": "2070b465d6",
+     "B": "c28ad1a776",
+     "reply": {
+      "A": "gateau, layer cake (die Torte)",
+      "B": "cake (der Kuchen)",
+      "confidence": "sure",
+      "why": "A is a decorated layered cake on a stand, while B is a plain sponge cake."
+     }
+    },
+    "p5": {
+     "A": "09e8514004",
+     "B": "2070b465d6",
+     "reply": {
+      "A": "chocolate cake (der Schokoladenkuchen)",
+      "B": "gateau, layer cake (die Torte)",
+      "confidence": "sure",
+      "why": "A is brown with chocolate icing and a chocolate piece on top, while B is a decorated layer cake."
+     }
+    },
+    "p6": {
+     "A": "05eb885754",
+     "B": "6c037e20cd",
+     "reply": {
+      "A": "cherry (die Kirsche)",
+      "B": "plum (die Pflaume)",
+      "confidence": "sure",
+      "why": "A is a pair of red cherries on stems, while B is a blue fruit with a stone."
+     }
+    },
+    "p7": {
+     "A": "05eb885754",
+     "B": "26aa95f05a",
+     "reply": {
+      "A": "cherry (die Kirsche)",
+      "B": "apple (der Apfel)",
+      "confidence": "sure",
+      "why": "A shows two cherries on joined stems, while B is a single apple."
+     }
+    }
+   }
+  }
+ ]
+}

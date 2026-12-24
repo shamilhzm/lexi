@@ -16,7 +16,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Fuß | foot · der Fuß | ✓ | 1 | – | skin2 68% | 928 |
 | ✓ | der Zahn | tooth · der Zahn | ✓ | 1 | der Zahnarzt ✓ sure | sky 62% | 675 |
 | ✓ | das Herz | heart · das Herz | ✓ | 1 | – | brick 100% | 420 |
-| ✓ | der Arzt | doctor · der Arzt | ✓ | 1 | die Ärztin ✓ fairly sure; der Zahnarzt ✓ sure | sky 59% | 1874 |
+| ✓ | der Arzt | doctor · der Arzt | ✓ | 1 | der Tierarzt ✓ sure; die Ärztin ✓ fairly sure; der Zahnarzt ✓ sure | sky 59% | 1874 |
 | ✓ | die Ärztin | doctor · die Ärztin | ✓ | 1 | der Arzt ✓ fairly sure | sky 40% | 2063 |
 | ✓ | der Zahnarzt | dentist · der Zahnarzt | ✓ | 1 | der Arzt ✓ sure; der Zahn ✓ sure | sky 53% | 2627 |
 | ✓ | krank | sick · krank | – | 2 | schlafen ✓ sure | leaf 79% | 1863 |
