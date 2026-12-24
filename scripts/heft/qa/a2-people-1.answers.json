@@ -1,0 +1,321 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-people-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0eb44e864a": "voc:A2:der Dieb",
+  "174787766f": "voc:A2:winken",
+  "2462ee28ae": "voc:A2:stehlen",
+  "255561eb8c": "voc:A2:der Polizist",
+  "2ab72949ce": "voc:A2:fallen",
+  "47e45f4704": "voc:A1:das Fahrrad",
+  "538e7b781b": "voc:A2:der Richter",
+  "53c6be0e25": "voc:A2:schwanger",
+  "5be7046add": "voc:A1:spielen",
+  "6e18eb7e67": "voc:A2:klettern",
+  "905166a2a7": "voc:A2:weinen",
+  "9084848f06": "voc:A2:die Polizistin",
+  "a2eefa4eeb": "voc:A2:der Motorradfahrer",
+  "b6b1c155f7": "voc:A2:das Paar",
+  "b72b01dfd7": "voc:A2:fällen",
+  "c6c46e7c76": "voc:A2:blind",
+  "c87abea5f7": "voc:A2:der Feuerwehrmann",
+  "d26ba1a487": "voc:A2:beten",
+  "da5292e2f9": "voc:A2:küssen",
+  "dd16ebb07a": "voc:A2:der Astronaut",
+  "e99614890a": "voc:A2:werfen",
+  "ea9452f01b": "voc:A2:der Radfahrer",
+  "ec88ee3f5e": "voc:A2:bauen",
+  "eec94eca69": "voc:A2:steigen",
+  "f00056bddf": "voc:A2:stark",
+  "f599097070": "voc:A2:zeigen"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0eb44e864a": {
+     "en": "thief",
+     "alt": [
+      "burglar",
+      "to steal"
+     ],
+     "de": "der Dieb"
+    },
+    "255561eb8c": {
+     "en": "police officer",
+     "alt": [
+      "stop",
+      "policeman"
+     ],
+     "de": "der Polizist"
+    },
+    "53c6be0e25": {
+     "en": "pregnant",
+     "alt": [
+      "pregnant woman",
+      "pregnancy"
+     ],
+     "de": "schwanger"
+    },
+    "a2eefa4eeb": {
+     "en": "motorcycle",
+     "alt": [
+      "motorcyclist",
+      "to ride a motorbike"
+     ],
+     "de": "das Motorrad"
+    },
+    "b72b01dfd7": {
+     "en": "to chop down",
+     "alt": [
+      "to fell a tree",
+      "lumberjack"
+     ],
+     "de": "fällen"
+    },
+    "d26ba1a487": {
+     "en": "to pray",
+     "alt": [
+      "prayer",
+      "to kneel"
+     ],
+     "de": "beten"
+    },
+    "e99614890a": {
+     "en": "to throw",
+     "alt": [
+      "ball",
+      "basketball"
+     ],
+     "de": "werfen"
+    },
+    "eec94eca69": {
+     "en": "to go up",
+     "alt": [
+      "to climb stairs",
+      "stairs"
+     ],
+     "de": "hinaufgehen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "174787766f": {
+     "en": "to wave",
+     "alt": [
+      "hello",
+      "goodbye"
+     ],
+     "de": "winken"
+    },
+    "2ab72949ce": {
+     "en": "to fall",
+     "alt": [
+      "accident",
+      "fall from a ladder"
+     ],
+     "de": "stürzen"
+    },
+    "6e18eb7e67": {
+     "en": "to climb",
+     "alt": [
+      "rock climbing",
+      "climber"
+     ],
+     "de": "klettern"
+    },
+    "9084848f06": {
+     "en": "policewoman",
+     "alt": [
+      "police officer",
+      "traffic police"
+     ],
+     "de": "die Polizistin"
+    },
+    "c6c46e7c76": {
+     "en": "blind",
+     "alt": [
+      "blind person",
+      "white cane"
+     ],
+     "de": "blind"
+    },
+    "da5292e2f9": {
+     "en": "love",
+     "alt": [
+      "couple",
+      "to kiss"
+     ],
+     "de": "die Liebe"
+    },
+    "ea9452f01b": {
+     "en": "bicycle courier",
+     "alt": [
+      "delivery rider",
+      "to cycle"
+     ],
+     "de": "der Fahrradkurier"
+    },
+    "f00056bddf": {
+     "en": "strong",
+     "alt": [
+      "to lift weights",
+      "weightlifter"
+     ],
+     "de": "stark"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "2462ee28ae": {
+     "en": "pickpocket",
+     "alt": [
+      "theft",
+      "to steal"
+     ],
+     "de": "der Taschendieb"
+    },
+    "538e7b781b": {
+     "en": "judge",
+     "alt": [
+      "lawyer",
+      "court"
+     ],
+     "de": "der Richter"
+    },
+    "905166a2a7": {
+     "en": "to cry",
+     "alt": [
+      "sad",
+      "despair"
+     ],
+     "de": "weinen"
+    },
+    "b6b1c155f7": {
+     "en": "couple",
+     "alt": [
+      "love",
+      "in love"
+     ],
+     "de": "das Paar"
+    },
+    "c87abea5f7": {
+     "en": "firefighter",
+     "alt": [
+      "to extinguish",
+      "fire brigade"
+     ],
+     "de": "der Feuerwehrmann"
+    },
+    "dd16ebb07a": {
+     "en": "astronaut",
+     "alt": [
+      "space",
+      "space travel"
+     ],
+     "de": "der Astronaut"
+    },
+    "ec88ee3f5e": {
+     "en": "bricklayer",
+     "alt": [
+      "to build",
+      "construction worker"
+     ],
+     "de": "der Maurer"
+    },
+    "f599097070": {
+     "en": "to point",
+     "alt": [
+      "to show",
+      "star"
+     ],
+     "de": "zeigen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "0eb44e864a",
+     "B": "2462ee28ae",
+     "reply": {
+      "A": "thief (der Dieb)",
+      "B": "to steal (stehlen)",
+      "confidence": "sure",
+      "why": "A shows a masked person running with a loot sack, while B shows the act of taking a wallet from a pocket."
+     }
+    },
+    "p2": {
+     "A": "6e18eb7e67",
+     "B": "eec94eca69",
+     "reply": {
+      "A": "to climb (klettern)",
+      "B": "to ascend, to climb, to rise (steigen)",
+      "confidence": "sure",
+      "why": "A shows climbing a rock wall with hands and feet, while B shows going up stairs with a rising arrow."
+     }
+    },
+    "p3": {
+     "A": "47e45f4704",
+     "B": "ea9452f01b",
+     "reply": {
+      "A": "bicycle (das Fahrrad)",
+      "B": "cyclist (der Radfahrer)",
+      "confidence": "sure",
+      "why": "A is a bicycle alone, while B has a person riding it."
+     }
+    },
+    "p4": {
+     "A": "b6b1c155f7",
+     "B": "da5292e2f9",
+     "reply": {
+      "A": "couple (das Paar)",
+      "B": "to kiss (küssen)",
+      "confidence": "sure",
+      "why": "A shows two people holding hands, while B shows them face to face kissing."
+     }
+    },
+    "p5": {
+     "A": "255561eb8c",
+     "B": "9084848f06",
+     "reply": {
+      "A": "police officer (der Polizist)",
+      "B": "policewoman, police officer (die Polizistin)",
+      "confidence": "sure",
+      "why": "B has long hair and reads as a woman, while A does not."
+     }
+    },
+    "p6": {
+     "A": "5be7046add",
+     "B": "e99614890a",
+     "reply": {
+      "A": "to play (spielen)",
+      "B": "to throw (werfen)",
+      "confidence": "sure",
+      "why": "A shows two children playing ball together, while B shows one person's throwing motion."
+     }
+    }
+   }
+  }
+ ]
+}

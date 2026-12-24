@@ -1,0 +1,415 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-home-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0219515ed0": "voc:A2:die Terrasse",
+  "03efebdef2": "voc:A2:die Badewanne",
+  "092a46227b": "voc:A2:die Steckdose",
+  "0ebe872baa": "voc:A1:der Herd",
+  "140584ff62": "voc:A2:das Handtuch",
+  "1754f60d2b": "voc:A2:die Decke (Bett)",
+  "32864bd9d3": "voc:A2:der Kleiderbügel",
+  "48ca799ba5": "voc:A2:der Keller",
+  "56556d27d9": "voc:A1:der Eimer",
+  "5d6e104a5a": "voc:A1:das Zimmer",
+  "5d870a622c": "voc:A2:die Mülltonne",
+  "5e3caed8ef": "voc:A2:das Wandregal",
+  "613feeec35": "voc:A1:das Regal",
+  "644ac2f745": "voc:A1:der Tisch",
+  "67d2be04ff": "voc:A2:die Haustür",
+  "6a873c7f5b": "voc:A2:der Ofen",
+  "74847b8109": "voc:A2:das Dach",
+  "78d8b38aa8": "voc:A2:die Vase",
+  "7d4772103b": "voc:A2:das Waschbecken",
+  "8b6dbfba80": "voc:A1:die Tür",
+  "925430f09a": "voc:A2:die Heizung",
+  "92f24eb791": "voc:A2:das Wandregal",
+  "98fe603709": "voc:A1:die Uhr",
+  "a3f129a790": "voc:A1:das Sofa",
+  "b23224cec9": "voc:A2:der Mülleimer",
+  "c402dabf5e": "voc:A1:das Bett",
+  "c842ed5833": "voc:A1:das Bad",
+  "c91e327595": "voc:A2:das Schlafzimmer",
+  "c9a2f7f19c": "voc:A1:der Balkon",
+  "cd93dd7bbe": "voc:A2:der Esstisch",
+  "cee3e88270": "voc:A2:das Wohnzimmer",
+  "cee4bb2ac3": "voc:A2:die Garage",
+  "d104bb8904": "voc:A2:die Möbel",
+  "ee537583f1": "voc:A2:der Staubsauger",
+  "f1707db69f": "voc:A2:das Kissen",
+  "f55484d23e": "voc:A2:der Wecker"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0219515ed0": {
+     "en": "terrace",
+     "alt": [
+      "patio",
+      "balcony"
+     ],
+     "de": "die Terrasse"
+    },
+    "140584ff62": {
+     "en": "towel",
+     "alt": [
+      "hand towel",
+      "bath towel"
+     ],
+     "de": "das Handtuch"
+    },
+    "48ca799ba5": {
+     "en": "cellar",
+     "alt": [
+      "basement",
+      "pantry"
+     ],
+     "de": "der Keller"
+    },
+    "67d2be04ff": {
+     "en": "front door",
+     "alt": [
+      "entrance",
+      "door"
+     ],
+     "de": "die Haustür"
+    },
+    "78d8b38aa8": {
+     "en": "vase",
+     "alt": [
+      "flower vase"
+     ],
+     "de": "die Vase"
+    },
+    "b23224cec9": {
+     "en": "trash can",
+     "alt": [
+      "waste bin",
+      "rubbish"
+     ],
+     "de": "der Mülleimer"
+    },
+    "cee3e88270": {
+     "en": "living room",
+     "alt": [
+      "lounge",
+      "sofa"
+     ],
+     "de": "das Wohnzimmer"
+    },
+    "ee537583f1": {
+     "en": "vacuum cleaner",
+     "alt": [
+      "hoover"
+     ],
+     "de": "der Staubsauger"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "03efebdef2": {
+     "en": "bathtub",
+     "alt": [
+      "bath",
+      "tub"
+     ],
+     "de": "die Badewanne"
+    },
+    "1754f60d2b": {
+     "en": "blanket",
+     "alt": [
+      "rug",
+      "carpet"
+     ],
+     "de": "die Decke"
+    },
+    "5d870a622c": {
+     "en": "garbage can",
+     "alt": [
+      "wheelie bin",
+      "trash bin"
+     ],
+     "de": "die Mülltonne"
+    },
+    "6a873c7f5b": {
+     "en": "stove",
+     "alt": [
+      "wood stove",
+      "heating"
+     ],
+     "de": "der Ofen"
+    },
+    "7d4772103b": {
+     "en": "sink",
+     "alt": [
+      "washbasin",
+      "tap"
+     ],
+     "de": "das Waschbecken"
+    },
+    "c91e327595": {
+     "en": "bedroom",
+     "alt": [
+      "night",
+      "bed"
+     ],
+     "de": "das Schlafzimmer"
+    },
+    "cee4bb2ac3": {
+     "en": "garage",
+     "alt": [
+      "car",
+      "garage door"
+     ],
+     "de": "die Garage"
+    },
+    "f1707db69f": {
+     "en": "pillow",
+     "alt": [
+      "cushion"
+     ],
+     "de": "das Kissen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "092a46227b": {
+     "en": "socket",
+     "alt": [
+      "power outlet",
+      "plug socket"
+     ],
+     "de": "die Steckdose"
+    },
+    "32864bd9d3": {
+     "en": "coat hanger",
+     "alt": [
+      "hanger",
+      "clothes hanger"
+     ],
+     "de": "der Kleiderbügel"
+    },
+    "5e3caed8ef": {
+     "en": "shelf",
+     "alt": [
+      "bookshelf",
+      "wall shelf"
+     ],
+     "de": "das Regal"
+    },
+    "74847b8109": {
+     "en": "roof",
+     "alt": [
+      "attic",
+      "dormer window"
+     ],
+     "de": "das Dach"
+    },
+    "925430f09a": {
+     "en": "radiator",
+     "alt": [
+      "heating",
+      "heater"
+     ],
+     "de": "die Heizung"
+    },
+    "cd93dd7bbe": {
+     "en": "dining table",
+     "alt": [
+      "dining room",
+      "dinner table"
+     ],
+     "de": "der Esstisch"
+    },
+    "d104bb8904": {
+     "en": "furniture",
+     "alt": [
+      "furnishings",
+      "living room"
+     ],
+     "de": "die Möbel"
+    },
+    "f55484d23e": {
+     "en": "alarm clock",
+     "alt": [
+      "clock",
+      "to wake up"
+     ],
+     "de": "der Wecker"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "c402dabf5e",
+     "B": "c91e327595",
+     "reply": {
+      "A": "bed (das Bett)",
+      "B": "bedroom (das Schlafzimmer)",
+      "confidence": "sure",
+      "why": "A shows only a bed, while B shows a whole room with window, lamp, nightstand and bed."
+     }
+    },
+    "p2": {
+     "A": "5d6e104a5a",
+     "B": "c91e327595",
+     "reply": {
+      "A": "room (das Zimmer)",
+      "B": "bedroom (das Schlafzimmer)",
+      "confidence": "sure",
+      "why": "A is an empty room, while B is furnished for sleeping."
+     }
+    },
+    "p3": {
+     "A": "a3f129a790",
+     "B": "cee3e88270",
+     "reply": {
+      "A": "sofa, couch (das Sofa)",
+      "B": "living room (das Wohnzimmer)",
+      "confidence": "sure",
+      "why": "A shows just a sofa, while B shows a room with sofa, table, lamp, plant and picture."
+     }
+    },
+    "p4": {
+     "A": "c91e327595",
+     "B": "cee3e88270",
+     "reply": {
+      "A": "bedroom (das Schlafzimmer)",
+      "B": "living room (das Wohnzimmer)",
+      "confidence": "sure",
+      "why": "A has a bed and a moon in the window, while B has a sofa and coffee table."
+     }
+    },
+    "p5": {
+     "A": "03efebdef2",
+     "B": "c842ed5833",
+     "reply": {
+      "A": "bathtub (die Badewanne)",
+      "B": "bathroom (das Bad)",
+      "confidence": "sure",
+      "why": "A shows only a tub, while B shows a tiled wall with tub, sink and mirror."
+     }
+    },
+    "p6": {
+     "A": "98fe603709",
+     "B": "f55484d23e",
+     "reply": {
+      "A": "clock; o'clock (die Uhr)",
+      "B": "alarm clock (der Wecker)",
+      "confidence": "sure",
+      "why": "B has bells and ringing lines, while A is a plain clock."
+     }
+    },
+    "p7": {
+     "A": "5e3caed8ef",
+     "B": "613feeec35",
+     "reply": {
+      "A": "wall shelf (das Wandregal)",
+      "B": "shelf (das Regal)",
+      "confidence": "sure",
+      "why": "A is a board mounted on brackets, while B is a freestanding shelving unit."
+     }
+    },
+    "p8": {
+     "A": "644ac2f745",
+     "B": "cd93dd7bbe",
+     "reply": {
+      "A": "table (der Tisch)",
+      "B": "dining table (der Esstisch)",
+      "confidence": "sure",
+      "why": "B is set with plates, a fruit bowl, chairs and a lamp, while A is a bare table."
+     }
+    },
+    "p9": {
+     "A": "67d2be04ff",
+     "B": "8b6dbfba80",
+     "reply": {
+      "A": "front door (die Haustür)",
+      "B": "door (die Tür)",
+      "confidence": "sure",
+      "why": "A has a porch roof, outdoor lantern, letter slot and potted tree, while B is a plain door."
+     }
+    },
+    "p10": {
+     "A": "5d870a622c",
+     "B": "b23224cec9",
+     "reply": {
+      "A": "wheelie bin (die Mülltonne)",
+      "B": "rubbish bin, trash can (der Mülleimer)",
+      "confidence": "sure",
+      "why": "A is a large bin on wheels, while B is a small pedal bin with paper being tossed in."
+     }
+    },
+    "p11": {
+     "A": "56556d27d9",
+     "B": "b23224cec9",
+     "reply": {
+      "A": "bucket (der Eimer)",
+      "B": "rubbish bin, trash can (der Mülleimer)",
+      "confidence": "sure",
+      "why": "A is a handled pail of water, while B is a pedal bin receiving rubbish."
+     }
+    },
+    "p12": {
+     "A": "0219515ed0",
+     "B": "c9a2f7f19c",
+     "reply": {
+      "A": "terrace (die Terrasse)",
+      "B": "balcony (der Balkon)",
+      "confidence": "sure",
+      "why": "A is a paved ground-level area with parasol and table, while B is a railed platform projecting from a wall."
+     }
+    },
+    "p13": {
+     "A": "0ebe872baa",
+     "B": "6a873c7f5b",
+     "reply": {
+      "A": "stove, cooker (der Herd)",
+      "B": "oven; stove (der Ofen)",
+      "confidence": "sure",
+      "why": "A is a kitchen cooker with hobs and a pot, while B is a wood-burning stove with flames and logs."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "92f24eb791": {
+     "en": "shelf",
+     "alt": [
+      "shelves",
+      "wall shelf"
+     ],
+     "de": "das Regal"
+    }
+   }
+  }
+ ]
+}

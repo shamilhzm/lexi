@@ -1,0 +1,281 @@
+{
+ "_rule": "Fixed before drawing and before the blind test, from each card's en and syn, with plain variants. A picture passes when the tester's first English answer or its German answer names the card's meaning (any inflection; a phrase passes when it contains the term). The article is recorded, not scored. Alternates never count. Words that are other cards (burglar, robber, Einbrecher, Räuber, stürzen) are not accepted. 'climb' alone is klettern's answer and not steigen's, though steigen's card also reads 'to climb': the two are a pair.",
+ "voc:A2:der Dieb": {
+  "en": [
+   "thief",
+   "thieves"
+  ],
+  "de": [
+   "Dieb"
+  ]
+ },
+ "voc:A2:stehlen": {
+  "en": [
+   "steal",
+   "stealing",
+   "to steal",
+   "pickpocketing",
+   "pickpocket"
+  ],
+  "de": [
+   "stehlen",
+   "klauen",
+   "entwenden"
+  ]
+ },
+ "voc:A2:klettern": {
+  "en": [
+   "climb",
+   "climbing",
+   "rock climbing",
+   "to climb"
+  ],
+  "de": [
+   "klettern"
+  ]
+ },
+ "voc:A2:steigen": {
+  "en": [
+   "ascend",
+   "ascending",
+   "rise",
+   "go up",
+   "going up",
+   "climb stairs",
+   "climbing stairs",
+   "climbing the stairs",
+   "walking up stairs",
+   "walking upstairs",
+   "go upstairs"
+  ],
+  "de": [
+   "steigen",
+   "Treppensteigen",
+   "hinaufsteigen"
+  ]
+ },
+ "voc:A2:fallen": {
+  "en": [
+   "fall",
+   "falling",
+   "to fall"
+  ],
+  "de": [
+   "fallen",
+   "hinfallen"
+  ]
+ },
+ "voc:A2:fällen": {
+  "en": [
+   "fell",
+   "felling",
+   "cut down",
+   "cutting down",
+   "chop down",
+   "chopping down",
+   "felling a tree",
+   "cutting down a tree"
+  ],
+  "de": [
+   "fällen",
+   "Baum fällen"
+  ]
+ },
+ "voc:A2:bauen": {
+  "en": [
+   "build",
+   "building",
+   "to build",
+   "construct",
+   "constructing",
+   "bricklaying"
+  ],
+  "de": [
+   "bauen"
+  ]
+ },
+ "voc:A2:werfen": {
+  "en": [
+   "throw",
+   "throwing",
+   "to throw"
+  ],
+  "de": [
+   "werfen"
+  ]
+ },
+ "voc:A2:winken": {
+  "en": [
+   "wave",
+   "waving",
+   "to wave"
+  ],
+  "de": [
+   "winken"
+  ]
+ },
+ "voc:A2:zeigen": {
+  "en": [
+   "point",
+   "pointing",
+   "show",
+   "showing",
+   "to point"
+  ],
+  "de": [
+   "zeigen",
+   "weisen"
+  ]
+ },
+ "voc:A2:beten": {
+  "en": [
+   "pray",
+   "praying",
+   "prayer",
+   "to pray"
+  ],
+  "de": [
+   "beten"
+  ]
+ },
+ "voc:A2:küssen": {
+  "en": [
+   "kiss",
+   "kissing",
+   "to kiss"
+  ],
+  "de": [
+   "küssen",
+   "Kuss"
+  ]
+ },
+ "voc:A2:das Paar": {
+  "en": [
+   "couple",
+   "a couple"
+  ],
+  "de": [
+   "Paar"
+  ]
+ },
+ "voc:A2:weinen": {
+  "en": [
+   "cry",
+   "crying",
+   "to cry",
+   "weep",
+   "weeping"
+  ],
+  "de": [
+   "weinen",
+   "heulen",
+   "flennen"
+  ]
+ },
+ "voc:A2:der Radfahrer": {
+  "en": [
+   "cyclist",
+   "bicyclist",
+   "bike rider"
+  ],
+  "de": [
+   "Radfahrer",
+   "Fahrradfahrer",
+   "Radler"
+  ]
+ },
+ "voc:A2:der Motorradfahrer": {
+  "en": [
+   "motorcyclist",
+   "biker",
+   "motorcycle rider",
+   "motorbike rider"
+  ],
+  "de": [
+   "Motorradfahrer",
+   "Biker"
+  ]
+ },
+ "voc:A2:stark": {
+  "en": [
+   "strong",
+   "strength"
+  ],
+  "de": [
+   "stark"
+  ]
+ },
+ "voc:A2:der Astronaut": {
+  "en": [
+   "astronaut",
+   "cosmonaut",
+   "spaceman"
+  ],
+  "de": [
+   "Astronaut",
+   "Kosmonaut",
+   "Raumfahrer"
+  ]
+ },
+ "voc:A2:der Feuerwehrmann": {
+  "en": [
+   "firefighter",
+   "fireman"
+  ],
+  "de": [
+   "Feuerwehrmann"
+  ]
+ },
+ "voc:A2:die Polizistin": {
+  "en": [
+   "policewoman",
+   "female police officer",
+   "woman police officer"
+  ],
+  "de": [
+   "Polizistin"
+  ]
+ },
+ "voc:A2:der Polizist": {
+  "en": [
+   "police officer",
+   "policeman",
+   "cop"
+  ],
+  "de": [
+   "Polizist"
+  ]
+ },
+ "voc:A2:der Richter": {
+  "en": [
+   "judge"
+  ],
+  "de": [
+   "Richter"
+  ]
+ },
+ "voc:A2:schwanger": {
+  "en": [
+   "pregnant",
+   "pregnancy",
+   "pregnant woman"
+  ],
+  "de": [
+   "schwanger",
+   "Schwangere"
+  ]
+ },
+ "voc:A2:blind": {
+  "en": [
+   "blind",
+   "blind person",
+   "blind man",
+   "blind woman"
+  ],
+  "de": [
+   "blind",
+   "Blinder",
+   "Blinde"
+  ]
+ }
+}
