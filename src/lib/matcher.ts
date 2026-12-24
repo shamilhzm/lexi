@@ -84,6 +84,10 @@ const SUBORDINATOR = new Set(['dass', 'weil', 'wenn', 'ob', 'als', 'bis', 'obwoh
 const NO_SLOTS: ReadonlySet<string> = new Set();
 /** A separable reading of a stem: the card, and the particle that must land. */
 type SepEntry = { word: Word; particle: string };
+/** Adjectives that become a noun without an ending: languages (*mein Deutsch*),
+ *  colours (*das Rot*, *ein helles Mintgrün*) and the school grades (*ein
+ *  Befriedigend*). The card is the right reading of these; of no other. */
+const BARE_NOMINAL = /(?:deutsch|isch|rot|blau|grün|gelb|schwarz|weiß|braun|grau|rosa|lila|pink|beige|orange|türkis|violett|befriedigend|ausreichend|mangelhaft|ungenügend)$/;
 /** Words that join two clauses without a comma, each with its own verb. */
 const COORDINATOR = new Set(['und', 'oder', 'aber', 'sondern', 'denn']);
 /** What stands between *von* and the word that closes a circumposition: *von
@@ -1155,6 +1159,22 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         }
         if (isHeadword || !singular) return noun;
       }
+    }
+    // 4b′. A capitalised adjective with no ending, after a determiner, is not the
+    //    adjective *(2026-12-22)*: a nominalised one declines (*der Alte*, *das
+    //    Neue*), so *das Elend*, *das Reich*, *ein hohes Gut* are nouns of their
+    //    own, and with no card for them they read as nothing. A noun straight
+    //    after makes it part of a name (*die Smart City*).
+    if (direct && direct.pos === 'adjective' && pos > 0 && tok[0] !== tok[0].toLowerCase()
+      && lc === stripArticle(direct.term).toLowerCase() && !lc.endsWith('e') && !BARE_NOMINAL.test(lc)
+      && !(next && !nextBound && next[0] !== next[0].toLowerCase())) {
+      const isAdjective = (t: string) => index.get(t)?.pos === 'adjective' || !!deinflectAdjective(t);
+      // *unsagbares Elend* needs no article; otherwise walk back over the
+      // adjectives to a determiner (*ein hohes Gut*).
+      const last = before[before.length - 1] ?? '';
+      let k = before.length - 1;
+      while (k >= 0 && k >= before.length - 3 && !DET_GENDER.has(before[k]) && isAdjective(before[k])) k--;
+      if ((last.endsWith('es') && isAdjective(last)) || DET_GENDER.has(before[k] ?? '')) return null;
     }
     // 4c. And the lowercase half *(2026-10-16)*: a lowercase token is never a noun.
     //    Adjectival nouns index their own stem — *der/die Jugendliche* owns

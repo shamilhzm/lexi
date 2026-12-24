@@ -5792,7 +5792,7 @@ Unter=unter	seiner	Herrschaft=die Herrschaft	ging=gehen	es=es	dem	Land=das Land	
 Die	Herrschaft=die Herrschaft	des	Königs=der König	dauerte=dauern	vierzig=vierzig	Jahre=das Jahr
 Jede	Herrschaft=die Herrschaft	braucht=brauchen	am	Ende=das Ende	die	Zustimmung=die Zustimmung	der	Beherrschten=beherrschen
 Die	Herrschaft=die Herrschaft	versammelte=versammeln	sich=sich	im	Palast=der Palast
-Unter=unter	seiner	Herrschaft=die Herrschaft	verdoppelte=verdoppeln	sich=sich	das	Reich=reich
+Unter=unter	seiner	Herrschaft=die Herrschaft	verdoppelte=verdoppeln	sich=sich	das	Reich
 Die	Entscheidung=die Entscheidung	wurde=werden	demokratisch=demokratisch	getroffen=treffen
 In=in	einem	demokratischen=demokratisch	Land=das Land	wählt=wählen	das	Volk=das Volk	die	Regierung=die Regierung
 Demokratische=demokratisch	Werte=der Wert	müssen=müssen	immer=immer	wieder=wieder	verteidigt=verteidigen	werden=werden
@@ -6018,7 +6018,7 @@ Ich=ich	mache=machen	gerade=gerade	einen	Onlinekurs=der Onlinekurs	in=in	Deutsch
 Ein	Onlinekurs=der Onlinekurs	ist=sein	flexibel=flexibel	aber=aber	verlangt=verlangen	Disziplin=die Disziplin
 Onlinekurse=der Onlinekurs	können=können	den	persönlichen=persönlich	Austausch=der Austausch	nur=nur	teilweise=teilweise	ersetzen=ersetzen
 Ich=ich	genieße=genießen	die	Freiheit=die Freiheit	selbst=selbst	zu=zu	entscheiden=entscheiden
-Meinungsfreiheit=die Meinungsfreiheit	ist=sein	ein	hohes=hoch	Gut=gut
+Meinungsfreiheit=die Meinungsfreiheit	ist=sein	ein	hohes=hoch	Gut
 Die	Freiheit=die Freiheit	des	Einzelnen=der Einzelne	endet=enden	dort=dort	wo=wo	die	des	anderen	beginnt=beginnen
 Das	Hochwasser=das Hochwasser	war=sein	eine	echte=echt	Katastrophe=die Katastrophe
 Nach=nach	der	Katastrophe=die Katastrophe	halfen=helfen	viele=viel	Freiwillige=freiwillig
@@ -7316,7 +7316,7 @@ Den	Schlüssel=der Schlüssel	habe=haben	ich=ich	im	Fundbüro=das Fundbüro	abge
 Frag=fragen	im	Fundbüro=das Fundbüro	nach=nach	deinem	Regenschirm=der Regenschirm
 Sie=sie	erstattete=erstatten	Anzeige=die Anzeige	gegen=gegen	den	Dieb=der Dieb
 Wenn=wenn	dir=dir	etwas=etwas	gestohlen=stehlen	wird=werden	solltest=sollen	du=du	Anzeige=die Anzeige	erstatten=erstatten
-Freiheit=die Freiheit	ist=sein	ein	hohes=hoch	Gut=gut
+Freiheit=die Freiheit	ist=sein	ein	hohes=hoch	Gut
 Viele=viel	Menschen=der Mensch	kämpfen=kämpfen	für=für	ihre	Freiheit=die Freiheit
 Ich=ich	bitte=bitten um + A	um=um	eine	Auskunft=die Auskunft
 Darf=dürfen	ich=ich	Sie=sie	um=um	Hilfe=die Hilfe	bitten=bitten um + A
@@ -8495,7 +8495,7 @@ Der	Aufsatz=der Aufsatz	gliedert=gliedern	sich=sich	in=in	Einleitung=die Einleit
 Sie=sie	fasste=zusammenfassen	die	Debatte=die Debatte	in=in	zwei=zwei	prägnanten=prägnant	Sätzen=der Satz	zusammen=zusammenfassen
 Der	Titel=der Titel	ist=sein	prägnant=prägnant	und=und	bleibt=bleiben	im	Gedächtnis=das Gedächtnis
 Kant	fragte=fragen	was=was	die	Vernunft=die Vernunft	aus=aus	eigener=eigen	Kraft=die Kraft	erkennen=erkennen	kann=können
-Am	Ende=das Ende	siegte=siegen	die	Vernunft=die Vernunft	über=über	den	Stolz=stolz
+Am	Ende=das Ende	siegte=siegen	die	Vernunft=die Vernunft	über=über	den	Stolz
 Wie=wie	Bewusstsein=das Bewusstsein	entsteht=entstehen	ist=sein	bis=bis	heute=heute	ungeklärt=ungeklärt
 Nach=nach	dem	Sturz=der Sturz	erlangte=erlangen	er=er	das	Bewusstsein=das Bewusstsein	rasch=rasch	wieder=wieder
 Heidegger	machte=machen	das	Dasein=das Dasein	zum	Grundbegriff~der Begriff	seiner	Philosophie=die Philosophie
@@ -10278,7 +10278,7 @@ Hoffnungsvoll=hoffnungsvoll	wartete=warten auf + A	sie=sie	auf=auf	die	Nachricht
 Eine	Depression=die Depression	ist=sein	eine	ernste=ernst	Krankheit=die Krankheit
 Er=er	leidet=leiden	seit=seit	Jahren=das Jahr	an=an	einer	Depression=die Depression
 Nach=nach	dem	Marathon=der Marathon	fiel=umfallen	er=er	vor=vor	Erschöpfung=die Erschöpfung	um=umfallen
-Denkt=denken an + A	nicht=nicht	an=an	Hunger=der Hunger	oder=oder	Erschöpfung=die Erschöpfung	Denkt=denken an + A	nur=nur	an=an	das	großartige=großartig	Deutsche=deutsch	Reich=reich	Das	preußische	Volk=das Volk	erwartet=erwarten	einen	unvergleichlichen=unvergleichlich	Sieg=der Sieg	Für=für	den	Kaiser=der Kaiser
+Denkt=denken an + A	nicht=nicht	an=an	Hunger=der Hunger	oder=oder	Erschöpfung=die Erschöpfung	Denkt=denken an + A	nur=nur	an=an	das	großartige=großartig	Deutsche=deutsch	Reich	Das	preußische	Volk=das Volk	erwartet=erwarten	einen	unvergleichlichen=unvergleichlich	Sieg=der Sieg	Für=für	den	Kaiser=der Kaiser
 Der	Unfall=der Unfall	war=sein	für=für	ihn=ihn	ein	schweres=schwer	Trauma=das Trauma
 In=in	der	ersten=erste	Phase=die Phase	war=sein	das	Fernsehen=das Fernsehen	vor=vor	allem=alle	dazu=dazu	da=da	das	Trauma=das Trauma	des	Zweiten=zweite	Weltkrieges=der Weltkrieg	aufzuarbeiten
 Er=er	macht=machen	eine	Therapie=die Therapie	gegen=gegen	seine	Rückenschmerzen~der Schmerz
@@ -15402,7 +15402,7 @@ Kartoffeln=die Kartoffel	sind=sein	sehr=sehr	preiswert=preiswert
 Kennst=kennen	du=du	preiswerte=preiswert	Geschäfte=das Geschäft
 Hast=haben	du=du	Rotwein=der Rotwein
 Ich=ich	mag=mögen	Rotwein=der Rotwein
-Drittes=dritte	Spiel=das Spiel	drittes=dritte	Unentschieden=unentschieden	Carlsen	Nepo	Morgen=morgen	ist=sein	Ruhetag=der Ruhetag
+Drittes=dritte	Spiel=das Spiel	drittes=dritte	Unentschieden	Carlsen	Nepo	Morgen=morgen	ist=sein	Ruhetag=der Ruhetag
 Masuda	Tadasu	wohnt=wohnen	im	japanischen=japanisch	Kōbe	Um=um	seiner	Leber=die Leber	einen	Ruhetag=der Ruhetag	zu=zu	gönnen=gönnen	trinkt=trinken	er=er	alkoholarmes	Bier=das Bier
 Wirf=werfen	dich=dich	in=in	Schale=die Schale
 Werft=werfen	euch=euch	in=in	Schale=die Schale
@@ -18420,7 +18420,7 @@ Viele=viel	Familien=die Familie	spüren=spüren	den	Preisanstieg=der Preisanstie
 Der	Preisträger=der Preisträger	bekommt=bekommen	zehntausend	Euro=der Euro
 Sie=sie	ist=sein	die	jüngste=jung	Preisträgerin=der Preisträger	aller=alle	Zeiten=die Zeit
 Die	Teilnahme=die Teilnahme	am	Kurs=der Kurs	ist=sein	optional=optional
-Das	Navi=das Navi	gibt=geben	es=es gibt + A	als=als	optionales=optional	Extra=extra
+Das	Navi=das Navi	gibt=geben	es=es gibt + A	als=als	optionales=optional	Extra
 Das	Team=das Team	arbeitet=arbeiten	agil=agil	in=in	kurzen=kurz	Sprints=der Sprint
 Für=für	ihr=ihr	Alter=das Alter	ist=sein	sie=sie	noch=noch	sehr=sehr	agil=agil
 Zur	Identifikation=die Identifikation	brauchen=brauchen	wir=wir	Ihren	Ausweis=der Ausweis
@@ -21596,7 +21596,7 @@ Das	Licht=das Licht	im	Hausflur=der Hausflur	ist=sein	kaputt=kaputt
 Damit=damit	erübrigt=sich erübrigen	sich=sich	die	Frage=die Frage
 Ein	weiterer=weit	Termin=der Termin	erübrigt=sich erübrigen	sich=sich
 Ich=ich	war=sein	unsagbar=unsagbar	müde=müde
-Die	Menschen=der Mensch	haben=haben	unsagbares=unsagbar	Leid=leid	erlebt=erleben
+Die	Menschen=der Mensch	haben=haben	unsagbares=unsagbar	Leid	erlebt=erleben
 Er=er	hat=haben	kein=kein	Schamgefühl=das Schamgefühl
 Das	Schamgefühl=das Schamgefühl	ist=sein	in=in	jeder=jeder	Kultur=die Kultur	anders=anders
 Zur	Belustigung=die Belustigung	der	Gäste=der Gast	tanzte=tanzen	er=er

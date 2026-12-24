@@ -17,3 +17,27 @@ describe('mehrere takes its cases', () => {
     }
   });
 });
+
+describe('a bare adjective at a capital after a determiner is a noun', () => {
+  const m = buildMatcher([
+    w('elend', 'adjective'), w('reich', 'adjective'), w('gut', 'adjective'), w('hoch', 'adjective'),
+    w('rot', 'adjective'), w('deutsch', 'adjective'), w('neu', 'adjective'), w('alt', 'adjective'),
+    w('zweite', 'adjective'), w('unsagbar', 'adjective'),
+  ]);
+  it('reads nothing where no noun is carded, rather than the adjective', () => {
+    expect(read(m, 'Das Elend ist groß.', 'Elend')).toBeNull();
+    expect(read(m, 'Unter ihm wuchs das Reich.', 'Reich')).toBeNull();
+    expect(read(m, 'Freiheit ist ein hohes Gut.', 'Gut')).toBeNull();
+    expect(read(m, 'Sie haben unsagbares Elend erlebt.', 'Elend')).toBeNull();
+  });
+  it('keeps the adjective where the capital is a nominalised form of it', () => {
+    expect(read(m, 'Ich habe etwas Neues.', 'Neues')).toBe('neu');
+    expect(read(m, 'Das ist der Alte.', 'Alte')).toBe('alt');
+    expect(read(m, 'Das Rot ist zu hell.', 'Rot')).toBe('rot');
+    expect(read(m, 'Sein Deutsch ist gut.', 'Deutsch')).toBe('deutsch');
+    expect(read(m, 'Die Kluft zwischen Arm und Reich wächst.', 'Reich')).toBe('reich');
+    expect(read(m, 'Der Zweite Weltkrieg endete.', 'Zweite')).toBe('zweite');
+    expect(read(m, 'Das Elend ist groß.', 'groß')).toBeNull();
+    expect(read(m, 'Er lebt elend.', 'elend')).toBe('elend');
+  });
+});
