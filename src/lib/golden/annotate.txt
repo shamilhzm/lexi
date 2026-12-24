@@ -2507,7 +2507,7 @@ Ich=ich	träume=träumen	von=von	einer	Reise=die Reise
 Heute=heute	Nacht=die Nacht	habe=haben	ich=ich	schlecht=schlecht	geträumt=träumen
 Wer=wer	große=groß	Ziele=das Ziel	erreichen=erreichen	will=wollen	muss=müssen	zuerst=zuerst	träumen=träumen	dürfen=dürfen
 Ich=ich	möchte=mögen	das	neue=neu	Rezept=das Rezept	ausprobieren=ausprobieren
-Probier=ausprobieren	die	App=die App	einfach=einfach	mal=ausmalen	aus=ausmalen
+Probier=ausprobieren	die	App=die App	einfach=einfach	mal=mal	aus=ausprobieren
 Man=man	muss=müssen	vieles=viel	ausprobieren=ausprobieren	um=um	seinen	Weg=der Weg	zu=zu	finden=finden
 Ich=ich	möchte=mögen	ein	neues=neu	Hobby=das Hobby	ausprobieren=ausprobieren
 Ich=ich	probiere=ausprobieren	gerne=gerne	neue=neu	Restaurants=das Restaurant	aus=ausprobieren

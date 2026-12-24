@@ -82,6 +82,10 @@ const SUBORDINATOR = new Set(['dass', 'weil', 'wenn', 'ob', 'als', 'bis', 'obwoh
   'bevor', 'während', 'sodass', 'falls', 'seit', 'seitdem', 'sobald', 'solange', 'indem', 'da', 'wo',
   'wie', 'was', 'warum', 'wann', 'wer', 'wen', 'wem', 'ehe', 'sofern', 'soweit', 'zumal']);
 const NO_SLOTS: ReadonlySet<string> = new Set();
+/** A separable reading of a stem: the card, and the particle that must land. */
+type SepEntry = { word: Word; particle: string };
+/** Words that join two clauses without a comma, each with its own verb. */
+const COORDINATOR = new Set(['und', 'oder', 'aber', 'sondern', 'denn']);
 /** Marks a particle slot written with a capital: inside a sentence that is a noun. */
 const CAP = '^';
 /** A separable verb's particle closes this clause. A capital inside the sentence is a
@@ -423,7 +427,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   // Separable verbs, keyed by the *stem* token with the particle recorded beside it.
   // `conjugate('anrufen')` yields "rufe an" — a two-token string that single-token
   // lookup could never reach, which is why every separable verb missed entirely.
-  const sepIndex = new Map<string, { word: Word; particle: string }[]>();
+  const sepIndex = new Map<string, SepEntry[]>();
   /** Every particle a separable verb was indexed with — *los*, *teil*, *fest* —
    *  seeded with the noun-spelled ones whose verbs reach the corpus only as
    *  pattern cards (*teilnehmen an + D*), which `addSep` never sees. */
@@ -1006,7 +1010,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     perfekt = false,
     /** Punctuation stands between the token and `next` (a comma, colon, dash): the
      *  token ends its clause, so `next` is not the noun it determines (rule 4h). */
-    nextBound = false): Word | null => {
+    nextBound = false,
+    /** True for a separable reading whose particle this clause has already given
+     *  away, or cannot give (rule 2). */
+    barred: (e: SepEntry) => boolean = () => false): Word | null => {
     const lc = tok.toLowerCase();
 
     // 1. A governed verb, when the preposition the card teaches is really in the
@@ -1058,7 +1065,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       // At the **end of the clause**, not merely later in it: *«Er geht mit dem
       // Hund spazieren»* has a `mit` after `geht` and no *mitgehen* — the
       // preposition opens a phrase, the particle closes the clause (2026-10-17).
-      const hit = sep.find((e) => landed(slots, e.particle, e.word));
+      const hit = sep.find((e) => landed(slots, e.particle, e.word) && !barred(e));
       if (hit) { if (out) out.particle = hit.particle; return hit.word; }
     }
 
@@ -1347,7 +1354,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     if (lc.includes('ss')) {
       for (const alt of [tok.replace(/ss/g, 'ß'), tok.replace('ss', 'ß'), tok.replace(/ss(?!.*ss)/, 'ß')]) {
         if (alt === tok) continue;
-        const hit = matchWord(alt, after, prev, pos, before, out, next, slots, perfekt, nextBound);
+        const hit = matchWord(alt, after, prev, pos, before, out, next, slots, perfekt, nextBound, barred);
         if (hit) return hit;
       }
     }
@@ -1397,6 +1404,12 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     return null;
   }
 
+  /** Is `lc` also spelled like a word that is no verb: *gleich*, *besser*, *leere*?
+   *  A noun does not count, because a lowercase token is never one. */
+  const alsoNoVerb = (lc: string): boolean => {
+    const head = plainHead.get(lc) ?? index.get(lc);
+    return (!!head && head.pos !== 'noun' && !isVerbCard(head)) || !!deinflectAdjective(lc);
+  };
   const annotate = (raw: string): Segment[] => {
     const text = cleanPaste(raw);
     // Two passes, because a separable verb cannot be resolved from its own token:
@@ -1505,11 +1518,28 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         const t = toks[j].text;
         slots.add(t[0] !== t[0].toLowerCase() ? CAP + t.toLowerCase() : t.toLowerCase());
       }
+      // A particle has one verb. Where another word in the clause can take it and
+      // can only be a verb, an adverb or adjective spelled like a stem leaves it
+      // to that word: *fängt gleich an* is `anfangen`, and *gleich* is no form of
+      // `angleichen` (2026-12-22). The other word must take the same particle, so
+      // *komm, halt dich fest* keeps `festhalten` beside *komm*. The search stops
+      // at a conjunction, whose other side has a verb of its own.
+      const takenElsewhere = (particle: string): boolean => {
+        for (const step of [-1, 1]) {
+          for (let k = i + step; k >= cStart[i] && k < Math.min(cEnd[i], i + 1 + REACH); k += step) {
+            if (COORDINATOR.has(lower[k])) break;
+            if (k !== sStart[k] && toks[k].text[0] !== lower[k][0]) continue;
+            if (!alsoNoVerb(lower[k]) && sepIndex.get(lower[k])?.some((e) => e.particle === particle)) return true;
+          }
+        }
+        return false;
+      };
+      const barred = (e: SepEntry): boolean => alsoNoVerb(lower[i]) && takenElsewhere(e.particle);
       const own = claimed.get(i);
       const head = heads.get(i);
       const perfekt = (closes(i, ce) && lower.slice(cStart[i], i).some((t) => HABEN.has(t)))
         || (i + 1 < ce && HABEN.has(lower[i + 1]) && closes(i + 1, ce));
-      const w = head ?? own ?? (tok.length >= 2 ? matchWord(tok, after, prev, posInSentence, before, prov, next, slots, perfekt, i + 1 < toks.length && clauseB[i + 1]) : null);
+      const w = head ?? own ?? (tok.length >= 2 ? matchWord(tok, after, prev, posInSentence, before, prov, next, slots, perfekt, i + 1 < toks.length && clauseB[i + 1], barred) : null);
       // The particle the verb was matched on is the verb's too: the slot it landed
       // in, the first one that spells it.
       if (w && prov.particle) {
