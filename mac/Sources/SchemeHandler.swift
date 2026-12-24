@@ -68,6 +68,7 @@ final class SchemeHandler: NSObject, WKURLSchemeHandler {
         case "txt", "md": return "text/plain; charset=utf-8"
         case "xml": return "application/xml"
         case "wasm": return "application/wasm"
+        case "mp3": return "audio/mpeg"
         case "ics": return "text/calendar; charset=utf-8"
         default: return "application/octet-stream"
         }

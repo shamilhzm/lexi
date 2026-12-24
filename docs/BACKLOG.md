@@ -3,6 +3,7 @@
 ## Contents
 
 - [Triage — 2026-12-14](#triage--2026-12-14)
+- [A human voice — open work](#a-human-voice--open-work-2026-12-22)
 - [Found while closing tier 1 — 2026-12-14](#found-while-closing-tier-1--2026-12-14)
 - [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
 - [Die Welt heute — open work](#die-welt-heute--open-work-2026-12-12)
@@ -82,8 +83,9 @@
 >   Türsteher's five decisions; ten learners and an opt-in "send my week". On the owner's
 >   own devices: storage durability, the page translator, the offline chapter in flight
 >   mode, a Mac reminder arriving, and revoking any key ever pasted into Lexi or a chat.
-> - **Blocked:** on an open German voice (every Hören, clip and walk-mode item, paper 2's
->   Hören, the heard log); on a fluent German reader (the serial); on the owner's own
+> - **Blocked:** on an open German voice for sentences (every Hören, clip and walk-mode
+>   item, paper 2's Hören, the heard log; a single word is said by a person since
+>   2026-12-22, *A human voice*, below); on a fluent German reader (the serial); on the owner's own
 >   decisions (the quiz widget and the iOS widget on the Türsteher, canonical URLs on the
 >   domain, E2EE sync on accounts, the Germanist's drills on *Focus*, the trail slices on
 >   Trails); on learners who are not the owner (implicit credit, the efficacy note); on a
@@ -93,6 +95,43 @@
 >   leftovers, Hören's and walk mode's own items, the Prototype Fund (closed 30 Nov 2026),
 >   the relay (VISION 3b, moot since 2026-12-12), and four stale numbers (the 706 KB
 >   bundle, the ~1,000 missing words, the 8 validate warnings, the 18.4 MB shards).
+>
+> ---
+>
+> ## A human voice — open work *(2026-12-22)*
+>
+> *A press plays a person saying the word, at A1 (VISION, *A human voice for single words*;
+> CHANGELOG 2026-12-25). Built on the branch `voice/a1-recordings`.*
+>
+> 1. **Owner: ship or hold.** Nothing is pushed. · XS
+> 2. **Owner, on your own iPhone, with your own ears.** Is the sound good enough to learn
+>    from? Is a word heard with the ring switch on silent, does music you are playing pause
+>    and come back, and does the first press after a night in the background still speak?
+>    A simulator answers none of the four. · S · 📱
+> 3. **A German speaker listens to all of A1**, clip against card. `corpus:voice:check`
+>    lists the clips that sound least like their word; it is a sieve, not an ear. Start with
+>    *der Kaffee*, whose last vowel measures like the one of *Lampe*, and with *der Kilometer*
+>    and *die Kaffeemaschine*, whose stress measures between two accepted places. · S
+> 4. **A2, then B1 to C2**, with the four commands in `scripts/corpus/README.md`. With Lexi's
+>    repository named (`--contact`) recordings come at about 45 a minute, and without it at
+>    about one. The owner allowed it for A1 only (2026-12-25). Fetch every numbered file of a
+>    word with several pronunciations and let `check` choose, because the page's order was
+>    wrong for one word in A1. · M a level
+> 5. **Owner: a drill that starts from the sound.** Hear a word, then pick its picture, its
+>    spelling or its meaning. It tests a property of the word, so *A drill tests a property
+>    of the word* admits it, but *A human voice* leaves it to a ruling of its own. · M
+> 6. **Owner: sentences.** They need a model (LOCAL-AI.md, decision 1). The next step is one
+>    level rendered with Thorsten-Voice VITS, and a German speaker's verdict on it. · M
+> 7. **The A1 cards that stay silent** are nearly all phrases nobody has recorded (*Es
+>    regnet.*, *Viel Spaß!*, *Klavier spielen*). *ledig*, *das Training* and *erst* have one
+>    recording each, and it says another pronunciation than the card (`rulings.tsv`). A
+>    volunteer could record them all for Commons, where every dictionary would gain them. · S
+> 8. **`legal.html` credits FrequencyWords as "(MIT)"**, while ATTRIBUTIONS, LICENSE-DATA
+>    and NOTICE say CC BY-SA 4.0. Found while adding the speakers' credits. · XS
+> 9. **An example with a very long word widens the entry** at an iOS accessibility text size,
+>    and the page then scrolls sideways (*die Staatsangehörigkeit*, iPhone SE,
+>    `accessibility-extra-large`). The headword is hyphenated and the examples are not. Found
+>    while driving the play button there. · XS
 >
 > ---
 >
@@ -473,8 +512,9 @@
 >    and *Back to Kurs* after a unit's session.~~ ✅ Driven 2026-11-30: at an
 >    accessibility size the recap ran off both edges and the readout crushed its labels,
 >    both fixed; *Back to Kurs* returns from mid-session and from the recap (CHANGELOG).
-> 3. **Owner:** **The local-model decisions** (LOCAL-AI.md, each Reserved): clips rendered
->    by Piper in the CC0 Thorsten voice; Whisper on the device. (A learner's own model
+> 3. **Owner:** **The local-model decisions** (LOCAL-AI.md, each Reserved): a synthetic
+>    voice for sentences (*A human voice*, 6; the Piper voice named here until 2026-12-22
+>    cannot ship, because its base voice is licensed for research only); Whisper on the device. (A learner's own model
 >    server as the tutor closed on 2026-12-12, with the tutor.) Each reopens *A closed voice*, changes the CSP, or changes
 >    what leaves the device.
 > 4. ✅ *Done 2026-11-30: a vowel-initial part after the first takes ʔ, and six cards
@@ -535,7 +575,7 @@
 >
 > 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-26 as `23c4ce0`, on the owner's word,
 >    after the `lexi-deploy` pre-flight (CHANGELOG).
-> 2. *Blocked 2026-12-14 on a German voice with open weights and an open licence; the owner's local-model decisions (Kurs in Üben, 3) choose which.* **An open German voice.** Hören, *Sag es* and every spoken surface wait for a German
+> 2. *Blocked 2026-12-14 on a German voice with open weights and an open licence; the owner's local-model decisions (Kurs in Üben, 3) choose which. Single words no longer wait: people say them (A human voice, 2026-12-22).* **An open German voice.** Hören, *Sag es* and every spoken surface wait for a German
 >    voice with open weights and an open licence, running on the device or on a host Lexi
 >    controls (VISION, refusal *A closed voice*). The exam room's first step back is one
 >    line, `SILENT` in `lib/exam.ts`. Sittings already saved keep the score they got.

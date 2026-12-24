@@ -1,8 +1,8 @@
 // The seam for models that run on the learner's own machine (2026-11-27).
 //
-// Lexi is silent (VISION, refusal *A closed voice*), waiting on open models good
+// No model speaks in Lexi (VISION, refusal *A closed voice*). It waits on open ones good
 // enough at German to run on a phone or a laptop. They are arriving: Whisper and
-// Parakeet hear German in a browser tab, Piper speaks it from a CC0 voice. When one
+// Parakeet hear German in a browser tab, Thorsten Müller's voices speak it. When one
 // is good enough, adding it should be an implementation, not a rewrite. These
 // contracts are that implementation's shape.
 //

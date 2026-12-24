@@ -5,9 +5,10 @@
 // sent no CSP, so any injected script — or any compromise of a CDN package —
 // could read the key and post it anywhere. The policy pins scripts to this
 // origin, the one inline block in index.html (by hash), and pins `connect-src` to
-// the hosts the app actually talks to. Since 2026-11-26 Lexi is silent (VISION):
-// the voice, its two CDNs, WebAssembly and every media source went, and the policy
-// says so — `media-src 'none'`. Since 2026-12-12 the tutor and the news stories
+// the hosts the app actually talks to. On 2026-11-26 the voice, its two CDNs,
+// WebAssembly and every media source went (VISION, *A closed voice*), and the policy
+// says so — `media-src 'none'`. It still does: the recordings of people saying words
+// (2026-12-22, `voice.ts`) are fetched from this origin and played through Web Audio. Since 2026-12-12 the tutor and the news stories
 // are gone too: the page talks to Wikimedia (the world brief, `lib/brief/`, and
 // Wiktionary) and to nothing else, and it shows no image from another host.
 //
@@ -109,7 +110,7 @@ describe('the Content-Security-Policy', () => {
     }
   });
 
-  it('is silent: no script CDN, no WebAssembly, no media (VISION, 2026-11-26)', () => {
+  it('runs no model and plays no media element: no script CDN, no WebAssembly, no media source', () => {
     const script = directive('script-src');
     expect(script.filter((s) => s.startsWith('https:') || s.startsWith('https://'))).toEqual([]);
     expect(script).not.toContain("'wasm-unsafe-eval'");

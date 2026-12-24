@@ -111,9 +111,9 @@ cheap the first time and invisible the second.
 
 ### 3b. Tatoeba audio — human recordings of example sentences *(retired 2026-11-26)*
 
-> **Lexi is silent** (VISION, *A closed voice*). `audio.json`, `corpus:audio` and the
-> player went on 2026-11-26, so nothing below is fetched or played any more. Kept as
-> the record of how the obligation was met, for the day audio returns.
+> `audio.json`, `corpus:audio` and the player went on 2026-11-26 (VISION, *A closed
+> voice*), so nothing below is fetched or played any more. Kept as the record of how the
+> obligation was met. Single words returned on 2026-12-22 from another source (3c).
 
 - **URL:** https://downloads.tatoeba.org/exports/sentences_with_audio.tar.bz2
 - **License:** **per recording, chosen by the contributor.** This is the only
@@ -136,6 +136,30 @@ cheap the first time and invisible the second.
   individually.
 - **Attribution:** the manifest carries each recording's contributor and
   attribution URL so the app can credit the specific voice, not just the project.
+
+### 3c. Wikimedia Commons — people saying single words *(added 2026-12-22)*
+
+- **URL:** https://commons.wikimedia.org (the pronunciation files German Wiktionary's
+  entries list, https://de.wiktionary.org)
+- **License:** **per recording, chosen by the person who made it.** Of A1's 1,204:
+  1,196 CC BY-SA 4.0, 6 CC BY-SA 3.0, 1 CC BY-SA 2.5 and 1 in the public domain.
+- **Used for:** the play button on a word (VISION, *A human voice for single words*). A1
+  only so far: 1,204 of its 1,258 word cards.
+- **What ships:** one clip a card in `public/data/voice/A1/`, served from Lexi's own host.
+  Nothing is requested from Commons while the app runs. The originals are cached on the
+  maintainer's machine and not redistributed.
+- **How the obligation is met.** `scripts/corpus/voice/lib.ts` holds an allow-list, as the
+  Tatoeba filter did: CC0, public domain, CC BY and CC BY-SA. A recording under anything
+  else, GFDL alone included, is left out. The choice made for every card is committed in
+  `scripts/corpus/voice/rows/A1.json` with the file, the credit, the licence and the hash of
+  the original. `src/lib/voice-clips.test.ts` fails if a shipped clip has no credit.
+- **What Lexi changed:** silence trimmed, low rumble filtered, loudness evened, converted to
+  mono MP3. The voice itself is not altered.
+- **Attribution:** the speaker, the licence and a link to the original are on the card's
+  *Where this came from*, in `public/data/voice/A1.json`, and in
+  `public/data/voice/CREDITS.txt`, which lists every recording.
+- **Share-alike:** each clip stays under its own recording's licence. It is not relicensed
+  with the rest of `public/data/`.
 
 ### 4. CEFR wordlists (Goethe-Institut / telc / Profile Deutsch) — reference only
 - **License:** copyrighted. **Not redistributed and not shipped.**
@@ -322,7 +346,8 @@ commented on before that keeps the comment, labelled as AI, on the learner's dev
     what the EU AI Act's Art. 50 transparency duty asks of a deployer for content that
     could pass as real;
   - the HD voice's credit: Piper "Thorsten", trained on Thorsten-Voice by Thorsten
-    Müller (CC0) — and never presented as a person reading.
+    Müller (CC0) — and never presented as a person reading. *(2026-12-22: that voice cannot
+    ship. Its base model, Piper's Lessac voice, is licensed for research only.)*
 - **Pictograms, pilot 01** *(2026-09-26)* — shipped under the rules above:
   `public/data/picto/` with its own `LICENSE.txt` (CC0 1.0, AI-generated, no rights
   claimed); the batch manifest `scripts/corpus/picto/pilot-01.meta.json` (author model,

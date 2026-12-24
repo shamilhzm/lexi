@@ -23,6 +23,7 @@ import { loadTransfer, transferFor, type TransferData } from '../lib/transfer.ts
 import { bare } from '../lib/slug.ts';
 import { loadProvenance, freqBand, exampleCitation, levelBasis, type Provenance } from '../lib/provenance.ts';
 import Kicker from './ui/Kicker.tsx';
+import { SpokenBy } from './Hear.tsx';
 import type { Example } from '../types.ts';
 
 /** Keyboard for a multiple-choice item: 1–n picks an option, Enter advances.
@@ -146,8 +147,8 @@ export function RevealBlock({ label, children, className = '' }: {
 }
 
 /** Worked examples, as a dictionary sets them: the German on the line, its
- *  translation indented beneath. Silent since 2026-11-26 (VISION, *Lexi is
- *  silent*): the speaker that travelled with the last word went with the voices. */
+ *  translation indented beneath. A sentence has no voice: a person has recorded most
+ *  words and almost no sentences (VISION, *A human voice for single words*). */
 export function ExampleList({ items, max = 2 }: { items: Example[]; max?: number }) {
   if (!items.length) return null;
   return (
@@ -266,7 +267,10 @@ export function CardSource({ id }: { id: string }) {
   if (prov === null) {
     return (
       <RevealBlock label="Source">
-        <p className="text-xs text-dim">No source recorded for this card.</p>
+        <div className="space-y-1.5 text-xs">
+          <p className="text-dim">No source recorded for this card’s text.</p>
+          <SpokenBy id={id} />
+        </div>
       </RevealBlock>
     );
   }
@@ -292,6 +296,7 @@ export function CardSource({ id }: { id: string }) {
               : cite.label}.
           </p>
         )}
+        <SpokenBy id={id} />
       </div>
     </RevealBlock>
   );

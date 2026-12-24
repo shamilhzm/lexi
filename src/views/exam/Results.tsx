@@ -94,9 +94,9 @@ export default function Results({ paper, result, onReview }: {
           <div className="flex items-start gap-2.5">
             <VolumeX size={16} className="text-dim flex-shrink-0 mt-0.5" />
             <p className="text-xs leading-relaxed">
-              <span className="font-semibold">Hören was not part of this sitting.</span> Lexi is silent until
-              an open-source German voice exists, and a listening part read as a transcript is a reading
-              test. Every maximum and pass mark below is of what you sat — still 60%.
+              <span className="font-semibold">Hören was not part of this sitting.</span> Lexi can set it
+              only once an open-source German voice exists, because a listening part read as a transcript is a
+              reading test. Every maximum and pass mark below is of what you sat — still 60%.
             </p>
           </div>
         </Card>

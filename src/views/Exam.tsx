@@ -14,8 +14,8 @@
 // the papers are authored, in the published structure of telc and the
 // Goethe-Institut, with texts written for Lexi.
 //
-// **Lexi is silent.** Hören is not set while there is no open voice to set it
-// with (VISION, *Lexi is silent*). The paper says so on its cover, the runner
+// **No Hören.** It is not set while there is no open voice to set it with (VISION,
+// *A closed voice*). The paper says so on its cover, the runner
 // leaves the Hören blocks out, and the result is scored against what was sat.
 //
 // The runner is a *sheet*, not a wizard. Every item of a Teil is on one surface
@@ -696,7 +696,7 @@ function Brief({ paper, mode }: { paper: ExamPaper; mode: ex.Mode }) {
           {silent.map((b) => (
             <div key={b.label} className="flex items-baseline gap-3 text-sm text-dim">
               <span className="font-mono tabular-nums w-16 flex-shrink-0"><s>{b.minutes} min</s></span>
-              <span className="flex-1 inline-flex items-center gap-1.5"><VolumeX size={13} aria-hidden /><s>{b.label}</s> — not set while Lexi is silent</span>
+              <span className="flex-1 inline-flex items-center gap-1.5"><VolumeX size={13} aria-hidden /><s>{b.label}</s>, not set until an open voice can read it</span>
             </div>
           ))}
           <div className="flex items-baseline gap-3 text-sm">

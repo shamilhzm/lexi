@@ -52,7 +52,7 @@ describe('the registry', () => {
     expect(new Set(ENGINES.map((e) => e.id)).size).toBe(ENGINES.length);
     for (const e of ENGINES) expect(e.source, e.id).toMatch(/^https:\/\//);
   });
-  it('switches nothing on: Lexi is silent until the owner admits a voice', () => {
+  it('switches nothing on: no model speaks until the owner admits one', () => {
     expect(installed()).toEqual([]);
   });
 });

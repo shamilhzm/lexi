@@ -34,6 +34,7 @@ import { FOCUS } from '../lib/focus.ts';
 import { WORDS } from '../data/index.ts';
 import { Illustration } from '../lib/illustration.tsx';
 import Heft from '../components/Heft.tsx';
+import { HearButton } from '../components/Hear.tsx';
 import SessionRecap, { type RecapData } from '../components/SessionRecap.tsx';
 import MiniSky from '../components/MiniSky.tsx';
 import InstallNudge from '../components/InstallNudge.tsx';
@@ -762,7 +763,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
                 {isNew && (
                   <span className="font-medium text-xl sm:text-2xl leading-snug max-w-[92%] text-balance">{card.en}</span>
                 )}
-                {/* The example, as text. Silent since 2026-11-26. */}
+                {/* The example, as text. Nothing is heard on the front (Hear.tsx). */}
                 {card.ex[0] && (
                   <p lang="de" translate="no" className="text-dim italic text-base leading-relaxed max-w-[90%]">{card.ex[0].de}</p>
                 )}
@@ -816,6 +817,11 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
                           on a German card — vanished the moment you turned it. */}
                       <GenderTerm term={card.term} gender={card.gender}
                         className="font-mono text-2xs text-dim truncate" />
+                      {/* The word said aloud, once it has been answered: never on
+                          the front, and a press writes nothing (Hear.tsx). One row
+                          at every text size: a second line pushes the answer itself
+                          out of a small phone's card. */}
+                      <HearButton id={card.id} term={card.term} />
                     </>
                   )}
                   <span className="ml-auto flex items-center gap-1 flex-shrink-0">

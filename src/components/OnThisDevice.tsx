@@ -19,10 +19,9 @@ export default function OnThisDevice() {
     <Card as="section" className="mt-4">
       <div className="flex items-center gap-2 mb-1"><Cpu size={16} className="text-accent" /><h2 className="text-base font-semibold">Open models on this device</h2></div>
       <p className="text-dim text-xs mb-3 max-w-[60ch]">
-        Lexi speaks no German until it can through an open German voice; its only sounds are
-        two tones when an answer is checked. When an open voice or listener is good
-        enough, it will run on this device, and what you say will stay here. Nothing is
-        installed today.
+        When you press to hear a word, you hear a person who recorded it. No model speaks or
+        listens in Lexi yet. When an open one is good enough, it will run on this device, and
+        what you say will stay here. Nothing is installed today.
       </p>
       {!caps ? <p className="text-dim text-xs">Checking this device…</p> : (
         <dl className="text-xs divide-y divide-line border-y border-line">

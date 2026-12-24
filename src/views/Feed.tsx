@@ -57,6 +57,7 @@ import { gruss, tageszeit } from '../data/gruss.ts';
 import { flyToUeben } from '../lib/flight.ts';
 import { freqRankOf } from '../lib/freq.ts';
 import Heft from '../components/Heft.tsx';
+import Hear from '../components/Hear.tsx';
 import Button from '../components/ui/Button.tsx';
 import WordDetail from '../components/WordDetail.tsx';
 import { topLayer } from '../components/Layer.tsx';
@@ -472,8 +473,8 @@ export default function Feed({ onStartFirstRun, onStudy }: {
   // The first slice of the desktop layout (LEARNING-WEB §5, proposal 5). One axis,
   // the word at its centre, so the keys are the drags: ← opens the entry, which
   // sits to the word's left; → opens practice, to its right; the opposite key
-  // returns (Layer's `arrowBack`). ↑ ↓ (or k, j) move word to word, B saves,
-  // Enter says the word. A key acts on the slot on screen, never a remembered one,
+  // returns (Layer's `arrowBack`). ↑ ↓ (or k, j) move word to word, B saves.
+  // A key acts on the slot on screen, never a remembered one,
   // and only with no layer open and no field focused. A key press is as deliberate
   // as a tap, so saving with B is the bookmark, and moving with ↓ grades nothing,
   // exactly like a scroll.
@@ -855,9 +856,9 @@ function Slot({ word, at, version, onInfo, onDrill, onAnnounce, onSaved, watch }
           fit boxClassName="text-center flex-shrink-0"
           className="headword hw-feed leading-[1.08]" />
 
-        {/* The IPA, as text. Lexi is silent until an open-source German voice
-            exists (VISION, 2026-11-26); the transcription is the pronunciation. */}
-        {word.ipa && <span aria-hidden className="ipa mt-4 text-sm text-dim">{word.ipa}</span>}
+        {/* The IPA and, where a person has recorded the word, the button that plays
+            them (Hear.tsx). A press is a press: it records nothing. */}
+        <Hear id={word.id} term={word.term} ipa={word.ipa} className="mt-4" />
 
         {/* The meaning, present rather than hidden. This is the line the flip
             card kept behind a tap; on a feed there is nothing to test, so there

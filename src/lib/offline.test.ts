@@ -1,7 +1,8 @@
 import { describe, it, expect } from 'vitest';
-import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
-import { offlineUrls } from './offline.ts';
+import { VOICE_MB, offlineUrls } from './offline.ts';
+import { VOICE_LEVELS } from './voice.ts';
 
 const PUBLIC = join(import.meta.dirname, '..', '..', 'public');
 
@@ -35,6 +36,19 @@ describe('offline pack — the list is the shipped data, not a memory of it', ()
     expect(small.filter((u) => /\/lex\/\d+\.json$/.test(u))).toEqual([]);
     expect(small).toContain('/data/detail/C2.json');
     expect(offlineUrls('/', { dictionary: true, shards }).length).toBe(small.length + shards);
+  });
+
+  it('leaves the recordings out unless asked, and always says which words have one', () => {
+    const clips = ['/data/voice/A1/weg.mp3'];
+    const small = offlineUrls('/', { dictionary: false, clips });
+    expect(small.filter((u) => u.endsWith('.mp3'))).toEqual([]);
+    expect(small).toContain('/data/voice/A1.json');
+    expect(offlineUrls('/', { dictionary: false, voice: true, clips })).toEqual([...small, ...clips]);
+  });
+
+  it('tells the learner what the recordings weigh', () => {
+    const bytes = VOICE_LEVELS.flatMap((l) => readdirSync(join(PUBLIC, 'data/voice', l)).map((f) => statSync(join(PUBLIC, 'data/voice', l, f)).size)).reduce((a, b) => a + b, 0);
+    expect(VOICE_MB).toBe(Math.round(bytes / 1e6));
   });
 
   it('respects a sub-path deploy', () => {

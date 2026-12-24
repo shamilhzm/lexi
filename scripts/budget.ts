@@ -45,7 +45,14 @@
 // shows a word of that level, never before first paint, so never in the worker's
 // install list. The 24-word pilot measured 48,649 bytes raw and 9,821 gzipped; the
 // ceiling is for a whole level, and moves on purpose like the others.
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
+//
+// **Recordings (2026-12-22).** One file a level says which words can be heard and who says
+// them, fetched the first time a word of that level is on screen: A1's is 15,773 bytes
+// gzipped. The clips are fetched one at a time, when a learner presses for them, and
+// counted as they ship, because an MP3 does not compress. The ceilings hold a clip to what
+// a slow connection brings in a moment, and a level to what a phone can keep. Neither
+// belongs in the worker's install list.
+import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
@@ -58,6 +65,9 @@ const BUDGET = {
   cards: 480 * KB,        // data/cards.pack.json (cards.json until 2026-11-23) — grows with the corpus
   boot: 860 * KB,         // entry + css + cards + sectors + freq: everything before first paint (820 until 2026-11-19)
   heftLevel: 320 * KB,    // data/heft/<level>.json, lazy: one level's pictures
+  voiceLevel: 64 * KB,    // data/voice/<level>.json, lazy: who says which word
+  voiceClip: 16 * KB,     // the largest recording, on a press
+  voiceClips: 10 * 1024 * KB, // one level's recordings, all of them, for offline use
 };
 
 const gz = (file: string) => gzipSync(readFileSync(file), { level: 9 }).length;
@@ -93,6 +103,14 @@ const heftDir = join(DIST, 'data', 'heft');
 for (const f of existsSync(heftDir) ? readdirSync(heftDir).filter((x) => /^[A-C][12]\.json$/.test(x)) : []) {
   rows.push({ what: `data/heft/${f}`, size: gz(join(heftDir, f)), limit: BUDGET.heftLevel });
 }
+const voiceDir = join(DIST, 'data', 'voice');
+for (const f of existsSync(voiceDir) ? readdirSync(voiceDir).filter((x) => /^[A-C][12]\.json$/.test(x)) : []) {
+  rows.push({ what: `data/voice/${f}`, size: gz(join(voiceDir, f)), limit: BUDGET.voiceLevel });
+  const dir = join(voiceDir, f.slice(0, 2));
+  const clips = readdirSync(dir).map((c) => ({ c, size: statSync(join(dir, c)).size })).sort((a, b) => b.size - a.size);
+  rows.push({ what: `data/voice/${f.slice(0, 2)}/${clips[0].c}, the largest`, size: clips[0].size, limit: BUDGET.voiceClip });
+  rows.push({ what: `data/voice/${f.slice(0, 2)}/, ${clips.length} clips`, size: clips.reduce((t, c) => t + c.size, 0), limit: BUDGET.voiceClips });
+}
 
 let failed = entry.length === 0 || styles.length === 0;
 if (failed) console.error('budget: could not find the entry script or stylesheet in dist/index.html');
@@ -102,11 +120,11 @@ for (const r of rows) {
   console.log(`${over ? 'OVER' : 'ok  '}  ${r.what.padEnd(44)} ${kb(r.size).padStart(10)}  / ${kb(r.limit)}`);
 }
 
-// The pictures load on demand. In the worker's install list they would be on every
-// learner's first launch, whether or not they ever see a picture.
-if (/BOOT_DATA\s*=\s*\[[^\]]*heft/.test(readFileSync(join(DIST, 'sw.js'), 'utf8'))) {
+// The pictures and the recordings load on demand. In the worker's install list they would be
+// on every learner's first launch, whether or not they ever see or hear one.
+if (/BOOT_DATA\s*=\s*\[[^\]]*(?:heft|voice)/.test(readFileSync(join(DIST, 'sw.js'), 'utf8'))) {
   failed = true;
-  console.error('budget: the Heftskizzen are in the worker\'s install list; they load on demand');
+  console.error('budget: pictures or recordings are in the worker\'s install list; they load on demand');
 }
 
 const seeded = assets.filter((a) => a.endsWith('.js') && readFileSync(join(DIST, 'assets', a), 'utf8').includes('devseed'));

@@ -173,7 +173,7 @@ A seat in **bold** holds a veto on that row.
 | The feed (`views/Feed.tsx`, `lib/feedSlots.ts`, exposures) | Principal · **Learning Scientist** · Product Designer | — |
 | The course or a film (`data/course.ts`, `src/films/`, `Kurs.tsx`) | Head of Curriculum · Film Director · **Head of German** | skill `lexi-film-authoring` |
 | Die Welt heute (`lib/brief/`, `components/brief/`), the dictionary layer, search, the text scanner | Librarian · Product Designer · **Legal & Licensing** | VISION, *Die Welt heute* |
-| Audio, IPA, speech — Lexi is silent since 2026-11-26, so any sound is a VISION change | Speech & Listening Teacher · **Safeguarding & DPO** · Legal & Licensing | VISION, refusal *A closed voice* |
+| Audio, IPA, speech — a person may say a word since 2026-12-22 and no model speaks, so any other sound is a VISION change | Speech & Listening Teacher · **Safeguarding & DPO** · Legal & Licensing | VISION, *A human voice for single words* and refusal *A closed voice* |
 | The exam room (`views/Exam.tsx`, `views/exam/`, `lib/exam.ts`, `lib/quiz.ts`, `data/exams/`) | **Assessment Lead** · Head of German · Legal & Licensing · Learning Scientist | VISION, *The exam room returns* |
 | A model that reads a learner's text (the tutor and its files went on 2026-12-12; a model returns only on the device) | **Safeguarding & DPO** · Security Officer · Bursar | `docs/LOCAL-AI.md` |
 | Any words a learner reads in the interface | UX Writer · Classroom Teacher · **Clerk** if it states a number or a competence | — |
