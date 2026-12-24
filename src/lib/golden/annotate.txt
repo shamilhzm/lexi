@@ -2304,7 +2304,7 @@ Der	Berg=der Berg	ist=sein	sehr=sehr	hoch=hoch
 Die	Miete=die Miete	ist=sein	mir=mir	zu=zu	hoch=hoch
 Die	Erwartungen=die Erwartung	an=an	ihn=ihn	waren=sein	sehr=sehr	hoch=hoch
 Ich=ich	kaufe=kaufen	ein	gebrauchtes=gebraucht	Fahrrad=das Fahrrad
-Gebrauchte=gebrauchen	Möbel=die Möbel	sind=sein	oft=oft	günstig=günstig
+Gebrauchte=gebraucht	Möbel=die Möbel	sind=sein	oft=oft	günstig=günstig
 Ein	gebrauchtes=gebraucht	Auto=das Auto	kann=können	eine	gute=gut	Wahl=die Wahl	sein=sein
 Die	Rechnung=die Rechnung	bitte=bitte	separat=separat
 Das	Bad=das Bad	ist=sein	separat=separat
@@ -2785,7 +2785,7 @@ Online=online	findet=finden	man=man	oft=oft	günstigere=günstig	Preise=der Prei
 Wer=wer	flexibel=flexibel	ist=sein	kann=können	auch=auch	in=in	der	Hauptsaison	günstig=günstig	verreisen=verreisen
 Ich=ich	möchte=mögen	die	Hose=die Hose	umtauschen=umtauschen
 Kann=können	ich=ich	das	Geschenk=das Geschenk	umtauschen=umtauschen	wenn=wenn	es=es	nicht=nicht	passt=passen
-Reduzierte=reduzieren	Ware=die Ware	lässt=lassen	sich=sich	in=in	vielen=viel	Geschäften=das Geschäft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
+Reduzierte=reduziert	Ware=die Ware	lässt=lassen	sich=sich	in=in	vielen=viel	Geschäften=das Geschäft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
 Kann=können	ich=ich	diese=dieser	Schuhe=der Schuh	umtauschen=umtauschen
 Ohne=ohne	Kassenbon	kann=können	man=man	die	Ware=die Ware	nicht=nicht	umtauschen=umtauschen
 Ich=ich	schreibe=schreiben	eine	E-Mail=die E-Mail
@@ -3540,7 +3540,7 @@ Gegen=gegen	die	Kopfschmerzen=der Kopfschmerz	nahm=nehmen	sie=sie	eine	Tablette=
 Die	ständigen=ständig	Kopfschmerzen=der Kopfschmerz	bereiteten	dem	Arzt=der Arzt	einiges	Kopfzerbrechen
 Die	Jacke=die Jacke	ist=sein	stark=stark	reduziert=reduziert
 Im	Schlussverkauf~der Verkauf	ist=sein	fast=fast	alles=alle	reduziert=reduziert
-Reduzierte=reduzieren	Ware=die Ware	kann=können	man=man	oft=oft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
+Reduzierte=reduziert	Ware=die Ware	kann=können	man=man	oft=oft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
 Auf=auf	der	Klassenfahrt~die Fahrt	schliefen=schlafen	wir=wir	in=in	einer	Jugendherberge=die Jugendherberge
 Die	Jugendherberge=die Jugendherberge	ist=sein	günstiger=günstig	als=als	ein	Hotel=das Hotel
 In=in	der	Jugendherberge=die Jugendherberge	lernt=kennenlernen	man=man	schnell=schnell	andere=andere	Reisende=der/die Reisende	kennen=kennenlernen
@@ -6890,7 +6890,7 @@ Fremdenfeindlichkeit=die Fremdenfeindlichkeit	entsteht=entstehen	oft=oft	aus=aus
 Fremdenfeindlichkeit=die Fremdenfeindlichkeit	lässt=lassen	sich=sich	am	besten=gut	durch=durch	Begegnung=die Begegnung	abbauen=abbauen
 Sie=sie	hat=haben	hohe=hoch	fachliche=fachlich	Kompetenz=die Kompetenz
 Diese=dieser	Frage=die Frage	fällt=fällen	nicht=nicht	in=in	meine=mein	Kompetenz=die Kompetenz
-Wahre=wahren	Kompetenz=die Kompetenz	zeigt=zeigen	sich=sich	darin=darin	die	eigenen=eigen	Grenzen=die Grenze	zu=zu	kennen=kennen
+Wahre=wahr	Kompetenz=die Kompetenz	zeigt=zeigen	sich=sich	darin=darin	die	eigenen=eigen	Grenzen=die Grenze	zu=zu	kennen=kennen
 Digitale=digital	Kompetenzen=die Kompetenz	werden=werden	in=in	fast=fast	allen=alle	Berufen=der Beruf	verlangt=verlangen
 Für=für	diese=dieser	Stelle=die Stelle	sind=sein	soziale=sozial	Kompetenzen=die Kompetenz	entscheidend=entscheidend
 Sein=sein	Misstrauen=das Misstrauen	war=sein	deutlich=deutlich	zu=zu	spüren=spüren
@@ -8048,7 +8048,7 @@ Ein	Teil=der Teil	des	Gewinns=der Gewinn	fließt=fließen	in=in	die	Forschung=di
 Das	Geschäft=das Geschäft	mit=mit	gebrauchten=gebraucht	Rädern=das Rad	floriert=florieren
 Dank=dank	der	Touristen=der Tourist	floriert=florieren	der	Handel=der Handel	in=in	der	Altstadt=die Altstadt
 Die	Rendite=die Rendite	dieser=dieser	Anlage=die Anlage	liegt=liegen	bei=bei	vier=vier	Prozent=das Prozent
-Sichere=sichern	Anlagen=die Anlage	bringen=bringen	meist=meist	eine	geringe=gering	Rendite=die Rendite
+Sichere=sicher	Anlagen=die Anlage	bringen=bringen	meist=meist	eine	geringe=gering	Rendite=die Rendite
 Ihr=ihr	Vermögen=das Vermögen	ist=sein	über=über	mehrere=mehrere	Konten=das Konto	und=und	Fonds=der Fonds	verteilt=verteilen
 Vermögen=das Vermögen	aufbauen=aufbauen
 Kapitalerträge	werden=werden	in=in	Deutschland=Deutschland	pauschal=pauschal	besteuert=besteuern
@@ -10463,7 +10463,7 @@ In=in	der	Biologie=die Biologie	lernen=lernen	wir=wir	über=über	Pflanzen=die P
 Bakterien=das Bakterium	sind=sein	einfache=einfach	Organismen=der Organismus
 Der	menschliche=menschlich	Organismus=der Organismus	ist=sein	sehr=sehr	komplex=komplex
 Ein	einzelnes=einzeln	Gen=das Gen	kann=können	die	Krankheit=die Krankheit	auslösen=auslösen
-Bestimmte=bestimmen	Gene=das Gen	erhöhen=erhöhen	das	Risiko=das Risiko	für=für	die	Krankheit=die Krankheit
+Bestimmte=bestimmt	Gene=das Gen	erhöhen=erhöhen	das	Risiko=das Risiko	für=für	die	Krankheit=die Krankheit
 Die	Evolution=die Evolution	erklärt=erklären	wie=wie	Arten=die Art	entstehen=entstehen
 Evolution=die Evolution	auf=auf	die	nächste=nah	Stufe=die Stufe
 Bei=bei	der	chemischen=chemisch	Reaktion=die Reaktion	entsteht=entstehen	Wärme=die Wärme
@@ -15045,7 +15045,7 @@ Die	Burg=die Burg	wird=werden	belagert
 Die	Stadt=die Stadt	hat=haben	eine	Burg=die Burg
 In=in	Hongkong	wird=werden	demonstriert=demonstrieren
 Wir=wir	sollten=sollen	alle=alle	dagegen=dagegen	demonstrieren=demonstrieren
-Wahre=wahren	Kunst=die Kunst	ist=sein	Diebstahl=der Diebstahl
+Wahre=wahr	Kunst=die Kunst	ist=sein	Diebstahl=der Diebstahl
 Man=man	wirft=vorwerfen	uns=uns	Diebstahl=der Diebstahl	vor=vorwerfen
 Ich=ich	hasse=hassen	Drama=das Drama
 Wie=wie	endet=enden	dieses=dieser	Drama=das Drama
@@ -24168,7 +24168,7 @@ Ist=sein	diese=dieser	Vorsilbe=die Vorsilbe	trennbar=trennbar
 Verstehen=verstehen	ist=sein	ein	untrennbares=untrennbar	Verb=das Verb
 Die	beiden	sind=sein	untrennbar=untrennbar	miteinander=miteinander	verbunden=verbinden
 Die	Vorsilbe=die Vorsilbe	un-	macht=machen	aus=aus	einem	Wort=das Wort	oft=oft	sein=sein	Gegenteil=das Gegenteil
-Betonte=betonen	Vorsilben=die Vorsilbe	sind=sein	meistens=meistens	trennbar=trennbar
+Betonte=betont	Vorsilben=die Vorsilbe	sind=sein	meistens=meistens	trennbar=trennbar
 Was=was	läuft=laufen	heute=heute	im	Fernsehen=das Fernsehen
 Das	Fernsehen=das Fernsehen	berichtet=berichten	live=live	aus=aus	Berlin
 Kannst=können	du=du	meinen=mein	Text=der Text	noch=noch	einmal=einmal	durchsehen=durchsehen
@@ -26236,7 +26236,7 @@ Die	Toten=der/die Tote	wurden=werden	noch=noch	nicht=nicht	identifiziert=identif
 Trotz=trotz	des	Regens=der Regen	gingen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Trotz=trotz	seiner	Erkältung=die Erkältung	ist=sein	er=er	zur	Arbeit=die Arbeit	gekommen=kommen
 Ein	Umtausch=der Umtausch	ist=sein	nur=nur	mit=mit	Kassenbon	möglich=möglich
-Reduzierte=reduzieren	Ware=die Ware	ist=sein	vom	Umtausch=der Umtausch	ausgeschlossen=ausschließen
+Reduzierte=reduziert	Ware=die Ware	ist=sein	vom	Umtausch=der Umtausch	ausgeschlossen=ausschließen
 Die	Umweltverschmutzung=die Umweltverschmutzung	ist=sein	ein	großes=groß	Problem=das Problem
 Wir=wir	müssen=müssen	mehr=mehr	gegen=gegen	die	Umweltverschmutzung=die Umweltverschmutzung	tun=tun
 Bitte=bitte	unterlassen=unterlassen	Sie=sie	das	Rauchen=rauchen

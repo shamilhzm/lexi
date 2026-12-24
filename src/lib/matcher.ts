@@ -1207,7 +1207,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     //    Schwangere*. An inflected adjective stands before its noun, so a capital
     //    next is the tell — the same one 4c uses — and a noun opening a sentence is
     //    almost never followed directly by another.
-    if (direct && direct.pos === 'noun' && pos === 0 && next && next[0] !== next[0].toLowerCase()) {
+    //    A verb card that shares the spelling stands the same way: *Kühle Getränke*
+    //    is `kühl`, not `kühlen` (2026-12-22). The polite *Sie* is no noun.
+    if (direct && (direct.pos === 'noun' || isVerbCard(direct)) && pos === 0 && next
+      && next[0] !== next[0].toLowerCase() && !/^(Sie|Ihnen|Ihr\p{L}*)$/u.test(next)) {
       const adj = adjIndex.get(lc) ?? deinflectAdjective(lc);
       if (adj) return adj;
     }

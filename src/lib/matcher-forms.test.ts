@@ -41,3 +41,22 @@ describe('a bare adjective at a capital after a determiner is a noun', () => {
     expect(read(m, 'Er lebt elend.', 'elend')).toBe('elend');
   });
 });
+
+describe('leeren beside leer, kühlen beside kühl', () => {
+  const m = buildMatcher([
+    w('leeren', 'verb'), w('leer', 'adjective'), w('kühlen', 'verb'), w('kühl', 'adjective'),
+    w('die Leere', 'noun', { gender: 'die' }),
+  ]);
+  it('reads the verb where it is one and the adjective before its noun', () => {
+    expect(read(m, 'Ich leere den Briefkasten.', 'leere')).toBe('leeren');
+    expect(read(m, 'Wir kühlen das Bier.', 'kühlen')).toBe('kühlen');
+    expect(read(m, 'Eine leere Flasche steht da.', 'leere')).toBe('leer');
+    expect(read(m, 'Das kühle Bier schmeckt.', 'kühle')).toBe('kühl');
+  });
+  it('does so at the start of a sentence too', () => {
+    expect(read(m, 'Leere Flaschen stehen da.', 'Leere')).toBe('leer');
+    expect(read(m, 'Kühle Getränke stehen bereit.', 'Kühle')).toBe('kühl');
+    expect(read(m, 'Kühle das Knie mit Eis.', 'Kühle')).toBe('kühlen');
+    expect(read(m, 'Leeren Sie den Papierkorb.', 'Leeren')).toBe('leeren');
+  });
+});
