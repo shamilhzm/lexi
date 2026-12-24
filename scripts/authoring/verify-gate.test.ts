@@ -3,7 +3,12 @@
 // The excerpts are trimmed from the real pages. `node:fs` is answered from `pages`
 // for cache paths, so nothing here reads the network or the shared cache.
 import { describe, it, expect, vi } from 'vitest';
-import { statesNoPlural, verify, parseRulings, type Candidate } from './verify.ts';
+import { writeFileSync, mkdtempSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { attestedForms } from '../corpus/attested.ts';
+import type { Word } from '../../src/types.ts';
+import { exampleTeachesWord, statesNoPlural, verify, parseRulings, type Candidate } from './verify.ts';
 
 const pages = vi.hoisted(() => new Map<string, string>());
 vi.mock('node:fs', async (original) => {
@@ -82,5 +87,28 @@ describe('a Singularetantum through the gate', () => {
     const v = await verify(card({}), new Set(), [], rulings);
     expect(v.card!.plural).toBe('nur Singular');
     expect(v.ruled).toEqual([]);
+  });
+});
+
+// *wies*, *zurückgewiesen*: forms no rule makes, so they reach the gate only through
+// the table `new-cards.ts` reads for its drafts. Pinned here because nothing held it.
+describe('a new verb’s irregular past and participle', () => {
+  const draft = (term: string) => ({
+    id: `voc:B2:${term}`, term, en: 'x', pos: 'verb', level: 'B2', field: 'x', kind: 'word', ex: [],
+  }) as unknown as Word;
+  const src = join(mkdtempSync(join(tmpdir(), 'gate-')), 'kaikki.jsonl');
+  const entry = (word: string, forms: string[]) =>
+    JSON.stringify({ word, pos: 'verb', forms: forms.map((form) => ({ form, tags: ['past'] })) });
+  writeFileSync(src, [entry('weisen', ['wies', 'gewiesen']), entry('zurückweisen', ['zurückgewiesen'])].join('\n'));
+
+  it.each([
+    ['weisen', 'Er wies mir den Weg.'],
+    ['zurückweisen', 'Er hat den Vorwurf zurückgewiesen.'],
+  ])('%s is found through the draft’s own table', async (term, de) => {
+    const card = draft(term);
+    const { forms } = await attestedForms([card], new Set([card.id]), src);
+    const table = { [card.id]: [...forms.get(card.id)!] };
+    expect(exampleTeachesWord(card, de, [], null)).toBe(false);
+    expect(exampleTeachesWord(card, de, [], table)).toBe(true);
   });
 });
