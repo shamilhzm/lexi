@@ -2,7 +2,7 @@
  "chunk": "a2-1",
  "words": {
   "voc:A2:der Berg": {
-   "status": "passed",
+   "status": "untested",
    "sha": "8ab61d603b",
    "bytes": 1384,
    "pencil": "graphite",
@@ -32,7 +32,8 @@
      "confidence": "sure",
      "why": "A is a pond among trees and hills; B is rocky snow-capped peaks."
     }
-   ]
+   ],
+   "todo": "test it beside der Hügel, der Gipfel"
   },
   "voc:A2:der Regenschirm": {
    "status": "passed",

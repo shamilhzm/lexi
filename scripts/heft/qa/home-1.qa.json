@@ -1050,7 +1050,7 @@
    "pairs": []
   },
   "voc:A1:das Buch": {
-   "status": "passed",
+   "status": "untested",
    "sha": "1887b28241",
    "bytes": 652,
    "pencil": "coral",
@@ -1107,7 +1107,8 @@
      "confidence": "sure",
      "why": "A is a thick hardcover book with a bookmark; B is a thin soft notebook with a label and a squared-grid page."
     }
-   ]
+   ],
+   "todo": "test it beside das Kochbuch"
   },
   "voc:A1:das Holz": {
    "status": "passed",

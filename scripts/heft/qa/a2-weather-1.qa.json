@@ -1,0 +1,731 @@
+{
+ "chunk": "a2-weather-1",
+ "words": {
+  "voc:A2:die Wolke": {
+   "status": "passed",
+   "sha": "8b076d013e",
+   "bytes": 530,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "8b076d013e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cloud",
+     "alt": [
+      "cloudy",
+      "sky"
+     ],
+     "de": "die Wolke",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:bewölkt",
+     "round": 1,
+     "sha": "8b076d013e",
+     "withSha": "1a1444775d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several grey clouds covering the sun, while B is a single cloud."
+    },
+    {
+     "with": "voc:A1:der Himmel",
+     "round": 1,
+     "sha": "8b076d013e",
+     "withSha": "61e99d82cb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a wide blue expanse with small clouds and birds, while B is one cloud alone."
+    }
+   ]
+  },
+  "voc:A2:bewölkt": {
+   "status": "passed",
+   "sha": "1a1444775d",
+   "bytes": 1949,
+   "pencil": "graphite",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "1a1444775d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cloudy",
+     "alt": [
+      "clouds",
+      "overcast"
+     ],
+     "de": "bewölkt",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Wolke",
+     "round": 1,
+     "sha": "1a1444775d",
+     "withSha": "8b076d013e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several grey clouds covering the sun, while B is a single cloud."
+    }
+   ]
+  },
+  "voc:A2:der Nebel": {
+   "status": "passed",
+   "sha": "d8f5b19429",
+   "bytes": 1782,
+   "pencil": "leaf",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "d8f5b19429",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fog",
+     "alt": [
+      "mist",
+      "foggy"
+     ],
+     "de": "der Nebel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Gewitter": {
+   "status": "passed",
+   "sha": "f924132109",
+   "bytes": 2205,
+   "pencil": "graphite",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "f924132109",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "thunderstorm",
+     "alt": [
+      "lightning",
+      "storm"
+     ],
+     "de": "das Gewitter",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Regen",
+     "round": 1,
+     "sha": "f924132109",
+     "withSha": "8180a241b5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a lightning bolt and A has only raindrops and puddles."
+    }
+   ]
+  },
+  "voc:A2:der Sturm": {
+   "status": "passed",
+   "sha": "470015d324",
+   "bytes": 2203,
+   "pencil": "leaf",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "470015d324",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "storm",
+     "alt": [
+      "windy",
+      "wind"
+     ],
+     "de": "der Sturm",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Wind",
+     "round": 1,
+     "sha": "470015d324",
+     "withSha": "3983079b0c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a bent tree and a blown-out umbrella, while A shows only gusts carrying a few leaves."
+    }
+   ]
+  },
+  "voc:A2:der Hagel": {
+   "status": "passed",
+   "sha": "cb171c366f",
+   "bytes": 1740,
+   "pencil": "graphite",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "cb171c366f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hail",
+     "alt": [
+      "to hail",
+      "storm"
+     ],
+     "de": "der Hagel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Schnee",
+     "round": 1,
+     "sha": "cb171c366f",
+     "withSha": "1024c55f8f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has snowflakes and a snowdrift, while B has round pellets bouncing off the ground."
+    }
+   ]
+  },
+  "voc:A2:der Regenbogen": {
+   "status": "passed",
+   "sha": "73969f91ac",
+   "bytes": 1221,
+   "pencil": "coral",
+   "share": 0.41,
+   "tries": [
+    {
+     "sha": "73969f91ac",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "rainbow",
+     "alt": [
+      "colourful",
+      "sky"
+     ],
+     "de": "der Regenbogen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Thermometer": {
+   "status": "passed",
+   "sha": "bbafb03b70",
+   "bytes": 1161,
+   "pencil": "camel",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "bbafb03b70",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "thermometer",
+     "alt": [
+      "temperature"
+     ],
+     "de": "das Thermometer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Schneemann": {
+   "status": "passed",
+   "sha": "e2d0a6a883",
+   "bytes": 1615,
+   "pencil": "brown",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "e2d0a6a883",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "snowman",
+     "alt": [
+      "winter",
+      "snow"
+     ],
+     "de": "der Schneemann",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Sonnenuntergang": {
+   "status": "passed",
+   "sha": "200dcaf624",
+   "bytes": 1058,
+   "pencil": "coral",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "200dcaf624",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sunset",
+     "alt": [
+      "sunrise",
+      "sea"
+     ],
+     "de": "der Sonnenuntergang",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Sonne",
+     "round": 1,
+     "sha": "200dcaf624",
+     "withSha": "7e9c94f701",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the sun half sunk into the sea under an orange sky, while B is just the sun."
+    }
+   ]
+  },
+  "voc:A2:der Schatten": {
+   "status": "passed",
+   "sha": "0d5ed024a8",
+   "bytes": 2277,
+   "pencil": "graphite",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "0d5ed024a8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "shadow",
+     "alt": [
+      "to wave",
+      "sunshine"
+     ],
+     "de": "der Schatten",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Erde": {
+   "status": "passed",
+   "sha": "faa2cf4fc0",
+   "bytes": 1916,
+   "pencil": "sky",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "faa2cf4fc0",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Earth",
+     "alt": [
+      "world",
+      "planet"
+     ],
+     "de": "die Erde",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Insel": {
+   "status": "passed",
+   "sha": "98f647d855",
+   "bytes": 1766,
+   "pencil": "sky",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "98f647d855",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "island",
+     "alt": [
+      "desert island",
+      "palm tree"
+     ],
+     "de": "die Insel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Strand": {
+   "status": "passed",
+   "sha": "18fe083952",
+   "bytes": 1790,
+   "pencil": "camel",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "18fe083952",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "beach",
+     "alt": [
+      "holiday",
+      "parasol"
+     ],
+     "de": "der Strand",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Meer",
+     "round": 1,
+     "sha": "18fe083952",
+     "withSha": "aee89159c9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows sand with a parasol and towel, while B is open water with waves and a boat."
+    },
+    {
+     "with": "voc:A2:die Küste",
+     "round": 1,
+     "sha": "18fe083952",
+     "withSha": "1046c7adc3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a long winding shoreline with a lighthouse, while B is a sandy spot for bathing."
+    },
+    {
+     "with": "voc:A2:der Strandkorb",
+     "round": 1,
+     "sha": "18fe083952",
+     "withSha": "9d03631b0a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a hooded wicker beach chair and A is a beach scene."
+    }
+   ]
+  },
+  "voc:A2:der Strandkorb": {
+   "status": "passed",
+   "sha": "9d03631b0a",
+   "bytes": 1993,
+   "pencil": "camel",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "9d03631b0a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "beach chair",
+     "alt": [
+      "wicker beach chair"
+     ],
+     "de": "der Strandkorb",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Strand",
+     "round": 1,
+     "sha": "9d03631b0a",
+     "withSha": "18fe083952",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a hooded wicker beach chair and A is a beach scene."
+    }
+   ]
+  },
+  "voc:A2:die Küste": {
+   "status": "passed",
+   "sha": "1046c7adc3",
+   "bytes": 2189,
+   "pencil": "camel",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "1046c7adc3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "coast",
+     "alt": [
+      "shore",
+      "seaside"
+     ],
+     "de": "die Küste",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Strand",
+     "round": 1,
+     "sha": "1046c7adc3",
+     "withSha": "18fe083952",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a long winding shoreline with a lighthouse, while B is a sandy spot for bathing."
+    }
+   ]
+  },
+  "voc:A2:die Düne": {
+   "status": "passed",
+   "sha": "1da3c0a720",
+   "bytes": 3388,
+   "pencil": "camel",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "1da3c0a720",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "dune",
+     "alt": [
+      "sand dunes",
+      "beach"
+     ],
+     "de": "die Düne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Hügel",
+     "round": 1,
+     "sha": "1da3c0a720",
+     "withSha": "80883ad73b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows sand mounds with marram grass by the sea, while B is a green mound with a tree."
+    }
+   ]
+  },
+  "voc:A2:der Hügel": {
+   "status": "passed",
+   "sha": "80883ad73b",
+   "bytes": 1486,
+   "pencil": "leaf",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "80883ad73b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hill",
+     "alt": [
+      "path",
+      "mound"
+     ],
+     "de": "der Hügel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Düne",
+     "round": 1,
+     "sha": "80883ad73b",
+     "withSha": "1da3c0a720",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows sand mounds with marram grass by the sea, while B is a green mound with a tree."
+    },
+    {
+     "with": "voc:A2:der Berg",
+     "round": 1,
+     "sha": "80883ad73b",
+     "withSha": "8ab61d603b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a low rounded green mound and B has tall snow-capped rocky peaks."
+    }
+   ]
+  },
+  "voc:A2:der Gipfel": {
+   "status": "passed",
+   "sha": "a1e890c092",
+   "bytes": 3517,
+   "pencil": "brown",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "a1e890c092",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "summit",
+     "alt": [
+      "mountain peak",
+      "to climb"
+     ],
+     "de": "der Gipfel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Berg",
+     "round": 1,
+     "sha": "a1e890c092",
+     "withSha": "8ab61d603b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a person at the very top beside a summit cross above the clouds."
+    }
+   ]
+  },
+  "voc:A2:das Tal": {
+   "status": "passed",
+   "sha": "0fef926060",
+   "bytes": 2063,
+   "pencil": "leaf",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "0fef926060",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "valley",
+     "alt": [
+      "village",
+      "landscape"
+     ],
+     "de": "das Tal",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Aussicht",
+     "round": 1,
+     "sha": "0fef926060",
+     "withSha": "f3f80617f6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a viewing telescope and railing overlooking a landscape, while A shows low ground between two slopes."
+    }
+   ]
+  },
+  "voc:A2:die Aussicht": {
+   "status": "passed",
+   "sha": "f3f80617f6",
+   "bytes": 2681,
+   "pencil": "leaf",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "f3f80617f6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "view",
+     "alt": [
+      "viewpoint",
+      "telescope"
+     ],
+     "de": "die Aussicht",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Tal",
+     "round": 1,
+     "sha": "f3f80617f6",
+     "withSha": "0fef926060",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a viewing telescope and railing overlooking a landscape, while A shows low ground between two slopes."
+    }
+   ]
+  },
+  "voc:A2:der Stein": {
+   "status": "passed",
+   "sha": "85d1731e1f",
+   "bytes": 1089,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "85d1731e1f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "rock",
+     "alt": [
+      "stone",
+      "boulder"
+     ],
+     "de": "der Felsen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Sand": {
+   "status": "passed",
+   "sha": "8da846fdc1",
+   "bytes": 2129,
+   "pencil": "camel",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "8da846fdc1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sand",
+     "alt": [
+      "beach",
+      "pile of sand"
+     ],
+     "de": "der Sand",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:wachsen": {
+   "status": "passed",
+   "sha": "5e981e9a7e",
+   "bytes": 3025,
+   "pencil": "leaf",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "5e981e9a7e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to grow",
+     "alt": [
+      "growth",
+      "plant"
+     ],
+     "de": "wachsen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

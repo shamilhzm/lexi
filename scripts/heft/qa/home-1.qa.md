@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from home-1.answers.json and home-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **24 passed** · 0 failed · 0 untested · 29 skipped · 1 of them on a later drawing
+24 drawn · **23 passed** · 0 failed · 1 untested · 29 skipped · 1 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -34,8 +34,12 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Teppich | rug · der Teppich | ✓ | 1 | – | ochre 57% | 841 |
 | ✓ | der Fernseher | TV · der Fernseher | ✓ | 1 | fernsehen ✓ sure | graphite 78% | 664 |
 | ✓ | die Pinnwand | bulletin board · die Pinnwand | ✓ | 1 | – | brown 56% | 1105 |
-| ✓ | das Buch | book · das Buch | ✓ | 1 | das Kochbuch ✓ sure; das Heft ✓ fairly sure; die Zeitung ✓ sure; das Heft ✓ sure | coral 80% | 652 |
+| … | das Buch | book · das Buch | ✓ | 1 | das Kochbuch ✓ sure; das Heft ✓ fairly sure; die Zeitung ✓ sure; das Heft ✓ sure | coral 80% | 652 |
 | ✓ | das Holz | firewood · das Brennholz | ✓ | 1 | – | brown 58% | 1566 |
+
+## Open
+
+- **das Buch** (untested): test it beside das Kochbuch.
 
 ## Redrawn after a blind failure
 

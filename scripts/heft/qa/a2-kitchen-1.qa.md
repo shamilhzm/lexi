@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-kitchen-1.answers.json and a2-kitchen-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **23 passed** · 1 failed · 0 untested · 0 skipped
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 1 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -24,7 +24,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | braten | to fry · braten | – | 1 | die Pfanne ✓ sure | graphite 55% | 3446 |
 | ✓ | probieren | to taste · probieren | – | 1 | kochen ✓ sure | sky 52% | 3176 |
 | ✓ | wiegen | to weigh oneself · sich wiegen | – | 1 | die Waage ✓ sure | coral 70% | 2639 |
-| ✗ | das Kochbuch | recipe · das Rezept | ✓ | 1 | das Buch ✓ sure | coral 91% | 1309 |
+| ✓ | das Kochbuch | cookbook · das Kochbuch | ✓ | 2 | das Buch ✓ sure | coral 90% | 2227 |
 | ✓ | die Waage | kitchen scale · die Küchenwaage | ✓ | 1 | wiegen ✓ sure | leaf 72% | 1227 |
 | ✓ | die Kiste | crate · die Kiste | ✓ | 1 | der Karton ✓ sure | brown 53% | 1633 |
 | ✓ | der Karton | box · der Karton | ✓ | 1 | die Kiste ✓ sure; die Schachtel ✓ fairly sure | camel 84% | 1396 |
@@ -37,9 +37,9 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Feuerzeug | lighter · das Feuerzeug | ✓ | 1 | – | leaf 62% | 1216 |
 | ✓ | der Rauch | smoke · der Rauch | ✓ | 1 | – | graphite 76% | 1098 |
 
-## Open
+## Redrawn after a blind failure
 
-- **das Kochbuch** (failed): redraw it.
+- **das Kochbuch**: round 1, drawing 1c67d8fdf8: “recipe” · das Rezept ✗ → round 2, drawing a01e729ce5: “cookbook” · das Kochbuch ✓.
 
 ## Skipped
 

@@ -261,21 +261,26 @@ const speck = (pts: Pt[], r = 1.6) => pts.map(([x, y]) => circle(x, y, r, { 'str
 // The book and the scales.
 
 {
-  // A cookbook lying open: a picture of a cake on one page, the recipe on the other.
-  const COVER = 'M16 56 C50 46 96 50 120 62 C144 50 190 46 224 56 V164 C190 154 144 158 120 170 C96 158 50 154 16 164 Z';
-  const LEFT = 'M24 52 C54 44 98 46 120 60 V160 C98 148 54 146 24 154 Z';
-  const RIGHT = 'M216 52 C186 44 142 46 120 60 V160 C142 148 186 146 216 154 Z';
-  const CAKE = 'M46 100 C46 88 98 88 98 100 V126 C98 138 46 138 46 126 Z';
+  // A thick closed cookbook standing three-quarters on: spine, page edges and a ribbon
+  // marker; on its cover a chef's hat over a crossed spoon and whisk. A mixing bowl
+  // beside it.
+  const COVER = 'M64 44 L166 38 C170 38 172 40 172 44 V170 C172 174 170 176 166 176 L64 172 Z';
+  const SPINE = 'M64 44 L42 30 C36 34 34 38 34 44 V154 C34 158 36 160 40 162 L64 172 Z';
+  const PAGES = 'M42 30 L144 22 L166 38 L64 44 Z';
+  const RIBBON = 'M140 29 C154 28 164 30 166 39 L168 70 L162 64 L156 72 L154 40 C153 35 147 32 140 32 Z';
+  const HAT = 'M90 92 C76 92 72 72 88 68 C86 52 108 46 116 58 C126 46 148 54 142 70 C156 74 150 94 136 92 L135 108 H92 Z';
+  const BOWL = 'M164 146 C166 166 178 175 192 175 H204 C218 175 230 166 232 146 C218 156 178 156 164 146 Z';
   draw('das Kochbuch', picture(
-    pencil(path(COVER, { fill: P.coral })),
-    pen(path(COVER), path(LEFT, { fill: 'paper' }), path(RIGHT, { fill: 'paper' })),
-    pencil(path(CAKE, { fill: P.camel }), circle(72, 90, 6, { fill: P.brick })),
-    pen(path(CAKE), ellipse(72, 100, 26, 8), circle(72, 90, 6, { fill: 'paper', 'stroke-width': 1.8 }), thin('M74 84 C76 78 80 76 84 76'),
-      thin('M46 111 C54 118 58 108 66 118 C74 124 80 112 88 118 C92 122 96 116 98 114'), thin('M40 136 C52 144 92 144 104 136'),
-      thin('M134 74 C154 66 182 66 204 70 M134 88 C154 80 182 80 204 84 M134 102 C154 94 182 94 204 98 M134 116 C154 108 182 108 204 112 M134 130 C150 123 164 122 178 123', 1.6),
-      circle(129, 90, 1.5), circle(129, 104, 1.5)),
-    pencil(circle(72, 90, 6, { fill: P.brick })),
-    pen(circle(72, 90, 6)),
+    pen(path(SPINE, { fill: 'paper' }), path(PAGES, { fill: 'paper' }), path(COVER, { fill: 'paper' })),
+    pencil(path(SPINE, { fill: P.coral }), path(COVER, { fill: P.coral })),
+    pen(path(SPINE), path(PAGES), path(COVER), thin('M52 34 L150 28 M58 39 L158 33', 1.3), thin('M35 58 L63 72 M35 68 L63 82 M35 136 L63 152', 1.8),
+      path(HAT, { fill: 'paper' }), thin('M92 98 H135 M104 92 V80 M122 92 V80'),
+      path('M92 158 L134 122 M138 158 L104 128', { 'stroke-width': 4 }),
+      ellipse(140, 117, 11, 7.5, { fill: 'paper' }),
+      path('M107 131 C92 134 78 112 86 106 C94 100 112 116 107 131 Z', { fill: 'paper', 'stroke-width': 2 }), path('M107 131 C98 124 90 114 86 106 M107 131 C92 128 86 116 86 106 M107 131 C108 118 98 108 86 106', { 'stroke-width': 1.3 }),
+      path(RIBBON, { fill: 'paper' }), path(BOWL, { fill: 'paper' }), ellipse(198, 146, 34, 8, { fill: 'paper' })),
+    pencil(path(RIBBON, { fill: P.ochre }), path(BOWL, { fill: P.sky }), ellipse(140, 117, 11, 7.5, { fill: P.ochre })),
+    pen(path(RIBBON), path(BOWL), ellipse(198, 146, 34, 8), ellipse(140, 117, 11, 7.5)),
   ));
 }
 

@@ -65,7 +65,7 @@
    "pairs": []
   },
   "voc:A1:die Sonne": {
-   "status": "passed",
+   "status": "untested",
    "sha": "7e9c94f701",
    "bytes": 435,
    "pencil": "ochre",
@@ -113,7 +113,8 @@
      "confidence": "sure",
      "why": "A is a sweating person under the sun with heat waves; B is the sun alone."
     }
-   ]
+   ],
+   "todo": "test it beside der Sonnenuntergang"
   },
   "voc:A1:der Mond": {
    "status": "passed",
@@ -244,7 +245,7 @@
    ]
   },
   "voc:A1:der Himmel": {
-   "status": "passed",
+   "status": "untested",
    "sha": "61e99d82cb",
    "bytes": 830,
    "pencil": "sky",
@@ -274,10 +275,11 @@
      "confidence": "sure",
      "why": "A is a daytime blue sky with clouds and birds; B is a dark sky with a moon and stars over houses."
     }
-   ]
+   ],
+   "todo": "test it beside die Wolke"
   },
   "voc:A1:der Regen": {
-   "status": "passed",
+   "status": "untested",
    "sha": "8180a241b5",
    "bytes": 2719,
    "pencil": "graphite",
@@ -316,10 +318,11 @@
      "confidence": "sure",
      "why": "A combines sun, rain cloud, snow cloud and wind; B is a rain cloud with drops and puddles"
     }
-   ]
+   ],
+   "todo": "test it beside das Gewitter"
   },
   "voc:A1:der Schnee": {
-   "status": "passed",
+   "status": "untested",
    "sha": "1024c55f8f",
    "bytes": 1366,
    "pencil": "graphite",
@@ -402,10 +405,11 @@
      "confidence": "sure",
      "why": "A is a snowing cloud over snow on the ground; B is a grid of sun, rain, snow and wind symbols."
     }
-   ]
+   ],
+   "todo": "test it beside der Hagel"
   },
   "voc:A1:der Wind": {
-   "status": "passed",
+   "status": "untested",
    "sha": "3983079b0c",
    "bytes": 1316,
    "pencil": "leaf",
@@ -435,7 +439,8 @@
      "confidence": "sure",
      "why": "A shows swirling wind lines with leaves; B is an orange tree with falling leaves"
     }
-   ]
+   ],
+   "todo": "test it beside der Sturm"
   },
   "voc:A1:das Wetter": {
    "status": "passed",

@@ -24,6 +24,7 @@
   "8f30822303": "voc:A2:das Mehl",
   "93d289b6d2": "voc:A2:der Topf",
   "9fa61fb683": "voc:A2:schneiden",
+  "a01e729ce5": "voc:A2:das Kochbuch",
   "a33736221d": "voc:A2:die Zutat",
   "a431125c54": "voc:A2:die Schüssel",
   "bf9567328b": "voc:A2:das Schneidebrett",
@@ -377,6 +378,42 @@
       "B": "cookbook (das Kochbuch)",
       "confidence": "sure",
       "why": "A is a plain closed book, while B is open to a cake and recipe lines."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "a01e729ce5": {
+     "en": "cookbook",
+     "alt": [
+      "recipe book",
+      "cooking"
+     ],
+     "de": "das Kochbuch"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1887b28241",
+     "B": "a01e729ce5",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "cookbook (das Kochbuch)",
+      "confidence": "sure",
+      "why": "A is a plain closed book with a bookmark, while B has a chef's hat, whisk, spoon and bowl."
      }
     }
    }

@@ -368,11 +368,11 @@
    ]
   },
   "voc:A2:das Kochbuch": {
-   "status": "failed",
-   "sha": "1c67d8fdf8",
-   "bytes": 1309,
+   "status": "passed",
+   "sha": "a01e729ce5",
+   "bytes": 2227,
    "pencil": "coral",
-   "share": 0.91,
+   "share": 0.9,
    "tries": [
     {
      "sha": "1c67d8fdf8",
@@ -386,6 +386,19 @@
      "de": "das Rezept",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "a01e729ce5",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "cookbook",
+     "alt": [
+      "recipe book",
+      "cooking"
+     ],
+     "de": "das Kochbuch",
+     "pass": true,
+     "article": "das"
     }
    ],
    "pairs": [
@@ -397,9 +410,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a plain closed book, while B is open to a cake and recipe lines."
+    },
+    {
+     "with": "voc:A1:das Buch",
+     "round": 2,
+     "sha": "a01e729ce5",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain closed book with a bookmark, while B has a chef's hat, whisk, spoon and bowl."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:die Waage": {
    "status": "passed",

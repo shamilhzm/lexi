@@ -5,7 +5,7 @@
 // dark slice; cherries hang in a pair, the plum is cut to its stone.
 import {
   P, d, path, circle, ellipse, rect, pen, pencil, picture, shadow, mapPath, place,
-  plate, board, gleam, roundRect, onEllipse, arc, type Pt,
+  plate, board, gleam, steam, drop, roundRect, onEllipse, arc, type Pt,
 } from '../kit.ts';
 import { chunkOf } from '../chunks.ts';
 
@@ -103,18 +103,22 @@ const fine = { 'stroke-width': 1.3 };
 }
 
 {
-  // Two thin frankfurters on a paper tray with a dab of mustard.
-  const TRAY = 'M36 90 L204 90 C210 90 212 92 214 96 L228 166 C229 171 226 174 220 174 L20 174 C14 174 11 171 12 166 L26 96 C28 92 30 90 36 90 Z';
-  const W = 'M42 104 C38 94 48 88 56 92 C88 104 140 100 172 84 C184 78 196 92 184 100 C150 122 84 126 48 112 C45 110 43 108 42 104 Z';
-  const W1 = lay(W, [0, 16]);
-  const W2 = lay(W, [4, 46]);
-  const MUST = 'M164 160 C160 150 174 146 182 150 C186 140 196 144 194 150 C208 148 214 162 200 166 C190 170 170 168 164 160 Z';
+  // A pair of long slim frankfurters, still joined by their twist, lifted in tongs out of
+  // a steaming pot.
+  const L = 'M94 50 C74 52 62 76 62 114 C62 128 82 128 82 114 C82 88 90 70 104 66 C116 62 108 48 94 50 Z';
+  const R = mirror(L);
+  const LINK = 'M108 58 C112 50 118 50 120 56 C122 62 128 62 132 56 M108 56 C112 62 118 62 120 56 C122 50 128 50 132 58';
+  const POT = 'M46 142 L194 142 L188 170 C187 174 184 176 178 176 L62 176 C56 176 53 174 52 170 Z';
+  const EARS = 'M47 148 C32 146 32 162 50 160 M193 148 C208 146 208 162 190 160';
   draw('das Würstchen', picture(
-    pen(path(TRAY, paper), path('M40 98 L200 98 L216 166 L24 166 Z', fine)),
-    pencil(path(W1, { fill: P.coral }), path(W2, { fill: P.coral }), path(MUST, { fill: P.ochre })),
-    pen(path(W1), path(W2), path(MUST), path('M42 120 L34 116 M188 104 L196 100 M46 150 L38 146 M192 134 L200 130'),
-      path('M176 158 C182 154 190 154 196 158', fine)),
-    pen(path('M70 108 C90 114 120 113 140 108 M74 138 C94 144 124 143 144 138', { 'stroke-width': 1.8 })),
+    pencil(path(POT, { fill: P.graphite }), ellipse(120, 142, 66, 8, { fill: P.sky })),
+    pen(path(POT), ellipse(120, 142, 74, 11), ellipse(120, 142, 66, 8, thin), path(EARS, { 'stroke-width': 4 }),
+      path('M66 142 C70 139 90 139 94 142 M146 142 C150 139 170 139 174 142', thin), steam(46, 124, 9), steam(194, 124, 9)),
+    pencil(path(L, { fill: P.coral }), path(R, { fill: P.coral }), drop(72, 129, 0.7, { fill: P.sky }), drop(168, 129, 0.7, { fill: P.sky })),
+    pen(path(L), path(R), gleam(76, 72, 68, 104, 3), gleam(166, 72, 174, 104, 3), drop(72, 129, 0.7), drop(168, 129, 0.7),
+      path(LINK, { 'stroke-width': 2.2 })),
+    pen(path('M104 16 L117 50 M136 16 L123 50 M104 16 C104 4 136 4 136 16', { 'stroke-width': 5 }),
+      path('M114 46 L112 62 M126 46 L128 62', { 'stroke-width': 4 })),
   ));
 }
 
@@ -222,23 +226,33 @@ const fine = { 'stroke-width': 1.3 };
 }
 
 {
-  // One tall slice of chocolate cake on its plate: dark sponge, two thin layers of
-  // cream, glaze running down the cut, a square of chocolate on top.
-  const CUT = 'M30 98 L166 122 L166 170 L30 146 Z';
-  const RIM = 'M166 122 C190 114 204 96 204 76 L204 124 C204 144 190 162 166 170 Z';
-  const TOP = 'M30 98 L146 58 C178 54 204 62 204 76 C204 96 190 114 166 122 Z';
-  const CREAM = 'M30 114 L166 138 L166 144 L30 120 Z M30 130 L166 154 L166 160 L30 136 Z';
-  const DRIP = 'M30 98 L166 122 C190 114 204 96 204 76 L204 94 C196 96 198 116 190 116 C183 116 188 106 182 112 C176 116 180 138 170 140 C161 140 168 124 160 128 C152 130 154 140 146 138 C138 136 144 120 134 122 C126 124 130 148 120 146 C111 144 118 118 108 118 C100 118 102 126 94 124 C86 122 92 110 82 112 C74 114 78 130 68 128 C60 126 66 106 56 108 C48 110 48 116 40 112 C34 110 30 108 30 98 Z';
-  const SQ = 'M108 68 L138 62 L148 82 L118 89 Z';
-  const SQS = 'M108 68 L118 89 L118 97 L108 76 Z M118 89 L148 82 L148 90 L118 97 Z';
+  // A whole chocolate cake under running glaze, one slice gone and dark inside; in front
+  // a bar of chocolate, its wrapper peeled back and a corner broken off.
+  const T = [100, 48, 78, 25] as const; const B = [100, 106, 78, 25] as const;
+  const a1 = onEllipse(...T, 128); const a0 = onEllipse(...T, 82);
+  const b1 = onEllipse(...B, 128); const b0 = onEllipse(...B, 82);
+  const TOP = `M${P2(a1)}${arc(...T, 128, 442)} L100 48 Z`;
+  const SIDE = `M22 48 L22 106${arc(...B, 180, 128)} L${P2(a1)}${arc(...T, 128, 180)} Z M178 48 L178 106${arc(...B, 0, 82)} L${P2(a0)}${arc(...T, 82, 0)} Z`;
+  const CUTL = `M${P2(a1)} L100 48 L100 106 L${P2(b1)} Z`;
+  const CUTR = `M${P2(a0)} L100 48 L100 106 L${P2(b0)} Z`;
+  // The glaze's lower edge on the side, left of the gap and right of it.
+  const DRIPS = `M22 62 C26 60 27 84 34 84 C41 84 38 68 44 70 C48 72 48 80 ${P2([a1[0], a1[1] + 12])} M${P2([a0[0], a0[1] + 14])} C116 84 114 100 122 100 C130 100 127 74 135 74 C143 74 140 88 148 86 C156 84 152 62 160 64 C168 66 166 78 172 74 C176 70 176 62 178 60`;
+  const tilt = (dd: string) => lay(dd, [160, 148], -9);
+  const BAR = tilt('M-60 -8 L-50 -12 L-48 -22 L-38 -20 L-34 -30 L52 -30 L52 30 L-60 30 Z');
+  const SQUARES = ['M-54 4 L-32 4 L-32 24 L-54 24 Z', 'M-26 4 L-4 4 L-4 24 L-26 24 Z', 'M-26 -24 L-4 -24 L-4 -4 L-26 -4 Z'].map(tilt).join(' ');
+  const WRAP = tilt('M10 -32 L54 -32 C57 -32 58 -30 58 -28 L58 28 C58 30 57 32 54 32 L10 32 Z');
+  const FOIL = tilt('M10 -32 L-1 -23 L8 -14 L-2 -4 L9 6 L-1 16 L7 24 L2 32 L18 32 L18 -32 Z');
+  const BIT = lay('M-13 -11 L11 -13 L7 -2 L15 3 L11 13 L-13 13 Z', [68, 168], -16);
   draw('der Schokoladenkuchen', picture(
-    pen(plate(118, 154, 108), path(CUT, paper), path(RIM, paper)),
-    pencil(path(CUT, { fill: P.brown }), path(RIM, { fill: P.brown }), path(CREAM, { fill: P.camel })),
-    pen(path(CUT), path(RIM), path(CREAM, fine), path(DRIP, paper), path(TOP, paper)),
-    pencil(path(TOP, { fill: P.brown }), path(DRIP, { fill: P.brown })),
-    pen(path(TOP), path(DRIP), path('M62 98 C88 88 108 80 128 74 M140 104 C160 96 176 90 188 78', thin), path(SQ, paper), path(SQS, paper)),
-    pencil(path(SQ, { fill: P.brown }), path(SQS, { fill: P.brown })),
-    pen(path(SQ), path(SQS), path('M123 65 L133 86 M113 79 L143 72', thin)),
+    pencil(path(SIDE, { fill: P.brown }), path(TOP, { fill: P.brown }), path(CUTL, { fill: P.brown }), path(CUTR, { fill: P.brown })),
+    pen(path(SIDE), path(TOP), path(CUTL), path(CUTR), path(DRIPS),
+      path('M66 68 L82 74 M66 84 L82 90 M66 100 L78 104 M104 74 L108 72 M104 90 L108 88', fine),
+      gleam(46, 38, 88, 30, 3), path('M118 30 C136 32 152 38 160 46', thin)),
+    pen(path(BAR, paper), path(BIT, paper)),
+    pencil(path(BAR, { fill: P.brown }), path(BIT, { fill: P.brown })),
+    pen(path(BAR), path(SQUARES, thin), path(BIT), path(FOIL, paper), path(WRAP, paper)),
+    pencil(path(FOIL, { fill: P.graphite }), path(WRAP, { fill: P.coral })),
+    pen(path(FOIL), path(WRAP), path(tilt('M27 -32 L27 32 M48 -32 L48 32'), thin)),
   ));
 }
 

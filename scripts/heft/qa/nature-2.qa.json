@@ -325,7 +325,7 @@
    ]
   },
   "voc:A1:das Meer": {
-   "status": "passed",
+   "status": "untested",
    "sha": "aee89159c9",
    "bytes": 1531,
    "pencil": "sky",
@@ -355,7 +355,8 @@
      "confidence": "sure",
      "why": "A is a small pond-like water body ringed by land, trees and reeds; B is open water to the horizon with waves, a sailboat and gulls."
     }
-   ]
+   ],
+   "todo": "test it beside der Strand"
   },
   "voc:A1:der Hund": {
    "status": "passed",
