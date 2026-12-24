@@ -50,6 +50,16 @@ describe('namesAny', () => {
     expect(toldApart({ A: 'cupboard (der Schrank)', B: 'wardrobe (der Kleiderschrank)', confidence: 'guessing' }, 'a', 'b', accept)).toBe(false);
     expect(toldApart({ A: 'cupboard (der Schrank)', B: 'wardrobe (der Kleiderschrank)', confidence: 'fairly sure' }, 'a', 'b', accept)).toBe(true);
   });
+  it('lets the headword a tester chose decide where each word accepts the other', () => {
+    const k = 'voc:A2:der Karton'; const s = 'voc:A1:die Schachtel';
+    const accept = {
+      [k]: { en: ['carton', 'cardboard box', 'box'], de: ['Karton', 'Schachtel', 'Box'] },
+      [s]: { en: ['box', 'cardboard box', 'carton'], de: ['Schachtel', 'Karton', 'Kiste', 'Box'] },
+    };
+    expect(toldApart({ A: 'carton (der Karton)', B: 'box (die Schachtel)' }, k, s, accept)).toBe(true);
+    expect(toldApart({ A: 'box (die Schachtel)', B: 'carton (der Karton)' }, k, s, accept)).toBe(false);
+    expect(toldApart({ A: 'carton (der Karton)', B: 'carton (der Karton)' }, k, s, accept)).toBe(false);
+  });
   it('reads the German a pair tester chose before the gloss it echoed', () => {
     const accept = {
       shop: { en: ['shopping', 'shop', 'buying groceries'], de: ['einkaufen'] },
