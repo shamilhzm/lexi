@@ -1,0 +1,721 @@
+{
+ "chunk": "a2-animals-1",
+ "words": {
+  "voc:A2:das Schwein": {
+   "status": "passed",
+   "sha": "cd0b942a6a",
+   "bytes": 2221,
+   "pencil": "coral",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "cd0b942a6a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pig",
+     "alt": [
+      "piggy"
+     ],
+     "de": "das Schwein",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Rind": {
+   "status": "passed",
+   "sha": "369d697730",
+   "bytes": 2456,
+   "pencil": "brown",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "369d697730",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cow",
+     "alt": [
+      "cattle",
+      "dairy cow"
+     ],
+     "de": "die Kuh",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Ente": {
+   "status": "passed",
+   "sha": "1867a368d1",
+   "bytes": 2283,
+   "pencil": "sky",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "1867a368d1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "duck",
+     "alt": [
+      "drake",
+      "mallard"
+     ],
+     "de": "die Ente",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Gans",
+     "round": 1,
+     "sha": "1867a368d1",
+     "withSha": "38e5da67d7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a swimming mallard with a green head and curled tail, while B has a long neck and stands on land."
+    }
+   ]
+  },
+  "voc:A2:die Gans": {
+   "status": "passed",
+   "sha": "38e5da67d7",
+   "bytes": 1775,
+   "pencil": "graphite",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "38e5da67d7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "goose",
+     "alt": [
+      "duck"
+     ],
+     "de": "die Gans",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Ente",
+     "round": 1,
+     "sha": "38e5da67d7",
+     "withSha": "1867a368d1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a swimming mallard with a green head and curled tail, while B has a long neck and stands on land."
+    }
+   ]
+  },
+  "voc:A2:das Kaninchen": {
+   "status": "passed",
+   "sha": "b23632154c",
+   "bytes": 2497,
+   "pencil": "graphite",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "b23632154c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "rabbit",
+     "alt": [
+      "bunny",
+      "hare"
+     ],
+     "de": "das Kaninchen",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Maus": {
+   "status": "passed",
+   "sha": "fb2a4a371e",
+   "bytes": 1926,
+   "pencil": "graphite",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "fb2a4a371e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "mouse",
+     "alt": [
+      "rat",
+      "cheese"
+     ],
+     "de": "die Maus",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Ratte",
+     "round": 1,
+     "sha": "fb2a4a371e",
+     "withSha": "a9d93c939d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a long pointed snout and thick ringed tail, while B has big round ears and cheese."
+    },
+    {
+     "with": "voc:A2:der Hamster",
+     "round": 1,
+     "sha": "fb2a4a371e",
+     "withSha": "37eeb15daa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a chubby-cheeked animal in a running wheel, while B is a grey mouse with cheese."
+    }
+   ]
+  },
+  "voc:A2:die Ratte": {
+   "status": "passed",
+   "sha": "a9d93c939d",
+   "bytes": 2176,
+   "pencil": "brown",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "a9d93c939d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "rat",
+     "alt": [
+      "mouse"
+     ],
+     "de": "die Ratte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Maus",
+     "round": 1,
+     "sha": "a9d93c939d",
+     "withSha": "fb2a4a371e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a long pointed snout and thick ringed tail, while B has big round ears and cheese."
+    }
+   ]
+  },
+  "voc:A2:der Hamster": {
+   "status": "passed",
+   "sha": "37eeb15daa",
+   "bytes": 2496,
+   "pencil": "camel",
+   "share": 0.71,
+   "tries": [
+    {
+     "sha": "37eeb15daa",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hamster",
+     "alt": [
+      "guinea pig",
+      "pet"
+     ],
+     "de": "der Hamster",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Maus",
+     "round": 1,
+     "sha": "37eeb15daa",
+     "withSha": "fb2a4a371e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a chubby-cheeked animal in a running wheel, while B is a grey mouse with cheese."
+    }
+   ]
+  },
+  "voc:A2:die Biene": {
+   "status": "passed",
+   "sha": "75707a2429",
+   "bytes": 1987,
+   "pencil": "ochre",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "75707a2429",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bee",
+     "alt": [
+      "bumblebee",
+      "insect"
+     ],
+     "de": "die Biene",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Insekt",
+     "round": 1,
+     "sha": "75707a2429",
+     "withSha": "cf0a566696",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a striped bee, while B is a generic beetle with six legs."
+    }
+   ]
+  },
+  "voc:A2:der Esel": {
+   "status": "passed",
+   "sha": "c474af54ac",
+   "bytes": 2596,
+   "pencil": "graphite",
+   "share": 0.96,
+   "tries": [
+    {
+     "sha": "c474af54ac",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "donkey",
+     "alt": [
+      "ass",
+      "mule"
+     ],
+     "de": "der Esel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Pferd",
+     "round": 1,
+     "sha": "c474af54ac",
+     "withSha": "955c7dc9f0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has very long ears, a white muzzle and a tufted tail, while A has short ears and a full tail."
+    }
+   ]
+  },
+  "voc:A2:das Insekt": {
+   "status": "failed",
+   "sha": "cf0a566696",
+   "bytes": 1550,
+   "pencil": "leaf",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "cf0a566696",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "beetle",
+     "alt": [
+      "bug",
+      "insect"
+     ],
+     "de": "der Käfer",
+     "pass": false,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Biene",
+     "round": 1,
+     "sha": "cf0a566696",
+     "withSha": "75707a2429",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a striped bee, while B is a generic beetle with six legs."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A2:das Nest": {
+   "status": "passed",
+   "sha": "dc85c22448",
+   "bytes": 2358,
+   "pencil": "camel",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "dc85c22448",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "nest",
+     "alt": [
+      "bird's nest",
+      "eggs"
+     ],
+     "de": "das Nest",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Kätzchen": {
+   "status": "failed",
+   "sha": "f71a8f82d4",
+   "bytes": 2732,
+   "pencil": "graphite",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "f71a8f82d4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cat",
+     "alt": [
+      "kitten",
+      "to play"
+     ],
+     "de": "die Katze",
+     "pass": false,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Katze",
+     "round": 1,
+     "sha": "f71a8f82d4",
+     "withSha": "721da0d0b7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a big head, small body and plays with a ball of yarn, while A sits like an adult cat."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A2:die Schlange": {
+   "status": "passed",
+   "sha": "bee214eb70",
+   "bytes": 2490,
+   "pencil": "leaf",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "bee214eb70",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "snake",
+     "alt": [
+      "serpent"
+     ],
+     "de": "die Schlange",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Dinosaurier": {
+   "status": "passed",
+   "sha": "4d8b64a745",
+   "bytes": 2424,
+   "pencil": "leaf",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "4d8b64a745",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "dinosaur",
+     "alt": [
+      "brontosaurus"
+     ],
+     "de": "der Dinosaurier",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:bellen": {
+   "status": "passed",
+   "sha": "f7088f0073",
+   "bytes": 1969,
+   "pencil": "camel",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "f7088f0073",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to bark",
+     "alt": [
+      "dog",
+      "to howl"
+     ],
+     "de": "bellen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Hund",
+     "round": 1,
+     "sha": "f7088f0073",
+     "withSha": "c70d76bdd3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows an open mouth with sound waves, while A is a dog just standing."
+    }
+   ]
+  },
+  "voc:A2:fressen": {
+   "status": "passed",
+   "sha": "1adccffe70",
+   "bytes": 2436,
+   "pencil": "camel",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "1adccffe70",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to eat (of an animal)",
+     "alt": [
+      "dog food",
+      "dog"
+     ],
+     "de": "fressen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:essen",
+     "round": 1,
+     "sha": "1adccffe70",
+     "withSha": "c3d27040a5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows an animal eating from a bowl, while B shows a person eating at a table."
+    }
+   ]
+  },
+  "voc:A2:das Tierheim": {
+   "status": "passed",
+   "sha": "c46fc6340d",
+   "bytes": 2531,
+   "pencil": "graphite",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "c46fc6340d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "animal shelter",
+     "alt": [
+      "pet boarding"
+     ],
+     "de": "das Tierheim",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Zoo",
+     "round": 1,
+     "sha": "c46fc6340d",
+     "withSha": "c616863185",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a dog and cat in a house with a heart, while B shows an elephant and giraffe with a visitor."
+    }
+   ]
+  },
+  "voc:A2:der Zoo": {
+   "status": "passed",
+   "sha": "c616863185",
+   "bytes": 3435,
+   "pencil": "ochre",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "c616863185",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "zoo",
+     "alt": [
+      "animal park",
+      "visit to the zoo"
+     ],
+     "de": "der Zoo",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Tierheim",
+     "round": 1,
+     "sha": "c616863185",
+     "withSha": "c46fc6340d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a dog and cat in a house with a heart, while B shows an elephant and giraffe with a visitor."
+    }
+   ]
+  },
+  "voc:A2:der Tierarzt": {
+   "status": "passed",
+   "sha": "16565de4e6",
+   "bytes": 3373,
+   "pencil": "camel",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "16565de4e6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "vet",
+     "alt": [
+      "veterinarian",
+      "to examine"
+     ],
+     "de": "die Tierärztin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Arzt",
+     "round": 1,
+     "sha": "16565de4e6",
+     "withSha": "be1a1960fc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person in a coat examining a dog on a table, while B shows only a person with a stethoscope."
+    }
+   ]
+  },
+  "voc:A2:der Bauernhof": {
+   "status": "passed",
+   "sha": "481377cdcf",
+   "bytes": 2712,
+   "pencil": "brick",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "481377cdcf",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "farm",
+     "alt": [
+      "farmyard",
+      "countryside"
+     ],
+     "de": "der Bauernhof",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Dorf",
+     "round": 1,
+     "sha": "481377cdcf",
+     "withSha": "48fb38289e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a barn, silo, cow and hen, while B has many houses around a church."
+    }
+   ]
+  },
+  "voc:A2:die Pflanze": {
+   "status": "passed",
+   "sha": "50f72a6e97",
+   "bytes": 1195,
+   "pencil": "leaf",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "50f72a6e97",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "plant",
+     "alt": [
+      "potted plant",
+      "houseplant"
+     ],
+     "de": "die Pflanze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Gras": {
+   "status": "passed",
+   "sha": "6b74b3bc1c",
+   "bytes": 1764,
+   "pencil": "leaf",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "6b74b3bc1c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "grass",
+     "alt": [
+      "snail",
+      "meadow"
+     ],
+     "de": "das Gras",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Sonnenblume": {
+   "status": "passed",
+   "sha": "20479c08b3",
+   "bytes": 3002,
+   "pencil": "ochre",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "20479c08b3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sunflower",
+     "alt": [
+      "flower"
+     ],
+     "de": "die Sonnenblume",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Blume",
+     "round": 1,
+     "sha": "20479c08b3",
+     "withSha": "aae943de43",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a large seed disc and many yellow petals, while B is a simple five-petal flower."
+    }
+   ]
+  }
+ }
+}

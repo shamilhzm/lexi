@@ -1,0 +1,379 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-animals-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "16565de4e6": "voc:A2:der Tierarzt",
+  "1867a368d1": "voc:A2:die Ente",
+  "1adccffe70": "voc:A2:fressen",
+  "20479c08b3": "voc:A2:die Sonnenblume",
+  "369d697730": "voc:A2:das Rind",
+  "37eeb15daa": "voc:A2:der Hamster",
+  "38e5da67d7": "voc:A2:die Gans",
+  "481377cdcf": "voc:A2:der Bauernhof",
+  "48fb38289e": "voc:A1:das Dorf",
+  "4d8b64a745": "voc:A2:der Dinosaurier",
+  "50f72a6e97": "voc:A2:die Pflanze",
+  "6b74b3bc1c": "voc:A2:das Gras",
+  "721da0d0b7": "voc:A1:die Katze",
+  "75707a2429": "voc:A2:die Biene",
+  "955c7dc9f0": "voc:A1:das Pferd",
+  "a9d93c939d": "voc:A2:die Ratte",
+  "aae943de43": "voc:A1:die Blume",
+  "b23632154c": "voc:A2:das Kaninchen",
+  "be1a1960fc": "voc:A1:der Arzt",
+  "bee214eb70": "voc:A2:die Schlange",
+  "c3d27040a5": "voc:A1:essen",
+  "c46fc6340d": "voc:A2:das Tierheim",
+  "c474af54ac": "voc:A2:der Esel",
+  "c616863185": "voc:A2:der Zoo",
+  "c70d76bdd3": "voc:A1:der Hund",
+  "cd0b942a6a": "voc:A2:das Schwein",
+  "cf0a566696": "voc:A2:das Insekt",
+  "dc85c22448": "voc:A2:das Nest",
+  "f7088f0073": "voc:A2:bellen",
+  "f71a8f82d4": "voc:A2:das Kätzchen",
+  "fb2a4a371e": "voc:A2:die Maus"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "16565de4e6": {
+     "en": "vet",
+     "alt": [
+      "veterinarian",
+      "to examine"
+     ],
+     "de": "die Tierärztin"
+    },
+    "20479c08b3": {
+     "en": "sunflower",
+     "alt": [
+      "flower"
+     ],
+     "de": "die Sonnenblume"
+    },
+    "38e5da67d7": {
+     "en": "goose",
+     "alt": [
+      "duck"
+     ],
+     "de": "die Gans"
+    },
+    "50f72a6e97": {
+     "en": "plant",
+     "alt": [
+      "potted plant",
+      "houseplant"
+     ],
+     "de": "die Pflanze"
+    },
+    "a9d93c939d": {
+     "en": "rat",
+     "alt": [
+      "mouse"
+     ],
+     "de": "die Ratte"
+    },
+    "c46fc6340d": {
+     "en": "animal shelter",
+     "alt": [
+      "pet boarding"
+     ],
+     "de": "das Tierheim"
+    },
+    "cd0b942a6a": {
+     "en": "pig",
+     "alt": [
+      "piggy"
+     ],
+     "de": "das Schwein"
+    },
+    "f7088f0073": {
+     "en": "to bark",
+     "alt": [
+      "dog",
+      "to howl"
+     ],
+     "de": "bellen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "1867a368d1": {
+     "en": "duck",
+     "alt": [
+      "drake",
+      "mallard"
+     ],
+     "de": "die Ente"
+    },
+    "369d697730": {
+     "en": "cow",
+     "alt": [
+      "cattle",
+      "dairy cow"
+     ],
+     "de": "die Kuh"
+    },
+    "481377cdcf": {
+     "en": "farm",
+     "alt": [
+      "farmyard",
+      "countryside"
+     ],
+     "de": "der Bauernhof"
+    },
+    "6b74b3bc1c": {
+     "en": "grass",
+     "alt": [
+      "snail",
+      "meadow"
+     ],
+     "de": "das Gras"
+    },
+    "b23632154c": {
+     "en": "rabbit",
+     "alt": [
+      "bunny",
+      "hare"
+     ],
+     "de": "das Kaninchen"
+    },
+    "c474af54ac": {
+     "en": "donkey",
+     "alt": [
+      "ass",
+      "mule"
+     ],
+     "de": "der Esel"
+    },
+    "cf0a566696": {
+     "en": "beetle",
+     "alt": [
+      "bug",
+      "insect"
+     ],
+     "de": "der Käfer"
+    },
+    "f71a8f82d4": {
+     "en": "cat",
+     "alt": [
+      "kitten",
+      "to play"
+     ],
+     "de": "die Katze"
+    },
+    "fb2a4a371e": {
+     "en": "mouse",
+     "alt": [
+      "rat",
+      "cheese"
+     ],
+     "de": "die Maus"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "1adccffe70": {
+     "en": "to eat (of an animal)",
+     "alt": [
+      "dog food",
+      "dog"
+     ],
+     "de": "fressen"
+    },
+    "37eeb15daa": {
+     "en": "hamster",
+     "alt": [
+      "guinea pig",
+      "pet"
+     ],
+     "de": "der Hamster"
+    },
+    "4d8b64a745": {
+     "en": "dinosaur",
+     "alt": [
+      "brontosaurus"
+     ],
+     "de": "der Dinosaurier"
+    },
+    "75707a2429": {
+     "en": "bee",
+     "alt": [
+      "bumblebee",
+      "insect"
+     ],
+     "de": "die Biene"
+    },
+    "bee214eb70": {
+     "en": "snake",
+     "alt": [
+      "serpent"
+     ],
+     "de": "die Schlange"
+    },
+    "c616863185": {
+     "en": "zoo",
+     "alt": [
+      "animal park",
+      "visit to the zoo"
+     ],
+     "de": "der Zoo"
+    },
+    "dc85c22448": {
+     "en": "nest",
+     "alt": [
+      "bird's nest",
+      "eggs"
+     ],
+     "de": "das Nest"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1867a368d1",
+     "B": "38e5da67d7",
+     "reply": {
+      "A": "duck (die Ente)",
+      "B": "goose (die Gans)",
+      "confidence": "sure",
+      "why": "A is a swimming mallard with a green head and curled tail, while B has a long neck and stands on land."
+     }
+    },
+    "p2": {
+     "A": "a9d93c939d",
+     "B": "fb2a4a371e",
+     "reply": {
+      "A": "rat (die Ratte)",
+      "B": "mouse (die Maus)",
+      "confidence": "sure",
+      "why": "A has a long pointed snout and thick ringed tail, while B has big round ears and cheese."
+     }
+    },
+    "p3": {
+     "A": "37eeb15daa",
+     "B": "fb2a4a371e",
+     "reply": {
+      "A": "hamster (der Hamster)",
+      "B": "mouse (die Maus)",
+      "confidence": "sure",
+      "why": "A is a chubby-cheeked animal in a running wheel, while B is a grey mouse with cheese."
+     }
+    },
+    "p4": {
+     "A": "955c7dc9f0",
+     "B": "c474af54ac",
+     "reply": {
+      "A": "horse (das Pferd)",
+      "B": "ass, donkey (der Esel)",
+      "confidence": "sure",
+      "why": "B has very long ears, a white muzzle and a tufted tail, while A has short ears and a full tail."
+     }
+    },
+    "p5": {
+     "A": "721da0d0b7",
+     "B": "f71a8f82d4",
+     "reply": {
+      "A": "cat (die Katze)",
+      "B": "kitten (das Kätzchen)",
+      "confidence": "sure",
+      "why": "B has a big head, small body and plays with a ball of yarn, while A sits like an adult cat."
+     }
+    },
+    "p6": {
+     "A": "c70d76bdd3",
+     "B": "f7088f0073",
+     "reply": {
+      "A": "dog (der Hund)",
+      "B": "to bark (bellen)",
+      "confidence": "sure",
+      "why": "B shows an open mouth with sound waves, while A is a dog just standing."
+     }
+    },
+    "p7": {
+     "A": "1adccffe70",
+     "B": "c3d27040a5",
+     "reply": {
+      "A": "to eat (fressen)",
+      "B": "to eat (essen)",
+      "confidence": "sure",
+      "why": "A shows an animal eating from a bowl, while B shows a person eating at a table."
+     }
+    },
+    "p8": {
+     "A": "c46fc6340d",
+     "B": "c616863185",
+     "reply": {
+      "A": "animal shelter (das Tierheim)",
+      "B": "zoo (der Zoo)",
+      "confidence": "sure",
+      "why": "A shows a dog and cat in a house with a heart, while B shows an elephant and giraffe with a visitor."
+     }
+    },
+    "p9": {
+     "A": "16565de4e6",
+     "B": "be1a1960fc",
+     "reply": {
+      "A": "veterinarian (der Tierarzt)",
+      "B": "doctor (der Arzt)",
+      "confidence": "sure",
+      "why": "A shows a person in a coat examining a dog on a table, while B shows only a person with a stethoscope."
+     }
+    },
+    "p10": {
+     "A": "481377cdcf",
+     "B": "48fb38289e",
+     "reply": {
+      "A": "farm (der Bauernhof)",
+      "B": "village (das Dorf)",
+      "confidence": "sure",
+      "why": "A has a barn, silo, cow and hen, while B has many houses around a church."
+     }
+    },
+    "p11": {
+     "A": "75707a2429",
+     "B": "cf0a566696",
+     "reply": {
+      "A": "bee (die Biene)",
+      "B": "insect (das Insekt)",
+      "confidence": "sure",
+      "why": "A is a striped bee, while B is a generic beetle with six legs."
+     }
+    },
+    "p12": {
+     "A": "20479c08b3",
+     "B": "aae943de43",
+     "reply": {
+      "A": "sunflower (die Sonnenblume)",
+      "B": "flower (die Blume)",
+      "confidence": "sure",
+      "why": "A has a large seed disc and many yellow petals, while B is a simple five-petal flower."
+     }
+    }
+   }
+  }
+ ]
+}
