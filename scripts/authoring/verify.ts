@@ -374,6 +374,35 @@ export function taughtPlurals(wt: string, gender: 'der' | 'die' | 'das' | null):
   return { forms: LEUTE_FIRST(readings[0]), unsure: null };
 }
 
+/** Does the page itself say the noun of this gender has no plural?
+ *
+ *  A page that lists no plural is silent, and silence is not a fact. The statement is a
+ *  dash in the table's `Nominativ Plural` field (*Anonymität*, *Knochenmark*), and it
+ *  has to be made by every Substantiv section of the card's gender: a homograph with a
+ *  plural, a variant field (`Nominativ Plural*`) or a `{{Pl.}}` in the Worttrennung
+ *  line withholds it. An adjectival table has no such field and states nothing. */
+export function statesNoPlural(wt: string, gender: 'der' | 'die' | 'das' | null): boolean {
+  const de = wt.split(/^==\s*[^=]+\s*\(\{\{Sprache\|/m).find((s) => s.startsWith('Deutsch}}')) ?? wt;
+  let stated = false;
+  for (const s of de.split(/^(?====\s*\{\{Wortart\|)/m)) {
+    if (!/^===\s*\{\{Wortart\|Substantiv\|Deutsch\}\}/.test(s)) continue;
+    const table = s.match(/\{\{Deutsch Substantiv Übersicht[\s\S]*?\n\}\}/)?.[0] ?? '';
+    const genus = new Map<string, 'der' | 'die' | 'das'>();
+    for (const m of table.matchAll(/\|\s*Genus(?:\s*(\d+))?\s*=\s*([mfn])\b/g)) genus.set(m[1] ?? '', GENUS[m[2]]);
+    if (gender && genus.size && ![...genus.values()].includes(gender)) continue;
+    const paired = genus.size > 1 && !genus.has('');
+    const values: string[] = [];
+    for (const m of table.matchAll(/\|\s*Nominativ Plural(?:\s*(\d+))?\**\s*=\s*([^\n|}]*)/g)) {
+      if (paired && gender && genus.get(m[1] ?? '') !== gender) continue;
+      values.push(m[2].trim());
+    }
+    const line = s.match(/\{\{Worttrennung\}\}\s*\n:([^\n]*)/)?.[1] ?? '';
+    if (!values.length || values.some((v) => !/^[–—―-]+$/.test(v)) || /\{\{Pl\.\d*\}\}/.test(line)) return false;
+    stated = true;
+  }
+  return stated;
+}
+
 /** de.wiktionary's part-of-speech names → the corpus vocabulary. */
 const POS_MAP: Record<string, string> = {
   Substantiv: 'noun', Verb: 'verb', Adjektiv: 'adjective', Adverb: 'adverb',
@@ -573,7 +602,9 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
     genderRuled = true;
   });
   let pluralRuled = false;
-  if (!facts.plurals.length) fill('plural', (r) => { facts.plurals.push(stripArticle(r.value)); pluralRuled = true; });
+  // A dash is the page speaking, so a ruling may not fill over it.
+  const oneGender = c.gender ?? (facts.genders.size === 1 ? [...facts.genders][0] : null);
+  if (!facts.plurals.length && !(wt && statesNoPlural(wt, oneGender))) fill('plural', (r) => { facts.plurals.push(stripArticle(r.value)); pluralRuled = true; });
   if (!facts.ipa) fill('ipa', (r) => { facts.ipa = r.value; });
 
   // --- part of speech ---
@@ -621,7 +652,16 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
 
   // --- plural ---
   let plural = c.plural ?? null;
-  if (c.pos === 'noun' && facts.plurals.length) {
+  if (c.pos === 'noun' && wt && !dual && statesNoPlural(wt, gender)) {
+    // The corpus writes this as words, not as null, which `corpus:validate --strict`
+    // counts as a missing plural. `fetch-plurals` writes the same.
+    if (/^die\s/i.test(plural ?? '')) {
+      reasons.push(`plural "${plural}" contradicted — the page says there is none`);
+    } else if (!plural) {
+      plural = 'nur Singular';
+      notes.push('plural "nur Singular": the page says there is none');
+    }
+  } else if (c.pos === 'noun' && facts.plurals.length) {
     const attestedPl = facts.plurals.map((p) => p.toLowerCase());
     // A candidate may state one form or several (`die Pizzas / die Pizzen`); every
     // one of them has to be attested.
