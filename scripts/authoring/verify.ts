@@ -28,6 +28,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { buildMatcher } from '../../src/lib/matcher.ts';
+import { conjugate } from '../../src/lib/conjugate.ts';
 import { headwordEvidence } from '../corpus/lib.ts';
 import type { CEFR, Word } from '../../src/types.ts';
 
@@ -455,6 +456,46 @@ export function exampleTeachesWord(card: Word, de: string, corpus: Word[] = [],
   return headwordEvidence(m, card, de).ok;
 }
 
+/** `sich` + verb, with or without its preposition — what `corpus:validate` calls a
+ *  reflexive verb, and refuses to see filed as a phrase. */
+const REFLEXIVE_VERB = /^sich\s+(\p{Ll}+)(?:\s+(?:an|auf|aus|bei|für|gegen|in|mit|nach|über|um|unter|von|vor|zu)(?:\s*\+\s*[ADG])?)?$/u;
+
+/** The pronoun each person takes, in `conjugate`'s order. */
+const REFLEXIVE_PRONOUNS = [['mich', 'mir'], ['dich', 'dir'], ['sich'], ['uns'], ['euch'], ['sich']];
+const AUXILIARY = /^(habe|hast|hat|haben|habt|hatte|hattest|hatten|hattet|bin|bist|ist|sind|seid|war|warst|waren|wart)$/;
+
+/** Is a reflexive verb used as one here? The matcher says the verb is in the sentence
+ *  but not that the pronoun is, so *Er verbündet die Parteien* would pass. The pronoun
+ *  has to stand in the verb's own clause and agree with it where the form says who the
+ *  subject is. A form that does not say (infinitive, participle beside an auxiliary,
+ *  opening imperative, a form only the dictionary table has) takes any of them. */
+function reflexiveIn(card: Word, de: string, lemma: string, corpus: Word[],
+                     attested: Record<string, string[]> | null): boolean {
+  const m = buildMatcher([...corpus.filter((w) => w.kind !== 'grammar'), card], attested);
+  const found = headwordEvidence(m, card, de);
+  if (!found.ok || !found.token) return false;
+  const token = found.token.toLowerCase();
+  const word = new RegExp(`(?<!\\p{L})${escapeRe(found.token)}(?!\\p{L})`, 'u');
+  const clause = de.split(/[,;:.!?()„“”"»«–—]/).find((s) => word.test(s)) ?? '';
+  const words = clause.toLowerCase().match(/\p{L}+/gu) ?? [];
+
+  let persons: number[] = [];
+  let participle = false;
+  try {
+    const c = conjugate(lemma);
+    for (const tense of [c.praesens, c.praeteritum]) {
+      tense.forEach((f, i) => { if (f.toLowerCase().split(' ')[0] === token) persons.push(i); });
+    }
+    participle = c.partizip.toLowerCase() === token;
+  } catch { /* no forms to read a person from */ }
+  const open = token === lemma.toLowerCase()
+    || (participle && words.some((w) => AUXILIARY.test(w)))
+    || words[0] === token;
+  if (open || !persons.length) persons = [0, 1, 2, 3, 4, 5];
+  const fits = new Set(persons.flatMap((n) => REFLEXIVE_PRONOUNS[n]));
+  return words.some((w) => fits.has(w));
+}
+
 const GLOSS_MAX = 80;
 
 const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -507,6 +548,7 @@ async function verifyPhrase(c: Candidate, reasons: string[], notes: string[], ru
   else if (gloss.length > GLOSS_MAX) reasons.push(`gloss over ${GLOSS_MAX} chars`);
   if (/[äöüß]/i.test(gloss.replace(/\b[A-ZÄÖÜ][\wäöüß-]*/g, ''))) reasons.push('gloss looks like German, not English');
   if (c.gender) reasons.push('a phrase carries no gender');
+  if (REFLEXIVE_VERB.test(c.term.trim())) reasons.push('a reflexive verb is not a phrase — set pos "verb"');
   if ((c.ex ?? []).length < 2) reasons.push('needs at least two examples (corpus floor)');
 
   const verbatim = new RegExp(`(?<!\\p{L})${escapeRe(core)}(?!\\p{L})`, 'u');
@@ -735,12 +777,19 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
   // it the gate's blind spot and not the cards' fault. The chunk is the surface
   // form (*Tag der Deutschen Einheit*, *ohne dass*), so containing it, case and
   // all, is the strong check here, exactly as `verifyPhrase` argues.
+  // A reflexive verb has two words and is still a verb: it inflects, and `sich`
+  // changes with the subject, so it is read by the matcher as well as verbatim.
+  const reflexive = c.pos === 'verb' ? c.term.trim().match(REFLEXIVE_VERB) : null;
   const multi = /\s/.test(head.trim());
   const chunk = new RegExp(`(?<!\\p{L})${escapeRe(head.trim())}(?!\\p{L})`, 'u');
   for (const [i, e] of (c.ex ?? []).entries()) {
     if (!e.de?.trim() || !e.en?.trim()) { reasons.push(`example ${i + 1} is incomplete`); continue; }
     if (!/[.!?]$/.test(e.de.trim())) reasons.push(`example ${i + 1} has no sentence-final punctuation`);
-    if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus, inflected)) {
+    if (reflexive) {
+      if (!chunk.test(e.de) && !reflexiveIn(draft, e.de, reflexive[1], corpus, inflected)) {
+        reasons.push(`example ${i + 1} does not use "${head}" with its pronoun — "${e.de}"`);
+      }
+    } else if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus, inflected)) {
       reasons.push(`example ${i + 1} does not contain "${head}"${multi ? ' verbatim' : ''} — "${e.de}"`);
     }
     // Umlauts inside a capitalised word are a name — "Mr Müller", "Köln" — and a

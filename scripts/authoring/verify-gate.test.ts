@@ -112,3 +112,49 @@ describe('a new verb’s irregular past and participle', () => {
     expect(exampleTeachesWord(card, de, [], table)).toBe(true);
   });
 });
+
+describe('a reflexive verb is checked as a verb', () => {
+  pages.set('verbünden', page('verbünden', [
+    '=== {{Wortart|Verb|Deutsch}} ===', ':{{IPA}} {{Lautschrift|fɛɐ̯ˈbʏndn̩}}',
+  ].join('\n')));
+  const reflexive = (...de: string[]) => card({
+    term: 'sich verbünden', en: 'to ally', pos: 'verb', ex: de.map((s) => ({ de: s, en: 'x.' })),
+  });
+  const reasons = async (c: Candidate) => (await verify(c, new Set())).reasons.join(' | ');
+
+  it('accepts inflected forms beside their pronoun', async () => {
+    expect(await reasons(reflexive(
+      'Die Firmen verbünden sich.', 'Ich verbünde mich mit ihnen.',
+    ))).toBe('');
+    expect(await reasons(reflexive(
+      'Er hat sich mit uns verbündet.', 'Wir wollen uns verbünden.',
+    ))).toBe('');
+    expect(await reasons(reflexive(
+      'Ich habe mich mit ihm verbündet.', 'Verbünde dich mit uns.',
+    ))).toBe('');
+  });
+
+  it('refuses the verb used without the reflexive', async () => {
+    expect(await reasons(reflexive('Er verbündet die Parteien.', 'Die Firmen verbünden sich.')))
+      .toMatch(/example 1/);
+  });
+
+  it('refuses a pronoun that cannot be the subject’s own', async () => {
+    expect(await reasons(reflexive('Er verbündet mich mit ihr.', 'Die Firmen verbünden sich.')))
+      .toMatch(/example 1/);
+  });
+
+  it('refuses a pronoun from another clause', async () => {
+    expect(await reasons(reflexive('Er verbündet die Parteien, und sie freuen sich.', 'Die Firmen verbünden sich.')))
+      .toMatch(/example 1/);
+  });
+
+  it('refuses a sentence without the verb', async () => {
+    expect(await reasons(reflexive('Er freut sich.', 'Die Firmen verbünden sich.'))).toMatch(/example 1/);
+  });
+
+  it('is not admitted as a phrase', async () => {
+    expect(await reasons({ ...reflexive('Sie wollen sich verbünden.', 'Wir müssen sich verbünden.'), pos: 'phrase' }))
+      .toMatch(/a reflexive verb/);
+  });
+});
