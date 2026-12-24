@@ -96,7 +96,7 @@ if (VERBOSE && ok.length) {
   for (const v of ok) {
     const c = v.card!;
     console.log(`  ${c.term} [${c.level}/${c.field}] — ${c.en}`);
-    console.log(`      ${c.plural ?? '(no plural)'} · /${c.ipa ?? '—'}/ · ${v.notes.join(', ') || 'nothing from dictionary'}`);
+    console.log(`      ${c.plural ?? '(no plural)'} · /${c.ipa ?? '—'}/ · ${v.notes.join(', ') || 'no facts noted'}`);
     if (v.ruled?.length) console.log(`      ruled: ${v.ruled.join(' · ')}`);
     for (const e of c.ex) console.log(`      « ${e.de} »  ${e.en}`);
   }
