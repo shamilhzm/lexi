@@ -60,3 +60,22 @@ describe('leeren beside leer, kühlen beside kühl', () => {
     expect(read(m, 'Leeren Sie den Papierkorb.', 'Leeren')).toBe('leeren');
   });
 });
+
+describe('the linking -er does not eat the head’s own Er-', () => {
+  const m = buildMatcher([
+    w('der Schaden', 'noun', { gender: 'der', plural: 'die Schäden' }),
+    w('der Satz', 'noun', { gender: 'der', plural: 'die Sätze' }),
+    w('der Ersatz', 'noun', { gender: 'der', plural: 'nur Singular' }),
+    w('das Kind', 'noun', { gender: 'das', plural: 'die Kinder' }),
+    w('das Zimmer', 'noun', { gender: 'das', plural: 'die Zimmer' }),
+    w('der Sohn', 'noun', { gender: 'der', plural: 'die Söhne' }),
+    w('schwieg', 'adjective'),
+  ]);
+  it('heads Schadenersatz with Ersatz', () => {
+    expect(read(m, 'Schadenersatz', 'Schadenersatz')).toBe('der Ersatz');
+  });
+  it('keeps the plural -er, and an -er that opens no other noun', () => {
+    expect(read(m, 'Kinderzimmer', 'Kinderzimmer')).toBe('das Zimmer');
+    expect(read(m, 'Schwiegersohn', 'Schwiegersohn')).toBe('der Sohn');
+  });
+});

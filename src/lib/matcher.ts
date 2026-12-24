@@ -1414,6 +1414,11 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     'arm', 'bus', 'eis', 'uhr', 'hof', 'typ', 'zoo', 'gas', 'tor']);
   const elementOk = (x: string) => x.length >= MIN_ELEMENT || SHORT_ELEMENTS.has(x);
 
+  /** Nouns whose plural ends in -er, by singular. */
+  const erPlural = new Set(corpus
+    .filter((w) => w.pos === 'noun' && pluralForms(w.term, w.plural).some((p) => /er$/.test(p)))
+    .map((w) => stripArticle(w.term).toLowerCase()));
+
   /** Resolve `lc` as a compound whose every element is known. Returns the head. */
   function splitCompound(lc: string, depth: number): Word | null {
     if (depth > 1 || lc.length < 6) return null;
@@ -1437,6 +1442,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         // *Radio|sendung*. A schwa does take the -s (*Liebe|s|brief*), so only
         // a, i, o, u and y close the door.
         if ((fuge === 's' || fuge === 'es') && /[aiouy]$/.test(stem)) continue;
+        // The linking -er is a plural ending: *Kind|er|zimmer*. After a stem with no
+        // such plural, where `er` also opens a longer noun, it belongs to that
+        // noun: *Schaden|ersatz* headed *der Satz*, past *der Ersatz* (2026-12-22).
+        if (fuge === 'er' && !erPlural.has(stem) && index.get(`er${tail}`)?.pos === 'noun') continue;
         if (!fuge && pluralOnly.has(stem) && /[aiouy]s$/.test(stem)) continue;
         if (index.get(stem) || adjIndex.get(stem) || splitCompound(stem, depth + 1)) return head;
       }

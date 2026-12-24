@@ -8840,7 +8840,7 @@ Sie=sie	hat=haben	eine	rein=rein	linguistische=linguistisch	Ausbildung=die Ausbi
 Die	Bedeutung=die Bedeutung	des	Wortes=das Wort	ist=sein	rein=rein	kontextuell=kontextuell
 Kontextuelle=kontextuell	Faktoren=der Faktor	spielen=spielen	bei=bei	der	Auswertung=die Auswertung	eine	große=groß	Rolle=die Rolle
 Mit=mit	dem	Alter=das Alter	lassen=nachlassen	die	kognitiven=kognitiv	Fähigkeiten=die Fähigkeit	langsam=langsam	nach=nachlassen
-Der	Deutschunterricht~der Unterricht	ermöglicht=ermöglichen	der	Sporterziehung~die Ziehung	mit=mit	seinem	fachspezifischen	Instrumentarium	die	kognitive=kognitiv	Erschließung=die Erschließung	ihres	Problemfeldes~das Feld
+Der	Deutschunterricht~der Unterricht	ermöglicht=ermöglichen	der	Sporterziehung~die Erziehung	mit=mit	seinem	fachspezifischen	Instrumentarium	die	kognitive=kognitiv	Erschließung=die Erschließung	ihres	Problemfeldes~das Feld
 Die	Individualisierung=die Individualisierung	der	Gesellschaft=die Gesellschaft	schwächt	traditionelle=traditionell	Bindungen=die Bindung
 Mit=mit	der	Individualisierung=die Individualisierung	wächst=wachsen	auch=auch	die	Einsamkeit=die Einsamkeit
 Die	Polarisierung=die Polarisierung	der	Debatte=die Debatte	macht=machen	Kompromisse=der Kompromiss	schwer=schwer
