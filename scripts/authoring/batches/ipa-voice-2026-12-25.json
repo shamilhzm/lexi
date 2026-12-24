@@ -1,0 +1,74 @@
+[
+  {
+    "id": "voc:A1:hallo",
+    "expect": {
+      "ipa": "haˈloː"
+    },
+    "ipa": "ˈhalo",
+    "src": "de.wiktionary.org/wiki/hallo (the first of its two pronunciations, and the one the card's recording says; the card carried the second)"
+  },
+  {
+    "id": "voc:A1:der Cent",
+    "expect": {
+      "ipa": "t͡sɛnt"
+    },
+    "ipa": "sɛnt",
+    "src": "de.wiktionary.org/wiki/Cent (one of its two pronunciations, neither marked as regional, and the one the card's recording says)"
+  },
+  {
+    "id": "voc:A1:die Mathematik",
+    "expect": {
+      "ipa": "ˌmatəmaˈtɪk"
+    },
+    "ipa": "matemaˈtiːk",
+    "src": "de.wiktionary.org/wiki/Mathematik (the first pronunciation there, and the one the card's recording says; the page has none with ə)"
+  },
+  {
+    "id": "voc:A1:Rad fahren",
+    "expect": {
+      "ipa": "ʁaːt ˈfaːʁən"
+    },
+    "ipa": "ˈʁaːtˌfaːʁən",
+    "src": "de.wiktionary.org/wiki/Rad_fahren (its only pronunciation, stressed on *Rad*, and what the card's recording says; the card stressed *fahren*)"
+  },
+  {
+    "id": "voc:A1:das Schwarze Brett",
+    "expect": {
+      "ipa": "das ˈʃvaʁt͡sə bʁɛt"
+    },
+    "ipa": "ˌʃvaʁt͡sə ˈbʁɛt",
+    "src": "de.wiktionary.org/wiki/Schwarze_Brett (its only pronunciation, stressed on *Brett*, and without the article, which the recording does not say either)"
+  },
+  {
+    "id": "voc:A1:Guten Tag",
+    "expect": {
+      "ipa": "ˈɡuːtn̩ taːk"
+    },
+    "ipa": "ˌɡutn̩ ˈtaːk",
+    "src": "de.wiktionary.org/wiki/guten_Tag (its only pronunciation, stressed on *Tag*; the card gave *Tag* no stress at all)"
+  },
+  {
+    "id": "voc:A1:der Tourist",
+    "expect": {
+      "ipa": "tuːʁɪst"
+    },
+    "ipa": "tuˈʁɪst",
+    "src": "de.wiktionary.org/wiki/Tourist (its only pronunciation; the card marked no stress, and the word is stressed on its last syllable)"
+  },
+  {
+    "id": "voc:A1:die Halbpension",
+    "expect": {
+      "ipa": "ˈhalppɑ̃ˌzi̯oːn"
+    },
+    "ipa": "ˈhalppaŋˌzi̯oːn",
+    "src": "de.wiktionary.org/wiki/Halbpension (its only pronunciation, with [aŋ] and no nasal vowel, and what the card's recording says)"
+  },
+  {
+    "id": "voc:A1:der Polyester",
+    "expect": {
+      "ipa": "polyˈʔɛstɐ"
+    },
+    "ipa": "poliˈʔɛstɐ",
+    "src": "de.wiktionary.org/wiki/Polyester (the second of its two pronunciations, and what the card's recording says: the vowel measures like the [i] of *Polizei*)"
+  }
+]
