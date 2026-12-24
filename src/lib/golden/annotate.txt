@@ -848,7 +848,7 @@ Im	Sommer=der Sommer	fahren=fahren	wir=wir	ans	Meer=das Meer
 Den	ganzen=ganz	Sommer=der Sommer	über=über	hat=haben	es=es	kaum=kaum	geregnet=regnen
 Im	Herbst=der Herbst	ist=sein	es=es	windig=windig
 Im	Herbst=der Herbst	werden=werden	die	Blätter=das Blatt	bunt=bunt
-Im	Herbst=der Herbst	zieht=anziehen	man=man	sich=sich	am	besten=gut	in=in	mehreren	Schichten=die Schicht	an=anziehen
+Im	Herbst=der Herbst	zieht=anziehen	man=man	sich=sich	am	besten=gut	in=in	mehreren=mehrere	Schichten=die Schicht	an=anziehen
 Im	Winter=der Winter	schneit=schneien	es=es
 Im	Winter=der Winter	trage=tragen	ich=ich	einen	warmen=warm	Mantel=der Mantel
 Im	Winter=der Winter	wird=werden	es=es	schon=schon	am	Nachmittag=der Nachmittag	dunkel=dunkel
@@ -5199,7 +5199,7 @@ Die	Verhandlungen=die Verhandlung	scheiterten=scheitern	letztlich=letztlich	an=a
 Die	Verhandlungen=die Verhandlung	zogen=sich hinziehen	sich=sich	über=über	Monate=der Monat	hin=sich hinziehen
 Die	Verhandlung=die Verhandlung	vor=vor	dem	Landgericht=das Landgericht	beginnt=beginnen	um=um	neun=neun	Uhr=die Uhr
 Ich=ich	möchte=mögen	meinen=mein	Job=der Job	kündigen=kündigen
-Die	Firma=die Firma	musste=müssen	mehreren	Mitarbeitern=der Mitarbeiter	kündigen=kündigen
+Die	Firma=die Firma	musste=müssen	mehreren=mehrere	Mitarbeitern=der Mitarbeiter	kündigen=kündigen
 Sie=sie	kündigte=kündigen	ohne=ohne	bereits=bereits	eine	neue=neu	Stelle=die Stelle	in=in	Aussicht=die Aussicht	zu=zu	haben=haben
 Nach=nach	zehn=zehn	Jahren=das Jahr	hat=haben	er=er	endlich=endlich	gekündigt=kündigen
 Er=er	kündigte=kündigen	um=um	sich=sich	selbstständig=selbstständig	zu=zu	machen=machen
@@ -7085,9 +7085,9 @@ Ein	gelungenes=gelingen	Vorstellungsgespräch=das Vorstellungsgespräch	lebt=leb
 Im	Vorstellungsgespräch=das Vorstellungsgespräch	wurde=werden	sie=sie	nach=nach	ihren	Stärken=die Stärke	gefragt=fragen
 Zum	Vorstellungsgespräch=das Vorstellungsgespräch	erschien=erscheinen	sie=sie	gut=gut	vorbereitet=vorbereiten
 Ich=ich	bewerbe=sich bewerben um + A	mich=mich	um=um	ein	Praktikum=das Praktikum
-Sie=sie	bewirbt=sich bewerben	sich=sich	bei=bei	mehreren	Firmen=die Firma
+Sie=sie	bewirbt=sich bewerben	sich=sich	bei=bei	mehreren=mehrere	Firmen=die Firma
 Ich=ich	bewerbe=sich bewerben um + A	mich=mich	um=um	die	Stelle=die Stelle
-Sie=sie	hat=haben	sich=sich	bei=bei	mehreren	Firmen=die Firma	beworben=sich bewerben
+Sie=sie	hat=haben	sich=sich	bei=bei	mehreren=mehrere	Firmen=die Firma	beworben=sich bewerben
 Wer=wer	sich=sich	überzeugend=überzeugend	bewirbt=sich bewerben	hebt=abheben	sich=sich	von=von	der	Masse=die Masse	der	Kandidaten=der Kandidat	ab=abheben
 Ich=ich	bewerbe=sich bewerben	mich=mich	auf=auf	mehrere=mehrere	Stellen=die Stelle	gleichzeitig=gleichzeitig
 Sie=sie	arbeitet=arbeiten	in=in	der	Abteilung=die Abteilung	für=für	Marketing=das Marketing
@@ -8060,7 +8060,7 @@ Der	Konzern=der Konzern	beschäftigt=beschäftigen	weltweit=weltweit	über=über
 Die	Pandemie=die Pandemie	hat=haben	globale=global	Lieferketten=die Lieferkette	unterbrochen=unterbrechen
 Ein	Sturm=der Sturm	unterbrach=unterbrechen	die	gesamte=gesamt	Lieferkette=die Lieferkette
 Ein	Gesetz=das Gesetz	verpflichtet=verpflichtet	Firmen=die Firma	ihre	Lieferketten=die Lieferkette	zu=zu	prüfen=prüfen
-Während=während	der	Pandemie=die Pandemie	riss=reißen	die	Lieferkette=die Lieferkette	an=an	mehreren	Stellen=die Stelle
+Während=während	der	Pandemie=die Pandemie	riss=reißen	die	Lieferkette=die Lieferkette	an=an	mehreren=mehrere	Stellen=die Stelle
 In=in	der	Wirtschaftskrise=die Wirtschaftskrise	verloren=verlieren	Tausende=die Tausend	ihre	Stelle=die Stelle
 Nach=nach	der	Wirtschaftskrise=die Wirtschaftskrise	stieg=steigen	die	Arbeitslosigkeit=die Arbeitslosigkeit
 Unser=unser	Unternehmen=das Unternehmen	expandiert=expandieren	weltweit=weltweit
@@ -11065,7 +11065,7 @@ Der	Waffenstillstand=der Waffenstillstand	hielt=halten	nur=nur	wenige=wenig	Tage
 Eine	kleine=klein	Einheit=die Einheit	sicherte=sichern	die	Brücke=die Brücke
 Die	Einheit=die Einheit	wurde=werden	in=in	die	Hauptstadt=die Hauptstadt	verlegt
 Die	Länder=das Land	schlossen=schließen	ein	militärisches=militärisch	Bündnis=das Bündnis
-Das	Bündnis=das Bündnis	besteht=bestehen aus + D	aus=aus	mehreren	Staaten=der Staat
+Das	Bündnis=das Bündnis	besteht=bestehen aus + D	aus=aus	mehreren=mehrere	Staaten=der Staat
 Der	Offizier=der Offizier	gab=geben	den	Befehl=der Befehl	zum	Angriff=der Angriff
 Sein=sein	Großvater=der Großvater	war=sein	Offizier=der Offizier	bei=bei	der	Marine=marine
 Die	Truppen=die Truppe	wurden=werden	an=an	die	Grenze=die Grenze	verlegt
@@ -15793,7 +15793,7 @@ Sie=sie	überschüttete	ihn=ihn	mit=mit	Konfetti=das Konfetti
 Die	Gäste=der Gast	warfen=werfen	Konfetti=das Konfetti	auf=auf	die	Neuvermählten
 Tom	ist=sein	korrupt=korrupt
 Der	Politiker=der Politiker	ist=sein	korrupt=korrupt
-Bei=bei	fachgerechter	Lagerung=die Lagerung	können=können	Streichhölzer=das Streichholz	auch=auch	noch=noch	nach=nach	mehreren	Jahren=das Jahr	einwandfrei=einwandfrei	benutzt=benutzen	werden=werden
+Bei=bei	fachgerechter	Lagerung=die Lagerung	können=können	Streichhölzer=das Streichholz	auch=auch	noch=noch	nach=nach	mehreren=mehrere	Jahren=das Jahr	einwandfrei=einwandfrei	benutzt=benutzen	werden=werden
 Die	Lagerung=die Lagerung	im	Kühlschrank=der Kühlschrank	verlängert=verlängern	die	Haltbarkeit=die Haltbarkeit
 Zu=zu	tragen=tragen	ist=sein	legere=leger	Geschäftskleidung~die Kleidung
 Ihr=ihr	Mantel=der Mantel	war=sein	für=für	diesen=dieser	Anlass=der Anlass	zu=zu	leger=leger
@@ -17242,7 +17242,7 @@ Zwei=zwei	Spanier=der Spanier	arbeiten=arbeiten	in=in	unserem	Büro=das Büro
 Die	Umstellung=die Umstellung	auf=auf	das	neue=neu	System=das System	dauert=dauern	Monate=der Monat
 Für=für	ihn=ihn	war=sein	die	Umstellung=die Umstellung	schwer=schwer
 Sein=sein	Abgang=der Abgang	kam=kommen	völlig=völlig	überraschend=überraschend
-Nach=nach	mehreren	Abgängen=der Abgang	fehlt=fehlen	der	Mannschaft=die Mannschaft	Erfahrung=die Erfahrung
+Nach=nach	mehreren=mehrere	Abgängen=der Abgang	fehlt=fehlen	der	Mannschaft=die Mannschaft	Erfahrung=die Erfahrung
 Der	Pokal=der Pokal	steht=stehen	im	Vereinsheim~das Heim
 Sie=sie	haben=haben	schon=schon	drei=drei	Pokale=der Pokal	gewonnen=gewinnen
 Der	Superstar=der Superstar	kam=kommen	eine	Stunde=die Stunde	zu=zu	spät=spät
@@ -17384,7 +17384,7 @@ Beide=beide	Delegationen=die Delegation	sprachen=sprechen	von=von	Fortschritten=
 Das	ist=sein	eine	rein=rein	interne=intern	Angelegenheit=die Angelegenheit
 Intern=intern	wird=werden	die	Entscheidung=die Entscheidung	längst=längst	kritisiert=kritisieren
 Der	Rückschlag=der Rückschlag	hat=haben	ihn=ihn	nicht=nicht	aufgehalten=aufhalten
-Nach=nach	mehreren	Rückschlägen=der Rückschlag	gab=aufgeben	sie=sie	auf=aufgeben
+Nach=nach	mehreren=mehrere	Rückschlägen=der Rückschlag	gab=aufgeben	sie=sie	auf=aufgeben
 Der	Besuch=der Besuch	kam=kommen	völlig=völlig	unerwartet=unerwartet
 Es=es	gab=geben	ein	unerwartetes=unerwartet	Problem=das Problem
 Der	öffentliche=öffentlich	Rundfunk=der Rundfunk	wird=werden	aus=aus	Beiträgen=der Beitrag	finanziert=finanzieren
@@ -17398,7 +17398,7 @@ Beide=beide	Geschlechter=das Geschlecht	sind=sein	gleich=gleich	vertreten=vertre
 Die	Demo=die Demo	beginnt=beginnen	um=um	zwei=zwei	Uhr=die Uhr	am	Marktplatz=der Marktplatz
 An=an	der	Demo=die Demo	nahmen=teilnehmen an + D	tausende=die Tausend	Menschen=der Mensch	teil=teilnehmen an + D
 Die	Suche=die Suche	blieb=bleiben	erfolglos=erfolglos
-Nach=nach	mehreren	erfolglosen=erfolglos	Versuchen=der Versuch	gab=aufgeben	er=er	auf=aufgeben
+Nach=nach	mehreren=mehrere	erfolglosen=erfolglos	Versuchen=der Versuch	gab=aufgeben	er=er	auf=aufgeben
 An=an	einen	Gott=der Gott	hat=haben	er=er	nie=nie	geglaubt=glauben
 Die	alten=alt	Griechen=der Grieche	verehrten=verehren	viele=viel	Götter=der Gott
 Ich=ich	habe=haben	kein=kein	Geld=das Geld	dabei=dabei
@@ -19496,7 +19496,7 @@ Die	Preise=der Preis	für=für	Arzneimittel=das Arzneimittel	steigen=steigen
 Über=über	dem	Eingang=der Eingang	hängt=hängen	ein	großes=groß	Banner=das Banner
 Auf=auf	der	Website=die Website	blinkt=blinken	ein	Banner=das Banner
 Bildung=die Bildung	ist=sein	ein	wichtiger=wichtig	Baustein=der Baustein	für=für	Integration=die Integration
-Der	Kurs=der Kurs	besteht=bestehen aus + D	aus=aus	mehreren	Bausteinen=der Baustein
+Der	Kurs=der Kurs	besteht=bestehen aus + D	aus=aus	mehreren=mehrere	Bausteinen=der Baustein
 Höchstwahrscheinlich=höchstwahrscheinlich	kommt=kommen	er=er	morgen=morgen
 Das	Rennen=das Rennen	wird=werden	höchstwahrscheinlich=höchstwahrscheinlich	verschoben=verschieben
 Die	Küstenwache=die Küstenwache	hat=haben	die	Menschen=der Mensch	gerettet=retten

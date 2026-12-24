@@ -337,6 +337,9 @@ const EXTRA_CLOSED_FORMS: Record<string, string[]> = {
   // *Er hat niemandem geholfen* left both A1 cards dark in the serial.
   jemand: ['jemanden', 'jemandem', 'jemandes'],
   niemand: ['niemanden', 'niemandem', 'niemandes'],
+  // *mehrere* is carded as a pronoun, so no adjective ending reaches it, and
+  // *mehreren Leuten* read as nothing (2026-12-22).
+  mehrere: ['mehreren', 'mehrerer', 'mehrerem', 'mehreres'],
 };
 
 // Loanwords keep their diacritics in German — Café, Büro's fine but Café, Résumé,
