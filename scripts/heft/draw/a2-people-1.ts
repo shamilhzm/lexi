@@ -2,7 +2,7 @@
 // where the word takes two) at the most legible moment, with one prop. Pairs drawn to be
 // told apart: der Dieb / stehlen, klettern / steigen, die Polizistin / der Polizist,
 // küssen / das Paar.
-import { P, d, path, circle, pen, pencil, picture, ground, person, figure, layers3, hand, counter, speed, drop, warp, scaled, turn, mapPath, shoe, sideHair, roundRect, gleam } from '../kit.ts';
+import { P, d, path, circle, rect, pen, pencil, picture, ground, person, figure, layers3, hand, counter, speed, drop, ellipse, warp, scaled, turn, mapPath, shoe, sideHair, roundRect, gleam } from '../kit.ts';
 import type { Pt, FigureParts } from '../kit.ts';
 import { chunkOf } from '../chunks.ts';
 
@@ -192,22 +192,21 @@ const bigger = (k: number, x: number, f: FigureParts): FigureParts => ({ back: s
 // With the hands.
 
 {
-  // Building: laying a brick on the half-built wall, the trowel in the other hand.
-  const bricks = (y: number, edges: number[]) => edges.slice(1).map((x, i) => d`M${edges[i]} ${y} H${x} V${y + 17} H${edges[i]} Z`).join(' ');
-  const WALL = [bricks(159, [106, 142, 178, 214]), bricks(142, [106, 124, 160, 196, 214]), bricks(125, [106, 142, 178])].join(' ');
-  const BRICK = 'M138 92 H176 V108 H138 Z';
+  // Building: the roof, the last piece, lifted onto a house of big blocks.
+  const row = (y: number, edges: number[]) => edges.slice(1).map((x, i) => d`M${edges[i]} ${y} H${x} V${y + 28} H${edges[i]} Z`).join(' ');
+  const WALLS = [row(148, [114, 148, 184, 222]), row(120, [114, 168, 222]), row(92, [114, 148, 184, 222])].join(' ');
+  const DOOR = 'M152 176 V150 C152 138 180 138 180 150 V176 Z';
+  const ROOF = 'M96 72 L162 24 L228 72 Z';
   const f = figure({
-    head: [78, 62], neck: [78, 76], hip: [68, 120], tilt: 10,
-    farArm: [[76, 82], [92, 112], [112, 110]], nearArm: [[78, 82], [110, 90], [144, 90]],
-    farLeg: [[66, 120], [52, 144], [46, 168]], nearLeg: [[70, 120], [82, 144], [84, 168]],
-  }, { skin: P.skin3, hair: 'none', top: P.ochre });
-  const HAT = 'M65 58 C64 40 92 40 91 58 Z';
+    head: [54, 68], neck: [54, 82], hip: [52, 124], tilt: -12,
+    farArm: [[52, 88], [82, 92], [116, 74]], nearArm: [[54, 88], [72, 106], [100, 75]],
+    farLeg: [[50, 124], [38, 148], [30, 168]], nearLeg: [[54, 124], [68, 146], [70, 168]],
+  }, { skin: P.skin3, hair: 'short', hairPencil: P.brick, top: P.ochre, trousers: P.ochre });
   draw('bauen', picture(
-    pencil(path(WALL, { fill: P.brick }), path(BRICK, { fill: P.brick })),
-    pen(path(WALL), path(BRICK), path('M108 124 C118 121 130 126 142 123 C154 120 164 126 176 123', { 'stroke-width': 1.6 })),
-    ...layers3(f, { fill: path(HAT, { fill: P.ochre }), front: path(HAT) + path('M62 58 H97', { 'stroke-width': 3 }) }),
-    pen(path('M113 110 L121 110 L124 118', { 'stroke-width': 3.6 }), path('M112 118 L130 116 L156 124 L126 132 Z', { fill: 'paper', 'stroke-width': 2.2 }),
-      path('M148 82 V74 M162 83 L165 76', { 'stroke-width': 1.6 }), ground(24, 228)),
+    pencil(path(WALLS, { fill: P.brick }), path(ROOF, { fill: P.brick })),
+    pen(path(WALLS), path(DOOR, { fill: 'paper' }), path(ROOF)),
+    ...layers3(f),
+    pen(path('M122 80 V87 M162 78 V86 M202 80 V87', { 'stroke-width': 2.2 }), ground(14, 232)),
   ));
 }
 
@@ -282,24 +281,26 @@ const bigger = (k: number, x: number, f: FigureParts): FigureParts => ({ back: s
 }
 
 {
-  // The kiss: two heads in profile, lips meeting, her arm round his neck, a heart over them.
-  const HIM = 'M116 76 C116 46 78 40 64 62 C54 78 60 98 74 108 L72 122 C50 126 38 146 36 186 H112 C114 156 110 132 94 122 L94 112 C106 110 112 102 112 94 L118 92 C122 88 118 84 116 76 Z';
-  const HER = 'M118 82 C120 56 154 48 170 68 C180 84 176 106 160 116 L162 128 C184 132 198 152 200 186 H126 C124 160 128 140 142 130 L142 120 C130 118 122 108 122 100 L117 98 C114 94 117 88 118 82 Z';
-  const HIS_HAIR = 'M112 66 C106 44 70 40 60 66 C54 82 60 100 74 108 C72 98 76 92 80 90 C84 86 82 78 88 74 C96 72 106 72 112 66 Z';
-  const HER_HAIR = 'M122 72 C130 48 172 46 178 80 C182 100 178 124 190 140 C176 146 164 138 160 126 C160 112 156 100 152 92 C152 80 136 76 122 72 Z';
-  // Her sleeve grows out of her shoulder: two edges and no end.
-  const ARM = 'M184 138 C164 150 128 142 98 120 L90 130 C112 156 144 170 182 164 Z';
-  const ARM_INK = 'M188 140 C166 150 128 142 98 120 M90 130 C112 154 140 168 170 164';
+  // The kiss: two heads in profile, tilted, the lips pushed out and meeting; he leans
+  // down to her, she lifts her face, her arm round his shoulder.
+  // A head about the origin, facing right.
+  const HEAD = 'M28 -10 C24 -36 -24 -40 -31 -8 C-35 14 -20 34 0 36 C12 40 24 40 28 33 C35 33 39 28 33 24 C41 23 42 17 33 15 L30 11 L37 7 C34 2 29 -2 28 -10 Z';
+  const HIS = 'M29 -10 C26 -38 -24 -42 -33 -8 C-37 12 -28 24 -18 28 C-18 18 -12 14 -10 8 C-6 2 -10 -6 -2 -10 C8 -14 22 -14 29 -10 Z';
+  const HERS = 'M29 -10 C26 -38 -26 -44 -35 -8 C-40 16 -36 38 -48 54 C-34 62 -14 58 -8 44 C-8 30 -6 16 -8 6 C-10 -8 8 -14 29 -10 Z';
+  const put = (c: Pt, flip: boolean) => (dd: string) => mapPath(dd, ([x, y]) => turn(c, 18)([c[0] + (flip ? -x : x) * 1.12, c[1] + y * 1.12]));
+  const him = put([87, 66], false); const her = put([171, 92], true);
+  const NECKS = 'M62 82 C66 100 64 112 56 122 L98 130 C94 118 96 108 102 100 Z M156 122 C158 132 154 140 148 146 L188 138 C180 132 180 122 184 112 Z';
+  const HIM_TOP = 'M20 186 C22 148 38 122 62 119 C74 128 86 130 98 126 C120 134 128 156 128 186 Z';
+  const HER_TOP = 'M122 186 C122 160 134 142 150 139 C160 146 174 144 185 133 C206 140 220 160 222 186 Z';
+  const ARM = limb([188, 164], [132, 172], [90, 140], 19, true);
   draw('küssen', picture(
-    pen(path(HIM, { fill: 'paper' }), path(HER, { fill: 'paper' })),
-    pencil(path(HIM, { fill: P.skin2 }), path(HER, { fill: P.skin2 }), path('M72 122 C50 126 38 146 36 186 H112 C114 156 110 132 94 122 C88 128 78 128 72 122 Z', { fill: P.brown }),
-      path('M142 130 C128 140 124 160 126 186 H200 C198 152 184 132 162 128 C158 134 148 135 142 130 Z', { fill: P.coral }), path(HIS_HAIR, { fill: P.brown }), path(HER_HAIR, { fill: P.brown })),
-    pen(path(HIM), path(HER), path(HIS_HAIR), path(HER_HAIR), path('M72 122 C78 128 88 128 94 122 M142 130 C148 135 158 134 162 128', { 'stroke-width': 2 }),
-      path(ARM, { fill: 'paper', stroke: 'none' })),
-    pencil(path(ARM, { fill: P.coral })),
-    pen(path(ARM_INK), circle(93, 124, 7, { fill: 'paper', 'stroke-width': 2.2 })),
-    pencil(path(heart(118, 30, 15), { fill: P.coral }), circle(93, 124, 7, { fill: P.skin2 })),
-    pen(path(heart(118, 30, 15))),
+    pen(path(NECKS, { fill: 'paper' }), path(HIM_TOP, { fill: 'paper' }), path(HER_TOP, { fill: 'paper' })),
+    pencil(path(NECKS, { fill: P.skin2 }), path(HIM_TOP, { fill: P.brown }), path(HER_TOP, { fill: P.coral })),
+    pen(path(NECKS), path(HIM_TOP), path(HER_TOP), path(him(HEAD), { fill: 'paper' }), path(her(HEAD), { fill: 'paper' })),
+    pencil(path(him(HEAD), { fill: P.skin2 }), path(her(HEAD), { fill: P.skin2 }), path(him(HIS), { fill: P.brown }), path(her(HERS), { fill: P.brown })),
+    pen(path(him(HEAD)), path(her(HEAD)), path(him(HIS)), path(her(HERS)), path(ARM, { fill: 'paper' })),
+    pencil(path(ARM, { fill: P.coral }), circle(89, 136, 8, { fill: P.skin2 })),
+    pen(path(ARM), circle(89, 136, 8, { 'stroke-width': 2.2 }), path('M122 64 V52 M132 68 L140 58', { 'stroke-width': 2.2 })),
   ));
 }
 
@@ -346,45 +347,50 @@ const spokes = (cx: number, cy: number, r: number) => [15, 60, 105, 150].map((a)
 }).join(' ');
 
 {
-  // The cyclist: helmet on, leaning into the handlebar, the wind behind.
-  const f = figure({
-    head: [146, 46], neck: [134, 56], hip: [96, 88], tilt: 6,
-    farArm: [[132, 62], [146, 82], [160, 88]], nearArm: [[134, 62], [142, 88], [164, 90]],
-    farLeg: [[94, 88], [128, 104], [112, 124]], nearLeg: [[98, 88], [126, 116], [118, 152]],
-  }, { skin: P.skin2, hair: 'none', top: P.coral });
-  const FRAME = 'M68 142 L98 98 L156 102 L116 142 Z M98 98 L96 92 M68 142 H116 L98 98 M156 102 L176 142 M156 102 L154 90 H166';
-  const HELMET = 'M132 44 C132 24 164 26 161 44 L150 40 Z';
+  // The cyclist, from the front and large: open face, a slotted helmet, hands on the bar
+  // with its bell, one thin wheel below, a foot on each pedal.
+  const JERSEY = 'M110 68 C114 72 126 72 130 68 C146 68 160 74 160 84 L148 98 L142 92 C140 102 140 110 141 120 C128 124 112 124 99 120 C100 110 100 102 98 92 L92 98 L80 84 C80 74 94 68 110 68 Z';
+  const HELMET = 'M92 40 C88 5 152 5 148 40 C132 30 108 30 92 40 Z';
+  const ARMS = `${limb([88, 82], [74, 100], [82, 114], 11)} ${limb([152, 82], [166, 100], [158, 114], 11)}`;
+  const LEGS = `${limb([108, 118], [90, 134], [98, 158], 13)} ${limb([132, 118], [150, 126], [142, 148], 13)}`;
   draw('der Radfahrer', picture(
-    pen(circle(68, 142, 32), circle(176, 142, 32), path(`${spokes(68, 142, 32)} ${spokes(176, 142, 32)}`, { 'stroke-width': 1.3 })),
-    pencil(path(FRAME, { fill: 'none', stroke: P.graphite, 'stroke-width': 7 })),
-    pen(path(FRAME), path('M88 92 H108', { 'stroke-width': 4 }), circle(116, 142, 7, { fill: 'paper' }), path('M116 142 L110 126 M116 142 L122 156', { 'stroke-width': 2.2 })),
-    ...layers3(f, {
-      fill: path(HELMET, { fill: P.coral }),
-      front: path(HELMET) + path('M140 32 L146 38 M148 29 L154 36', { 'stroke-width': 1.6 }) + speed(78, 46, [34, 40, 22]) + ground(24, 220),
-    }),
+    pen(path(roundRect(114, 118, 12, 60, 6), { fill: 'paper' }), path(LEGS, { fill: 'paper' }), path('M115 120 L112 150 M125 120 L128 150', { 'stroke-width': 2.2 }), circle(120, 150, 3, { fill: 'paper' }),
+      path('M112 150 H100 M128 150 H140', { 'stroke-width': 2.2 }), path(roundRect(88, 162, 20, 7, 3) + roundRect(132, 152, 20, 7, 3), { fill: 'paper', 'stroke-width': 2.2 })),
+    pencil(path(LEGS, { fill: P.skin2 })),
+    pen(path(JERSEY, { fill: 'paper' }), rect(113, 56, 14, 14, { fill: 'paper', stroke: 'none' }), circle(120, 42, 25, { fill: 'paper' }), path(ARMS, { fill: 'paper' })),
+    pencil(path(JERSEY, { fill: P.leaf }), circle(120, 42, 25, { fill: P.skin2 }), rect(113, 63, 14, 8, { fill: P.skin2 }), path(ARMS, { fill: P.skin2 }), path(HELMET, { fill: P.coral })),
+    pen(path(JERSEY), circle(120, 42, 25), path('M113 65 V70 M127 65 V70'), path(ARMS), path(HELMET),
+      path('M107 17 L111 30 M120 14 V29 M133 17 L129 30', { 'stroke-width': 4 }), path('M96 40 L112 66 M144 40 L128 66', { 'stroke-width': 1.6 }),
+      path('M62 116 C80 112 100 116 110 118 H130 C140 116 160 112 178 116', { 'stroke-width': 4 }),
+      circle(82, 115, 6, { fill: 'paper', 'stroke-width': 2.2 }), circle(158, 115, 6, { fill: 'paper', 'stroke-width': 2.2 }),
+      path('M164 112 C164 101 180 101 180 112 Z', { fill: 'paper', 'stroke-width': 2.2 }), path('M172 103 V99 M184 102 L188 98 M186 110 H191', { 'stroke-width': 1.6 }),
+      ground(70, 170)),
   ));
 }
 
 {
-  // The motorcyclist: full helmet, leather jacket, low over the tank of a big machine.
-  const f = figure({
-    head: [134, 56], neck: [124, 72], hip: [92, 108],
-    farArm: [[122, 78], [138, 98], [160, 92]], nearArm: [[124, 80], [134, 108], [164, 94]],
-    farLeg: [[90, 108], [126, 114], [128, 148]], nearLeg: [[94, 110], [130, 118], [126, 152]],
-  }, { skin: P.skin1, hair: 'none', top: P.graphite, trousers: P.graphite });
-  const BODY = 'M58 112 C70 108 86 114 102 112 C114 98 142 92 154 106 L164 120 C156 128 150 132 148 144 L104 148 C94 138 80 124 58 112 Z';
-  const HELMET = 'M118 54 C116 30 154 30 154 54 C154 64 150 70 142 70 H128 C122 68 118 62 118 54 Z';
-  const VISOR = 'M138 46 C146 46 152 48 154 54 C154 57 152 60 150 60 H138 C134 56 134 50 138 46 Z';
-  const wheel = (cx: number) => circle(cx, 148, 23, { fill: 'none', 'stroke-width': 2.6 }) + circle(cx, 148, 13) + circle(cx, 148, 4);
+  // The motorcyclist, from the front and large: full helmet with a wide visor, a broad
+  // jacket, gloved hands on the wide bar, the headlight and the front wheel below.
+  const HELMET = 'M88 46 C86 5 154 5 152 46 C152 64 142 72 132 72 H108 C98 72 88 64 88 46 Z';
+  const VISOR = 'M92 30 C108 24 132 24 148 30 C150 42 146 50 138 52 C128 50 112 50 102 52 C94 50 90 42 92 30 Z';
+  const JACKET = 'M106 68 C112 74 128 74 134 68 C156 68 176 76 176 90 L150 104 L146 128 C130 132 110 132 94 128 L90 104 L64 90 C64 76 84 68 106 68 Z';
+  const ARMS = `${limb([80, 84], [56, 100], [56, 108], 19, true)} ${limb([160, 84], [184, 100], [184, 108], 19, true)}`;
+  const LEGS = `${limb([102, 124], [68, 134], [74, 158], 19)} ${limb([138, 124], [172, 134], [166, 158], 19)}`;
+  const BOOTS = 'M64 154 H84 L86 170 H58 C58 164 62 162 64 162 Z M156 154 H176 V162 C178 162 182 164 182 170 H154 Z';
+  const TYRE = roundRect(105, 130, 30, 46, 12);
+  const GLOVES = roundRect(45, 101, 23, 17, 7) + roundRect(172, 101, 23, 17, 7);
   draw('der Motorradfahrer', picture(
-    pen(wheel(58), wheel(184), circle(58, 148, 28), circle(184, 148, 28), path('M184 148 L160 88 L170 84', { 'stroke-width': 4 })),
-    ...layers3(f, { front: '' }),
-    pen(path(HELMET, { fill: 'paper', stroke: 'none' }), path(BODY, { fill: 'paper' }), path('M66 156 H118 C124 156 124 164 118 164 H66 Z', { fill: 'paper' })),
-    pencil(path(BODY, { fill: P.coral }), path(HELMET, { fill: P.coral })),
-    pen(path(BODY), path('M104 148 L112 132 H140', { 'stroke-width': 1.6 }), path('M168 98 C180 96 184 104 176 108 L164 108 Z', { fill: 'paper' }),
-      path('M94 110 L130 118 L126 152', { 'stroke-width': 5.5 }), shoe([126, 152], 1),
-      path(HELMET), path(VISOR, { fill: 'paper', 'stroke-width': 2.2 }),
-      path('M22 164 C14 168 8 162 14 158 C8 150 20 146 24 152', { 'stroke-width': 1.8 }), speed(62, 58, [34, 40, 26]), ground(12, 228)),
+    pen(path(`${LEGS} ${BOOTS}`, { fill: 'paper' }), path(TYRE, { fill: 'paper' })),
+    pencil(path(`${LEGS} ${TYRE}`, { fill: P.graphite })),
+    pen(path(LEGS), path(BOOTS), path(TYRE), path('M113 138 V170 M127 138 V170', { 'stroke-width': 1.6 }), path('M102 108 L106 152 M138 108 L134 152', { 'stroke-width': 4 }),
+      path(JACKET, { fill: 'paper' }), path(ARMS, { fill: 'paper' })),
+    pencil(path(`${JACKET} ${ARMS}`, { fill: P.coral }), path(HELMET, { fill: P.coral })),
+    pen(path(JACKET), path(ARMS), path(HELMET, { fill: 'none' }), path(VISOR, { fill: 'paper' }), path('M100 37 L112 33', { 'stroke-width': 1.8 }), path('M108 62 H132', { 'stroke-width': 2 }),
+      path('M36 108 H92 C100 108 102 102 108 102 M204 108 H148 C140 108 138 102 132 102', { 'stroke-width': 4 }),
+      path('M52 106 L34 84 M188 106 L206 84', { 'stroke-width': 2.6 }), ellipse(31, 81, 11, 7, { fill: 'paper' }), ellipse(209, 81, 11, 7, { fill: 'paper' }),
+      path(GLOVES, { fill: 'paper' }), circle(120, 108, 20, { fill: 'paper' }), circle(120, 108, 13, { 'stroke-width': 1.8 }), gleam(112, 112, 118, 98, 2)),
+    pencil(path(GLOVES, { fill: P.graphite })),
+    pen(path(GLOVES), ground(30, 210)),
   ));
 }
 

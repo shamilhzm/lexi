@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-people-1.answers.json and a2-people-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **20 passed** · 4 failed · 0 untested · 0 skipped
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 4 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -18,16 +18,16 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | steigen | to go up · hinaufgehen | – | 1 | klettern ✓ sure | brown 47% | 2078 |
 | ✓ | fallen | to fall · stürzen | – | 1 | – | brown 48% | 2243 |
 | ✓ | fällen | to chop down · fällen | – | 1 | – | leaf 53% | 3178 |
-| ✗ | bauen | bricklayer · der Maurer | – | 1 | – | brick 74% | 2280 |
+| ✓ | bauen | to build · bauen | – | 2 | – | brick 83% | 2349 |
 | ✓ | werfen | to throw · werfen | – | 1 | spielen ✓ sure | coral 78% | 1810 |
 | ✓ | winken | to wave · winken | – | 1 | – | coral 50% | 3353 |
 | ✓ | zeigen | to point · zeigen | – | 1 | – | ochre 47% | 2483 |
 | ✓ | beten | to pray · beten | – | 1 | – | sky 48% | 2441 |
-| ✗ | küssen | love · die Liebe | – | 1 | das Paar ✓ sure | skin2 50% | 2777 |
-| ✓ | das Paar | couple · das Paar | ✓ | 1 | küssen ✓ sure | brown 49% | 5172 |
+| ✓ | küssen | to kiss · küssen | – | 2 | das Paar ✓ sure | brown 40% | 4071 |
+| ✓ | das Paar | couple · das Paar | ✓ | 1 | küssen ✓ sure; küssen ✓ sure | brown 49% | 5172 |
 | ✓ | weinen | to cry · weinen | – | 1 | – | sky 40% | 3352 |
-| ✗ | der Radfahrer | bicycle courier · der Fahrradkurier | ✓ | 1 | das Fahrrad ✓ sure | graphite 54% | 2267 |
-| ✗ | der Motorradfahrer | motorcycle · das Motorrad | ✗ das | 1 | – | coral 56% | 3198 |
+| ✓ | der Radfahrer | cyclist · der Radfahrer | ✓ | 2 | das Fahrrad ✓ sure | skin2 52% | 3344 |
+| ✓ | der Motorradfahrer | motorcyclist · der Motorradfahrer | ✓ | 2 | – | coral 59% | 4558 |
 | ✓ | stark | strong · stark | – | 1 | – | coral 64% | 4717 |
 | ✓ | der Astronaut | astronaut · der Astronaut | ✓ | 1 | – | ochre 37% | 2942 |
 | ✓ | der Feuerwehrmann | firefighter · der Feuerwehrmann | ✓ | 1 | – | brick 75% | 2912 |
@@ -37,12 +37,12 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | schwanger | pregnant · schwanger | – | 1 | – | coral 70% | 2035 |
 | ✓ | blind | blind · blind | – | 1 | – | brown 47% | 2263 |
 
-## Open
+## Redrawn after a blind failure
 
-- **bauen** (failed): redraw it.
-- **küssen** (failed): redraw it.
-- **der Radfahrer** (failed): redraw it.
-- **der Motorradfahrer** (failed): redraw it.
+- **bauen**: round 1, drawing ec88ee3f5e: “bricklayer” · der Maurer ✗ → round 2, drawing 977bf77502: “to build” · bauen ✓.
+- **küssen**: round 1, drawing da5292e2f9: “love” · die Liebe ✗ → round 2, drawing 68223d98c1: “to kiss” · küssen ✓.
+- **der Radfahrer**: round 1, drawing ea9452f01b: “bicycle courier” · der Fahrradkurier ✗ → round 2, drawing 6fe9fa7040: “cyclist” · der Radfahrer ✓.
+- **der Motorradfahrer**: round 1, drawing a2eefa4eeb: “motorcycle” · das Motorrad ✗ → round 2, drawing 771c347541: “motorcyclist” · der Motorradfahrer ✓.
 
 ## Skipped
 
@@ -59,8 +59,8 @@ chunk a2-people-1: 9 nouns
   brown         1    ·    1
   camel         1    ·    ·
   coral         1    ·    ·
-  graphite      1    ·    ·
   ochre         1    ·    ·
+  skin2         1    ·    ·
   sky           1    1    ·
   all           7    1    1
   leave-one-out: pencil predicts 5/9, base rate 7/9, lift -22 points

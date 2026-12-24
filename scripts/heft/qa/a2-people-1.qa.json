@@ -180,11 +180,11 @@
    "pairs": []
   },
   "voc:A2:bauen": {
-   "status": "failed",
-   "sha": "ec88ee3f5e",
-   "bytes": 2280,
+   "status": "passed",
+   "sha": "977bf77502",
+   "bytes": 2349,
    "pencil": "brick",
-   "share": 0.74,
+   "share": 0.83,
    "tries": [
     {
      "sha": "ec88ee3f5e",
@@ -198,10 +198,22 @@
      "de": "der Maurer",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "977bf77502",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to build",
+     "alt": [
+      "roof",
+      "builder"
+     ],
+     "de": "bauen",
+     "pass": true,
+     "article": null
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:werfen": {
    "status": "passed",
@@ -306,11 +318,11 @@
    "pairs": []
   },
   "voc:A2:küssen": {
-   "status": "failed",
-   "sha": "da5292e2f9",
-   "bytes": 2777,
-   "pencil": "skin2",
-   "share": 0.5,
+   "status": "passed",
+   "sha": "68223d98c1",
+   "bytes": 4071,
+   "pencil": "brown",
+   "share": 0.4,
    "tries": [
     {
      "sha": "da5292e2f9",
@@ -324,6 +336,19 @@
      "de": "die Liebe",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "68223d98c1",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to kiss",
+     "alt": [
+      "kiss",
+      "couple"
+     ],
+     "de": "küssen",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -335,9 +360,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows two people holding hands, while B shows them face to face kissing."
+    },
+    {
+     "with": "voc:A2:das Paar",
+     "round": 2,
+     "sha": "68223d98c1",
+     "withSha": "b6b1c155f7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people about to kiss, while B shows two people holding hands with a heart between them."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:das Paar": {
    "status": "passed",
@@ -369,6 +402,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows two people holding hands, while B shows them face to face kissing."
+    },
+    {
+     "with": "voc:A2:küssen",
+     "round": 2,
+     "sha": "b6b1c155f7",
+     "withSha": "68223d98c1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people about to kiss, while B shows two people holding hands with a heart between them."
     }
    ]
   },
@@ -396,11 +438,11 @@
    "pairs": []
   },
   "voc:A2:der Radfahrer": {
-   "status": "failed",
-   "sha": "ea9452f01b",
-   "bytes": 2267,
-   "pencil": "graphite",
-   "share": 0.54,
+   "status": "passed",
+   "sha": "6fe9fa7040",
+   "bytes": 3344,
+   "pencil": "skin2",
+   "share": 0.52,
    "tries": [
     {
      "sha": "ea9452f01b",
@@ -414,6 +456,19 @@
      "de": "der Fahrradkurier",
      "pass": false,
      "article": "der"
+    },
+    {
+     "sha": "6fe9fa7040",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "cyclist",
+     "alt": [
+      "to cycle",
+      "bicycle bell"
+     ],
+     "de": "der Radfahrer",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -425,16 +480,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a bicycle alone, while B has a person riding it."
+    },
+    {
+     "with": "voc:A1:das Fahrrad",
+     "round": 2,
+     "sha": "6fe9fa7040",
+     "withSha": "47e45f4704",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a bicycle alone, while B shows a helmeted person riding one."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:der Motorradfahrer": {
-   "status": "failed",
-   "sha": "a2eefa4eeb",
-   "bytes": 3198,
+   "status": "passed",
+   "sha": "771c347541",
+   "bytes": 4558,
    "pencil": "coral",
-   "share": 0.56,
+   "share": 0.59,
    "tries": [
     {
      "sha": "a2eefa4eeb",
@@ -448,10 +511,22 @@
      "de": "das Motorrad",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "771c347541",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "motorcyclist",
+     "alt": [
+      "motorcycle",
+      "to ride a motorbike"
+     ],
+     "de": "der Motorradfahrer",
+     "pass": true,
+     "article": "der"
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:stark": {
    "status": "passed",
