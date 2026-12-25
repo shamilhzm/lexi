@@ -88,22 +88,34 @@ const fill = (dd: string, col: string) => path(dd, { fill: col });
 }
 
 {
-  // A cathedral in the Cologne manner: two tall pointed spires, a gable between them
-  // with a great rose window, three pointed portals.
-  const towers = 'M44 176 V84 H92 V176 Z M148 176 V84 H196 V176 Z';
-  const spires = 'M44 84 L68 14 L92 84 Z M148 84 L172 14 L196 84 Z';
-  const NAVE = 'M92 176 V90 L120 58 L148 90 V176 Z';
-  const portal = (x: number, y: number, w: number) => d`M${x} 176 V${y + 16} C${x} ${y + 8} ${x + w / 4} ${y + 3} ${x + w / 2} ${y} C${x + w * 0.75} ${y + 3} ${x + w} ${y + 8} ${x + w} ${y + 16} V176 Z`;
-  const DOORS = portal(104, 132, 32) + ' ' + portal(58, 144, 20) + ' ' + portal(162, 144, 20);
-  const LANCETS = [58, 162].map((x) => portal(x, 96, 20).replace(/176/g, '130')).join(' ');
+  // A cathedral in the Cologne manner, told by its size: two stone spires to the very
+  // top of the board, pinnacles, buttresses, rows of tall lancets, three portals and a
+  // great rose window, with gabled houses and people tiny at its foot.
+  const TOWERS = 'M50 184 V80 H94 V184 Z M146 184 V80 H190 V184 Z';
+  const SPIRES = 'M52 80 L72 12 L92 80 Z M148 80 L168 12 L188 80 Z';
+  const NAVE = 'M94 184 V92 L120 62 L146 92 V184 Z';
+  const BUTT = 'M50 108 L40 126 V184 H50 Z M190 108 L200 126 V184 H190 Z';
+  const PINS = [50, 94, 146, 190].map((x) => d`M${x - 4} 80 L${x} 54 L${x + 4} 80 Z`).join(' ');
+  const pointed = (x: number, y: number, w: number, b: number) =>
+    d`M${x} ${b} V${y + w * 0.8} C${x} ${y + w * 0.35} ${x + w * 0.25} ${y + w * 0.1} ${x + w / 2} ${y} C${x + w * 0.75} ${y + w * 0.1} ${x + w} ${y + w * 0.35} ${x + w} ${y + w * 0.8} V${b} Z`;
+  const LANCETS = [58, 76, 154, 172].map((x) => pointed(x, 88, 10, 120) + ' ' + pointed(x, 126, 10, 150)).join(' ')
+    + ' ' + [101, 114, 127].map((x) => pointed(x, 136, 8, 150)).join(' ');
+  const DOORS = pointed(103, 156, 34, 184) + ' ' + pointed(60, 160, 24, 184) + ' ' + pointed(156, 160, 24, 184);
+  const HX = [7, 24, 200, 217];
+  const WALLS = HX.map((x) => box(x, 170, 15, 14)).join(' ');
+  const ROOFS = HX.map((x) => d`M${x - 1} 170 L${x + 7.5} 158 L${x + 16} 170 Z`).join(' ');
+  const FOLK = [94, 114, 128, 146];
+  const bodies = FOLK.map((x) => d`M${x - 4} 187 C${x - 4} 176 ${x + 4} 176 ${x + 4} 187 Z`).join(' ');
   draw('der Dom', picture(
-    pencil(fill(towers + ' ' + NAVE, P.camel), fill(spires, P.graphite)),
-    pen(path(towers), path(spires), path(NAVE), thin('M56 84 L68 46 L80 84 M160 84 L172 46 L184 84'),
-      mask(DOORS + ' ' + LANCETS), circle(120, 104, 17, { fill: 'paper' })),
-    pencil(circle(120, 104, 17, { fill: P.sky }), fill(LANCETS, P.sky), fill(DOORS, P.graphite)),
-    pen(path(DOORS), path(LANCETS), thin('M68 96 V130 M172 96 V130 M120 132 V176'), circle(120, 104, 17), circle(120, 104, 5, { 'stroke-width': 1.8 }),
-      thin('M120 87 V99 M120 109 V121 M103 104 H115 M125 104 H137 M108 92 L116 100 M124 108 L132 116 M132 92 L124 100 M116 108 L108 116'),
-      thin('M68 14 V8 M172 14 V8 M63 10 H73 M167 10 H177', 2), ground(28, 212)),
+    pencil(fill(TOWERS + ' ' + NAVE + ' ' + BUTT, P.graphite), fill(SPIRES, P.graphite)),
+    pen(path(BUTT), path(TOWERS), path(NAVE), path(SPIRES), thin(PINS, 2),
+      thin('M62 80 L72 34 L82 80 M158 80 L168 34 L178 80 M50 123 H94 M146 123 H190 M94 154 H146', 1.8),
+      mask(LANCETS + ' ' + DOORS), circle(120, 110, 20, { fill: 'paper' })),
+    pencil(circle(120, 110, 20, { fill: P.coral }), fill(ROOFS, P.brick)),
+    pen(thin(LANCETS, 1.8), path(DOORS), thin('M120 158 V184 M72 162 V184 M168 162 V184'), circle(120, 110, 20), circle(120, 110, 6, { 'stroke-width': 1.8 }),
+      thin('M120 90 V104 M120 116 V130 M100 110 H114 M126 110 H140 M106 96 L116 106 M124 114 L134 124 M134 96 L124 106 M116 114 L106 124'),
+      thin('M72 12 V6 M168 12 V6 M68 8 H76 M164 8 H172', 2), mask(WALLS), mask(ROOFS), thin(HX.map((x) => box(x + 5, 175, 5, 9)).join(' '), 1.4),
+      mask(bodies), FOLK.map((x) => circle(x, 174, 3, { fill: 'paper', 'stroke-width': 1.8 })).join(''), ground(4, 236, 186)),
   ));
 }
 

@@ -1,0 +1,397 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-shops-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0703c0c722": "voc:A1:das Geld",
+  "0f3f23a932": "voc:A2:die Kassiererin",
+  "14c4cd88f8": "voc:A2:die Seife",
+  "1b5313dc3e": "voc:A2:das Bekleidungsgeschäft",
+  "1ea7b3cb9e": "voc:A2:die Münze",
+  "2668adefff": "voc:A1:die Bibliothek",
+  "2db4323b7c": "voc:A2:die Creme",
+  "2f7080f41b": "voc:A2:die Quittung",
+  "3befd7ebcc": "voc:A1:der Kassierer",
+  "3d7632c4a1": "voc:A2:der Geldautomat",
+  "3dcfe4c8ca": "voc:A2:die Buchhandlung",
+  "3ef51918ab": "voc:A2:die Umkleidekabine",
+  "41eec42bf7": "voc:A1:die Treppe",
+  "50d824294b": "voc:A2:der Flohmarkt",
+  "52e49605ad": "voc:A1:der Koffer",
+  "537f6e4395": "voc:A2:der Friseur",
+  "57dab70f57": "voc:A1:die Tasche",
+  "591a97784e": "voc:A2:der Rucksack",
+  "6447a30d93": "voc:A2:das Portemonnaie",
+  "67407c67e3": "voc:A1:der Automat",
+  "9ac84111c2": "voc:A2:das Gold",
+  "9e11cda394": "voc:A2:die Rolltreppe",
+  "9fb471de9b": "voc:A2:der Schatz",
+  "a15de94525": "voc:A1:der Markt",
+  "a65871d9dd": "voc:A2:die Handtasche",
+  "a697eb48c8": "voc:A2:die Nadel",
+  "aa4c192109": "voc:A2:anziehen",
+  "bbb28c5922": "voc:A2:das Parfüm",
+  "be38c229b2": "voc:A2:rasieren",
+  "c257aea23e": "voc:A2:nähen",
+  "d5af202390": "voc:A2:sparen",
+  "dbbae6c204": "voc:A2:das Einkaufszentrum"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0f3f23a932": {
+     "en": "cashier",
+     "alt": [
+      "checkout",
+      "supermarket checkout"
+     ],
+     "de": "die Kassiererin"
+    },
+    "1ea7b3cb9e": {
+     "en": "coin",
+     "alt": [
+      "euro",
+      "money"
+     ],
+     "de": "die Münze"
+    },
+    "3d7632c4a1": {
+     "en": "ATM",
+     "alt": [
+      "cash machine",
+      "to withdraw money"
+     ],
+     "de": "der Geldautomat"
+    },
+    "3ef51918ab": {
+     "en": "fitting room",
+     "alt": [
+      "changing room",
+      "to try on"
+     ],
+     "de": "die Umkleidekabine"
+    },
+    "6447a30d93": {
+     "en": "wallet",
+     "alt": [
+      "purse",
+      "money"
+     ],
+     "de": "das Portemonnaie"
+    },
+    "9fb471de9b": {
+     "en": "treasure",
+     "alt": [
+      "treasure chest",
+      "wealth"
+     ],
+     "de": "der Schatz"
+    },
+    "aa4c192109": {
+     "en": "too short",
+     "alt": [
+      "too small",
+      "jacket"
+     ],
+     "de": "zu kurz"
+    },
+    "c257aea23e": {
+     "en": "to sew on",
+     "alt": [
+      "to sew",
+      "button"
+     ],
+     "de": "annähen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "14c4cd88f8": {
+     "en": "soap",
+     "alt": [
+      "bar of soap",
+      "soap dish"
+     ],
+     "de": "die Seife"
+    },
+    "2f7080f41b": {
+     "en": "receipt",
+     "alt": [
+      "bill",
+      "sales slip"
+     ],
+     "de": "die Quittung"
+    },
+    "3dcfe4c8ca": {
+     "en": "bookshop",
+     "alt": [
+      "bookstore",
+      "shop window"
+     ],
+     "de": "die Buchhandlung"
+    },
+    "537f6e4395": {
+     "en": "hairdresser",
+     "alt": [
+      "haircut",
+      "to cut hair"
+     ],
+     "de": "der Friseur"
+    },
+    "9ac84111c2": {
+     "en": "gold",
+     "alt": [
+      "gold bars",
+      "treasure"
+     ],
+     "de": "das Gold"
+    },
+    "a65871d9dd": {
+     "en": "handbag",
+     "alt": [
+      "bag",
+      "purse"
+     ],
+     "de": "die Handtasche"
+    },
+    "bbb28c5922": {
+     "en": "perfume",
+     "alt": [
+      "perfume bottle",
+      "fragrance"
+     ],
+     "de": "das Parfüm"
+    },
+    "d5af202390": {
+     "en": "to save money",
+     "alt": [
+      "piggy bank",
+      "savings"
+     ],
+     "de": "sparen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "1b5313dc3e": {
+     "en": "clothing store",
+     "alt": [
+      "boutique",
+      "shop window"
+     ],
+     "de": "das Modegeschäft"
+    },
+    "2db4323b7c": {
+     "en": "cream",
+     "alt": [
+      "ointment",
+      "lotion"
+     ],
+     "de": "die Creme"
+    },
+    "50d824294b": {
+     "en": "flea market",
+     "alt": [
+      "jumble sale",
+      "second-hand goods"
+     ],
+     "de": "der Flohmarkt"
+    },
+    "591a97784e": {
+     "en": "backpack",
+     "alt": [
+      "rucksack",
+      "hiking pack"
+     ],
+     "de": "der Rucksack"
+    },
+    "9e11cda394": {
+     "en": "stairs",
+     "alt": [
+      "to go up the stairs",
+      "handrail"
+     ],
+     "de": "die Treppe"
+    },
+    "a697eb48c8": {
+     "en": "needle",
+     "alt": [
+      "needle and thread",
+      "to sew"
+     ],
+     "de": "die Nadel"
+    },
+    "be38c229b2": {
+     "en": "to shave",
+     "alt": [
+      "shaving",
+      "razor"
+     ],
+     "de": "sich rasieren"
+    },
+    "dbbae6c204": {
+     "en": "shopping centre",
+     "alt": [
+      "mall",
+      "department store"
+     ],
+     "de": "das Einkaufszentrum"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1b5313dc3e",
+     "B": "3ef51918ab",
+     "reply": {
+      "A": "clothing store, clothes shop, outerwear store (das Bekleidungsgeschäft)",
+      "B": "fitting room (die Umkleidekabine)",
+      "confidence": "sure",
+      "why": "A is a shopfront with clothes in the window and B is a curtained cubicle with feet showing underneath."
+     }
+    },
+    "p2": {
+     "A": "57dab70f57",
+     "B": "a65871d9dd",
+     "reply": {
+      "A": "bag; pocket (die Tasche)",
+      "B": "handbag (die Handtasche)",
+      "confidence": "sure",
+      "why": "A is a plain carrier bag holding a baguette, while B is a structured bag with a clasp."
+     }
+    },
+    "p3": {
+     "A": "6447a30d93",
+     "B": "a65871d9dd",
+     "reply": {
+      "A": "wallet, purse (das Portemonnaie)",
+      "B": "handbag (die Handtasche)",
+      "confidence": "sure",
+      "why": "A is an open wallet with notes and cards and B is a handbag."
+     }
+    },
+    "p4": {
+     "A": "0703c0c722",
+     "B": "1ea7b3cb9e",
+     "reply": {
+      "A": "money (das Geld)",
+      "B": "coin (die Münze)",
+      "confidence": "sure",
+      "why": "A shows notes and coins together and B shows one large coin."
+     }
+    },
+    "p5": {
+     "A": "3d7632c4a1",
+     "B": "67407c67e3",
+     "reply": {
+      "A": "ATM, cash machine (der Geldautomat)",
+      "B": "machine, vending machine (der Automat)",
+      "confidence": "sure",
+      "why": "A dispenses a banknote beside a keypad and B is a vending machine with drinks."
+     }
+    },
+    "p6": {
+     "A": "2668adefff",
+     "B": "3dcfe4c8ca",
+     "reply": {
+      "A": "library (die Bibliothek)",
+      "B": "bookstore, bookshop (die Buchhandlung)",
+      "confidence": "sure",
+      "why": "A has full shelves with a ladder and reading desk, and B is a shopfront selling books."
+     }
+    },
+    "p7": {
+     "A": "41eec42bf7",
+     "B": "9e11cda394",
+     "reply": {
+      "A": "stairs, staircase (die Treppe)",
+      "B": "escalator (die Rolltreppe)",
+      "confidence": "sure",
+      "why": "B has moving handrails and a person standing on it, while A is a fixed staircase with a banister."
+     }
+    },
+    "p8": {
+     "A": "50d824294b",
+     "B": "a15de94525",
+     "reply": {
+      "A": "flea market (der Flohmarkt)",
+      "B": "market (der Markt)",
+      "confidence": "sure",
+      "why": "A is a table of used odds and ends with price tags and B is produce stalls."
+     }
+    },
+    "p9": {
+     "A": "a697eb48c8",
+     "B": "c257aea23e",
+     "reply": {
+      "A": "needle (die Nadel)",
+      "B": "to sew (nähen)",
+      "confidence": "sure",
+      "why": "A is only a threaded needle and B shows a hand sewing on a button."
+     }
+    },
+    "p10": {
+     "A": "9ac84111c2",
+     "B": "9fb471de9b",
+     "reply": {
+      "A": "gold (das Gold)",
+      "B": "treasure; darling (der Schatz)",
+      "confidence": "sure",
+      "why": "A is gold bars and B is a treasure chest."
+     }
+    },
+    "p11": {
+     "A": "0f3f23a932",
+     "B": "3befd7ebcc",
+     "reply": {
+      "A": "cashier (die Kassiererin)",
+      "B": "cashier (der Kassierer)",
+      "confidence": "fairly sure",
+      "why": "The figure in A has long hair and reads as a woman, while the one in B reads as a man."
+     }
+    },
+    "p12": {
+     "A": "52e49605ad",
+     "B": "591a97784e",
+     "reply": {
+      "A": "suitcase (der Koffer)",
+      "B": "rucksack, backpack (der Rucksack)",
+      "confidence": "sure",
+      "why": "A is a wheeled case and B is a backpack with straps and a bedroll."
+     }
+    },
+    "p13": {
+     "A": "14c4cd88f8",
+     "B": "2db4323b7c",
+     "reply": {
+      "A": "soap (die Seife)",
+      "B": "cream (cosmetic) (die Creme)",
+      "confidence": "sure",
+      "why": "A is a bar of soap with bubbles and B is a jar of cream with a dab on a finger."
+     }
+    }
+   }
+  }
+ ]
+}
