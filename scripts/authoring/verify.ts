@@ -27,7 +27,7 @@
 // gender, which is what the human gate actually existed to catch.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { buildMatcher } from '../../src/lib/matcher.ts';
+import { buildMatcher, government } from '../../src/lib/matcher.ts';
 import { conjugate } from '../../src/lib/conjugate.ts';
 import { headwordEvidence } from '../corpus/lib.ts';
 import type { CEFR, Word } from '../../src/types.ts';
@@ -784,7 +784,10 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
   // A reflexive verb has two words and is still a verb: it inflects, and `sich`
   // changes with the subject, so it is read by the matcher as well as verbatim.
   const reflexive = c.pos === 'verb' ? c.term.trim().match(REFLEXIVE_VERB) : null;
-  const multi = /\s/.test(head.trim());
+  // A governed verb (*warten auf + A*) inflects too, and its headword is notation no
+  // sentence holds. The matcher reads it only beside its preposition, which is the check.
+  const governed = c.pos === 'verb' && !reflexive && government(c.term) !== null;
+  const multi = /\s/.test(head.trim()) && !governed;
   const chunk = new RegExp(`(?<!\\p{L})${escapeRe(head.trim())}(?!\\p{L})`, 'u');
   for (const [i, e] of (c.ex ?? []).entries()) {
     if (!e.de?.trim() || !e.en?.trim()) { reasons.push(`example ${i + 1} is incomplete`); continue; }

@@ -73,3 +73,24 @@ describe('a circumposition or a fixed phrase closes its clause, and no particle 
     expect(read('Er macht den Schaden wieder gut.', 'macht')).toBe('gutmachen');
   });
 });
+
+describe('a strong verb splits by its attested table (2026-12-25)', () => {
+  const v = (term: string) => ({
+    id: term, term, en: '', pos: 'verb', level: 'B2', gender: null, plural: null, ipa: null, def: null,
+    syn: [], ant: [], ex: [], field: 'Test', kind: 'word',
+  }) as Word;
+  const m = buildMatcher([v('zurückweisen'), v('hinweisen auf + A'), v('übersetzen')], {
+    zurückweisen: ['zurückgewiesen', 'zurückwies', 'zurückweisend', 'zurückzuweisen'],
+    'hinweisen auf + A': ['hingewiesen', 'hinwies', 'hinzuweisen'],
+    übersetzen: ['übersetzte', 'übersetzt'],
+  });
+  const at = (s: string, t: string) => m.annotate(s).find((x) => x.text === t)?.word?.term ?? null;
+  it('reads the stem only where the particle lands', () => {
+    expect(at('Der Richter wies die Klage zurück.', 'wies')).toBe('zurückweisen');
+    expect(at('Er wies mir den Weg.', 'wies')).toBeNull();
+    expect(at('Das Schild wies auf die Gefahr hin.', 'wies')).toBe('hinweisen auf + A');
+  });
+  it('never splits a verb whose table has no infixed zu', () => {
+    expect(at('Er setzte über.', 'setzte')).toBeNull();
+  });
+});
