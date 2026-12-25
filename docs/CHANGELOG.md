@@ -61,8 +61,14 @@ another who has never seen the work tests it, and nothing is merged on a report 
 
 ### 2026-12-25 · A person says the word: recordings for A1
 
-**Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
-Begun 2026-12-22 on the branch `voice/a1-recordings`.
+**Live as `9b3512e`** (2026-12-25, built 00:48:45Z). `main` was fast-forwarded from
+production's `9b30263` on the owner's word, before a German speaker had listened. CI's checks
+had passed on a git clone of the commit (132 test files, 3,731 tests; the budget, with the
+clips at 7,288.5 of 10,240 KB; `corpus:validate --strict`), and CI passed again on `main`. An
+iPhone 17e simulator holding `9b30263` moved onto the new build when it opened its profile
+page. There a press on *gut* ran its clip without an error, its entry named the speaker, and
+*Add the recordings* kept every file. `version.json` names `9b3512e`; this paragraph came
+after it. Begun 2026-12-22 on the branch `voice/a1-recordings`.
 
 **Why.** The owner asked how Lexi could work for someone who learns by seeing and hearing,
 and then said "Give it a voice". Lexi had been silent since 2026-11-26, because every voice
