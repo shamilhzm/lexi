@@ -435,6 +435,22 @@ From the 24-word pilot (`scripts/heft/qa/pilot.qa.md`):
 - **Detail that is not the meaning becomes noise at 96 px:** two glints on a clock read
   as extra ticks.
 
+**From A2 (December 2026),** where the same few mistakes failed chunk after chunk:
+
+- **A person at work is the verb.** A mechanic bent over an engine was *to repair*, a
+  hiker on a trail *to hike*. For a job, the person stands and faces us with the thing
+  everybody knows them by; for a place, the person goes.
+- **A property needs three things that share it.** One striped shirt was *shirt*; a
+  shirt, a sock and a scarf in the same stripes were *striped*.
+- **Show what its neighbour lacks.** An escalator was *stairs* until people stood still
+  on it; a cathedral was *church* until tiny houses stood at its foot; a route was *map*
+  until the paper went and the line became the picture.
+- **A special kind of a common thing may have no picture.** *Der Schokoladenkuchen* was
+  *cake* three times over, whatever lay on it. Skip it early.
+- **An accepted answer never names another drawn card**, and each new level draws words
+  the last one accepted as synonyms (*Rad* for *Fahrrad*). Tighten the list before the
+  test; never loosen the scorer.
+
 ### H11. In the app
 
 - `public/data/heft/<level>.json` (card id → stored picture), `index.json` (levels and
