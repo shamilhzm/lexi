@@ -80,7 +80,7 @@
   },
   {
     "name": "Free time",
-    "count": 100,
+    "count": 105,
     "levels": [
       "A1",
       "A2",
@@ -128,7 +128,7 @@
   },
   {
     "name": "Intermediate everyday verbs",
-    "count": 86,
+    "count": 91,
     "levels": [
       "A2",
       "B1",
@@ -377,7 +377,7 @@
   },
   {
     "name": "Education",
-    "count": 89,
+    "count": 97,
     "levels": [
       "A1",
       "A2",
@@ -740,7 +740,7 @@
   },
   {
     "name": "Emotions",
-    "count": 303,
+    "count": 313,
     "levels": [
       "A1",
       "A2",
@@ -764,7 +764,7 @@
   },
   {
     "name": "Family",
-    "count": 74,
+    "count": 87,
     "levels": [
       "A1",
       "A2",
@@ -808,7 +808,7 @@
   },
   {
     "name": "People",
-    "count": 60,
+    "count": 72,
     "levels": [
       "A1",
       "A2",
@@ -843,7 +843,7 @@
   },
   {
     "name": "Food & drink",
-    "count": 248,
+    "count": 321,
     "levels": [
       "A1",
       "A2",
@@ -933,7 +933,7 @@
   },
   {
     "name": "Body & health",
-    "count": 112,
+    "count": 127,
     "levels": [
       "A1",
       "A2",
@@ -988,7 +988,7 @@
   },
   {
     "name": "Health",
-    "count": 159,
+    "count": 176,
     "levels": [
       "A1",
       "A2",
@@ -1127,7 +1127,7 @@
   },
   {
     "name": "Home",
-    "count": 278,
+    "count": 330,
     "levels": [
       "A1",
       "A2",
@@ -1249,7 +1249,7 @@
   },
   {
     "name": "Adjectives",
-    "count": 758,
+    "count": 764,
     "levels": [
       "A1",
       "A2",
@@ -1319,7 +1319,7 @@
   },
   {
     "name": "Core verbs",
-    "count": 588,
+    "count": 591,
     "levels": [
       "A1",
       "A2",
@@ -1463,7 +1463,7 @@
   },
   {
     "name": "Animals",
-    "count": 125,
+    "count": 135,
     "levels": [
       "A2",
       "B1",
@@ -1670,7 +1670,7 @@
   },
   {
     "name": "Administration",
-    "count": 172,
+    "count": 177,
     "levels": [
       "A1",
       "A2",
@@ -2286,9 +2286,10 @@
   },
   {
     "name": "Around Town",
-    "count": 3,
+    "count": 8,
     "levels": [
       "A2",
+      "B1",
       "C1"
     ],
     "group": "Travel & Transport"
@@ -2463,7 +2464,7 @@
   },
   {
     "name": "Transport & Mobility",
-    "count": 169,
+    "count": 188,
     "levels": [
       "A1",
       "A2",
@@ -2833,7 +2834,7 @@
   },
   {
     "name": "Work & profession",
-    "count": 72,
+    "count": 111,
     "levels": [
       "A1",
       "A2",

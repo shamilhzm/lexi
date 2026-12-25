@@ -99,11 +99,12 @@ describe('a new verb’s irregular past and participle', () => {
   const src = join(mkdtempSync(join(tmpdir(), 'gate-')), 'kaikki.jsonl');
   const entry = (word: string, forms: string[]) =>
     JSON.stringify({ word, pos: 'verb', forms: forms.map((form) => ({ form, tags: ['past'] })) });
-  writeFileSync(src, [entry('weisen', ['wies', 'gewiesen']), entry('zurückweisen', ['zurückgewiesen'])].join('\n'));
+  writeFileSync(src, [entry('weisen', ['wies', 'gewiesen']), entry('zurückweisen', ['zurückgewiesen', 'zurückwies', 'zurückzuweisen'])].join('\n'));
 
   it.each([
     ['weisen', 'Er wies mir den Weg.'],
     ['zurückweisen', 'Er hat den Vorwurf zurückgewiesen.'],
+    ['zurückweisen', 'Der Richter wies die Klage zurück.'],
   ])('%s is found through the draft’s own table', async (term, de) => {
     const card = draft(term);
     const { forms } = await attestedForms([card], new Set([card.id]), src);
@@ -156,6 +157,22 @@ describe('a reflexive verb is checked as a verb', () => {
   it('is not admitted as a phrase', async () => {
     expect(await reasons({ ...reflexive('Sie wollen sich verbünden.', 'Wir müssen sich verbünden.'), pos: 'phrase' }))
       .toMatch(/a reflexive verb/);
+  });
+});
+
+describe('a governed verb is checked beside its preposition', () => {
+  pages.set('verzichten', page('verzichten', [
+    '=== {{Wortart|Verb|Deutsch}} ===', ':{{IPA}} {{Lautschrift|fɛɐ̯ˈt͡sɪçtn̩}}',
+  ].join('\n')));
+  const reasons = async (...de: string[]) => (await verify(card({
+    term: 'verzichten auf + A', en: 'to do without', pos: 'verb', ex: de.map((s) => ({ de: s, en: 'x.' })),
+  }), new Set())).reasons.join(' | ');
+
+  it('accepts it inflected', async () => {
+    expect(await reasons('Er verzichtet auf Zucker.', 'Darauf kann ich verzichten.')).toBe('');
+  });
+  it('refuses the verb without its preposition', async () => {
+    expect(await reasons('Er verzichtet heute.', 'Er verzichtet auf Zucker.')).toMatch(/example 1/);
   });
 });
 

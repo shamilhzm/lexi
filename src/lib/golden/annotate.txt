@@ -978,7 +978,7 @@ Ich=ich	habe=haben	Halsschmerzen~der Schmerz	und=und	kann=können	kaum=kaum	spre
 Bei=bei	kaltem=kalt	Wind=der Wind	sollte=sollen	man=man	den	Hals=der Hals	warm=warm	halten=halten
 Ich=ich	bin=sein	erkältet=erkältet	und=und	mein=mein	Hals=der Hals	tut=wehtun	weh=wehtun
 Sie=sie	trägt=tragen	eine	Kette=die Kette	um=um	den	Hals=der Hals
-Vom	vielen=viel	Reden=die Rede	tut=wehtun	mir=mir	der	Hals=der Hals	weh=wehtun
+Vom	vielen=viel	Reden=reden	tut=wehtun	mir=mir	der	Hals=der Hals	weh=wehtun
 Das	Herz=das Herz	schlägt=schlagen	schnell=schnell
 Sport=der Sport	ist=sein	gut=gut	für=für	das	Herz=das Herz
 Sie=sie	hat=haben	ein	gutes=gut	Herz=das Herz	und=und	hilft=helfen	jedem	gern=gern
@@ -2760,7 +2760,7 @@ Wo=wo	muss=müssen	ich=ich	umsteigen=umsteigen	um=um	zum	Flughafen=der Flughafen
 Wer=wer	nicht=nicht	umsteigen=umsteigen	möchte=mögen	sollte=sollen	eine	direkte=direkt	Verbindung=die Verbindung	wählen=wählen
 In=in	Frankfurt	müssen=müssen	wir=wir	in=in	den	ICE	umsteigen=umsteigen
 Am	Hauptbahnhof=der Hauptbahnhof	Zürich	kann=können	man=man	umsteigen=umsteigen
-In=in	Mannheim~das Heim	müssen=müssen	Sie=sie	in=in	den	Regionalzug~der Zug	umsteigen=umsteigen
+In=in	Mannheim	müssen=müssen	Sie=sie	in=in	den	Regionalzug~der Zug	umsteigen=umsteigen
 Ich=ich	buche=buchen	ein	Hotel=das Hotel
 Wir=wir	haben=haben	den	Flug=der Flug	schon=schon	vor=vor	drei=drei	Monaten=der Monat	gebucht=buchen
 Wer=wer	früh=früh	bucht=buchen	bekommt=bekommen	die	Reise=die Reise	oft=oft	deutlich=deutlich	günstiger=günstig
@@ -2816,7 +2816,7 @@ Vergiss=vergessen	nicht=nicht	deine	Arbeit=die Arbeit	regelmäßig=regelmäßig	
 Hätte=haben	ich=ich	die	Datei=die Datei	gespeichert=speichern	wäre=sein	nicht=nicht	alles=alle	verloren=verlieren	gegangen=gehen
 Vergiss=vergessen	nicht=nicht	zu=zu	speichern=speichern
 Ich=ich	habe=haben	das	Dokument=das Dokument	gespeichert=speichern
-Speicher=der Speicher	die	Datei=die Datei	auf=auf	dem	Computer=der Computer
+Speicher=speichern	die	Datei=die Datei	auf=auf	dem	Computer=der Computer
 Klick=anklicken	bitte=bitte	den	Link=der Link	an=anklicken
 Wenn=wenn	du=du	das	Bild=das Bild	anklickst=anklicken	wird=werden	es=es	größer=groß
 Verdächtige=verdächtig	Links=der Link	sollte=sollen	man=man	auf=auf	keinen	Fall=der Fall	anklicken=anklicken
@@ -4207,7 +4207,7 @@ Der	Chirurg=der Chirurg	operiert=operieren	das	Knie=das Knie
 Ein	erfahrener=erfahren	Chirurg=der Chirurg	leitet=leiten	die	Operation=die Operation
 Der	Chirurg=der Chirurg	erklärte=erklären	die	Risiken=das Risiko	des	Eingriffs=der Eingriff
 Sie=sie	macht=machen	eine	Diät=die Diät
-Eine	strenge=streng	Diät=die Diät	hält=halten	man=man	selten=selten	lange=lange	durch=durch
+Eine	strenge=streng	Diät=die Diät	hält=durchhalten	man=man	selten=selten	lange=lange	durch=durchhalten
 Statt=statt	einer	Diät=die Diät	hilft=helfen	langfristig=langfristig	eine	gesunde=gesund	Ernährung=die Ernährung
 Sie=sie	macht=machen	eine	Diät=die Diät	um=um	abzunehmen=abnehmen
 Während=während	der	Diät=die Diät	verzichtet=verzichten auf + A	sie=sie	auf=auf	Zucker=der Zucker
@@ -6507,7 +6507,7 @@ Das	Gesetz=das Gesetz	lässt=zulassen	verschiedene=verschieden	Auslegungen=die A
 Wer=wer	keine	Zweifel=der Zweifel	zulässt=zulassen	lernt=lernen	selten=selten	etwas=etwas	Neues=neu
 Eine	Lösung=die Lösung	ist=sein	durchaus=durchaus	denkbar=denkbar
 Es=es	ist=sein	denkbar=denkbar	dass=dass	sich=sich	der	Termin=der Termin	verschiebt=verschieben
-Unter=unter	den	denkbar=denkbar	schlechtesten=schlecht	Bedingungen=die Bedingung	hielt=halten	sie=sie	durch=durch
+Unter=unter	den	denkbar=denkbar	schlechtesten=schlecht	Bedingungen=die Bedingung	hielt=durchhalten	sie=sie	durch=durchhalten
 Das	Labor=das Labor	ist=sein	hochmodern=hochmodern
 Die	Klinik=die Klinik	verfügt=verfügen über + A	über=über	hochmoderne=hochmodern	Geräte=das Gerät
 Hochmoderne=hochmodern	Technik=die Technik	nützt=nützen	wenig=wenig	wenn=wenn	niemand=niemand	sie=sie	bedienen=bedienen	kann=können
@@ -6667,7 +6667,7 @@ Die	Flüchtlinge=der Flüchtling	suchen=suchen	Schutz=der Schutz
 Viele=viel	Helfer=der Helfer	kümmern=sich kümmern	sich=sich	um=um	die	Flüchtlinge=der Flüchtling
 Hinter=hinter	dem	Wort=das Wort	Flüchtling=der Flüchtling	steht=stehen	stets=stets	ein	ganz=ganz	persönliches=persönlich	Schicksal=das Schicksal
 Viele=viel	Flüchtlinge=der Flüchtling	mussten=müssen	ihre	Heimat=die Heimat	innerhalb=innerhalb	weniger=weniger	Tage=der Tag	verlassen=verlassen
-Die	Stadt=die Stadt	bringt=bringen	Flüchtlinge=der Flüchtling	in=in	einer	alten=alt	Schule=die Schule	unter=unter
+Die	Stadt=die Stadt	bringt=unterbringen	Flüchtlinge=der Flüchtling	in=in	einer	alten=alt	Schule=die Schule	unter=unterbringen
 Die	Geflüchteten=der/die Geflüchtete	kamen=kommen	mit=mit	wenig=wenig	Gepäck=das Gepäck
 Die	Geflüchteten=der/die Geflüchtete	lernen=lernen	zuerst=zuerst	die	Sprache=die Sprache
 Die	Integration=die Integration	der	Geflüchteten=der/die Geflüchtete	gelingt=gelingen	am	besten=gut	über=über	Arbeit=die Arbeit	und=und	Bildung=die Bildung
@@ -7349,7 +7349,7 @@ Auf=auf	der	Wiese=die Wiese	steht=stehen	ein	großes=groß	Festzelt~das Zelt
 Auf=auf	der	Wiese=die Wiese	spielen=spielen	Kinder=das Kind	Fußball=der Fußball
 Sie=sie	trägt=tragen	eine	Tracht=die Tracht
 Bei=bei	der	Arbeit=die Arbeit	muss=müssen	er=er	eine	Uniform=die Uniform	tragen=tragen
-Das	Schild=das Schild	weist	auf=auf	die	Gefahr=die Gefahr	hin=hin
+Das	Schild=das Schild	weist=hinweisen auf + A	auf=auf	die	Gefahr=die Gefahr	hin=hinweisen auf + A
 Ich=ich	möchte=mögen	auf=auf	ein	Problem=das Problem	hinweisen=hinweisen auf + A
 Gemeinsam=gemeinsam	konnten=können	wir=wir	das	Problem=das Problem	lösen=lösen
 Zusammen=zusammen	lösen=lösen	wir=wir	jedes	Problem=das Problem
@@ -8497,7 +8497,7 @@ Der	Titel=der Titel	ist=sein	prägnant=prägnant	und=und	bleibt=bleiben	im	Gedä
 Kant	fragte=fragen	was=was	die	Vernunft=die Vernunft	aus=aus	eigener=eigen	Kraft=die Kraft	erkennen=erkennen	kann=können
 Am	Ende=das Ende	siegte=siegen	die	Vernunft=die Vernunft	über=über	den	Stolz
 Wie=wie	Bewusstsein=das Bewusstsein	entsteht=entstehen	ist=sein	bis=bis	heute=heute	ungeklärt=ungeklärt
-Nach=nach	dem	Sturz=der Sturz	erlangte=erlangen	er=er	das	Bewusstsein=das Bewusstsein	rasch=rasch	wieder=wieder
+Nach=nach	dem	Sturz=der Sturz	erlangte=wiedererlangen	er=er	das	Bewusstsein=das Bewusstsein	rasch=rasch	wieder=wiedererlangen
 Heidegger	machte=machen	das	Dasein=das Dasein	zum	Grundbegriff~der Begriff	seiner	Philosophie=die Philosophie
 Sie=sie	fristete	jahrelang=jahrelang	ein	Dasein=das Dasein	am	Rand=der Rand	der	Gesellschaft=die Gesellschaft
 Die	Psychoanalyse	will=wollen	die	Motive=das Motiv	hinter=hinter	dem	Handeln=handeln	ergründen=ergründen
@@ -9096,7 +9096,7 @@ Die	Tabelle=die Tabelle	stellt=gegenüberstellen	beide=beide	Verfahren=das Verfa
 Die	Nachfrage=die Nachfrage	ist=sein	hoch=hoch	dementsprechend=dementsprechend	teuer=teuer	sind=sein	die	Karten=die Karte
 Er=er	hatte=haben	kaum=kaum	geübt=üben	und=und	schnitt=abschneiden	dementsprechend=dementsprechend	ab=abschneiden
 Sie=sie	war=sein	maßgeblich=maßgeblich	an=an	dem	Erfolg=der Erfolg	beteiligt=sich beteiligen
-Für=für	die	Frist=die Frist	ist=sein	allein=allein	das	Datum=das Datum	des	Poststempels~der Tempel	maßgeblich=maßgeblich
+Für=für	die	Frist=die Frist	ist=sein	allein=allein	das	Datum=das Datum	des	Poststempels~der Stempel	maßgeblich=maßgeblich
 Die	Gesetzgebung=die Gesetzgebung	hinkt	der	technischen=technisch	Entwicklung=die Entwicklung	hinterher=hinterher
 Die	Gesetzgebung=die Gesetzgebung	liegt=liegen	beim	Bundestag=der Bundestag
 Alle=alle	Staatsgewalt=die Staatsgewalt	geht=ausgehen	vom	Volke=das Volk	aus=ausgehen
@@ -9127,7 +9127,7 @@ Gute=gut	Forscher=der Forscher	schauen=schauen	über=über	den	Tellerrand=der Te
 Wer=wer	nie=nie	über=über	den	Tellerrand=der Tellerrand	schaut=schauen	wiederholt=wiederholt	nur=nur	Bekanntes=bekannt
 Ich=ich	drücke=drücken	dir=dir	für=für	die	Prüfung=die Prüfung	die	Daumen=der Daumen
 Wir=wir	drücken=drücken	euch=euch	beim	Wettbewerb=der Wettbewerb	alle=alle	Daumen=der Daumen
-Sein=sein	ständiges=ständig	Klagen=die Klage	geht=gehen	mir=mir	langsam=langsam	auf=auf	die	Nerven=der Nerv
+Sein=sein	ständiges=ständig	Klagen=klagen	geht=gehen	mir=mir	langsam=langsam	auf=auf	die	Nerven=der Nerv
 Das	Geräusch=das Geräusch	der	Klimaanlage=die Klimaanlage	geht=gehen	mir=mir	auf=auf	die	Nerven=der Nerv
 Kurz=kurz	vor=vor	dem	Ziel=das Ziel	wollte=wollen	er=er	das	Handtuch=das Handtuch	werfen=werfen
 Nach=nach	dem	dritten=dritte	Fehlversuch~der Versuch	warf=werfen	sie=sie	das	Handtuch=das Handtuch
@@ -9308,7 +9308,7 @@ Gute=gut	Nacht=die Nacht	bis=bis	morgen=morgen	früh=früh
 Tschüss=tschüss	bis=bis	bald=bald
 Mach=machen	s	gut=gut	bis=bis	bald=bald
 Guten=gut	Tag=der Tag	wie=wie	geht=gehen	es=es	Ihnen=ihnen
-Guten=gut	Tag=der Tag	Frau=die Frau	Klein=klein	wie=wie	geht=gehen	es=es	Ihnen=ihnen
+Guten=gut	Tag=der Tag	Frau=die Frau	Klein	wie=wie	geht=gehen	es=es	Ihnen=ihnen
 Hallo=hallo	wie=wie	geht=gehen	s
 Hallo=hallo	Tom	wie=wie	geht=gehen	s	dir=dir
 Danke=danke	mir=mir	geht=gehen	es=es	gut=gut
@@ -9316,7 +9316,7 @@ Und=und	dir=dir	Mir=mir	geht=gehen	es=es	gut=gut	danke=danke
 Willkommen=willkommen	in=in	Deutschland=Deutschland
 Willkommen=willkommen	an=an	Bord
 Schön=schön	Sie=sie	kennenzulernen=kennenlernen	Frau=die Frau	Meyer
-Schön=schön	Sie=sie	kennenzulernen=kennenlernen	Herr=der Herr	Braun=braun
+Schön=schön	Sie=sie	kennenzulernen=kennenlernen	Herr=der Herr	Braun
 Entschuldigung=die Entschuldigung	ich=ich	habe=haben	das	nicht=nicht	gehört=hören
 Entschuldigung=die Entschuldigung	wie=wie	spät=spät	ist=sein	es=es
 Bitte=bitte	schön=schön	hier=hier	ist=sein	Ihr=ihr	Kaffee=der Kaffee
@@ -9605,7 +9605,7 @@ Am	Frühstücksbuffet=das Frühstücksbuffet	gibt=geben	es=es gibt + A	frische=f
 Die	frische=frisch	Bettwäsche=die Bettwäsche	riecht=riechen	gut=gut
 Einmal=einmal	pro=pro	Woche=die Woche	wechseln=wechseln	wir=wir	die	Bettwäsche=die Bettwäsche
 Könnten=können	Sie=sie	mir=mir	bitte=bitte	frische=frisch	Handtücher=das Handtuch	bringen=bringen
-Nach=nach	dem	Duschen=die Dusche	brauche=brauchen	ich=ich	ein	Handtuch=das Handtuch
+Nach=nach	dem	Duschen=duschen	brauche=brauchen	ich=ich	ein	Handtuch=das Handtuch
 Wir=wir	bestellen=bestellen	das	Abendessen=das Abendessen	über=über	den	Zimmerservice=der Zimmerservice
 Der	Zimmerservice=der Zimmerservice	ist=sein	rund=rund	um=um	die	Uhr=die Uhr	verfügbar=verfügbar
 Wir=wir	müssen=müssen	bis=bis	zwölf=zwölf	Uhr=die Uhr	auschecken=auschecken
@@ -9867,7 +9867,7 @@ Sie=sie	ist=sein	ein	sehr=sehr	kluges=klug	Kind=das Kind
 Es=es	war=sein	naiv=naiv	ihm=ihm	sofort=sofort	zu=zu	vertrauen=vertrauen
 Sie=sie	ist=sein	ziemlich=ziemlich	naiv=naiv	und=und	glaubt=glauben	jedem
 Sie=sie	ist=sein	für=für	ihr=ihr	Alter=das Alter	sehr=sehr	reif=reif
-Die	Rüben	sind=sein	reif=reif	zum	Ernten=die Ernte
+Die	Rüben	sind=sein	reif=reif	zum	Ernten=ernten
 Sein=sein	Verhalten=das Verhalten	wirkte=wirken	kindisch=kindisch	und=und	unreif=unreif
 Diese=dieser	Reaktion=die Reaktion	war=sein	ziemlich=ziemlich	unreif=unreif
 Sie=sie	machte=machen	ein	ernstes=ernst	Gesicht=das Gesicht
@@ -10014,7 +10014,7 @@ Ein	Schuss=der Schuss	Essig=der Essig	gibt=geben	dem	Gericht=das Gericht	Säure=
 Curry	ist=sein	ein	Gewürz=das Gewürz	aus=aus	Indien=Indien
 In=in	diesem=dieser	Regal=das Regal	stehen=stehen	alle=alle	Gewürze=das Gewürz
 Auf=auf	den	Kuchen=der Kuchen	kommt=kommen	noch=noch	etwas=etwas	Sahne=die Sahne
-Schlag=der Schlag	die	Sahne=die Sahne	steif=steif
+Schlag=schlagen	die	Sahne=die Sahne	steif=steif
 Quark=der Quark	ist=sein	in=in	Deutschland=Deutschland	sehr=sehr	beliebt=beliebt
 Zum	Frühstück=das Frühstück	esse=essen	ich=ich	Quark=der Quark	mit=mit	Beeren=die Beere
 Zum	Mittagessen=das Mittagessen	gibt=geben	es=es gibt + A	Hähnchen=das Hähnchen	mit=mit	Reis=der Reis
@@ -10782,7 +10782,7 @@ Die	Abstimmung=die Abstimmung	hat=haben	mal=mal	wieder=wieder	nicht=nicht	geklap
 Bei=bei	der	Abstimmung=die Abstimmung	gab=geben	es=es	keine	Mehrheit=die Mehrheit
 Rechtlich=rechtlich	ist=sein	die	Sache=die Sache	eindeutig=eindeutig
 Rechtlich=rechtlich	bist=sein	du=du	dazu=dazu	nicht=nicht	verpflichtet=verpflichtet
-Das	Reisen=die Reise	erweitert=erweitern	den	Horizont=der Horizont
+Das	Reisen=das Reisen	erweitert=erweitern	den	Horizont=der Horizont
 Im	Sommer=der Sommer	wollen=wollen	wir=wir	an=an	das	Rote=rot	Meer=das Meer	reisen=reisen
 Beim	Fotografieren=das Fotografieren	achtet=achten auf + A	er=er	auf=auf	das	richtige=richtig	Licht=das Licht
 Das	Fotografieren=das Fotografieren	im	Museum=das Museum	ist=sein	verboten=verboten
@@ -11067,7 +11067,7 @@ Die	Einheit=die Einheit	wurde=werden	in=in	die	Hauptstadt=die Hauptstadt	verlegt
 Die	Länder=das Land	schlossen=schließen	ein	militärisches=militärisch	Bündnis=das Bündnis
 Das	Bündnis=das Bündnis	besteht=bestehen aus + D	aus=aus	mehreren=mehrere	Staaten=der Staat
 Der	Offizier=der Offizier	gab=geben	den	Befehl=der Befehl	zum	Angriff=der Angriff
-Sein=sein	Großvater=der Großvater	war=sein	Offizier=der Offizier	bei=bei	der	Marine=marine
+Sein=sein	Großvater=der Großvater	war=sein	Offizier=der Offizier	bei=bei	der	Marine
 Die	Truppen=die Truppe	wurden=werden	an=an	die	Grenze=die Grenze	verlegt
 Die	Truppe=die Truppe	erreichte=erreichen	die	Grenze=die Grenze	am	Morgen=der Morgen
 Er=er	befolgte=befolgen	den	Befehl=der Befehl	ohne=ohne	Fragen=die Frage
@@ -12802,7 +12802,7 @@ Sie=sie	äußerten=äußern	ihre	Bedenken=bedenken
 Tom	ist=fit sein	äußerst=äußerst	fit=fit sein
 Es=es	war=sein	äußerst=äußerst	kalt=kalt
 Eine	Gruppe=die Gruppe	von=von	Anlegern=der Anleger	versucht=versuchen	eine	fremdfinanzierte	Übernahme=die Übernahme	der	Firma=die Firma
-Im	sechsten=sechste	Jahrhundert=das Jahrhundert	übernahmen=übernehmen	die	Angelsachsen~die Achse	die	lateinische=lateinisch	Schrift=die Schrift
+Im	sechsten=sechste	Jahrhundert=das Jahrhundert	übernahmen=übernehmen	die	Angelsachsen~der Sachse	die	lateinische=lateinisch	Schrift=die Schrift
 Es=es	waren=sein	überwiegend=überwiegend	Frauen=die Frau
 Anwesend=anwesend	waren=sein	überwiegend=überwiegend	Studenten=der Student
 Das	neue=neu	Hotel=das Hotel	bat=bitten um + A	um=um	Anregungen=die Anregung	seitens=seitens	der	Gäste=der Gast
@@ -14797,7 +14797,7 @@ Es=es	liegt=vorliegen	ein	Haftbefehl=der Haftbefehl	gegen=gegen	Sie=sie	vor=vorl
 Irrtum=der Irrtum	verlässt=verlassen	uns=uns	nie=nie
 Tom	gab=zugeben	zu=zugeben	dass=dass	er=er	im	Irrtum=der Irrtum	war=sein
 Kehren=kehren	wir=wir	um=um
-Kehre=kehren	um=um	bitte=bitten um + A
+Kehre=umkehren	um=umkehren	bitte=bitten um + A
 Aber=aber	das	stört=stören	ihn=ihn	keinesfalls=keinesfalls
 Mehr=mehr	kann=können	man=man	keinesfalls=keinesfalls	erwarten=erwarten
 Er=er	spielt=spielen	Klavier=das Klavier
@@ -16946,7 +16946,7 @@ Solche=solche	Erpressungen=die Erpressung	bleiben=bleiben	oft=oft	unentdeckt
 Das	ist=sein	nicht=nicht	mein=mein	Fachgebiet=das Fachgebiet
 Beide=beide	Fachgebiete=das Fachgebiet	arbeiten=zusammenarbeiten	hier=hier	eng=eng	zusammen=zusammenarbeiten
 Der	Faden=der Faden	ist=sein	gerissen=reißen
-Sie=sie	verlor=verlieren	beim	Reden=die Rede	den	Faden=der Faden
+Sie=sie	verlor=verlieren	beim	Reden=reden	den	Faden=der Faden
 Seine	Gleichgültigkeit=die Gleichgültigkeit	verletzte=verletzen	sie=sie
 Gegen=gegen	so=so	viel=viel	Gleichgültigkeit=die Gleichgültigkeit	kommt=ankommen	man=man	schwer=schwer	an=ankommen
 Die	Beschaffung=die Beschaffung	der	Unterlagen=die Unterlagen	dauert=dauern
@@ -19557,7 +19557,7 @@ Die	Polizei=die Polizei	hat=haben	neue=neu	Befugnisse=die Befugnis	bekommen=beko
 Dazu=dazu	haben=haben	Sie=sie	keine	Befugnis=die Befugnis
 Der	Vorstandschef=der Vorstandschef	tritt=zurücktreten	zurück=zurücktreten
 Die	Firma=die Firma	hat=haben	einen	neuen=neu	Vorstandschef=der Vorstandschef
-Während=während	meines=mein	Urlaubs=der Urlaub	übernimmt=übernehmen	Frau=die Frau	Klein=klein	die	Vertretung=die Vertretung
+Während=während	meines=mein	Urlaubs=der Urlaub	übernimmt=übernehmen	Frau=die Frau	Klein	die	Vertretung=die Vertretung
 Die	Stadt=die Stadt	hat=haben	eine	Vertretung=die Vertretung	in=in	Brüssel
 Der	Nachbar=der Nachbar	schneidet=schneiden	die	Hecke=die Hecke
 Hinter=hinter	der	Hecke=die Hecke	ist=sein	ein	Garten=der Garten
@@ -19616,7 +19616,7 @@ Das	tröstet=trösten	mich=mich	wenig=wenig
 Die	Vergabe=die Vergabe	der	Aufträge=der Auftrag	wird=werden	kritisiert=kritisieren
 Die	Vergabe=die Vergabe	der	Kitaplätze~der Platz	erfolgt=erfolgen	online=online
 Die	Welt=die Welt	fürchtet=fürchten	eine	atomare=atomar	Katastrophe=die Katastrophe
-Das	Land=das Land	rüstet	atomar=atomar	auf=auf
+Das	Land=das Land	rüstet=aufrüsten	atomar=atomar	auf=aufrüsten
 Die	Zusammensetzung=die Zusammensetzung	des	Teams=das Team	hat=haben	sich=sich	geändert=ändern
 Die	Zusammensetzung=die Zusammensetzung	des	Materials=das Material	ist=sein	geheim=geheim
 Wir=wir	treffen=treffen	uns=uns	im	Foyer=das Foyer	des	Theaters=das Theater
@@ -20168,7 +20168,7 @@ Ihn=ihn	zeichnet=auszeichnen	seine	Geduld=die Geduld	aus=auszeichnen
 Die	Genauigkeit=die Genauigkeit	der	Messung=die Messung	ist=sein	hoch=hoch
 Deutsche=deutsch	Behörden=die Behörde	lieben=lieben	Genauigkeit=die Genauigkeit
 Die	Klausel=die Klausel	ist=sein	unzulässig=unzulässig
-Das	Gericht=das Gericht	wies	die	Klage=die Klage	als=als	unzulässig=unzulässig	ab=ab
+Das	Gericht=das Gericht	wies=abweisen	die	Klage=die Klage	als=als	unzulässig=unzulässig	ab=abweisen
 Übermäßiger=übermäßig	Alkohol=der Alkohol	schadet=schaden	der	Gesundheit=die Gesundheit
 Die	Miete=die Miete	ist=sein	nicht=nicht	übermäßig=übermäßig	hoch=hoch
 Die	Polizei=die Polizei	ermittelt=ermitteln	wegen=wegen + G	eines	Übergriffs=der Übergriff
@@ -22946,7 +22946,7 @@ Im	Urlaub=der Urlaub	wurde=werden	er=er	ausgeraubt=ausrauben
 Der	kanadische=kanadisch	Fahrer=der Fahrer	startet=starten	von=von	Platz=der Platz	fünf=fünf
 Er=er	hat=haben	einen	kanadischen=kanadisch	Pass=der Pass
 Der	Leutnant=der Leutnant	gibt=geben	den	Befehl=der Befehl
-Sie=sie	ist=sein	Leutnant=der Leutnant	bei=bei	der	Marine=marine
+Sie=sie	ist=sein	Leutnant=der Leutnant	bei=bei	der	Marine
 Die	Polizei=die Polizei	will=wollen	die	Zeugen=der Zeuge	vernehmen=vernehmen
 Man=man	vernimmt=vernehmen	Kritik=die Kritik	aus=aus	der	Partei=die Partei
 Die	Formel=die Formel	fasziniert=faszinieren	mich=mich	seit=seit	meiner=mein	Kindheit=die Kindheit
@@ -23118,7 +23118,7 @@ Die	asiatischen=asiatisch	Märkte=der Markt	sind=sein	gefallen=gefallen
 Die	Blutung=die Blutung	hat=haben	aufgehört=aufhören
 Er=er	hatte=haben	eine	innere=inner	Blutung=die Blutung
 Das	U-Boot=das U-Boot	taucht=tauchen	ab=ab
-Die	Marine=marine	bestellt=bestellen	ein	neues=neu	U-Boot=das U-Boot
+Die	Marine	bestellt=bestellen	ein	neues=neu	U-Boot=das U-Boot
 Die	Altstadt=die Altstadt	ist=sein	bezaubernd=bezaubernd
 Sie=sie	hat=haben	ein	bezauberndes=bezaubernd	Lächeln=lächeln
 Der	Damm=der Damm	schützt=schützen	die	Stadt=die Stadt	vor=vor	Hochwasser=das Hochwasser
@@ -24949,7 +24949,7 @@ Die	Familie=die Familie	des	Verstorbenen=der/die Verstorbene	bittet=bitten um + 
 Die	Verstorbene=der/die Verstorbene	war=sein	Jahre=das Jahr	alt=alt
 Diese=dieser	Behauptung=die Behauptung	ist=sein	unwahr=unwahr
 Er=er	hat=haben	unwahre=unwahr	Angaben=die Angabe	gemacht=machen
-Freiburg~die Burg	liegt=liegen	im	südwestlichen=südwestlich	Teil=der Teil	Deutschlands=Deutschland
+Freiburg	liegt=liegen	im	südwestlichen=südwestlich	Teil=der Teil	Deutschlands=Deutschland
 Das	Dorf=das Dorf	liegt=liegen	südwestlich=südwestlich	der	Stadt=die Stadt
 Es=es	ist=sein	heute=heute	sommerlich=sommerlich	warm=warm
 Sie=sie	trug=tragen	ein	sommerliches=sommerlich	Kleid=das Kleid
@@ -26387,7 +26387,7 @@ In=in	den	Neunzigerjahren~das Jahr	kamen=kommen	viele=viel	Aussiedler=der Aussie
 Ihr=ihr	Großvater=der Großvater	kam=kommen	als=als	Aussiedler=der Aussiedler	aus=aus	Polen=Polen
 Er=er	hat=haben	in=in	Deutschland=Deutschland	einen	Asylantrag=der Asylantrag	gestellt=stellen
 Die	Zahl=die Zahl	der	Asylanträge=der Asylantrag	ist=sein	gestiegen=steigen
-Der	Kurfürst=der Kurfürst	lud=einladen	verfolgte=verfolgen	Hugenotten	nach=nach	Brandenburg~die Burg	ein=einladen
+Der	Kurfürst=der Kurfürst	lud=einladen	verfolgte=verfolgen	Hugenotten	nach=nach	Brandenburg	ein=einladen
 Im	Mittelalter=das Mittelalter	wählten=wählen	die	Kurfürsten=der Kurfürst	den	König=der König
 Das	Grundgesetz=das Grundgesetz	garantiert=garantieren	die	ungestörte	Religionsausübung=die Religionsausübung
 Die	Flüchtlinge=der Flüchtling	hofften=hoffen	auf=auf	freie=frei	Religionsausübung=die Religionsausübung
@@ -29970,7 +29970,7 @@ die	Gleichheit=die Gleichheit
 der	Vertrag=der Vertrag
 die	Abstimmung=die Abstimmung
 rechtlich=rechtlich
-das	Reisen=die Reise
+das	Reisen=das Reisen
 das	Fotografieren=das Fotografieren
 das	Kochen=das Kochen
 das	Lesen=das Lesen
@@ -37768,6 +37768,6 @@ quälen=quälen
 aufgebläht=aufgebläht
 der	die	Gelehrte=der/die Gelehrte
 der	Freidenker=der Freidenker
-der	Band=die Band
+der	Band=der Band
 geschult=geschult
 nervenstark=nervenstark

@@ -823,4 +823,11 @@ export const FORM_RULINGS: FormRuling[] = [
       + 'an object («Rund um den See gibt es einen Wanderweg»); *rundum* is the adverb "completely, '
       + 'all round" and takes none («Ich bin rundum zufrieden»).',
   },
+
+  // Ruled 2026-12-25, when the everyday batch added *der Leiter*.
+  {
+    rule: 'keep', form: 'voc:B1:der Leiter', lemma: 'voc:B1:die Leiter',
+    why: 'der Leiter is a head or manager (pl. die Leiter); die Leiter is a ladder (pl. die Leitern). '
+      + 'Two words spelled alike, as de.wiktionary files them, told apart by the article.',
+  },
 ];

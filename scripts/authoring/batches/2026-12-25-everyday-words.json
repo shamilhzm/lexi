@@ -1,0 +1,5052 @@
+[
+ {
+  "term": "der Leiter",
+  "en": "head, manager, leader",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Sprechen Sie bitte mit dem Leiter der Schule.",
+    "en": "Please talk to the head of the school."
+   },
+   {
+    "de": "Unser neuer Leiter hört allen zu.",
+    "en": "Our new manager listens to everyone."
+   }
+  ]
+ },
+ {
+  "term": "der Berater",
+  "en": "adviser, consultant",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Berater erklärt uns den Vertrag.",
+    "en": "The adviser explains the contract to us."
+   },
+   {
+    "de": "Sie arbeitet als Beraterin, ihr Mann ist auch Berater.",
+    "en": "She works as a consultant, and her husband is a consultant too."
+   }
+  ]
+ },
+ {
+  "term": "der Fleischer",
+  "en": "butcher",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Fleischer schneidet das Fleisch in Scheiben.",
+    "en": "The butcher cuts the meat into slices."
+   },
+   {
+    "de": "Beim Fleischer gibt es heute frische Wurst.",
+    "en": "The butcher has fresh sausage today."
+   }
+  ]
+ },
+ {
+  "term": "der Schreiner",
+  "en": "carpenter, joiner",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Schreiner baut uns einen Tisch.",
+    "en": "The carpenter is building us a table."
+   },
+   {
+    "de": "Mein Onkel ist Schreiner und arbeitet gern mit Holz.",
+    "en": "My uncle is a carpenter and likes working with wood."
+   }
+  ]
+ },
+ {
+  "term": "der Maurer",
+  "en": "bricklayer",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Die Maurer sind mit der Wand fast fertig.",
+    "en": "The bricklayers are almost finished with the wall."
+   },
+   {
+    "de": "Als Maurer arbeitet er bei jedem Wetter draußen.",
+    "en": "As a bricklayer he works outside in all weathers."
+   }
+  ]
+ },
+ {
+  "term": "der Dachdecker",
+  "en": "roofer",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Dachdecker repariert das Dach nach dem Sturm.",
+    "en": "The roofer is repairing the roof after the storm."
+   },
+   {
+    "de": "Wir warten seit Wochen auf den Dachdecker.",
+    "en": "We have been waiting for the roofer for weeks."
+   }
+  ]
+ },
+ {
+  "term": "der Klempner",
+  "en": "plumber",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Klempner kommt morgen und repariert das Rohr.",
+    "en": "The plumber is coming tomorrow to repair the pipe."
+   },
+   {
+    "de": "Ruf den Klempner an, das Bad steht unter Wasser!",
+    "en": "Call the plumber, the bathroom is flooded!"
+   }
+  ]
+ },
+ {
+  "term": "der Installateur",
+  "en": "plumber, fitter",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Installateur schließt die neue Heizung an.",
+    "en": "The fitter is connecting the new heating."
+   },
+   {
+    "de": "Für das Bad brauchen wir einen Installateur.",
+    "en": "We need a plumber for the bathroom."
+   }
+  ]
+ },
+ {
+  "term": "der Schlosser",
+  "en": "metalworker, fitter",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Schlosser macht ein neues Tor für den Hof.",
+    "en": "The metalworker is making a new gate for the yard."
+   },
+   {
+    "de": "Er hat in der Fabrik Schlosser gelernt.",
+    "en": "He trained as a fitter in the factory."
+   }
+  ]
+ },
+ {
+  "term": "der Schweißer",
+  "en": "welder",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Schweißer trägt einen Helm und dicke Handschuhe.",
+    "en": "The welder wears a helmet and thick gloves."
+   },
+   {
+    "de": "Die Werft sucht erfahrene Schweißer.",
+    "en": "The shipyard is looking for experienced welders."
+   }
+  ]
+ },
+ {
+  "term": "der Mechatroniker",
+  "en": "mechatronics technician",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Mechatroniker prüft die Bremsen am Auto.",
+    "en": "The mechatronics technician checks the brakes on the car."
+   },
+   {
+    "de": "Sie macht eine Ausbildung zur Mechatronikerin, ihr Bruder ist schon Mechatroniker.",
+    "en": "She is training as a mechatronics technician, and her brother already is one."
+   }
+  ]
+ },
+ {
+  "term": "der Förster",
+  "en": "forester",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Förster zeigt den Kindern den Wald.",
+    "en": "The forester shows the children the forest."
+   },
+   {
+    "de": "Der Förster zählt jedes Jahr die Rehe.",
+    "en": "The forester counts the deer every year."
+   }
+  ]
+ },
+ {
+  "term": "der Optiker",
+  "en": "optician",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Beim Optiker kann man die Augen testen lassen.",
+    "en": "You can have your eyes tested at the optician's."
+   },
+   {
+    "de": "Der Optiker hat meine Brille repariert.",
+    "en": "The optician repaired my glasses."
+   }
+  ]
+ },
+ {
+  "term": "der Apotheker",
+  "en": "pharmacist",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Apotheker erklärt, wie man die Tabletten nimmt.",
+    "en": "The pharmacist explains how to take the tablets."
+   },
+   {
+    "de": "Fragen Sie Ihren Arzt oder Apotheker.",
+    "en": "Ask your doctor or pharmacist."
+   }
+  ]
+ },
+ {
+  "term": "der Altenpfleger",
+  "en": "care worker for the elderly",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Altenpfleger hilft meiner Oma beim Aufstehen.",
+    "en": "The care worker helps my grandma get up."
+   },
+   {
+    "de": "In Deutschland fehlen viele Altenpfleger.",
+    "en": "Germany is short of many care workers for the elderly."
+   }
+  ]
+ },
+ {
+  "term": "der Physiotherapeut",
+  "en": "physiotherapist",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Physiotherapeut zeigt mir Übungen für den Rücken.",
+    "en": "The physiotherapist shows me exercises for my back."
+   },
+   {
+    "de": "Nach der Operation ging er zweimal pro Woche zum Physiotherapeuten.",
+    "en": "After the operation he went to the physiotherapist twice a week."
+   }
+  ]
+ },
+ {
+  "term": "der Notar",
+  "en": "notary",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Notar liest den Vertrag laut vor.",
+    "en": "The notary reads the contract aloud."
+   },
+   {
+    "de": "Ein Haus kauft man in Deutschland beim Notar.",
+    "en": "In Germany you buy a house at a notary's office."
+   }
+  ]
+ },
+ {
+  "term": "der Buchhalter",
+  "en": "accountant, bookkeeper",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Buchhalter prüft alle Rechnungen.",
+    "en": "The accountant checks all the invoices."
+   },
+   {
+    "de": "Unser Buchhalter hat einen Fehler gefunden.",
+    "en": "Our bookkeeper has found a mistake."
+   }
+  ]
+ },
+ {
+  "term": "der Pförtner",
+  "en": "porter, gatekeeper",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Pförtner öffnet morgens das Tor.",
+    "en": "The porter opens the gate in the morning."
+   },
+   {
+    "de": "Bitte melden Sie sich beim Pförtner an.",
+    "en": "Please register with the porter."
+   }
+  ]
+ },
+ {
+  "term": "der Gerichtsvollzieher",
+  "en": "bailiff",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Gerichtsvollzieher klingelte an der Tür.",
+    "en": "The bailiff rang the doorbell."
+   },
+   {
+    "de": "Wer nicht zahlt, bekommt Besuch vom Gerichtsvollzieher.",
+    "en": "Anyone who doesn't pay gets a visit from the bailiff."
+   }
+  ]
+ },
+ {
+  "term": "der Postbote",
+  "en": "postman",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Postbote bringt einen Brief.",
+    "en": "The postman brings a letter."
+   },
+   {
+    "de": "Der Postbote kommt immer um zehn Uhr.",
+    "en": "The postman always comes at ten o'clock."
+   }
+  ]
+ },
+ {
+  "term": "der Paketbote",
+  "en": "parcel courier",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Paketbote hat das Paket beim Nachbarn abgegeben.",
+    "en": "The courier left the parcel with the neighbour."
+   },
+   {
+    "de": "Vor Weihnachten haben Paketboten sehr viel zu tun.",
+    "en": "Parcel couriers are very busy before Christmas."
+   }
+  ]
+ },
+ {
+  "term": "der Busfahrer",
+  "en": "bus driver",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Busfahrer wartet auf mich.",
+    "en": "The bus driver waits for me."
+   },
+   {
+    "de": "Fragen Sie bitte den Busfahrer.",
+    "en": "Please ask the bus driver."
+   }
+  ]
+ },
+ {
+  "term": "der Lokführer",
+  "en": "train driver",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Die Lokführer streiken seit gestern.",
+    "en": "The train drivers have been on strike since yesterday."
+   },
+   {
+    "de": "Der Lokführer sah das Signal zu spät.",
+    "en": "The train driver saw the signal too late."
+   }
+  ]
+ },
+ {
+  "term": "der Schaffner",
+  "en": "ticket inspector, conductor",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Schaffner kontrolliert die Fahrkarten.",
+    "en": "The conductor checks the tickets."
+   },
+   {
+    "de": "Zeigen Sie dem Schaffner bitte Ihren Ausweis.",
+    "en": "Please show the conductor your ID."
+   }
+  ]
+ },
+ {
+  "term": "der Flugbegleiter",
+  "en": "flight attendant",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Flugbegleiter bringt uns etwas zu trinken.",
+    "en": "The flight attendant brings us something to drink."
+   },
+   {
+    "de": "Die Flugbegleiter erklären, wo die Ausgänge sind.",
+    "en": "The flight attendants explain where the exits are."
+   }
+  ]
+ },
+ {
+  "term": "der Matrose",
+  "en": "sailor",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Matrose putzt das Deck.",
+    "en": "The sailor is cleaning the deck."
+   },
+   {
+    "de": "Als junger Mann fuhr er als Matrose zur See.",
+    "en": "As a young man he went to sea as a sailor."
+   }
+  ]
+ },
+ {
+  "term": "der Lagerist",
+  "en": "warehouse worker",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Lagerist sucht das Paket im Regal.",
+    "en": "The warehouse worker looks for the parcel on the shelf."
+   },
+   {
+    "de": "Wir suchen einen Lageristen in Vollzeit.",
+    "en": "We are looking for a full-time warehouse worker."
+   }
+  ]
+ },
+ {
+  "term": "der Abteilungsleiter",
+  "en": "head of department",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Abteilungsleiter hat den Urlaub genehmigt.",
+    "en": "The head of department has approved the holiday."
+   },
+   {
+    "de": "Sie sprach mit dem Abteilungsleiter über ihr Gehalt.",
+    "en": "She talked to the head of department about her salary."
+   }
+  ]
+ },
+ {
+  "term": "der Projektleiter",
+  "en": "project manager",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Projektleiter plant die nächsten Schritte.",
+    "en": "The project manager plans the next steps."
+   },
+   {
+    "de": "Wir haben einen neuen Projektleiter bekommen.",
+    "en": "We have got a new project manager."
+   }
+  ]
+ },
+ {
+  "term": "der Bauleiter",
+  "en": "site manager",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Bauleiter ist jeden Morgen auf der Baustelle.",
+    "en": "The site manager is at the building site every morning."
+   },
+   {
+    "de": "Fragen Sie den Bauleiter, wann die Fenster kommen.",
+    "en": "Ask the site manager when the windows are coming."
+   }
+  ]
+ },
+ {
+  "term": "der Geselle",
+  "en": "journeyman, qualified craftsman",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Nach der Prüfung arbeitet er als Geselle.",
+    "en": "After the exam he works as a journeyman."
+   },
+   {
+    "de": "Der Meister erklärt es dem Gesellen.",
+    "en": "The master explains it to the journeyman."
+   }
+  ]
+ },
+ {
+  "term": "der Bibliothekar",
+  "en": "librarian",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Bibliothekar hilft mir, das Buch zu finden.",
+    "en": "The librarian helps me find the book."
+   },
+   {
+    "de": "Mein Vater war dreißig Jahre lang Bibliothekar.",
+    "en": "My father was a librarian for thirty years."
+   }
+  ]
+ },
+ {
+  "term": "der Grafiker",
+  "en": "graphic designer",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Grafiker hat ein neues Logo gemacht.",
+    "en": "The graphic designer has made a new logo."
+   },
+   {
+    "de": "Sie arbeitet mit einem Grafiker zusammen.",
+    "en": "She works together with a graphic designer."
+   }
+  ]
+ },
+ {
+  "term": "der Florist",
+  "en": "florist",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Florist bindet einen bunten Strauß.",
+    "en": "The florist is making up a colourful bouquet."
+   },
+   {
+    "de": "Bei unserem Floristen gibt es die schönsten Rosen.",
+    "en": "Our florist has the most beautiful roses."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Reinigungskraft",
+  "en": "cleaner",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Die Reinigungskraft kommt jeden Abend ins Büro.",
+    "en": "The cleaner comes to the office every evening."
+   },
+   {
+    "de": "Das Hotel sucht zwei Reinigungskräfte.",
+    "en": "The hotel is looking for two cleaners."
+   }
+  ]
+ },
+ {
+  "term": "der Müllmann",
+  "en": "refuse collector, bin man",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Müllmann leert jeden Montag die Tonnen.",
+    "en": "The bin man empties the bins every Monday."
+   },
+   {
+    "de": "Mein kleiner Sohn möchte Müllmann werden.",
+    "en": "My little son wants to become a bin man."
+   }
+  ]
+ },
+ {
+  "term": "der Schornsteinfeger",
+  "en": "chimney sweep",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Schornsteinfeger kommt einmal im Jahr.",
+    "en": "The chimney sweep comes once a year."
+   },
+   {
+    "de": "Ein Schornsteinfeger bringt angeblich Glück.",
+    "en": "A chimney sweep is said to bring luck."
+   }
+  ]
+ },
+ {
+  "term": "der Winzer",
+  "en": "winegrower",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Work & profession",
+  "ex": [
+   {
+    "de": "Der Winzer erntet die Trauben im Herbst.",
+    "en": "The winegrower harvests the grapes in autumn."
+   },
+   {
+    "de": "Wir kaufen den Wein direkt beim Winzer.",
+    "en": "We buy the wine directly from the winegrower."
+   }
+  ]
+ },
+ {
+  "term": "der Kinderarzt",
+  "en": "paediatrician",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Ich gehe mit dem Baby zum Kinderarzt.",
+    "en": "I am taking the baby to the paediatrician."
+   },
+   {
+    "de": "Der Kinderarzt ist sehr nett.",
+    "en": "The paediatrician is very nice."
+   }
+  ]
+ },
+ {
+  "term": "der Frauenarzt",
+  "en": "gynaecologist",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Sie hat morgen einen Termin beim Frauenarzt.",
+    "en": "She has an appointment with the gynaecologist tomorrow."
+   },
+   {
+    "de": "Der Frauenarzt macht einen Ultraschall.",
+    "en": "The gynaecologist is doing an ultrasound."
+   }
+  ]
+ },
+ {
+  "term": "der Augenarzt",
+  "en": "eye doctor",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Der Augenarzt schaut sich mein linkes Auge an.",
+    "en": "The eye doctor looks at my left eye."
+   },
+   {
+    "de": "Auf einen Termin beim Augenarzt wartet man oft Monate.",
+    "en": "You often wait months for an appointment with the eye doctor."
+   }
+  ]
+ },
+ {
+  "term": "das Wartezimmer",
+  "en": "waiting room",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Das Wartezimmer ist voll.",
+    "en": "The waiting room is full."
+   },
+   {
+    "de": "Bitte nehmen Sie im Wartezimmer Platz.",
+    "en": "Please take a seat in the waiting room."
+   }
+  ]
+ },
+ {
+  "term": "der Impfpass",
+  "en": "vaccination record",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Bringen Sie bitte Ihren Impfpass mit.",
+    "en": "Please bring your vaccination record."
+   },
+   {
+    "de": "Im Impfpass steht jede Impfung.",
+    "en": "Every vaccination is listed in the vaccination record."
+   }
+  ]
+ },
+ {
+  "term": "die Krankschreibung",
+  "en": "sick note",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Der Chef braucht die Krankschreibung bis Mittwoch.",
+    "en": "The boss needs the sick note by Wednesday."
+   },
+   {
+    "de": "Der Arzt gibt mir eine Krankschreibung für drei Tage.",
+    "en": "The doctor gives me a sick note for three days."
+   }
+  ]
+ },
+ {
+  "term": "die Krücke",
+  "en": "crutch",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Nach dem Unfall ging er an Krücken.",
+    "en": "After the accident he walked on crutches."
+   },
+   {
+    "de": "Mit nur einer Krücke komme ich die Treppe nicht hoch.",
+    "en": "I can't get up the stairs with just one crutch."
+   }
+  ]
+ },
+ {
+  "term": "der Gips",
+  "en": "plaster; plaster cast",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Der Gips kommt nächste Woche ab.",
+    "en": "The cast comes off next week."
+   },
+   {
+    "de": "Alle Freunde haben auf seinen Gips geschrieben.",
+    "en": "All his friends have written on his cast."
+   }
+  ]
+ },
+ {
+  "term": "der Hustensaft",
+  "en": "cough syrup",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Nimm einen Löffel Hustensaft vor dem Schlafen.",
+    "en": "Take a spoonful of cough syrup before going to sleep."
+   },
+   {
+    "de": "Der Hustensaft schmeckt nach Kirsche.",
+    "en": "The cough syrup tastes of cherry."
+   }
+  ]
+ },
+ {
+  "term": "das Nasenspray",
+  "en": "nasal spray",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Das Nasenspray hilft, wenn die Nase zu ist.",
+    "en": "The nasal spray helps when your nose is blocked."
+   },
+   {
+    "de": "Benutzen Sie das Nasenspray nicht länger als eine Woche.",
+    "en": "Do not use the nasal spray for longer than a week."
+   }
+  ],
+  "plural": "die Nasensprays"
+ },
+ {
+  "term": "das Fieberthermometer",
+  "en": "clinical thermometer",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Das Fieberthermometer zeigt neununddreißig Grad.",
+    "en": "The thermometer shows thirty-nine degrees."
+   },
+   {
+    "de": "Hast du ein Fieberthermometer im Haus?",
+    "en": "Do you have a thermometer in the house?"
+   }
+  ]
+ },
+ {
+  "term": "das Zäpfchen",
+  "en": "suppository",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Das Baby bekommt ein Zäpfchen gegen das Fieber.",
+    "en": "The baby is given a suppository for the fever."
+   },
+   {
+    "de": "Die Apothekerin empfiehlt Zäpfchen statt Tabletten.",
+    "en": "The pharmacist recommends suppositories instead of tablets."
+   }
+  ]
+ },
+ {
+  "term": "die Zahnspange",
+  "en": "braces",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Meine Tochter bekommt eine Zahnspange.",
+    "en": "My daughter is getting braces."
+   },
+   {
+    "de": "Mit der Zahnspange konnte er zuerst kaum essen.",
+    "en": "With the braces he could hardly eat at first."
+   }
+  ]
+ },
+ {
+  "term": "die Zahnseide",
+  "en": "dental floss",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Benutzen Sie jeden Abend Zahnseide.",
+    "en": "Use dental floss every evening."
+   },
+   {
+    "de": "Die Zahnseide liegt neben der Zahnbürste.",
+    "en": "The dental floss is next to the toothbrush."
+   }
+  ]
+ },
+ {
+  "term": "der Sonnenbrand",
+  "en": "sunburn",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Nach dem Tag am Strand hatte er einen Sonnenbrand.",
+    "en": "After the day at the beach he had sunburn."
+   },
+   {
+    "de": "Gegen den Sonnenbrand hilft eine kühle Creme.",
+    "en": "A cool cream helps against sunburn."
+   }
+  ]
+ },
+ {
+  "term": "der Mückenstich",
+  "en": "mosquito bite",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Der Mückenstich juckt die ganze Nacht.",
+    "en": "The mosquito bite itches all night."
+   },
+   {
+    "de": "Sie hat zehn Mückenstiche am Bein.",
+    "en": "She has ten mosquito bites on her leg."
+   }
+  ]
+ },
+ {
+  "term": "die Zecke",
+  "en": "tick",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Health",
+  "ex": [
+   {
+    "de": "Nach dem Spaziergang hatte der Hund eine Zecke.",
+    "en": "After the walk the dog had a tick."
+   },
+   {
+    "de": "Zecken können Krankheiten übertragen.",
+    "en": "Ticks can transmit diseases."
+   }
+  ]
+ },
+ {
+  "term": "das Mundwasser",
+  "en": "mouthwash",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Das Mundwasser schmeckt nach Minze.",
+    "en": "The mouthwash tastes of mint."
+   },
+   {
+    "de": "Nach dem Zähneputzen nimmt er Mundwasser.",
+    "en": "After brushing his teeth he uses mouthwash."
+   }
+  ]
+ },
+ {
+  "term": "der Rasierer",
+  "en": "razor, shaver",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Der Rasierer liegt im Bad.",
+    "en": "The razor is in the bathroom."
+   },
+   {
+    "de": "Ich brauche neue Klingen für meinen Rasierer.",
+    "en": "I need new blades for my razor."
+   }
+  ]
+ },
+ {
+  "term": "der Rasierschaum",
+  "en": "shaving foam",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Er hat noch Rasierschaum am Ohr.",
+    "en": "He still has shaving foam on his ear."
+   },
+   {
+    "de": "Der Rasierschaum ist fast leer.",
+    "en": "The shaving foam is almost empty."
+   }
+  ]
+ },
+ {
+  "term": "das Deo",
+  "en": "deodorant",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Ich habe mein Deo vergessen.",
+    "en": "I've forgotten my deodorant."
+   },
+   {
+    "de": "Dieses Deo riecht zu stark.",
+    "en": "This deodorant smells too strong."
+   }
+  ]
+ },
+ {
+  "term": "das Duschgel",
+  "en": "shower gel",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Das Duschgel ist leer.",
+    "en": "The shower gel is empty."
+   },
+   {
+    "de": "Kannst du bitte Duschgel kaufen?",
+    "en": "Can you buy some shower gel, please?"
+   }
+  ]
+ },
+ {
+  "term": "der Föhn",
+  "en": "hairdryer; warm wind in the Alps",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Der Föhn ist im Bad.",
+    "en": "The hairdryer is in the bathroom."
+   },
+   {
+    "de": "Kann ich deinen Föhn benutzen?",
+    "en": "Can I use your hairdryer?"
+   }
+  ]
+ },
+ {
+  "term": "die Nagelschere",
+  "en": "nail scissors",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Die Nagelschere darf nicht ins Handgepäck.",
+    "en": "Nail scissors are not allowed in hand luggage."
+   },
+   {
+    "de": "Wo hast du die Nagelschere hingelegt?",
+    "en": "Where did you put the nail scissors?"
+   }
+  ]
+ },
+ {
+  "term": "der Nagellack",
+  "en": "nail polish",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Sie trägt roten Nagellack.",
+    "en": "She is wearing red nail polish."
+   },
+   {
+    "de": "Der Nagellack ist noch nicht trocken.",
+    "en": "The nail polish isn't dry yet."
+   }
+  ]
+ },
+ {
+  "term": "die Pinzette",
+  "en": "tweezers",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Mit der Pinzette zieht sie den Splitter heraus.",
+    "en": "She pulls the splinter out with the tweezers."
+   },
+   {
+    "de": "Eine Pinzette gehört in jede Reiseapotheke.",
+    "en": "Tweezers belong in every travel first-aid kit."
+   }
+  ]
+ },
+ {
+  "term": "das Wattestäbchen",
+  "en": "cotton bud",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Wattestäbchen gehören nicht ins Ohr.",
+    "en": "Cotton buds do not belong in your ear."
+   },
+   {
+    "de": "Der Arzt nimmt die Probe mit einem Wattestäbchen.",
+    "en": "The doctor takes the sample with a cotton bud."
+   }
+  ]
+ },
+ {
+  "term": "der Tampon",
+  "en": "tampon",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Hast du einen Tampon für mich?",
+    "en": "Do you have a tampon for me?"
+   },
+   {
+    "de": "Tampons gibt es in jeder Drogerie.",
+    "en": "You can get tampons in any drugstore."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Binde",
+  "en": "sanitary towel; bandage",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "In der Tasche sind Binden und Taschentücher.",
+    "en": "There are sanitary towels and tissues in the bag."
+   },
+   {
+    "de": "Er trägt eine Binde um das Knie.",
+    "en": "He is wearing a bandage around his knee."
+   }
+  ]
+ },
+ {
+  "term": "das Kondom",
+  "en": "condom",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Kondome schützen vor Krankheiten.",
+    "en": "Condoms protect against diseases."
+   },
+   {
+    "de": "Im Automaten gibt es auch Kondome.",
+    "en": "The machine has condoms as well."
+   }
+  ],
+  "plural": "die Kondome"
+ },
+ {
+  "term": "die Sonnencreme",
+  "en": "sun cream",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Vergiss die Sonnencreme nicht!",
+    "en": "Don't forget the sun cream!"
+   },
+   {
+    "de": "Die Sonnencreme ist in meiner Tasche.",
+    "en": "The sun cream is in my bag."
+   }
+  ]
+ },
+ {
+  "term": "der Spinat",
+  "en": "spinach",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Mein Sohn isst keinen Spinat.",
+    "en": "My son doesn't eat spinach."
+   },
+   {
+    "de": "Heute gibt es Spinat mit Kartoffeln und Ei.",
+    "en": "Today there is spinach with potatoes and egg."
+   }
+  ]
+ },
+ {
+  "term": "der Rotkohl",
+  "en": "red cabbage",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zur Ente gibt es Rotkohl und Klöße.",
+    "en": "There is red cabbage and dumplings with the duck."
+   },
+   {
+    "de": "Der Rotkohl schmeckt mit einem Apfel noch besser.",
+    "en": "Red cabbage tastes even better with an apple."
+   }
+  ]
+ },
+ {
+  "term": "der Eintopf",
+  "en": "stew",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Im Winter koche ich oft einen Eintopf.",
+    "en": "In winter I often cook a stew."
+   },
+   {
+    "de": "Der Eintopf mit Linsen macht richtig satt.",
+    "en": "The lentil stew really fills you up."
+   }
+  ]
+ },
+ {
+  "term": "das Olivenöl",
+  "en": "olive oil",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Ich koche mit Olivenöl.",
+    "en": "I cook with olive oil."
+   },
+   {
+    "de": "Das Olivenöl kommt aus Griechenland.",
+    "en": "The olive oil comes from Greece."
+   }
+  ]
+ },
+ {
+  "term": "der Schnittlauch",
+  "en": "chives",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Auf dem Ei ist frischer Schnittlauch.",
+    "en": "There are fresh chives on the egg."
+   },
+   {
+    "de": "Schneide bitte den Schnittlauch für die Suppe.",
+    "en": "Please cut the chives for the soup."
+   }
+  ]
+ },
+ {
+  "term": "der Lauch",
+  "en": "leek",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Lauch kommt mit in die Suppe.",
+    "en": "The leek goes in the soup too."
+   },
+   {
+    "de": "Wasch den Lauch gut, da ist oft Erde drin.",
+    "en": "Wash the leek well, there is often soil in it."
+   }
+  ]
+ },
+ {
+  "term": "der Blumenkohl",
+  "en": "cauliflower",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Blumenkohl kostet zwei Euro.",
+    "en": "The cauliflower costs two euros."
+   },
+   {
+    "de": "Wir essen heute Blumenkohl mit Käse.",
+    "en": "We are having cauliflower with cheese today."
+   }
+  ]
+ },
+ {
+  "term": "der Brokkoli",
+  "en": "broccoli",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Kinder mögen Brokkoli oft nicht.",
+    "en": "Children often don't like broccoli."
+   },
+   {
+    "de": "Der Brokkoli braucht nur fünf Minuten.",
+    "en": "The broccoli only needs five minutes."
+   }
+  ]
+ },
+ {
+  "term": "der Kohlrabi",
+  "en": "kohlrabi",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Den Kohlrabi kann man roh essen.",
+    "en": "You can eat kohlrabi raw."
+   },
+   {
+    "de": "Ich nehme zwei Kohlrabis und einen Salat.",
+    "en": "I'll take two kohlrabis and a lettuce."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "das Radieschen",
+  "en": "radish",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Radieschen sind ziemlich scharf.",
+    "en": "The radishes are quite hot."
+   },
+   {
+    "de": "Ich lege noch ein Radieschen auf das Brot.",
+    "en": "I'll put another radish on the bread."
+   }
+  ]
+ },
+ {
+  "term": "der Rosenkohl",
+  "en": "Brussels sprouts",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Im Winter gibt es bei uns oft Rosenkohl.",
+    "en": "In winter we often have Brussels sprouts."
+   },
+   {
+    "de": "Der Rosenkohl ist noch zu hart.",
+    "en": "The Brussels sprouts are still too hard."
+   }
+  ]
+ },
+ {
+  "term": "das Sauerkraut",
+  "en": "sauerkraut",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zur Wurst gibt es Sauerkraut.",
+    "en": "There is sauerkraut with the sausage."
+   },
+   {
+    "de": "Magst du Sauerkraut?",
+    "en": "Do you like sauerkraut?"
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Aubergine",
+  "en": "aubergine, eggplant",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Schneide die Aubergine in dicke Scheiben.",
+    "en": "Cut the aubergine into thick slices."
+   },
+   {
+    "de": "Die Auberginen kommen mit Öl in den Ofen.",
+    "en": "The aubergines go into the oven with oil."
+   }
+  ]
+ },
+ {
+  "term": "der Fenchel",
+  "en": "fennel",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Fenchel schmeckt roh im Salat.",
+    "en": "Fennel tastes good raw in a salad."
+   },
+   {
+    "de": "Tee aus Fenchel hilft gegen Bauchschmerzen.",
+    "en": "Fennel tea helps with stomach ache."
+   }
+  ]
+ },
+ {
+  "term": "die Petersilie",
+  "en": "parsley",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zum Schluss kommt Petersilie auf die Kartoffeln.",
+    "en": "Finally, parsley goes on the potatoes."
+   },
+   {
+    "de": "Die Petersilie wächst auf dem Balkon.",
+    "en": "The parsley grows on the balcony."
+   }
+  ]
+ },
+ {
+  "term": "der Kümmel",
+  "en": "caraway",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Kümmel macht den Kohl leichter verdaulich.",
+    "en": "Caraway makes cabbage easier to digest."
+   },
+   {
+    "de": "In diesem Brot ist viel Kümmel.",
+    "en": "There is a lot of caraway in this bread."
+   }
+  ]
+ },
+ {
+  "term": "der Zimt",
+  "en": "cinnamon",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Milchreis esse ich am liebsten mit Zimt und Zucker.",
+    "en": "I like rice pudding best with cinnamon and sugar."
+   },
+   {
+    "de": "Im Advent riecht die Küche nach Zimt.",
+    "en": "During Advent the kitchen smells of cinnamon."
+   }
+  ]
+ },
+ {
+  "term": "der Ingwer",
+  "en": "ginger",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Tee mit Ingwer ist scharf und gesund.",
+    "en": "The tea with ginger is spicy and healthy."
+   },
+   {
+    "de": "Schneid den Ingwer ganz klein.",
+    "en": "Chop the ginger very finely."
+   }
+  ]
+ },
+ {
+  "term": "der Chili",
+  "en": "chilli",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Pass auf, der Chili ist sehr scharf!",
+    "en": "Watch out, the chilli is very hot!"
+   },
+   {
+    "de": "Ohne Chili schmeckt mir die Soße nicht.",
+    "en": "I don't like the sauce without chilli."
+   }
+  ]
+ },
+ {
+  "term": "der Ketchup",
+  "en": "ketchup",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "gender": "der",
+  "ex": [
+   {
+    "de": "Pommes mit Ketchup, bitte.",
+    "en": "Chips with ketchup, please."
+   },
+   {
+    "de": "Der Ketchup steht im Kühlschrank.",
+    "en": "The ketchup is in the fridge."
+   }
+  ],
+  "sameAsGerman": true,
+  "plural": "die Ketchups"
+ },
+ {
+  "term": "die Brühe",
+  "en": "broth, stock",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Brühe muss zwei Stunden kochen.",
+    "en": "The broth has to boil for two hours."
+   },
+   {
+    "de": "Bei einer Erkältung tut heiße Brühe gut.",
+    "en": "Hot broth is good when you have a cold."
+   }
+  ]
+ },
+ {
+  "term": "die Bratwurst",
+  "en": "fried sausage, bratwurst",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Eine Bratwurst mit Senf, bitte.",
+    "en": "A bratwurst with mustard, please."
+   },
+   {
+    "de": "Auf dem Markt essen wir immer eine Bratwurst.",
+    "en": "We always eat a bratwurst at the market."
+   }
+  ]
+ },
+ {
+  "term": "die Frikadelle",
+  "en": "meatball, rissole",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zum Mittag gab es Frikadellen mit Kartoffelsalat.",
+    "en": "For lunch there were meatballs with potato salad."
+   },
+   {
+    "de": "Die Frikadelle schmeckt auch kalt.",
+    "en": "The meatball tastes good cold too."
+   }
+  ]
+ },
+ {
+  "term": "das Gulasch",
+  "en": "goulash",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "gender": "das",
+  "ex": [
+   {
+    "de": "Das Gulasch muss lange kochen.",
+    "en": "The goulash has to cook for a long time."
+   },
+   {
+    "de": "Zum Gulasch passen Nudeln oder Knödel.",
+    "en": "Noodles or dumplings go with goulash."
+   }
+  ]
+ },
+ {
+  "term": "die Roulade",
+  "en": "beef roll, roulade",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Meine Oma macht die besten Rouladen.",
+    "en": "My grandma makes the best beef rolls."
+   },
+   {
+    "de": "In der Roulade sind Speck, Senf und eine Gurke.",
+    "en": "Inside the roulade are bacon, mustard and a gherkin."
+   }
+  ]
+ },
+ {
+  "term": "die Maultasche",
+  "en": "Swabian filled pasta",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Maultaschen isst man in Schwaben gern in Brühe.",
+    "en": "In Swabia people like to eat Maultaschen in broth."
+   },
+   {
+    "de": "Die Maultasche ist mit Fleisch und Spinat gefüllt.",
+    "en": "The Maultasche is filled with meat and spinach."
+   }
+  ]
+ },
+ {
+  "term": "der Auflauf",
+  "en": "bake, casserole",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Auflauf steht noch im Ofen.",
+    "en": "The bake is still in the oven."
+   },
+   {
+    "de": "Aus den Nudeln von gestern mache ich einen Auflauf.",
+    "en": "I am making a bake out of yesterday's pasta."
+   }
+  ]
+ },
+ {
+  "term": "die Bratkartoffel",
+  "en": "fried potato",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zum Schnitzel nehme ich Bratkartoffeln.",
+    "en": "I'll have fried potatoes with the schnitzel."
+   },
+   {
+    "de": "Gute Bratkartoffeln brauchen Zeit und eine heiße Pfanne.",
+    "en": "Good fried potatoes need time and a hot pan."
+   }
+  ]
+ },
+ {
+  "term": "die Salami",
+  "en": "salami",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Ich möchte eine Pizza mit Salami.",
+    "en": "I'd like a pizza with salami."
+   },
+   {
+    "de": "Die Salami ist schon alle.",
+    "en": "The salami is all gone."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Forelle",
+  "en": "trout",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Forelle kommt frisch aus dem Fluss.",
+    "en": "The trout comes fresh from the river."
+   },
+   {
+    "de": "Ich nehme die Forelle mit Kartoffeln.",
+    "en": "I'll have the trout with potatoes."
+   }
+  ]
+ },
+ {
+  "term": "die Garnele",
+  "en": "prawn",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Garnelen nur kurz in die Pfanne geben.",
+    "en": "Put the prawns in the pan only briefly."
+   },
+   {
+    "de": "An jedem Spieß steckt eine Garnele.",
+    "en": "There is a prawn on each skewer."
+   }
+  ]
+ },
+ {
+  "term": "die Muschel",
+  "en": "shell; mussel",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Am Strand sammeln die Kinder Muscheln.",
+    "en": "The children collect shells on the beach."
+   },
+   {
+    "de": "Eine Muschel, die nicht aufgeht, darf man nicht essen.",
+    "en": "You mustn't eat a mussel that doesn't open."
+   }
+  ]
+ },
+ {
+  "term": "die Kichererbse",
+  "en": "chickpea",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Hummus macht man aus Kichererbsen.",
+    "en": "Hummus is made from chickpeas."
+   },
+   {
+    "de": "Die Kichererbsen müssen über Nacht ins Wasser.",
+    "en": "The chickpeas have to go in water overnight."
+   }
+  ]
+ },
+ {
+  "term": "die Erbse",
+  "en": "pea",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Erbsen sind schon fertig.",
+    "en": "The peas are ready."
+   },
+   {
+    "de": "Das Kind isst jede Erbse einzeln.",
+    "en": "The child eats every pea one by one."
+   }
+  ]
+ },
+ {
+  "term": "der Mais",
+  "en": "maize, sweetcorn",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Im Salat sind Mais und Paprika.",
+    "en": "There is sweetcorn and pepper in the salad."
+   },
+   {
+    "de": "Auf dem Feld steht der Mais zwei Meter hoch.",
+    "en": "The maize in the field is two metres high."
+   }
+  ]
+ },
+ {
+  "term": "die Haferflocke",
+  "en": "oat flake, (plural) porridge oats",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Morgens esse ich Haferflocken mit Milch.",
+    "en": "In the morning I eat porridge oats with milk."
+   },
+   {
+    "de": "Haferflocken sind billig und gesund.",
+    "en": "Porridge oats are cheap and healthy."
+   }
+  ]
+ },
+ {
+  "term": "der Grieß",
+  "en": "semolina",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Grieß kommt in die heiße Milch.",
+    "en": "The semolina goes into the hot milk."
+   },
+   {
+    "de": "Aus Grieß macht man auch Klöße.",
+    "en": "Dumplings are also made from semolina."
+   }
+  ]
+ },
+ {
+  "term": "das Backpulver",
+  "en": "baking powder",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Ohne Backpulver bleibt der Kuchen flach.",
+    "en": "Without baking powder the cake stays flat."
+   },
+   {
+    "de": "Misch das Backpulver mit dem Mehl.",
+    "en": "Mix the baking powder with the flour."
+   }
+  ]
+ },
+ {
+  "term": "der Puderzucker",
+  "en": "icing sugar",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Auf den Kuchen kommt noch Puderzucker.",
+    "en": "Icing sugar goes on top of the cake."
+   },
+   {
+    "de": "Der Puderzucker ist überall in der Küche.",
+    "en": "The icing sugar is all over the kitchen."
+   }
+  ]
+ },
+ {
+  "term": "der Lebkuchen",
+  "en": "gingerbread",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Im Dezember essen wir Lebkuchen.",
+    "en": "In December we eat gingerbread."
+   },
+   {
+    "de": "Der Lebkuchen kommt aus Nürnberg.",
+    "en": "The gingerbread comes from Nuremberg."
+   }
+  ]
+ },
+ {
+  "term": "das Croissant",
+  "en": "croissant",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Ich nehme einen Kaffee und ein Croissant.",
+    "en": "I'll have a coffee and a croissant."
+   },
+   {
+    "de": "Die Croissants sind noch warm.",
+    "en": "The croissants are still warm."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "das Vollkornbrot",
+  "en": "wholemeal bread",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Vollkornbrot ist gesünder als Toast.",
+    "en": "Wholemeal bread is healthier than toast."
+   },
+   {
+    "de": "Ein kleines Vollkornbrot, bitte.",
+    "en": "A small wholemeal loaf, please."
+   }
+  ]
+ },
+ {
+  "term": "die Himbeere",
+  "en": "raspberry",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Himbeeren sind süß.",
+    "en": "The raspberries are sweet."
+   },
+   {
+    "de": "Ich möchte ein Eis mit Himbeeren.",
+    "en": "I'd like an ice cream with raspberries."
+   }
+  ]
+ },
+ {
+  "term": "die Brombeere",
+  "en": "blackberry",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Am Waldrand wachsen Brombeeren.",
+    "en": "Blackberries grow at the edge of the forest."
+   },
+   {
+    "de": "Diese Brombeere ist noch rot und sauer.",
+    "en": "This blackberry is still red and sour."
+   }
+  ]
+ },
+ {
+  "term": "die Johannisbeere",
+  "en": "currant",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Aus den Johannisbeeren kochen wir Marmelade.",
+    "en": "We make jam from the currants."
+   },
+   {
+    "de": "Die Johannisbeere gibt es in Rot und in Schwarz.",
+    "en": "The currant comes in red and in black."
+   }
+  ]
+ },
+ {
+  "term": "die Stachelbeere",
+  "en": "gooseberry",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Stachelbeeren sind mir zu sauer.",
+    "en": "Gooseberries are too sour for me."
+   },
+   {
+    "de": "Am Busch hängt nur noch eine Stachelbeere.",
+    "en": "There is only one gooseberry left on the bush."
+   }
+  ]
+ },
+ {
+  "term": "die Heidelbeere",
+  "en": "blueberry, bilberry",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Heidelbeeren färben die Zunge blau.",
+    "en": "Blueberries turn your tongue blue."
+   },
+   {
+    "de": "Pfannkuchen mit Heidelbeeren mag jeder.",
+    "en": "Everyone likes pancakes with blueberries."
+   }
+  ]
+ },
+ {
+  "term": "der Pfirsich",
+  "en": "peach",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Pfirsich ist sehr weich.",
+    "en": "The peach is very soft."
+   },
+   {
+    "de": "Ich kaufe sechs Pfirsiche.",
+    "en": "I'm buying six peaches."
+   }
+  ]
+ },
+ {
+  "term": "die Nektarine",
+  "en": "nectarine",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Eine Nektarine hat eine glatte Haut.",
+    "en": "A nectarine has a smooth skin."
+   },
+   {
+    "de": "Die Nektarinen sind im Sommer am besten.",
+    "en": "Nectarines are best in summer."
+   }
+  ]
+ },
+ {
+  "term": "die Mango",
+  "en": "mango",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Mango ist noch nicht reif.",
+    "en": "The mango isn't ripe yet."
+   },
+   {
+    "de": "Ich trinke gern Saft aus Mangos.",
+    "en": "I like drinking mango juice."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Kiwi",
+  "en": "kiwi fruit",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Kiwi ist innen grün.",
+    "en": "The kiwi is green inside."
+   },
+   {
+    "de": "Ich hätte gern vier Kiwis.",
+    "en": "I'd like four kiwis."
+   }
+  ]
+ },
+ {
+  "term": "die Feige",
+  "en": "fig",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Feigen kommen aus der Türkei.",
+    "en": "The figs come from Turkey."
+   },
+   {
+    "de": "Eine frische Feige schmeckt ganz anders als eine getrocknete.",
+    "en": "A fresh fig tastes quite different from a dried one."
+   }
+  ]
+ },
+ {
+  "term": "die Dattel",
+  "en": "date (fruit)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Datteln sind süßer als Schokolade.",
+    "en": "Dates are sweeter than chocolate."
+   },
+   {
+    "de": "Am Abend bricht er das Fasten mit einer Dattel.",
+    "en": "In the evening he breaks the fast with a date."
+   }
+  ]
+ },
+ {
+  "term": "die Rosine",
+  "en": "raisin",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Ich mag keine Rosinen im Kuchen.",
+    "en": "I don't like raisins in cake."
+   },
+   {
+    "de": "Jede Rosine war einmal eine Traube.",
+    "en": "Every raisin was once a grape."
+   }
+  ]
+ },
+ {
+  "term": "die Haselnuss",
+  "en": "hazelnut",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Schokolade ist mit ganzen Haselnüssen.",
+    "en": "The chocolate has whole hazelnuts in it."
+   },
+   {
+    "de": "Das Eichhörnchen versteckt eine Haselnuss.",
+    "en": "The squirrel is hiding a hazelnut."
+   }
+  ]
+ },
+ {
+  "term": "die Walnuss",
+  "en": "walnut",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Walnuss sieht aus wie ein kleines Gehirn.",
+    "en": "The walnut looks like a small brain."
+   },
+   {
+    "de": "Auf dem Salat sind Walnüsse.",
+    "en": "There are walnuts on the salad."
+   }
+  ]
+ },
+ {
+  "term": "die Erdnuss",
+  "en": "peanut",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Sie ist gegen Erdnüsse allergisch.",
+    "en": "She is allergic to peanuts."
+   },
+   {
+    "de": "Der Vogel holt sich eine Erdnuss.",
+    "en": "The bird fetches itself a peanut."
+   }
+  ]
+ },
+ {
+  "term": "die Pistazie",
+  "en": "pistachio",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Pistazien sind teurer als Erdnüsse.",
+    "en": "Pistachios are more expensive than peanuts."
+   },
+   {
+    "de": "Ich nehme eine Kugel Schokolade und eine Kugel Pistazie.",
+    "en": "I'll have a scoop of chocolate and a scoop of pistachio."
+   }
+  ]
+ },
+ {
+  "term": "die Grapefruit",
+  "en": "grapefruit",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Grapefruit ist mir zu bitter.",
+    "en": "The grapefruit is too bitter for me."
+   },
+   {
+    "de": "Zum Frühstück isst sie eine halbe Grapefruit.",
+    "en": "She eats half a grapefruit for breakfast."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "die Limette",
+  "en": "lime",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Für das Getränk brauchst du eine Limette.",
+    "en": "You need a lime for the drink."
+   },
+   {
+    "de": "Limetten sind kleiner als Zitronen.",
+    "en": "Limes are smaller than lemons."
+   }
+  ]
+ },
+ {
+  "term": "die Melone",
+  "en": "melon",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Melone ist süß und kalt.",
+    "en": "The melon is sweet and cold."
+   },
+   {
+    "de": "Wir kaufen eine große Melone.",
+    "en": "We are buying a big melon."
+   }
+  ]
+ },
+ {
+  "term": "die Wassermelone",
+  "en": "watermelon",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Wassermelone wiegt fünf Kilo.",
+    "en": "The watermelon weighs five kilos."
+   },
+   {
+    "de": "Im Sommer essen wir jeden Tag Wassermelone.",
+    "en": "In summer we eat watermelon every day."
+   }
+  ]
+ },
+ {
+  "term": "der Rhabarber",
+  "en": "rhubarb",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Aus Rhabarber macht man Kuchen und Saft.",
+    "en": "Cake and juice are made from rhubarb."
+   },
+   {
+    "de": "Der Rhabarber braucht viel Zucker.",
+    "en": "The rhubarb needs a lot of sugar."
+   }
+  ]
+ },
+ {
+  "term": "das Pausenbrot",
+  "en": "packed lunch, sandwich for break",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Das Kind hat sein Pausenbrot vergessen.",
+    "en": "The child has forgotten their packed lunch."
+   },
+   {
+    "de": "Jeden Morgen mache ich zwei Pausenbrote.",
+    "en": "I make two packed lunches every morning."
+   }
+  ]
+ },
+ {
+  "term": "umrühren",
+  "en": "to stir",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Suppe bitte gut umrühren.",
+    "en": "Please stir the soup well."
+   },
+   {
+    "de": "Man muss die Soße ständig umrühren.",
+    "en": "You have to keep stirring the sauce."
+   }
+  ]
+ },
+ {
+  "term": "kneten",
+  "en": "to knead",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Der Teig muss zehn Minuten geknetet werden.",
+    "en": "The dough has to be kneaded for ten minutes."
+   },
+   {
+    "de": "Sie knetet den Teig mit den Händen.",
+    "en": "She kneads the dough with her hands."
+   }
+  ]
+ },
+ {
+  "term": "salzen",
+  "en": "to salt",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Die Kartoffeln erst am Ende salzen.",
+    "en": "Only salt the potatoes at the end."
+   },
+   {
+    "de": "Er salzt das Essen, bevor er es probiert.",
+    "en": "He salts the food before he tries it."
+   }
+  ]
+ },
+ {
+  "term": "abschmecken",
+  "en": "to season to taste",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zum Schluss die Soße mit Salz und Zitrone abschmecken.",
+    "en": "Finally, season the sauce to taste with salt and lemon."
+   },
+   {
+    "de": "Sie schmeckt die Suppe noch einmal ab.",
+    "en": "She tastes and seasons the soup once more."
+   }
+  ]
+ },
+ {
+  "term": "anbraten",
+  "en": "to fry briefly, to brown",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Zuerst die Zwiebeln in Öl anbraten.",
+    "en": "First brown the onions in oil."
+   },
+   {
+    "de": "Er brät das Fleisch kurz an.",
+    "en": "He browns the meat briefly."
+   }
+  ]
+ },
+ {
+  "term": "aufwärmen",
+  "en": "to warm up, to reheat",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Ich wärme die Suppe von gestern auf.",
+    "en": "I'm reheating yesterday's soup."
+   },
+   {
+    "de": "Vor dem Spiel müssen sich alle aufwärmen.",
+    "en": "Everyone has to warm up before the game."
+   }
+  ]
+ },
+ {
+  "term": "schlürfen",
+  "en": "to slurp",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Bitte schlürf deine Suppe nicht so laut!",
+    "en": "Please don't slurp your soup so loudly!"
+   },
+   {
+    "de": "Er schlürft seinen heißen Tee.",
+    "en": "He is slurping his hot tea."
+   }
+  ]
+ },
+ {
+  "term": "lutschen",
+  "en": "to suck (a sweet)",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Das Kind lutscht am Daumen.",
+    "en": "The child is sucking its thumb."
+   },
+   {
+    "de": "Bei Halsschmerzen lutsche ich ein Bonbon.",
+    "en": "When I have a sore throat I suck a sweet."
+   }
+  ]
+ },
+ {
+  "term": "kleckern",
+  "en": "to spill, to make a mess",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Food & drink",
+  "ex": [
+   {
+    "de": "Du hast schon wieder auf dein Hemd gekleckert.",
+    "en": "You've spilled something on your shirt again."
+   },
+   {
+    "de": "Pass auf, dass du nicht kleckerst.",
+    "en": "Be careful not to make a mess."
+   }
+  ]
+ },
+ {
+  "term": "das Sieb",
+  "en": "sieve, strainer",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Gieß die Nudeln in das Sieb.",
+    "en": "Pour the pasta into the strainer."
+   },
+   {
+    "de": "Das Mehl kommt durch ein feines Sieb.",
+    "en": "The flour goes through a fine sieve."
+   }
+  ]
+ },
+ {
+  "term": "der Schneebesen",
+  "en": "whisk",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Schlag die Sahne mit dem Schneebesen.",
+    "en": "Whip the cream with the whisk."
+   },
+   {
+    "de": "Der Schneebesen liegt in der Schublade.",
+    "en": "The whisk is in the drawer."
+   }
+  ]
+ },
+ {
+  "term": "das Nudelholz",
+  "en": "rolling pin",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Mit dem Nudelholz macht man den Teig flach.",
+    "en": "You use the rolling pin to flatten the dough."
+   },
+   {
+    "de": "Ich habe kein Nudelholz und nehme eine Flasche.",
+    "en": "I don't have a rolling pin, so I'm using a bottle."
+   }
+  ]
+ },
+ {
+  "term": "der Dosenöffner",
+  "en": "tin opener",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Ohne Dosenöffner kriege ich die Dose nicht auf.",
+    "en": "I can't get the tin open without a tin opener."
+   },
+   {
+    "de": "Beim Camping fehlte uns der Dosenöffner.",
+    "en": "We were missing the tin opener when camping."
+   }
+  ]
+ },
+ {
+  "term": "der Flaschenöffner",
+  "en": "bottle opener",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Hat jemand einen Flaschenöffner dabei?",
+    "en": "Does anyone have a bottle opener with them?"
+   },
+   {
+    "de": "Der Flaschenöffner hängt am Kühlschrank.",
+    "en": "The bottle opener is hanging on the fridge."
+   }
+  ]
+ },
+ {
+  "term": "der Korkenzieher",
+  "en": "corkscrew",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Für diesen Wein brauchen wir einen Korkenzieher.",
+    "en": "We need a corkscrew for this wine."
+   },
+   {
+    "de": "Der Korkenzieher ist abgebrochen.",
+    "en": "The corkscrew has broken off."
+   }
+  ]
+ },
+ {
+  "term": "die Reibe",
+  "en": "grater",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Mit der Reibe kannst du den Käse klein machen.",
+    "en": "You can use the grater for the cheese."
+   },
+   {
+    "de": "Pass an der Reibe auf deine Finger auf.",
+    "en": "Mind your fingers on the grater."
+   }
+  ]
+ },
+ {
+  "term": "der Mixer",
+  "en": "blender, mixer",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Mixer ist ziemlich laut.",
+    "en": "The blender is quite loud."
+   },
+   {
+    "de": "Gib das Obst mit etwas Milch in den Mixer.",
+    "en": "Put the fruit in the blender with some milk."
+   }
+  ]
+ },
+ {
+  "term": "der Wasserkocher",
+  "en": "kettle",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Wasserkocher ist kaputt.",
+    "en": "The kettle is broken."
+   },
+   {
+    "de": "Mach bitte den Wasserkocher an.",
+    "en": "Please switch the kettle on."
+   }
+  ]
+ },
+ {
+  "term": "der Toaster",
+  "en": "toaster",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Das Brot ist noch im Toaster.",
+    "en": "The bread is still in the toaster."
+   },
+   {
+    "de": "Der Toaster steht neben dem Herd.",
+    "en": "The toaster is next to the cooker."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "das Backblech",
+  "en": "baking tray",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Leg die Plätzchen auf das Backblech.",
+    "en": "Put the biscuits on the baking tray."
+   },
+   {
+    "de": "Vorsicht, das Backblech ist heiß!",
+    "en": "Careful, the baking tray is hot!"
+   }
+  ]
+ },
+ {
+  "term": "die Backform",
+  "en": "cake tin",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Teig kommt in die Backform.",
+    "en": "The dough goes into the cake tin."
+   },
+   {
+    "de": "Hast du eine runde Backform?",
+    "en": "Do you have a round cake tin?"
+   }
+  ]
+ },
+ {
+  "term": "die Untertasse",
+  "en": "saucer",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Stell die Tasse bitte auf die Untertasse.",
+    "en": "Please put the cup on the saucer."
+   },
+   {
+    "de": "Auf der Untertasse liegt ein kleiner Keks.",
+    "en": "There is a little biscuit on the saucer."
+   }
+  ]
+ },
+ {
+  "term": "das Besteck",
+  "en": "cutlery",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Das Besteck ist in der Schublade.",
+    "en": "The cutlery is in the drawer."
+   },
+   {
+    "de": "Können wir noch ein Besteck haben?",
+    "en": "Can we have another set of cutlery?"
+   }
+  ]
+ },
+ {
+  "term": "die Serviette",
+  "en": "napkin",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Kann ich bitte eine Serviette haben?",
+    "en": "Can I have a napkin, please?"
+   },
+   {
+    "de": "Die Servietten liegen auf dem Tisch.",
+    "en": "The napkins are on the table."
+   }
+  ]
+ },
+ {
+  "term": "die Thermoskanne",
+  "en": "thermos flask",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "In der Thermoskanne bleibt der Tee lange heiß.",
+    "en": "The tea stays hot for a long time in the thermos flask."
+   },
+   {
+    "de": "Ich nehme eine Thermoskanne Kaffee mit.",
+    "en": "I'm taking a flask of coffee with me."
+   }
+  ]
+ },
+ {
+  "term": "der Strohhalm",
+  "en": "straw",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Sie trinkt den Saft mit einem Strohhalm.",
+    "en": "She drinks the juice with a straw."
+   },
+   {
+    "de": "Strohhalme sind heute oft aus Papier.",
+    "en": "These days straws are often made of paper."
+   }
+  ]
+ },
+ {
+  "term": "das Geschirrtuch",
+  "en": "tea towel",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Nimm das Geschirrtuch und trockne die Teller ab.",
+    "en": "Take the tea towel and dry the plates."
+   },
+   {
+    "de": "Das Geschirrtuch ist schon ganz nass.",
+    "en": "The tea towel is already soaking wet."
+   }
+  ]
+ },
+ {
+  "term": "das Spülmittel",
+  "en": "washing-up liquid",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Ein Tropfen Spülmittel reicht.",
+    "en": "One drop of washing-up liquid is enough."
+   },
+   {
+    "de": "Wir haben kein Spülmittel mehr.",
+    "en": "We've run out of washing-up liquid."
+   }
+  ]
+ },
+ {
+  "term": "der Schwamm",
+  "en": "sponge",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Schwamm in der Küche ist alt.",
+    "en": "The sponge in the kitchen is old."
+   },
+   {
+    "de": "Wisch die Tafel bitte mit dem Schwamm ab.",
+    "en": "Please wipe the board with the sponge."
+   }
+  ]
+ },
+ {
+  "term": "das Putzmittel",
+  "en": "cleaning product",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Stell die Putzmittel nach oben, wegen der Kinder.",
+    "en": "Put the cleaning products up high, because of the children."
+   },
+   {
+    "de": "Dieses Putzmittel ist nur für das Bad.",
+    "en": "This cleaning product is only for the bathroom."
+   }
+  ]
+ },
+ {
+  "term": "der Weichspüler",
+  "en": "fabric softener",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Handtücher wäscht man besser ohne Weichspüler.",
+    "en": "It's better to wash towels without fabric softener."
+   },
+   {
+    "de": "Der Weichspüler riecht nach Lavendel.",
+    "en": "The fabric softener smells of lavender."
+   }
+  ]
+ },
+ {
+  "term": "der Wäscheständer",
+  "en": "clothes horse",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Wäscheständer steht auf dem Balkon.",
+    "en": "The clothes horse is on the balcony."
+   },
+   {
+    "de": "Häng die Hemden auf den Wäscheständer.",
+    "en": "Hang the shirts on the clothes horse."
+   }
+  ]
+ },
+ {
+  "term": "die Wäscheklammer",
+  "en": "clothes peg",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Mir fehlt noch eine Wäscheklammer.",
+    "en": "I need one more clothes peg."
+   },
+   {
+    "de": "Die Wäscheklammern sind aus Holz.",
+    "en": "The clothes pegs are made of wood."
+   }
+  ]
+ },
+ {
+  "term": "das Bügeleisen",
+  "en": "iron (for clothes)",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Ist das Bügeleisen wirklich aus?",
+    "en": "Is the iron really off?"
+   },
+   {
+    "de": "Das Bügeleisen wird sehr heiß.",
+    "en": "The iron gets very hot."
+   }
+  ]
+ },
+ {
+  "term": "das Bügelbrett",
+  "en": "ironing board",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Das Bügelbrett steht hinter der Tür.",
+    "en": "The ironing board is behind the door."
+   },
+   {
+    "de": "Kannst du das Bügelbrett aufstellen?",
+    "en": "Can you put up the ironing board?"
+   }
+  ]
+ },
+ {
+  "term": "der Besen",
+  "en": "broom",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Besen steht in der Ecke.",
+    "en": "The broom is in the corner."
+   },
+   {
+    "de": "Ich brauche einen Besen für die Küche.",
+    "en": "I need a broom for the kitchen."
+   }
+  ]
+ },
+ {
+  "term": "der Müllbeutel",
+  "en": "bin bag",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Müllbeutel ist voll.",
+    "en": "The bin bag is full."
+   },
+   {
+    "de": "Nimm bitte den Müllbeutel mit runter.",
+    "en": "Please take the bin bag down with you."
+   }
+  ]
+ },
+ {
+  "term": "das Altglas",
+  "en": "glass for recycling",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Das Altglas bringen wir zum Container.",
+    "en": "We take the empty glass to the bottle bank."
+   },
+   {
+    "de": "Altglas wirft man nach Farben getrennt ein.",
+    "en": "Used glass is sorted by colour when you throw it in."
+   }
+  ]
+ },
+ {
+  "term": "die Pfandflasche",
+  "en": "returnable bottle",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Pfandflaschen kann man im Supermarkt zurückgeben.",
+    "en": "You can return deposit bottles at the supermarket."
+   },
+   {
+    "de": "Für jede Pfandflasche gibt es fünfundzwanzig Cent.",
+    "en": "You get twenty-five cents for every returnable bottle."
+   }
+  ]
+ },
+ {
+  "term": "das Verlängerungskabel",
+  "en": "extension cable",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Wir brauchen ein Verlängerungskabel für die Lampe.",
+    "en": "We need an extension cable for the lamp."
+   },
+   {
+    "de": "Das Verlängerungskabel ist zu kurz.",
+    "en": "The extension cable is too short."
+   }
+  ]
+ },
+ {
+  "term": "der Schraubenzieher",
+  "en": "screwdriver",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Gib mir bitte den kleinen Schraubenzieher.",
+    "en": "Please give me the small screwdriver."
+   },
+   {
+    "de": "Mit einem Schraubenzieher ist das schnell repariert.",
+    "en": "With a screwdriver that's quickly repaired."
+   }
+  ]
+ },
+ {
+  "term": "der Schraubenschlüssel",
+  "en": "spanner",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Dieser Schraubenschlüssel passt nicht.",
+    "en": "This spanner doesn't fit."
+   },
+   {
+    "de": "Er zieht die Mutter mit dem Schraubenschlüssel fest.",
+    "en": "He tightens the nut with the spanner."
+   }
+  ]
+ },
+ {
+  "term": "der Zollstock",
+  "en": "folding rule",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Maler misst die Wand mit dem Zollstock.",
+    "en": "The painter measures the wall with the folding rule."
+   },
+   {
+    "de": "Hast du einen Zollstock im Auto?",
+    "en": "Do you have a folding rule in the car?"
+   }
+  ]
+ },
+ {
+  "term": "das Klebeband",
+  "en": "adhesive tape",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Mach das Paket mit Klebeband zu.",
+    "en": "Close the parcel with tape."
+   },
+   {
+    "de": "Das Klebeband hält nicht auf dem nassen Holz.",
+    "en": "The tape doesn't stick to the wet wood."
+   }
+  ]
+ },
+ {
+  "term": "der Teppichboden",
+  "en": "fitted carpet",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Im Schlafzimmer liegt Teppichboden.",
+    "en": "There is fitted carpet in the bedroom."
+   },
+   {
+    "de": "Der alte Teppichboden muss raus.",
+    "en": "The old carpet has to go."
+   }
+  ]
+ },
+ {
+  "term": "der Rollladen",
+  "en": "roller shutter",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Abends machen wir die Rollläden runter.",
+    "en": "In the evening we pull the shutters down."
+   },
+   {
+    "de": "Der Rollladen im Schlafzimmer klemmt.",
+    "en": "The shutter in the bedroom is stuck."
+   }
+  ]
+ },
+ {
+  "term": "die Jalousie",
+  "en": "venetian blind",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Die Jalousie schützt vor der Sonne.",
+    "en": "The blind protects against the sun."
+   },
+   {
+    "de": "Kannst du bitte die Jalousien runterlassen?",
+    "en": "Can you let the blinds down, please?"
+   }
+  ]
+ },
+ {
+  "term": "die Türklinke",
+  "en": "door handle",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Die Türklinke ist abgebrochen.",
+    "en": "The door handle has broken off."
+   },
+   {
+    "de": "Das Kind kommt noch nicht an die Türklinke.",
+    "en": "The child can't reach the door handle yet."
+   }
+  ]
+ },
+ {
+  "term": "die Waschküche",
+  "en": "laundry room",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Die Waschküche ist im Keller.",
+    "en": "The laundry room is in the basement."
+   },
+   {
+    "de": "Dienstags dürfen wir die Waschküche benutzen.",
+    "en": "We are allowed to use the laundry room on Tuesdays."
+   }
+  ]
+ },
+ {
+  "term": "das Bettlaken",
+  "en": "bed sheet",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Ich habe ein frisches Bettlaken genommen.",
+    "en": "I've used a fresh sheet."
+   },
+   {
+    "de": "Das Bettlaken ist zu klein für die Matratze.",
+    "en": "The sheet is too small for the mattress."
+   }
+  ]
+ },
+ {
+  "term": "das Kopfkissen",
+  "en": "pillow",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Das Kopfkissen ist zu hart.",
+    "en": "The pillow is too hard."
+   },
+   {
+    "de": "Ich schlafe ohne Kopfkissen.",
+    "en": "I sleep without a pillow."
+   }
+  ]
+ },
+ {
+  "term": "die Bettdecke",
+  "en": "duvet",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Die Bettdecke ist schön warm.",
+    "en": "The duvet is nice and warm."
+   },
+   {
+    "de": "Im Sommer brauche ich keine Bettdecke.",
+    "en": "I don't need a duvet in summer."
+   }
+  ]
+ },
+ {
+  "term": "der Nachttisch",
+  "en": "bedside table",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Das Handy liegt auf dem Nachttisch.",
+    "en": "The phone is on the bedside table."
+   },
+   {
+    "de": "Auf ihrem Nachttisch stehen immer drei Bücher.",
+    "en": "There are always three books on her bedside table."
+   }
+  ]
+ },
+ {
+  "term": "der Bilderrahmen",
+  "en": "picture frame",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Bilderrahmen ist aus dunklem Holz.",
+    "en": "The picture frame is made of dark wood."
+   },
+   {
+    "de": "Für das Foto suche ich noch einen Bilderrahmen.",
+    "en": "I'm still looking for a picture frame for the photo."
+   }
+  ]
+ },
+ {
+  "term": "abtrocknen",
+  "en": "to dry (dishes, oneself)",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Ich spüle, und du trocknest ab.",
+    "en": "I'll wash up and you dry."
+   },
+   {
+    "de": "Kannst du bitte die Gläser abtrocknen?",
+    "en": "Can you dry the glasses, please?"
+   }
+  ]
+ },
+ {
+  "term": "bügeln",
+  "en": "to iron",
+  "pos": "verb",
+  "level": "A2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Ich muss noch das Hemd bügeln.",
+    "en": "I still have to iron the shirt."
+   },
+   {
+    "de": "Er bügelt nicht gern.",
+    "en": "He doesn't like ironing."
+   }
+  ]
+ },
+ {
+  "term": "lüften",
+  "en": "to air (a room)",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Bitte lüften Sie jeden Tag zehn Minuten.",
+    "en": "Please air the room for ten minutes every day."
+   },
+   {
+    "de": "Hier riecht es, hast du heute schon gelüftet?",
+    "en": "It smells in here, have you aired the room today?"
+   }
+  ]
+ },
+ {
+  "term": "umtopfen",
+  "en": "to repot",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Die Pflanze ist zu groß, ich muss sie umtopfen.",
+    "en": "The plant is too big, I have to repot it."
+   },
+   {
+    "de": "Im Frühling kann man alle Blumen umtopfen.",
+    "en": "In spring you can repot all the flowers."
+   }
+  ]
+ },
+ {
+  "term": "tapezieren",
+  "en": "to wallpaper",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Am Wochenende tapezieren wir das Wohnzimmer.",
+    "en": "We are wallpapering the living room at the weekend."
+   },
+   {
+    "de": "Der Flur ist frisch tapeziert.",
+    "en": "The hall has been freshly wallpapered."
+   }
+  ]
+ },
+ {
+  "term": "schrauben",
+  "en": "to screw",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Er schraubt das Regal an die Wand.",
+    "en": "He is screwing the shelf to the wall."
+   },
+   {
+    "de": "Wer hat die Lampe an die Decke geschraubt?",
+    "en": "Who screwed the lamp to the ceiling?"
+   }
+  ]
+ },
+ {
+  "term": "hämmern",
+  "en": "to hammer",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Home",
+  "ex": [
+   {
+    "de": "Der Nachbar hämmert schon seit sieben Uhr.",
+    "en": "The neighbour has been hammering since seven o'clock."
+   },
+   {
+    "de": "Jemand hämmerte laut an die Tür.",
+    "en": "Someone hammered loudly on the door."
+   }
+  ]
+ },
+ {
+  "term": "der Schnuller",
+  "en": "dummy, pacifier",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Das Baby sucht seinen Schnuller.",
+    "en": "The baby is looking for its dummy."
+   },
+   {
+    "de": "Ohne Schnuller schläft er nicht ein.",
+    "en": "He doesn't fall asleep without his dummy."
+   }
+  ]
+ },
+ {
+  "term": "das Lätzchen",
+  "en": "bib",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Bind dem Kind vor dem Essen ein Lätzchen um.",
+    "en": "Put a bib on the child before eating."
+   },
+   {
+    "de": "Das Lätzchen ist voller Karotten.",
+    "en": "The bib is covered in carrots."
+   }
+  ]
+ },
+ {
+  "term": "das Laufrad",
+  "en": "balance bike",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Mit zwei Jahren bekam sie ein Laufrad.",
+    "en": "When she was two she got a balance bike."
+   },
+   {
+    "de": "Auf dem Laufrad ist er schneller als ich.",
+    "en": "He is faster than me on his balance bike."
+   }
+  ]
+ },
+ {
+  "term": "das Dreirad",
+  "en": "tricycle",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Das Dreirad steht im Hof.",
+    "en": "The tricycle is in the yard."
+   },
+   {
+    "de": "Er fährt mit dem Dreirad durch die Wohnung.",
+    "en": "He rides his tricycle through the flat."
+   }
+  ]
+ },
+ {
+  "term": "die Rutsche",
+  "en": "slide",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Die Kinder stehen an der Rutsche an.",
+    "en": "The children are queuing for the slide."
+   },
+   {
+    "de": "Im Schwimmbad gibt es eine lange Rutsche.",
+    "en": "There is a long slide at the swimming pool."
+   }
+  ]
+ },
+ {
+  "term": "die Wippe",
+  "en": "seesaw",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Auf der Wippe sitzen zwei Kinder.",
+    "en": "Two children are sitting on the seesaw."
+   },
+   {
+    "de": "Die Wippe auf dem Spielplatz ist gesperrt.",
+    "en": "The seesaw in the playground is closed off."
+   }
+  ]
+ },
+ {
+  "term": "das Stofftier",
+  "en": "soft toy",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Das Stofftier ist ihr liebstes Spielzeug.",
+    "en": "The soft toy is her favourite plaything."
+   },
+   {
+    "de": "In seinem Bett liegen zehn Stofftiere.",
+    "en": "There are ten soft toys in his bed."
+   }
+  ]
+ },
+ {
+  "term": "das Kuscheltier",
+  "en": "cuddly toy",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Ohne ihr Kuscheltier kann sie nicht schlafen.",
+    "en": "She can't sleep without her cuddly toy."
+   },
+   {
+    "de": "Jedes Kind darf ein Kuscheltier mitbringen.",
+    "en": "Every child may bring a cuddly toy."
+   }
+  ]
+ },
+ {
+  "term": "die Tagesmutter",
+  "en": "childminder",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Die Tagesmutter passt auf fünf Kinder auf.",
+    "en": "The childminder looks after five children."
+   },
+   {
+    "de": "Wir suchen eine Tagesmutter für unseren Sohn.",
+    "en": "We are looking for a childminder for our son."
+   }
+  ]
+ },
+ {
+  "term": "der Kindersitz",
+  "en": "child seat",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Im Auto brauchen Kinder einen Kindersitz.",
+    "en": "Children need a child seat in the car."
+   },
+   {
+    "de": "Der Kindersitz ist hinten im Auto.",
+    "en": "The child seat is in the back of the car."
+   }
+  ]
+ },
+ {
+  "term": "kuscheln",
+  "en": "to cuddle",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Abends kuscheln die Kinder gern auf dem Sofa.",
+    "en": "In the evening the children like to cuddle on the sofa."
+   },
+   {
+    "de": "Die Katze kuschelt mit dem Hund.",
+    "en": "The cat is cuddling with the dog."
+   }
+  ]
+ },
+ {
+  "term": "kitzeln",
+  "en": "to tickle",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Hör auf, mich zu kitzeln!",
+    "en": "Stop tickling me!"
+   },
+   {
+    "de": "Der Pullover kitzelt am Hals.",
+    "en": "The jumper tickles my neck."
+   }
+  ]
+ },
+ {
+  "term": "krabbeln",
+  "en": "to crawl",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Family",
+  "ex": [
+   {
+    "de": "Das Baby kann schon krabbeln.",
+    "en": "The baby can already crawl."
+   },
+   {
+    "de": "Eine Spinne krabbelt über die Wand.",
+    "en": "A spider is crawling across the wall."
+   }
+  ]
+ },
+ {
+  "term": "das Puzzle",
+  "en": "jigsaw puzzle",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Free time",
+  "ex": [
+   {
+    "de": "Das Puzzle hat tausend Teile.",
+    "en": "The jigsaw has a thousand pieces."
+   },
+   {
+    "de": "Bei Regen machen wir ein Puzzle.",
+    "en": "When it rains we do a jigsaw."
+   }
+  ]
+ },
+ {
+  "term": "die Murmel",
+  "en": "marble",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Free time",
+  "ex": [
+   {
+    "de": "Früher haben Kinder mit Murmeln gespielt.",
+    "en": "Children used to play with marbles."
+   },
+   {
+    "de": "Eine Murmel ist unter den Schrank gerollt.",
+    "en": "A marble has rolled under the cupboard."
+   }
+  ]
+ },
+ {
+  "term": "die Seifenblase",
+  "en": "soap bubble",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Free time",
+  "ex": [
+   {
+    "de": "Die Kinder machen im Garten Seifenblasen.",
+    "en": "The children are blowing bubbles in the garden."
+   },
+   {
+    "de": "Die Seifenblase ist geplatzt.",
+    "en": "The bubble has burst."
+   }
+  ]
+ },
+ {
+  "term": "häkeln",
+  "en": "to crochet",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Free time",
+  "ex": [
+   {
+    "de": "Meine Tante häkelt eine Decke für das Baby.",
+    "en": "My aunt is crocheting a blanket for the baby."
+   },
+   {
+    "de": "Die Mütze habe ich selbst gehäkelt.",
+    "en": "I crocheted the hat myself."
+   }
+  ]
+ },
+ {
+  "term": "balancieren",
+  "en": "to balance",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Free time",
+  "ex": [
+   {
+    "de": "Sie balanciert auf der Mauer.",
+    "en": "She is balancing on the wall."
+   },
+   {
+    "de": "Der Kellner balanciert drei Teller auf einem Arm.",
+    "en": "The waiter balances three plates on one arm."
+   }
+  ]
+ },
+ {
+  "term": "das Federmäppchen",
+  "en": "pencil case",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Im Federmäppchen fehlt ein Bleistift.",
+    "en": "There is a pencil missing from the pencil case."
+   },
+   {
+    "de": "Sie bekommt ein neues Federmäppchen für die Schule.",
+    "en": "She is getting a new pencil case for school."
+   }
+  ]
+ },
+ {
+  "term": "der Buntstift",
+  "en": "coloured pencil",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Das Kind malt mit Buntstiften.",
+    "en": "The child is drawing with coloured pencils."
+   },
+   {
+    "de": "Der rote Buntstift ist schon ganz kurz.",
+    "en": "The red pencil is already very short."
+   }
+  ]
+ },
+ {
+  "term": "der Filzstift",
+  "en": "felt-tip pen",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Schreib den Namen mit Filzstift auf die Tasche.",
+    "en": "Write the name on the bag with a felt-tip pen."
+   },
+   {
+    "de": "Der Filzstift ist leider trocken.",
+    "en": "Unfortunately the felt-tip pen has dried out."
+   }
+  ]
+ },
+ {
+  "term": "das Lineal",
+  "en": "ruler",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Zieh die Linie bitte mit dem Lineal.",
+    "en": "Please draw the line with the ruler."
+   },
+   {
+    "de": "Mein Lineal ist dreißig Zentimeter lang.",
+    "en": "My ruler is thirty centimetres long."
+   }
+  ]
+ },
+ {
+  "term": "der Zirkel",
+  "en": "pair of compasses",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Mit dem Zirkel zeichnet man einen Kreis.",
+    "en": "You draw a circle with a pair of compasses."
+   },
+   {
+    "de": "Für Mathe brauchst du morgen einen Zirkel.",
+    "en": "You need a pair of compasses for maths tomorrow."
+   }
+  ]
+ },
+ {
+  "term": "der Schulhof",
+  "en": "playground, schoolyard",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "In der Pause spielen alle auf dem Schulhof.",
+    "en": "At break everyone plays in the playground."
+   },
+   {
+    "de": "Der Schulhof ist im Sommer ohne Schatten.",
+    "en": "The schoolyard has no shade in summer."
+   }
+  ]
+ },
+ {
+  "term": "die Klassenfahrt",
+  "en": "school trip",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Die Klassenfahrt geht nach Hamburg.",
+    "en": "The school trip is to Hamburg."
+   },
+   {
+    "de": "Für die Klassenfahrt müssen die Eltern hundert Euro bezahlen.",
+    "en": "The parents have to pay a hundred euros for the school trip."
+   }
+  ]
+ },
+ {
+  "term": "die Schultüte",
+  "en": "cone of sweets for the first day of school",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Education",
+  "ex": [
+   {
+    "de": "Am ersten Schultag bekommt jedes Kind eine Schultüte.",
+    "en": "On the first day of school every child gets a cone of sweets."
+   },
+   {
+    "de": "In der Schultüte sind Süßigkeiten und Stifte.",
+    "en": "There are sweets and pens in the school cone."
+   }
+  ]
+ },
+ {
+  "term": "die Fliege",
+  "en": "fly; bow tie",
+  "pos": "noun",
+  "level": "A2",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "In der Küche ist eine Fliege.",
+    "en": "There is a fly in the kitchen."
+   },
+   {
+    "de": "Die Fliegen stören uns beim Essen.",
+    "en": "The flies bother us while we are eating."
+   }
+  ]
+ },
+ {
+  "term": "der Regenwurm",
+  "en": "earthworm",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Nach dem Regen liegen Regenwürmer auf dem Weg.",
+    "en": "After the rain there are earthworms on the path."
+   },
+   {
+    "de": "Ein Regenwurm macht den Boden locker.",
+    "en": "An earthworm loosens the soil."
+   }
+  ]
+ },
+ {
+  "term": "der Marienkäfer",
+  "en": "ladybird",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Der Marienkäfer hat sieben Punkte.",
+    "en": "The ladybird has seven spots."
+   },
+   {
+    "de": "Ein Marienkäfer sitzt auf deiner Hand.",
+    "en": "There's a ladybird sitting on your hand."
+   }
+  ]
+ },
+ {
+  "term": "der Maulwurf",
+  "en": "mole (animal)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Der Maulwurf hat den ganzen Rasen kaputt gemacht.",
+    "en": "The mole has ruined the whole lawn."
+   },
+   {
+    "de": "Maulwürfe leben unter der Erde.",
+    "en": "Moles live underground."
+   }
+  ]
+ },
+ {
+  "term": "der Specht",
+  "en": "woodpecker",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Hörst du den Specht im Wald?",
+    "en": "Can you hear the woodpecker in the forest?"
+   },
+   {
+    "de": "Der Specht klopft an den Baum.",
+    "en": "The woodpecker is tapping on the tree."
+   }
+  ]
+ },
+ {
+  "term": "die Amsel",
+  "en": "blackbird",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Morgens singt eine Amsel vor meinem Fenster.",
+    "en": "In the morning a blackbird sings outside my window."
+   },
+   {
+    "de": "Die Amsel hat ein Nest im Busch gebaut.",
+    "en": "The blackbird has built a nest in the bush."
+   }
+  ]
+ },
+ {
+  "term": "der Spatz",
+  "en": "sparrow",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Der Spatz holt sich ein Stück Brot vom Tisch.",
+    "en": "The sparrow takes a piece of bread from the table."
+   },
+   {
+    "de": "Im Café sitzen überall Spatzen.",
+    "en": "There are sparrows everywhere in the café."
+   }
+  ]
+ },
+ {
+  "term": "die Möwe",
+  "en": "seagull",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Eine Möwe hat mein Brötchen geklaut.",
+    "en": "A seagull stole my roll."
+   },
+   {
+    "de": "Am Hafen schreien die Möwen.",
+    "en": "The seagulls are screeching at the harbour."
+   }
+  ]
+ },
+ {
+  "term": "die Krähe",
+  "en": "crow",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Die Krähe sitzt auf dem Dach.",
+    "en": "The crow is sitting on the roof."
+   },
+   {
+    "de": "Krähen sind sehr kluge Vögel.",
+    "en": "Crows are very clever birds."
+   }
+  ]
+ },
+ {
+  "term": "die Meise",
+  "en": "tit (bird)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Animals",
+  "ex": [
+   {
+    "de": "Im Winter kommen die Meisen ans Futterhaus.",
+    "en": "In winter the tits come to the bird feeder."
+   },
+   {
+    "de": "Eine Meise ist kleiner als ein Spatz.",
+    "en": "A tit is smaller than a sparrow."
+   }
+  ]
+ },
+ {
+  "term": "die Konditorei",
+  "en": "cake shop, patisserie",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Around Town",
+  "ex": [
+   {
+    "de": "In der Konditorei gibt es die beste Torte.",
+    "en": "The cake shop has the best gateau."
+   },
+   {
+    "de": "Wir treffen uns um drei in der Konditorei.",
+    "en": "We're meeting at three at the cake shop."
+   }
+  ]
+ },
+ {
+  "term": "der Baumarkt",
+  "en": "DIY store",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Around Town",
+  "ex": [
+   {
+    "de": "Farbe und Schrauben bekommst du im Baumarkt.",
+    "en": "You can get paint and screws at the DIY store."
+   },
+   {
+    "de": "Der Baumarkt hat bis acht Uhr offen.",
+    "en": "The DIY store is open until eight."
+   }
+  ]
+ },
+ {
+  "term": "das Möbelhaus",
+  "en": "furniture store",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Around Town",
+  "ex": [
+   {
+    "de": "Im Möbelhaus haben wir ein Sofa gekauft.",
+    "en": "We bought a sofa at the furniture store."
+   },
+   {
+    "de": "Das Möbelhaus liefert den Schrank nach Hause.",
+    "en": "The furniture store delivers the wardrobe to your home."
+   }
+  ]
+ },
+ {
+  "term": "der Wochenmarkt",
+  "en": "weekly market",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Around Town",
+  "ex": [
+   {
+    "de": "Samstags ist Wochenmarkt auf dem Platz.",
+    "en": "There is a weekly market in the square on Saturdays."
+   },
+   {
+    "de": "Auf dem Wochenmarkt ist das Gemüse frisch.",
+    "en": "The vegetables are fresh at the weekly market."
+   }
+  ]
+ },
+ {
+  "term": "die Fahrschule",
+  "en": "driving school",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Around Town",
+  "ex": [
+   {
+    "de": "Sie hat sich in der Fahrschule angemeldet.",
+    "en": "She has registered at the driving school."
+   },
+   {
+    "de": "Die Fahrschule kostet fast dreitausend Euro.",
+    "en": "Driving school costs almost three thousand euros."
+   }
+  ]
+ },
+ {
+  "term": "das Standesamt",
+  "en": "registry office",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Administration",
+  "ex": [
+   {
+    "de": "Sie heiraten am Freitag auf dem Standesamt.",
+    "en": "They are getting married at the registry office on Friday."
+   },
+   {
+    "de": "Die Geburtsurkunde bekommt man beim Standesamt.",
+    "en": "You get the birth certificate from the registry office."
+   }
+  ]
+ },
+ {
+  "term": "das Jugendamt",
+  "en": "youth welfare office",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Administration",
+  "ex": [
+   {
+    "de": "Das Jugendamt hilft bei der Suche nach einer Tagesmutter.",
+    "en": "The youth welfare office helps you find a childminder."
+   },
+   {
+    "de": "Die Schule hat das Jugendamt informiert.",
+    "en": "The school informed the youth welfare office."
+   }
+  ]
+ },
+ {
+  "term": "das Jobcenter",
+  "en": "job centre",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Administration",
+  "ex": [
+   {
+    "de": "Ich habe morgen einen Termin beim Jobcenter.",
+    "en": "I have an appointment at the job centre tomorrow."
+   },
+   {
+    "de": "Das Jobcenter bezahlt den Kurs.",
+    "en": "The job centre pays for the course."
+   }
+  ]
+ },
+ {
+  "term": "das Einwohnermeldeamt",
+  "en": "residents' registration office",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Administration",
+  "ex": [
+   {
+    "de": "Nach dem Umzug muss man zum Einwohnermeldeamt.",
+    "en": "After moving you have to go to the registration office."
+   },
+   {
+    "de": "Das Einwohnermeldeamt ist heute geschlossen.",
+    "en": "The registration office is closed today."
+   }
+  ]
+ },
+ {
+  "term": "der Zebrastreifen",
+  "en": "zebra crossing",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Am Zebrastreifen müssen Autos halten.",
+    "en": "Cars must stop at the zebra crossing."
+   },
+   {
+    "de": "Geh bitte über den Zebrastreifen!",
+    "en": "Please use the zebra crossing!"
+   }
+  ]
+ },
+ {
+  "term": "der Bordstein",
+  "en": "kerb",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Der Bordstein ist für Rollstühle zu hoch.",
+    "en": "The kerb is too high for wheelchairs."
+   },
+   {
+    "de": "Er stolperte über den Bordstein.",
+    "en": "He tripped over the kerb."
+   }
+  ]
+ },
+ {
+  "term": "das Stoppschild",
+  "en": "stop sign",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Am Stoppschild muss man ganz anhalten.",
+    "en": "You have to stop completely at the stop sign."
+   },
+   {
+    "de": "Sie hat das Stoppschild nicht gesehen.",
+    "en": "She didn't see the stop sign."
+   }
+  ]
+ },
+ {
+  "term": "die Parkscheibe",
+  "en": "parking disc",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Hier darf man mit Parkscheibe zwei Stunden parken.",
+    "en": "You can park here for two hours with a parking disc."
+   },
+   {
+    "de": "Leg die Parkscheibe vorne ins Auto.",
+    "en": "Put the parking disc at the front of the car."
+   }
+  ]
+ },
+ {
+  "term": "die Warnweste",
+  "en": "high-visibility vest",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Im Auto muss eine Warnweste liegen.",
+    "en": "There must be a high-visibility vest in the car."
+   },
+   {
+    "de": "Die Kinder tragen gelbe Warnwesten.",
+    "en": "The children are wearing yellow high-visibility vests."
+   }
+  ]
+ },
+ {
+  "term": "das Warndreieck",
+  "en": "warning triangle",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Stell das Warndreieck hinter das Auto.",
+    "en": "Put the warning triangle behind the car."
+   },
+   {
+    "de": "Das Warndreieck ist im Kofferraum.",
+    "en": "The warning triangle is in the boot."
+   }
+  ]
+ },
+ {
+  "term": "der Verbandskasten",
+  "en": "first-aid kit",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Der Verbandskasten ist im Kofferraum.",
+    "en": "The first-aid kit is in the boot."
+   },
+   {
+    "de": "In jedem Büro hängt ein Verbandskasten.",
+    "en": "There is a first-aid kit on the wall in every office."
+   }
+  ]
+ },
+ {
+  "term": "der Winterreifen",
+  "en": "winter tyre",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Im Oktober lasse ich die Winterreifen montieren.",
+    "en": "I have the winter tyres fitted in October."
+   },
+   {
+    "de": "Bei Schnee sind Winterreifen Pflicht.",
+    "en": "Winter tyres are compulsory in snow."
+   }
+  ]
+ },
+ {
+  "term": "der Ersatzreifen",
+  "en": "spare tyre",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Viele neue Autos haben keinen Ersatzreifen mehr.",
+    "en": "Many new cars no longer have a spare tyre."
+   },
+   {
+    "de": "Der Ersatzreifen liegt unter dem Kofferraum.",
+    "en": "The spare tyre is under the boot."
+   }
+  ]
+ },
+ {
+  "term": "die Handbremse",
+  "en": "handbrake",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Hast du die Handbremse angezogen?",
+    "en": "Did you put the handbrake on?"
+   },
+   {
+    "de": "Die Handbremse am Rad ist kaputt.",
+    "en": "The hand brake on the bike is broken."
+   }
+  ]
+ },
+ {
+  "term": "die Kupplung",
+  "en": "clutch",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Tritt die Kupplung und leg den ersten Gang ein.",
+    "en": "Press the clutch and put it in first gear."
+   },
+   {
+    "de": "Die Kupplung muss repariert werden.",
+    "en": "The clutch needs to be repaired."
+   }
+  ]
+ },
+ {
+  "term": "das Gaspedal",
+  "en": "accelerator",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Nimm den Fuß vom Gaspedal!",
+    "en": "Take your foot off the accelerator!"
+   },
+   {
+    "de": "Das Gaspedal ist rechts, die Bremse in der Mitte.",
+    "en": "The accelerator is on the right, the brake in the middle."
+   }
+  ]
+ },
+ {
+  "term": "der Scheibenwischer",
+  "en": "windscreen wiper",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Bei dem Regen brauchst du den Scheibenwischer.",
+    "en": "You need the windscreen wiper in this rain."
+   },
+   {
+    "de": "Unter dem Scheibenwischer steckt ein Zettel.",
+    "en": "There is a note under the windscreen wiper."
+   }
+  ]
+ },
+ {
+  "term": "der Auspuff",
+  "en": "exhaust (pipe)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Aus dem Auspuff kommt schwarzer Rauch.",
+    "en": "Black smoke is coming out of the exhaust."
+   },
+   {
+    "de": "Der Auspuff war so laut, dass die Polizei uns anhielt.",
+    "en": "The exhaust was so loud that the police stopped us."
+   }
+  ]
+ },
+ {
+  "term": "das Nummernschild",
+  "en": "number plate",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Hast du dir das Nummernschild gemerkt?",
+    "en": "Did you memorise the number plate?"
+   },
+   {
+    "de": "Das Auto hatte ein Berliner Nummernschild.",
+    "en": "The car had a Berlin number plate."
+   }
+  ]
+ },
+ {
+  "term": "der Fahrradhelm",
+  "en": "bicycle helmet",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Setz bitte deinen Fahrradhelm auf.",
+    "en": "Please put your bicycle helmet on."
+   },
+   {
+    "de": "Der Fahrradhelm ist mir zu eng.",
+    "en": "The bicycle helmet is too tight for me."
+   }
+  ]
+ },
+ {
+  "term": "das Fahrradschloss",
+  "en": "bicycle lock",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Ein gutes Fahrradschloss kostet mindestens fünfzig Euro.",
+    "en": "A good bicycle lock costs at least fifty euros."
+   },
+   {
+    "de": "Ich habe den Schlüssel zum Fahrradschloss verloren.",
+    "en": "I've lost the key to the bicycle lock."
+   }
+  ]
+ },
+ {
+  "term": "die Luftpumpe",
+  "en": "bicycle pump",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Hast du eine Luftpumpe? Mein Reifen ist platt.",
+    "en": "Do you have a pump? My tyre is flat."
+   },
+   {
+    "de": "Die Luftpumpe hängt im Keller an der Wand.",
+    "en": "The pump is hanging on the wall in the cellar."
+   }
+  ]
+ },
+ {
+  "term": "der Gepäckträger",
+  "en": "luggage rack (on a bike)",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Transport & Mobility",
+  "ex": [
+   {
+    "de": "Die Tasche passt auf den Gepäckträger.",
+    "en": "The bag fits on the luggage rack."
+   },
+   {
+    "de": "Auf dem Gepäckträger darf niemand mitfahren.",
+    "en": "Nobody is allowed to ride on the luggage rack."
+   }
+  ]
+ },
+ {
+  "term": "zickig",
+  "en": "bitchy, touchy",
+  "pos": "adjective",
+  "level": "B2",
+  "field": "Adjectives",
+  "ex": [
+   {
+    "de": "Sei doch nicht so zickig!",
+    "en": "Don't be so touchy!"
+   },
+   {
+    "de": "Wenn sie müde ist, wird sie zickig.",
+    "en": "When she's tired she gets touchy."
+   }
+  ]
+ },
+ {
+  "term": "tollpatschig",
+  "en": "clumsy",
+  "pos": "adjective",
+  "level": "B2",
+  "field": "Adjectives",
+  "ex": [
+   {
+    "de": "Ich bin so tollpatschig, ich habe schon wieder ein Glas umgeworfen.",
+    "en": "I'm so clumsy, I've knocked over a glass again."
+   },
+   {
+    "de": "Der junge Hund läuft noch etwas tollpatschig.",
+    "en": "The puppy still runs a bit clumsily."
+   }
+  ]
+ },
+ {
+  "term": "pingelig",
+  "en": "fussy, picky",
+  "pos": "adjective",
+  "level": "B2",
+  "field": "Adjectives",
+  "ex": [
+   {
+    "de": "Beim Putzen ist er sehr pingelig.",
+    "en": "He is very fussy about cleaning."
+   },
+   {
+    "de": "Unsere pingelige Nachbarin beschwert sich über jeden Fleck.",
+    "en": "Our fussy neighbour complains about every stain."
+   }
+  ]
+ },
+ {
+  "term": "schlampig",
+  "en": "sloppy, untidy",
+  "pos": "adjective",
+  "level": "B2",
+  "field": "Adjectives",
+  "ex": [
+   {
+    "de": "Die Firma hat schlampig gearbeitet.",
+    "en": "The company did sloppy work."
+   },
+   {
+    "de": "Der Bericht ist ziemlich schlampig.",
+    "en": "The report is rather sloppy."
+   }
+  ]
+ },
+ {
+  "term": "matschig",
+  "en": "muddy; mushy",
+  "pos": "adjective",
+  "level": "B2",
+  "field": "Adjectives",
+  "ex": [
+   {
+    "de": "Nach dem Regen ist der Weg matschig.",
+    "en": "After the rain the path is muddy."
+   },
+   {
+    "de": "Die Banane ist schon ganz matschig.",
+    "en": "The banana has gone all mushy."
+   }
+  ]
+ },
+ {
+  "term": "oval",
+  "en": "oval",
+  "pos": "adjective",
+  "level": "B1",
+  "field": "Adjectives",
+  "ex": [
+   {
+    "de": "Der Spiegel ist oval.",
+    "en": "The mirror is oval."
+   },
+   {
+    "de": "Sie hat ein ovales Gesicht.",
+    "en": "She has an oval face."
+   }
+  ],
+  "sameAsGerman": true
+ },
+ {
+  "term": "der Fleiß",
+  "en": "diligence, hard work",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Mit viel Fleiß hat er die Prüfung bestanden.",
+    "en": "He passed the exam through a lot of hard work."
+   },
+   {
+    "de": "Ohne Fleiß kein Preis.",
+    "en": "No pain, no gain."
+   }
+  ]
+ },
+ {
+  "term": "der Eigensinn",
+  "en": "stubbornness, wilfulness",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Sein Eigensinn macht die Arbeit im Team schwer.",
+    "en": "His stubbornness makes teamwork difficult."
+   },
+   {
+    "de": "Mit viel Eigensinn setzte sie ihre Idee durch.",
+    "en": "With a lot of wilfulness she pushed her idea through."
+   }
+  ]
+ },
+ {
+  "term": "die Ungeduld",
+  "en": "impatience",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Ihre Ungeduld wuchs mit jeder Minute.",
+    "en": "Her impatience grew with every minute."
+   },
+   {
+    "de": "Voller Ungeduld wartete er auf die Antwort.",
+    "en": "Full of impatience, he waited for the answer."
+   }
+  ]
+ },
+ {
+  "term": "die Faulheit",
+  "en": "laziness",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Aus Faulheit nimmt er immer den Aufzug.",
+    "en": "Out of laziness he always takes the lift."
+   },
+   {
+    "de": "Das ist keine Krankheit, das ist Faulheit.",
+    "en": "That isn't an illness, that's laziness."
+   }
+  ]
+ },
+ {
+  "term": "die Großzügigkeit",
+  "en": "generosity",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Vielen Dank für Ihre Großzügigkeit!",
+    "en": "Thank you very much for your generosity!"
+   },
+   {
+    "de": "Seine Großzügigkeit hat uns alle überrascht.",
+    "en": "His generosity surprised us all."
+   }
+  ]
+ },
+ {
+  "term": "die Sturheit",
+  "en": "stubbornness",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Mit deiner Sturheit kommst du nicht weiter.",
+    "en": "You won't get anywhere with your stubbornness."
+   },
+   {
+    "de": "Die Verhandlung scheiterte an der Sturheit beider Seiten.",
+    "en": "The negotiation failed because of the stubbornness of both sides."
+   }
+  ]
+ },
+ {
+  "term": "der Hochmut",
+  "en": "arrogance, pride",
+  "pos": "noun",
+  "level": "C1",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Hochmut kommt vor dem Fall.",
+    "en": "Pride comes before a fall."
+   },
+   {
+    "de": "Sein Hochmut hat ihn viele Freunde gekostet.",
+    "en": "His arrogance has cost him many friends."
+   }
+  ]
+ },
+ {
+  "term": "die Zärtlichkeit",
+  "en": "tenderness, affection",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Sie sprach mit viel Zärtlichkeit über ihre Oma.",
+    "en": "She spoke with great tenderness about her grandma."
+   },
+   {
+    "de": "Das Kind braucht Ruhe und Zärtlichkeit.",
+    "en": "The child needs peace and affection."
+   }
+  ]
+ },
+ {
+  "term": "das Lampenfieber",
+  "en": "stage fright",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Vor jedem Auftritt hat sie Lampenfieber.",
+    "en": "She has stage fright before every performance."
+   },
+   {
+    "de": "Gegen das Lampenfieber hilft langsames Atmen.",
+    "en": "Slow breathing helps against stage fright."
+   }
+  ]
+ },
+ {
+  "term": "der Liebeskummer",
+  "en": "heartache, lovesickness",
+  "pos": "noun",
+  "level": "B2",
+  "field": "Emotions",
+  "ex": [
+   {
+    "de": "Mein Bruder hat Liebeskummer und isst nur Schokolade.",
+    "en": "My brother is lovesick and only eats chocolate."
+   },
+   {
+    "de": "Bei Liebeskummer hilft vor allem Zeit.",
+    "en": "Time above all helps with heartache."
+   }
+  ]
+ },
+ {
+  "term": "der Einzelgänger",
+  "en": "loner",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Er ist ein Einzelgänger und arbeitet am liebsten allein.",
+    "en": "He is a loner and prefers to work alone."
+   },
+   {
+    "de": "In der Klasse galt sie als Einzelgängerin, er als Einzelgänger.",
+    "en": "In class she was seen as a loner, and so was he."
+   }
+  ]
+ },
+ {
+  "term": "der Dickkopf",
+  "en": "stubborn person",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Du bist ein richtiger Dickkopf!",
+    "en": "You're really stubborn!"
+   },
+   {
+    "de": "Zwei Dickköpfe in einer Familie sind einer zu viel.",
+    "en": "Two stubborn people in one family is one too many."
+   }
+  ]
+ },
+ {
+  "term": "der Angeber",
+  "en": "show-off",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "So ein Angeber, er redet nur von seinem Auto.",
+    "en": "What a show-off, he only talks about his car."
+   },
+   {
+    "de": "Niemand mag Angeber.",
+    "en": "Nobody likes a show-off."
+   }
+  ]
+ },
+ {
+  "term": "der Besserwisser",
+  "en": "know-all",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Unser Kollege ist ein schrecklicher Besserwisser.",
+    "en": "Our colleague is a terrible know-all."
+   },
+   {
+    "de": "Ich will kein Besserwisser sein, aber das stimmt nicht.",
+    "en": "I don't want to be a know-all, but that's not right."
+   }
+  ]
+ },
+ {
+  "term": "der Pechvogel",
+  "en": "unlucky person",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Der Pechvogel hat sich schon wieder das Bein gebrochen.",
+    "en": "The poor unlucky man has broken his leg again."
+   },
+   {
+    "de": "Ich bin ein echter Pechvogel, bei mir geht alles schief.",
+    "en": "I'm really unlucky, everything goes wrong for me."
+   }
+  ]
+ },
+ {
+  "term": "der Glückspilz",
+  "en": "lucky person",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Du Glückspilz, du hast gewonnen!",
+    "en": "You lucky thing, you've won!"
+   },
+   {
+    "de": "Der Glückspilz bekam die letzte Karte.",
+    "en": "The lucky man got the last ticket."
+   }
+  ]
+ },
+ {
+  "term": "der Faulpelz",
+  "en": "lazybones",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Steh auf, du Faulpelz!",
+    "en": "Get up, you lazybones!"
+   },
+   {
+    "de": "Am Sonntag darf ich ein Faulpelz sein.",
+    "en": "On Sunday I'm allowed to be a lazybones."
+   }
+  ]
+ },
+ {
+  "term": "der Morgenmuffel",
+  "en": "someone grumpy in the morning",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Sprich ihn vor neun nicht an, er ist ein Morgenmuffel.",
+    "en": "Don't talk to him before nine, he's grumpy in the morning."
+   },
+   {
+    "de": "Für Morgenmuffel ist die Frühschicht nichts.",
+    "en": "The early shift is not for people who are grumpy in the morning."
+   }
+  ]
+ },
+ {
+  "term": "der Frühaufsteher",
+  "en": "early riser",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Als Frühaufsteher bin ich um sechs schon wach.",
+    "en": "As an early riser I'm already awake at six."
+   },
+   {
+    "de": "Der See gehört morgens den Frühaufstehern.",
+    "en": "In the morning the lake belongs to the early risers."
+   }
+  ]
+ },
+ {
+  "term": "der Spielverderber",
+  "en": "spoilsport",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Sei kein Spielverderber und mach mit!",
+    "en": "Don't be a spoilsport, join in!"
+   },
+   {
+    "de": "Der Regen war heute der größte Spielverderber.",
+    "en": "The rain was the biggest spoilsport today."
+   }
+  ]
+ },
+ {
+  "term": "der Geizhals",
+  "en": "miser, skinflint",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Der alte Geizhals gibt nie Trinkgeld.",
+    "en": "The old miser never leaves a tip."
+   },
+   {
+    "de": "Mein Chef ist reich, aber ein Geizhals.",
+    "en": "My boss is rich but a skinflint."
+   }
+  ]
+ },
+ {
+  "term": "der Streber",
+  "en": "swot, teacher's pet",
+  "pos": "noun",
+  "level": "B2",
+  "field": "People",
+  "ex": [
+   {
+    "de": "Die anderen nennen ihn einen Streber, weil er gern lernt.",
+    "en": "The others call him a swot because he likes studying."
+   },
+   {
+    "de": "Früher galt ich als Streber.",
+    "en": "I used to be seen as a swot."
+   }
+  ]
+ },
+ {
+  "term": "niesen",
+  "en": "to sneeze",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Intermediate everyday verbs",
+  "ex": [
+   {
+    "de": "Bei Staub muss ich immer niesen.",
+    "en": "Dust always makes me sneeze."
+   },
+   {
+    "de": "Er hat dreimal geniest.",
+    "en": "He sneezed three times."
+   }
+  ]
+ },
+ {
+  "term": "gähnen",
+  "en": "to yawn",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Intermediate everyday verbs",
+  "ex": [
+   {
+    "de": "Sie gähnt schon seit einer Stunde.",
+    "en": "She has been yawning for an hour."
+   },
+   {
+    "de": "Wenn einer gähnt, gähnen bald alle.",
+    "en": "When one person yawns, soon everyone is yawning."
+   }
+  ]
+ },
+ {
+  "term": "ausrutschen",
+  "en": "to slip",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Intermediate everyday verbs",
+  "ex": [
+   {
+    "de": "Pass auf, dass du auf dem Eis nicht ausrutschst.",
+    "en": "Be careful not to slip on the ice."
+   },
+   {
+    "de": "Mein Vater ist im Bad ausgerutscht.",
+    "en": "My father slipped in the bathroom."
+   }
+  ]
+ },
+ {
+  "term": "zwinkern",
+  "en": "to wink",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Intermediate everyday verbs",
+  "ex": [
+   {
+    "de": "Er zwinkerte mir zu und lächelte.",
+    "en": "He winked at me and smiled."
+   },
+   {
+    "de": "Sie zwinkert, wenn sie einen Witz macht.",
+    "en": "She winks when she makes a joke."
+   }
+  ]
+ },
+ {
+  "term": "nicken",
+  "en": "to nod",
+  "pos": "verb",
+  "level": "B1",
+  "field": "Intermediate everyday verbs",
+  "ex": [
+   {
+    "de": "Er nickte und sagte kein Wort.",
+    "en": "He nodded and didn't say a word."
+   },
+   {
+    "de": "Alle nicken, aber niemand hat es verstanden.",
+    "en": "Everyone is nodding, but nobody has understood it."
+   }
+  ]
+ },
+ {
+  "term": "abraten",
+  "en": "to advise against",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Der Arzt rät mir von der Reise ab.",
+    "en": "The doctor advises me against the trip."
+   },
+   {
+    "de": "Alle haben ihm vom Kauf abgeraten.",
+    "en": "Everyone advised him against buying it."
+   }
+  ]
+ },
+ {
+  "term": "zielen",
+  "en": "to aim",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Er zielt auf das Tor und schießt daneben.",
+    "en": "He aims at the goal and misses."
+   },
+   {
+    "de": "Die Werbung zielt auf junge Leute.",
+    "en": "The advertising is aimed at young people."
+   }
+  ]
+ },
+ {
+  "term": "leidtun",
+  "en": "to be sorry; to feel sorry for",
+  "pos": "verb",
+  "level": "A2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Es tut mir leid, dass ich zu spät komme.",
+    "en": "I'm sorry that I'm late."
+   },
+   {
+    "de": "Der alte Hund tut ihr leid.",
+    "en": "She feels sorry for the old dog."
+   }
+  ]
+ },
+ {
+  "term": "die Kosmetik",
+  "en": "cosmetics, beauty care",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Body & health",
+  "ex": [
+   {
+    "de": "Sie gibt viel Geld für Kosmetik aus.",
+    "en": "She spends a lot of money on cosmetics."
+   },
+   {
+    "de": "Kosmetik steht im Supermarkt neben den Zeitschriften.",
+    "en": "Cosmetics are next to the magazines in the supermarket."
+   }
+  ]
+ }
+]

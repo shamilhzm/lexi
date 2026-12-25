@@ -489,6 +489,32 @@ export const RETRY_GAP = 6;
  *  full day at most `SESSION_CEILING + MAX_RETRIES`. */
 export const MAX_RETRIES = 10;
 
+/** Recall at which a card counts as an easy one. Below the 0.9 a review comes due at,
+ *  because nearly everything in a session is due, so nothing would ever reach 0.9. */
+const EASY_RECALL = 0.8;
+
+/** Where the easiest review at or after `from` sits, or -1 when none is easy.
+ *
+ *  Only a flip the learner has met before: a new word is no relief, and a drill asks
+ *  for more than the flip does. Pure, given each card's recall. */
+export function easiestAhead(queue: SessionItem[], from: number, recall: (srsId: string) => number | undefined): number {
+  let best = -1, top = EASY_RECALL;
+  for (let k = from; k < queue.length; k++) {
+    const it = queue[k];
+    if (it.type !== 'flip' || it.reason.kind === 'retry') continue;
+    const r = recall(it.srsId);
+    if (r !== undefined && r >= top && (best < 0 || r > top)) { best = k; top = r; }
+  }
+  return best;
+}
+
+/** The queue with the item at `from` served at `i`, nothing added and nothing lost. */
+export function broughtForward(queue: SessionItem[], from: number, i: number): SessionItem[] {
+  const items = queue.filter((_, k) => k !== from);
+  items.splice(i, 0, queue[from]);
+  return items;
+}
+
 /** The queue with the flip at `i` coming back once — and where it went, so an undo
  *  can take it out again — or null when it should not.
  *
