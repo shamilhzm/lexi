@@ -36,7 +36,7 @@
 // and no amount of content budget can buy.
 import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import ErrorBoundary from '../components/ErrorBoundary.tsx';
-import { loadDetailFor } from '../data/detail.ts';
+import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
 import { AnimatePresence, motion, useMotionValue, useTransform, useReducedMotion, animate } from 'motion/react';
 import { Info, Bookmark, GraduationCap, Play, ChevronDown } from 'lucide-react';
 import { BY_ID, WORDS } from '../data/index.ts';
@@ -858,7 +858,7 @@ function Slot({ word, at, version, onInfo, onDrill, onAnnounce, onSaved, watch }
 
         {/* The IPA and, where a person has recorded the word, the button that plays
             them (Hear.tsx). A press is a press: it records nothing. */}
-        <Hear id={word.id} term={word.term} ipa={word.ipa} className="mt-4" />
+        <Hear id={word.id} term={word.term} ipa={word.ipa} pending={!detailLoadedFor(word.level)} className="mt-4" />
 
         {/* The meaning, present rather than hidden. This is the line the flip
             card kept behind a tap; on a feed there is nothing to test, so there

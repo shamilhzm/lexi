@@ -10,8 +10,9 @@
 //     four physical pixels. It was then a fixed portrait box, which fitted the
 //     phone and not the drawing; since 2026-11-14 it is cut to the drawing (see
 //     `WIDE` below).
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { WORDS_BY_SECTOR, SECTORS } from '../data/index.ts';
+import { loadDetailFor } from '../data/detail.ts';
 import { statusOf } from '../store.ts';
 import { useStore } from '../useStore.ts';
 import { conceptForSector, conceptPaths, SHOW_ILLUSTRATIONS } from '../lib/illustration.tsx';
@@ -247,6 +248,8 @@ export default function Wortkarte({ initialSector, onStudy }: { initialSector: s
 
 function ActiveInfo({ id }: { id: string }) {
   const w = useMemo(() => [...WORDS_BY_SECTOR.values()].flat().find((x) => x.id === id), [id]);
+  // Its IPA and its example are in the level's file; the map re-renders when it lands.
+  useEffect(() => { if (w) void loadDetailFor([w]); }, [w]);
   if (!w) return null;
   return <span className="text-txt"><b lang="de" translate="no" className="text-accent">{w.term}</b> · {w.en}{w.ipa ? ` · /${w.ipa}/` : ''}{w.ex[0] ? <> · <span lang="de" translate="no">„{w.ex[0].de}“</span></> : ''}</span>;
 }

@@ -792,7 +792,7 @@ function ShiftRow({ term, en, mark, delay }: { term: string; en?: string; mark?:
 function LautRow({ term, letters, ipa, like, delay }: { term: string; letters: string; ipa: string; like: string; delay: number }) {
   const w = cardByTerm(term);
   const a = useIn(delay); const b = useIn(delay + 0.2);
-  if (!w?.ipa) return null;
+  if (!w) return null;
   const art = /^(der|die|das)\s+/i.exec(w.term)?.[1];
   return (
     <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2.5 border-b border-line last:border-0">
@@ -801,7 +801,8 @@ function LautRow({ term, letters, ipa, like, delay }: { term: string; letters: s
         <Marked text={bare(w.term)} source={letters} flags="i" />
       </motion.span>
       <motion.span {...b} className="text-right">
-        <span className="block text-lg text-dim">/<Marked text={w.ipa} source={ipa} />/</span>
+        {/* The IPA comes with the level's file: hold its line until then. */}
+        <span className="block text-lg text-dim">{w.ipa ? <>/<Marked text={w.ipa} source={ipa} />/</> : '\u00a0'}</span>
         <span className="block text-sm">as in <b>{like}</b></span>
       </motion.span>
     </li>

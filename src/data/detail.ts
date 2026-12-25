@@ -47,7 +47,7 @@ import { BY_ID } from './index.ts';
 import { notifyLexiconChanged } from '../store.ts';
 import type { Example, CEFR } from '../types.ts';
 
-interface DetailRow { def?: string; defDe?: string; ex?: Example[] }
+interface DetailRow { ipa?: string; def?: string; defDe?: string; ex?: Example[] }
 
 export const DETAIL_LEVELS: readonly CEFR[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
@@ -74,10 +74,44 @@ export function attachDetail(rows: Record<string, DetailRow>): void {
   for (const [id, d] of Object.entries(rows)) {
     const w = BY_ID.get(id);
     if (!w) continue;
+    if (d.ipa !== undefined) w.ipa = d.ipa;
     if (d.def !== undefined) w.def = d.def;
     if (d.defDe !== undefined) w.defDe = d.defDe;
     if (d.ex !== undefined) w.ex = d.ex;
   }
+}
+
+const urlOf = (level: CEFR) => `${import.meta.env.BASE_URL || '/'}data/detail/${level}.json`;
+const fetchLevel = (level: CEFR) => fetch(urlOf(level))
+  .then((r) => (r.ok ? (r.json() as Promise<Record<string, DetailRow>>) : {}));
+
+/** A shard from before the IPA moved here (2026-12-25). The worker answers from its cache
+ *  and refreshes it behind the answer, so a learner who had this level before that deploy
+ *  is handed the old file once, for cards whose new boot file has no IPA either. */
+const predatesIpa = (rows: Record<string, DetailRow>) => {
+  const all = Object.values(rows);
+  return all.length > 0 && !all.some((d) => d.ipa !== undefined);
+};
+/** Long enough for the worker's own refresh to have landed. */
+const REFRESH_MS = 4000;
+/** Ask once more, for the refreshed copy. Offline it is the same old file, and the next
+ *  launch asks again. */
+async function refreshLevel(level: CEFR): Promise<void> {
+  try {
+    const rows = await fetchLevel(level);
+    if (predatesIpa(rows)) return;
+    attachDetail(rows);
+    notifyLexiconChanged();
+  } catch { /* offline: the cards keep what they have */ }
+}
+
+/** Ask again for every level loaded so far, now that a worker is there to keep it.
+ *
+ *  On a first visit the feed fetches its level before the worker controls the page, so
+ *  the file was never kept, and a learner who went offline after one visit had the words
+ *  and no examples. Since 2026-12-25 they would have had no IPA either. */
+export function keepLoadedDetail(): void {
+  for (const [level, p] of shards) void p.then(() => fetch(urlOf(level))).then((r) => r.arrayBuffer()).catch(() => {});
 }
 
 /** Fetch and attach one level's shard. Cached, de-duplicated across concurrent
@@ -91,12 +125,11 @@ export function attachDetail(rows: Record<string, DetailRow>): void {
 export function loadDetailLevel(level: CEFR): Promise<void> {
   const existing = shards.get(level);
   if (existing) return existing;
-  const base = import.meta.env.BASE_URL || '/';
-  const p = fetch(`${base}data/detail/${level}.json`)
-    .then((r) => (r.ok ? (r.json() as Promise<Record<string, DetailRow>>) : {}))
+  const p = fetchLevel(level)
     .then((rows) => {
       attachDetail(rows);
       done.add(level);
+      if (predatesIpa(rows)) setTimeout(() => { void refreshLevel(level); }, REFRESH_MS);
       // The parsed map is deliberately not retained: nothing queries it once the
       // fields are on the cards, and holding it would double the memory for the
       // heaviest thing the app loads.
