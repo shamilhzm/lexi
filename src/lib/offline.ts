@@ -17,11 +17,13 @@
 // Two sizes, because they are different promises:
 //
 //   the words        every card's examples and definitions, the inflection table,
-//                    the pictograms and the Heftskizzen, the screens that load on demand
+//                    the pictograms and the Heftskizzen, the library's 18 books, and the
+//                    screens, chapters, films, sheets and papers that load on demand
 //   the dictionary   the 93,046-headword lookup layer, 232 shards
 //
-// Measured on the 2026-11-14 build, gzipped as a host serves them: **1.43 MB** for
-// the words, **4.40 MB** for the dictionary (19.8 MB once stored). The first labels
+// Gzipped as a host serves them: **3.4 MB** for the words, the books, the chapters, the
+// films and the papers (the 2026-12-25 build), **4.40 MB** for the dictionary (2026-11-14,
+// 19.8 MB once stored). The first labels
 // on the buttons said 2 and 29, which were a guess and a `du`.
 //
 // No audio: Lexi is silent until an open-source German voice exists (VISION, 2026-11-26).
@@ -43,6 +45,13 @@ const DETAIL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 const PICTO = ['index.json', 'A1.json', 'A2.json'] as const;
 /** The pictures, one file per level that has any (`scripts/heft/build.ts`). */
 const HEFT = ['index.json', 'A1.json', 'A2.json'] as const;
+/** The library, one file a book. Held to `library-index.ts` by the walk in
+ *  `offline.test.ts`; the shelf itself stays out of the chunk Settings loads. */
+const BOOKS = [
+  'betrachtung', 'effi', 'geheimnis', 'gott', 'heidi', 'hungerkuenstler', 'immensee',
+  'landarzt', 'maerchen', 'prozess', 'psychoanalyse', 'regentrude', 'relativitaet',
+  'schimmelreiter', 'tonio', 'urteil', 'venedig', 'verwandlung',
+] as const;
 const KEY = 'lexi.offline.v1';
 
 /** The data URLs a complete offline copy needs beyond the boot set. Pure, so the
@@ -56,24 +65,41 @@ export function offlineUrls(base: string, opts: OfflineOptions & { shards?: numb
     `${d}transfer.json`,
     ...PICTO.map((f) => `${d}picto/${f}`),
     ...HEFT.map((f) => `${d}heft/${f}`),
+    ...BOOKS.map((b) => `${d}library/${b}.json`),
     `${d}lex/index.json`,
   ];
   if (opts.dictionary) for (let i = 0; i < (opts.shards ?? 0); i++) out.push(`${d}lex/${i}.json`);
   return out;
 }
 
-/** The screens that are separate chunks. Importing one is how its file is
- *  fetched (and so cached); the modules themselves are discarded. */
-const lazyScreens = (): Promise<unknown>[] => [
-  import('../views/TextGaps.tsx'),
-  // The world brief's slot and reader (2026-12-12). Its text needs the network on
-  // the day; the screens must not.
-  import('../components/brief/BriefSlot.tsx'),
-  import('../components/brief/BriefLayer.tsx'),
-  // The course: Themen draws its band from this chunk, and a phone that went
-  // offline after a deploy could not draw the tab at all (2026-11-20).
-  import('../views/Kurs.tsx'),
+/** The screens and texts that are separate chunks. Importing one is how its file is
+ *  fetched (and so cached); the modules themselves are discarded.
+ *
+ *  Until 2026-12-25 this was four entries written from memory, and the button said
+ *  "nothing is missing offline" while every chapter, film and exam paper was. The list is
+ *  now held to the source: `offline.test.ts` walks every `import()` in `src/`. */
+const LAZY: (() => Promise<unknown>)[] = [
+  () => import('../views/Settings.tsx'),
+  () => import('../components/SearchSheet.tsx'),
+  () => import('../views/TextGaps.tsx'),
+  () => import('../views/Exam.tsx'),
+  () => import('../views/Kurs.tsx'),
+  () => import('../views/Plan.tsx'),
+  () => import('../views/Library.tsx'),
+  () => import('../views/Konnektoren.tsx'),
+  // The world brief's text needs the network on the day; its screens must not.
+  () => import('../components/brief/BriefSlot.tsx'),
+  () => import('../components/brief/BriefLayer.tsx'),
+  () => import('../components/JetztSlot.tsx'),
+  () => import('../components/WortbauSlot.tsx'),
+  () => import('../films/films.ts'),
+  // What each of these loads in turn: a chapter file and a practice sheet a level, and
+  // the twelve exam papers.
+  () => import('../data/stories/load.ts').then((m) => Promise.all(DETAIL_LEVELS.map(m.loadChapters))),
+  () => import('../data/uebungen/load.ts').then((m) => Promise.all(DETAIL_LEVELS.map(m.loadSheets))),
+  () => import('./exam.ts').then((m) => Promise.all(m.PAPERS.map((p) => p.load()))),
 ];
+const lazyScreens = (): Promise<unknown>[] => LAZY.map((f) => f());
 
 export interface OfflineRecord { at: string; dictionary: boolean; sha: string }
 

@@ -348,7 +348,7 @@ function Timetable({ on, level, cost, today, onToday, onKurs, onLibrary, onEdit 
           <Kicker className="block mb-0.5">{g.level} by {nice(g.date)}</Kicker>
           <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl">{WEEKDAY_LONG[wd]}</h1>
         </div>
-        {n === 5 && <span lang="de" className="stamp stamp-in text-red text-lg mt-1">Fertig</span>}
+        {n === 5 && <span lang="de" translate="no" className="stamp stamp-in text-red text-lg mt-1">Fertig</span>}
       </div>
       <p className="text-sm text-dim mt-1">
         {n === 5 ? 'That is the whole day. Anything after this is extra.' : n === 0 ? 'Five subjects today, in any order.' : `${n} of 5 done.`}
@@ -362,7 +362,7 @@ function Timetable({ on, level, cost, today, onToday, onKurs, onLibrary, onEdit 
           part={perDay ? introduced / perDay : 1} />
         <Fach icon={<BookOpen size={17} />} name="Lesen" done={done.lesen}
           onClick={() => (books ? onLibrary() : onKurs(level, unit?.id))}
-          line={<>{fmt(log.lesen ?? 0)} of {fmt(wantRead)} words{books ? ' · Bibliothek' : chapter && <> · Kapitel {chapter.n}, <span lang="de" translate="no">{chapter.title}</span></>}</>}
+          line={<>{fmt(log.lesen ?? 0)} of {fmt(wantRead)} words{books ? <> · <span lang="de" translate="no">Bibliothek</span></> : chapter && <> · Kapitel {chapter.n}, <span lang="de" translate="no">{chapter.title}</span></>}</>}
           part={(log.lesen ?? 0) / wantRead} />
         <Fach icon={<Headphones size={17} />} name="Hören" done={done.hoeren} tick
           onClick={() => { setDay('hoeren', done.hoeren ? 0 : p.hoeren); haptic('grade'); }}
@@ -378,7 +378,7 @@ function Timetable({ on, level, cost, today, onToday, onKurs, onLibrary, onEdit 
         <thead>
           <tr>
             <th scope="col"><span className="sr-only">Subject</span></th>
-            {WEEKDAY.map((d, i) => <th key={d} scope="col" lang="de" className={i === wd ? 'heute' : undefined}>{d}</th>)}
+            {WEEKDAY.map((d, i) => <th key={d} scope="col" lang="de" translate="no" className={i === wd ? 'heute' : undefined}>{d}</th>)}
           </tr>
         </thead>
         <tbody>

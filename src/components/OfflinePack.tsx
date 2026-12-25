@@ -38,7 +38,7 @@ export default function OfflinePack() {
         <h2 className="text-base font-semibold">Use Lexi offline</h2>
       </div>
       <p className="text-dim text-xs mb-3 max-w-[60ch]">
-        Lexi keeps what you have opened. This downloads the rest too: every word’s examples at every level, and the screens you haven’t visited yet, so nothing is missing offline. The dictionary is a separate, larger download, about 20 MB once unpacked.
+        Lexi keeps what you have opened. This downloads the rest too: every word’s examples at every level, every chapter, film and exam paper, and the 18 books, so nothing is missing offline. The dictionary is a separate, larger download, about 20 MB once unpacked.
       </p>
 
       {progress ? (
@@ -57,7 +57,7 @@ export default function OfflinePack() {
         <div className="flex flex-wrap gap-2 items-center">
           <Button variant={hasWords && !stale ? 'secondary' : 'primary'} onClick={() => { void run(false); }} disabled={!online}>
             <Download size={15} /> {hasWords ? 'Refresh the words' : 'Download the words'}
-            <span className="font-normal">· about 1.5 MB</span>
+            <span className="font-normal">· about 3.5 MB</span>
           </Button>
           <Button variant="secondary" onClick={() => { void run(true); }} disabled={!online}>
             <Download size={14} className="text-accent" /> {hasDictionary ? 'Refresh the dictionary too' : 'Add the dictionary'}

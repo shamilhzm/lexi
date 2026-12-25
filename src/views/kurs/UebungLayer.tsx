@@ -241,7 +241,7 @@ function Write({ value, onChange, onEnter }: { value: string; onChange: (s: stri
   useEffect(() => { if (matchMedia('(pointer: fine)').matches) box.current?.focus({ preventScroll: true }); }, []);
   return (
     <div className="mt-4">
-      <input ref={box} value={value} onChange={(e) => onChange(e.target.value)} lang="de" aria-label="Your answer"
+      <input ref={box} value={value} onChange={(e) => onChange(e.target.value)} lang="de" translate="no" aria-label="Your answer"
         autoCapitalize="none" autoCorrect="off" autoComplete="off" spellCheck={false} enterKeyHint="done"
         onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); onEnter(); } }}
         className="w-full bg-card border-2 border-line focus:border-accent rounded-md px-4 py-3 text-xl font-semibold outline-none" />

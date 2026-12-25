@@ -140,7 +140,7 @@ function Leihkarte({ book, level, done, at, onOpen }: { book: ShelfBook; level: 
         <span className="font-mono text-xs text-dim">{book.kind} · {book.year}</span>
       </div>
       <div className="px-4 pt-3 pb-4 relative">
-        {finished && <span lang="de" className="stamp text-red text-sm absolute right-4 top-4" aria-hidden>gelesen</span>}
+        {finished && <span lang="de" translate="no" className="stamp text-red text-sm absolute right-4 top-4" aria-hidden>gelesen</span>}
         <h2 lang="de" translate="no" className="display text-2xl sm:text-3xl leading-tight hyphens-auto pr-2">{book.title}</h2>
         <p className="text-sm text-dim">{book.en}</p>
         <p className="mt-3 text-base max-w-[56ch] text-pretty">{book.why}</p>

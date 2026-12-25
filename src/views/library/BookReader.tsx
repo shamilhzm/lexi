@@ -131,7 +131,7 @@ export default function BookReader({ book, onBack }: { book: ShelfBook; onBack: 
             </div>
           ) : end ? (
             <div className="buchseite text-center py-12">
-              <span lang="de" className="stamp stamp-in text-red text-3xl">{finished ? 'Gelesen' : 'Ende'}</span>
+              <span lang="de" translate="no" className="stamp stamp-in text-red text-3xl">{finished ? 'Gelesen' : 'Ende'}</span>
               <p className="mt-6 text-base max-w-[40ch] mx-auto text-pretty">
                 {finished
                   ? `You read all ${book.pages} pages of ${book.title}, in German, as it was written.`
@@ -158,13 +158,13 @@ export default function BookReader({ book, onBack }: { book: ShelfBook; onBack: 
             <>
               <div className="mt-5 flex items-center gap-2.5">
                 <button onClick={() => turn(at - 1)} disabled={at === 0} aria-label="Page before"
-                  className="tap-44 grid place-items-center w-12 h-12 rounded-full glass disabled:opacity-40"><ArrowLeft size={18} /></button>
+                  className="tap-44 grid place-items-center w-[48px] h-[48px] rounded-full glass disabled:opacity-40"><ArrowLeft size={18} /></button>
                 <button onClick={done}
                   className="tap-44 flex-1 inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
                   {at === book.pages - 1 ? <><Check size={16} /> Finish</> : <>Read. Turn the page <ArrowRight size={16} /></>}
                 </button>
                 <button onClick={() => turn(at + 1)} disabled={at >= book.pages - 1} aria-label="Skip to the next page without marking this one read"
-                  className="tap-44 grid place-items-center w-12 h-12 rounded-full glass disabled:opacity-40"><ArrowRight size={18} /></button>
+                  className="tap-44 grid place-items-center w-[48px] h-[48px] rounded-full glass disabled:opacity-40"><ArrowRight size={18} /></button>
               </div>
               <p className="mt-4 text-sm max-w-[60ch] text-pretty">
                 You know <span className="font-mono font-bold tabular-nums">{Math.round(share * 100)}%</span> of this page’s words in Lexi. {pageAdvice(share)}

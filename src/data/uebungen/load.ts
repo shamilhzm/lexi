@@ -12,7 +12,7 @@ const LOAD: Record<CEFR, () => Promise<{ default: string }>> = {
 const loaded = new Map<string, Sheet>();
 const pending = new Map<CEFR, Promise<void>>();
 
-function loadSheets(level: CEFR): Promise<void> {
+export function loadSheets(level: CEFR): Promise<void> {
   let p = pending.get(level);
   if (!p) {
     p = LOAD[level]().then((m) => { for (const s of parseSheets(m.default)) loaded.set(s.unit, s); });
