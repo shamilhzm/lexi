@@ -978,7 +978,7 @@ Ich=ich	habe=haben	Halsschmerzen~der Schmerz	und=und	kann=können	kaum=kaum	spre
 Bei=bei	kaltem=kalt	Wind=der Wind	sollte=sollen	man=man	den	Hals=der Hals	warm=warm	halten=halten
 Ich=ich	bin=sein	erkältet=erkältet	und=und	mein=mein	Hals=der Hals	tut=wehtun	weh=wehtun
 Sie=sie	trägt=tragen	eine	Kette=die Kette	um=um	den	Hals=der Hals
-Vom	vielen=viel	Reden=die Rede	tut=wehtun	mir=mir	der	Hals=der Hals	weh=wehtun
+Vom	vielen=viel	Reden=reden	tut=wehtun	mir=mir	der	Hals=der Hals	weh=wehtun
 Das	Herz=das Herz	schlägt=schlagen	schnell=schnell
 Sport=der Sport	ist=sein	gut=gut	für=für	das	Herz=das Herz
 Sie=sie	hat=haben	ein	gutes=gut	Herz=das Herz	und=und	hilft=helfen	jedem	gern=gern
@@ -9127,7 +9127,7 @@ Gute=gut	Forscher=der Forscher	schauen=schauen	über=über	den	Tellerrand=der Te
 Wer=wer	nie=nie	über=über	den	Tellerrand=der Tellerrand	schaut=schauen	wiederholt=wiederholt	nur=nur	Bekanntes=bekannt
 Ich=ich	drücke=drücken	dir=dir	für=für	die	Prüfung=die Prüfung	die	Daumen=der Daumen
 Wir=wir	drücken=drücken	euch=euch	beim	Wettbewerb=der Wettbewerb	alle=alle	Daumen=der Daumen
-Sein=sein	ständiges=ständig	Klagen=die Klage	geht=gehen	mir=mir	langsam=langsam	auf=auf	die	Nerven=der Nerv
+Sein=sein	ständiges=ständig	Klagen=klagen	geht=gehen	mir=mir	langsam=langsam	auf=auf	die	Nerven=der Nerv
 Das	Geräusch=das Geräusch	der	Klimaanlage=die Klimaanlage	geht=gehen	mir=mir	auf=auf	die	Nerven=der Nerv
 Kurz=kurz	vor=vor	dem	Ziel=das Ziel	wollte=wollen	er=er	das	Handtuch=das Handtuch	werfen=werfen
 Nach=nach	dem	dritten=dritte	Fehlversuch~der Versuch	warf=werfen	sie=sie	das	Handtuch=das Handtuch
@@ -9605,7 +9605,7 @@ Am	Frühstücksbuffet=das Frühstücksbuffet	gibt=geben	es=es gibt + A	frische=f
 Die	frische=frisch	Bettwäsche=die Bettwäsche	riecht=riechen	gut=gut
 Einmal=einmal	pro=pro	Woche=die Woche	wechseln=wechseln	wir=wir	die	Bettwäsche=die Bettwäsche
 Könnten=können	Sie=sie	mir=mir	bitte=bitte	frische=frisch	Handtücher=das Handtuch	bringen=bringen
-Nach=nach	dem	Duschen=die Dusche	brauche=brauchen	ich=ich	ein	Handtuch=das Handtuch
+Nach=nach	dem	Duschen=duschen	brauche=brauchen	ich=ich	ein	Handtuch=das Handtuch
 Wir=wir	bestellen=bestellen	das	Abendessen=das Abendessen	über=über	den	Zimmerservice=der Zimmerservice
 Der	Zimmerservice=der Zimmerservice	ist=sein	rund=rund	um=um	die	Uhr=die Uhr	verfügbar=verfügbar
 Wir=wir	müssen=müssen	bis=bis	zwölf=zwölf	Uhr=die Uhr	auschecken=auschecken
@@ -9867,7 +9867,7 @@ Sie=sie	ist=sein	ein	sehr=sehr	kluges=klug	Kind=das Kind
 Es=es	war=sein	naiv=naiv	ihm=ihm	sofort=sofort	zu=zu	vertrauen=vertrauen
 Sie=sie	ist=sein	ziemlich=ziemlich	naiv=naiv	und=und	glaubt=glauben	jedem
 Sie=sie	ist=sein	für=für	ihr=ihr	Alter=das Alter	sehr=sehr	reif=reif
-Die	Rüben	sind=sein	reif=reif	zum	Ernten=die Ernte
+Die	Rüben	sind=sein	reif=reif	zum	Ernten=ernten
 Sein=sein	Verhalten=das Verhalten	wirkte=wirken	kindisch=kindisch	und=und	unreif=unreif
 Diese=dieser	Reaktion=die Reaktion	war=sein	ziemlich=ziemlich	unreif=unreif
 Sie=sie	machte=machen	ein	ernstes=ernst	Gesicht=das Gesicht
@@ -10782,7 +10782,7 @@ Die	Abstimmung=die Abstimmung	hat=haben	mal=mal	wieder=wieder	nicht=nicht	geklap
 Bei=bei	der	Abstimmung=die Abstimmung	gab=geben	es=es	keine	Mehrheit=die Mehrheit
 Rechtlich=rechtlich	ist=sein	die	Sache=die Sache	eindeutig=eindeutig
 Rechtlich=rechtlich	bist=sein	du=du	dazu=dazu	nicht=nicht	verpflichtet=verpflichtet
-Das	Reisen=die Reise	erweitert=erweitern	den	Horizont=der Horizont
+Das	Reisen=das Reisen	erweitert=erweitern	den	Horizont=der Horizont
 Im	Sommer=der Sommer	wollen=wollen	wir=wir	an=an	das	Rote=rot	Meer=das Meer	reisen=reisen
 Beim	Fotografieren=das Fotografieren	achtet=achten auf + A	er=er	auf=auf	das	richtige=richtig	Licht=das Licht
 Das	Fotografieren=das Fotografieren	im	Museum=das Museum	ist=sein	verboten=verboten
@@ -16946,7 +16946,7 @@ Solche=solche	Erpressungen=die Erpressung	bleiben=bleiben	oft=oft	unentdeckt
 Das	ist=sein	nicht=nicht	mein=mein	Fachgebiet=das Fachgebiet
 Beide=beide	Fachgebiete=das Fachgebiet	arbeiten=zusammenarbeiten	hier=hier	eng=eng	zusammen=zusammenarbeiten
 Der	Faden=der Faden	ist=sein	gerissen=reißen
-Sie=sie	verlor=verlieren	beim	Reden=die Rede	den	Faden=der Faden
+Sie=sie	verlor=verlieren	beim	Reden=reden	den	Faden=der Faden
 Seine	Gleichgültigkeit=die Gleichgültigkeit	verletzte=verletzen	sie=sie
 Gegen=gegen	so=so	viel=viel	Gleichgültigkeit=die Gleichgültigkeit	kommt=ankommen	man=man	schwer=schwer	an=ankommen
 Die	Beschaffung=die Beschaffung	der	Unterlagen=die Unterlagen	dauert=dauern
@@ -29970,7 +29970,7 @@ die	Gleichheit=die Gleichheit
 der	Vertrag=der Vertrag
 die	Abstimmung=die Abstimmung
 rechtlich=rechtlich
-das	Reisen=die Reise
+das	Reisen=das Reisen
 das	Fotografieren=das Fotografieren
 das	Kochen=das Kochen
 das	Lesen=das Lesen
@@ -37768,6 +37768,6 @@ quälen=quälen
 aufgebläht=aufgebläht
 der	die	Gelehrte=der/die Gelehrte
 der	Freidenker=der Freidenker
-der	Band=die Band
+der	Band=der Band
 geschult=geschult
 nervenstark=nervenstark

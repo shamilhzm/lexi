@@ -1222,6 +1222,21 @@
       }
     ]
   },
+  "voc:B1:abtrocknen": {
+    "ipa": "ˈapˌtʁɔknən",
+    "ex": [
+      {
+        "de": "Ich spüle, und du trocknest ab.",
+        "en": "I'll wash up and you dry.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kannst du bitte die Gläser abtrocknen?",
+        "en": "Can you dry the glasses, please?",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:abwarten": {
     "ipa": "ˈapˌvaʁtən",
     "def": "to await; to wait for; to wait and see (await the course of events before taking action)",
@@ -2454,6 +2469,21 @@
       }
     ]
   },
+  "voc:B1:aufwärmen": {
+    "ipa": "ˈaʊ̯fˌvɛʁmən",
+    "ex": [
+      {
+        "de": "Ich wärme die Suppe von gestern auf.",
+        "en": "I'm reheating yesterday's soup.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Vor dem Spiel müssen sich alle aufwärmen.",
+        "en": "Everyone has to warm up before the game.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:aufwärts": {
     "ipa": "ˈaʊ̯fvɛʁt͡s",
     "ex": [
@@ -2632,6 +2662,21 @@
       {
         "de": "Die Stadt wird das Turnier ausrichten.",
         "en": "The city will host the tournament.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:ausrutschen": {
+    "ipa": "ˈaʊ̯sˌʁʊt͡ʃn̩",
+    "ex": [
+      {
+        "de": "Pass auf, dass du auf dem Eis nicht ausrutschst.",
+        "en": "Be careful not to slip on the ice.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mein Vater ist im Bad ausgerutscht.",
+        "en": "My father slipped in the bathroom.",
         "lvl": "B1"
       }
     ]
@@ -4474,8 +4519,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Vom Bruttolohn gehen noch Steuern ab.",
-        "en": "Taxes are still deducted from the gross wage.",
+        "de": "Sie verdient dreitausend Euro brutto im Monat.",
+        "en": "She earns three thousand euros gross a month.",
         "lvl": "B1"
       }
     ]
@@ -4694,13 +4739,13 @@
     "def": "thanks, gratitude, appreciation",
     "ex": [
       {
-        "de": "Vielen Dank!",
-        "en": "Thank you very much!",
+        "de": "Dank deiner Hilfe sind wir schon fertig.",
+        "en": "Thanks to your help we have already finished.",
         "lvl": "B1"
       },
       {
-        "de": "Gott sei Dank!",
-        "en": "Thank God.",
+        "de": "Dank des guten Wetters konnten wir draußen essen.",
+        "en": "Thanks to the good weather we were able to eat outside.",
         "lvl": "B1"
       }
     ]
@@ -4927,6 +4972,21 @@
       }
     ]
   },
+  "voc:B1:das Altglas": {
+    "ipa": "ˈaltˌɡlaːs",
+    "ex": [
+      {
+        "de": "Das Altglas bringen wir zum Container.",
+        "en": "We take the empty glass to the bottle bank.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Altglas wirft man nach Farben getrennt ein.",
+        "en": "Used glass is sorted by colour when you throw it in.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Angeln": {
     "ipa": "ˈaŋl̩n",
     "def": "The activity of catching fish with a rod and line.",
@@ -5085,6 +5145,36 @@
       }
     ]
   },
+  "voc:B1:das Backblech": {
+    "ipa": "ˈbakˌblɛç",
+    "ex": [
+      {
+        "de": "Leg die Plätzchen auf das Backblech.",
+        "en": "Put the biscuits on the baking tray.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Vorsicht, das Backblech ist heiß!",
+        "en": "Careful, the baking tray is hot!",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Backpulver": {
+    "ipa": "ˈbakˌpʊlvɐ",
+    "ex": [
+      {
+        "de": "Ohne Backpulver bleibt der Kuchen flach.",
+        "en": "Without baking powder the cake stays flat.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Misch das Backpulver mit dem Mehl.",
+        "en": "Mix the baking powder with the flour.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Ballett": {
     "ipa": "baˈlɛt",
     "def": "A formal style of dance that tells a story through movement.",
@@ -5155,6 +5245,21 @@
       {
         "de": "Wenn man sich mit den Kollegen versteht, ist das Betriebsklima besser.",
         "en": "If you get on with colleagues, the atmosphere is better.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Bettlaken": {
+    "ipa": "ˈbɛtˌlaːkn̩",
+    "ex": [
+      {
+        "de": "Ich habe ein frisches Bettlaken genommen.",
+        "en": "I've used a fresh sheet.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Bettlaken ist zu klein für die Matratze.",
+        "en": "The sheet is too small for the mattress.",
         "lvl": "B1"
       }
     ]
@@ -5289,6 +5394,36 @@
       }
     ]
   },
+  "voc:B1:das Bügelbrett": {
+    "ipa": "ˈbyːɡl̩ˌbʁɛt",
+    "ex": [
+      {
+        "de": "Das Bügelbrett steht hinter der Tür.",
+        "en": "The ironing board is behind the door.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kannst du das Bügelbrett aufstellen?",
+        "en": "Can you put up the ironing board?",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Bügeleisen": {
+    "ipa": "ˈbyːɡl̩ˌʔaɪ̯zn̩",
+    "ex": [
+      {
+        "de": "Ist das Bügeleisen wirklich aus?",
+        "en": "Is the iron really off?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Bügeleisen wird sehr heiß.",
+        "en": "The iron gets very hot.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Bündnis": {
     "ipa": "ˈbʏntnɪs",
     "def": "alliance, confederation",
@@ -5317,6 +5452,21 @@
       {
         "de": "Es war das reinste Chaos.",
         "en": "It was pure chaos.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Deo": {
+    "ipa": "ˈdeːo",
+    "ex": [
+      {
+        "de": "Ich habe mein Deo vergessen.",
+        "en": "I've forgotten my deodorant.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Dieses Deo riecht zu stark.",
+        "en": "This deodorant smells too strong.",
         "lvl": "B1"
       }
     ]
@@ -5572,6 +5722,21 @@
       }
     ]
   },
+  "voc:B1:das Einwohnermeldeamt": {
+    "ipa": "ˌaɪ̯nvoːnɐˈmɛldəʔamt",
+    "ex": [
+      {
+        "de": "Nach dem Umzug muss man zum Einwohnermeldeamt.",
+        "en": "After moving you have to go to the registration office.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Einwohnermeldeamt ist heute geschlossen.",
+        "en": "The registration office is closed today.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Eisen": {
     "ipa": "ˈaɪ̯zn̩",
     "ex": [
@@ -5789,6 +5954,21 @@
       }
     ]
   },
+  "voc:B1:das Fahrradschloss": {
+    "ipa": "ˈfaːɐ̯ʁaːtˌʃlɔs",
+    "ex": [
+      {
+        "de": "Ein gutes Fahrradschloss kostet mindestens fünfzig Euro.",
+        "en": "A good bicycle lock costs at least fifty euros.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich habe den Schlüssel zum Fahrradschloss verloren.",
+        "en": "I've lost the key to the bicycle lock.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Fahrzeug": {
     "ipa": "ˈfaːɐ̯ˌt͡sɔɪ̯k",
     "def": "vehicle; motor vehicle, automobile, car",
@@ -5815,13 +5995,13 @@
     "def": "A large round container for liquids like beer or wine.",
     "ex": [
       {
-        "de": "Fass ihn!",
-        "en": "Seize him!",
+        "de": "Im Keller liegt ein altes Fass aus Holz.",
+        "en": "There is an old wooden barrel in the cellar.",
         "lvl": "B1"
       },
       {
-        "de": "Fass dich!",
-        "en": "Compose yourself!",
+        "de": "Das Fass Bier ist schon leer.",
+        "en": "The keg of beer is already empty.",
         "lvl": "B1"
       }
     ]
@@ -5837,6 +6017,21 @@
       {
         "de": "Faultiere bewegen sich sehr langsam.",
         "en": "Sloths move very slowly.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Federmäppchen": {
+    "ipa": "ˈfeːdɐˌmɛpçən",
+    "ex": [
+      {
+        "de": "Im Federmäppchen fehlt ein Bleistift.",
+        "en": "There is a pencil missing from the pencil case.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie bekommt ein neues Federmäppchen für die Schule.",
+        "en": "She is getting a new pencil case for school.",
         "lvl": "B1"
       }
     ]
@@ -5883,6 +6078,21 @@
       {
         "de": "Speck ist reich an Fett.",
         "en": "Bacon is rich in fat.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Fieberthermometer": {
+    "ipa": "ˈfiːbɐtɛʁmoˌmeːtɐ",
+    "ex": [
+      {
+        "de": "Das Fieberthermometer zeigt neununddreißig Grad.",
+        "en": "The thermometer shows thirty-nine degrees.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Hast du ein Fieberthermometer im Haus?",
+        "en": "Do you have a thermometer in the house?",
         "lvl": "B1"
       }
     ]
@@ -6249,6 +6459,21 @@
       }
     ]
   },
+  "voc:B1:das Geschirrtuch": {
+    "ipa": "ɡəˈʃɪʁˌtuːx",
+    "ex": [
+      {
+        "de": "Nimm das Geschirrtuch und trockne die Teller ab.",
+        "en": "Take the tea towel and dry the plates.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Geschirrtuch ist schon ganz nass.",
+        "en": "The tea towel is already soaking wet.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Geschlecht": {
     "ipa": "ɡəˈʃlɛçt",
     "ex": [
@@ -6453,6 +6678,21 @@
       {
         "de": "Das Grundstück ist tausend Quadratmeter groß.",
         "en": "The plot is a thousand square metres.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Gulasch": {
+    "ipa": "ˈɡʊlaʃ",
+    "ex": [
+      {
+        "de": "Das Gulasch muss lange kochen.",
+        "en": "The goulash has to cook for a long time.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Zum Gulasch passen Nudeln oder Knödel.",
+        "en": "Noodles or dumplings go with goulash.",
         "lvl": "B1"
       }
     ]
@@ -6879,18 +7119,33 @@
       }
     ]
   },
+  "voc:B1:das Jobcenter": {
+    "ipa": "ˈd͡ʒɔpˌsɛntɐ",
+    "ex": [
+      {
+        "de": "Ich habe morgen einen Termin beim Jobcenter.",
+        "en": "I have an appointment at the job centre tomorrow.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Jobcenter bezahlt den Kurs.",
+        "en": "The job centre pays for the course.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Joggen": {
     "ipa": "ˈd͡ʒɔɡn̩",
     "def": "to jog; to get oneself into a certain state by jogging",
     "ex": [
       {
-        "de": "Jeden Morgen gehe ich joggen.",
-        "en": "Every morning I go jogging.",
+        "de": "Das Joggen am Morgen tut mir gut.",
+        "en": "Jogging in the morning does me good.",
         "lvl": "B1"
       },
       {
-        "de": "Gestern bin ich 30 Minuten gejoggt.",
-        "en": "Yesterday I jogged for 30 minutes.",
+        "de": "Beim Joggen höre ich gern Musik.",
+        "en": "I like listening to music while jogging.",
         "lvl": "B1"
       }
     ]
@@ -6956,6 +7211,21 @@
         "de": "Er hat ein Grübchen am Kinn.",
         "en": "He has a dimple on his chin.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:das Klebeband": {
+    "ipa": "ˈkleːbəˌbant",
+    "ex": [
+      {
+        "de": "Mach das Paket mit Klebeband zu.",
+        "en": "Close the parcel with tape.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Klebeband hält nicht auf dem nassen Holz.",
+        "en": "The tape doesn't stick to the wet wood.",
+        "lvl": "B1"
       }
     ]
   },
@@ -7084,6 +7354,21 @@
       }
     ]
   },
+  "voc:B1:das Kondom": {
+    "ipa": "kɔnˈdoːm",
+    "ex": [
+      {
+        "de": "Kondome schützen vor Krankheiten.",
+        "en": "Condoms protect against diseases.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Automaten gibt es auch Kondome.",
+        "en": "The machine has condoms as well.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Konfetti": {
     "ipa": "kɔnˈfɛti",
     "def": "Tiny bits of coloured paper thrown at celebrations.",
@@ -7194,6 +7479,21 @@
       {
         "de": "Ein gutes Kundengespräch ist wichtig für den Verkauf.",
         "en": "A good customer conversation is important for the sale.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Kuscheltier": {
+    "ipa": "ˈkʊʃl̩ˌtiːɐ̯",
+    "ex": [
+      {
+        "de": "Ohne ihr Kuscheltier kann sie nicht schlafen.",
+        "en": "She can't sleep without her cuddly toy.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Jedes Kind darf ein Kuscheltier mitbringen.",
+        "en": "Every child may bring a cuddly toy.",
         "lvl": "B1"
       }
     ]
@@ -7404,6 +7704,21 @@
       }
     ]
   },
+  "voc:B1:das Lineal": {
+    "ipa": "lineˈaːl",
+    "ex": [
+      {
+        "de": "Zieh die Linie bitte mit dem Lineal.",
+        "en": "Please draw the line with the ruler.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mein Lineal ist dreißig Zentimeter lang.",
+        "en": "My ruler is thirty centimetres long.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Logo": {
     "ipa": "ˈloːɡo",
     "ex": [
@@ -7517,8 +7832,8 @@
     "def": "measure (standard against which something can be judged)",
     "ex": [
       {
-        "de": "Ich maß es nicht.",
-        "en": "I didn't measure it.",
+        "de": "Nehmen Sie bitte die Maße des Fensters.",
+        "en": "Please take the measurements of the window.",
         "lvl": "B1"
       },
       {
@@ -7843,6 +8158,21 @@
       }
     ]
   },
+  "voc:B1:das Möbelhaus": {
+    "ipa": "ˈmøːbl̩ˌhaʊ̯s",
+    "ex": [
+      {
+        "de": "Im Möbelhaus haben wir ein Sofa gekauft.",
+        "en": "We bought a sofa at the furniture store.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Möbelhaus liefert den Schrank nach Hause.",
+        "en": "The furniture store delivers the wardrobe to your home.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Müsli": {
     "ipa": "ˈmyːsli",
     "def": "muesli, granola",
@@ -7902,6 +8232,21 @@
       {
         "de": "Für das Namensschild braucht man den Vornamen.",
         "en": "For the name badge you need the first name.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Nasenspray": {
+    "ipa": "ˈnaːzn̩ˌʃpʁɛɪ̯",
+    "ex": [
+      {
+        "de": "Das Nasenspray hilft, wenn die Nase zu ist.",
+        "en": "The nasal spray helps when your nose is blocked.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Benutzen Sie das Nasenspray nicht länger als eine Woche.",
+        "en": "Do not use the nasal spray for longer than a week.",
         "lvl": "B1"
       }
     ]
@@ -8033,6 +8378,21 @@
       {
         "de": "Der Kurs hat ein hohes Niveau.",
         "en": "The course is at a high level.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Nummernschild": {
+    "ipa": "ˈnʊmɐnˌʃɪlt",
+    "ex": [
+      {
+        "de": "Hast du dir das Nummernschild gemerkt?",
+        "en": "Did you memorise the number plate?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Auto hatte ein Berliner Nummernschild.",
+        "en": "The car had a Berlin number plate.",
         "lvl": "B1"
       }
     ]
@@ -8175,6 +8535,21 @@
         "de": "Im Parlament sitzen derzeit sieben Fraktionen.",
         "en": "There are currently seven parliamentary groups in parliament.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:das Pausenbrot": {
+    "ipa": "ˈpaʊ̯zn̩ˌbʁoːt",
+    "ex": [
+      {
+        "de": "Das Kind hat sein Pausenbrot vergessen.",
+        "en": "The child has forgotten their packed lunch.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Jeden Morgen mache ich zwei Pausenbrote.",
+        "en": "I make two packed lunches every morning.",
+        "lvl": "B1"
       }
     ]
   },
@@ -8329,6 +8704,36 @@
       }
     ]
   },
+  "voc:B1:das Putzmittel": {
+    "ipa": "ˈpʊt͡sˌmɪtl̩",
+    "ex": [
+      {
+        "de": "Stell die Putzmittel nach oben, wegen der Kinder.",
+        "en": "Put the cleaning products up high, because of the children.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Dieses Putzmittel ist nur für das Bad.",
+        "en": "This cleaning product is only for the bathroom.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Puzzle": {
+    "ipa": "ˈpʊzl̩",
+    "ex": [
+      {
+        "de": "Das Puzzle hat tausend Teile.",
+        "en": "The jigsaw has a thousand pieces.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Bei Regen machen wir ein Puzzle.",
+        "en": "When it rains we do a jigsaw.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Puzzlestück": {
     "ipa": "ˈpaslʃtʏk",
     "def": "One of the small pieces that fit together to form a picture.",
@@ -8443,6 +8848,21 @@
       }
     ]
   },
+  "voc:B1:das Radieschen": {
+    "ipa": "ʁaˈdiːsçən",
+    "ex": [
+      {
+        "de": "Die Radieschen sind ziemlich scharf.",
+        "en": "The radishes are quite hot.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich lege noch ein Radieschen auf das Brot.",
+        "en": "I'll put another radish on the bread.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Recht": {
     "ipa": "ʁɛçt",
     "def": "right, privilege",
@@ -8548,8 +8968,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Im Sommer wollen wir an das Rote Meer reisen.",
-        "en": "We want to travel to the Red Sea in summer.",
+        "de": "Beim Reisen lernt man viele Leute kennen.",
+        "en": "You get to know a lot of people when travelling.",
         "lvl": "B1"
       }
     ]
@@ -9044,6 +9464,21 @@
       }
     ]
   },
+  "voc:B1:das Sieb": {
+    "ipa": "ziːp",
+    "ex": [
+      {
+        "de": "Gieß die Nudeln in das Sieb.",
+        "en": "Pour the pasta into the strainer.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Mehl kommt durch ein feines Sieb.",
+        "en": "The flour goes through a fine sieve.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Signal": {
     "ipa": "zɪˈɡnaːl",
     "def": "A sign, light, or sound that gives information or a warning.",
@@ -9149,8 +9584,23 @@
         "lvl": "B1"
       },
       {
-        "de": "Die Kinder spielen draußen.",
-        "en": "The children are playing outside.",
+        "de": "Beim Spielen vergessen die Kinder die Zeit.",
+        "en": "The children forget the time when they are playing.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Spülmittel": {
+    "ipa": "ˈʃpyːlˌmɪtl̩",
+    "ex": [
+      {
+        "de": "Ein Tropfen Spülmittel reicht.",
+        "en": "One drop of washing-up liquid is enough.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir haben kein Spülmittel mehr.",
+        "en": "We've run out of washing-up liquid.",
         "lvl": "B1"
       }
     ]
@@ -9183,6 +9633,51 @@
       {
         "de": "Vom Stadtzentrum sind es zehn Minuten zum Bahnhof.",
         "en": "From the city centre it's ten minutes to the station.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Standesamt": {
+    "ipa": "ˈʃtandəsˌʔamt",
+    "ex": [
+      {
+        "de": "Sie heiraten am Freitag auf dem Standesamt.",
+        "en": "They are getting married at the registry office on Friday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Geburtsurkunde bekommt man beim Standesamt.",
+        "en": "You get the birth certificate from the registry office.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Stofftier": {
+    "ipa": "ˈʃtɔfˌtiːɐ̯",
+    "ex": [
+      {
+        "de": "Das Stofftier ist ihr liebstes Spielzeug.",
+        "en": "The soft toy is her favourite plaything.",
+        "lvl": "B1"
+      },
+      {
+        "de": "In seinem Bett liegen zehn Stofftiere.",
+        "en": "There are ten soft toys in his bed.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Stoppschild": {
+    "ipa": "ˈʃtɔpˌʃɪlt",
+    "ex": [
+      {
+        "de": "Am Stoppschild muss man ganz anhalten.",
+        "en": "You have to stop completely at the stop sign.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie hat das Stoppschild nicht gesehen.",
+        "en": "She didn't see the stop sign.",
         "lvl": "B1"
       }
     ]
@@ -9571,8 +10066,8 @@
     "def": "The act of changing from one train or bus to another.",
     "ex": [
       {
-        "de": "Sie müssen in Frankfurt umsteigen.",
-        "en": "You have to change trains in Frankfurt.",
+        "de": "Das Umsteigen in Frankfurt dauert zehn Minuten.",
+        "en": "Changing trains in Frankfurt takes ten minutes.",
         "lvl": "B1"
       },
       {
@@ -9651,11 +10146,6 @@
       {
         "de": "Das Unternehmen beschäftigt weltweit dreitausend Mitarbeiter.",
         "en": "The company employs three thousand people worldwide.",
-        "lvl": "B2"
-      },
-      {
-        "de": "Unternehmen Barbarossa",
-        "en": "Operation Barbarossa",
         "lvl": "B2"
       }
     ]
@@ -9764,8 +10254,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Politisch war Frankreich lange Zeit ein Riese, wirtschaftlich aber ein Zwerg, bei den Deutschen verhielt es sich genau umgekehrt.",
-        "en": "Politically France was a giant for a long time, but economically a dwarf, with the Germans it was exactly the other way round.",
+        "de": "Das Verhalten der Tiere hat sich verändert.",
+        "en": "The animals' behaviour has changed.",
         "lvl": "B1"
       }
     ]
@@ -9807,13 +10297,28 @@
       }
     ]
   },
+  "voc:B1:das Verlängerungskabel": {
+    "ipa": "fɛɐ̯ˈlɛŋəʁʊŋsˌkaːbl̩",
+    "ex": [
+      {
+        "de": "Wir brauchen ein Verlängerungskabel für die Lampe.",
+        "en": "We need an extension cable for the lamp.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Verlängerungskabel ist zu kurz.",
+        "en": "The extension cable is too short.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Versprechen": {
     "ipa": "fɛɐ̯ˈʃpʁɛçən",
     "def": "promise (vow)",
     "ex": [
       {
-        "de": "Versprechen Sie?",
-        "en": "Do you promise?",
+        "de": "Er hat sein Versprechen gehalten.",
+        "en": "He kept his promise.",
         "lvl": "B1"
       },
       {
@@ -9994,6 +10499,21 @@
       }
     ]
   },
+  "voc:B1:das Vollkornbrot": {
+    "ipa": "ˈfɔlkɔʁnˌbʁoːt",
+    "ex": [
+      {
+        "de": "Vollkornbrot ist gesünder als Toast.",
+        "en": "Wholemeal bread is healthier than toast.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ein kleines Vollkornbrot, bitte.",
+        "en": "A small wholemeal loaf, please.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Vorbild": {
     "ipa": "ˈfoːɐˌbɪlt",
     "def": "a person others want to be like",
@@ -10077,8 +10597,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Ich war im Wald wandern, als ich das Reh sah.",
-        "en": "I was hiking in the woods when I saw the deer.",
+        "de": "Zum Wandern brauchst du feste Schuhe.",
+        "en": "You need sturdy shoes for hiking.",
         "lvl": "B1"
       }
     ]
@@ -10644,6 +11164,21 @@
       }
     ]
   },
+  "voc:B1:der Abteilungsleiter": {
+    "ipa": "apˈtaɪ̯lʊŋsˌlaɪ̯tɐ",
+    "ex": [
+      {
+        "de": "Der Abteilungsleiter hat den Urlaub genehmigt.",
+        "en": "The head of department has approved the holiday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie sprach mit dem Abteilungsleiter über ihr Gehalt.",
+        "en": "She talked to the head of department about her salary.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Ackerbau": {
     "ipa": "ˈakɐˌbaʊ̯",
     "def": "cultivation of arable land; agriculture (in the stricter sense)",
@@ -10770,6 +11305,21 @@
       {
         "de": "Die Wohnungssuche war ein Albtraum.",
         "en": "The flat hunt was a nightmare.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Altenpfleger": {
+    "ipa": "ˈaltn̩ˌp͡fleːɡɐ",
+    "ex": [
+      {
+        "de": "Der Altenpfleger hilft meiner Oma beim Aufstehen.",
+        "en": "The care worker helps my grandma get up.",
+        "lvl": "B1"
+      },
+      {
+        "de": "In Deutschland fehlen viele Altenpfleger.",
+        "en": "Germany is short of many care workers for the elderly.",
         "lvl": "B1"
       }
     ]
@@ -10969,6 +11519,21 @@
       {
         "de": "Mehr als die Hälfte der Anwohner sind gegen den Plan.",
         "en": "More than half the residents are opposed to the plan.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Apotheker": {
+    "ipa": "apoˈteːkɐ",
+    "ex": [
+      {
+        "de": "Der Apotheker erklärt, wie man die Tabletten nimmt.",
+        "en": "The pharmacist explains how to take the tablets.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Fragen Sie Ihren Arzt oder Apotheker.",
+        "en": "Ask your doctor or pharmacist.",
         "lvl": "B1"
       }
     ]
@@ -11192,6 +11757,21 @@
       }
     ]
   },
+  "voc:B1:der Auflauf": {
+    "ipa": "ˈaʊ̯fˌlaʊ̯f",
+    "ex": [
+      {
+        "de": "Der Auflauf steht noch im Ofen.",
+        "en": "The bake is still in the oven.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Aus den Nudeln von gestern mache ich einen Auflauf.",
+        "en": "I am making a bake out of yesterday's pasta.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Aufruf": {
     "ipa": "ˈaʊ̯fˌʁuːf",
     "def": "A public call asking people to come forward or to act.",
@@ -11266,6 +11846,21 @@
       {
         "de": "Sein Auftritt war lobenswert.",
         "en": "His performance was worthy of praise.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Augenarzt": {
+    "ipa": "ˈaʊ̯ɡn̩ˌʔaːɐ̯t͡st",
+    "ex": [
+      {
+        "de": "Der Augenarzt schaut sich mein linkes Auge an.",
+        "en": "The eye doctor looks at my left eye.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf einen Termin beim Augenarzt wartet man oft Monate.",
+        "en": "You often wait months for an appointment with the eye doctor.",
         "lvl": "B1"
       }
     ]
@@ -11512,6 +12107,21 @@
       }
     ]
   },
+  "voc:B1:der Baumarkt": {
+    "ipa": "ˈbaʊ̯ˌmaʁkt",
+    "ex": [
+      {
+        "de": "Farbe und Schrauben bekommst du im Baumarkt.",
+        "en": "You can get paint and screws at the DIY store.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Baumarkt hat bis acht Uhr offen.",
+        "en": "The DIY store is open until eight.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Bayer": {
     "ipa": "ˈbaɪ̯ɐ",
     "ex": [
@@ -11710,6 +12320,21 @@
       }
     ]
   },
+  "voc:B1:der Berater": {
+    "ipa": "bəˈʁaːtɐ",
+    "ex": [
+      {
+        "de": "Der Berater erklärt uns den Vertrag.",
+        "en": "The adviser explains the contract to us.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie arbeitet als Beraterin, ihr Mann ist auch Berater.",
+        "en": "She works as a consultant, and her husband is a consultant too.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Bereich": {
     "ipa": "bəˈʁaɪ̯ç",
     "def": "area, realm, range, scope",
@@ -11774,13 +12399,13 @@
     "def": "The state of owning something; the property owned.",
     "ex": [
       {
-        "de": "Ich besitze ein Pferd.",
-        "en": "I own a horse.",
+        "de": "Das Haus ist seit Jahren im Besitz der Familie.",
+        "en": "The house has been in the family's possession for years.",
         "lvl": "B1"
       },
       {
-        "de": "Ich besitze kein Pferd.",
-        "en": "I don't own a horse.",
+        "de": "Ihr ganzer Besitz passt in einen Koffer.",
+        "en": "Everything she owns fits into one suitcase.",
         "lvl": "B1"
       }
     ]
@@ -11896,6 +12521,21 @@
       {
         "de": "Der Biber fällt Bäume mit den Zähnen.",
         "en": "The beaver fells trees with its teeth.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Bilderrahmen": {
+    "ipa": "ˈbɪldɐˌʁaːmən",
+    "ex": [
+      {
+        "de": "Der Bilderrahmen ist aus dunklem Holz.",
+        "en": "The picture frame is made of dark wood.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für das Foto suche ich noch einen Bilderrahmen.",
+        "en": "I'm still looking for a picture frame for the photo.",
         "lvl": "B1"
       }
     ]
@@ -12293,6 +12933,21 @@
       }
     ]
   },
+  "voc:B1:der Buntstift": {
+    "ipa": "ˈbʊntˌʃtɪft",
+    "ex": [
+      {
+        "de": "Das Kind malt mit Buntstiften.",
+        "en": "The child is drawing with coloured pencils.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der rote Buntstift ist schon ganz kurz.",
+        "en": "The red pencil is already very short.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Busch": {
     "ipa": "bʊʃ",
     "ex": [
@@ -12389,6 +13044,21 @@
       {
         "de": "Tom trinkt Champagner.",
         "en": "Tom is drinking champagne.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Chili": {
+    "ipa": "ˈtʃiːli",
+    "ex": [
+      {
+        "de": "Pass auf, der Chili ist sehr scharf!",
+        "en": "Watch out, the chilli is very hot!",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ohne Chili schmeckt mir die Soße nicht.",
+        "en": "I don't like the sauce without chilli.",
         "lvl": "B1"
       }
     ]
@@ -12763,6 +13433,21 @@
       }
     ]
   },
+  "voc:B1:der Dosenöffner": {
+    "ipa": "ˈdoːzn̩ˌʔœfnɐ",
+    "ex": [
+      {
+        "de": "Ohne Dosenöffner kriege ich die Dose nicht auf.",
+        "en": "I can't get the tin open without a tin opener.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Beim Camping fehlte uns der Dosenöffner.",
+        "en": "We were missing the tin opener when camping.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Download": {
     "ipa": "ˈdaʊ̯nloʊd",
     "ex": [
@@ -13130,6 +13815,21 @@
       }
     ]
   },
+  "voc:B1:der Eintopf": {
+    "ipa": "ˈaɪ̯nˌtɔp͡f",
+    "ex": [
+      {
+        "de": "Im Winter koche ich oft einen Eintopf.",
+        "en": "In winter I often cook a stew.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Eintopf mit Linsen macht richtig satt.",
+        "en": "The lentil stew really fills you up.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Einwanderer": {
     "ipa": "ˈaɪ̯nˌvandəʁɐ",
     "ex": [
@@ -13224,8 +13924,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Man niest am besten in die Ellenbeuge.",
-        "en": "It's best to sneeze into your elbow.",
+        "de": "Mein Ellenbogen tut seit dem Sturz weh.",
+        "en": "My elbow has hurt since the fall.",
         "lvl": "B2"
       }
     ]
@@ -13362,6 +14062,21 @@
       {
         "de": "Er ist ein Fachmann für Steuerrecht.",
         "en": "He is an expert in tax law.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Fahrradhelm": {
+    "ipa": "ˈfaːɐ̯ʁaːtˌhɛlm",
+    "ex": [
+      {
+        "de": "Setz bitte deinen Fahrradhelm auf.",
+        "en": "Please put your bicycle helmet on.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Fahrradhelm ist mir zu eng.",
+        "en": "The bicycle helmet is too tight for me.",
         "lvl": "B1"
       }
     ]
@@ -13512,6 +14227,21 @@
       }
     ]
   },
+  "voc:B1:der Filzstift": {
+    "ipa": "ˈfɪlt͡sˌʃtɪft",
+    "ex": [
+      {
+        "de": "Schreib den Namen mit Filzstift auf die Tasche.",
+        "en": "Write the name on the bag with a felt-tip pen.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Filzstift ist leider trocken.",
+        "en": "Unfortunately the felt-tip pen has dried out.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Finne": {
     "ipa": "ˈfɪnə",
     "ex": [
@@ -13558,6 +14288,21 @@
       }
     ]
   },
+  "voc:B1:der Flaschenöffner": {
+    "ipa": "ˈflaʃn̩ˌʔœfnɐ",
+    "ex": [
+      {
+        "de": "Hat jemand einen Flaschenöffner dabei?",
+        "en": "Does anyone have a bottle opener with them?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Flaschenöffner hängt am Kühlschrank.",
+        "en": "The bottle opener is hanging on the fridge.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Fleck": {
     "ipa": "flɛk",
     "ex": [
@@ -13569,6 +14314,21 @@
       {
         "de": "Der Fleck geht nicht raus.",
         "en": "The stain won't come out.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Fleischer": {
+    "ipa": "ˈflaɪ̯ʃɐ",
+    "ex": [
+      {
+        "de": "Der Fleischer schneidet das Fleisch in Scheiben.",
+        "en": "The butcher cuts the meat into slices.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Beim Fleischer gibt es heute frische Wurst.",
+        "en": "The butcher has fresh sausage today.",
         "lvl": "B1"
       }
     ]
@@ -13601,6 +14361,21 @@
         "de": "Ein Floh springt erstaunlich weit.",
         "en": "A flea jumps astonishingly far.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:der Flugbegleiter": {
+    "ipa": "ˈfluːkbəˌɡlaɪ̯tɐ",
+    "ex": [
+      {
+        "de": "Der Flugbegleiter bringt uns etwas zu trinken.",
+        "en": "The flight attendant brings us something to drink.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Flugbegleiter erklären, wo die Ausgänge sind.",
+        "en": "The flight attendants explain where the exits are.",
+        "lvl": "B1"
       }
     ]
   },
@@ -13746,6 +14521,21 @@
       {
         "de": "Der Schweizer Franken ist an den Euro gekoppelt.",
         "en": "The Swiss franc is pegged to the euro.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Frauenarzt": {
+    "ipa": "ˈfʁaʊ̯ənˌʔaːɐ̯t͡st",
+    "ex": [
+      {
+        "de": "Sie hat morgen einen Termin beim Frauenarzt.",
+        "en": "She has an appointment with the gynaecologist tomorrow.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Frauenarzt macht einen Ultraschall.",
+        "en": "The gynaecologist is doing an ultrasound.",
         "lvl": "B1"
       }
     ]
@@ -14100,6 +14890,21 @@
       }
     ]
   },
+  "voc:B1:der Gips": {
+    "ipa": "ɡɪps",
+    "ex": [
+      {
+        "de": "Der Gips kommt nächste Woche ab.",
+        "en": "The cast comes off next week.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Alle Freunde haben auf seinen Gips geschrieben.",
+        "en": "All his friends have written on his cast.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Glaube": {
     "ipa": "ˈɡlaʊ̯bə",
     "def": "belief, faith; faith, creed",
@@ -14162,13 +14967,13 @@
     "def": "grasp, reach (act of trying to grab)",
     "ex": [
       {
-        "de": "Sie griff ihn an.",
-        "en": "She attacked him.",
+        "de": "Ein Griff in die Tasche, und der Schlüssel war da.",
+        "en": "One reach into the pocket, and there was the key.",
         "lvl": "B1"
       },
       {
-        "de": "Tom griff Maria an.",
-        "en": "Tom attacked Mary.",
+        "de": "Mit einem schnellen Griff fing sie das Glas auf.",
+        "en": "With a quick grab she caught the glass.",
         "lvl": "B1"
       }
     ]
@@ -14838,6 +15643,21 @@
       }
     ]
   },
+  "voc:B1:der Impfpass": {
+    "ipa": "ˈɪmp͡fˌpas",
+    "ex": [
+      {
+        "de": "Bringen Sie bitte Ihren Impfpass mit.",
+        "en": "Please bring your vaccination record.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Impfpass steht jede Impfung.",
+        "en": "Every vaccination is listed in the vaccination record.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Import": {
     "ipa": "ˌɪmˈpɔʁt",
     "ex": [
@@ -14895,6 +15715,36 @@
       {
         "de": "Die Firma arbeitet mit Influencern.",
         "en": "The company works with influencers.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Ingwer": {
+    "ipa": "ˈɪŋvɐ",
+    "ex": [
+      {
+        "de": "Der Tee mit Ingwer ist scharf und gesund.",
+        "en": "The tea with ginger is spicy and healthy.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Schneid den Ingwer ganz klein.",
+        "en": "Chop the ginger very finely.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Installateur": {
+    "ipa": "ɪnstalaˈtøːɐ̯",
+    "ex": [
+      {
+        "de": "Der Installateur schließt die neue Heizung an.",
+        "en": "The fitter is connecting the new heating.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für das Bad brauchen wir einen Installateur.",
+        "en": "We need a plumber for the bathroom.",
         "lvl": "B1"
       }
     ]
@@ -15105,13 +15955,13 @@
     "def": "A hard effort against an opponent or difficulty.",
     "ex": [
       {
-        "de": "Kämpfe!",
-        "en": "Fight!",
+        "de": "Der Kampf gegen die Krankheit war lang.",
+        "en": "The fight against the illness was long.",
         "lvl": "B1"
       },
       {
-        "de": "Ich kämpfe.",
-        "en": "I'm fighting.",
+        "de": "Nach dem Kampf waren beide Boxer müde.",
+        "en": "After the fight both boxers were tired.",
         "lvl": "B1"
       }
     ]
@@ -15279,6 +16129,21 @@
       }
     ]
   },
+  "voc:B1:der Kindersitz": {
+    "ipa": "ˈkɪndɐˌzɪt͡s",
+    "ex": [
+      {
+        "de": "Im Auto brauchen Kinder einen Kindersitz.",
+        "en": "Children need a child seat in the car.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Kindersitz ist hinten im Auto.",
+        "en": "The child seat is in the back of the car.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Klassiker": {
     "ipa": "ˈklasɪkɐ",
     "def": "classic (an author or work of lasting import, a part of the canon of a genre or field); classic (a joke, situation or occurrence that is considered well-known, typical or relatable)",
@@ -15322,6 +16187,21 @@
       {
         "de": "An der Tür ist ein Kleiderhaken.",
         "en": "There is a coat hook on the door.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Klempner": {
+    "ipa": "ˈklɛmpnɐ",
+    "ex": [
+      {
+        "de": "Der Klempner kommt morgen und repariert das Rohr.",
+        "en": "The plumber is coming tomorrow to repair the pipe.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ruf den Klempner an, das Bad steht unter Wasser!",
+        "en": "Call the plumber, the bathroom is flooded!",
         "lvl": "B1"
       }
     ]
@@ -15478,6 +16358,21 @@
       {
         "de": "In Bayern isst man oft Knödel.",
         "en": "People often eat dumplings in Bavaria.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Kohlrabi": {
+    "ipa": "koːlˈʁaːbi",
+    "ex": [
+      {
+        "de": "Den Kohlrabi kann man roh essen.",
+        "en": "You can eat kohlrabi raw.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich nehme zwei Kohlrabis und einen Salat.",
+        "en": "I'll take two kohlrabis and a lettuce.",
         "lvl": "B1"
       }
     ]
@@ -16133,6 +17028,21 @@
       }
     ]
   },
+  "voc:B1:der Lauch": {
+    "ipa": "laʊ̯x",
+    "ex": [
+      {
+        "de": "Der Lauch kommt mit in die Suppe.",
+        "en": "The leek goes in the soup too.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wasch den Lauch gut, da ist oft Erde drin.",
+        "en": "Wash the leek well, there is often soil in it.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Lautsprecher": {
     "ipa": "ˈlaʊ̯tˌʃpʁɛçɐ",
     "def": "A device that turns electrical signals into sound.",
@@ -16186,6 +17096,21 @@
       {
         "de": "Unsere Firma stellt jedes Jahr drei Lehrlinge ein.",
         "en": "Our company takes on three apprentices every year.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Leiter": {
+    "ipa": "ˈlaɪ̯tɐ",
+    "ex": [
+      {
+        "de": "Sprechen Sie bitte mit dem Leiter der Schule.",
+        "en": "Please talk to the head of the school.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Unser neuer Leiter hört allen zu.",
+        "en": "Our new manager listens to everyone.",
         "lvl": "B1"
       }
     ]
@@ -16297,6 +17222,21 @@
       }
     ]
   },
+  "voc:B1:der Lokführer": {
+    "ipa": "ˈlɔkˌfyːʁɐ",
+    "ex": [
+      {
+        "de": "Die Lokführer streiken seit gestern.",
+        "en": "The train drivers have been on strike since yesterday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Lokführer sah das Signal zu spät.",
+        "en": "The train driver saw the signal too late.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Luxus": {
     "ipa": "ˈlʊksʊs",
     "ex": [
@@ -16359,6 +17299,21 @@
       }
     ]
   },
+  "voc:B1:der Mais": {
+    "ipa": "maɪ̯s",
+    "ex": [
+      {
+        "de": "Im Salat sind Mais und Paprika.",
+        "en": "There is sweetcorn and pepper in the salad.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf dem Feld steht der Mais zwei Meter hoch.",
+        "en": "The maize in the field is two metres high.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Maler": {
     "ipa": "ˈmaːlɐ",
     "def": "agent noun of malen (male or of unspecified gender)",
@@ -16402,6 +17357,21 @@
       {
         "de": "Die Sitzung war ein echter Marathon.",
         "en": "The meeting was a real marathon.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Marienkäfer": {
+    "ipa": "maˈʁiːənˌkɛːfɐ",
+    "ex": [
+      {
+        "de": "Der Marienkäfer hat sieben Punkte.",
+        "en": "The ladybird has seven spots.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ein Marienkäfer sitzt auf deiner Hand.",
+        "en": "There's a ladybird sitting on your hand.",
         "lvl": "B1"
       }
     ]
@@ -16630,6 +17600,21 @@
       }
     ]
   },
+  "voc:B1:der Mixer": {
+    "ipa": "ˈmɪksɐ",
+    "ex": [
+      {
+        "de": "Der Mixer ist ziemlich laut.",
+        "en": "The blender is quite loud.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Gib das Obst mit etwas Milch in den Mixer.",
+        "en": "Put the fruit in the blender with some milk.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Monitor": {
     "ipa": "ˈmoːnitoːɐ̯",
     "ex": [
@@ -16719,6 +17704,51 @@
       }
     ]
   },
+  "voc:B1:der Mückenstich": {
+    "ipa": "ˈmʏkn̩ˌʃtɪç",
+    "ex": [
+      {
+        "de": "Der Mückenstich juckt die ganze Nacht.",
+        "en": "The mosquito bite itches all night.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie hat zehn Mückenstiche am Bein.",
+        "en": "She has ten mosquito bites on her leg.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Müllbeutel": {
+    "ipa": "ˈmʏlˌbɔɪ̯tl̩",
+    "ex": [
+      {
+        "de": "Der Müllbeutel ist voll.",
+        "en": "The bin bag is full.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Nimm bitte den Müllbeutel mit runter.",
+        "en": "Please take the bin bag down with you.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Müllmann": {
+    "ipa": "ˈmʏlˌman",
+    "ex": [
+      {
+        "de": "Der Müllmann leert jeden Montag die Tonnen.",
+        "en": "The bin man empties the bins every Monday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mein kleiner Sohn möchte Müllmann werden.",
+        "en": "My little son wants to become a bin man.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Münchner": {
     "ipa": "ˈmʏnçnɐ",
     "ex": [
@@ -16776,6 +17806,21 @@
       }
     ]
   },
+  "voc:B1:der Nachttisch": {
+    "ipa": "ˈnaxtˌtɪʃ",
+    "ex": [
+      {
+        "de": "Das Handy liegt auf dem Nachttisch.",
+        "en": "The phone is on the bedside table.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf ihrem Nachttisch stehen immer drei Bücher.",
+        "en": "There are always three books on her bedside table.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Nachtzug": {
     "ipa": "ˈnaxtˌt͡suːk",
     "def": "A train that runs overnight, with berths for sleeping.",
@@ -16821,6 +17866,21 @@
         "de": "Sie legte den Kopf in den Nacken.",
         "en": "She tilted her head back.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:der Nagellack": {
+    "ipa": "ˈnaːɡl̩ˌlak",
+    "ex": [
+      {
+        "de": "Sie trägt roten Nagellack.",
+        "en": "She is wearing red nail polish.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Nagellack ist noch nicht trocken.",
+        "en": "The nail polish isn't dry yet.",
+        "lvl": "B1"
       }
     ]
   },
@@ -17084,6 +18144,21 @@
       }
     ]
   },
+  "voc:B1:der Optiker": {
+    "ipa": "ˈɔptɪkɐ",
+    "ex": [
+      {
+        "de": "Beim Optiker kann man die Augen testen lassen.",
+        "en": "You can have your eyes tested at the optician's.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Optiker hat meine Brille repariert.",
+        "en": "The optician repaired my glasses.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Ordner": {
     "ipa": "ˈɔʁdnɐ",
     "def": "a place on a computer where files are kept together",
@@ -17195,6 +18270,21 @@
       {
         "de": "Der Ozean ist hier sehr tief.",
         "en": "The ocean is very deep here.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Paketbote": {
+    "ipa": "paˈkeːtˌboːtə",
+    "ex": [
+      {
+        "de": "Der Paketbote hat das Paket beim Nachbarn abgegeben.",
+        "en": "The courier left the parcel with the neighbour.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Vor Weihnachten haben Paketboten sehr viel zu tun.",
+        "en": "Parcel couriers are very busy before Christmas.",
         "lvl": "B1"
       }
     ]
@@ -17387,6 +18477,21 @@
       {
         "de": "Er arbeitet als Pfleger im Krankenhaus.",
         "en": "He works as a nurse at the hospital.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Physiotherapeut": {
+    "ipa": "fyzi̯oteʁaˈpɔɪ̯t",
+    "ex": [
+      {
+        "de": "Der Physiotherapeut zeigt mir Übungen für den Rücken.",
+        "en": "The physiotherapist shows me exercises for my back.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Nach der Operation ging er zweimal pro Woche zum Physiotherapeuten.",
+        "en": "After the operation he went to the physiotherapist twice a week.",
         "lvl": "B1"
       }
     ]
@@ -17678,6 +18783,21 @@
       }
     ]
   },
+  "voc:B1:der Puderzucker": {
+    "ipa": "ˈpuːdɐˌt͡sʊkɐ",
+    "ex": [
+      {
+        "de": "Auf den Kuchen kommt noch Puderzucker.",
+        "en": "Icing sugar goes on top of the cake.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Puderzucker ist überall in der Küche.",
+        "en": "The icing sugar is all over the kitchen.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Puls": {
     "ipa": "pʊls",
     "def": "The beating of the heart as felt in the arteries.",
@@ -17880,6 +19000,21 @@
       {
         "de": "Unser Rasenmäher ist kaputt.",
         "en": "Our lawnmower is broken.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Rasierer": {
+    "ipa": "ʁaˈziːʁɐ",
+    "ex": [
+      {
+        "de": "Der Rasierer liegt im Bad.",
+        "en": "The razor is in the bathroom.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich brauche neue Klingen für meinen Rasierer.",
+        "en": "I need new blades for my razor.",
         "lvl": "B1"
       }
     ]
@@ -18090,6 +19225,21 @@
       }
     ]
   },
+  "voc:B1:der Rhabarber": {
+    "ipa": "ʁaˈbaʁbɐ",
+    "ex": [
+      {
+        "de": "Aus Rhabarber macht man Kuchen und Saft.",
+        "en": "Cake and juice are made from rhubarb.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Rhabarber braucht viel Zucker.",
+        "en": "The rhubarb needs a lot of sugar.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Riese": {
     "ipa": "ˈʁiːzə",
     "ex": [
@@ -18121,6 +19271,21 @@
       }
     ]
   },
+  "voc:B1:der Rollladen": {
+    "ipa": "ˈʁɔlˌlaːdn̩",
+    "ex": [
+      {
+        "de": "Abends machen wir die Rollläden runter.",
+        "en": "In the evening we pull the shutters down.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Rollladen im Schlafzimmer klemmt.",
+        "en": "The shutter in the bedroom is stuck.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Rollstuhl": {
     "ipa": "ˈʁɔlˌʃtuːl",
     "ex": [
@@ -18136,18 +19301,48 @@
       }
     ]
   },
+  "voc:B1:der Rosenkohl": {
+    "ipa": "ˈʁoːzn̩ˌkoːl",
+    "ex": [
+      {
+        "de": "Im Winter gibt es bei uns oft Rosenkohl.",
+        "en": "In winter we often have Brussels sprouts.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Rosenkohl ist noch zu hart.",
+        "en": "The Brussels sprouts are still too hard.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Rotkohl": {
+    "ipa": "ˈʁoːtˌkoːl",
+    "ex": [
+      {
+        "de": "Zur Ente gibt es Rotkohl und Klöße.",
+        "en": "There is red cabbage and dumplings with the duck.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Rotkohl schmeckt mit einem Apfel noch besser.",
+        "en": "Red cabbage tastes even better with an apple.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Ruf": {
     "ipa": "ʁuːf",
     "def": "A shout or cry; also the opinion people have of someone.",
     "ex": [
       {
-        "de": "Ruf Tom an!",
-        "en": "Call Tom.",
+        "de": "Wir hörten einen lauten Ruf aus dem Wald.",
+        "en": "We heard a loud shout from the woods.",
         "lvl": "B1"
       },
       {
-        "de": "Ruf mich an.",
-        "en": "Call me.",
+        "de": "Das Hotel hat einen guten Ruf.",
+        "en": "The hotel has a good reputation.",
         "lvl": "B1"
       }
     ]
@@ -18358,6 +19553,21 @@
       {
         "de": "Der Sandkasten im Park ist neu.",
         "en": "The sandpit in the park is new.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Schaffner": {
+    "ipa": "ˈʃafnɐ",
+    "ex": [
+      {
+        "de": "Der Schaffner kontrolliert die Fahrkarten.",
+        "en": "The conductor checks the tickets.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Zeigen Sie dem Schaffner bitte Ihren Ausweis.",
+        "en": "Please show the conductor your ID.",
         "lvl": "B1"
       }
     ]
@@ -18641,6 +19851,51 @@
       }
     ]
   },
+  "voc:B1:der Schnittlauch": {
+    "ipa": "ˈʃnɪtˌlaʊ̯x",
+    "ex": [
+      {
+        "de": "Auf dem Ei ist frischer Schnittlauch.",
+        "en": "There are fresh chives on the egg.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Schneide bitte den Schnittlauch für die Suppe.",
+        "en": "Please cut the chives for the soup.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Schnuller": {
+    "ipa": "ˈʃnʊlɐ",
+    "ex": [
+      {
+        "de": "Das Baby sucht seinen Schnuller.",
+        "en": "The baby is looking for its dummy.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ohne Schnuller schläft er nicht ein.",
+        "en": "He doesn't fall asleep without his dummy.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Schraubenzieher": {
+    "ipa": "ˈʃʁaʊ̯bənˌt͡siːɐ",
+    "ex": [
+      {
+        "de": "Gib mir bitte den kleinen Schraubenzieher.",
+        "en": "Please give me the small screwdriver.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mit einem Schraubenzieher ist das schnell repariert.",
+        "en": "With a screwdriver that's quickly repaired.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Schreck": {
     "ipa": "ʃʁɛk",
     "ex": [
@@ -18707,6 +19962,21 @@
       }
     ]
   },
+  "voc:B1:der Schreiner": {
+    "ipa": "ˈʃʁaɪ̯nɐ",
+    "ex": [
+      {
+        "de": "Der Schreiner baut uns einen Tisch.",
+        "en": "The carpenter is building us a table.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mein Onkel ist Schreiner und arbeitet gern mit Holz.",
+        "en": "My uncle is a carpenter and likes working with wood.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Schulabschluss": {
     "ipa": "ˈʃuːlʔapˌʃlʊs",
     "ex": [
@@ -18718,6 +19988,21 @@
       {
         "de": "Ihr Schulabschluss wurde in Deutschland nicht anerkannt.",
         "en": "Her school-leaving qualification was not recognised in Germany.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Schulhof": {
+    "ipa": "ˈʃuːlˌhoːf",
+    "ex": [
+      {
+        "de": "In der Pause spielen alle auf dem Schulhof.",
+        "en": "At break everyone plays in the playground.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Schulhof ist im Sommer ohne Schatten.",
+        "en": "The schoolyard has no shade in summer.",
         "lvl": "B1"
       }
     ]
@@ -18748,6 +20033,21 @@
       {
         "de": "Mein Schwager wohnt in Bonn.",
         "en": "My brother-in-law lives in Bonn.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Schwamm": {
+    "ipa": "ʃvam",
+    "ex": [
+      {
+        "de": "Der Schwamm in der Küche ist alt.",
+        "en": "The sponge in the kitchen is old.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wisch die Tafel bitte mit dem Schwamm ab.",
+        "en": "Please wipe the board with the sponge.",
         "lvl": "B1"
       }
     ]
@@ -19185,6 +20485,21 @@
       }
     ]
   },
+  "voc:B1:der Sonnenbrand": {
+    "ipa": "ˈzɔnənˌbʁant",
+    "ex": [
+      {
+        "de": "Nach dem Tag am Strand hatte er einen Sonnenbrand.",
+        "en": "After the day at the beach he had sunburn.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Gegen den Sonnenbrand hilft eine kühle Creme.",
+        "en": "A cool cream helps against sunburn.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Sonnenschein": {
     "ipa": "ˈzɔnənˌʃaɪ̯n",
     "ex": [
@@ -19247,6 +20562,21 @@
       {
         "de": "Weißer Spargel ist in Deutschland sehr beliebt.",
         "en": "White asparagus is very popular in Germany.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Spatz": {
+    "ipa": "ʃpat͡s",
+    "ex": [
+      {
+        "de": "Der Spatz holt sich ein Stück Brot vom Tisch.",
+        "en": "The sparrow takes a piece of bread from the table.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Café sitzen überall Spatzen.",
+        "en": "There are sparrows everywhere in the café.",
         "lvl": "B1"
       }
     ]
@@ -19724,6 +21054,21 @@
       }
     ]
   },
+  "voc:B1:der Strohhalm": {
+    "ipa": "ˈʃtʁoːˌhalm",
+    "ex": [
+      {
+        "de": "Sie trinkt den Saft mit einem Strohhalm.",
+        "en": "She drinks the juice with a straw.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Strohhalme sind heute oft aus Papier.",
+        "en": "These days straws are often made of paper.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Strom": {
     "ipa": "ʃtʁoːm",
     "ex": [
@@ -19955,18 +21300,33 @@
       }
     ]
   },
+  "voc:B1:der Tampon": {
+    "ipa": "ˈtampɔŋ",
+    "ex": [
+      {
+        "de": "Hast du einen Tampon für mich?",
+        "en": "Do you have a tampon for me?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Tampons gibt es in jeder Drogerie.",
+        "en": "You can get tampons in any drugstore.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Tanz": {
     "ipa": "tan(t)s",
     "def": "A series of movements made to music.",
     "ex": [
       {
-        "de": "Tanz!",
-        "en": "Dance!",
+        "de": "Der Tanz dauert nur drei Minuten.",
+        "en": "The dance lasts only three minutes.",
         "lvl": "B1"
       },
       {
-        "de": "Tanz weiter.",
-        "en": "Keep dancing.",
+        "de": "Darf ich um den nächsten Tanz bitten?",
+        "en": "May I have the next dance?",
         "lvl": "B1"
       }
     ]
@@ -20082,6 +21442,21 @@
         "de": "Der verfallene Tempel zeugt von einer längst versunkenen Kultur.",
         "en": "The crumbling temple bears witness to a long-vanished culture.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:der Teppichboden": {
+    "ipa": "ˈtɛpɪçˌboːdn̩",
+    "ex": [
+      {
+        "de": "Im Schlafzimmer liegt Teppichboden.",
+        "en": "There is fitted carpet in the bedroom.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der alte Teppichboden muss raus.",
+        "en": "The old carpet has to go.",
+        "lvl": "B1"
       }
     ]
   },
@@ -20806,8 +22181,8 @@
     "def": "course (of a border, etc.); course, progress, development",
     "ex": [
       {
-        "de": "Verlauf dich nicht!",
-        "en": "Don't get lost.",
+        "de": "Im Verlauf des Abends wurde es kälter.",
+        "en": "In the course of the evening it got colder.",
         "lvl": "B1"
       },
       {
@@ -21446,6 +22821,36 @@
       }
     ]
   },
+  "voc:B1:der Winterreifen": {
+    "ipa": "ˈvɪntɐˌʁaɪ̯fn̩",
+    "ex": [
+      {
+        "de": "Im Oktober lasse ich die Winterreifen montieren.",
+        "en": "I have the winter tyres fitted in October.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Bei Schnee sind Winterreifen Pflicht.",
+        "en": "Winter tyres are compulsory in snow.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Wochenmarkt": {
+    "ipa": "ˈvɔxn̩ˌmaʁkt",
+    "ex": [
+      {
+        "de": "Samstags ist Wochenmarkt auf dem Platz.",
+        "en": "There is a weekly market in the square on Saturdays.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf dem Wochenmarkt ist das Gemüse frisch.",
+        "en": "The vegetables are fresh at the weekly market.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Wodka": {
     "ipa": "ˈvɔtka",
     "ex": [
@@ -21576,13 +22981,28 @@
       }
     ]
   },
+  "voc:B1:der Wäscheständer": {
+    "ipa": "ˈvɛʃəˌʃtɛndɐ",
+    "ex": [
+      {
+        "de": "Der Wäscheständer steht auf dem Balkon.",
+        "en": "The clothes horse is on the balcony.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Häng die Hemden auf den Wäscheständer.",
+        "en": "Hang the shirts on the clothes horse.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Würfel": {
     "ipa": "ˈvʏʁfl̩",
     "def": "die (game piece)",
     "ex": [
       {
-        "de": "Sie würfelt eine Sechs.",
-        "en": "She rolls a six.",
+        "de": "Sie wirft den Würfel und bekommt eine Sechs.",
+        "en": "She rolls the die and gets a six.",
         "lvl": "B1"
       },
       {
@@ -21604,6 +23024,21 @@
       {
         "de": "Was für ein Zauber ist das?",
         "en": "What kind of sorcery is this?",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Zebrastreifen": {
+    "ipa": "ˈt͡seːbʁaˌʃtʁaɪ̯fn̩",
+    "ex": [
+      {
+        "de": "Am Zebrastreifen müssen Autos halten.",
+        "en": "Cars must stop at the zebra crossing.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Geh bitte über den Zebrastreifen!",
+        "en": "Please use the zebra crossing!",
         "lvl": "B1"
       }
     ]
@@ -21708,6 +23143,21 @@
       {
         "de": "Der Zimmerservice ist rund um die Uhr verfügbar.",
         "en": "Room service is available around the clock.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Zimt": {
+    "ipa": "t͡sɪmt",
+    "ex": [
+      {
+        "de": "Milchreis esse ich am liebsten mit Zimt und Zucker.",
+        "en": "I like rice pudding best with cinnamon and sugar.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Advent riecht die Küche nach Zimt.",
+        "en": "During Advent the kitchen smells of cinnamon.",
         "lvl": "B1"
       }
     ]
@@ -22608,6 +24058,21 @@
       }
     ]
   },
+  "voc:B1:die Amsel": {
+    "ipa": "ˈamzl̩",
+    "ex": [
+      {
+        "de": "Morgens singt eine Amsel vor meinem Fenster.",
+        "en": "In the morning a blackbird sings outside my window.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Amsel hat ein Nest im Busch gebaut.",
+        "en": "The blackbird has built a nest in the bush.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Analyse": {
     "ipa": "anaˈlyːzə",
     "def": "A careful study of something to understand its parts.",
@@ -23099,6 +24564,21 @@
       }
     ]
   },
+  "voc:B1:die Aubergine": {
+    "ipa": "ˌobɛʁˈʒiːnə",
+    "ex": [
+      {
+        "de": "Schneide die Aubergine in dicke Scheiben.",
+        "en": "Cut the aubergine into thick slices.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Auberginen kommen mit Öl in den Ofen.",
+        "en": "The aubergines go into the oven with oil.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Auffahrt": {
     "ipa": "ˈaʊ̯fˌfaːɐ̯t",
     "ex": [
@@ -23553,6 +25033,21 @@
       {
         "de": "Danielle Steel ist die meistverkaufte Autorin der Gegenwart.",
         "en": "Danielle Steel is the bestselling author alive.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Backform": {
+    "ipa": "ˈbakˌfɔʁm",
+    "ex": [
+      {
+        "de": "Der Teig kommt in die Backform.",
+        "en": "The dough goes into the cake tin.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Hast du eine runde Backform?",
+        "en": "Do you have a round cake tin?",
         "lvl": "B1"
       }
     ]
@@ -24229,6 +25724,21 @@
       }
     ]
   },
+  "voc:B1:die Binde": {
+    "ipa": "ˈbɪndə",
+    "ex": [
+      {
+        "de": "In der Tasche sind Binden und Taschentücher.",
+        "en": "There are sanitary towels and tissues in the bag.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Er trägt eine Binde um das Knie.",
+        "en": "He is wearing a bandage around his knee.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Bindung": {
     "ipa": "ˈbɪndʊŋ",
     "def": "bond, attachment; bond",
@@ -24329,6 +25839,21 @@
       }
     ]
   },
+  "voc:B1:die Bratkartoffel": {
+    "ipa": "ˈbʁaːtkaʁˌtɔfl̩",
+    "ex": [
+      {
+        "de": "Zum Schnitzel nehme ich Bratkartoffeln.",
+        "en": "I'll have fried potatoes with the schnitzel.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Gute Bratkartoffeln brauchen Zeit und eine heiße Pfanne.",
+        "en": "Good fried potatoes need time and a hot pan.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Braut": {
     "ipa": "bʁaʊ̯t",
     "def": "bride; a woman taking part in a marriage; a girlfriend, young woman, broad",
@@ -24397,6 +25922,21 @@
       }
     ]
   },
+  "voc:B1:die Brombeere": {
+    "ipa": "ˈbʁɔmˌbeːʁə",
+    "ex": [
+      {
+        "de": "Am Waldrand wachsen Brombeeren.",
+        "en": "Blackberries grow at the edge of the forest.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Diese Brombeere ist noch rot und sauer.",
+        "en": "This blackberry is still red and sour.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Bronze": {
     "ipa": "ˈbrɔ̃sə",
     "def": "A hard brown metal made from copper and tin.",
@@ -24424,6 +25964,21 @@
       {
         "de": "Ich habe mir eine Broschüre über die Stadt mitgenommen.",
         "en": "I took a brochure about the city with me.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Brühe": {
+    "ipa": "ˈbʁyːə",
+    "ex": [
+      {
+        "de": "Die Brühe muss zwei Stunden kochen.",
+        "en": "The broth has to boil for two hours.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Bei einer Erkältung tut heiße Brühe gut.",
+        "en": "Hot broth is good when you have a cold.",
         "lvl": "B1"
       }
     ]
@@ -24814,13 +26369,13 @@
     "def": "The length of time something lasts.",
     "ex": [
       {
-        "de": "Das wird dauern.",
-        "en": "This will take time.",
+        "de": "Die Dauer der Reise hängt vom Verkehr ab.",
+        "en": "The length of the journey depends on the traffic.",
         "lvl": "B1"
       },
       {
-        "de": "Es wird lange dauern.",
-        "en": "It'll take a long time.",
+        "de": "Er bekommt Geld für die Dauer der Ausbildung.",
+        "en": "He gets money for the duration of the training.",
         "lvl": "B1"
       }
     ]
@@ -25764,6 +27319,21 @@
       }
     ]
   },
+  "voc:B1:die Erdnuss": {
+    "ipa": "ˈeːɐ̯tˌnʊs",
+    "ex": [
+      {
+        "de": "Sie ist gegen Erdnüsse allergisch.",
+        "en": "She is allergic to peanuts.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Vogel holt sich eine Erdnuss.",
+        "en": "The bird fetches itself a peanut.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Erfindung": {
     "ipa": "ɛɐ̯ˈfɪndʊŋ",
     "ex": [
@@ -26264,6 +27834,21 @@
       }
     ]
   },
+  "voc:B1:die Fahrschule": {
+    "ipa": "ˈfaːɐ̯ˌʃuːlə",
+    "ex": [
+      {
+        "de": "Sie hat sich in der Fahrschule angemeldet.",
+        "en": "She has registered at the driving school.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Fahrschule kostet fast dreitausend Euro.",
+        "en": "Driving school costs almost three thousand euros.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Fakultät": {
     "ipa": "fakʊlˈtɛːt",
     "def": "factorial",
@@ -26385,6 +27970,21 @@
       {
         "de": "Der Text stammt aus der Feder eines Politikers.",
         "en": "The text was penned by a politician.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Feige": {
+    "ipa": "ˈfaɪ̯ɡə",
+    "ex": [
+      {
+        "de": "Die Feigen kommen aus der Türkei.",
+        "en": "The figs come from Turkey.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Eine frische Feige schmeckt ganz anders als eine getrocknete.",
+        "en": "A fresh fig tastes quite different from a dried one.",
         "lvl": "B1"
       }
     ]
@@ -26655,6 +28255,21 @@
       {
         "de": "Unsere Forderungen sind einfach.",
         "en": "Our demands are simple.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Forelle": {
+    "ipa": "foˈʁɛlə",
+    "ex": [
+      {
+        "de": "Die Forelle kommt frisch aus dem Fluss.",
+        "en": "The trout comes fresh from the river.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich nehme die Forelle mit Kartoffeln.",
+        "en": "I'll have the trout with potatoes.",
         "lvl": "B1"
       }
     ]
@@ -26933,6 +28548,21 @@
       {
         "de": "Eine echte Freundschaft übersteht auch Streit.",
         "en": "A true friendship survives arguments too.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Frikadelle": {
+    "ipa": "fʁikaˈdɛlə",
+    "ex": [
+      {
+        "de": "Zum Mittag gab es Frikadellen mit Kartoffelsalat.",
+        "en": "For lunch there were meatballs with potato salad.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Frikadelle schmeckt auch kalt.",
+        "en": "The meatball tastes good cold too.",
         "lvl": "B1"
       }
     ]
@@ -27217,6 +28847,21 @@
       {
         "de": "Machst du bitte die Gardinen zu?",
         "en": "Could you please close the curtains?",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Garnele": {
+    "ipa": "ɡaʁˈneːlə",
+    "ex": [
+      {
+        "de": "Die Garnelen nur kurz in die Pfanne geben.",
+        "en": "Put the prawns in the pan only briefly.",
+        "lvl": "B1"
+      },
+      {
+        "de": "An jedem Spieß steckt eine Garnele.",
+        "en": "There is a prawn on each skewer.",
         "lvl": "B1"
       }
     ]
@@ -27874,6 +29519,21 @@
       }
     ]
   },
+  "voc:B1:die Grapefruit": {
+    "ipa": "ˈɡʁɛɪ̯pˌfʁuːt",
+    "ex": [
+      {
+        "de": "Die Grapefruit ist mir zu bitter.",
+        "en": "The grapefruit is too bitter for me.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Zum Frühstück isst sie eine halbe Grapefruit.",
+        "en": "She eats half a grapefruit for breakfast.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Gratulation": {
     "ipa": "ɡʁatulaˈt͡si̯oːn",
     "ex": [
@@ -27950,6 +29610,21 @@
       }
     ]
   },
+  "voc:B1:die Haferflocke": {
+    "ipa": "ˈhaːfɐˌflɔkə",
+    "ex": [
+      {
+        "de": "Morgens esse ich Haferflocken mit Milch.",
+        "en": "In the morning I eat porridge oats with milk.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Haferflocken sind billig und gesund.",
+        "en": "Porridge oats are cheap and healthy.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Halbinsel": {
     "ipa": "ˈhalpʔɪnzl",
     "def": "A piece of land almost surrounded by water.",
@@ -27998,6 +29673,21 @@
       }
     ]
   },
+  "voc:B1:die Handbremse": {
+    "ipa": "ˈhantˌbʁɛmzə",
+    "ex": [
+      {
+        "de": "Hast du die Handbremse angezogen?",
+        "en": "Did you put the handbrake on?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Handbremse am Rad ist kaputt.",
+        "en": "The hand brake on the bike is broken.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Hantel": {
     "ipa": "ˈhantl̩",
     "def": "dumbbell, barbell (weight with two disks attached to a bar)",
@@ -28011,6 +29701,21 @@
         "de": "Mit der schweren Hantel trainiert er die Beine.",
         "en": "With the heavy dumbbell he trains his legs.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:die Haselnuss": {
+    "ipa": "ˈhaːzl̩ˌnʊs",
+    "ex": [
+      {
+        "de": "Die Schokolade ist mit ganzen Haselnüssen.",
+        "en": "The chocolate has whole hazelnuts in it.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Eichhörnchen versteckt eine Haselnuss.",
+        "en": "The squirrel is hiding a hazelnut.",
+        "lvl": "B1"
       }
     ]
   },
@@ -28075,18 +29780,33 @@
       }
     ]
   },
+  "voc:B1:die Heidelbeere": {
+    "ipa": "ˈhaɪ̯dl̩ˌbeːʁə",
+    "ex": [
+      {
+        "de": "Heidelbeeren färben die Zunge blau.",
+        "en": "Blueberries turn your tongue blue.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Pfannkuchen mit Heidelbeeren mag jeder.",
+        "en": "Everyone likes pancakes with blueberries.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Heirat": {
     "ipa": "ˈhaɪ̯ˌʁaːt",
     "def": "marrying; marriage; wedding (the act of marrying; the contracting of a marriage)",
     "ex": [
       {
-        "de": "Wir heiraten.",
-        "en": "We're getting married.",
+        "de": "Nach der Heirat zogen sie nach Köln.",
+        "en": "After getting married they moved to Cologne.",
         "lvl": "B1"
       },
       {
-        "de": "Du wirst heiraten.",
-        "en": "You're getting married.",
+        "de": "Ihre Heirat war für alle eine Überraschung.",
+        "en": "Their marriage was a surprise to everyone.",
         "lvl": "B1"
       }
     ]
@@ -28684,6 +30404,21 @@
       }
     ]
   },
+  "voc:B1:die Johannisbeere": {
+    "ipa": "joˈhanɪsˌbeːʁə",
+    "ex": [
+      {
+        "de": "Aus den Johannisbeeren kochen wir Marmelade.",
+        "en": "We make jam from the currants.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Johannisbeere gibt es in Rot und in Schwarz.",
+        "en": "The currant comes in red and in black.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Jugend": {
     "ipa": "ˈjuːɡənt",
     "def": "youth (quality or state of being young; part of life following childhood); youth (young people collectively)",
@@ -28916,6 +30651,21 @@
       }
     ]
   },
+  "voc:B1:die Kichererbse": {
+    "ipa": "ˈkɪçɐˌʔɛʁpsə",
+    "ex": [
+      {
+        "de": "Hummus macht man aus Kichererbsen.",
+        "en": "Hummus is made from chickpeas.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Kichererbsen müssen über Nacht ins Wasser.",
+        "en": "The chickpeas have to go in water overnight.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Kindheit": {
     "ipa": "ˈkɪnthaɪt",
     "def": "the period of a person's life when they are a child",
@@ -28977,8 +30727,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Dies wird klappen.",
-        "en": "This'll work.",
+        "de": "Die Klappe am Briefkasten schließt nicht richtig.",
+        "en": "The flap on the letterbox does not close properly.",
         "lvl": "B1"
       }
     ]
@@ -29015,6 +30765,21 @@
       {
         "de": "Die Klassenarbeit war sehr schwer.",
         "en": "The class test was very difficult.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Klassenfahrt": {
+    "ipa": "ˈklasn̩ˌfaːɐ̯t",
+    "ex": [
+      {
+        "de": "Die Klassenfahrt geht nach Hamburg.",
+        "en": "The school trip is to Hamburg.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für die Klassenfahrt müssen die Eltern hundert Euro bezahlen.",
+        "en": "The parents have to pay a hundred euros for the school trip.",
         "lvl": "B1"
       }
     ]
@@ -29088,13 +30853,13 @@
     "def": "blade (of a weapon or tool); a bladed weapon, sword, saber, etc.",
     "ex": [
       {
-        "de": "Klinge ich verliebt?",
-        "en": "Do I sound in love?",
+        "de": "Die Klinge des Messers ist sehr scharf.",
+        "en": "The blade of the knife is very sharp.",
         "lvl": "B1"
       },
       {
-        "de": "Sie klingen sehr müde.",
-        "en": "You sound very tired.",
+        "de": "Er hat sich an der Klinge geschnitten.",
+        "en": "He cut himself on the blade.",
         "lvl": "B1"
       }
     ]
@@ -29314,6 +31079,21 @@
       }
     ]
   },
+  "voc:B1:die Konditorei": {
+    "ipa": "ˌkɔnditoˈʁaɪ̯",
+    "ex": [
+      {
+        "de": "In der Konditorei gibt es die beste Torte.",
+        "en": "The cake shop has the best gateau.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir treffen uns um drei in der Konditorei.",
+        "en": "We're meeting at three at the cake shop.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Konferenz": {
     "ipa": "ˌkɔnfeˈʁɛnt͡s",
     "def": "A large formal meeting for discussion.",
@@ -29471,6 +31251,21 @@
       }
     ]
   },
+  "voc:B1:die Kosmetik": {
+    "ipa": "kɔsˈmeːtɪk",
+    "ex": [
+      {
+        "de": "Sie gibt viel Geld für Kosmetik aus.",
+        "en": "She spends a lot of money on cosmetics.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kosmetik steht im Supermarkt neben den Zeitschriften.",
+        "en": "Cosmetics are next to the magazines in the supermarket.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Krabbe": {
     "ipa": "ˈkʁabə",
     "def": "A sea animal with a hard shell and claws that walks sideways.",
@@ -29520,6 +31315,21 @@
       {
         "de": "Ohne Krankmeldung darf man nicht zu Hause bleiben.",
         "en": "Without a sick note you can't stay home.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Krankschreibung": {
+    "ipa": "ˈkʁaŋkˌʃʁaɪ̯bʊŋ",
+    "ex": [
+      {
+        "de": "Der Chef braucht die Krankschreibung bis Mittwoch.",
+        "en": "The boss needs the sick note by Wednesday.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Arzt gibt mir eine Krankschreibung für drei Tage.",
+        "en": "The doctor gives me a sick note for three days.",
         "lvl": "B1"
       }
     ]
@@ -29589,6 +31399,21 @@
       {
         "de": "Ich sehe meine Krone.",
         "en": "I see my crown.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Krücke": {
+    "ipa": "ˈkʁʏkə",
+    "ex": [
+      {
+        "de": "Nach dem Unfall ging er an Krücken.",
+        "en": "After the accident he walked on crutches.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mit nur einer Krücke komme ich die Treppe nicht hoch.",
+        "en": "I can't get up the stairs with just one crutch.",
         "lvl": "B1"
       }
     ]
@@ -30104,11 +31929,11 @@
   },
   "voc:B1:die Leiter": {
     "ipa": "ˈlaɪ̯tər",
-    "def": "agent noun of leiten",
+    "def": "A piece of equipment with steps between two long bars, for climbing up to something high.",
     "ex": [
       {
-        "de": "Tom ist der Leiter.",
-        "en": "Tom is the leader.",
+        "de": "Die Leiter steht an der Wand.",
+        "en": "The ladder is standing against the wall.",
         "lvl": "B1"
       },
       {
@@ -30201,6 +32026,21 @@
       }
     ]
   },
+  "voc:B1:die Limette": {
+    "ipa": "liˈmɛtə",
+    "ex": [
+      {
+        "de": "Für das Getränk brauchst du eine Limette.",
+        "en": "You need a lime for the drink.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Limetten sind kleiner als Zitronen.",
+        "en": "Limes are smaller than lemons.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Lippe": {
     "ipa": "ˈlɪpə",
     "def": "One of the two soft edges of the mouth.",
@@ -30264,6 +32104,21 @@
         "de": "Bei hoher Luftfeuchtigkeit fühlt sich die Hitze stärker an.",
         "en": "With high humidity the heat feels stronger.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:die Luftpumpe": {
+    "ipa": "ˈlʊftˌpʊmpə",
+    "ex": [
+      {
+        "de": "Hast du eine Luftpumpe? Mein Reifen ist platt.",
+        "en": "Do you have a pump? My tyre is flat.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Luftpumpe hängt im Keller an der Wand.",
+        "en": "The pump is hanging on the wall in the cellar.",
+        "lvl": "B1"
       }
     ]
   },
@@ -30374,6 +32229,21 @@
         "de": "Nach der zweiten Mahnung kommen Gebühren dazu.",
         "en": "After the second reminder, fees are added.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:die Mango": {
+    "ipa": "ˈmaŋɡo",
+    "ex": [
+      {
+        "de": "Die Mango ist noch nicht reif.",
+        "en": "The mango isn't ripe yet.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich trinke gern Saft aus Mangos.",
+        "en": "I like drinking mango juice.",
+        "lvl": "B1"
       }
     ]
   },
@@ -31132,6 +33002,21 @@
       }
     ]
   },
+  "voc:B1:die Muschel": {
+    "ipa": "ˈmʊʃl̩",
+    "ex": [
+      {
+        "de": "Am Strand sammeln die Kinder Muscheln.",
+        "en": "The children collect shells on the beach.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Eine Muschel, die nicht aufgeht, darf man nicht essen.",
+        "en": "You mustn't eat a mussel that doesn't open.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Musikrichtung": {
     "ipa": "muˈziːkˌʁɪçtʊŋ",
     "def": "a style or type of music",
@@ -31231,6 +33116,21 @@
       {
         "de": "Die Möhre ist gut für die Augen.",
         "en": "The carrot is good for the eyes.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Möwe": {
+    "ipa": "ˈmøːvə",
+    "ex": [
+      {
+        "de": "Eine Möwe hat mein Brötchen geklaut.",
+        "en": "A seagull stole my roll.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am Hafen schreien die Möwen.",
+        "en": "The seagulls are screeching at the harbour.",
         "lvl": "B1"
       }
     ]
@@ -31406,11 +33306,6 @@
         "lvl": "B1"
       },
       {
-        "de": "Über die deutsche Nachkriegsgeschichte sprechen wir.",
-        "en": "We talk about German post-war history.",
-        "lvl": "B1"
-      },
-      {
         "de": "In der Nachkriegszeit wurde viel wieder aufgebaut.",
         "en": "In the post-war period much was rebuilt.",
         "lvl": "B1"
@@ -31429,6 +33324,21 @@
       {
         "de": "Zur Nachspeise gibt es Obstsalat.",
         "en": "For dessert there is fruit salad.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Nagelschere": {
+    "ipa": "ˈnaɡl̩ˌʃeːʁə",
+    "ex": [
+      {
+        "de": "Die Nagelschere darf nicht ins Handgepäck.",
+        "en": "Nail scissors are not allowed in hand luggage.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wo hast du die Nagelschere hingelegt?",
+        "en": "Where did you put the nail scissors?",
         "lvl": "B1"
       }
     ]
@@ -31510,6 +33420,21 @@
         "de": "Lesen Sie den Beipackzettel wegen möglicher Nebenwirkungen.",
         "en": "Read the leaflet because of possible side effects.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:die Nektarine": {
+    "ipa": "nɛktaˈʁiːnə",
+    "ex": [
+      {
+        "de": "Eine Nektarine hat eine glatte Haut.",
+        "en": "A nectarine has a smooth skin.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Nektarinen sind im Sommer am besten.",
+        "en": "Nectarines are best in summer.",
+        "lvl": "B1"
       }
     ]
   },
@@ -31793,6 +33718,21 @@
       }
     ]
   },
+  "voc:B1:die Parkscheibe": {
+    "ipa": "ˈpaʁkˌʃaɪ̯bə",
+    "ex": [
+      {
+        "de": "Hier darf man mit Parkscheibe zwei Stunden parken.",
+        "en": "You can park here for two hours with a parking disc.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Leg die Parkscheibe vorne ins Auto.",
+        "en": "Put the parking disc at the front of the car.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Partei": {
     "ipa": "paʁˈtaɪ̯",
     "def": "political party; party (person, company, or institution) participating in a legal action or contract",
@@ -31878,6 +33818,21 @@
       }
     ]
   },
+  "voc:B1:die Petersilie": {
+    "ipa": "petɐˈziːli̯ə",
+    "ex": [
+      {
+        "de": "Zum Schluss kommt Petersilie auf die Kartoffeln.",
+        "en": "Finally, parsley goes on the potatoes.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Petersilie wächst auf dem Balkon.",
+        "en": "The parsley grows on the balcony.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Petition": {
     "ipa": "petiˈt͡si̯oːn",
     "def": "petition (formal, written request made to a parliament or an official person)",
@@ -31906,6 +33861,21 @@
         "de": "Die Petition wurde im zuständigen Ausschuss beraten.",
         "en": "The petition was discussed in the responsible committee.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:die Pfandflasche": {
+    "ipa": "ˈp͡fantˌflaʃə",
+    "ex": [
+      {
+        "de": "Pfandflaschen kann man im Supermarkt zurückgeben.",
+        "en": "You can return deposit bottles at the supermarket.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für jede Pfandflasche gibt es fünfundzwanzig Cent.",
+        "en": "You get twenty-five cents for every returnable bottle.",
+        "lvl": "B1"
       }
     ]
   },
@@ -32581,6 +34551,21 @@
       }
     ]
   },
+  "voc:B1:die Reinigungskraft": {
+    "ipa": "ˈʁaɪ̯nɪɡʊŋsˌkʁaft",
+    "ex": [
+      {
+        "de": "Die Reinigungskraft kommt jeden Abend ins Büro.",
+        "en": "The cleaner comes to the office every evening.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Hotel sucht zwei Reinigungskräfte.",
+        "en": "The hotel is looking for two cleaners.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Reiseversicherung": {
     "ipa": "ˈʁaɪ̯zəfɛɐ̯ˌzɪçəʁʊŋ",
     "def": "Insurance that covers problems during a trip.",
@@ -32814,6 +34799,21 @@
       }
     ]
   },
+  "voc:B1:die Rosine": {
+    "ipa": "ʁoˈziːnə",
+    "ex": [
+      {
+        "de": "Ich mag keine Rosinen im Kuchen.",
+        "en": "I don't like raisins in cake.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Jede Rosine war einmal eine Traube.",
+        "en": "Every raisin was once a grape.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Rufnummer": {
     "ipa": "ˈʁuːfˌnʊmɐ",
     "ex": [
@@ -32863,6 +34863,21 @@
         "de": "Eine Rundfahrt verschafft einen ersten Überblick über eine fremde Stadt.",
         "en": "A sightseeing tour gives a first overview of an unfamiliar city.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:die Rutsche": {
+    "ipa": "ˈʁʊt͡ʃə",
+    "ex": [
+      {
+        "de": "Die Kinder stehen an der Rutsche an.",
+        "en": "The children are queuing for the slide.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Schwimmbad gibt es eine lange Rutsche.",
+        "en": "There is a long slide at the swimming pool.",
+        "lvl": "B1"
       }
     ]
   },
@@ -33402,6 +35417,21 @@
         "de": "Das Land konnte seine Schulden nicht mehr bedienen.",
         "en": "The country could no longer service its debts.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:die Schultüte": {
+    "ipa": "ˈʃuːlˌtyːtə",
+    "ex": [
+      {
+        "de": "Am ersten Schultag bekommt jedes Kind eine Schultüte.",
+        "en": "On the first day of school every child gets a cone of sweets.",
+        "lvl": "B1"
+      },
+      {
+        "de": "In der Schultüte sind Süßigkeiten und Stifte.",
+        "en": "There are sweets and pens in the school cone.",
+        "lvl": "B1"
       }
     ]
   },
@@ -34719,6 +36749,21 @@
       }
     ]
   },
+  "voc:B1:die Tagesmutter": {
+    "ipa": "ˈtaːɡəsˌmʊtɐ",
+    "ex": [
+      {
+        "de": "Die Tagesmutter passt auf fünf Kinder auf.",
+        "en": "The childminder looks after five children.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir suchen eine Tagesmutter für unseren Sohn.",
+        "en": "We are looking for a childminder for our son.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Tankstelle": {
     "ipa": "ˈtaŋkʃtɛlə",
     "def": "gas station",
@@ -34865,6 +36910,21 @@
       {
         "de": "Die Therme hat auch eine Sauna.",
         "en": "The spa also has a sauna.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Thermoskanne": {
+    "ipa": "ˈtɛʁmɔsˌkanə",
+    "ex": [
+      {
+        "de": "In der Thermoskanne bleibt der Tee lange heiß.",
+        "en": "The tea stays hot for a long time in the thermos flask.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich nehme eine Thermoskanne Kaffee mit.",
+        "en": "I'm taking a flask of coffee with me.",
         "lvl": "B1"
       }
     ]
@@ -35128,6 +37188,21 @@
       }
     ]
   },
+  "voc:B1:die Türklinke": {
+    "ipa": "ˈtyːɐ̯ˌklɪŋkə",
+    "ex": [
+      {
+        "de": "Die Türklinke ist abgebrochen.",
+        "en": "The door handle has broken off.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Kind kommt noch nicht an die Türklinke.",
+        "en": "The child can't reach the door handle yet.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Ukraine": {
     "ipa": "ukʁaˈiːnə",
     "def": "A large country in eastern Europe.",
@@ -35350,6 +37425,21 @@
       {
         "de": "Unsere Untersuchung läuft noch.",
         "en": "Our investigation is ongoing.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Untertasse": {
+    "ipa": "ˈʊntɐˌtasə",
+    "ex": [
+      {
+        "de": "Stell die Tasse bitte auf die Untertasse.",
+        "en": "Please put the cup on the saucer.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf der Untertasse liegt ein kleiner Keks.",
+        "en": "There is a little biscuit on the saucer.",
         "lvl": "B1"
       }
     ]
@@ -36358,6 +38448,21 @@
       }
     ]
   },
+  "voc:B1:die Walnuss": {
+    "ipa": "ˈvalˌnʊs",
+    "ex": [
+      {
+        "de": "Die Walnuss sieht aus wie ein kleines Gehirn.",
+        "en": "The walnut looks like a small brain.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf dem Salat sind Walnüsse.",
+        "en": "There are walnuts on the salad.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Wanduhr": {
     "ipa": "ˈvantʔuːɐ̯",
     "def": "A clock that hangs on a wall.",
@@ -36428,6 +38533,36 @@
         "de": "Vernachlässigte Wartung rächt sich oft zum ungünstigsten Zeitpunkt.",
         "en": "Neglected maintenance takes its toll at the worst moment.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:die Waschküche": {
+    "ipa": "ˈvaʃˌkʏçə",
+    "ex": [
+      {
+        "de": "Die Waschküche ist im Keller.",
+        "en": "The laundry room is in the basement.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Dienstags dürfen wir die Waschküche benutzen.",
+        "en": "We are allowed to use the laundry room on Tuesdays.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Wassermelone": {
+    "ipa": "ˈvasɐmeˌloːnə",
+    "ex": [
+      {
+        "de": "Die Wassermelone wiegt fünf Kilo.",
+        "en": "The watermelon weighs five kilos.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Sommer essen wir jeden Tag Wassermelone.",
+        "en": "In summer we eat watermelon every day.",
+        "lvl": "B1"
       }
     ]
   },
@@ -36956,6 +39091,36 @@
       }
     ]
   },
+  "voc:B1:die Zahnseide": {
+    "ipa": "ˈt͡saːnˌzaɪ̯də",
+    "ex": [
+      {
+        "de": "Benutzen Sie jeden Abend Zahnseide.",
+        "en": "Use dental floss every evening.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Zahnseide liegt neben der Zahnbürste.",
+        "en": "The dental floss is next to the toothbrush.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:die Zahnspange": {
+    "ipa": "ˈt͡saːnˌʃpaŋə",
+    "ex": [
+      {
+        "de": "Meine Tochter bekommt eine Zahnspange.",
+        "en": "My daughter is getting braces.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Mit der Zahnspange konnte er zuerst kaum essen.",
+        "en": "With the braces he could hardly eat at first.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Zange": {
     "ipa": "ˈt͡saŋə",
     "ex": [
@@ -36971,6 +39136,21 @@
       }
     ]
   },
+  "voc:B1:die Zecke": {
+    "ipa": "ˈt͡sɛkə",
+    "ex": [
+      {
+        "de": "Nach dem Spaziergang hatte der Hund eine Zecke.",
+        "en": "After the walk the dog had a tick.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Zecken können Krankheiten übertragen.",
+        "en": "Ticks can transmit diseases.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Zehe": {
     "ipa": "ˈt͡seːə",
     "def": "clove (of garlic and similar plants)",
@@ -36981,7 +39161,7 @@
         "lvl": "B1"
       },
       {
-        "de": "Der große Zeh tut mir weh.",
+        "de": "Die große Zehe tut mir weh.",
         "en": "My big toe hurts.",
         "lvl": "B1"
       }
@@ -40906,8 +43086,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Hat er Sie geschickt?",
-        "en": "Did he send you?",
+        "de": "Sie ist sehr geschickt mit den Händen.",
+        "en": "She is very skilful with her hands.",
         "lvl": "B1"
       }
     ]
@@ -41153,13 +43333,13 @@
     "def": "to grab; to grasp; to grip (something); to grab; to seize; to snatch (in an aggressive way)",
     "ex": [
       {
-        "de": "Greifen wir an!",
-        "en": "Let's attack.",
+        "de": "Das Baby greift nach meiner Brille.",
+        "en": "The baby is reaching for my glasses.",
         "lvl": "B1"
       },
       {
-        "de": "Wir greifen an.",
-        "en": "We'll attack.",
+        "de": "Sie griff zum Telefon und rief die Polizei.",
+        "en": "She grabbed the phone and called the police.",
         "lvl": "B1"
       }
     ]
@@ -41244,6 +43424,21 @@
       {
         "de": "Die Ruhe hat ihr gutgetan.",
         "en": "The rest did her good.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:gähnen": {
+    "ipa": "ˈɡɛːnən",
+    "ex": [
+      {
+        "de": "Sie gähnt schon seit einer Stunde.",
+        "en": "She has been yawning for an hour.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wenn einer gähnt, gähnen bald alle.",
+        "en": "When one person yawns, soon everyone is yawning.",
         "lvl": "B1"
       }
     ]
@@ -41411,13 +43606,13 @@
     "def": "whole; intact; unhurt; safe",
     "ex": [
       {
-        "de": "Die Wunden heilen.",
-        "en": "The wounds are healing.",
+        "de": "Zum Glück ist das Glas heil geblieben.",
+        "en": "Luckily the glass stayed in one piece.",
         "lvl": "B1"
       },
       {
-        "de": "Arzt, heile dich selbst!",
-        "en": "Physician, heal thyself.",
+        "de": "Kommt heil nach Hause!",
+        "en": "Get home safe and sound!",
         "lvl": "B1"
       }
     ]
@@ -43166,6 +45361,21 @@
       }
     ]
   },
+  "voc:B1:krabbeln": {
+    "ipa": "ˈkʁabl̩n",
+    "ex": [
+      {
+        "de": "Das Baby kann schon krabbeln.",
+        "en": "The baby can already crawl.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Eine Spinne krabbelt über die Wand.",
+        "en": "A spider is crawling across the wall.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:krankschreiben": {
     "ipa": "ˈkʁaŋkˌʃʁaɪbn̩",
     "def": "(of a doctor) to certify that someone is unfit to work",
@@ -43304,6 +45514,21 @@
         "de": "Jede Region pflegt ihre eigenen kulinarischen Traditionen.",
         "en": "Every region maintains its own culinary traditions.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:kuscheln": {
+    "ipa": "ˈkʊʃl̩n",
+    "ex": [
+      {
+        "de": "Abends kuscheln die Kinder gern auf dem Sofa.",
+        "en": "In the evening the children like to cuddle on the sofa.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Katze kuschelt mit dem Hund.",
+        "en": "The cat is cuddling with the dog.",
+        "lvl": "B1"
       }
     ]
   },
@@ -43805,6 +46030,21 @@
       {
         "de": "(etwas) von (etwas anderes) lösen",
         "en": "\"to remove (something) from (something else)\"",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:lüften": {
+    "ipa": "ˈlʏftn̩",
+    "ex": [
+      {
+        "de": "Bitte lüften Sie jeden Tag zehn Minuten.",
+        "en": "Please air the room for ten minutes every day.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Hier riecht es, hast du heute schon gelüftet?",
+        "en": "It smells in here, have you aired the room today?",
         "lvl": "B1"
       }
     ]
@@ -44832,6 +47072,21 @@
       }
     ]
   },
+  "voc:B1:nicken": {
+    "ipa": "ˈnɪkn̩",
+    "ex": [
+      {
+        "de": "Er nickte und sagte kein Wort.",
+        "en": "He nodded and didn't say a word.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Alle nicken, aber niemand hat es verstanden.",
+        "en": "Everyone is nodding, but nobody has understood it.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:niedlich": {
     "ipa": "ˈniːtlɪç",
     "def": "Pleasingly small and charming.",
@@ -44860,6 +47115,21 @@
       {
         "de": "Lüge niemals!",
         "en": "Never tell a lie!",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:niesen": {
+    "ipa": "ˈniːzn̩",
+    "ex": [
+      {
+        "de": "Bei Staub muss ich immer niesen.",
+        "en": "Dust always makes me sneeze.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Er hat dreimal geniest.",
+        "en": "He sneezed three times.",
         "lvl": "B1"
       }
     ]
@@ -45118,6 +47388,21 @@
       {
         "de": "Das Bild ist nicht original, sondern eine Kopie.",
         "en": "The picture isn't original but a copy.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:oval": {
+    "ipa": "oˈvaːl",
+    "ex": [
+      {
+        "de": "Der Spiegel ist oval.",
+        "en": "The mirror is oval.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie hat ein ovales Gesicht.",
+        "en": "She has an oval face.",
         "lvl": "B1"
       }
     ]
@@ -45559,8 +47844,8 @@
     "def": "To gain points, or to make a good impression.",
     "ex": [
       {
-        "de": "Tom punktete zweimal.",
-        "en": "Tom scored twice.",
+        "de": "Mit der Idee konnte sie beim Chef punkten.",
+        "en": "She was able to score with her boss with that idea.",
         "lvl": "B1"
       },
       {
@@ -45798,8 +48083,8 @@
         "lvl": "B2"
       },
       {
-        "de": "Die Firma will ihren Papierverbrauch halbieren.",
-        "en": "The company wants to halve its paper consumption.",
+        "de": "Die Firma will ihren Papierverbrauch um die Hälfte reduzieren.",
+        "en": "The company wants to reduce its paper use by half.",
         "lvl": "B2"
       }
     ]
@@ -46002,8 +48287,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Wir reißen das alte Haus ab.",
-        "en": "We are bringing down the old house.",
+        "de": "Das Seil ist gerissen.",
+        "en": "The rope has torn.",
         "lvl": "B1"
       }
     ]
@@ -46269,6 +48554,21 @@
       }
     ]
   },
+  "voc:B1:salzen": {
+    "ipa": "ˈzalt͡sn̩",
+    "ex": [
+      {
+        "de": "Die Kartoffeln erst am Ende salzen.",
+        "en": "Only salt the potatoes at the end.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Er salzt das Essen, bevor er es probiert.",
+        "en": "He salts the food before he tries it.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:salzig": {
     "ipa": "ˈzalt͡sɪç",
     "def": "briny, salty",
@@ -46336,8 +48636,8 @@
     "def": "to switch; to shift gears",
     "ex": [
       {
-        "de": "Schalte es an.",
-        "en": "Turn it on.",
+        "de": "Die Ampel schaltet gleich auf Grün.",
+        "en": "The traffic light is about to switch to green.",
         "lvl": "B1"
       },
       {
@@ -46792,7 +49092,7 @@
   },
   "voc:B1:seit Langem": {
     "ipa": "zaɪ̯t ˈlaŋəm",
-    "def": "schon lange, seit langem, seit langer/längerer Zeit",
+    "def": "Used to say that something started a long time ago and still goes on.",
     "ex": [
       {
         "de": "Wir kennen uns schon seit Langem.",
@@ -47896,8 +50196,8 @@
     "def": "to secure; to guarantee",
     "ex": [
       {
-        "de": "Sichere den Bereich ab.",
-        "en": "Secure the area.",
+        "de": "Zwei Wachen sichern den Eingang.",
+        "en": "Two guards are securing the entrance.",
         "lvl": "B1"
       },
       {
@@ -49110,8 +51410,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Bitte treten Sie ein!",
-        "en": "Please come in!",
+        "de": "Er trat ans Fenster.",
+        "en": "He stepped to the window.",
         "lvl": "B1"
       }
     ]
@@ -49409,6 +51709,21 @@
         "de": "Vor lauter Arbeit kommt man hier fast um.",
         "en": "You almost die from all the work here (colloquial).",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:umrühren": {
+    "ipa": "ˈʊmˌʁyːʁən",
+    "ex": [
+      {
+        "de": "Die Suppe bitte gut umrühren.",
+        "en": "Please stir the soup well.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Man muss die Soße ständig umrühren.",
+        "en": "You have to keep stirring the sauce.",
+        "lvl": "B1"
       }
     ]
   },
@@ -50341,8 +52656,8 @@
     "def": "Making people think something is wrong.",
     "ex": [
       {
-        "de": "Wen verdächtigen Sie?",
-        "en": "Who do you suspect?",
+        "de": "Der Mann kam mir verdächtig vor.",
+        "en": "The man seemed suspicious to me.",
         "lvl": "B1"
       },
       {
@@ -52408,8 +54723,8 @@
     "def": "To hold out against something without giving in.",
     "ex": [
       {
-        "de": "Widerstand ist zwecklos.",
-        "en": "It's useless to try and resist.",
+        "de": "Bei Schokolade kann ich nicht widerstehen.",
+        "en": "I can't resist chocolate.",
         "lvl": "B1"
       },
       {
@@ -52514,13 +54829,13 @@
     "def": "to function, to be effective, to work; to appear, to seem",
     "ex": [
       {
-        "de": "Du wirkst mit.",
-        "en": "You're cooperating.",
+        "de": "Die Tablette wirkt nach einer halben Stunde.",
+        "en": "The tablet takes effect after half an hour.",
         "lvl": "B1"
       },
       {
-        "de": "Ihr wirkt mit.",
-        "en": "You're cooperating.",
+        "de": "Der Tee wirkt bei mir immer.",
+        "en": "The tea always works for me.",
         "lvl": "B1"
       }
     ]
@@ -53041,13 +55356,13 @@
     "def": "Broken into pieces; shattered.",
     "ex": [
       {
-        "de": "Er hat es zerbrochen.",
-        "en": "He broke it.",
+        "de": "Auf dem Boden lag eine zerbrochene Tasse.",
+        "en": "A broken cup lay on the floor.",
         "lvl": "B1"
       },
       {
-        "de": "Wer hat das zerbrochen?",
-        "en": "Who broke this?",
+        "de": "Pass auf die zerbrochenen Gläser auf!",
+        "en": "Watch out for the broken glasses!",
         "lvl": "B1"
       }
     ]
@@ -53588,8 +55903,8 @@
         "lvl": "B2"
       },
       {
-        "de": "Auf ihn kann man sich verlassen – er ist die Zuverlässigkeit in Person.",
-        "en": "You can rely on him – he is reliability personified.",
+        "de": "Ohne zuverlässige Kollegen geht hier nichts.",
+        "en": "Nothing works here without reliable colleagues.",
         "lvl": "C1"
       }
     ]
@@ -53673,8 +55988,8 @@
         "lvl": "B2"
       },
       {
-        "de": "Franz Kafka, Amerika",
-        "en": "They were admiring the play, but you could see they were disappointed.",
+        "de": "Die Wohnung ist zwar klein, aber sehr hell.",
+        "en": "The flat is admittedly small, but very bright.",
         "lvl": "B2"
       }
     ]

@@ -201,6 +201,7 @@ function dupeCheck(cards: Word[]): { errors: Issue[]; warnings: Issue[] } {
   const byId = new Map<string, number>();
   const byLevelTerm = new Map<string, string>();
   const byTerm = new Map<string, string>();
+  const KEPT = new Set(FORM_RULINGS.filter((r) => r.rule === 'keep').map((r) => pairKey(r.form, r.lemma)));
   const byLevelLemma = new Map<string, string>();
   for (const w of cards) {
     byId.set(w.id, (byId.get(w.id) ?? 0) + 1);
@@ -232,6 +233,10 @@ function dupeCheck(cards: Word[]): { errors: Issue[]; warnings: Issue[] } {
     // The net that matters is untouched: `byTerm` above still *errors* on two cards
     // sharing a term at any level, so a genuine duplicate is caught regardless.
     const kl = `${w.level} ${w.pos} ${lemmaKey(w.term)}`;
+    // A pair somebody has ruled two words (`die Leiter`, `der Leiter`) is not warned
+    // about twice: the ruling below already gates it.
+    const twin = byLevelLemma.get(kl);
+    if (twin && KEPT.has(pairKey(w.id, twin))) continue;
     if (byLevelLemma.has(kl)) warnings.push({ id: w.id, msg: `near-duplicate lemma with ${byLevelLemma.get(kl)}` });
     else byLevelLemma.set(kl, w.id);
   }

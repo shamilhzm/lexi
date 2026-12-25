@@ -1,0 +1,94 @@
+[
+ {
+  "id": "voc:B1:die Leiter",
+  "expect": {
+   "def": "agent noun of leiten"
+  },
+  "def": "A piece of equipment with steps between two long bars, for climbing up to something high."
+ },
+ {
+  "id": "voc:A2:silbern",
+  "expect": {
+   "def": "silver (chemical element with the symbol Ag)"
+  },
+  "def": "Having the colour of silver, or made of silver."
+ },
+ {
+  "id": "voc:A2:golden",
+  "expect": {
+   "def": "gold (chemical element, Au)"
+  },
+  "def": "Having the colour of gold, or made of gold."
+ },
+ {
+  "id": "voc:B1:seit Langem",
+  "expect": {
+   "def": "schon lange, seit langem, seit langer/längerer Zeit"
+  },
+  "def": "Used to say that something started a long time ago and still goes on."
+ },
+ {
+  "id": "voc:A2:leid",
+  "expect": {
+   "def": "Causing sorrow; used in phrases like 'es tut mir leid'."
+  },
+  "def": "Used in 'etwas leid sein': to have had enough of something."
+ },
+ {
+  "id": "voc:B1:seit Langem",
+  "expect": {
+   "en": "for a long time",
+   "syn": [
+    "lange",
+    "beileibe",
+    "bei weitem"
+   ]
+  },
+  "syn": [
+   "lange"
+  ],
+  "src": "the listed words belong to another page (Eingabe, längst); read against the card, 2026-12-25"
+ },
+ {
+  "id": "voc:A2:die PIN eingeben",
+  "expect": {
+   "en": "to enter the PIN",
+   "syn": [
+    "Input",
+    "Bittschrift",
+    "Petition"
+   ]
+  },
+  "syn": [],
+  "src": "the listed words belong to another page (Eingabe, längst); read against the card, 2026-12-25"
+ },
+ {
+  "id": "voc:A2:leid",
+  "expect": {
+   "en": "distressing, uncomfortable"
+  },
+  "en": "tired of, sick of (etwas leid sein)"
+ },
+ {
+  "id": "voc:A1:tun",
+  "expect": {
+   "en": "To do."
+  },
+  "en": "to do"
+ },
+ {
+  "id": "voc:B1:die Klappe",
+  "expect": {
+   "en": "flap, every technical or natural implement that is bound in front of something or a body part of someone or a beast to obstruct leakage or immissions in either direction and is removed under preintended conditions."
+  },
+  "en": "flap, lid; (colloquial) mouth"
+ },
+ {
+  "id": "voc:A1:Mir geht es gut",
+  "expect": {
+   "ipa": "ˌɡeːt ˈɡuːt"
+  },
+  "ipa": "miːɐ̯ ˈɡeːt ɛs ˈɡuːt",
+  "src": "de.wiktionary mir, geht, es, gut, composed as the governed cards are"
+ }
+]

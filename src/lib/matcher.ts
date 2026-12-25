@@ -170,7 +170,7 @@ export const FUNCTION_WORDS = new Set<string>([
   'in', 'an', 'auf', 'mit', 'von', 'bei', 'nach', 'aus', 'über', 'unter', 'vor', 'hinter', 'neben',
   'zwischen', 'um', 'durch', 'gegen', 'ohne', 'bis', 'seit', 'während', 'wegen', 'trotz', 'gegenüber',
   'und', 'oder', 'aber', 'denn', 'sondern', 'weil', 'dass', 'ob', 'als', 'wenn', 'damit', 'obwohl',
-  'am', 'im', 'beim', 'zum', 'zur', 'ans', 'ins', 'vom', 'aufs',
+  'am', 'im', 'beim', 'vorm', 'zum', 'zur', 'ans', 'ins', 'vom', 'aufs',
 
   // ---- added 2026-08-11, measured against the telc B1 paper ----------------
   // These were 3.9% of the paper's content tokens and none of them is learnable
@@ -1007,7 +1007,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   }
 
   /** Articles and contractions that cannot stand before a plural noun (rule 4b). */
-  const SINGULAR_ARTICLE = new Set(['das', 'dem', 'vom', 'zum', 'beim', 'im', 'ins', 'am', 'ans', 'aufs',
+  const SINGULAR_ARTICLE = new Set(['das', 'dem', 'vom', 'zum', 'beim', 'vorm', 'im', 'ins', 'am', 'ans', 'aufs',
     'einem', 'keinem', 'meinem', 'deinem', 'seinem', 'ihrem', 'unserem', 'eurem', 'diesem', 'jedem', 'dieses', 'jedes']);
   /** Prepositions without an article in them: a determiner never reaches across one. */
   const PREP_STOP = new Set(['in', 'an', 'auf', 'aus', 'bei', 'mit', 'nach', 'von', 'zu', 'für', 'über', 'unter', 'vor',
@@ -1022,7 +1022,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   {
     const put = (forms: string[], g: string) => { for (const f of forms) DET_GENDER.set(f, g); };
     put(['der'], 'mf'); put(['den'], 'm'); put(['dem', 'des'], 'mn'); put(['die'], 'f'); put(['das'], 'n');
-    put(['im', 'am', 'vom', 'zum', 'beim'], 'mn'); put(['zur'], 'f'); put(['ins', 'ans', 'aufs', 'übers', 'ums', 'durchs', 'fürs'], 'n');
+    put(['im', 'am', 'vom', 'zum', 'beim', 'vorm'], 'mn'); put(['zur'], 'f'); put(['ins', 'ans', 'aufs', 'übers', 'ums', 'durchs', 'fürs'], 'n');
     for (const p of ['ein', 'kein', 'mein', 'dein', 'sein', 'ihr', 'unser', 'euer']) {
       // *unser* and *euer* end in -er already: their -er form is *unserer*, *eurer*.
       const stem = p === 'euer' ? 'eur' : p;
@@ -1364,6 +1364,19 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         const pluralToo = twins.some((t) => pluralForms(t.term, t.plural).some((p) => p.toLowerCase() === lc));
         const one = twins.filter((t) => d.genders.has(t.gender!));
         if (one.length === 1 && !(pluralToo && PLURAL_CAPABLE.has(d.det))) return one[0];
+        // *der* leaves two, except where it opens the sentence: *Der Leiter spricht*
+        // is the subject, and a feminine there would be a dative put first (2026-12-25).
+        const he = twins.filter((t) => t.gender === 'der');
+        if (d.det === 'der' && before[0] === 'der' && he.length === 1) return he[0];
+      }
+      //  The same question where the claim is a plural: *Reisen* went to *die
+      //  Reise* even in *das Reisen* and *beim Reisen*, which are singular and so
+      //  are the noun spelled that way (2026-12-25). With no such noun it is the verb
+      //  used as one: *vorm Fliegen* is not *die Fliege*.
+      const spelled = twins ? undefined : nounHead.get(lc) ?? (verbHeads.has(lc) ? verbIndex.get(lc) : undefined);
+      if (spelled && spelled !== direct && stripArticle(direct.term).toLowerCase() !== lc) {
+        const s = determinerGenders(before);
+        if (s && !PLURAL_CAPABLE.has(s.det) && !s.det.endsWith('en') && s.genders.has(spelled.gender ?? 'das')) return spelled;
       }
     }
     if (direct) return direct;

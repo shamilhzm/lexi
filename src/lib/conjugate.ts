@@ -520,6 +520,8 @@ const SEED_ROOTS = [
   'klären', 'grenzen', 'decken', 'lehnen', 'weisen', 'schränken', 'dämmen',
   'wachen', 'ruhen', 'zünden', 'regen', 'beugen', 'heitern', 'hellen', 'kurbeln',
   'hetzen', 'tönen', 'winken', 'checken', 'probieren',
+  // *aufwärmen*, carded 2026-12-25 without *wärmen*, built «geaufwärmt».
+  'wärmen',
   // Three roots the corpus stopped carding, or never did — added 2026-08-25 when
   // the reflexive drill gate opened and three cards came out unconjugatable:
   // *sich aneignen* built **«aneigne» / «geaneignet»**, *sich abkühlen* and
@@ -659,7 +661,7 @@ const SEPARABLE = [
   // **gedazugehört**, **vorkommte zu**, **dastehte**, **schiefgehte**. A split
   // still needs a known root after the prefix, so `da` does not touch *danken*
   // or *dauern*, and `weh` does not touch *wehren*.
-  'weh', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
+  'weh', 'leid', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
   // Added 2026-11-23, same check, same shape, from the frequency-gap cards:
   // **heimkommte / geheimkommt**, **gepreisgebt**, **bereithaltete**,
   // **bevorstehte**, **gegutmacht**. Split-only, so `preis` leaves *preisen*,
@@ -676,7 +678,7 @@ const SEP_SCAN = [...SEPARABLE].sort((a, b) => b.length - a.length);
 // older ones also mark a verb that *looks* split but has no root as unreliable
 // (*aufräumen* before *räumen* was seeded); for these that test fires on
 // *dauern*, *danken* and *sich wehren*, which are not prefixed at all.
-const SPLIT_ONLY = new Set(['weh', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
+const SPLIT_ONLY = new Set(['weh', 'leid', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
   'heim', 'preis', 'bereit', 'bevor', 'gut']);
 const INSEP_SCAN = [...INSEPARABLE].sort((a, b) => b.length - a.length);
 const STRONG_SCAN = [...new Set([...GATE_PREFIXES, ...SEPARABLE, ...AMBIGUOUS_PREFIXES])].sort((a, b) => b.length - a.length);
