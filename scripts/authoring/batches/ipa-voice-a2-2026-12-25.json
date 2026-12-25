@@ -1,0 +1,434 @@
+[
+  {
+    "id": "voc:A2:der Arbeitgeber",
+    "expect": {
+      "ipa": "ˈaʁbaɪ̯tˌɡeːbɐ"
+    },
+    "ipa": "ˌaʁbaɪ̯tˈɡeːbɐ",
+    "src": "de.wiktionary.org/wiki/Arbeitgeber (the second of its two pronunciations, and what the card's recording says; the card had the first, stressed on *Arbeit*)"
+  },
+  {
+    "id": "voc:A2:der Arbeitnehmer",
+    "expect": {
+      "ipa": "ˈaʁbaɪ̯tˌneːmɐ"
+    },
+    "ipa": "ˌaʁbaɪ̯tˈneːmɐ",
+    "src": "de.wiktionary.org/wiki/Arbeitnehmer (the second of its two pronunciations, and what the card's recording says; the card had the first, stressed on *Arbeit*)"
+  },
+  {
+    "id": "voc:A2:deshalb",
+    "expect": {
+      "ipa": "ˈdɛshalp"
+    },
+    "ipa": "dɛsˈhalp",
+    "src": "de.wiktionary.org/wiki/deshalb (the second of its two pronunciations, and what the card's recording says; the card had the first, stressed on *des*)"
+  },
+  {
+    "id": "voc:A2:der Rosenmontag",
+    "expect": {
+      "ipa": "ˈʁoːzn̩ˌmoːntaːk"
+    },
+    "ipa": "ʁoːzn̩ˈmoːntaːk",
+    "src": "de.wiktionary.org/wiki/Rosenmontag (the first of its two pronunciations, and what the card's recording says; the card had the second, stressed on *Rosen*)"
+  },
+  {
+    "id": "voc:A2:alltäglich",
+    "expect": {
+      "ipa": "ˈaltɛːklɪç"
+    },
+    "ipa": "alˈtɛːklɪç",
+    "src": "de.wiktionary.org/wiki/alltäglich (the first of its two pronunciations, and what the card's recording says; the card had the second, stressed on *all*)"
+  },
+  {
+    "id": "voc:A2:das Kilogramm",
+    "expect": {
+      "ipa": "kiloˈɡʁam"
+    },
+    "ipa": "ˈkiːloɡʁam",
+    "src": "de.wiktionary.org/wiki/Kilogramm (the second of its two pronunciations, and what the card's recording says; the card had the first, stressed on the last syllable)"
+  },
+  {
+    "id": "voc:A2:dorthin",
+    "expect": {
+      "ipa": "dɔʁtˈhɪn"
+    },
+    "ipa": "ˈdɔʁthɪn",
+    "src": "de.wiktionary.org/wiki/dorthin (the first of its two pronunciations, and what the card's recording says; the card stressed only *hin*)"
+  },
+  {
+    "id": "voc:A2:eineinhalb",
+    "expect": {
+      "ipa": "ˈaɪ̯naɪ̯nˌhalp"
+    },
+    "ipa": "aɪ̯nʔaɪ̯nˈhalp",
+    "src": "de.wiktionary.org/wiki/eineinhalb (the second of its two pronunciations, and what the card's recording says; the card had the first, stressed on *ein*)"
+  },
+  {
+    "id": "voc:A2:das Kabarett",
+    "expect": {
+      "ipa": "kabaˈʁɛt"
+    },
+    "ipa": "ˈkabaʁɛt",
+    "src": "de.wiktionary.org/wiki/Kabarett (the second of its three pronunciations, and what the card's recording says; the card had the first, stressed on the last syllable)"
+  },
+  {
+    "id": "voc:A2:der Pkw",
+    "expect": {
+      "ipa": "peːkaːˈveː"
+    },
+    "ipa": "ˈpeːkaveː",
+    "src": "de.wiktionary.org/wiki/Pkw (the first of its two pronunciations, and what the card's recording says; the card had the second, with a long *a* the page does not give)"
+  },
+  {
+    "id": "voc:A2:deswegen",
+    "expect": {
+      "ipa": "ˈdɛsˈveːɡn̩"
+    },
+    "ipa": "ˈdɛsˌveːɡn̩",
+    "src": "de.wiktionary.org/wiki/deswegen (the first of its two pronunciations, and what the card's recording says; the card stressed both parts alike)"
+  },
+  {
+    "id": "voc:A2:der Heiligabend",
+    "expect": {
+      "ipa": "ˈhaɪ̯lɪçˌʔaːbn̩t"
+    },
+    "ipa": "ˌhaɪ̯lɪçˈʔaːbn̩t",
+    "src": "de.wiktionary.org/wiki/Heiligabend (the first of its four pronunciations, and what the card's recording says; the card stressed *heilig*)"
+  },
+  {
+    "id": "voc:A2:der Azubi",
+    "expect": {
+      "ipa": "ˈat͡suˌbiː"
+    },
+    "ipa": "ˈat͡suːbi",
+    "src": "de.wiktionary.org/wiki/Azubi (the third of its three pronunciations, and what the card's recording says; the card gave the last syllable the length and a second stress)"
+  },
+  {
+    "id": "voc:A2:der Artikel",
+    "expect": {
+      "ipa": "a(ʁ)ˈtɪkəl"
+    },
+    "ipa": "ˌaʁˈtiːkl̩",
+    "src": "de.wiktionary.org/wiki/Artikel (the first of its two pronunciations, and what the card's recording says; the card had the second, with a short *i* and an optional *r*)"
+  },
+  {
+    "id": "voc:A2:der Service",
+    "expect": {
+      "ipa": "ˈzœːɐ̯vɪs"
+    },
+    "ipa": "ˈsœːɐ̯vɪs",
+    "src": "de.wiktionary.org/wiki/Service (the first of its six pronunciations, and what the card's recording says; the card began with a [z])"
+  },
+  {
+    "id": "voc:A2:sexy",
+    "expect": {
+      "ipa": "ˈzɛksi"
+    },
+    "ipa": "ˈsɛksi",
+    "src": "de.wiktionary.org/wiki/sexy (the first of its two pronunciations, and what the card's recording says; the card began with a [z])"
+  },
+  {
+    "id": "voc:A2:der Nachbar",
+    "expect": {
+      "ipa": "ˈnaːxbaːɐ̯"
+    },
+    "ipa": "ˈnaxˌbaːɐ̯",
+    "src": "de.wiktionary.org/wiki/Nachbar (its only pronunciation, and what the card's recording says; the card had a long *a* in *Nach*)"
+  },
+  {
+    "id": "voc:A2:das Büfett",
+    "expect": {
+      "ipa": "byˈfeː"
+    },
+    "ipa": "byˈfɛt",
+    "src": "de.wiktionary.org/wiki/Büfett (its only pronunciation, and what the card's recording says; the card had the French ending, without the *t*)"
+  },
+  {
+    "id": "voc:A2:das Frühstücksbüfett",
+    "expect": {
+      "ipa": "ˈfʁyːʃtʏksbyˌfeː"
+    },
+    "ipa": "ˈfʁyːʃtʏksbyˌfɛt",
+    "src": "de.wiktionary.org/wiki/Frühstücksbüfett (its only pronunciation, and what the card's recording says; the card had the French ending, without the *t*)"
+  },
+  {
+    "id": "voc:A2:das Bildungssystem",
+    "expect": {
+      "ipa": "ˈbɪldʊŋsʏsˌteːm"
+    },
+    "ipa": "ˈbɪldʊŋszʏsˌteːm",
+    "src": "de.wiktionary.org/wiki/Bildungssystem (its only pronunciation, and what the card's recording says; the card left out the [z] of *System*)"
+  },
+  {
+    "id": "voc:A2:der Augenoptiker",
+    "expect": {
+      "ipa": "ˈaʊ̯ɡn̩ʔɔpˌtiːkɐ"
+    },
+    "ipa": "ˈaʊ̯ɡn̩ˌʔɔptɪkɐ",
+    "src": "de.wiktionary.org/wiki/Augenoptiker (its only pronunciation, and what the card's recording says; the card stressed the *i*)"
+  },
+  {
+    "id": "voc:A2:großartig",
+    "expect": {
+      "ipa": "ˈɡʁoːsˌʔaʁtɪç"
+    },
+    "ipa": "ˈɡʁoːsˌʔaːɐ̯tɪç",
+    "src": "de.wiktionary.org/wiki/großartig (the first of its two pronunciations, and what the card's recording says; the card had a short *a*)"
+  },
+  {
+    "id": "voc:A2:höchstens",
+    "expect": {
+      "ipa": "ˈhøːçtəns"
+    },
+    "ipa": "ˈhøːçstn̩s",
+    "src": "de.wiktionary.org/wiki/höchstens (the first of its two pronunciations, and what the card's recording says; the card left out an [s])"
+  },
+  {
+    "id": "voc:A2:der Container",
+    "expect": {
+      "ipa": "kɔnˈtɛːnɐ"
+    },
+    "ipa": "kɔnˈteːnɐ",
+    "src": "de.wiktionary.org/wiki/Container (the first of its two pronunciations, and what the card's recording says; the card had an open *e*)"
+  },
+  {
+    "id": "voc:A2:parken",
+    "expect": {
+      "ipa": "paʁkən"
+    },
+    "ipa": "ˈpaʁkn̩",
+    "src": "de.wiktionary.org/wiki/parken (the first of its two pronunciations, and what the card's recording says; the card had no stress)"
+  },
+  {
+    "id": "voc:A2:der Karton",
+    "expect": {
+      "ipa": "karˈtɔ̃"
+    },
+    "ipa": "kaʁˈtɔ̃ː",
+    "src": "de.wiktionary.org/wiki/Karton (the first of its three pronunciations, and what the card's recording says; the card's nasal vowel was short)"
+  },
+  {
+    "id": "voc:A2:der Aktivurlaub",
+    "expect": {
+      "ipa": "akˈtiːfʔʊʁˌlaʊ̯p"
+    },
+    "ipa": "akˈtiːfʔuːɐ̯ˌlaʊ̯p",
+    "src": "de.wiktionary.org/wiki/Aktivurlaub (its only pronunciation, and what the card's recording says; the card had a short *u*)"
+  },
+  {
+    "id": "voc:A2:der Badeurlaub",
+    "expect": {
+      "ipa": "ˈbaːdəʔʊʁˌlaʊ̯p"
+    },
+    "ipa": "ˈbaːdəˌʔuːɐ̯laʊ̯p",
+    "src": "de.wiktionary.org/wiki/Badeurlaub (its only pronunciation, and what the card's recording says; the card had a short *u*)"
+  },
+  {
+    "id": "voc:A2:die Vollpension",
+    "expect": {
+      "ipa": "ˈfɔlpɑ̃ˌzi̯oːn"
+    },
+    "ipa": "ˈfɔlpaŋˌzi̯oːn",
+    "src": "de.wiktionary.org/wiki/Vollpension (its only pronunciation, and what the card's recording says; the card had a nasal vowel)"
+  },
+  {
+    "id": "voc:A2:das Mountainbike",
+    "expect": {
+      "ipa": "ˈmaʊ̯ntn̩ˌbaɪ̯k"
+    },
+    "ipa": "ˈmaʊ̯ntɪnˌbaɪ̯k",
+    "src": "de.wiktionary.org/wiki/Mountainbike (its only pronunciation, and what the card's recording says; the card left out the *i*)"
+  },
+  {
+    "id": "voc:A2:die Voraussetzung",
+    "expect": {
+      "ipa": "ˈfoːɐ̯aʊ̯szɛt͡sʊŋ"
+    },
+    "ipa": "foˈʁaʊ̯szɛt͡sʊŋ",
+    "src": "de.wiktionary.org/wiki/Voraussetzung (its only pronunciation, and what the card's recording says; the card stressed *vor*)"
+  },
+  {
+    "id": "voc:A2:voraussichtlich",
+    "expect": {
+      "ipa": "ˈfoːɐ̯aʊ̯szɪçtlɪç"
+    },
+    "ipa": "foˈʁaʊ̯szɪçtlɪç",
+    "src": "de.wiktionary.org/wiki/voraussichtlich (its only pronunciation, and what the card's recording says; the card stressed *vor*)"
+  },
+  {
+    "id": "voc:A2:der Schnupfen",
+    "expect": {
+      "ipa": "ˌʃnʊpfən"
+    },
+    "ipa": "ˈʃnʊp͡fn̩",
+    "src": "de.wiktionary.org/wiki/Schnupfen (its only pronunciation, and what the card's recording says; the card had no main stress)"
+  },
+  {
+    "id": "voc:A2:anderer",
+    "expect": {
+      "ipa": "ˈandərər"
+    },
+    "ipa": "ˈandəʁɐ",
+    "src": "de.wiktionary.org/wiki/anderer (its only pronunciation, and what the card's recording says; the card ended in an [r])"
+  },
+  {
+    "id": "voc:A2:herum",
+    "expect": {
+      "ipa": "hɛɐ̯ˈʁʊm"
+    },
+    "ipa": "hɛˈʁʊm",
+    "src": "de.wiktionary.org/wiki/herum (its only pronunciation, and what the card's recording says; the card had two *r*s)"
+  },
+  {
+    "id": "voc:A2:die Sängerin",
+    "expect": {
+      "ipa": "ˈzɛŋɡəʁɪn"
+    },
+    "ipa": "ˈzɛŋəʁɪn",
+    "src": "de.wiktionary.org/wiki/Sängerin (its only pronunciation, and what the card's recording says; the card had a [ɡ])"
+  },
+  {
+    "id": "voc:A2:anstatt",
+    "expect": {
+      "ipa": "ʔan.ʼʃtat"
+    },
+    "ipa": "anˈʃtat",
+    "src": "de.wiktionary.org/wiki/anstatt (its only pronunciation, and what the card's recording says; the card's stress was an apostrophe)"
+  },
+  {
+    "id": "voc:A2:sowieso",
+    "expect": {
+      "ipa": "ˈzoːvizo"
+    },
+    "ipa": "zoviˈzoː",
+    "src": "de.wiktionary.org/wiki/sowieso (its only pronunciation, and what the card's recording says; the card stressed *so*)"
+  },
+  {
+    "id": "voc:A2:der Burger",
+    "expect": {
+      "ipa": "ˈbœʁɡɐ"
+    },
+    "ipa": "ˈbœːɐ̯ɡɐ",
+    "src": "de.wiktionary.org/wiki/Burger (its only pronunciation, and what the card's recording says; the card had a short vowel)"
+  },
+  {
+    "id": "voc:A2:furchtbar",
+    "expect": {
+      "ipa": "ˈfuʁçtbaːɐ̯"
+    },
+    "ipa": "ˈfʊʁçtbaːɐ̯",
+    "src": "de.wiktionary.org/wiki/furchtbar (its only pronunciation, and what the card's recording says; the card had a closed *u*)"
+  },
+  {
+    "id": "voc:A2:runter",
+    "expect": {
+      "ipa": "rʊntɐ"
+    },
+    "ipa": "ˈʁʊntɐ",
+    "src": "de.wiktionary.org/wiki/runter (its only pronunciation, and what the card's recording says; the card had no stress)"
+  },
+  {
+    "id": "voc:A2:stören",
+    "expect": {
+      "ipa": "ʃtøːɐ̯n"
+    },
+    "ipa": "ˈʃtøːʁən",
+    "src": "de.wiktionary.org/wiki/stören (its only pronunciation, and what the card's recording says; the card had one syllable)"
+  },
+  {
+    "id": "voc:A2:gucken",
+    "expect": {
+      "ipa": "ˈkʊkən"
+    },
+    "ipa": "ˈɡʊkn̩",
+    "src": "de.wiktionary.org/wiki/gucken (its only pronunciation, and what the card's recording says; the card began with a [k])"
+  },
+  {
+    "id": "voc:A2:die Übersetzung",
+    "expect": {
+      "ipa": "ˌyːbɐˈzɛtsʊŋ(k)"
+    },
+    "ipa": "ˌyːbɐˈzɛt͡sʊŋ",
+    "src": "de.wiktionary.org/wiki/Übersetzung (its only pronunciation, and what the card's recording says; the card ended in an optional [k])"
+  },
+  {
+    "id": "voc:A2:zurückgeben",
+    "expect": {
+      "ipa": "tsuˈʁʏkˌɡeːbm̩"
+    },
+    "ipa": "t͡suˈʁʏkˌɡeːbn̩",
+    "src": "de.wiktionary.org/wiki/zurückgeben (its only pronunciation, and what the card's recording says; the card ended in [bm̩])"
+  },
+  {
+    "id": "voc:A2:mitfahren",
+    "expect": {
+      "ipa": "ˈmɪtfaːɐn̩"
+    },
+    "ipa": "ˈmɪtˌfaːʁən",
+    "src": "de.wiktionary.org/wiki/mitfahren (its only pronunciation, and what the card's recording says; the card had two syllables)"
+  },
+  {
+    "id": "voc:A2:das Nachthemd",
+    "expect": {
+      "ipa": "ˈnaχtˌɛmt"
+    },
+    "ipa": "ˈnaxtˌhɛmt",
+    "src": "de.wiktionary.org/wiki/Nachthemd (its only pronunciation, and what the card's recording says; the card left out the [h])"
+  },
+  {
+    "id": "voc:A2:die Wegbeschreibung",
+    "expect": {
+      "ipa": "veːkbəˈʃʁaɪ̯bʊŋ"
+    },
+    "ipa": "ˈveːkbəˌʃʁaɪ̯bʊŋ",
+    "src": "de.wiktionary.org/wiki/Wegbeschreibung (its only pronunciation, and what the card's recording says; the card stressed *schreib*)"
+  },
+  {
+    "id": "voc:A2:der Hausarzt",
+    "expect": {
+      "ipa": "ˈhaʊsˌaʁtst"
+    },
+    "ipa": "ˈhaʊ̯sˌʔaːɐ̯t͡st",
+    "src": "de.wiktionary.org/wiki/Hausarzt (its only pronunciation, and what the card's recording says; the card had a short *a*)"
+  },
+  {
+    "id": "voc:A2:wecken",
+    "expect": {
+      "ipa": "ˈvɛkŋ̩"
+    },
+    "ipa": "ˈvɛkn̩",
+    "src": "de.wiktionary.org/wiki/wecken (its only pronunciation, and what the card's recording says; the card ended in [ŋ̍])"
+  },
+  {
+    "id": "voc:A2:die Auktion",
+    "expect": {
+      "ipa": "aʊktˈsi̯oːn"
+    },
+    "ipa": "aʊ̯kˈt͡si̯oːn",
+    "src": "de.wiktionary.org/wiki/Auktion (its only pronunciation, and what the card's recording says; the card put the stress inside the [t͡s])"
+  },
+  {
+    "id": "voc:A2:das Sekretariat",
+    "expect": {
+      "ipa": "zekʁetaʁiˈaːt"
+    },
+    "ipa": "zekʁetaˈʁi̯aːt",
+    "src": "de.wiktionary.org/wiki/Sekretariat (its only pronunciation, and what the card's recording says; the card stressed one syllable too late)"
+  },
+  {
+    "id": "voc:A2:recht haben",
+    "expect": {
+      "ipa": "ʁɛçt ˈhaːbn̩"
+    },
+    "ipa": "ˈʁɛçt ˌhaːbn̩",
+    "src": "de.wiktionary.org/wiki/recht_haben (its only pronunciation, and what the card's recording says; the card stressed *haben*)"
+  },
+  {
+    "id": "voc:A2:der Star",
+    "expect": {
+      "ipa": "ʃtaːɐ̯"
+    },
+    "ipa": "staːɐ̯",
+    "src": "de.wiktionary.org/wiki/Star (the first of its two pronunciations, and what the card's recording says; the card had the bird's [ʃt]; *Filmstar* and *Superstar* have [st])"
+  }
+]
