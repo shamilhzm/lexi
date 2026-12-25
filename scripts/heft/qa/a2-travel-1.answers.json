@@ -1,0 +1,418 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-travel-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0719dddcc1": "voc:A1:das Flugzeug",
+  "14d9540164": "voc:A2:der Container",
+  "16e5c07cac": "voc:A2:der Krankenwagen",
+  "2dba4c2b05": "voc:A2:die Grenze",
+  "300f918a25": "voc:A2:der Campingplatz",
+  "3fcc9bf171": "voc:A2:das Verkehrsmittel",
+  "45e85be284": "voc:A2:segeln",
+  "470c076c64": "voc:A2:der Hafen",
+  "4a8c62e015": "voc:A2:das Zelt",
+  "52e49605ad": "voc:A1:der Koffer",
+  "54fd4dfd75": "voc:A2:das Wohnmobil",
+  "616419e37d": "voc:A2:die Jugendherberge",
+  "6a7b70ea48": "voc:A2:das Gleis",
+  "6ff5a27b4b": "voc:A2:die Route",
+  "771c347541": "voc:A2:der Motorradfahrer",
+  "7836911b65": "voc:A1:die Autobahn",
+  "8553c07041": "voc:A2:der Wanderweg",
+  "89721ce161": "voc:A2:die Ausfahrt",
+  "a1a1beaf7b": "voc:A2:das Boot",
+  "a3627e6f23": "voc:A2:der Weg",
+  "abdaed63e4": "voc:A2:der Unfall",
+  "b7a310e5a5": "voc:A2:surfen",
+  "bd98c7ea3a": "voc:A2:der Stau",
+  "c113fe5e8b": "voc:A1:rudern",
+  "c91e327595": "voc:A2:das Schlafzimmer",
+  "d73346193f": "voc:A2:das Hotelzimmer",
+  "e0f73911f2": "voc:A2:der Motorroller",
+  "e74215508e": "voc:A2:packen",
+  "e82571aa34": "voc:A2:landen",
+  "e84fa52314": "voc:A1:das Schiff",
+  "f33e3b50d8": "voc:A1:die Straße",
+  "f7d138db99": "voc:A2:der Wohnwagen",
+  "fc5319f223": "voc:A2:der Abflug"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "14d9540164": {
+     "en": "container",
+     "alt": [
+      "shipping container",
+      "cargo container"
+     ],
+     "de": "der Container"
+    },
+    "300f918a25": {
+     "en": "campsite",
+     "alt": [
+      "camping",
+      "campground"
+     ],
+     "de": "der Campingplatz"
+    },
+    "470c076c64": {
+     "en": "harbour",
+     "alt": [
+      "port",
+      "dock"
+     ],
+     "de": "der Hafen"
+    },
+    "616419e37d": {
+     "en": "youth hostel",
+     "alt": [
+      "hostel",
+      "dormitory"
+     ],
+     "de": "die Jugendherberge"
+    },
+    "8553c07041": {
+     "en": "to hike",
+     "alt": [
+      "hike",
+      "hiking"
+     ],
+     "de": "wandern"
+    },
+    "a1a1beaf7b": {
+     "en": "boat",
+     "alt": [
+      "motorboat",
+      "rowing boat"
+     ],
+     "de": "das Boot"
+    },
+    "d73346193f": {
+     "en": "hotel room",
+     "alt": [
+      "overnight stay",
+      "room"
+     ],
+     "de": "das Hotelzimmer"
+    },
+    "e82571aa34": {
+     "en": "landing",
+     "alt": [
+      "to land",
+      "touchdown"
+     ],
+     "de": "die Landung"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "16e5c07cac": {
+     "en": "ambulance",
+     "alt": [
+      "emergency vehicle",
+      "paramedic van"
+     ],
+     "de": "der Krankenwagen"
+    },
+    "3fcc9bf171": {
+     "en": "public transport",
+     "alt": [
+      "means of transport",
+      "vehicles"
+     ],
+     "de": "das Verkehrsmittel"
+    },
+    "4a8c62e015": {
+     "en": "tent",
+     "alt": [
+      "camping",
+      "campsite"
+     ],
+     "de": "das Zelt"
+    },
+    "6a7b70ea48": {
+     "en": "platform",
+     "alt": [
+      "train station",
+      "track"
+     ],
+     "de": "der Bahnsteig"
+    },
+    "89721ce161": {
+     "en": "exit (motorway)",
+     "alt": [
+      "turn-off",
+      "to turn right"
+     ],
+     "de": "die Ausfahrt"
+    },
+    "abdaed63e4": {
+     "en": "accident",
+     "alt": [
+      "crash",
+      "collision"
+     ],
+     "de": "der Unfall"
+    },
+    "e0f73911f2": {
+     "en": "scooter",
+     "alt": [
+      "moped",
+      "motor scooter"
+     ],
+     "de": "der Motorroller"
+    },
+    "f7d138db99": {
+     "en": "caravan",
+     "alt": [
+      "camper trailer",
+      "trailer"
+     ],
+     "de": "der Wohnwagen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "2dba4c2b05": {
+     "en": "border",
+     "alt": [
+      "border crossing",
+      "barrier"
+     ],
+     "de": "die Grenze"
+    },
+    "45e85be284": {
+     "en": "to sail",
+     "alt": [
+      "sailing boat",
+      "sailor"
+     ],
+     "de": "segeln"
+    },
+    "54fd4dfd75": {
+     "en": "camper van",
+     "alt": [
+      "motorhome",
+      "caravan"
+     ],
+     "de": "das Wohnmobil"
+    },
+    "6ff5a27b4b": {
+     "en": "map",
+     "alt": [
+      "route",
+      "road map"
+     ],
+     "de": "die Landkarte"
+    },
+    "a3627e6f23": {
+     "en": "path",
+     "alt": [
+      "way",
+      "trail"
+     ],
+     "de": "der Weg"
+    },
+    "b7a310e5a5": {
+     "en": "to surf",
+     "alt": [
+      "surfer",
+      "surfing"
+     ],
+     "de": "surfen"
+    },
+    "e74215508e": {
+     "en": "to pack",
+     "alt": [
+      "to pack a suitcase",
+      "suitcase"
+     ],
+     "de": "packen"
+    },
+    "fc5319f223": {
+     "en": "take-off",
+     "alt": [
+      "departure",
+      "airplane"
+     ],
+     "de": "der Abflug"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "771c347541",
+     "B": "e0f73911f2",
+     "reply": {
+      "A": "motorcyclist: someone who rides a motorcycle (der Motorradfahrer)",
+      "B": "motor scooter (der Motorroller)",
+      "confidence": "sure",
+      "why": "A shows a helmeted rider on a motorcycle and B shows a scooter alone."
+     }
+    },
+    "p2": {
+     "A": "a1a1beaf7b",
+     "B": "c113fe5e8b",
+     "reply": {
+      "A": "boat (das Boot)",
+      "B": "to row (rudern)",
+      "confidence": "sure",
+      "why": "B shows a person pulling an oar, while A is just a moored boat."
+     }
+    },
+    "p3": {
+     "A": "45e85be284",
+     "B": "a1a1beaf7b",
+     "reply": {
+      "A": "to sail (segeln)",
+      "B": "boat (das Boot)",
+      "confidence": "sure",
+      "why": "A shows a person sailing a boat with sails, while B is just a moored boat."
+     }
+    },
+    "p4": {
+     "A": "470c076c64",
+     "B": "e84fa52314",
+     "reply": {
+      "A": "harbour, port (der Hafen)",
+      "B": "ship (das Schiff)",
+      "confidence": "sure",
+      "why": "A has a quay and a crane, while B is a single ship at sea."
+     }
+    },
+    "p5": {
+     "A": "e82571aa34",
+     "B": "fc5319f223",
+     "reply": {
+      "A": "to land (landen)",
+      "B": "departure (of a flight), take-off (der Abflug)",
+      "confidence": "sure",
+      "why": "A has a descending arrow and touchdown smoke, while B climbs away from the runway."
+     }
+    },
+    "p6": {
+     "A": "0719dddcc1",
+     "B": "e82571aa34",
+     "reply": {
+      "A": "airplane; aircraft, plane (das Flugzeug)",
+      "B": "to land (landen)",
+      "confidence": "sure",
+      "why": "A is a plane among clouds, while B is touching down on a runway."
+     }
+    },
+    "p7": {
+     "A": "8553c07041",
+     "B": "a3627e6f23",
+     "reply": {
+      "A": "hiking trail (der Wanderweg)",
+      "B": "way, path (der Weg)",
+      "confidence": "sure",
+      "why": "A has a hiker, signposts and mountains, while B is a plain path."
+     }
+    },
+    "p8": {
+     "A": "a3627e6f23",
+     "B": "f33e3b50d8",
+     "reply": {
+      "A": "way, path (der Weg)",
+      "B": "street, road (die Straße)",
+      "confidence": "sure",
+      "why": "A is a winding dirt path and B is a paved road with street lamps."
+     }
+    },
+    "p9": {
+     "A": "7836911b65",
+     "B": "89721ce161",
+     "reply": {
+      "A": "motorway, highway (die Autobahn)",
+      "B": "exit (motorway, driveway) (die Ausfahrt)",
+      "confidence": "sure",
+      "why": "A shows a divided multi-lane road and B shows a slip road branching off with an arrow."
+     }
+    },
+    "p10": {
+     "A": "300f918a25",
+     "B": "4a8c62e015",
+     "reply": {
+      "A": "campsite (der Campingplatz)",
+      "B": "tent (das Zelt)",
+      "confidence": "sure",
+      "why": "A shows several tents, a caravan and a fire, while B is a single tent."
+     }
+    },
+    "p11": {
+     "A": "54fd4dfd75",
+     "B": "f7d138db99",
+     "reply": {
+      "A": "campervan (das Wohnmobil)",
+      "B": "caravan (der Wohnwagen)",
+      "confidence": "sure",
+      "why": "A has its own driver's cab, while B is a towed trailer with a hitch."
+     }
+    },
+    "p12": {
+     "A": "c91e327595",
+     "B": "d73346193f",
+     "reply": {
+      "A": "bedroom (das Schlafzimmer)",
+      "B": "hotel room (das Hotelzimmer)",
+      "confidence": "sure",
+      "why": "B has folded towels, a sweet on the pillow and a door hanger."
+     }
+    },
+    "p13": {
+     "A": "52e49605ad",
+     "B": "e74215508e",
+     "reply": {
+      "A": "suitcase (der Koffer)",
+      "B": "to pack (packen)",
+      "confidence": "sure",
+      "why": "B shows a person putting clothes into a case, while A is just the suitcase."
+     }
+    },
+    "p14": {
+     "A": "2dba4c2b05",
+     "B": "f33e3b50d8",
+     "reply": {
+      "A": "border; limit (die Grenze)",
+      "B": "street, road (die Straße)",
+      "confidence": "sure",
+      "why": "A has a barrier, guard hut and boundary line, while B is a road."
+     }
+    },
+    "p15": {
+     "A": "abdaed63e4",
+     "B": "bd98c7ea3a",
+     "reply": {
+      "A": "accident (der Unfall)",
+      "B": "traffic jam (der Stau)",
+      "confidence": "sure",
+      "why": "A shows two cars colliding and B shows rows of queued cars."
+     }
+    }
+   }
+  }
+ ]
+}

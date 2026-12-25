@@ -1,0 +1,756 @@
+{
+ "chunk": "a2-travel-1",
+ "words": {
+  "voc:A2:das Boot": {
+   "status": "passed",
+   "sha": "a1a1beaf7b",
+   "bytes": 1533,
+   "pencil": "sky",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "a1a1beaf7b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "boat",
+     "alt": [
+      "motorboat",
+      "rowing boat"
+     ],
+     "de": "das Boot",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:rudern",
+     "round": 1,
+     "sha": "a1a1beaf7b",
+     "withSha": "c113fe5e8b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a person pulling an oar, while A is just a moored boat."
+    },
+    {
+     "with": "voc:A2:segeln",
+     "round": 1,
+     "sha": "a1a1beaf7b",
+     "withSha": "45e85be284",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person sailing a boat with sails, while B is just a moored boat."
+    }
+   ]
+  },
+  "voc:A2:segeln": {
+   "status": "passed",
+   "sha": "45e85be284",
+   "bytes": 2275,
+   "pencil": "brown",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "45e85be284",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to sail",
+     "alt": [
+      "sailing boat",
+      "sailor"
+     ],
+     "de": "segeln",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Boot",
+     "round": 1,
+     "sha": "45e85be284",
+     "withSha": "a1a1beaf7b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person sailing a boat with sails, while B is just a moored boat."
+    }
+   ]
+  },
+  "voc:A2:surfen": {
+   "status": "passed",
+   "sha": "b7a310e5a5",
+   "bytes": 2731,
+   "pencil": "sky",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "b7a310e5a5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to surf",
+     "alt": [
+      "surfer",
+      "surfing"
+     ],
+     "de": "surfen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Hafen": {
+   "status": "passed",
+   "sha": "470c076c64",
+   "bytes": 2383,
+   "pencil": "brick",
+   "share": 0.38,
+   "tries": [
+    {
+     "sha": "470c076c64",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "harbour",
+     "alt": [
+      "port",
+      "dock"
+     ],
+     "de": "der Hafen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Schiff",
+     "round": 1,
+     "sha": "470c076c64",
+     "withSha": "e84fa52314",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a quay and a crane, while B is a single ship at sea."
+    }
+   ]
+  },
+  "voc:A2:der Abflug": {
+   "status": "passed",
+   "sha": "fc5319f223",
+   "bytes": 2517,
+   "pencil": "graphite",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "fc5319f223",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "take-off",
+     "alt": [
+      "departure",
+      "airplane"
+     ],
+     "de": "der Abflug",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:landen",
+     "round": 1,
+     "sha": "fc5319f223",
+     "withSha": "e82571aa34",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a descending arrow and touchdown smoke, while B climbs away from the runway."
+    }
+   ]
+  },
+  "voc:A2:landen": {
+   "status": "passed",
+   "sha": "e82571aa34",
+   "bytes": 2948,
+   "pencil": "graphite",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "e82571aa34",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "landing",
+     "alt": [
+      "to land",
+      "touchdown"
+     ],
+     "de": "die Landung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Abflug",
+     "round": 1,
+     "sha": "e82571aa34",
+     "withSha": "fc5319f223",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a descending arrow and touchdown smoke, while B climbs away from the runway."
+    },
+    {
+     "with": "voc:A1:das Flugzeug",
+     "round": 1,
+     "sha": "e82571aa34",
+     "withSha": "0719dddcc1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plane among clouds, while B is touching down on a runway."
+    }
+   ]
+  },
+  "voc:A2:das Gleis": {
+   "status": "passed",
+   "sha": "6a7b70ea48",
+   "bytes": 879,
+   "pencil": "graphite",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "6a7b70ea48",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "platform",
+     "alt": [
+      "train station",
+      "track"
+     ],
+     "de": "der Bahnsteig",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Weg": {
+   "status": "passed",
+   "sha": "a3627e6f23",
+   "bytes": 1398,
+   "pencil": "leaf",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "a3627e6f23",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "path",
+     "alt": [
+      "way",
+      "trail"
+     ],
+     "de": "der Weg",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Wanderweg",
+     "round": 1,
+     "sha": "a3627e6f23",
+     "withSha": "8553c07041",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a hiker, signposts and mountains, while B is a plain path."
+    },
+    {
+     "with": "voc:A1:die Straße",
+     "round": 1,
+     "sha": "a3627e6f23",
+     "withSha": "f33e3b50d8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a winding dirt path and B is a paved road with street lamps."
+    }
+   ]
+  },
+  "voc:A2:der Wanderweg": {
+   "status": "failed",
+   "sha": "8553c07041",
+   "bytes": 3838,
+   "pencil": "leaf",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "8553c07041",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to hike",
+     "alt": [
+      "hike",
+      "hiking"
+     ],
+     "de": "wandern",
+     "pass": false,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Weg",
+     "round": 1,
+     "sha": "8553c07041",
+     "withSha": "a3627e6f23",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a hiker, signposts and mountains, while B is a plain path."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A2:die Route": {
+   "status": "failed",
+   "sha": "6ff5a27b4b",
+   "bytes": 1207,
+   "pencil": "leaf",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "6ff5a27b4b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "map",
+     "alt": [
+      "route",
+      "road map"
+     ],
+     "de": "die Landkarte",
+     "pass": false,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "todo": "redraw it"
+  },
+  "voc:A2:die Grenze": {
+   "status": "passed",
+   "sha": "2dba4c2b05",
+   "bytes": 1578,
+   "pencil": "leaf",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "2dba4c2b05",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "border",
+     "alt": [
+      "border crossing",
+      "barrier"
+     ],
+     "de": "die Grenze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Straße",
+     "round": 1,
+     "sha": "2dba4c2b05",
+     "withSha": "f33e3b50d8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a barrier, guard hut and boundary line, while B is a road."
+    }
+   ]
+  },
+  "voc:A2:die Ausfahrt": {
+   "status": "passed",
+   "sha": "89721ce161",
+   "bytes": 1399,
+   "pencil": "graphite",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "89721ce161",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "exit (motorway)",
+     "alt": [
+      "turn-off",
+      "to turn right"
+     ],
+     "de": "die Ausfahrt",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Autobahn",
+     "round": 1,
+     "sha": "89721ce161",
+     "withSha": "7836911b65",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a divided multi-lane road and B shows a slip road branching off with an arrow."
+    }
+   ]
+  },
+  "voc:A2:das Zelt": {
+   "status": "passed",
+   "sha": "4a8c62e015",
+   "bytes": 877,
+   "pencil": "coral",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "4a8c62e015",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "tent",
+     "alt": [
+      "camping",
+      "campsite"
+     ],
+     "de": "das Zelt",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Campingplatz",
+     "round": 1,
+     "sha": "4a8c62e015",
+     "withSha": "300f918a25",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several tents, a caravan and a fire, while B is a single tent."
+    }
+   ]
+  },
+  "voc:A2:der Campingplatz": {
+   "status": "passed",
+   "sha": "300f918a25",
+   "bytes": 2467,
+   "pencil": "leaf",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "300f918a25",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "campsite",
+     "alt": [
+      "camping",
+      "campground"
+     ],
+     "de": "der Campingplatz",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Zelt",
+     "round": 1,
+     "sha": "300f918a25",
+     "withSha": "4a8c62e015",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several tents, a caravan and a fire, while B is a single tent."
+    }
+   ]
+  },
+  "voc:A2:der Wohnwagen": {
+   "status": "passed",
+   "sha": "f7d138db99",
+   "bytes": 2537,
+   "pencil": "coral",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "f7d138db99",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "caravan",
+     "alt": [
+      "camper trailer",
+      "trailer"
+     ],
+     "de": "der Wohnwagen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Wohnmobil",
+     "round": 1,
+     "sha": "f7d138db99",
+     "withSha": "54fd4dfd75",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has its own driver's cab, while B is a towed trailer with a hitch."
+    }
+   ]
+  },
+  "voc:A2:das Wohnmobil": {
+   "status": "passed",
+   "sha": "54fd4dfd75",
+   "bytes": 2910,
+   "pencil": "sky",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "54fd4dfd75",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "camper van",
+     "alt": [
+      "motorhome",
+      "caravan"
+     ],
+     "de": "das Wohnmobil",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Wohnwagen",
+     "round": 1,
+     "sha": "54fd4dfd75",
+     "withSha": "f7d138db99",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has its own driver's cab, while B is a towed trailer with a hitch."
+    }
+   ]
+  },
+  "voc:A2:das Hotelzimmer": {
+   "status": "passed",
+   "sha": "d73346193f",
+   "bytes": 3253,
+   "pencil": "brown",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "d73346193f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hotel room",
+     "alt": [
+      "overnight stay",
+      "room"
+     ],
+     "de": "das Hotelzimmer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Schlafzimmer",
+     "round": 1,
+     "sha": "d73346193f",
+     "withSha": "c91e327595",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has folded towels, a sweet on the pillow and a door hanger."
+    }
+   ]
+  },
+  "voc:A2:die Jugendherberge": {
+   "status": "passed",
+   "sha": "616419e37d",
+   "bytes": 3764,
+   "pencil": "camel",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "616419e37d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "youth hostel",
+     "alt": [
+      "hostel",
+      "dormitory"
+     ],
+     "de": "die Jugendherberge",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:packen": {
+   "status": "passed",
+   "sha": "e74215508e",
+   "bytes": 3136,
+   "pencil": "coral",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "e74215508e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to pack",
+     "alt": [
+      "to pack a suitcase",
+      "suitcase"
+     ],
+     "de": "packen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Koffer",
+     "round": 1,
+     "sha": "e74215508e",
+     "withSha": "52e49605ad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a person putting clothes into a case, while A is just the suitcase."
+    }
+   ]
+  },
+  "voc:A2:das Verkehrsmittel": {
+   "status": "passed",
+   "sha": "3fcc9bf171",
+   "bytes": 2283,
+   "pencil": "ochre",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "3fcc9bf171",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "public transport",
+     "alt": [
+      "means of transport",
+      "vehicles"
+     ],
+     "de": "das Verkehrsmittel",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Motorroller": {
+   "status": "passed",
+   "sha": "e0f73911f2",
+   "bytes": 2034,
+   "pencil": "sky",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "e0f73911f2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "scooter",
+     "alt": [
+      "moped",
+      "motor scooter"
+     ],
+     "de": "der Motorroller",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Motorradfahrer",
+     "round": 1,
+     "sha": "e0f73911f2",
+     "withSha": "771c347541",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a helmeted rider on a motorcycle and B shows a scooter alone."
+    }
+   ]
+  },
+  "voc:A2:der Krankenwagen": {
+   "status": "passed",
+   "sha": "16e5c07cac",
+   "bytes": 2098,
+   "pencil": "coral",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "16e5c07cac",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ambulance",
+     "alt": [
+      "emergency vehicle",
+      "paramedic van"
+     ],
+     "de": "der Krankenwagen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Unfall": {
+   "status": "passed",
+   "sha": "abdaed63e4",
+   "bytes": 2634,
+   "pencil": "graphite",
+   "share": 0.37,
+   "tries": [
+    {
+     "sha": "abdaed63e4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "accident",
+     "alt": [
+      "crash",
+      "collision"
+     ],
+     "de": "der Unfall",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Stau",
+     "round": 1,
+     "sha": "abdaed63e4",
+     "withSha": "bd98c7ea3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two cars colliding and B shows rows of queued cars."
+    }
+   ]
+  },
+  "voc:A2:der Container": {
+   "status": "passed",
+   "sha": "14d9540164",
+   "bytes": 914,
+   "pencil": "brick",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "14d9540164",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "container",
+     "alt": [
+      "shipping container",
+      "cargo container"
+     ],
+     "de": "der Container",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

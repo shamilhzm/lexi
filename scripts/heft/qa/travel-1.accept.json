@@ -10,7 +10,7 @@
   "voc:A1:die U-Bahn": { "en": ["underground", "subway", "metro", "tube", "underground train", "subway train", "metro train", "underground railway"], "de": ["U-Bahn", "Untergrundbahn", "Metro"] },
   "voc:A1:das Schiff": { "en": ["ship", "passenger ship", "cruise ship", "steamer", "steamship", "ocean liner", "liner", "cruise liner"], "de": ["Schiff", "Passagierschiff", "Kreuzfahrtschiff", "Dampfer", "Dampfschiff"] },
   "voc:A1:das Flugzeug": { "en": ["airplane", "aeroplane", "plane", "aircraft", "airliner", "jet", "passenger plane", "passenger jet", "jet plane", "jetliner"], "de": ["Flugzeug", "Passagierflugzeug", "Verkehrsflugzeug"] },
-  "voc:A1:abfliegen": { "en": ["take off", "takeoff", "take-off", "taking off", "takes off", "lift off", "liftoff", "lift-off", "lifting off", "fly off", "flying off"], "de": ["abfliegen", "Abflug", "Start", "abheben"] },
+  "voc:A1:abfliegen": { "en": ["take off", "takeoff", "take-off", "taking off", "takes off", "lift off", "liftoff", "lift-off", "lifting off", "fly off", "flying off"], "de": ["abfliegen", "Start", "abheben"] },
   "voc:A1:das Zugrestaurant": { "en": ["dining car", "restaurant car", "buffet car", "dining carriage", "diner car", "train restaurant", "restaurant carriage", "dining coach"], "de": ["Zugrestaurant", "Bordrestaurant", "Bordbistro"] },
   "voc:A1:das Autohaus": { "en": ["car dealership", "dealership", "car showroom", "showroom", "car dealer", "car dealer's", "auto dealership", "car salesroom", "auto showroom"], "de": ["Autohaus", "Autohändler", "Ausstellungsraum"] },
   "voc:A1:die Autobahn": { "en": ["motorway", "highway", "freeway", "autobahn", "expressway", "interstate", "dual carriageway", "divided highway"], "de": ["Autobahn", "Schnellstraße"] },
