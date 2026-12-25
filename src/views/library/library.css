@@ -42,7 +42,18 @@
 .spine::before { top: 6px; }
 .spine::after { bottom: 34px; }
 .spine-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-height: 0; flex: 1; text-align: left; }
-/* The library's own label at the foot of a spine: how far in the bookmark is. */
+/* A long title takes two lines, as on a real spine: one line cut four of eighteen short. */
+.spine-long { white-space: normal; font-size: 11px; line-height: 1.12; display: flex; flex-direction: column; justify-content: center; }
+/* A bookmark in a book that is open somewhere. */
+.ribbon {
+  position: absolute;
+  top: -9px; right: 5px;
+  width: 8px; height: 24px;
+  background: var(--color-key);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+}
+/* The library's own label at the foot of a spine: the words a reader at this level has
+   met, of a hundred, or a tick on a book that is finished. */
 .spine-label {
   writing-mode: horizontal-tb;
   flex: none;

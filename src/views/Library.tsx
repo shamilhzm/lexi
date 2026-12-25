@@ -27,7 +27,11 @@ const CLOTH: Record<string, string> = {
   Kinderbuch: 'cloth-kinderbuch', Essay: 'cloth-sach', Sachbuch: 'cloth-sach',
 };
 /** A spine as tall as its book is long, between a pamphlet and *Effi Briest*. */
-const tall = (b: ShelfBook) => Math.round(118 + 62 * Math.min(1, Math.log2(b.pages / 8) / Math.log2(330 / 8)));
+const tall = (b: ShelfBook) => Math.round(140 + 46 * Math.min(1, Math.log2(b.pages / 8) / Math.log2(330 / 8)));
+
+/** Two pamphlets whose titles are longer than they are; the card has them in full. */
+const SPINE: Record<string, string> = { 'Über die Relativitätstheorie': 'Relativitäts\u00adtheorie', 'Eine Schwierigkeit der Psychoanalyse': 'Psychoanalyse' };
+const onSpine = (b: ShelfBook) => SPINE[b.title] ?? b.title;
 
 /** Who wrote it, as a library card files it. */
 const filed = (author: string) => {
@@ -67,6 +71,7 @@ export default function Library({ book, onBook, onBack }: {
       <p className="text-dim text-sm max-w-[60ch] text-pretty">
         Eighteen German books, a page at a time, every word one tap from its meaning.
         {li < 3 && ' Most readers start around B2.'}
+        {' '}The number on a spine is how many of every hundred words somebody at {ALL_LEVELS[Math.max(li, 3)]} has met.
       </p>
       <div className="mt-5 flex flex-col gap-6">
         {boards.map((row, r) => (
@@ -78,9 +83,10 @@ export default function Library({ book, onBook, onBack }: {
                   <button key={b.id} aria-pressed={b.id === sel.id} onClick={() => setPicked(b.id)}
                     aria-label={`${b.title}, ${b.author}`} className={`spine ${CLOTH[b.kind] ?? 'cloth-sach'}`}
                     style={{ height: tall(b), flexGrow: 1 + Math.min(1.2, b.pages / 220) }}>
-                    <span lang="de" translate="no" className="spine-title">{b.title}</span>
+                    <span lang="de" translate="no" className={`spine-title ${onSpine(b).length > 14 ? 'spine-long' : ''}`}>{onSpine(b)}</span>
+                    {done > 0 && done < b.pages && <span aria-hidden className="ribbon" />}
                     <span aria-hidden className="spine-label">
-                      {done >= b.pages ? '✓' : done > 0 ? `${Math.max(1, Math.round((done / b.pages) * 100))}` : b.reach[Math.max(li, 3)]}
+                      {done >= b.pages ? '✓' : b.reach[Math.max(li, 3)]}
                     </span>
                   </button>
                 );
