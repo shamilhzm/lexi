@@ -836,6 +836,17 @@ The rules the feed does own:
 
 ## 8a. Five destinations, and the first one is a feed
 
+> **Changed 2026-12-25.** Üben has a third part, **Plan** (`#/plan`): *Heute | Kurs | Plan*.
+> The session asks what is due, the course what comes next, and the plan what a date asks of
+> a day. The switch keeps its place and its rules. The **Bibliothek** (`#/bibliothek`) is a
+> page of the course, opened from a band under its units and from the plan's *Lesen*.
+> Three new materials, all of them things in a school bag: **cloth spines** on a board (one
+> cloth a kind of book, the same in both themes; the label on a spine has one meaning, the
+> words a reader has met in every hundred; an open book carries a yellow ribbon), the
+> **ruler** that measures the way to a level, and the **practice sheet**, squared paper with
+> a number in the red margin, where a slip is struck out in red pen and the right word stands
+> beside it in the highlighter. Their CSS is lazy, with their views.
+
 > **Changed 2026-11-27.** Still five doors, and two of them changed shape. **Üben has two
 > halves**: *Heute*, the session the scheduler builds, and *Kurs*, the course
 > (`#/kurs/<level>`). Üben now answers two questions: *test me on what I've met* and

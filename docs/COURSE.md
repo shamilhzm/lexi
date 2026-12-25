@@ -1,17 +1,19 @@
 # The course — A1 → C2
 
-*Built 2026-11-19 as a path of films. Made a place to stay on 2026-11-28.*
+*Built 2026-11-19 as a path of films. Made a place to stay on 2026-11-28. Practice sheets
+added on 2026-12-25.*
 
 Lexi's course is **66 units**: ten at each level from A1 to B2, eighteen at C1 and eight
-at C2. Every one of the corpus's **11,739 cards** is taught in exactly one of them, at
+at C2. Every one of the corpus's **13,497 cards** is taught in exactly one of them, at
 its own level. Until 2026-11-28 a unit taught about 24 cards, its film's and its
 sectors' commonest, and the course reached 1,220 of them, about a tenth. A unit is a
-**situation** (*Beim Arzt*, *Recht und Verträge*) and five parts, in the order a good
+**situation** (*Beim Arzt*, *Recht und Verträge*) and six parts, in the order a good
 lesson runs them:
 
 | Part | What it is | Strand (Nation 2013) | What it writes |
 |---|---|---|---|
 | **Film** | Two minutes, learner-paced: one idea about German that the situation needs | language-focused | the seen-mark |
+| **Übung** *(2026-12-25)* | A practice sheet on the film's idea: eight to ten items to choose, write or put in order, a reason under each, the wrong ones done again | language-focused | the best first pass (`lexi.kurs.v1`), never FSRS |
 | **Kapitel** | A chapter of the serial, at the unit's level, set in its situation | meaning-focused input | the read-mark (`lexi.kurs.v1`) |
 | **Lektionen** | Every card of the unit, at most twelve to a lesson, each an Üben session | language-focused, then spaced | **FSRS**, the only part that does |
 | **Schreiben** | A task set in the situation, with phrases to build it from and the unit's words | meaning-focused output | the journal (`kurs:<unit>`) |
@@ -20,13 +22,13 @@ lesson runs them:
 The unit page's one yellow button is always the next part for this learner, so someone
 who sits down for three hours can keep pressing it. Nothing is locked: every part of
 every unit opens in any order. By the app's own estimate (`unitMinutes`: the film, the
-chapter at a reading pace for the level, a first sitting of every lesson, fifteen
-minutes of writing, and the test), the first pass through the course takes about **85
-hours**: A1 10, A2 13, B1 19, B2 15, C1 22, C2 5. The reviews the lessons create come
+practice sheet, the chapter at a reading pace for the level, a first sitting of every
+lesson, fifteen minutes of writing, and the test), the first pass through the course takes
+about **99 hours** (2026-12-25): A1 11, A2 14, B1 20, B2 17, C1 31, C2 6. The reviews the lessons create come
 back in *Heute* after that, and they are the other half of every day.
 
 It lives in Üben (`#/kurs/<level>`, a unit at `#/kurs/<level>/<unit>`), beside the
-day's session: *Heute | Kurs*. A unit is study with a direction, and study is Üben's
+day's session and the plan: *Heute | Kurs | Plan*. A unit is study with a direction, and study is Üben's
 question. It lived under Themen from 2026-11-19 to 2026-11-27, and `#/words/kurs/<level>`
 still lands. Üben's empty state and the session recap show a band pointing at your next
 unit; Fortschritt's level card links to your level's course. The why is in
@@ -41,6 +43,7 @@ moves into Üben* and *The course becomes a place to stay*.
 - [How a unit gets its words](#how-a-unit-gets-its-words)
 - [The course index](#the-course-index)
 - [Writing a film](#writing-a-film)
+- [Writing a practice sheet](#writing-a-practice-sheet)
 - [The plan](#the-plan)
 
 *Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
@@ -238,6 +241,7 @@ kinds (`src/films/types.ts`):
 | `chart` | A small bar chart and the sentence for it | Written |
 | `shift` | German beside English, one sound correspondence marked in both (z ↔ t) | `transfer.json`: the English word, the marks and the count |
 | `suffix` | German beside English, one Latinate ending marked in both (-ität ↔ -ity) | `suffixPairs` in `films/measure.ts`: the card's own gloss word, and the count of every such pair |
+| `laut` | A card, the letters in question and the sound they make *(2026-12-25)* | The card's own IPA; the English comparison is written |
 | `outro` | The hand-off to the unit's words | — |
 
 **The contract** (`src/films/films.test.ts`, which fails the suite if any breaks): every
@@ -249,16 +253,27 @@ included; choices are answerable; a film opens with a title, closes with an outr
 has 5–10 beats; the player imports nothing from the store but `markFilmSeen`.
 
 **A prelude** is a film with no unit, shown before a level's unit 1 (`PRELUDES` in
-`data/course.ts`). A1 has one, *Was du schon kannst*: the German an English speaker
-already owns, which explains how to read every unit after it and so belongs to none.
-It has no words and no session, and no unit counts it. C1 has the
-second, *Das Latein, das du liest*: many of its new words are Latin and French, which
+`data/course.ts`). A1 has two. *Was du schon kannst* is the German an English speaker
+already owns; *Wie man es spricht* *(2026-12-25)* is what German letters sound like, read
+off the cards' IPA. Both explain how to read every unit after them and so belong to none:
+they have no words and no session, and no unit counts them. C1 has the
+third, *Das Latein, das du liest*: many of its new words are Latin and French, which
 Wiktionary does not call English relatives, so it reads them by their endings instead.
 
-**Before adding one:** link it from its unit (`film:` in `data/course.ts`), run
+**Before adding a film:** link it from its unit (`film:` in `data/course.ts`), run
 `node scripts/course-index.ts --write` and `npm test`, then **play it on the iPhone
 simulator** — three layout defects in the first films (wrapped pairs overlapping,
 *Weiter* under the tab bar, a tap freezing the slide-in) were found that way.
+
+## Writing a practice sheet
+
+One file a level in `src/data/uebungen/`, one sheet a unit, in the text format described at
+the top of `src/lib/uebung.ts`. `src/uebungen.test.ts` is the contract: every unit has a
+sheet of eight to ten items; each sheet's own answers are accepted and its wrong options
+are not; every accepted order uses the same pieces; a noun's article agrees with its card;
+and nine words in ten are at the unit's level or below. Two things no test can see, so
+read for them: a second option that is also correct German, and an order that is possible
+and not listed.
 
 ## The plan
 

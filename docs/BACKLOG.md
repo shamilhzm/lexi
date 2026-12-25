@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [A year to C2 — open work](#a-year-to-c2--open-work-2026-12-25)
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [Found while closing tier 1 — 2026-12-14](#found-while-closing-tier-1--2026-12-14)
 - [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
@@ -44,6 +45,23 @@
 
 *The quoted blocks at the top are the open work, newest first; the plain sections below them are older passes, kept for their measurements.*
 
+> ## A year to C2 — open work (2026-12-25)
+>
+> *Left open by the plan, the library and the practice sheets (CHANGELOG, 2026-12-25).*
+>
+> 1. **Listening is outside Lexi.** The timetable points at free sources and trusts a tick.
+>    It is the largest hole in a year to C2, and it waits for the voice (refusal *A closed
+>    voice*); the A1 recordings on `voice/a1-recordings` are the first step.
+> 2. **Easy running German at A1 and A2.** The library starts to be readable at B2; below
+>    that there are only the chapters. Needs texts written or found under an open licence,
+>    held to a level by the same check as the chapters.
+> 3. **The sheets have had one reader.** Each item's own answer, order and vocabulary are
+>    checked by a test; that no wrong option is also good German was checked by hand, once.
+>    A second reading by a German speaker comes before anybody relies on them.
+> 4. **A sheet's second set.** Doing a sheet again shows the same items in the same order.
+> 5. **The plan's minutes are estimates** (`estimateMinutes`, one reading speed a level).
+>    Measuring the learner's own pace on the device would make them honest.
+
 > ## Triage — 2026-12-14
 >
 > *Every open item in the quoted blocks below was checked against the code on 2026-12-14
@@ -57,7 +75,7 @@
 >   review, 7).~~ ✅ all nine closed 2026-12-14, `97f51a2` to `2cacb97`. What they turned
 >   up is under *Found while closing tier 1*, below.
 > - **Tier 2, the corpus's critical path, in sequence:** path-50k 2 (chunk the boot pack),
->   3 (registers home in Themen), 1 (the Open pace).
+>   3 (registers home in Themen), ~~1 (the Open pace)~~ ✅ 2026-12-25, as the plan.
 > - **Tier 3, the language engine:** path-50k 4 and 5; the circumposition rule
 >   (frequency-gap 3); capitalised nouns (panel review, engineering 1); *mehreren*
 >   (stories, smaller); `conjugate-check` and the present (the 2026-11-20 persona pass);
@@ -211,7 +229,10 @@
 > (2026-12-12). Batches 3–24 went live on 2026-12-14: 13,497 word cards (`vocab.json`,
 > 2026-12-14).*
 >
-> 1. *Build, tier 2, third; its line in VISION* Focus *is Reserved.* **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
+> 1. ✅ **Closed 2026-12-25 by the plan** (VISION, *The plan*): the pace follows from a level
+>    and a date, the cap on reviews lifts with it, and the cost is shown before it is agreed.
+>    Pace and retention stay hidden. What follows is the item as it stood.
+>    *Build, tier 2, third; its line in VISION* Focus *is Reserved.* **The Open pace: approved by the owner 2026-12-12, not built yet** (paused for the
 >    batches). Today `FOCUS.tuning` hides pace and retention, so every learner is on
 >    steady. The plan:
 >    - unhide pace and retention (`focus.test.ts` pins `tuning: false`; VISION *Focus*

@@ -3810,3 +3810,33 @@ again and 404ed.
 **Rule:** before driving a change, check that the page runs the code with the change in
 it. To drive a worktree from a running server, build it with `--base ./` into an ignored
 folder under that server's root, and build again after every edit.
+
+## A shuffle nobody measured *(added 2026-12-25)*
+
+**Believed:** ordering a practice item's options by a small hash of its text would spread
+the right answer over the places.
+**True:** over the 66 sheets the hash put it in one place in most items, so a learner
+pressing the same button would have passed. It looked random on the three items I read.
+**Rule:** a shuffle is a claim about a distribution, so count it: `uebungen.test.ts` holds
+the right answer's place to a spread across every sheet. Seed a real generator (mulberry32)
+rather than taking a hash modulo the length.
+
+## A filter that hides what the app itself taught *(added 2026-12-25)*
+
+**Believed:** the level filter chose which new words a learner meets.
+**True:** it also filtered what came back. A lesson above the filter graded its words, wrote
+their schedules, and Heute never served them again. Nothing failed: the cards were simply
+due for ever, in a list no screen shows. `studyLevel()` had the same shape: it read the
+placement, so a learner who finished a level stayed in it.
+**Rule:** when a scope decides what is *offered*, check separately what it does to work
+already *done*. The test is one card graded outside the scope and a day passing.
+
+## "Nothing is missing" from a list written by hand *(added 2026-12-25)*
+
+**Believed:** *Download the words* put everything on the device, as its label said.
+**True:** it fetched four lazy screens. The chapters, films and exam papers had since been
+split into chunks of their own, and Settings, search and two feed slots were never listed.
+The test beside it walked `public/data/` and could not see a chunk.
+**Rule:** a claim of completeness needs a test that enumerates from the source.
+`offline.test.ts` now reads every `import()` in `src/` and fails on one the pack does not
+fetch.
