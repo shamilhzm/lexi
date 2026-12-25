@@ -890,8 +890,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Wer genauer hinschaut, entdeckt überraschende Details.",
-        "en": "Whoever looks more closely discovers surprising details.",
+        "de": "Wer das Bild genauer anschaut, entdeckt überraschende Details.",
+        "en": "Anyone who looks at the picture more closely discovers surprising details.",
         "lvl": "B2"
       }
     ]
@@ -1613,8 +1613,8 @@
     "def": "to build, to construct; to rely",
     "ex": [
       {
-        "de": "Tom baut um.",
-        "en": "Tom is remodeling.",
+        "de": "Sie bauen ein Haus am See.",
+        "en": "They are building a house by the lake.",
         "lvl": "A2"
       },
       {
@@ -2352,8 +2352,8 @@
     "def": "to break; to refract",
     "ex": [
       {
-        "de": "Brechen wir auf?",
-        "en": "Are we leaving?",
+        "de": "Das Eis bricht unter seinen Füßen.",
+        "en": "The ice is breaking under his feet.",
         "lvl": "A2"
       },
       {
@@ -2437,6 +2437,21 @@
       {
         "de": "Tom ist böse.",
         "en": "Tom is evil.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:bügeln": {
+    "ipa": "ˈbyːɡl̩n",
+    "ex": [
+      {
+        "de": "Ich muss noch das Hemd bügeln.",
+        "en": "I still have to iron the shirt.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Er bügelt nicht gern.",
+        "en": "He doesn't like ironing.",
         "lvl": "A2"
       }
     ]
@@ -3044,6 +3059,21 @@
       }
     ]
   },
+  "voc:A2:das Besteck": {
+    "ipa": "bəˈʃtɛk",
+    "ex": [
+      {
+        "de": "Das Besteck ist in der Schublade.",
+        "en": "The cutlery is in the drawer.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Können wir noch ein Besteck haben?",
+        "en": "Can we have another set of cutlery?",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:das Bierfass": {
     "ipa": "ˈbiːɐ̯ˌfas",
     "def": "A large round container for storing and serving beer.",
@@ -3197,6 +3227,21 @@
       {
         "de": "Die Kinder schreiben einen Brief an das Christkind.",
         "en": "The children write a letter to the Christ Child.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:das Croissant": {
+    "ipa": "kʁo̯aˈsɑ̃ː",
+    "ex": [
+      {
+        "de": "Ich nehme einen Kaffee und ein Croissant.",
+        "en": "I'll have a coffee and a croissant.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Croissants sind noch warm.",
+        "en": "The croissants are still warm.",
         "lvl": "A2"
       }
     ]
@@ -3401,6 +3446,21 @@
       {
         "de": "Tom bot Maria ein Drittel seiner Erbschaft an.",
         "en": "Tom offered Mary a third of his inheritance.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:das Duschgel": {
+    "ipa": "ˈduːʃˌɡeːl",
+    "ex": [
+      {
+        "de": "Das Duschgel ist leer.",
+        "en": "The shower gel is empty.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Kannst du bitte Duschgel kaufen?",
+        "en": "Can you buy some shower gel, please?",
         "lvl": "A2"
       }
     ]
@@ -4767,6 +4827,21 @@
       }
     ]
   },
+  "voc:A2:das Kopfkissen": {
+    "ipa": "ˈkɔp͡fˌkɪsn̩",
+    "ex": [
+      {
+        "de": "Das Kopfkissen ist zu hart.",
+        "en": "The pillow is too hard.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Ich schlafe ohne Kopfkissen.",
+        "en": "I sleep without a pillow.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:das Kostüm": {
     "ipa": "kɔsˈtyːm",
     "def": "skirt suit (women’s business suit consisting of a skirt and jacket)",
@@ -4902,8 +4977,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Er kann nicht lesen.",
-        "en": "He doesn't know how to read.",
+        "de": "Beim Lesen braucht er eine Brille.",
+        "en": "He needs glasses for reading.",
         "lvl": "B1"
       }
     ]
@@ -5326,6 +5401,21 @@
       {
         "de": "Wir sahen ein seltsames Objekt am Himmel.",
         "en": "We saw a strange object in the sky.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:das Olivenöl": {
+    "ipa": "oˈliːvn̩ˌʔøːl",
+    "ex": [
+      {
+        "de": "Ich koche mit Olivenöl.",
+        "en": "I cook with olive oil.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Das Olivenöl kommt aus Griechenland.",
+        "en": "The olive oil comes from Greece.",
         "lvl": "A2"
       }
     ]
@@ -5850,6 +5940,21 @@
       {
         "de": "Das Sandwich ist mit Käse.",
         "en": "The sandwich has cheese in it.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:das Sauerkraut": {
+    "ipa": "ˈzaʊ̯ɐˌkʁaʊ̯t",
+    "ex": [
+      {
+        "de": "Zur Wurst gibt es Sauerkraut.",
+        "en": "There is sauerkraut with the sausage.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Magst du Sauerkraut?",
+        "en": "Do you like sauerkraut?",
         "lvl": "A2"
       }
     ]
@@ -6645,6 +6750,21 @@
         "de": "Das Wandregal bog sich unter dem Gewicht der Bücher.",
         "en": "The wall shelf sagged under the weight of the books.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:das Wartezimmer": {
+    "ipa": "ˈvaʁtəˌt͡sɪmɐ",
+    "ex": [
+      {
+        "de": "Das Wartezimmer ist voll.",
+        "en": "The waiting room is full.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Bitte nehmen Sie im Wartezimmer Platz.",
+        "en": "Please take a seat in the waiting room.",
+        "lvl": "A2"
       }
     ]
   },
@@ -7888,6 +8008,21 @@
       }
     ]
   },
+  "voc:A2:der Besen": {
+    "ipa": "ˈbeːzn̩",
+    "ex": [
+      {
+        "de": "Der Besen steht in der Ecke.",
+        "en": "The broom is in the corner.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Ich brauche einen Besen für die Küche.",
+        "en": "I need a broom for the kitchen.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Besuch": {
     "ipa": "bəˈzuːχ",
     "def": "The act of going to see a person or place.",
@@ -8076,6 +8211,21 @@
       }
     ]
   },
+  "voc:A2:der Blumenkohl": {
+    "ipa": "ˈbluːmənˌkoːl",
+    "ex": [
+      {
+        "de": "Der Blumenkohl kostet zwei Euro.",
+        "en": "The cauliflower costs two euros.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Wir essen heute Blumenkohl mit Käse.",
+        "en": "We are having cauliflower with cheese today.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Brauch": {
     "ipa": "bʁaʊ̯x",
     "def": "custom",
@@ -8107,6 +8257,21 @@
       }
     ]
   },
+  "voc:A2:der Brokkoli": {
+    "ipa": "ˈbʁɔkoli",
+    "ex": [
+      {
+        "de": "Kinder mögen Brokkoli oft nicht.",
+        "en": "Children often don't like broccoli.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Brokkoli braucht nur fünf Minuten.",
+        "en": "The broccoli only needs five minutes.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Burger": {
     "ipa": "ˈbœːɐ̯ɡɐ",
     "def": "A burger; a hamburger, cheeseburger, or similar American-style sandwich.",
@@ -8119,6 +8284,21 @@
       {
         "de": "Gehen wir einen Burger essen.",
         "en": "Let's go grab a burger.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Busfahrer": {
+    "ipa": "ˈbʊsˌfaːʁɐ",
+    "ex": [
+      {
+        "de": "Der Busfahrer wartet auf mich.",
+        "en": "The bus driver waits for me.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Fragen Sie bitte den Busfahrer.",
+        "en": "Please ask the bus driver.",
         "lvl": "A2"
       }
     ]
@@ -8997,6 +9177,21 @@
       }
     ]
   },
+  "voc:A2:der Föhn": {
+    "ipa": "føːn",
+    "ex": [
+      {
+        "de": "Der Föhn ist im Bad.",
+        "en": "The hairdryer is in the bathroom.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Kann ich deinen Föhn benutzen?",
+        "en": "Can I use your hairdryer?",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Führerschein": {
     "ipa": "ˈfyːʁɐˌʃaɪ̯n",
     "def": "driver's license (US), driver's licence (Aus), driving licence (UK)",
@@ -9619,6 +9814,21 @@
       }
     ]
   },
+  "voc:A2:der Hustensaft": {
+    "ipa": "ˈhuːstn̩ˌzaft",
+    "ex": [
+      {
+        "de": "Nimm einen Löffel Hustensaft vor dem Schlafen.",
+        "en": "Take a spoonful of cough syrup before going to sleep.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Hustensaft schmeckt nach Kirsche.",
+        "en": "The cough syrup tastes of cherry.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Hügel": {
     "ipa": "ˈhyːɡl̩",
     "def": "A raised area of land, lower than a mountain.",
@@ -9897,6 +10107,36 @@
       {
         "de": "In Kirschen ist ein Kern.",
         "en": "Cherries have stones in them.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Ketchup": {
+    "ipa": "ˈkɛt͡ʃap",
+    "ex": [
+      {
+        "de": "Pommes mit Ketchup, bitte.",
+        "en": "Chips with ketchup, please.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Ketchup steht im Kühlschrank.",
+        "en": "The ketchup is in the fridge.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Kinderarzt": {
+    "ipa": "ˈkɪndɐˌʔaːɐ̯t͡st",
+    "ex": [
+      {
+        "de": "Ich gehe mit dem Baby zum Kinderarzt.",
+        "en": "I am taking the baby to the paediatrician.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Kinderarzt ist sehr nett.",
+        "en": "The paediatrician is very nice.",
         "lvl": "A2"
       }
     ]
@@ -10440,6 +10680,21 @@
       {
         "de": "Der Leberkäse war die beste Spezialität.",
         "en": "The Leberkäse was the best speciality.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Lebkuchen": {
+    "ipa": "ˈleːpˌkuːxn̩",
+    "ex": [
+      {
+        "de": "Im Dezember essen wir Lebkuchen.",
+        "en": "In December we eat gingerbread.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Lebkuchen kommt aus Nürnberg.",
+        "en": "The gingerbread comes from Nuremberg.",
         "lvl": "A2"
       }
     ]
@@ -11300,6 +11555,21 @@
       }
     ]
   },
+  "voc:A2:der Pfirsich": {
+    "ipa": "ˈp͡fɪʁzɪç",
+    "ex": [
+      {
+        "de": "Der Pfirsich ist sehr weich.",
+        "en": "The peach is very soft.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Ich kaufe sechs Pfirsiche.",
+        "en": "I'm buying six peaches.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Pilot": {
     "ipa": "piˈloːt",
     "def": "pilot (one who steers an aircraft); pilot of a bobsled",
@@ -11415,6 +11685,21 @@
       {
         "de": "Zwei Polizisten standen vor der Tür.",
         "en": "Two police officers were standing at the door.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Postbote": {
+    "ipa": "ˈpɔstˌboːtə",
+    "ex": [
+      {
+        "de": "Der Postbote bringt einen Brief.",
+        "en": "The postman brings a letter.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Postbote kommt immer um zehn Uhr.",
+        "en": "The postman always comes at ten o'clock.",
         "lvl": "A2"
       }
     ]
@@ -12468,6 +12753,21 @@
       }
     ]
   },
+  "voc:A2:der Spinat": {
+    "ipa": "ʃpiˈnaːt",
+    "ex": [
+      {
+        "de": "Mein Sohn isst keinen Spinat.",
+        "en": "My son doesn't eat spinach.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Heute gibt es Spinat mit Kartoffeln und Ei.",
+        "en": "Today there is spinach with potatoes and egg.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:der Spitzname": {
     "ipa": "ˈʃpɪtsˌnaːmə",
     "def": "an informal name given to someone",
@@ -12988,13 +13288,13 @@
     "def": "exchange, barter (an exchange of one item for another of equal value)",
     "ex": [
       {
-        "de": "Tausche es aus.",
-        "en": "Replace it.",
+        "de": "Der Tausch war für beide fair.",
+        "en": "The exchange was fair for both of them.",
         "lvl": "A2"
       },
       {
-        "de": "Bitte tausche es in ein blaues Exemplar um.",
-        "en": "Please change this for a blue one.",
+        "de": "Im Tausch gegen mein Rad bekam ich seine Kamera.",
+        "en": "In exchange for my bike I got his camera.",
         "lvl": "A2"
       }
     ]
@@ -13125,6 +13425,21 @@
       {
         "de": "Er bringt einen Toast auf das Paar aus.",
         "en": "He proposes a toast to the couple.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:der Toaster": {
+    "ipa": "ˈtoːstɐ",
+    "ex": [
+      {
+        "de": "Das Brot ist noch im Toaster.",
+        "en": "The bread is still in the toaster.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Toaster steht neben dem Herd.",
+        "en": "The toaster is next to the cooker.",
         "lvl": "A2"
       }
     ]
@@ -13721,6 +14036,21 @@
         "de": "Der Wanderweg war gut ausgeschildert und leicht zu finden.",
         "en": "The hiking trail was well signposted and easy to find.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:A2:der Wasserkocher": {
+    "ipa": "ˈvasɐˌkɔxɐ",
+    "ex": [
+      {
+        "de": "Der Wasserkocher ist kaputt.",
+        "en": "The kettle is broken.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Mach bitte den Wasserkocher an.",
+        "en": "Please switch the kettle on.",
+        "lvl": "A2"
       }
     ]
   },
@@ -15508,6 +15838,21 @@
       }
     ]
   },
+  "voc:A2:die Bettdecke": {
+    "ipa": "ˈbɛtˌdɛkə",
+    "ex": [
+      {
+        "de": "Die Bettdecke ist schön warm.",
+        "en": "The duvet is nice and warm.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Im Sommer brauche ich keine Bettdecke.",
+        "en": "I don't need a duvet in summer.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Bewerbung": {
     "ipa": "bəˈvɛʁbʊŋ",
     "def": "application (for a job or position), candidature",
@@ -15654,13 +15999,28 @@
     "def": "box (cuboid container); but not as widely used as in English in formal language, perhaps most common for plastic boxes; a stall for a horse (compartment in a stable); not used for a horsebox, which is Pferdeanhänger",
     "ex": [
       {
-        "de": "Boxen Sie?",
-        "en": "Do you box?",
+        "de": "Die Spielsachen kommen in die blaue Box.",
+        "en": "The toys go in the blue box.",
         "lvl": "A2"
       },
       {
         "de": "Was war in der Box?",
         "en": "What was in the box?",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Bratwurst": {
+    "ipa": "ˈbʁaːtˌvʊʁst",
+    "ex": [
+      {
+        "de": "Eine Bratwurst mit Senf, bitte.",
+        "en": "A bratwurst with mustard, please.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Auf dem Markt essen wir immer eine Bratwurst.",
+        "en": "We always eat a bratwurst at the market.",
         "lvl": "A2"
       }
     ]
@@ -16380,6 +16740,21 @@
       }
     ]
   },
+  "voc:A2:die Erbse": {
+    "ipa": "ˈɛʁpsə",
+    "ex": [
+      {
+        "de": "Die Erbsen sind schon fertig.",
+        "en": "The peas are ready.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Das Kind isst jede Erbse einzeln.",
+        "en": "The child eats every pea one by one.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Erde": {
     "ipa": "ˈeːrdə",
     "def": "The planet we live on; also the ground or soil.",
@@ -16742,6 +17117,21 @@
       {
         "de": "Zum Nationalfeiertag hängen überall Flaggen.",
         "en": "On the national holiday there are flags everywhere.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Fliege": {
+    "ipa": "ˈfliːɡə",
+    "ex": [
+      {
+        "de": "In der Küche ist eine Fliege.",
+        "en": "There is a fly in the kitchen.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Fliegen stören uns beim Essen.",
+        "en": "The flies bother us while we are eating.",
         "lvl": "A2"
       }
     ]
@@ -17664,6 +18054,21 @@
       }
     ]
   },
+  "voc:A2:die Himbeere": {
+    "ipa": "ˈhɪmˌbeːʁə",
+    "ex": [
+      {
+        "de": "Die Himbeeren sind süß.",
+        "en": "The raspberries are sweet.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Ich möchte ein Eis mit Himbeeren.",
+        "en": "I'd like an ice cream with raspberries.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Hoffnung": {
     "ipa": "ˈhɔfnʊŋ",
     "def": "The expectation that something good will happen.",
@@ -18254,6 +18659,21 @@
       {
         "de": "Einen Platz in der Kita zu finden ist schwer.",
         "en": "Finding a nursery place is hard.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Kiwi": {
+    "ipa": "ˈkiːvi",
+    "ex": [
+      {
+        "de": "Die Kiwi ist innen grün.",
+        "en": "The kiwi is green inside.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Ich hätte gern vier Kiwis.",
+        "en": "I'd like four kiwis.",
         "lvl": "A2"
       }
     ]
@@ -19206,8 +19626,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Ich sehe ein Mäuslein, die sich in der Wand versteckt.",
-        "en": "I see a little mouse hiding in that wall.",
+        "de": "Die Katze hat eine Maus gefangen.",
+        "en": "The cat has caught a mouse.",
         "lvl": "A2"
       }
     ]
@@ -19264,6 +19684,21 @@
       }
     ]
   },
+  "voc:A2:die Melone": {
+    "ipa": "meˈloːnə",
+    "ex": [
+      {
+        "de": "Die Melone ist süß und kalt.",
+        "en": "The melon is sweet and cold.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Wir kaufen eine große Melone.",
+        "en": "We are buying a big melon.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Menge": {
     "ipa": "ˈmɛŋə",
     "def": "quantity",
@@ -19290,13 +19725,13 @@
     "def": "fair (trade exhibition)",
     "ex": [
       {
-        "de": "Uhren messen Zeit.",
-        "en": "Clocks measure time.",
+        "de": "Die Messe in Hannover beginnt am Montag.",
+        "en": "The trade fair in Hanover starts on Monday.",
         "lvl": "B1"
       },
       {
-        "de": "Messen Sie die Länge.",
-        "en": "Measure the length.",
+        "de": "Auf der Messe zeigen viele Firmen neue Geräte.",
+        "en": "Many companies show new devices at the fair.",
         "lvl": "B1"
       }
     ]
@@ -20434,8 +20869,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Alle reden.",
-        "en": "Everybody's talking.",
+        "de": "Der Präsident hält heute Abend eine Rede.",
+        "en": "The president is giving a speech this evening.",
         "lvl": "A2"
       }
     ]
@@ -20717,6 +21152,21 @@
       {
         "de": "Vergiss die Sache.",
         "en": "Forget about this.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Salami": {
+    "ipa": "zaˈlaːmi",
+    "ex": [
+      {
+        "de": "Ich möchte eine Pizza mit Salami.",
+        "en": "I'd like a pizza with salami.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Salami ist schon alle.",
+        "en": "The salami is all gone.",
         "lvl": "A2"
       }
     ]
@@ -21206,6 +21656,21 @@
       }
     ]
   },
+  "voc:A2:die Serviette": {
+    "ipa": "zɛʁˈvi̯ɛtə",
+    "ex": [
+      {
+        "de": "Kann ich bitte eine Serviette haben?",
+        "en": "Can I have a napkin, please?",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Servietten liegen auf dem Tisch.",
+        "en": "The napkins are on the table.",
+        "lvl": "A2"
+      }
+    ]
+  },
   "voc:A2:die Show": {
     "ipa": "ʃɔʊ̯",
     "ex": [
@@ -21294,6 +21759,21 @@
       {
         "de": "Im Sommer trägt sie immer eine Sonnenbrille.",
         "en": "In summer she always wears sunglasses.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:die Sonnencreme": {
+    "ipa": "ˈzɔnənˌkʁɛːm",
+    "ex": [
+      {
+        "de": "Vergiss die Sonnencreme nicht!",
+        "en": "Don't forget the sun cream!",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Sonnencreme ist in meiner Tasche.",
+        "en": "The sun cream is in my bag.",
         "lvl": "A2"
       }
     ]
@@ -22565,11 +23045,6 @@
         "lvl": "B2"
       },
       {
-        "de": "Über Vergangenes berichtet man im Präteritum.",
-        "en": "You report past events in the simple past.",
-        "lvl": "B1"
-      },
-      {
         "de": "In der Vergangenheit war vieles anders.",
         "en": "In the past many things were different.",
         "lvl": "B1"
@@ -23791,8 +24266,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Dreht um, bitte!",
-        "en": "Turn back, please.",
+        "de": "Dreh den Schlüssel nach links.",
+        "en": "Turn the key to the left.",
         "lvl": "A2"
       }
     ]
@@ -23993,8 +24468,8 @@
     "def": "separable: ich falle … durch",
     "ex": [
       {
-        "de": "Ich bin durch die Prüfung gefallen.",
-        "en": "I failed the exam.",
+        "de": "Zwei Schüler sind in Mathe durchgefallen.",
+        "en": "Two pupils failed maths.",
         "lvl": "A2"
       },
       {
@@ -25953,7 +26428,7 @@
   },
   "voc:A2:golden": {
     "ipa": "ˈɡɔldn̩",
-    "def": "gold (chemical element, Au)",
+    "def": "Having the colour of gold, or made of gold.",
     "ex": [
       {
         "de": "An der Wand hängt ein goldener Rahmen.",
@@ -26059,8 +26534,8 @@
     "def": "To say hello or make a friendly sign when meeting.",
     "ex": [
       {
-        "de": "Grüße von Tom.",
-        "en": "Tom says hello.",
+        "de": "Sie grüßt jeden Nachbarn freundlich.",
+        "en": "She greets every neighbour in a friendly way.",
         "lvl": "A2"
       },
       {
@@ -26628,8 +27103,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Von der Entscheidung hängt sehr viel ab.",
-        "en": "A great deal depends on the decision.",
+        "de": "Das Bild hängt schief an der Wand.",
+        "en": "The picture is hanging crooked on the wall.",
         "lvl": "B2"
       }
     ]
@@ -26945,8 +27420,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Ich möchte dir João vorstellen.",
-        "en": "I'd like you to meet João.",
+        "de": "Jo, das passt.",
+        "en": "Yeah, that works.",
         "lvl": "A2"
       }
     ]
@@ -27313,8 +27788,8 @@
     "def": "to allow; to permit; to let; to have someone (do something); to have (something done); to make (something happen); to cause (something to be done)",
     "ex": [
       {
-        "de": "Lasst es dort!",
-        "en": "Leave it there.",
+        "de": "Lass mich bitte schlafen.",
+        "en": "Please let me sleep.",
         "lvl": "A2"
       },
       {
@@ -27363,16 +27838,31 @@
   },
   "voc:A2:leid": {
     "ipa": "laɪ̯t",
-    "def": "Causing sorrow; used in phrases like 'es tut mir leid'.",
+    "def": "Used in 'etwas leid sein': to have had enough of something.",
     "ex": [
       {
-        "de": "Leider nicht.",
-        "en": "I'm afraid not.",
+        "de": "Ich bin den Lärm leid.",
+        "en": "I am tired of the noise.",
         "lvl": "A2"
       },
       {
-        "de": "Tom wird leiden.",
-        "en": "Tom will suffer.",
+        "de": "Sie ist es leid, immer zu warten.",
+        "en": "She is sick of always waiting.",
+        "lvl": "A2"
+      }
+    ]
+  },
+  "voc:A2:leidtun": {
+    "ipa": "ˈlaɪ̯ttuːn",
+    "ex": [
+      {
+        "de": "Es tut mir leid, dass ich zu spät komme.",
+        "en": "I'm sorry that I'm late.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der alte Hund tut ihr leid.",
+        "en": "She feels sorry for the old dog.",
         "lvl": "A2"
       }
     ]
@@ -27685,8 +28175,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Meine Rede!",
-        "en": "That's what I've always said.",
+        "de": "Was meinst du dazu?",
+        "en": "What do you think about it?",
         "lvl": "A2"
       }
     ]
@@ -29288,8 +29778,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Rufe Tom an!",
-        "en": "Call Tom.",
+        "de": "Ich habe dich dreimal gerufen.",
+        "en": "I called you three times.",
         "lvl": "A2"
       }
     ]
@@ -30707,7 +31197,7 @@
   },
   "voc:A2:silbern": {
     "ipa": "ˈzɪlbɐn",
-    "def": "silver (chemical element with the symbol Ag)",
+    "def": "Having the colour of silver, or made of silver.",
     "ex": [
       {
         "de": "Der Ring ist aus Silber und glänzt silbern.",
@@ -31198,8 +31688,8 @@
     "def": "To be true or accurate — said of figures, facts and statements.",
     "ex": [
       {
-        "de": "Wir stimmen dem Vorschlag zu.",
-        "en": "We agree to the proposal.",
+        "de": "Stimmt das wirklich?",
+        "en": "Is that really true?",
         "lvl": "A2"
       },
       {

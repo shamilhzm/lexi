@@ -230,6 +230,9 @@ export default function Settings({ onExit }: { onExit: () => void }) {
           Everything lives on this device. Export a backup to keep your cards, streak and progress safe, or to move to another device. Importing replaces what’s
           on this device, so export first if unsure.
         </p>
+        <p className="text-dim text-xs mb-3">
+          Lexi keeps one learner per browser. Two people sharing this device would share one schedule and one streak, so each needs a browser profile of their own.
+        </p>
         {/* The one page that lists every exception to "lives on this device" —
             the world brief and dictionary lookups — with credits and the
             Impressum. Static, so it opens without this bundle (public/legal.html). */}

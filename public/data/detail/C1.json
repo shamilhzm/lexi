@@ -3421,13 +3421,13 @@
     "def": "Merry and lively in a carefree way.",
     "ex": [
       {
-        "de": "Du hast etwas ausgelassen.",
-        "en": "You've omitted something.",
+        "de": "Die Stimmung auf der Feier war ausgelassen.",
+        "en": "The mood at the party was exuberant.",
         "lvl": "C1"
       },
       {
-        "de": "Du hast eine Stelle ausgelassen.",
-        "en": "You missed a spot.",
+        "de": "Die ausgelassenen Kinder tobten durch den Garten.",
+        "en": "The boisterous children romped through the garden.",
         "lvl": "C1"
       }
     ]
@@ -8618,13 +8618,13 @@
     "def": "The sense by which sound is perceived.",
     "ex": [
       {
-        "de": "Ich gehöre dir.",
-        "en": "I'm yours.",
+        "de": "Hunde haben ein sehr feines Gehör.",
+        "en": "Dogs have a very keen sense of hearing.",
         "lvl": "C1"
       },
       {
-        "de": "Ich gehöre hierher.",
-        "en": "My place is here.",
+        "de": "Im Alter lässt das Gehör oft nach.",
+        "en": "Hearing often gets worse with age.",
         "lvl": "C1"
       }
     ]
@@ -14725,6 +14725,21 @@
       }
     ]
   },
+  "voc:C1:der Eigensinn": {
+    "ipa": "ˈaɪ̯ɡn̩zɪn",
+    "ex": [
+      {
+        "de": "Sein Eigensinn macht die Arbeit im Team schwer.",
+        "en": "His stubbornness makes teamwork difficult.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mit viel Eigensinn setzte sie ihre Idee durch.",
+        "en": "With a lot of wilfulness she pushed her idea through.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Eilantrag": {
     "ipa": "ˈaɪ̯lʔanˌtʁaːk",
     "ex": [
@@ -15870,6 +15885,21 @@
       }
     ]
   },
+  "voc:C1:der Gerichtsvollzieher": {
+    "ipa": "ɡəˈʁɪçt͡sfɔlˌt͡siːɐ",
+    "ex": [
+      {
+        "de": "Der Gerichtsvollzieher klingelte an der Tür.",
+        "en": "The bailiff rang the doorbell.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wer nicht zahlt, bekommt Besuch vom Gerichtsvollzieher.",
+        "en": "Anyone who doesn't pay gets a visit from the bailiff.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Gesellschafter": {
     "ipa": "ɡəˈzɛlʃaftɐ",
     "ex": [
@@ -16378,6 +16408,21 @@
       {
         "de": "Ein Hirte bewacht die Herde.",
         "en": "A shepherd watches over the flock.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Hochmut": {
+    "ipa": "ˈhoːxˌmuːt",
+    "ex": [
+      {
+        "de": "Hochmut kommt vor dem Fall.",
+        "en": "Pride comes before a fall.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sein Hochmut hat ihn viele Freunde gekostet.",
+        "en": "His arrogance has cost him many friends.",
         "lvl": "C1"
       }
     ]
@@ -59504,8 +59549,8 @@
     "def": "To make great efforts to achieve something.",
     "ex": [
       {
-        "de": "Ebendas war unser Streben.",
-        "en": "That's what we were striving for.",
+        "de": "Viele Menschen streben nach Glück.",
+        "en": "Many people strive for happiness.",
         "lvl": "C1"
       },
       {
@@ -65943,8 +65988,8 @@
         "lvl": "C1"
       },
       {
-        "de": "Ich habe mir viel vorgenommen.",
-        "en": "I have set myself a lot to do.",
+        "de": "Die vorgenommenen Änderungen stehen im Anhang.",
+        "en": "The changes made are listed in the appendix.",
         "lvl": "C1"
       }
     ]

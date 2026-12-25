@@ -208,7 +208,7 @@ export default function SearchSheet({ onClose, linked, seed = '' }: {
                             whole row used to take it, so in a list of nouns the word
                             itself was pink or blue — and the article, the one mark the
                             colour is for, was no more marked than the noun. */}
-                        <span lang="de" translate="no" className="headword text-base font-semibold break-words">
+                        <span lang="de" translate="no" className="headword text-base font-semibold min-w-0 [overflow-wrap:anywhere] [[data-type=ax]_&]:hyphens-auto">
                           <InkedArticle term={w.term} gender={w.gender} />
                         </span>
                         <span className="font-mono text-2xs text-dim">{w.level}</span>
@@ -235,7 +235,7 @@ export default function SearchSheet({ onClose, linked, seed = '' }: {
               {lexShown.map((e, k) => (
                 <li key={`${e.w}-${e.p}-${k}`} className="px-3.5 py-3">
                   <div className="flex items-baseline gap-1.5 flex-wrap">
-                    <span lang="de" translate="no" className="headword text-base font-semibold break-words">
+                    <span lang="de" translate="no" className="headword text-base font-semibold min-w-0 [overflow-wrap:anywhere] [[data-type=ax]_&]:hyphens-auto">
                       {e.x && <span style={{ color: genderColor(e.x) }}>{e.x} </span>}
                       {e.w}
                     </span>

@@ -1,0 +1,1235 @@
+[
+ {
+  "id": "voc:A1:die Uhr",
+  "at": 2,
+  "expect": {
+   "de": "Können Sie mir sagen, wie spät es ist?",
+   "en": "Can you tell me what time it is?"
+  },
+  "de": "Stell die Uhr bitte eine Stunde vor.",
+  "en": "Please put the clock forward an hour."
+ },
+ {
+  "id": "voc:B1:das Unternehmen",
+  "at": 4,
+  "expect": {
+   "de": "Unternehmen Barbarossa",
+   "en": "Operation Barbarossa"
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A1:das Stück",
+  "at": 4,
+  "expect": {
+   "de": "Ganz geschwinde, eins, zwei, drei",
+   "en": "Very quickly, one, two, three"
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A1:das Stück",
+  "at": 5,
+  "expect": {
+   "de": ":Schneiden sie sich Brot entzwei",
+   "en": "cut your bread in two"
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A2:die Vergangenheit",
+  "at": 3,
+  "expect": {
+   "de": "Über Vergangenes berichtet man im Präteritum.",
+   "en": "You report past events in the simple past."
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:B1:die Nachkriegszeit",
+  "at": 1,
+  "expect": {
+   "de": "Über die deutsche Nachkriegsgeschichte sprechen wir.",
+   "en": "We talk about German post-war history."
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A1:das Pferd",
+  "at": 1,
+  "expect": {
+   "de": "Meine Tochter möchte gern reiten lernen.",
+   "en": "My daughter would like to learn to ride."
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A1:das Pfund",
+  "at": 2,
+  "expect": {
+   "de": "Auf dem Markt kauft man oft pfundweise.",
+   "en": "At the market people often buy by the pound."
+  },
+  "de": "Das Baby wiegt schon zwölf Pfund.",
+  "en": "The baby already weighs twelve pounds."
+ },
+ {
+  "id": "voc:A1:der Orangensaft",
+  "at": 2,
+  "expect": {
+   "de": "Viele Säfte enthalten mehr Zucker, als man denkt.",
+   "en": "Many juices contain more sugar than you’d think."
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A2:die Maus",
+  "at": 1,
+  "expect": {
+   "de": "Ich sehe ein Mäuslein, die sich in der Wand versteckt.",
+   "en": "I see a little mouse hiding in that wall."
+  },
+  "de": "Die Katze hat eine Maus gefangen.",
+  "en": "The cat has caught a mouse."
+ },
+ {
+  "id": "voc:B1:das Reisen",
+  "at": 1,
+  "expect": {
+   "de": "Im Sommer wollen wir an das Rote Meer reisen.",
+   "en": "We want to travel to the Red Sea in summer."
+  },
+  "de": "Beim Reisen lernt man viele Leute kennen.",
+  "en": "You get to know a lot of people when travelling."
+ },
+ {
+  "id": "voc:A2:das Lesen",
+  "at": 1,
+  "expect": {
+   "de": "Er kann nicht lesen.",
+   "en": "He doesn't know how to read."
+  },
+  "de": "Beim Lesen braucht er eine Brille.",
+  "en": "He needs glasses for reading."
+ },
+ {
+  "id": "voc:B1:das Wandern",
+  "at": 1,
+  "expect": {
+   "de": "Ich war im Wald wandern, als ich das Reh sah.",
+   "en": "I was hiking in the woods when I saw the deer."
+  },
+  "de": "Zum Wandern brauchst du feste Schuhe.",
+  "en": "You need sturdy shoes for hiking."
+ },
+ {
+  "id": "voc:B1:das Spielen",
+  "at": 1,
+  "expect": {
+   "de": "Die Kinder spielen draußen.",
+   "en": "The children are playing outside."
+  },
+  "de": "Beim Spielen vergessen die Kinder die Zeit.",
+  "en": "The children forget the time when they are playing."
+ },
+ {
+  "id": "voc:B1:das Joggen",
+  "at": 0,
+  "expect": {
+   "de": "Jeden Morgen gehe ich joggen.",
+   "en": "Every morning I go jogging."
+  },
+  "de": "Das Joggen am Morgen tut mir gut.",
+  "en": "Jogging in the morning does me good."
+ },
+ {
+  "id": "voc:B1:das Joggen",
+  "at": 1,
+  "expect": {
+   "de": "Gestern bin ich 30 Minuten gejoggt.",
+   "en": "Yesterday I jogged for 30 minutes."
+  },
+  "de": "Beim Joggen höre ich gern Musik.",
+  "en": "I like listening to music while jogging."
+ },
+ {
+  "id": "voc:B1:das Umsteigen",
+  "at": 0,
+  "expect": {
+   "de": "Sie müssen in Frankfurt umsteigen.",
+   "en": "You have to change trains in Frankfurt."
+  },
+  "de": "Das Umsteigen in Frankfurt dauert zehn Minuten.",
+  "en": "Changing trains in Frankfurt takes ten minutes."
+ },
+ {
+  "id": "voc:B1:das Verhalten",
+  "at": 1,
+  "expect": {
+   "de": "Politisch war Frankreich lange Zeit ein Riese, wirtschaftlich aber ein Zwerg, bei den Deutschen verhielt es sich genau umgekehrt.",
+   "en": "Politically France was a giant for a long time, but economically a dwarf, with the Germans it was exactly the other way round."
+  },
+  "de": "Das Verhalten der Tiere hat sich verändert.",
+  "en": "The animals' behaviour has changed."
+ },
+ {
+  "id": "voc:B1:der Würfel",
+  "at": 0,
+  "expect": {
+   "de": "Sie würfelt eine Sechs.",
+   "en": "She rolls a six."
+  },
+  "de": "Sie wirft den Würfel und bekommt eine Sechs.",
+  "en": "She rolls the die and gets a six."
+ },
+ {
+  "id": "voc:B1:der Besitz",
+  "at": 0,
+  "expect": {
+   "de": "Ich besitze ein Pferd.",
+   "en": "I own a horse."
+  },
+  "de": "Das Haus ist seit Jahren im Besitz der Familie.",
+  "en": "The house has been in the family's possession for years."
+ },
+ {
+  "id": "voc:B1:der Besitz",
+  "at": 1,
+  "expect": {
+   "de": "Ich besitze kein Pferd.",
+   "en": "I don't own a horse."
+  },
+  "de": "Ihr ganzer Besitz passt in einen Koffer.",
+  "en": "Everything she owns fits into one suitcase."
+ },
+ {
+  "id": "voc:B2:der Nutzen",
+  "at": 1,
+  "expect": {
+   "de": "Du solltest deine Talente nutzen.",
+   "en": "You should make use of your talents."
+  },
+  "de": "Der Nutzen ist größer als die Kosten.",
+  "en": "The benefit is greater than the cost."
+ },
+ {
+  "id": "voc:A2:die Rede",
+  "at": 1,
+  "expect": {
+   "de": "Alle reden.",
+   "en": "Everybody's talking."
+  },
+  "de": "Der Präsident hält heute Abend eine Rede.",
+  "en": "The president is giving a speech this evening."
+ },
+ {
+  "id": "voc:B2:die Übernahme",
+  "at": 1,
+  "expect": {
+   "de": "Im sechsten Jahrhundert übernahmen die Angelsachsen die lateinische Schrift.",
+   "en": "In the 6th century, the Anglo-Saxons adopted Roman characters."
+  },
+  "de": "Die Übernahme der Fabrik kostete zwei Millionen Euro.",
+  "en": "Taking over the factory cost two million euros."
+ },
+ {
+  "id": "voc:B1:das Versprechen",
+  "at": 0,
+  "expect": {
+   "de": "Versprechen Sie?",
+   "en": "Do you promise?"
+  },
+  "de": "Er hat sein Versprechen gehalten.",
+  "en": "He kept his promise."
+ },
+ {
+  "id": "voc:B1:der Kampf",
+  "at": 0,
+  "expect": {
+   "de": "Kämpfe!",
+   "en": "Fight!"
+  },
+  "de": "Der Kampf gegen die Krankheit war lang.",
+  "en": "The fight against the illness was long."
+ },
+ {
+  "id": "voc:B1:der Kampf",
+  "at": 1,
+  "expect": {
+   "de": "Ich kämpfe.",
+   "en": "I'm fighting."
+  },
+  "de": "Nach dem Kampf waren beide Boxer müde.",
+  "en": "After the fight both boxers were tired."
+ },
+ {
+  "id": "voc:B1:die Zehe",
+  "at": 1,
+  "expect": {
+   "de": "Der große Zeh tut mir weh.",
+   "en": "My big toe hurts."
+  },
+  "de": "Die große Zehe tut mir weh.",
+  "en": "My big toe hurts."
+ },
+ {
+  "id": "voc:B1:der Ellenbogen",
+  "at": 1,
+  "expect": {
+   "de": "Man niest am besten in die Ellenbeuge.",
+   "en": "It's best to sneeze into your elbow."
+  },
+  "de": "Mein Ellenbogen tut seit dem Sturz weh.",
+  "en": "My elbow has hurt since the fall."
+ },
+ {
+  "id": "voc:B1:die Dauer",
+  "at": 0,
+  "expect": {
+   "de": "Das wird dauern.",
+   "en": "This will take time."
+  },
+  "de": "Die Dauer der Reise hängt vom Verkehr ab.",
+  "en": "The length of the journey depends on the traffic."
+ },
+ {
+  "id": "voc:B1:die Dauer",
+  "at": 1,
+  "expect": {
+   "de": "Es wird lange dauern.",
+   "en": "It'll take a long time."
+  },
+  "de": "Er bekommt Geld für die Dauer der Ausbildung.",
+  "en": "He gets money for the duration of the training."
+ },
+ {
+  "id": "voc:A2:die Messe",
+  "at": 0,
+  "expect": {
+   "de": "Uhren messen Zeit.",
+   "en": "Clocks measure time."
+  },
+  "de": "Die Messe in Hannover beginnt am Montag.",
+  "en": "The trade fair in Hanover starts on Monday."
+ },
+ {
+  "id": "voc:A2:die Messe",
+  "at": 1,
+  "expect": {
+   "de": "Messen Sie die Länge.",
+   "en": "Measure the length."
+  },
+  "de": "Auf der Messe zeigen viele Firmen neue Geräte.",
+  "en": "Many companies show new devices at the fair."
+ },
+ {
+  "id": "voc:B1:das Maß",
+  "at": 0,
+  "expect": {
+   "de": "Ich maß es nicht.",
+   "en": "I didn't measure it."
+  },
+  "de": "Nehmen Sie bitte die Maße des Fensters.",
+  "en": "Please take the measurements of the window."
+ },
+ {
+  "id": "voc:B1:die Klappe",
+  "at": 1,
+  "expect": {
+   "de": "Dies wird klappen.",
+   "en": "This'll work."
+  },
+  "de": "Die Klappe am Briefkasten schließt nicht richtig.",
+  "en": "The flap on the letterbox does not close properly."
+ },
+ {
+  "id": "voc:B1:die Heirat",
+  "at": 0,
+  "expect": {
+   "de": "Wir heiraten.",
+   "en": "We're getting married."
+  },
+  "de": "Nach der Heirat zogen sie nach Köln.",
+  "en": "After getting married they moved to Cologne."
+ },
+ {
+  "id": "voc:B1:die Heirat",
+  "at": 1,
+  "expect": {
+   "de": "Du wirst heiraten.",
+   "en": "You're getting married."
+  },
+  "de": "Ihre Heirat war für alle eine Überraschung.",
+  "en": "Their marriage was a surprise to everyone."
+ },
+ {
+  "id": "voc:B1:die Klinge",
+  "at": 0,
+  "expect": {
+   "de": "Klinge ich verliebt?",
+   "en": "Do I sound in love?"
+  },
+  "de": "Die Klinge des Messers ist sehr scharf.",
+  "en": "The blade of the knife is very sharp."
+ },
+ {
+  "id": "voc:B1:die Klinge",
+  "at": 1,
+  "expect": {
+   "de": "Sie klingen sehr müde.",
+   "en": "You sound very tired."
+  },
+  "de": "Er hat sich an der Klinge geschnitten.",
+  "en": "He cut himself on the blade."
+ },
+ {
+  "id": "voc:B1:der Griff",
+  "at": 0,
+  "expect": {
+   "de": "Sie griff ihn an.",
+   "en": "She attacked him."
+  },
+  "de": "Ein Griff in die Tasche, und der Schlüssel war da.",
+  "en": "One reach into the pocket, and there was the key."
+ },
+ {
+  "id": "voc:B1:der Griff",
+  "at": 1,
+  "expect": {
+   "de": "Tom griff Maria an.",
+   "en": "Tom attacked Mary."
+  },
+  "de": "Mit einem schnellen Griff fing sie das Glas auf.",
+  "en": "With a quick grab she caught the glass."
+ },
+ {
+  "id": "voc:B1:der Verlauf",
+  "at": 0,
+  "expect": {
+   "de": "Verlauf dich nicht!",
+   "en": "Don't get lost."
+  },
+  "de": "Im Verlauf des Abends wurde es kälter.",
+  "en": "In the course of the evening it got colder."
+ },
+ {
+  "id": "voc:B1:das Fass",
+  "at": 0,
+  "expect": {
+   "de": "Fass ihn!",
+   "en": "Seize him!"
+  },
+  "de": "Im Keller liegt ein altes Fass aus Holz.",
+  "en": "There is an old wooden barrel in the cellar."
+ },
+ {
+  "id": "voc:B1:das Fass",
+  "at": 1,
+  "expect": {
+   "de": "Fass dich!",
+   "en": "Compose yourself!"
+  },
+  "de": "Das Fass Bier ist schon leer.",
+  "en": "The keg of beer is already empty."
+ },
+ {
+  "id": "voc:C1:das Gehör",
+  "at": 0,
+  "expect": {
+   "de": "Ich gehöre dir.",
+   "en": "I'm yours."
+  },
+  "de": "Hunde haben ein sehr feines Gehör.",
+  "en": "Dogs have a very keen sense of hearing."
+ },
+ {
+  "id": "voc:C1:das Gehör",
+  "at": 1,
+  "expect": {
+   "de": "Ich gehöre hierher.",
+   "en": "My place is here."
+  },
+  "de": "Im Alter lässt das Gehör oft nach.",
+  "en": "Hearing often gets worse with age."
+ },
+ {
+  "id": "voc:A2:der Tausch",
+  "at": 0,
+  "expect": {
+   "de": "Tausche es aus.",
+   "en": "Replace it."
+  },
+  "de": "Der Tausch war für beide fair.",
+  "en": "The exchange was fair for both of them."
+ },
+ {
+  "id": "voc:A2:der Tausch",
+  "at": 1,
+  "expect": {
+   "de": "Bitte tausche es in ein blaues Exemplar um.",
+   "en": "Please change this for a blue one."
+  },
+  "de": "Im Tausch gegen mein Rad bekam ich seine Kamera.",
+  "en": "In exchange for my bike I got his camera."
+ },
+ {
+  "id": "voc:B1:der Ruf",
+  "at": 0,
+  "expect": {
+   "de": "Ruf Tom an!",
+   "en": "Call Tom."
+  },
+  "de": "Wir hörten einen lauten Ruf aus dem Wald.",
+  "en": "We heard a loud shout from the woods."
+ },
+ {
+  "id": "voc:B1:der Ruf",
+  "at": 1,
+  "expect": {
+   "de": "Ruf mich an.",
+   "en": "Call me."
+  },
+  "de": "Das Hotel hat einen guten Ruf.",
+  "en": "The hotel has a good reputation."
+ },
+ {
+  "id": "voc:B1:der Tanz",
+  "at": 0,
+  "expect": {
+   "de": "Tanz!",
+   "en": "Dance!"
+  },
+  "de": "Der Tanz dauert nur drei Minuten.",
+  "en": "The dance lasts only three minutes."
+ },
+ {
+  "id": "voc:B1:der Tanz",
+  "at": 1,
+  "expect": {
+   "de": "Tanz weiter.",
+   "en": "Keep dancing."
+  },
+  "de": "Darf ich um den nächsten Tanz bitten?",
+  "en": "May I have the next dance?"
+ },
+ {
+  "id": "voc:A2:die Box",
+  "at": 0,
+  "expect": {
+   "de": "Boxen Sie?",
+   "en": "Do you box?"
+  },
+  "de": "Die Spielsachen kommen in die blaue Box.",
+  "en": "The toys go in the blue box."
+ },
+ {
+  "id": "voc:B1:die Leiter",
+  "at": 0,
+  "expect": {
+   "de": "Tom ist der Leiter.",
+   "en": "Tom is the leader."
+  },
+  "de": "Die Leiter steht an der Wand.",
+  "en": "The ladder is standing against the wall."
+ },
+ {
+  "id": "voc:B1:dank",
+  "at": 0,
+  "expect": {
+   "de": "Vielen Dank!",
+   "en": "Thank you very much!"
+  },
+  "de": "Dank deiner Hilfe sind wir schon fertig.",
+  "en": "Thanks to your help we have already finished."
+ },
+ {
+  "id": "voc:B1:dank",
+  "at": 1,
+  "expect": {
+   "de": "Gott sei Dank!",
+   "en": "Thank God."
+  },
+  "de": "Dank des guten Wetters konnten wir draußen essen.",
+  "en": "Thanks to the good weather we were able to eat outside."
+ },
+ {
+  "id": "voc:B1:greifen",
+  "at": 0,
+  "expect": {
+   "de": "Greifen wir an!",
+   "en": "Let's attack."
+  },
+  "de": "Das Baby greift nach meiner Brille.",
+  "en": "The baby is reaching for my glasses."
+ },
+ {
+  "id": "voc:B1:greifen",
+  "at": 1,
+  "expect": {
+   "de": "Wir greifen an.",
+   "en": "We'll attack."
+  },
+  "de": "Sie griff zum Telefon und rief die Polizei.",
+  "en": "She grabbed the phone and called the police."
+ },
+ {
+  "id": "voc:B1:wirken",
+  "at": 0,
+  "expect": {
+   "de": "Du wirkst mit.",
+   "en": "You're cooperating."
+  },
+  "de": "Die Tablette wirkt nach einer halben Stunde.",
+  "en": "The tablet takes effect after half an hour."
+ },
+ {
+  "id": "voc:B1:wirken",
+  "at": 1,
+  "expect": {
+   "de": "Ihr wirkt mit.",
+   "en": "You're cooperating."
+  },
+  "de": "Der Tee wirkt bei mir immer.",
+  "en": "The tea always works for me."
+ },
+ {
+  "id": "voc:B2:angesehen",
+  "at": 0,
+  "expect": {
+   "de": "Hast du ihn angesehen?",
+   "en": "Were you looking at him?"
+  },
+  "de": "Sie ist eine angesehene Ärztin.",
+  "en": "She is a respected doctor."
+ },
+ {
+  "id": "voc:B2:angesehen",
+  "at": 1,
+  "expect": {
+   "de": "Er hat mich angesehen.",
+   "en": "He looked again."
+  },
+  "de": "Die Familie ist im Dorf sehr angesehen.",
+  "en": "The family is highly regarded in the village."
+ },
+ {
+  "id": "voc:B1:heil",
+  "at": 0,
+  "expect": {
+   "de": "Die Wunden heilen.",
+   "en": "The wounds are healing."
+  },
+  "de": "Zum Glück ist das Glas heil geblieben.",
+  "en": "Luckily the glass stayed in one piece."
+ },
+ {
+  "id": "voc:B1:heil",
+  "at": 1,
+  "expect": {
+   "de": "Arzt, heile dich selbst!",
+   "en": "Physician, heal thyself."
+  },
+  "de": "Kommt heil nach Hause!",
+  "en": "Get home safe and sound!"
+ },
+ {
+  "id": "voc:B2:übertrieben",
+  "at": 0,
+  "expect": {
+   "de": "Er hat übertrieben.",
+   "en": "He exaggerated."
+  },
+  "de": "Der Preis ist völlig übertrieben.",
+  "en": "The price is completely excessive."
+ },
+ {
+  "id": "voc:B2:übertrieben",
+  "at": 1,
+  "expect": {
+   "de": "Tom hat übertrieben.",
+   "en": "Tom exaggerated."
+  },
+  "de": "Das war eine übertriebene Reaktion.",
+  "en": "That was an exaggerated reaction."
+ },
+ {
+  "id": "voc:C1:ausgelassen",
+  "at": 0,
+  "expect": {
+   "de": "Du hast etwas ausgelassen.",
+   "en": "You've omitted something."
+  },
+  "de": "Die Stimmung auf der Feier war ausgelassen.",
+  "en": "The mood at the party was exuberant."
+ },
+ {
+  "id": "voc:C1:ausgelassen",
+  "at": 1,
+  "expect": {
+   "de": "Du hast eine Stelle ausgelassen.",
+   "en": "You missed a spot."
+  },
+  "de": "Die ausgelassenen Kinder tobten durch den Garten.",
+  "en": "The boisterous children romped through the garden."
+ },
+ {
+  "id": "voc:B1:zerbrochen",
+  "at": 0,
+  "expect": {
+   "de": "Er hat es zerbrochen.",
+   "en": "He broke it."
+  },
+  "de": "Auf dem Boden lag eine zerbrochene Tasse.",
+  "en": "A broken cup lay on the floor."
+ },
+ {
+  "id": "voc:B1:zerbrochen",
+  "at": 1,
+  "expect": {
+   "de": "Wer hat das zerbrochen?",
+   "en": "Who broke this?"
+  },
+  "de": "Pass auf die zerbrochenen Gläser auf!",
+  "en": "Watch out for the broken glasses!"
+ },
+ {
+  "id": "voc:A1:kommen",
+  "at": 1,
+  "expect": {
+   "de": "Kommst du morgen mit?",
+   "en": "Are you coming along tomorrow?"
+  },
+  "de": "Kommst du morgen zu mir?",
+  "en": "Are you coming to my place tomorrow?"
+ },
+ {
+  "id": "voc:A1:nehmen",
+  "at": 2,
+  "expect": {
+   "de": "Ich nehme mir vor, dieses Jahr mehr Sport zu treiben.",
+   "en": "I am resolving to do more exercise this year."
+  },
+  "de": "Nimmst du den Bus oder das Rad?",
+  "en": "Are you taking the bus or the bike?"
+ },
+ {
+  "id": "voc:A1:schlafen",
+  "at": 2,
+  "expect": {
+   "de": "Nach so einem langen Tag schlafe ich sofort ein.",
+   "en": "After such a long day I fall asleep immediately."
+  },
+  "de": "Nach so einem langen Tag schlafe ich immer gut.",
+  "en": "After such a long day I always sleep well."
+ },
+ {
+  "id": "voc:A1:danke",
+  "at": 2,
+  "expect": {
+   "de": "Ich möchte mich noch einmal herzlich bei Ihnen bedanken.",
+   "en": "I would like to thank you once again warmly."
+  },
+  "de": "Nein danke, ich bin schon satt.",
+  "en": "No thank you, I'm already full."
+ },
+ {
+  "id": "voc:A1:eins",
+  "at": 2,
+  "expect": {
+   "de": "Von zehn Aufgaben habe ich nur eine falsch gemacht.",
+   "en": "Out of ten tasks I only got one wrong."
+  },
+  "de": "Der Zug fährt um eins ab.",
+  "en": "The train leaves at one."
+ },
+ {
+  "id": "voc:A1:fragen",
+  "at": 2,
+  "expect": {
+   "de": "Wenn du unsicher bist, frag einfach noch einmal nach.",
+   "en": "If you are unsure, just ask again."
+  },
+  "de": "Wenn du unsicher bist, frag einfach den Lehrer.",
+  "en": "If you're not sure, just ask the teacher."
+ },
+ {
+  "id": "voc:A1:telefonieren",
+  "at": 2,
+  "expect": {
+   "de": "Manche Dinge klärt man besser persönlich als am Telefon.",
+   "en": "Some things are better settled in person than on the phone."
+  },
+  "de": "Manche Dinge klärt man besser persönlich, als lange zu telefonieren.",
+  "en": "Some things are better settled in person than in long phone calls."
+ },
+ {
+  "id": "voc:A2:hängen",
+  "at": 2,
+  "expect": {
+   "de": "Von der Entscheidung hängt sehr viel ab.",
+   "en": "A great deal depends on the decision."
+  },
+  "de": "Das Bild hängt schief an der Wand.",
+  "en": "The picture is hanging crooked on the wall."
+ },
+ {
+  "id": "voc:A2:anschauen",
+  "at": 2,
+  "expect": {
+   "de": "Wer genauer hinschaut, entdeckt überraschende Details.",
+   "en": "Whoever looks more closely discovers surprising details."
+  },
+  "de": "Wer das Bild genauer anschaut, entdeckt überraschende Details.",
+  "en": "Anyone who looks at the picture more closely discovers surprising details."
+ },
+ {
+  "id": "voc:A1:pünktlich",
+  "at": 2,
+  "expect": {
+   "de": "In Deutschland wird Pünktlichkeit oft als Zeichen von Respekt verstanden.",
+   "en": "In Germany punctuality is often understood as a sign of respect."
+  },
+  "de": "In Deutschland ist es wichtig, pünktlich zu sein.",
+  "en": "In Germany it is important to be on time."
+ },
+ {
+  "id": "voc:B1:zuverlässig",
+  "at": 2,
+  "expect": {
+   "de": "Auf ihn kann man sich verlassen – er ist die Zuverlässigkeit in Person.",
+   "en": "You can rely on him – he is reliability personified."
+  },
+  "de": "Ohne zuverlässige Kollegen geht hier nichts.",
+  "en": "Nothing works here without reliable colleagues."
+ },
+ {
+  "id": "voc:B2:bewältigen",
+  "at": 0,
+  "expect": {
+   "de": "Sie lernt, mit dem Alltag besser umzugehen.",
+   "en": "She is learning to cope better with everyday life."
+  },
+  "de": "Sie lernt, den Alltag wieder allein zu bewältigen.",
+  "en": "She is learning to cope with everyday life on her own again."
+ },
+ {
+  "id": "voc:B1:reduzieren",
+  "at": 1,
+  "expect": {
+   "de": "Die Firma will ihren Papierverbrauch halbieren.",
+   "en": "The company wants to halve its paper consumption."
+  },
+  "de": "Die Firma will ihren Papierverbrauch um die Hälfte reduzieren.",
+  "en": "The company wants to reduce its paper use by half."
+ },
+ {
+  "id": "voc:B1:brutto",
+  "at": 1,
+  "expect": {
+   "de": "Vom Bruttolohn gehen noch Steuern ab.",
+   "en": "Taxes are still deducted from the gross wage."
+  },
+  "de": "Sie verdient dreitausend Euro brutto im Monat.",
+  "en": "She earns three thousand euros gross a month."
+ },
+ {
+  "id": "voc:A1:passen",
+  "at": 4,
+  "expect": {
+   "de": "Die beiden passen wirklich gut zusammen, finde ich.",
+   "en": "The two really suit each other well, I think."
+  },
+  "de": "Die Hose passt mir nicht mehr.",
+  "en": "The trousers don't fit me any more."
+ },
+ {
+  "id": "voc:A1:über",
+  "at": 1,
+  "expect": {
+   "de": "überbleiben",
+   "en": "to be left over, to remain"
+  },
+  "de": "Das Bild hängt über dem Sofa.",
+  "en": "The picture hangs over the sofa."
+ },
+ {
+  "id": "voc:B1:zwar",
+  "at": 1,
+  "expect": {
+   "de": "Franz Kafka, Amerika",
+   "en": "They were admiring the play, but you could see they were disappointed."
+  },
+  "de": "Die Wohnung ist zwar klein, aber sehr hell.",
+  "en": "The flat is admittedly small, but very bright."
+ },
+ {
+  "id": "voc:A1:ab",
+  "at": 0,
+  "expect": {
+   "de": "Warte ab!",
+   "en": "Give it time."
+  },
+  "de": "Ab morgen gilt der neue Fahrplan.",
+  "en": "The new timetable applies from tomorrow."
+ },
+ {
+  "id": "voc:A2:lassen",
+  "at": 0,
+  "expect": {
+   "de": "Lasst es dort!",
+   "en": "Leave it there."
+  },
+  "de": "Lass mich bitte schlafen.",
+  "en": "Please let me sleep."
+ },
+ {
+  "id": "voc:B2:betont",
+  "at": 1,
+  "expect": {
+   "de": "Sie betonten den Umweltschutz.",
+   "en": "They stressed protection of the environment."
+  },
+  "de": "Die betonte Silbe ist lang.",
+  "en": "The stressed syllable is long."
+ },
+ {
+  "id": "voc:A2:bauen",
+  "at": 0,
+  "expect": {
+   "de": "Tom baut um.",
+   "en": "Tom is remodeling."
+  },
+  "de": "Sie bauen ein Haus am See.",
+  "en": "They are building a house by the lake."
+ },
+ {
+  "id": "voc:A2:meinen",
+  "at": 1,
+  "expect": {
+   "de": "Meine Rede!",
+   "en": "That's what I've always said."
+  },
+  "de": "Was meinst du dazu?",
+  "en": "What do you think about it?"
+ },
+ {
+  "id": "voc:B1:punkten",
+  "at": 0,
+  "expect": {
+   "de": "Tom punktete zweimal.",
+   "en": "Tom scored twice."
+  },
+  "de": "Mit der Idee konnte sie beim Chef punkten.",
+  "en": "She was able to score with her boss with that idea."
+ },
+ {
+  "id": "voc:B1:sichern",
+  "at": 0,
+  "expect": {
+   "de": "Sichere den Bereich ab.",
+   "en": "Secure the area."
+  },
+  "de": "Zwei Wachen sichern den Eingang.",
+  "en": "Two guards are securing the entrance."
+ },
+ {
+  "id": "voc:B1:treten",
+  "at": 1,
+  "expect": {
+   "de": "Bitte treten Sie ein!",
+   "en": "Please come in!"
+  },
+  "de": "Er trat ans Fenster.",
+  "en": "He stepped to the window."
+ },
+ {
+  "id": "voc:B1:geschickt",
+  "at": 1,
+  "expect": {
+   "de": "Hat er Sie geschickt?",
+   "en": "Did he send you?"
+  },
+  "de": "Sie ist sehr geschickt mit den Händen.",
+  "en": "She is very skilful with her hands."
+ },
+ {
+  "id": "voc:A2:drehen",
+  "at": 1,
+  "expect": {
+   "de": "Dreht um, bitte!",
+   "en": "Turn back, please."
+  },
+  "de": "Dreh den Schlüssel nach links.",
+  "en": "Turn the key to the left."
+ },
+ {
+  "id": "voc:A2:rufen",
+  "at": 1,
+  "expect": {
+   "de": "Rufe Tom an!",
+   "en": "Call Tom."
+  },
+  "de": "Ich habe dich dreimal gerufen.",
+  "en": "I called you three times."
+ },
+ {
+  "id": "voc:A1:schicken",
+  "at": 0,
+  "expect": {
+   "de": "Wie geschickt!",
+   "en": "How clever!"
+  },
+  "de": "Kannst du mir das Foto schicken?",
+  "en": "Can you send me the photo?"
+ },
+ {
+  "id": "voc:B2:gefasst",
+  "at": 1,
+  "expect": {
+   "de": "Man hat ihn gefasst.",
+   "en": "They've caught him."
+  },
+  "de": "Er klang ruhig und gefasst.",
+  "en": "He sounded calm and composed."
+ },
+ {
+  "id": "voc:B2:umgehen",
+  "at": 1,
+  "expect": {
+   "de": "Tom kann damit umgehen.",
+   "en": "Tom can handle it."
+  },
+  "de": "Wir umgehen den Stau auf der Landstraße.",
+  "en": "We are avoiding the traffic jam by taking the country road."
+ },
+ {
+  "id": "voc:B2:verfügen",
+  "at": 1,
+  "expect": {
+   "de": "Verfüge nie über Geld, ehe du es hast.",
+   "en": "Never spend your money before you have it."
+  },
+  "de": "Das Gericht verfügte die Schließung des Lokals.",
+  "en": "The court ordered the closure of the bar."
+ },
+ {
+  "id": "voc:A2:brechen",
+  "at": 0,
+  "expect": {
+   "de": "Brechen wir auf?",
+   "en": "Are we leaving?"
+  },
+  "de": "Das Eis bricht unter seinen Füßen.",
+  "en": "The ice is breaking under his feet."
+ },
+ {
+  "id": "voc:B2:wider",
+  "at": 0,
+  "expect": {
+   "de": "Wasser spiegelt Licht wider.",
+   "en": "Water reflects light."
+  },
+  "de": "Er hat wider besseres Wissen geschwiegen.",
+  "en": "He kept silent against his better judgement."
+ },
+ {
+  "id": "voc:A2:jo",
+  "at": 1,
+  "expect": {
+   "de": "Ich möchte dir João vorstellen.",
+   "en": "I'd like you to meet João."
+  },
+  "de": "Jo, das passt.",
+  "en": "Yeah, that works."
+ },
+ {
+  "id": "voc:B1:reißen",
+  "at": 1,
+  "expect": {
+   "de": "Wir reißen das alte Haus ab.",
+   "en": "We are bringing down the old house."
+  },
+  "de": "Das Seil ist gerissen.",
+  "en": "The rope has torn."
+ },
+ {
+  "id": "voc:B1:schalten",
+  "at": 0,
+  "expect": {
+   "de": "Schalte es an.",
+   "en": "Turn it on."
+  },
+  "de": "Die Ampel schaltet gleich auf Grün.",
+  "en": "The traffic light is about to switch to green."
+ },
+ {
+  "id": "voc:B1:verdächtig",
+  "at": 0,
+  "expect": {
+   "de": "Wen verdächtigen Sie?",
+   "en": "Who do you suspect?"
+  },
+  "de": "Der Mann kam mir verdächtig vor.",
+  "en": "The man seemed suspicious to me."
+ },
+ {
+  "id": "voc:B1:widerstehen",
+  "at": 0,
+  "expect": {
+   "de": "Widerstand ist zwecklos.",
+   "en": "It's useless to try and resist."
+  },
+  "de": "Bei Schokolade kann ich nicht widerstehen.",
+  "en": "I can't resist chocolate."
+ },
+ {
+  "id": "voc:B2:kehren",
+  "at": 0,
+  "expect": {
+   "de": "Kehren wir um!",
+   "en": "Let's turn back."
+  },
+  "de": "Er kehrt jeden Samstag die Treppe.",
+  "en": "He sweeps the stairs every Saturday."
+ },
+ {
+  "id": "voc:B2:schmeißen",
+  "at": 0,
+  "expect": {
+   "de": "Schmeißt ihn raus!",
+   "en": "Get him out of here!"
+  },
+  "de": "Schmeiß das Papier in den Müll.",
+  "en": "Chuck the paper in the bin."
+ },
+ {
+  "id": "voc:B2:starren",
+  "at": 1,
+  "expect": {
+   "de": "Wen starrt Tom an?",
+   "en": "Who's Tom looking at?"
+  },
+  "de": "Er starrte auf den Bildschirm.",
+  "en": "He stared at the screen."
+ },
+ {
+  "id": "voc:C1:streben",
+  "at": 0,
+  "expect": {
+   "de": "Ebendas war unser Streben.",
+   "en": "That's what we were striving for."
+  },
+  "de": "Viele Menschen streben nach Glück.",
+  "en": "Many people strive for happiness."
+ },
+ {
+  "id": "voc:A2:stimmen",
+  "at": 0,
+  "expect": {
+   "de": "Wir stimmen dem Vorschlag zu.",
+   "en": "We agree to the proposal."
+  },
+  "de": "Stimmt das wirklich?",
+  "en": "Is that really true?"
+ },
+ {
+  "id": "voc:C1:vorgenommen",
+  "at": 1,
+  "expect": {
+   "de": "Ich habe mir viel vorgenommen.",
+   "en": "I have set myself a lot to do."
+  },
+  "de": "Die vorgenommenen Änderungen stehen im Anhang.",
+  "en": "The changes made are listed in the appendix."
+ },
+ {
+  "id": "voc:B2:schrecken",
+  "at": 0,
+  "expect": {
+   "de": "Die hohen Preise schrecken viele Käufer ab.",
+   "en": "The high prices put off many buyers."
+  },
+  "de": "Ein lauter Knall schreckte sie aus dem Schlaf.",
+  "en": "A loud bang startled her from her sleep."
+ },
+ {
+  "id": "voc:B2:schnallen",
+  "at": 0,
+  "expect": {
+   "de": "Schnall dich bitte an!",
+   "en": "Please buckle up!"
+  },
+  "de": "Er schnallt den Koffer auf das Dach.",
+  "en": "He is strapping the suitcase to the roof."
+ },
+ {
+  "id": "voc:A2:grüßen",
+  "at": 0,
+  "expect": {
+   "de": "Grüße von Tom.",
+   "en": "Tom says hello."
+  },
+  "de": "Sie grüßt jeden Nachbarn freundlich.",
+  "en": "She greets every neighbour in a friendly way."
+ },
+ {
+  "id": "voc:A1:baden",
+  "at": 0,
+  "expect": {
+   "de": "Bade!",
+   "en": "Take a bath."
+  },
+  "de": "Am Abend baden wir das Baby.",
+  "en": "In the evening we bath the baby."
+ },
+ {
+  "id": "voc:A1:danken",
+  "at": 1,
+  "expect": {
+   "de": "Danke sehr!",
+   "en": "Thank you very much!"
+  },
+  "de": "Wir danken allen für die Geschenke.",
+  "en": "We thank everyone for the presents."
+ },
+ {
+  "id": "voc:A1:fremd",
+  "at": 4,
+  "expect": {
+   "de": "Über Erfahrungen mit dem Fremdsein sprechen wir.",
+   "en": "We talk about experiences of being a stranger."
+  },
+  "de": "In der neuen Stadt fühlte sie sich fremd.",
+  "en": "She felt like a stranger in the new town."
+ },
+ {
+  "id": "voc:A2:durchfallen",
+  "at": 0,
+  "expect": {
+   "de": "Ich bin durch die Prüfung gefallen.",
+   "en": "I failed the exam."
+  },
+  "de": "Zwei Schüler sind in Mathe durchgefallen.",
+  "en": "Two pupils failed maths."
+ },
+ {
+  "id": "voc:A2:leid",
+  "at": 0,
+  "expect": {
+   "de": "Leider nicht.",
+   "en": "I'm afraid not."
+  },
+  "de": "Ich bin den Lärm leid.",
+  "en": "I am tired of the noise."
+ },
+ {
+  "id": "voc:A2:leid",
+  "at": 1,
+  "expect": {
+   "de": "Tom wird leiden.",
+   "en": "Tom will suffer."
+  },
+  "de": "Sie ist es leid, immer zu warten.",
+  "en": "She is sick of always waiting."
+ }
+]

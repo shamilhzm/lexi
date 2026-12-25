@@ -19,7 +19,7 @@
 //   from the corpus while the beat plays (`measure.ts`).
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { LayoutGroup, motion, useReducedMotion } from 'motion/react';
-import { ArrowRight, Check, ChevronLeft, GraduationCap, RotateCcw, X } from 'lucide-react';
+import { ArrowDown, ArrowRight, Check, ChevronLeft, GraduationCap, RotateCcw, X } from 'lucide-react';
 import Layer, { topLayer } from '../Layer.tsx';
 import Button from '../ui/Button.tsx';
 import Kicker from '../ui/Kicker.tsx';
@@ -66,9 +66,45 @@ export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClos
 
   useEffect(() => { if (last) markFilmSeen(film.id); }, [last, film.id]);
 
-  const next = useCallback(() => { if (canNext && !last) setI((n) => n + 1); }, [canNext, last]);
-  const prev = useCallback(() => setI((n) => Math.max(0, n - 1)), []);
   const body = useRef<HTMLDivElement>(null);
+  const still = useReducedMotion();
+  // **Weiter shows the rest of a beat before it leaves it** *(2026-12-25)*. On a small
+  // phone a beat can end under the footer: the compound's result, the chart's sentence
+  // and the last rows of a list waited for a scroll that nothing asked for. Scrolling by
+  // itself would take the narration away before it is read, so the learner's own press
+  // does it, and the arrow points down while there is more.
+  const foot = useRef<HTMLDivElement>(null);
+  const [more, setMore] = useState(false);
+  const below = useCallback(() => {
+    // What the card holds, not the card: its empty foot may go under the footer.
+    const held = [...(body.current?.querySelectorAll('section *') ?? [])].filter((el) => !el.childElementCount);
+    const top = foot.current?.getBoundingClientRect().top;
+    return held.length && top !== undefined ? Math.max(...held.map((el) => el.getBoundingClientRect().bottom)) - top : 0;
+  }, []);
+  useEffect(() => {
+    const section = body.current?.querySelector('section');
+    const scroller = body.current?.closest('.overflow-y-auto');
+    if (!section || !scroller) return;
+    const look = () => setMore(below() > 4);
+    const grown = new ResizeObserver(look);
+    grown.observe(section); grown.observe(scroller);
+    scroller.addEventListener('scroll', look, { passive: true });
+    const settled = window.setTimeout(look, 900);   // an entrance moves words, not boxes
+    return () => { window.clearTimeout(settled); grown.disconnect(); scroller.removeEventListener('scroll', look); };
+  }, [i, below]);
+  const next = useCallback(() => {
+    if (!canNext || last) return;
+    const rest = below();
+    const scroller = body.current?.closest('.overflow-y-auto');
+    if (rest > 4 && scroller) {
+      // A page at a time, less a line, so a beat taller than the screen skips nothing.
+      const page = (foot.current?.getBoundingClientRect().top ?? 0) - 120;
+      scroller.scrollBy({ top: Math.min(rest + 4, Math.max(120, page)), behavior: still ? 'auto' : 'smooth' });
+      return;
+    }
+    setI((n) => n + 1);
+  }, [canNext, last, below, still]);
+  const prev = useCallback(() => setI((n) => Math.max(0, n - 1)), []);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement | null;
@@ -88,8 +124,6 @@ export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClos
 
   // After a guess the picked option is disabled and would strand focus: hand it
   // to Weiter, which is what comes next.
-  const foot = useRef<HTMLDivElement>(null);
-  const still = useReducedMotion();
   const answer = (k: number) => {
     if (answered[i] !== undefined) return;
     setAnswered((a) => ({ ...a, [i]: k }));
@@ -137,7 +171,9 @@ export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClos
           {!last && (
             <Button block onClick={next} aria-disabled={!canNext || undefined}
               className={canNext ? '' : 'opacity-40'}>
-              {canNext ? <>Weiter <ArrowRight size={16} /></> : 'Guess first'}
+              {!canNext ? 'Guess first' : more
+                ? <>Weiter <span className="sr-only">(the rest of this part)</span> <ArrowDown size={16} /></>
+                : <>Weiter <ArrowRight size={16} /></>}
             </Button>
           )}
         </div>

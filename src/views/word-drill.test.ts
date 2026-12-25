@@ -9,6 +9,7 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { registerWords } from '../data/index.ts';
 import { resetSurfaceIndex } from '../lib/surface.ts';
+import { QUALIFIED_PLURALS } from '../data/qualified-plurals.ts';
 import { meaningOptions, meaningPool, reversePool, glossOverlap, eligibleModes, pluralNearMisses, pluralsOf, askablePlural } from './drills.tsx';
 import { stepsFor } from '../components/WordDrill.tsx';
 import type { Word } from '../types.ts';
@@ -230,6 +231,18 @@ describe('the plural item never marks a dictionary plural wrong', () => {
       ['die Creme', 'Cremen'], ['der Clan', 'Clane'],
     ];
     expect(restored.filter(([t, f]) => pluralNearMisses(card(t)).includes(f))).toEqual([]);
+  });
+
+  it('never calls a regional, rare or homograph plural wrong', () => {
+    for (const [term, forms] of Object.entries(QUALIFIED_PLURALS)) {
+      const c = card(term);
+      expect(c, term).toBeDefined();
+      const stated = pluralsOf(c).map((p) => p.replace(/^die\s+/, ''));
+      for (const f of forms) {
+        expect(stated, `${term}: ${f} is taught, so it needs no row`).not.toContain(f);
+        expect(pluralNearMisses(c), term).not.toContain(f);
+      }
+    }
   });
 
   it('asks no plural of das Kölsch, which de.wiktionary says has none', () => {

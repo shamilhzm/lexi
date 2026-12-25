@@ -974,7 +974,7 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   1,975 cards (`scripts/corpus/path50k-load.ts`), the pace was hidden, and nothing in the
   app said so. A learner now names a level and a date in Üben's third part (`#/plan`), and
   Lexi says what a day costs **before** they agree: from zero, every card to C2 in a year of
-  six-day weeks is 43 new words a study day, from an hour and a half in the first month to
+  six-day weeks is 44 new words a study day, from an hour and a half in the first month to
   two and three quarter hours by the last. The review cost comes from the scheduler
   (`scripts/corpus/plan-load.ts`), not from a guess, and the chart shows the last month as
   plainly as the first.

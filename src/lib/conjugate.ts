@@ -229,6 +229,7 @@ const TABLE: Record<string, Entry> = {
   wiederwählen: { praesens: six('wähle wieder','wählst wieder','wählt wieder','wählen wieder','wählt wieder','wählen wieder'), praeteritum: six('wählte wieder','wähltest wieder','wählte wieder','wählten wieder','wähltet wieder','wählten wieder'), partizip: 'wiedergewählt', aux: 'haben' },
   standhalten: { praesens: six('halte stand','hältst stand','hält stand','halten stand','haltet stand','halten stand'), praeteritum: six('hielt stand','hieltst stand','hielt stand','hielten stand','hieltet stand','hielten stand'), partizip: 'standgehalten', aux: 'haben' },
   lahmlegen: { praesens: six('lege lahm','legst lahm','legt lahm','legen lahm','legt lahm','legen lahm'), praeteritum: six('legte lahm','legtest lahm','legte lahm','legten lahm','legtet lahm','legten lahm'), partizip: 'lahmgelegt', aux: 'haben' },
+  salzen: { praesens: six('salze','salzt','salzt','salzen','salzt','salzen'), praeteritum: six('salzte','salztest','salzte','salzten','salztet','salzten'), partizip: 'gesalzen', aux: 'haben' },
   mahlen: { praesens: six('mahle','mahlst','mahlt','mahlen','mahlt','mahlen'), praeteritum: six('mahlte','mahltest','mahlte','mahlten','mahltet','mahlten'), partizip: 'gemahlen', aux: 'haben' },
   nachvollziehen: { praesens: six('vollziehe nach','vollziehst nach','vollzieht nach','vollziehen nach','vollzieht nach','vollziehen nach'), praeteritum: six('vollzog nach','vollzogst nach','vollzog nach','vollzogen nach','vollzogt nach','vollzogen nach'), partizip: 'nachvollzogen', aux: 'haben' },
   nachweisen: { praesens: six('weise nach','weist nach','weist nach','weisen nach','weist nach','weisen nach'), praeteritum: six('wies nach','wiesest nach','wies nach','wiesen nach','wiest nach','wiesen nach'), partizip: 'nachgewiesen', aux: 'haben' },
@@ -520,6 +521,8 @@ const SEED_ROOTS = [
   'klären', 'grenzen', 'decken', 'lehnen', 'weisen', 'schränken', 'dämmen',
   'wachen', 'ruhen', 'zünden', 'regen', 'beugen', 'heitern', 'hellen', 'kurbeln',
   'hetzen', 'tönen', 'winken', 'checken', 'probieren',
+  // *aufwärmen*, carded 2026-12-25 without *wärmen*, built «geaufwärmt».
+  'wärmen',
   // Three roots the corpus stopped carding, or never did — added 2026-08-25 when
   // the reflexive drill gate opened and three cards came out unconjugatable:
   // *sich aneignen* built **«aneigne» / «geaneignet»**, *sich abkühlen* and
@@ -659,7 +662,7 @@ const SEPARABLE = [
   // **gedazugehört**, **vorkommte zu**, **dastehte**, **schiefgehte**. A split
   // still needs a known root after the prefix, so `da` does not touch *danken*
   // or *dauern*, and `weh` does not touch *wehren*.
-  'weh', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
+  'weh', 'leid', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
   // Added 2026-11-23, same check, same shape, from the frequency-gap cards:
   // **heimkommte / geheimkommt**, **gepreisgebt**, **bereithaltete**,
   // **bevorstehte**, **gegutmacht**. Split-only, so `preis` leaves *preisen*,
@@ -676,7 +679,7 @@ const SEP_SCAN = [...SEPARABLE].sort((a, b) => b.length - a.length);
 // older ones also mark a verb that *looks* split but has no root as unreliable
 // (*aufräumen* before *räumen* was seeded); for these that test fires on
 // *dauern*, *danken* and *sich wehren*, which are not prefixed at all.
-const SPLIT_ONLY = new Set(['weh', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
+const SPLIT_ONLY = new Set(['weh', 'leid', 'hoch', 'sicher', 'fertig', 'nahe', 'da', 'dazu', 'zuvor', 'schief',
   'heim', 'preis', 'bereit', 'bevor', 'gut']);
 const INSEP_SCAN = [...INSEPARABLE].sort((a, b) => b.length - a.length);
 const STRONG_SCAN = [...new Set([...GATE_PREFIXES, ...SEPARABLE, ...AMBIGUOUS_PREFIXES])].sort((a, b) => b.length - a.length);
