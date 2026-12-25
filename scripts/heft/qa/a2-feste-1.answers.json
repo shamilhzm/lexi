@@ -18,6 +18,7 @@
   "5cc0fba490": "voc:A2:der Advent",
   "6340ccd824": "voc:A2:die Dekoration",
   "6e5ddf9ad8": "voc:A2:die Puppe",
+  "6f25aa30fb": "voc:A2:der Weihnachtsbaum",
   "79a67fe17e": "voc:A2:das Spielzeug",
   "7a71e2d013": "voc:A2:der Luftballon",
   "97db09ad64": "voc:A1:die Party",
@@ -389,6 +390,52 @@
       "B": "party (die Party)",
       "confidence": "fairly sure",
       "why": "A shows only hanging lanterns and paper chains, while B has balloons, bunting and confetti suggesting a party."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "6f25aa30fb": {
+     "en": "Christmas tree",
+     "alt": [
+      "Christmas",
+      "fir tree"
+     ],
+     "de": "der Weihnachtsbaum"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2aaa134fc8",
+     "B": "6f25aa30fb",
+     "reply": {
+      "A": "fir tree; Christmas tree (der Tannenbaum)",
+      "B": "Christmas tree (der Weihnachtsbaum)",
+      "confidence": "sure",
+      "why": "A shows plain firs with cones, while B shows a tree with a star, candles and baubles on a stand."
+     }
+    },
+    "p2": {
+     "A": "6f25aa30fb",
+     "B": "c777b3927e",
+     "reply": {
+      "A": "Christmas tree (der Weihnachtsbaum)",
+      "B": "to decorate, adorn (schmücken)",
+      "confidence": "sure",
+      "why": "A shows the finished decorated tree, while B shows a person hanging baubles on a tree."
      }
     }
    }

@@ -1,6 +1,15 @@
 {
  "chunk": "a2-feste-1",
  "words": {
+  "voc:A2:der Advent": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A season; its picture is the wreath, der Adventskranz."
+   },
+   "tries": [],
+   "pairs": []
+  },
   "voc:A2:die Bombe": {
    "status": "skipped",
    "skip": {
@@ -34,11 +43,11 @@
    "pairs": []
   },
   "voc:A2:der Weihnachtsbaum": {
-   "status": "failed",
-   "sha": "1d20d56f00",
-   "bytes": 4877,
+   "status": "passed",
+   "sha": "6f25aa30fb",
+   "bytes": 4352,
    "pencil": "leaf",
-   "share": 0.63,
+   "share": 0.78,
    "tries": [
     {
      "sha": "1d20d56f00",
@@ -51,6 +60,19 @@
      "de": "das Weihnachten",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "6f25aa30fb",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "Christmas tree",
+     "alt": [
+      "Christmas",
+      "fir tree"
+     ],
+     "de": "der Weihnachtsbaum",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -71,9 +93,26 @@
      "pass": true,
      "confidence": "sure",
      "why": "B shows someone hanging baubles on a tree, while A is the finished tree."
+    },
+    {
+     "with": "voc:A2:der Tannenbaum",
+     "round": 2,
+     "sha": "6f25aa30fb",
+     "withSha": "2aaa134fc8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows plain firs with cones, while B shows a tree with a star, candles and baubles on a stand."
+    },
+    {
+     "with": "voc:A2:schmücken",
+     "round": 2,
+     "sha": "6f25aa30fb",
+     "withSha": "c777b3927e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the finished decorated tree, while B shows a person hanging baubles on a tree."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:der Tannenbaum": {
    "status": "passed",
@@ -105,6 +144,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is decorated with a star, candles and presents, while B shows plain firs with cones."
+    },
+    {
+     "with": "voc:A2:der Weihnachtsbaum",
+     "round": 2,
+     "sha": "2aaa134fc8",
+     "withSha": "6f25aa30fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows plain firs with cones, while B shows a tree with a star, candles and baubles on a stand."
     }
    ]
   },
@@ -138,6 +186,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "B shows someone hanging baubles on a tree, while A is the finished tree."
+    },
+    {
+     "with": "voc:A2:der Weihnachtsbaum",
+     "round": 2,
+     "sha": "c777b3927e",
+     "withSha": "6f25aa30fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the finished decorated tree, while B shows a person hanging baubles on a tree."
     }
    ]
   },
@@ -205,40 +262,6 @@
      "why": "A shows decorated eggs hung on branches, while B is a bird's nest on a branch."
     }
    ]
-  },
-  "voc:A2:der Advent": {
-   "status": "failed",
-   "sha": "5cc0fba490",
-   "bytes": 4012,
-   "pencil": "leaf",
-   "share": 0.72,
-   "tries": [
-    {
-     "sha": "5cc0fba490",
-     "round": 1,
-     "date": "2026-12-25",
-     "en": "Advent wreath",
-     "alt": [
-      "Advent",
-      "candles"
-     ],
-     "de": "der Adventskranz",
-     "pass": false,
-     "article": "der"
-    }
-   ],
-   "pairs": [
-    {
-     "with": "voc:A2:die Kerze",
-     "round": 1,
-     "sha": "5cc0fba490",
-     "withSha": "4652dc7822",
-     "pass": true,
-     "confidence": "sure",
-     "why": "B is an Advent wreath with four candles, two lit, while A is a single candle."
-    }
-   ],
-   "todo": "redraw it"
   },
   "voc:A2:das Feuerwerk": {
    "status": "passed",

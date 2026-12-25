@@ -1,0 +1,392 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-health-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "09d92faaa1": "voc:A2:der Daumen",
+  "19cd145856": "voc:A2:das Medikament",
+  "1c8f61f862": "voc:A2:die Verletzung",
+  "25ed87c88c": "voc:A2:der Darm",
+  "346d7cfe56": "voc:A2:das Pflaster",
+  "37023c361d": "voc:A1:krank",
+  "3fd69abd81": "voc:A2:der Tropfen",
+  "402f60c095": "voc:A2:das Blut",
+  "532590ef56": "voc:A1:aufstehen",
+  "55847ae279": "voc:A2:der Wickeltisch",
+  "59c08dbe37": "voc:A2:die Tablette",
+  "5eefc1f91d": "voc:A2:untersuchen",
+  "66f02cee42": "voc:A2:die Sauna",
+  "76517c3d5a": "voc:A2:die Schulter",
+  "84cda22333": "voc:A2:der Muskel",
+  "87a64ed56a": "voc:A2:aufwachen",
+  "88b442b7a3": "voc:A2:der Zeh",
+  "8f82a192cc": "voc:A2:der Knochen",
+  "9010e13349": "voc:A2:die Lunge",
+  "9356f737ec": "voc:A2:gestresst",
+  "9ac721c988": "voc:A2:die Allergie",
+  "ae5ce26944": "voc:A2:die Operation",
+  "ba50dceab5": "voc:A2:husten",
+  "bab8555413": "voc:A1:der Fuß",
+  "be1a1960fc": "voc:A1:der Arzt",
+  "caca5b7a18": "voc:A2:die Erkältung",
+  "e282215994": "voc:A2:die Windel",
+  "f00056bddf": "voc:A2:stark",
+  "f01b862ab1": "voc:A2:die Impfung",
+  "f0e1271935": "voc:A2:der Magen",
+  "f46cac22bc": "voc:A2:der Kopfschmerz",
+  "f55484d23e": "voc:A2:der Wecker",
+  "f823736ab4": "voc:A1:die Hand"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "09d92faaa1": {
+     "en": "thumb",
+     "alt": [
+      "thumbs up",
+      "finger"
+     ],
+     "de": "der Daumen"
+    },
+    "25ed87c88c": {
+     "en": "intestine",
+     "alt": [
+      "bowel",
+      "digestion"
+     ],
+     "de": "der Darm"
+    },
+    "402f60c095": {
+     "en": "blood",
+     "alt": [
+      "to bleed",
+      "drop of blood"
+     ],
+     "de": "das Blut"
+    },
+    "5eefc1f91d": {
+     "en": "to examine",
+     "alt": [
+      "doctor",
+      "examination"
+     ],
+     "de": "untersuchen"
+    },
+    "84cda22333": {
+     "en": "muscle",
+     "alt": [
+      "strength",
+      "biceps"
+     ],
+     "de": "der Muskel"
+    },
+    "8f82a192cc": {
+     "en": "bone",
+     "alt": [
+      "dog bone"
+     ],
+     "de": "der Knochen"
+    },
+    "ae5ce26944": {
+     "en": "operation",
+     "alt": [
+      "surgery",
+      "operating room"
+     ],
+     "de": "die Operation"
+    },
+    "e282215994": {
+     "en": "diaper",
+     "alt": [
+      "nappy"
+     ],
+     "de": "die Windel"
+    },
+    "f46cac22bc": {
+     "en": "headache",
+     "alt": [
+      "migraine",
+      "stress"
+     ],
+     "de": "die Kopfschmerzen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "19cd145856": {
+     "en": "medicine",
+     "alt": [
+      "medication",
+      "cough syrup"
+     ],
+     "de": "das Medikament"
+    },
+    "346d7cfe56": {
+     "en": "plaster",
+     "alt": [
+      "band-aid",
+      "adhesive bandage"
+     ],
+     "de": "das Pflaster"
+    },
+    "55847ae279": {
+     "en": "changing table",
+     "alt": [
+      "changing a baby",
+      "baby"
+     ],
+     "de": "der Wickeltisch"
+    },
+    "66f02cee42": {
+     "en": "sauna",
+     "alt": [
+      "to sweat",
+      "steam bath"
+     ],
+     "de": "die Sauna"
+    },
+    "87a64ed56a": {
+     "en": "to wake up",
+     "alt": [
+      "to get up",
+      "to stretch"
+     ],
+     "de": "aufwachen"
+    },
+    "9010e13349": {
+     "en": "lungs",
+     "alt": [
+      "lung",
+      "breathing"
+     ],
+     "de": "die Lunge"
+    },
+    "ba50dceab5": {
+     "en": "to cough",
+     "alt": [
+      "cough",
+      "to sneeze"
+     ],
+     "de": "husten"
+    },
+    "f01b862ab1": {
+     "en": "vaccination",
+     "alt": [
+      "injection",
+      "to vaccinate"
+     ],
+     "de": "die Impfung"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "1c8f61f862": {
+     "en": "injured",
+     "alt": [
+      "injury",
+      "patient"
+     ],
+     "de": "verletzt"
+    },
+    "3fd69abd81": {
+     "en": "drop",
+     "alt": [
+      "drops",
+      "dropper"
+     ],
+     "de": "der Tropfen"
+    },
+    "59c08dbe37": {
+     "en": "tablet",
+     "alt": [
+      "pill",
+      "medication"
+     ],
+     "de": "die Tablette"
+    },
+    "76517c3d5a": {
+     "en": "shoulder",
+     "alt": [
+      "upper arm"
+     ],
+     "de": "die Schulter"
+    },
+    "88b442b7a3": {
+     "en": "toe",
+     "alt": [
+      "big toe",
+      "toenail"
+     ],
+     "de": "der Zeh"
+    },
+    "9ac721c988": {
+     "en": "allergy",
+     "alt": [
+      "to sneeze",
+      "cat allergy"
+     ],
+     "de": "die Allergie"
+    },
+    "caca5b7a18": {
+     "en": "a cold",
+     "alt": [
+      "sick",
+      "flu"
+     ],
+     "de": "die Erkältung"
+    },
+    "f0e1271935": {
+     "en": "stomach",
+     "alt": [
+      "digestion"
+     ],
+     "de": "der Magen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "9356f737ec",
+     "B": "f46cac22bc",
+     "reply": {
+      "A": "stressed (gestresst)",
+      "B": "headache (der Kopfschmerz)",
+      "confidence": "sure",
+      "why": "A shows someone clutching their head between stacks of work, while B shows pain bolts around the head."
+     }
+    },
+    "p2": {
+     "A": "37023c361d",
+     "B": "caca5b7a18",
+     "reply": {
+      "A": "ill, sick (krank)",
+      "B": "cold (illness) (die Erkältung)",
+      "confidence": "sure",
+      "why": "A is a person in bed with medicine, while B shows nose-blowing, tissues and a hot drink."
+     }
+    },
+    "p3": {
+     "A": "9ac721c988",
+     "B": "ba50dceab5",
+     "reply": {
+      "A": "allergy (die Allergie)",
+      "B": "to cough (husten)",
+      "confidence": "sure",
+      "why": "A shows a sneeze next to a cat, while B shows coughing into a fist."
+     }
+    },
+    "p4": {
+     "A": "19cd145856",
+     "B": "59c08dbe37",
+     "reply": {
+      "A": "medicine, medication (das Medikament)",
+      "B": "pill, tablet (die Tablette)",
+      "confidence": "sure",
+      "why": "A shows a syrup bottle and a medicine box, while B shows only tablets and a blister pack."
+     }
+    },
+    "p5": {
+     "A": "3fd69abd81",
+     "B": "402f60c095",
+     "reply": {
+      "A": "drop (medicine) (der Tropfen)",
+      "B": "blood (das Blut)",
+      "confidence": "sure",
+      "why": "A shows a dropper with a drop, while B shows red drops at a fingertip."
+     }
+    },
+    "p6": {
+     "A": "5eefc1f91d",
+     "B": "be1a1960fc",
+     "reply": {
+      "A": "to examine (untersuchen)",
+      "B": "doctor (der Arzt)",
+      "confidence": "sure",
+      "why": "A shows the act of listening to a patient's back, while B shows a single figure in a white coat with a stethoscope."
+     }
+    },
+    "p7": {
+     "A": "84cda22333",
+     "B": "f00056bddf",
+     "reply": {
+      "A": "muscle (der Muskel)",
+      "B": "strong (stark)",
+      "confidence": "sure",
+      "why": "A highlights the biceps, while B shows a person lifting a heavy barbell."
+     }
+    },
+    "p8": {
+     "A": "88b442b7a3",
+     "B": "bab8555413",
+     "reply": {
+      "A": "toe (der Zeh)",
+      "B": "foot (der Fuß)",
+      "confidence": "sure",
+      "why": "A highlights the big toe with an arrow, while B shows the whole foot."
+     }
+    },
+    "p9": {
+     "A": "09d92faaa1",
+     "B": "f823736ab4",
+     "reply": {
+      "A": "thumb (der Daumen)",
+      "B": "hand (die Hand)",
+      "confidence": "sure",
+      "why": "A highlights the thumb with an arrow, while B shows the whole hand."
+     }
+    },
+    "p10": {
+     "A": "532590ef56",
+     "B": "87a64ed56a",
+     "reply": {
+      "A": "to get up (aufstehen)",
+      "B": "to awake, to wake up (aufwachen)",
+      "confidence": "sure",
+      "why": "A shows someone rising from the bed to stand, while B shows someone stretching in bed at sunrise."
+     }
+    },
+    "p11": {
+     "A": "87a64ed56a",
+     "B": "f55484d23e",
+     "reply": {
+      "A": "to awake, to wake up (aufwachen)",
+      "B": "alarm clock (der Wecker)",
+      "confidence": "sure",
+      "why": "A shows a person waking in bed, while B shows a ringing alarm clock."
+     }
+    },
+    "p12": {
+     "A": "1c8f61f862",
+     "B": "346d7cfe56",
+     "reply": {
+      "A": "injury (die Verletzung)",
+      "B": "plaster / bandage (das Pflaster)",
+      "confidence": "sure",
+      "why": "A shows a bandaged person with an arm in a sling, while B shows an adhesive plaster."
+     }
+    }
+   }
+  }
+ ]
+}

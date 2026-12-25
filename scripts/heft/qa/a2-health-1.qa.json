@@ -1,0 +1,735 @@
+{
+ "chunk": "a2-health-1",
+ "words": {
+  "voc:A2:husten": {
+   "status": "passed",
+   "sha": "ba50dceab5",
+   "bytes": 1735,
+   "pencil": "leaf",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "ba50dceab5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to cough",
+     "alt": [
+      "cough",
+      "to sneeze"
+     ],
+     "de": "husten",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Allergie",
+     "round": 1,
+     "sha": "ba50dceab5",
+     "withSha": "9ac721c988",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a sneeze next to a cat, while B shows coughing into a fist."
+    }
+   ]
+  },
+  "voc:A2:die Erkältung": {
+   "status": "passed",
+   "sha": "caca5b7a18",
+   "bytes": 2861,
+   "pencil": "leaf",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "caca5b7a18",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "a cold",
+     "alt": [
+      "sick",
+      "flu"
+     ],
+     "de": "die Erkältung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:krank",
+     "round": 1,
+     "sha": "caca5b7a18",
+     "withSha": "37023c361d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person in bed with medicine, while B shows nose-blowing, tissues and a hot drink."
+    }
+   ]
+  },
+  "voc:A2:der Kopfschmerz": {
+   "status": "passed",
+   "sha": "f46cac22bc",
+   "bytes": 3009,
+   "pencil": "skin3",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "f46cac22bc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "headache",
+     "alt": [
+      "migraine",
+      "stress"
+     ],
+     "de": "die Kopfschmerzen",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:gestresst",
+     "round": 1,
+     "sha": "f46cac22bc",
+     "withSha": "9356f737ec",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone clutching their head between stacks of work, while B shows pain bolts around the head."
+    }
+   ]
+  },
+  "voc:A2:das Pflaster": {
+   "status": "passed",
+   "sha": "346d7cfe56",
+   "bytes": 1773,
+   "pencil": "camel",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "346d7cfe56",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "plaster",
+     "alt": [
+      "band-aid",
+      "adhesive bandage"
+     ],
+     "de": "das Pflaster",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Verletzung",
+     "round": 1,
+     "sha": "346d7cfe56",
+     "withSha": "1c8f61f862",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a bandaged person with an arm in a sling, while B shows an adhesive plaster."
+    }
+   ]
+  },
+  "voc:A2:die Verletzung": {
+   "status": "passed",
+   "sha": "1c8f61f862",
+   "bytes": 2398,
+   "pencil": "coral",
+   "share": 0.41,
+   "tries": [
+    {
+     "sha": "1c8f61f862",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "injured",
+     "alt": [
+      "injury",
+      "patient"
+     ],
+     "de": "verletzt",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Pflaster",
+     "round": 1,
+     "sha": "1c8f61f862",
+     "withSha": "346d7cfe56",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a bandaged person with an arm in a sling, while B shows an adhesive plaster."
+    }
+   ]
+  },
+  "voc:A2:das Medikament": {
+   "status": "passed",
+   "sha": "19cd145856",
+   "bytes": 2032,
+   "pencil": "brown",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "19cd145856",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "medicine",
+     "alt": [
+      "medication",
+      "cough syrup"
+     ],
+     "de": "das Medikament",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Tablette",
+     "round": 1,
+     "sha": "19cd145856",
+     "withSha": "59c08dbe37",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a syrup bottle and a medicine box, while B shows only tablets and a blister pack."
+    }
+   ]
+  },
+  "voc:A2:die Tablette": {
+   "status": "passed",
+   "sha": "59c08dbe37",
+   "bytes": 2382,
+   "pencil": "graphite",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "59c08dbe37",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "tablet",
+     "alt": [
+      "pill",
+      "medication"
+     ],
+     "de": "die Tablette",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Medikament",
+     "round": 1,
+     "sha": "59c08dbe37",
+     "withSha": "19cd145856",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a syrup bottle and a medicine box, while B shows only tablets and a blister pack."
+    }
+   ]
+  },
+  "voc:A2:der Tropfen": {
+   "status": "passed",
+   "sha": "3fd69abd81",
+   "bytes": 997,
+   "pencil": "sky",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "3fd69abd81",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "drop",
+     "alt": [
+      "drops",
+      "dropper"
+     ],
+     "de": "der Tropfen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Blut",
+     "round": 1,
+     "sha": "3fd69abd81",
+     "withSha": "402f60c095",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a dropper with a drop, while B shows red drops at a fingertip."
+    }
+   ]
+  },
+  "voc:A2:das Blut": {
+   "status": "passed",
+   "sha": "402f60c095",
+   "bytes": 1298,
+   "pencil": "skin1",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "402f60c095",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "blood",
+     "alt": [
+      "to bleed",
+      "drop of blood"
+     ],
+     "de": "das Blut",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Tropfen",
+     "round": 1,
+     "sha": "402f60c095",
+     "withSha": "3fd69abd81",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a dropper with a drop, while B shows red drops at a fingertip."
+    }
+   ]
+  },
+  "voc:A2:die Impfung": {
+   "status": "passed",
+   "sha": "f01b862ab1",
+   "bytes": 3118,
+   "pencil": "sky",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "f01b862ab1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "vaccination",
+     "alt": [
+      "injection",
+      "to vaccinate"
+     ],
+     "de": "die Impfung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:untersuchen": {
+   "status": "passed",
+   "sha": "5eefc1f91d",
+   "bytes": 2568,
+   "pencil": "skin3",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "5eefc1f91d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to examine",
+     "alt": [
+      "doctor",
+      "examination"
+     ],
+     "de": "untersuchen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Arzt",
+     "round": 1,
+     "sha": "5eefc1f91d",
+     "withSha": "be1a1960fc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the act of listening to a patient's back, while B shows a single figure in a white coat with a stethoscope."
+    }
+   ]
+  },
+  "voc:A2:die Operation": {
+   "status": "passed",
+   "sha": "ae5ce26944",
+   "bytes": 2249,
+   "pencil": "leaf",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "ae5ce26944",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "operation",
+     "alt": [
+      "surgery",
+      "operating room"
+     ],
+     "de": "die Operation",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Allergie": {
+   "status": "passed",
+   "sha": "9ac721c988",
+   "bytes": 2680,
+   "pencil": "coral",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "9ac721c988",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "allergy",
+     "alt": [
+      "to sneeze",
+      "cat allergy"
+     ],
+     "de": "die Allergie",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:husten",
+     "round": 1,
+     "sha": "9ac721c988",
+     "withSha": "ba50dceab5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a sneeze next to a cat, while B shows coughing into a fist."
+    }
+   ]
+  },
+  "voc:A2:der Knochen": {
+   "status": "passed",
+   "sha": "8f82a192cc",
+   "bytes": 900,
+   "pencil": "camel",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "8f82a192cc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bone",
+     "alt": [
+      "dog bone"
+     ],
+     "de": "der Knochen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Muskel": {
+   "status": "passed",
+   "sha": "84cda22333",
+   "bytes": 1019,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "84cda22333",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "muscle",
+     "alt": [
+      "strength",
+      "biceps"
+     ],
+     "de": "der Muskel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:stark",
+     "round": 1,
+     "sha": "84cda22333",
+     "withSha": "f00056bddf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the biceps, while B shows a person lifting a heavy barbell."
+    }
+   ]
+  },
+  "voc:A2:die Lunge": {
+   "status": "passed",
+   "sha": "9010e13349",
+   "bytes": 930,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "9010e13349",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "lungs",
+     "alt": [
+      "lung",
+      "breathing"
+     ],
+     "de": "die Lunge",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Magen": {
+   "status": "passed",
+   "sha": "f0e1271935",
+   "bytes": 913,
+   "pencil": "ochre",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "f0e1271935",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "stomach",
+     "alt": [
+      "digestion"
+     ],
+     "de": "der Magen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Darm": {
+   "status": "passed",
+   "sha": "25ed87c88c",
+   "bytes": 1714,
+   "pencil": "brick",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "25ed87c88c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "intestine",
+     "alt": [
+      "bowel",
+      "digestion"
+     ],
+     "de": "der Darm",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Zeh": {
+   "status": "passed",
+   "sha": "88b442b7a3",
+   "bytes": 858,
+   "pencil": "skin3",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "88b442b7a3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "toe",
+     "alt": [
+      "big toe",
+      "toenail"
+     ],
+     "de": "der Zeh",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Fuß",
+     "round": 1,
+     "sha": "88b442b7a3",
+     "withSha": "bab8555413",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the big toe with an arrow, while B shows the whole foot."
+    }
+   ]
+  },
+  "voc:A2:der Daumen": {
+   "status": "passed",
+   "sha": "09d92faaa1",
+   "bytes": 1023,
+   "pencil": "skin2",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "09d92faaa1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "thumb",
+     "alt": [
+      "thumbs up",
+      "finger"
+     ],
+     "de": "der Daumen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Hand",
+     "round": 1,
+     "sha": "09d92faaa1",
+     "withSha": "f823736ab4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the thumb with an arrow, while B shows the whole hand."
+    }
+   ]
+  },
+  "voc:A2:die Schulter": {
+   "status": "passed",
+   "sha": "76517c3d5a",
+   "bytes": 661,
+   "pencil": "skin2",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "76517c3d5a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "shoulder",
+     "alt": [
+      "upper arm"
+     ],
+     "de": "die Schulter",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Sauna": {
+   "status": "passed",
+   "sha": "66f02cee42",
+   "bytes": 3165,
+   "pencil": "camel",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "66f02cee42",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sauna",
+     "alt": [
+      "to sweat",
+      "steam bath"
+     ],
+     "de": "die Sauna",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:aufwachen": {
+   "status": "passed",
+   "sha": "87a64ed56a",
+   "bytes": 3235,
+   "pencil": "sky",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "87a64ed56a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to wake up",
+     "alt": [
+      "to get up",
+      "to stretch"
+     ],
+     "de": "aufwachen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:aufstehen",
+     "round": 1,
+     "sha": "87a64ed56a",
+     "withSha": "532590ef56",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone rising from the bed to stand, while B shows someone stretching in bed at sunrise."
+    },
+    {
+     "with": "voc:A2:der Wecker",
+     "round": 1,
+     "sha": "87a64ed56a",
+     "withSha": "f55484d23e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person waking in bed, while B shows a ringing alarm clock."
+    }
+   ]
+  },
+  "voc:A2:die Windel": {
+   "status": "passed",
+   "sha": "e282215994",
+   "bytes": 1183,
+   "pencil": "sky",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "e282215994",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "diaper",
+     "alt": [
+      "nappy"
+     ],
+     "de": "die Windel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Wickeltisch": {
+   "status": "passed",
+   "sha": "55847ae279",
+   "bytes": 1732,
+   "pencil": "camel",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "55847ae279",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "changing table",
+     "alt": [
+      "changing a baby",
+      "baby"
+     ],
+     "de": "der Wickeltisch",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

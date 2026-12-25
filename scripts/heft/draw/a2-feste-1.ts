@@ -68,21 +68,20 @@ function present(x: number, y: number, w: number, h: number, box: string, rib: s
 }
 
 {
-  // The Christmas tree: decked with candles and baubles, the star on top, presents under.
-  const TREE = 'M120 34 C112 48 100 60 90 66 C96 68 102 67 106 66 C96 84 80 98 66 104 C76 107 86 105 92 102 C82 122 62 138 46 144 C70 154 96 150 120 148 C144 150 170 154 194 144 C178 138 158 122 148 102 C154 105 164 107 174 104 C160 98 144 84 134 66 C138 67 144 68 150 66 C140 60 128 48 120 34 Z';
-  const a = present(52, 150, 38, 26, P.coral, P.ochre); const b = present(148, 156, 46, 20, P.ochre, P.coral);
-  const candles: Pt[] = [[104, 66], [138, 66], [86, 102], [154, 102], [66, 141], [174, 141]];
-  const balls: Pt[] = [[120, 62], [108, 92], [134, 98], [86, 130], [120, 122], [156, 132]];
+  // The Christmas tree, alone and large in its stand: candles, baubles, the star on top.
+  const wide = ([x, y]: Pt): Pt => [120 + (x - 120) * 1.22, 152 + (y - 150) * 1.04];
+  const TREE = mapPath('M120 34 C112 48 100 60 90 66 C96 68 102 67 106 66 C96 84 80 98 66 104 C76 107 86 105 92 102 C82 122 62 138 46 144 C70 154 96 150 120 148 C144 150 170 154 194 144 C178 138 158 122 148 102 C154 105 164 107 174 104 C160 98 144 84 134 66 C138 67 144 68 150 66 C140 60 128 48 120 34 Z', wide);
+  const candles = ([[104, 66], [138, 66], [86, 102], [154, 102], [66, 141], [174, 141]] as Pt[]).map(wide);
+  const balls = ([[120, 62], [108, 92], [134, 98], [86, 130], [120, 122], [156, 132]] as Pt[]).map(wide);
+  const STAND = 'M96 164 H144 L152 176 H88 Z';
   draw('der Weihnachtsbaum', picture(
-    pencil(path(TREE, { fill: P.leaf })),
-    pen(path(TREE), rect(112, 149, 16, 26),
-      thin('M94 112 C106 122 130 126 150 114 M78 134 C96 140 108 140 118 138', 1.8),
-      ...balls.map(([x, y]) => circle(x, y, 7, { fill: 'paper' })),
-      ...candles.map(([x, y]) => rect(x - 3, y - 14, 6, 14, { fill: 'paper', 'stroke-width': 2 })), paper(star(120, 27, 17))),
-    pencil(...balls.map(([x, y], i) => circle(x, y, 7, { fill: i % 2 ? P.ochre : P.coral })), path(star(120, 27, 17), { fill: P.ochre }), ...candles.map(([x, y]) => path(flame(x, y - 16), { fill: P.ochre }))),
-    pen(...candles.map(([x, y]) => thin(flame(x, y - 16))), ...balls.map(([x, y]) => thin(d`M${x - 3} ${y - 1} C${x - 3} ${y - 3} ${x - 1} ${y - 4} ${x} ${y - 4}`, 1.3)), a.mask, b.mask),
-    pencil(a.fill, b.fill),
-    pen(a.ink, b.ink, ground(32, 210)),
+    pencil(path(TREE, { fill: P.leaf }), path(STAND, { fill: P.coral })),
+    pen(path(TREE), rect(112, 151, 16, 13), path(STAND), thin('M112 160 L102 157 M128 160 L138 157', 3.4),
+      thin(mapPath('M94 112 C106 122 130 126 150 114 M78 134 C96 140 108 140 118 138', wide), 1.8),
+      ...balls.map(([x, y]) => circle(x, y, 8, { fill: 'paper' })),
+      ...candles.map(([x, y]) => rect(x - 3, y - 14, 6, 14, { fill: 'paper', 'stroke-width': 2 })), paper(star(120, 23, 16))),
+    pencil(...balls.map(([x, y], i) => circle(x, y, 8, { fill: i % 2 ? P.ochre : P.coral })), path(star(120, 23, 16), { fill: P.ochre }), ...candles.map(([x, y]) => path(flame(x, y - 16), { fill: P.ochre }))),
+    pen(...candles.map(([x, y]) => thin(flame(x, y - 16))), ...balls.map(([x, y]) => thin(d`M${x - 3} ${y - 1} C${x - 3} ${y - 3} ${x - 1} ${y - 4} ${x} ${y - 4}`, 1.3)), ground(48, 192)),
   ));
 }
 
@@ -173,34 +172,7 @@ const zig = (x: number, y: number, r: number) =>
   ));
 }
 
-{
-  // Advent: the wreath of fir with its four candles, two of them already lit.
-  const cx = 120; const cy = 136;
-  const RING = `M${[...Array(36)].map((_, i) => {
-    const a = (i / 36) * Math.PI * 2; const k = i % 2 ? 1.07 : 0.94;
-    return d`${cx + 94 * k * Math.cos(a)} ${cy + 40 * k * Math.sin(a)}`;
-  }).join(' L')} Z`;
-  const HOLE = 'M72 132 C72 120 96 116 120 116 C144 116 168 120 168 132 C168 144 144 148 120 148 C96 148 72 144 72 132 Z';
-  const needles: string[] = [];
-  for (let i = 0; i < 22; i++) {
-    const a = (i / 22) * Math.PI * 2; const x = cx + 74 * Math.cos(a); const y = cy + 28 * Math.sin(a);
-    needles.push(d`M${x - 7} ${y - 5} L${x} ${y + 2} L${x + 7} ${y - 5}`);
-  }
-  const can: [number, number][] = [[96, 108], [164, 118], [70, 146], [140, 160]];
-  const lit = [2, 3];
-  const body = ([x, y]: [number, number]) => d`M${x - 9} ${y - 46} H${x + 9} V${y} C${x + 9} ${y + 6} ${x - 9} ${y + 6} ${x - 9} ${y} Z`;
-  const bow = 'M104 170 C86 156 76 170 84 176 C90 180 98 174 104 170 C110 174 118 180 124 176 C132 170 122 156 104 170 Z M101 172 L90 188 L97 187 L100 192 L105 174 L112 191 L115 185 L122 187 L108 171 Z';
-  draw('der Advent', picture(
-    pencil(path(RING, { fill: P.leaf })),
-    pen(path(RING), paper(HOLE), thin(needles.join(' '))),
-    pen(...can.map((p) => paper(body(p)))),
-    pencil(...can.map((p) => path(body(p), { fill: P.coral })), ...lit.map((i) => path(flame(can[i][0], can[i][1] - 52, 1.5), { fill: P.ochre }))),
-    pen(...can.map((p) => path(body(p)) + ellipse(p[0], p[1] - 46, 9, 3) + path(d`M${p[0]} ${p[1] - 46} V${p[1] - 52}`, { 'stroke-width': 2 })),
-      ...lit.map((i) => path(flame(can[i][0], can[i][1] - 52, 1.5), { 'stroke-width': 2 })), paper(bow, 2.2)),
-    pencil(path(bow, { fill: P.coral })),
-    pen(path(bow, { 'stroke-width': 2.2 }), circle(104, 171, 4, { fill: 'paper', 'stroke-width': 2 })),
-  ));
-}
+skip('TIME', 'A season; its picture is the wreath, der Adventskranz.', 'der Advent');
 
 {
   // Fireworks: three bursts high over the roofs of the town.
