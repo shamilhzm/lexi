@@ -39,8 +39,17 @@ export async function pages(titles: string[], log: (s: string) => void = () => {
 }
 
 export interface Said { ipa: string; label: string }
-export interface Take { file: string; ipa: string | null; label: string; region: boolean }
-export interface Section { pos: string[]; gender: string[]; heading: string; ipas: Said[]; takes: Take[] }
+export interface Take {
+  file: string; ipa: string | null; label: string; region: boolean;
+  /** The page says a child is speaking: `{{Audio|De-Schule.ogg|Schule (kindliche Stimme)}}`. */
+  child?: boolean;
+}
+export interface Section {
+  pos: string[]; gender: string[]; heading: string; ipas: Said[]; takes: Take[];
+  /** Recordings on other lines than the one read here: a second pronunciation with its own
+   *  (*Teddybär*), a child's line (*spielen*). `pick.ts` reports them. */
+  unread: string[];
+}
 
 /** The templates on a line, with the text that stands before each. Braces nest. */
 function templates(line: string): { before: string; body: string }[] {
@@ -81,11 +90,12 @@ export function sections(wt: string): Section[] {
         const [, file, ...rest] = t.body.split(/\|(?![^{]*\}\})/);
         if (!file?.trim()) return [];
         const said = rest.filter((r) => !/^spr=/.test(r)).map(inner).find(Boolean) ?? null;
-        const title = titleKey(file);
-        return [{ file: title, ipa: said, label, region: rest.some((r) => /^spr=(?:at|ch|by|bar|als)/.test(r)) || /^(?:De-(?:at|ch)-|BY-|Bar-)/i.test(title) }];
+        const title = titleKey(file); const child = /kindlich|kinderstimme/i.test(`${label} ${rest.join(' ')}`);
+        return [{ file: title, ipa: said, label, region: rest.some((r) => /^spr=(?:at|ch|by|bar|als)/.test(r)) || /^(?:De-(?:at|ch)-|BY-|Bar-)/i.test(title), ...(child ? { child } : {}) }];
       });
+      const listed = [...sec.matchAll(/\{\{Audio\|([^|{}\n]*\.\w+)/g)].map((m) => titleKey(m[1]));
       out.push({
-        heading, ipas, takes,
+        heading, ipas, takes, unread: [...new Set(listed)].filter((f) => !takes.some((t) => t.file === f)),
         pos: [...heading.matchAll(/\{\{Wortart\|([^|}]+)\|Deutsch\}\}/g)].map((m) => m[1].trim()),
         gender: [...(/\{\{([mfn]{1,3})\.?\}\}/g)[Symbol.matchAll](heading)].flatMap((m) => [...m[1]]),
       });

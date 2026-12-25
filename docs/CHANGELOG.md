@@ -41,19 +41,66 @@ and never tried. Past B1 there was almost nothing to read. Nothing said how Germ
   leave and return five times.
 - **The offline pack** fetched four screens under the words "nothing is missing offline". It
   now fetches every chunk the app loads on demand, and a test reads the list from the source.
-  The words download is 3.4 MB, from 1.4.
+  The words download is 3.6 MB with A2's pictures, from 1.4.
 - **Phones:** the session header with three pills fits 375 points; a unit's key and the
   course's clear the tab bar on an SE.
-- **Not built:** listening. A person can say a single A1 word (the entry below), but no
-  sentence is spoken until the voice question is ruled, so the plan names where to listen
+- **Not built:** listening. A person can say a single A1 or A2 word (the entries below), but
+  no sentence is spoken until the voice question is ruled, so the plan names where to listen
   instead.
+
+---
+
+### 2026-12-25 · A person says the word: recordings for A2
+
+**Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
+
+**Why.** The owner heard A1's recordings ("Sounds good"), put them live and said "Do A2 next".
+
+- **1,705 of A2's 1,779 word cards** play a person saying the word, on the same press and
+  under the same rules as A1's. With A1 that is 2,909 of 3,036. One speaker, Jeuwre, says
+  1,690 of the 1,705. The 74 that stay silent are mostly phrases and verbs with their
+  preposition.
+- **Four of A1's clips were somebody else.** German Wiktionary's page says a child speaks in
+  the main speaker's files for *Schule*, *Auto* and *Unterricht*, and the voice in the one for
+  *Hausaufgabe* is not theirs either. They have been live since `9b3512e`. All four now play
+  the main speaker. The pipeline drops a file the page marks as a child's, and the check lists
+  a clip pitched far from its speaker's others (LESSONS).
+- **Compared, not taken in the page's order.** For 82 words the speaker's other recordings
+  were fetched too, 85 files, to be measured against the card. The page had the two the wrong
+  way round for six: *zeugen*, *durstig*, *zweisprachig*, *salü*, *Operation* and *Star*.
+  Eighteen words play a recording that no page lists, found on Commons under the word itself.
+- **Silent though recorded.** *der Zirkus*'s recording says another word. *farbig*, *der
+  Trainer*, *der Snowboarder* and *der Teddybär* are said another way than their cards write,
+  and *der Schulranzen* has only a child's.
+- **54 cards changed their IPA**, each to a form German Wiktionary gives. Most were wrong:
+  *das Büfett* had the French ending, *die Sängerin* a [ɡ], *sexy* and *der Service* a [z] at
+  the start, *höchstens* no [s] before its *t*, and *sowieso* and *voraussichtlich* the wrong
+  stress. The others had an accepted form that their recording does not say, such as *der
+  Arbeitgeber*, *deshalb* and *alltäglich*.
+- **A sieve, not an ear.** `check.ts` asks which of the level's 1,697 pronunciations each clip
+  sounds most like. For 1,408 of the 1,705 it is the word's own, and for 1,638 that is in the
+  first ten. The least certain were looked at as spectrograms. A German speaker has still to
+  listen.
+- **Weight.** A2's clips are 11.7 MB, about 7 KB each, and its index is 23.5 KB compressed,
+  fetched when an A2 word is on screen. Nothing at boot changed. *Use Lexi offline* offers both
+  levels as one download, now 19 MB, and a phone that already holds A1's is told to refresh.
+  The budget for one level's clips rose from 10 to 12 MB (`scripts/budget.ts`).
+- **Seen on an iPhone 17e simulator:** an A2 word in the feed and in its entry, the speaker's
+  credit, and the refresh, which kept every file. At `accessibility-extra-large` the longest
+  pronunciation wraps inside its button and the offline card holds together.
+- **Left:** BACKLOG, *A human voice*.
 
 ---
 
 ### 2026-12-25 · A2 is drawn, and the backlog's lanes are cleared
 
-**Not live yet:** on the branch `swarm/a2`, waiting for the owner's word. It holds
-production's `9b3512e`.
+**Live as `76ff899`** (2026-12-25, built 12:44:35Z). `main` was fast-forwarded from
+production's `9b3512e` on the owner's word. CI's checks had passed on a git clone of the
+commit (140 test files, 4,019 tests; the budget; `corpus:validate --strict`), and CI passed
+again on `main`. Production's picture files match the commit's, and the six old word pages
+redirect. An iPhone 17 Pro simulator that had opened `9b3512e` moved onto the new build at
+its next load: there *Disko* finds *die Disco*, and *der Zirkus* shows its picture.
+`version.json` names `76ff899`; this paragraph came after it.
 
 **Why.** The owner asked for A2's pictures at A1's standard or better, and for the backlog
 items that wait on nobody, done by a team of agents under one lead: one draws or codes,
@@ -95,8 +142,14 @@ another who has never seen the work tests it, and nothing is merged on a report 
 
 ### 2026-12-25 · A person says the word: recordings for A1
 
-**Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
-Begun 2026-12-22 on the branch `voice/a1-recordings`.
+**Live as `9b3512e`** (2026-12-25, built 00:48:45Z). `main` was fast-forwarded from
+production's `9b30263` on the owner's word, before a German speaker had listened. CI's checks
+had passed on a git clone of the commit (132 test files, 3,731 tests; the budget, with the
+clips at 7,288.5 of 10,240 KB; `corpus:validate --strict`), and CI passed again on `main`. An
+iPhone 17e simulator holding `9b30263` moved onto the new build when it opened its profile
+page. There a press on *gut* ran its clip without an error, its entry named the speaker, and
+*Add the recordings* kept every file. `version.json` names `9b3512e`; this paragraph came
+after it. Begun 2026-12-22 on the branch `voice/a1-recordings`.
 
 **Why.** The owner asked how Lexi could work for someone who learns by seeing and hearing,
 and then said "Give it a voice". Lexi had been silent since 2026-11-26, because every voice

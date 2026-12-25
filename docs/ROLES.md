@@ -727,6 +727,8 @@ open German voice that could say sentences (BACKLOG).
   is often another pronunciation (LESSONS).
 - Is the voice a person's, under a licence the corpus can carry, with their name on it? A
   model's voice must be open-source, pinned and shippable, or Lexi stays silent.
+- Whose voice is it? One account can hold several people's, and a child's never ships
+  (LESSONS).
 - Does anything score pronunciation?
 - When a clip cannot be played, does the learner see why?
 - Speech is processed on Apple's or Google's servers. Is it entered deliberately, and

@@ -49,7 +49,7 @@ the two ever differ.*
 - **Prüfung** holds tests generated from the cards and papers in the telc/Goethe format,
   sat without Hören. (*The exam room returns, and Lexi is silent*.)
 - **A person can say a word, and no model speaks.** A press plays a volunteer's own
-  recording where an open one exists, at A1 so far. Sentences, Hören and the papers'
+  recording where an open one exists, at A1 and A2 so far. Sentences, Hören and the papers'
   listening parts stay silent until an open-source German voice exists. Two synthesized
   tones mark a checked answer. (*A human voice for single words*; refusal *A closed voice*;
   *Two tones*.)
@@ -936,9 +936,10 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   back in Üben. The recordings were made by volunteers for Wiktionary and are kept on
   Wikimedia Commons, each under CC0, CC BY, CC BY-SA or in the public domain. Lexi ships
   trimmed and levelled copies from its own host. It credits every speaker by name, licence
-  and link, under *Where this came from* and in the folder beside the clips. A1 comes
-  first, with 1,204 of its 1,258 word cards. A card without a recording shows its IPA, as
-  before.
+  and link, under *Where this came from* and in the folder beside the clips. A1 came
+  first, with 1,204 of its 1,257 word cards, and A2 followed *(2026-12-25, at the owner's
+  direction: "Do A2 next")* with 1,705 of its 1,779. A card without a recording shows its
+  IPA, as before.
 
   *Why the refusal gives way here.* *A closed voice* is about who speaks: a model nobody
   can inspect, reproduce or ship under the corpus's terms. Someone who recorded a word and
@@ -963,7 +964,7 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   *Forbids:* a synthetic clip among the recordings, or one passed off as a person; a
   recording whose licence is not on the allow-list or whose speaker is not credited; a word
   that plays by itself; a play that writes anything; the button on a card's front, in a
-  drill or in a test. *Leaves open:* A2 to C2, through the same scripts; a drill that
+  drill or in a test. *Leaves open:* B1 to C2, through the same scripts; a drill that
   starts from the sound, which needs a ruling of its own; and sentences, which need a model
   ([LOCAL-AI.md](LOCAL-AI.md), decision 1).
 

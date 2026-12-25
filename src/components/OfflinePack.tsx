@@ -5,8 +5,10 @@ import { useRef, useState } from 'react';
 import { PlaneTakeoff, Check, Loader2, Download, X } from 'lucide-react';
 import Card from './ui/Card.tsx';
 import Button from './ui/Button.tsx';
-import { downloadOffline, offlineRecord, VOICE_MB, type OfflineOptions, type OfflineProgress, type OfflineResult } from '../lib/offline.ts';
+import { downloadOffline, offlineRecord, VOICE_LEVELS, VOICE_MB, type OfflineOptions, type OfflineProgress, type OfflineResult } from '../lib/offline.ts';
 import { BUILD, buildLabel } from '../lib/build.ts';
+
+const list = (xs: readonly string[]) => (xs.length < 2 ? xs[0] : `${xs.slice(0, -1).join(', ')} and ${xs.at(-1)}`);
 
 export default function OfflinePack() {
   const [record, setRecord] = useState(offlineRecord);
@@ -28,8 +30,7 @@ export default function OfflinePack() {
   const hasWords = !!record;
   const hasDictionary = !!record?.dictionary;
   const hasVoice = !!record?.voice;
-  const parts = ['Words', hasDictionary && 'dictionary', hasVoice && 'recordings'].filter(Boolean);
-  const onDevice = parts.length < 2 ? parts[0] : `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}`;
+  const onDevice = list(['Words', ...(hasDictionary ? ['dictionary'] : []), ...(hasVoice ? ['recordings'] : [])]);
   // A new build names new screen files; the data mostly carries over, but the
   // honest label for "downloaded under a different build" is "refresh it".
   const stale = !!record && record.sha !== BUILD.sha;
@@ -41,7 +42,7 @@ export default function OfflinePack() {
         <h2 className="text-base font-semibold">Use Lexi offline</h2>
       </div>
       <p className="text-dim text-xs mb-3 max-w-[60ch]">
-        Lexi keeps what you have opened. This downloads the rest too: every word’s examples at every level, every chapter, film and exam paper, and the 18 books. The dictionary, about 20 MB once unpacked, and the recordings of A1’s words are separate downloads.
+        Lexi keeps what you have opened. This downloads the rest too: every word’s examples at every level, every chapter, film and exam paper, and the 18 books. The dictionary, about 20 MB once unpacked, and the recordings of the {list(VOICE_LEVELS)} words are separate downloads.
       </p>
 
       {progress ? (
@@ -60,7 +61,7 @@ export default function OfflinePack() {
         <div className="flex flex-wrap gap-2 items-center">
           <Button variant={hasWords && !stale ? 'secondary' : 'primary'} className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: false }); }} disabled={!online}>
             <Download size={15} /> {hasWords ? 'Refresh the words' : 'Download the words'}
-            <span className="font-normal">· about 3.5 MB</span>
+            <span className="font-normal">· about 3.6 MB</span>
           </Button>
           <Button variant="secondary" className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: true }); }} disabled={!online}>
             <Download size={14} className="text-accent" /> {hasDictionary ? 'Refresh the dictionary' : 'Add the dictionary'}
