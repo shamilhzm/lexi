@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [The end of 2026: what is left, and why](#the-end-of-2026-what-is-left-and-why--2026-12-25)
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
 - [Left open by the A2 run — 2026-12-25](#left-open-by-the-a2-run--2026-12-25)
@@ -47,6 +48,32 @@
 
 *The quoted blocks at the top are the open work, newest first; the plain sections below them are older passes, kept for their measurements.*
 
+> ## The end of 2026: what is left, and why — 2026-12-25
+>
+> *Every open item below was read against the code on 2026-12-25 and built, closed, or left
+> with what it waits for. This list is the whole of it; each item's own text has the detail.*
+>
+> 1. **On the Mac, where the word lists are.** The branch that added the everyday words had no
+>    `scripts/corpus/data/`. Run, in this order: `npm run corpus:freq` (297 cards have no rank,
+>    so they come last in their level), `npm run corpus:inflections` (the new verbs' attested
+>    forms; until then «Er rührt die Suppe um» is not read as *umrühren*), `npm run
+>    corpus:validate -- --strict`, `npm run corpus:ownership`, `npm test`. · XS
+> 2. **More cards, from the same lists:** path-50k 9 and 8; the exam audit's 1 and 3; the first
+>    learner's chats, 1 (words that need a source somebody consulted). · XL
+> 3. **Before the pack fills again:** path-50k 3, then the rest of 2. · L
+> 4. **Tatoeba links**, one per example (panel review, engineering 5). Needs `tatoeba-deu.tsv`. · M
+> 5. **The plural drill past the rulings** (*Found while closing tier 1*, 4), and three mass nouns
+>    (3) that need a source. · S
+> 6. ***Europa*.** Its page opens on the moon, and the gate wants an article that a continent
+>    does not take. The gate needs a rule for names used without one, as *Deutschland* is. · XS
+> 7. **Smaller, open:** *Separable or not* (chats, 3); the last 13 reflexive examples the gate
+>    would refuse (A2 run, 4); near-twin examples; a topic's words across days (Die Welt heute, 5);
+>    false friends and compounds (web first, 4); the German Commons miner.
+> 8. **The iPhone.** Nothing on this branch was seen on the simulator, and neither was PR 8. · S · 📱
+> 9. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
+>
+> ---
+>
 > ## Triage — 2026-12-14
 >
 > *Every open item in the quoted blocks below was checked against the code on 2026-12-14
@@ -134,9 +161,9 @@
 >    Zirkus* at A2, have a recording that says something else than the card (`rulings.tsv`). *der
 >    Schulranzen* has only a child's. A volunteer could record them all for Commons, where every
 >    dictionary would gain them. · S
-> 8. **`legal.html` credits FrequencyWords as "(MIT)"**, while ATTRIBUTIONS, LICENSE-DATA
+> 8. ✅ *Done 2026-12-25.* **`legal.html` credits FrequencyWords as "(MIT)"**, while ATTRIBUTIONS, LICENSE-DATA
 >    and NOTICE say CC BY-SA 4.0. Found while adding the speakers' credits. · XS
-> 9. **An example with a very long word widens the entry** at an iOS accessibility text size,
+> 9. ✅ *Done 2026-12-25, in the entry and in search; seen in Chromium at a 40 px root.* **An example with a very long word widens the entry** at an iOS accessibility text size,
 >    and the page then scrolls sideways (*die Staatsangehörigkeit*, iPhone SE,
 >    `accessibility-extra-large`). The headword is hyphenated and the examples are not. Found
 >    while driving the play button there. · XS
@@ -144,7 +171,7 @@
 >    speaker's other recording of the word, and A1's were not: 79 cards have one. Four silent
 >    A1 cards (*der Hochschulsport*, *der Rathausplatz*, *die Herrenhose*, *die Sommermode*) have
 >    a recording by the main speaker that no page lists. `pick --level=A1` names them all. · S
-> 11. **An address opened over a word link stays behind it.** `App.tsx` opens a word's entry when
+> 11. ✅ *Done 2026-12-25.* **An address opened over a word link stays behind it.** `App.tsx` opens a word's entry when
 >    the address names one and never closes it when the next address does not. Seen going from
 >    a word's address to Settings'. The Mac app's reminder and widget open Üben by the same
 >    route, so a word left open from Spotlight should cover the session. · XS
@@ -158,16 +185,16 @@
 > 1. ✅ *Done 2026-12-25 (`7a0bc4f`), and seen at AX3 on an iPhone SE.* **Three controls in
 >    Settings at the largest text sizes:** *Appearance* broke inside the word, and *Download
 >    the words* and *Add the dictionary* ran off the screen. · XS · 📱
-> 2. **A film's beat can end below the footer on a small phone.** Title text in most of the
+> 2. ✅ *Done 2026-12-25: *Weiter* scrolls to the rest of a beat before it goes on. Seen in Chromium at 375×549 on ten films.* **A film's beat can end below the footer on a small phone.** Title text in most of the
 >    17, the compound's result (*a2-komposita*, *b2-komposita*, *c1-verhandlung*, *c2-recht*),
 >    the chart's sentence in *b2-veraenderung*, and the lists of *c1-forschung*, *c2-stil* and
 >    *c1-studium* wait for a scroll that nothing asks for. Whether a film scrolls by itself is
 >    a design call, for the UX seat. · S · 📱
-> 3. **What the matcher still misreads:** *Leere den Eimer!* and *Leer mal den Eimer* (a noun
+> 3. ✅ *Done 2026-12-25, all of them.* **What the matcher still misreads:** *Leere den Eimer!* and *Leer mal den Eimer* (a noun
 >    or an adjective at a sentence's start), *die Marine* and *Frau Klein* (the adjective), and
 >    two wrong heads, *Postsendung* under *Endung* and *Dortmund* under *Mund*. The
 >    circumpositions and the nouns no *von* joins are lists written by hand. · S
-> 4. **What the gate still refuses:** a separated new verb (*wies … zurück*); a governed verb
+> 4. *Two of three done 2026-12-25: the separated verb and the governed verb without* sich*. The 13 reflexive examples stay.* **What the gate still refuses:** a separated new verb (*wies … zurück*); a governed verb
 >    without *sich* (*warten auf + A*), whose example must hold the head word verbatim; and by
 >    today's rule 13 of the 337 shipped reflexive examples. · S
 > 5. **Not looked at in this run:** the placement test's result screen after its fades went,
@@ -181,13 +208,13 @@
 >
 > *Read while repairing the five cards (CHANGELOG 2026-12-25). None is an IPA of another word.*
 >
-> 1. **Four cards whose IPA is repaired still carry the other page's fields:** *seit Langem*
+> 1. ✅ *Done 2026-12-25.* **Four cards whose IPA is repaired still carry the other page's fields:** *seit Langem*
 >    (a German definition, and *beileibe* and *bei weitem* as synonyms), *die PIN eingeben*
 >    (*Bittschrift* and *Petition*, from *Eingabe*), and *silbern* and *golden*, defined as
 >    the chemical elements. · XS
-> 2. ***Mir geht es gut* is transcribed as *geht gut*** /ˌɡeːt ˈɡuːt/. Compose the whole
+> 2. ✅ *Done 2026-12-25.* ***Mir geht es gut* is transcribed as *geht gut*** /ˌɡeːt ˈɡuːt/. Compose the whole
 >    phrase, as the governed cards were. · XS
-> 3. **Nouns whose example uses a verb that looks like them.** *die Messe* «Uhren messen
+> 3. ✅ *Done 2026-12-25: 117 examples replaced and 7 removed. `headwordEvidence` stays a list to read, because good compounds share its verdict.* **Nouns whose example uses a verb that looks like them.** *die Messe* «Uhren messen
 >    Zeit», *die Klinge* «Sie klingen sehr müde», *das Gehör* «Ich gehöre dir», *die Klappe*
 >    «Dies wird klappen», *der Griff* «Sie griff ihn an», *die Dauer* «Das wird dauern», *das
 >    Maß* «Ich maß es nicht», *der Tausch*, *der Verlauf*, *das Fass*, *der Ruf*, *die Heirat*.
@@ -214,7 +241,7 @@
 >    lists two plurals for each without comment. Writing them adds a plural drill whose
 >    answer is a sort-plural (*die Sande*); keeping *nur Singular* needs a source that
 >    says so. *der Staub*'s page does say so, which is why it is not on this list. · XS
-> 4. *Build, tier 3.* **The plural item still offers a qualified plural as wrong.** Its
+> 4. *The forms the rulings name are kept out since 2026-12-25 (`data/qualified-plurals.ts`). The rest of the corpus needs the gate to store what a page lists.* **The plural item still offers a qualified plural as wrong.** Its
 >    near-misses exclude only the card's own forms, so *die Saisonen* (Austrian),
 >    *die Krane* (Swiss, technical) or *die Interieure* is shown as a wrong answer. Among
 >    the 77 rulings alone, 50 cards can do it; the corpus-wide figure needs the page
@@ -898,14 +925,14 @@
 > 1. *Build, tier 4. Re-measured 2026-12-14 (`corpus:examcov`): 211 B1 entries lack a card at level (2 filed above, 165 lookup only, 44 absent). The Lexicographer rules the variants against VISION* Regional German beside the standard. **B1's remaining 216 list entries.** 58 are feminine *-in* forms, ~40 Austrian or
 >    Swiss variants (*Billett, Marille, Velo*), 42 stems, 24 multi-word entries. Decide
 >    the regional variants before authoring any: a D-A-CH list, one learner's country.
-> 2. *Build, tier 4. Re-measured 2026-12-14: *die Kosten* has been a card since 2026-11-30, so four are left.* **Five words the gate refused**: *die Kosten*, *die Personalien* (plural-only: "no
+> 2. *Done 2026-12-25 but for* Europa*:* die Kosmetik*,* leidtun *and* die Personalien *(Duden: nur im Plural) are cards. Re-measured 2026-12-14: *die Kosten* has been a card since 2026-11-30, so four are left.* **Five words the gate refused**: *die Kosten*, *die Personalien* (plural-only: "no
 >    gender stated"), *die Kosmetik* (plural disputed), *leidtun* (the matcher cannot
 >    prove «Es tut mir leid»), *Europa* (the page's first sense is the moon). Each is a
 >    gate blind spot, not a missing fact.
 > 3. *Build, tier 4, inside path-50k 9. Re-measured 2026-12-14 (`corpus:kernwortschatz`, Gesamtkorpus): 269 content words owed in the top 5,000, 1,574 in the top 10,000.* **B2–C2 have no list.** `corpus:kernwortschatz` is the proxy: 459 content words
 >    owed in the top 5,000, 2,507 in the top 10,000. *(2026-11-14: 456 and 2,489 after the
 >    class-list batch, which is now applied.)*
-> 4. *Build, tier 4. Re-measured 2026-12-14: still 82 rows.* **More verbs for `data/government.ts`.** 82 rows since 2026-11-21. Left out on
+> 4. ✅ *Closed 2026-12-25:* abraten von *and* zielen auf *have cards and rows, and* einverstanden sein mit *is a phrase card already. The four left out stay out, for the reason below.* **More verbs for `data/government.ts`.** 82 rows since 2026-11-21. Left out on
 >    purpose, because the preposition belongs to a sense the card does not teach:
 >    *fehlen an*, *ausgehen von*, *handeln von*, *sich verlassen auf*. Each would want
 >    its own card for that sense first. *abraten von*, *einverstanden mit* and *zielen
@@ -1318,15 +1345,15 @@ false**; the rulings and the properties they produce are pinned in
 
 | # | What | Do | Effort |
 |---|---|---|---|
-| F1 | Themen and Interests offer the corpus's taxonomy, not a life (P17) | *Building Blocks*, *Society & Politics* are categories of the language. Add a second axis of **situations** — the Behörde, my trade, my kid's school, Feierabend — over the same cards. This is the single change most likely to make the app feel built for the person using it | M |
+| F1 | ✅ **done 2026-12-25**: *Practise for a situation* in Themen, nine situations over the corpus’s own sectors (`data/situations.ts`). Themen and Interests offer the corpus's taxonomy, not a life (P17) | *Building Blocks*, *Society & Politics* are categories of the language. Add a second axis of **situations** — the Behörde, my trade, my kid's school, Feierabend — over the same cards. This is the single change most likely to make the app feel built for the person using it | M |
 | F2 | ✅ **done 2026-09-09.** The feed opens on a lottery (P55) | Two halves, a day apart. The sort by CEFR band then core rank landed first and could not work: `freq.json` ranked **87 of 1,170 A1 cards** and none of `sein`, `haben`, `werden`, `gehen`, `Zeit`, `gut`, so the commonest words in the language fell into a tail ordered by build position and `grillen` was still introduced 70th against `sein` at 118th. `corpus:freq` now projects the Kernwortschatz reference — **80.0% of the corpus, 86.3% of A1** — and `firstRunIds` keeps a third of the opening for cards the app can actually drill. See Track E / VISION decision 5 | S |
-| F3 | Zeroes above the fold (P52) | Fortschritt opens on seven zeroes and Themen on nine 0% bars, while the empty states *below* the fold are the best writing in the app. Move that voice to the top of both | S |
-| F4 | The dictionary's composition and its number (P35, P36) | 10.0% of the 93,046 are proper nouns; 594 more are prefixes, suffixes and symbols. Report the honest count, and decide whether a phrasebook entry like `mein Kondom ist gerissen` belongs on a device in a classroom | S |
-| F5 | One profile per device, never stated (P49) | Two learners on one iPad silently share a streak, a queue and a schedule. Say so where it matters, and make the backup file the documented answer | XS |
-| F6 | Storage eviction is silent (P51) | `navigator.storage.persist()` is requested and a refusal is swallowed. On a managed or private profile refusal is normal and a term's work can vanish | S |
-| F7 | The chrome is German metalanguage (P28) | *Wörter · Themen · Üben · Fortschritt* for an audience defined as English speakers at A1. The argument for it is real — the tab matches the page it opens. Measure it before changing it: this is the one item here that should start as a question to actual learners | S to measure |
-| F8 | The licence boundary is invisible at the point of use (P45) | Code is MIT, the corpus is effectively CC BY-SA. ATTRIBUTIONS.md is clear; nothing in `public/data/` or the authoring scripts repeats it | XS |
-| F9 | The word actions sit at the vertical middle (P48) | The hardest place on a 6.3" phone for a thumb, and the gestures that reach them are taught by a coach that disappears permanently after one dismissal | S |
+| F3 | ✅ **done 2026-12-25**, both pages. Zeroes above the fold (P52) | Fortschritt opens on seven zeroes and Themen on nine 0% bars, while the empty states *below* the fold are the best writing in the app. Move that voice to the top of both | S |
+| F4 | ✅ **found done**: the number appears only in search, as what Lexi *can look up*, beside what it teaches. The dictionary's composition and its number (P35, P36) | 10.0% of the 93,046 are proper nouns; 594 more are prefixes, suffixes and symbols. Report the honest count, and decide whether a phrasebook entry like `mein Kondom ist gerissen` belongs on a device in a classroom | S |
+| F5 | ✅ **done 2026-12-25**: Settings, *Your data*, says one learner per browser. One profile per device, never stated (P49) | Two learners on one iPad silently share a streak, a queue and a schedule. Say so where it matters, and make the backup file the documented answer | XS |
+| F6 | ✅ **found done 2026-12-25**: `DurabilityNote` says what the browser answered. Storage eviction is silent (P51) | `navigator.storage.persist()` is requested and a refusal is swallowed. On a managed or private profile refusal is normal and a term's work can vanish | S |
+| F7 | *A question for learners, not a build: waits for the ten.* The chrome is German metalanguage (P28) | *Wörter · Themen · Üben · Fortschritt* for an audience defined as English speakers at A1. The argument for it is real — the tab matches the page it opens. Measure it before changing it: this is the one item here that should start as a question to actual learners | S to measure |
+| F8 | ✅ **found done 2026-12-25**: `public/data/NOTICE.txt`. The licence boundary is invisible at the point of use (P45) | Code is MIT, the corpus is effectively CC BY-SA. ATTRIBUTIONS.md is clear; nothing in `public/data/` or the authoring scripts repeats it | XS |
+| F9 | ✅ **found done 2026-12-25**: the actions sit in a row at the foot of the word. The word actions sit at the vertical middle (P48) | The hardest place on a 6.3" phone for a thumb, and the gestures that reach them are taught by a coach that disappears permanently after one dismissal | S |
 
 ### What to do this week
 
@@ -2332,6 +2359,8 @@ Four things a learner hit on an iPhone in one sitting. Two were the same bug.
 
 ### 🟠 Relative clauses are taught in inverted order · S · needs a relevel ruling
 
+*Dead 2026-12-25: the grammar syllabus is no longer taught; its cards are filtered at load.*
+
 Three points, and the middle one is the foundation:
 
 | level | point | teaches |
@@ -3113,9 +3142,9 @@ user; none of it is built.*
   untouched.
 
 **The study loop.**
-- **Show the queue shape · S** (#15). A progress rail distinguishing due from fresh
+- ✅ *Closed 2026-12-25: the count, the bar and the due and new numbers at the start say it.* **Show the queue shape · S** (#15). A progress rail distinguishing due from fresh
   from drill, so "246 left" becomes a thing with an end you can see.
-- **Interleave the drill types visibly · S** (#11). A session can run 20+ flips before
+- ✅ *Closed 2026-12-25: a drill follows its own flip and says so; the recap counts them.* **Interleave the drill types visibly · S** (#11). A session can run 20+ flips before
   a drill. Surface the mix ("14 cards · 4 drills") *before* it happens, not only after.
 - ~~**Blind spots rank by raw count, not rate · S · P1** (#10).~~ ✅ **Shipped
   2026-08-16.** "Divide by attempts" needed a numerator the app was not recording:
@@ -3133,9 +3162,9 @@ user; none of it is built.*
   unmeasured rows: sized by count on the same red scale, a legacy tag with the largest
   raw count rendered full-width at the *bottom* of a list ordered by rate — caught by
   looking at it rather than at the numbers.
-- **The circuit breaker should offer a *softer* item, not just an exit · S** (#18).
+- ✅ *Done 2026-12-25: *An easier one* brings the best-remembered review forward.* **The circuit breaker should offer a *softer* item, not just an exit · S** (#18).
   After four misses the kindest move is an easy win, not a door.
-- **Undo should be reachable after the card leaves · XS** (#12). *Previous card* exists
+- ✅ *Found done 2026-12-25: an undo arrow stands in the session’s header.* **Undo should be reachable after the card leaves · XS** (#12). *Previous card* exists
   at 43×43 in the chrome; nobody finds it in the half-second they want it. (The undo
   *logic* bug — a rewound review still feeding `reviewedToday()` — is fixed.)
 - ~~**Grade from the front face without flipping · XS** (#13).~~ ✅ **Stale, verified
@@ -3151,7 +3180,7 @@ user; none of it is built.*
   `autocorrect`, `spellcheck` or `enterkeyhint` on the answer input. iOS will
   autocapitalise and autocorrect German, then mark the learner wrong for it. *Fold into
   item 1.*
-- **Reduce the session chrome · S.** DESIGN.md promises the session is "full-bleed, no
+- ✅ *Found done 2026-12-25: undo and skip are what is left.* **Reduce the session chrome · S.** DESIGN.md promises the session is "full-bleed, no
   chrome at all"; it renders inside a card with a header, a chip, four icon buttons and
   a progress bar. Move flag / sound / undo / skip behind one overflow control. Pairs
   with the reach work in Now #1 and the letterboxing in Now #4.
@@ -3170,7 +3199,7 @@ user; none of it is built.*
   under every point that mentions it. `searchPoints` lives in `lib/grammar.ts` and
   has seven tests, one of which proves every hit's index still routes to the point
   it names.
-- **Name the session's best moment on the card, not just the recap · XS** (#46).
+- ✅ *Found done 2026-12-25: the comeback rides the grade’s acknowledgement.* **Name the session's best moment on the card, not just the recap · XS** (#46).
   "Comeback of the day" exists and fires where nobody is looking.
 - ~~**The recap doesn't celebrate drill work distinctly · XS** (UX-PATHS H2).~~ ✅ **Done
   2026-08-25.** The recap now says how many of the session's items were drills rather than
@@ -3178,7 +3207,7 @@ user; none of it is built.*
   Right-of-total rather than a bare count, because "9 drills" says nothing about how it
   went. Counted in both drill grade paths and rewound by `prev`, with the delta carried on
   the history entry so undo cannot drift from the display.
-- **The first-run hero doesn't acknowledge a retry · XS** (UX-PATHS S2). Abandoning the
+- ✅ *Dead 2026-12-25: there is no guided first run; the feed opens on a word.* **The first-run hero doesn't acknowledge a retry · XS** (UX-PATHS S2). Abandoning the
   guided first run mid-placement correctly returns to the hero next launch, but it
   reads as a fresh start rather than "pick up where you left off." *Same source.*
 - **Tokenizer: split fused paste artifacts · XS — blocked, and the item says so.**
@@ -3191,9 +3220,9 @@ user; none of it is built.*
   and it becomes wrong the moment a second language pair lands, so gate it behind the
   per-language interface rather than hardcoding it. *Rescued from ROADMAP.md when it
   was retired 08-13.*
-- **Finishable things · S** (#47). A fully-known sector is finite and earned; DESIGN.md
+- ✅ *Found done 2026-12-25: *Finished* in Fortschritt.* **Finishable things · S** (#47). A fully-known sector is finite and earned; DESIGN.md
   §8c calls this out and only the recap ever mentions it.
-- **Weekly arc · S** (#48). A seven-day view — words added, retention, the goal line's
+- ✅ *Found done 2026-12-25: Fortschritt draws 14 days of reviews and recall, growth by study day and the week ahead.* **Weekly arc · S** (#48). A seven-day view — words added, retention, the goal line's
   slope. Daily is too granular, "since forever" too coarse.
 
 **Content and pedagogy.**
@@ -3334,13 +3363,13 @@ user; none of it is built.*
   `tausend` card exists, so an A1 learner meets *thousand* only as *die Tausend*, and
   its examples had to be written around «bis Tausend» and «mehrere Tausend» because the
   bare noun barely occurs. **Do:** relevel or retire, with `ID_MAP` entries. *XS each.*
-- **`voc:B1:aneignen` duplicates `voc:B2:sich aneignen` · XS.** *(2026-08-24.)* The B2
+- ✅ *Found done 2026-12-25: one card, *sich aneignen*.* **`voc:B1:aneignen` duplicates `voc:B2:sich aneignen` · XS.** *(2026-08-24.)* The B2
   card is glossed "to acquire, learn" and is right; the B1 one says "to appropriate"
   while its examples are «sich eine Sprache aneignen» — acquiring. One verb, two cards,
   two schedules, and the reflexive is not optional. A merge, so `corpus:dupes` owns it —
   and the two differ by the `sich`, which is the same shape `corpus:dupes` cannot see
   that the adjectival nouns had. *XS.*
-- **🟠 Separable reflexives now have no drill at all · S.** *Created deliberately
+- *Dead 2026-12-25: the reflexive drill went with the refocus.* **🟠 Separable reflexives now have no drill at all · S.** *Created deliberately
   2026-08-21, by the conj fix — filed rather than left silent.* `conjDrillable` excludes
   reflexives from the conjugation drill, because `conjugate` strips `sich` and the drill
   was printing the bare finite form («fühle» for *sich fühlen*) as the answer. That is

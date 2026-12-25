@@ -297,6 +297,22 @@ function Headline() {
   // agree about what changed.
   const seen = useRef(lastSeen()).current;
 
+  // Before the first card there is nothing to count, and a row of zeroes reads as a
+  // verdict on somebody who has not started. Say what the page will hold instead.
+  if (t.learned === 0 && streak() === 0) {
+    return (
+      <div className="pb-5 mb-1 border-b border-line -mx-3 sm:-mx-5 px-3 sm:px-5">
+        <Kicker tone="accent" className="block mb-2">Words you know</Kicker>
+        <p className="text-xl font-semibold leading-snug max-w-[34ch]">Your first word will show up here.</p>
+        <p className="text-dim text-xs mt-2 max-w-[52ch]">
+          Lexi counts a word once you can recall it reliably in Üben, and there are {fmt(t.count)} to choose from. Browsing Wörter never counts for or against you.
+        </p>
+        <OutOfScope />
+        <Met />
+      </div>
+    );
+  }
+
   return (
     <div className="pb-5 mb-1 border-b border-line -mx-3 sm:-mx-5 px-3 sm:px-5">
       <Kicker tone="accent" className="block mb-2">Words you know</Kicker>

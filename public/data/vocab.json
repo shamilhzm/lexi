@@ -404111,5 +404111,32 @@
     ],
     "field": "Body & health",
     "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Personalien",
+    "term": "die Personalien",
+    "en": "personal details",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "nur Plural",
+    "ipa": "pɛʁzoˈnaːli̯ən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Polizei hat seine Personalien aufgenommen.",
+        "en": "The police took down his personal details.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Bitte geben Sie hier Ihre Personalien an.",
+        "en": "Please enter your personal details here.",
+        "lvl": "B1"
+      }
+    ],
+    "field": "Administration",
+    "kind": "word"
   }
 ]

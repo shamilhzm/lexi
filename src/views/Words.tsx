@@ -31,7 +31,11 @@ import { lazy, Suspense, useMemo, useState } from 'react';
 import { AnimatePresence } from 'motion/react';
 import { ArrowLeft, ChevronRight, FileText, Link2, Newspaper } from 'lucide-react';
 import { WORDS, GROUPS, GROUP_SECTORS, WORDS_BY_SECTOR } from '../data/index.ts';
-import { groupStats, levels } from '../store.ts';
+import { SITUATIONS, situationIds } from '../data/situations.ts';
+import { cardOf, groupStats, levels } from '../store.ts';
+import { State } from '../srs.ts';
+import { byFrequency } from '../lib/freq.ts';
+import { ALL_LEVELS } from '../types.ts';
 import { useStore } from '../useStore.ts';
 import { fmt, heatText } from '../lib/ui.ts';
 import { conceptForSector, conceptPaths } from '../lib/illustration.tsx';
@@ -92,14 +96,14 @@ export default function Words({ route, onNavigate, onStudy, onText }: {
     return <Suspense fallback={null}><Konnektoren onBack={() => onNavigate({ level: 'index' })} onStudy={onStudy} /></Suspense>;
   }
 
-  return <Index onOpenGroup={(g) => onNavigate({ level: 'group', group: g })} onText={onText}
+  return <Index onOpenGroup={(g) => onNavigate({ level: 'group', group: g })} onText={onText} onStudy={onStudy}
     onConnectors={() => onNavigate({ level: 'konnektoren' })} />;
 }
 
 /** The index. Search first, because that is what the surface is for; the
  *  taxonomy underneath is for the learner who does not yet have a word in mind. */
-function Index({ onOpenGroup, onText, onConnectors }: {
-  onOpenGroup: (g: string) => void; onText: () => void; onConnectors: () => void;
+function Index({ onOpenGroup, onText, onConnectors, onStudy }: {
+  onOpenGroup: (g: string) => void; onText: () => void; onConnectors: () => void; onStudy: (t: Target) => void;
 }) {
   // `useStore()` at the top of `Words` re-renders this on a filter change, and
   // the filter is a Set the store mutates by replacement — so key the memo on a
@@ -134,6 +138,7 @@ function Index({ onOpenGroup, onText, onConnectors }: {
           This page is what its tab says it is: themes. */}
       <Tour id="themen" steps={THEMEN_TOUR} />
       <Taxonomy onOpenGroup={onOpenGroup} />
+      <Situations onStudy={onStudy} />
       {/* The second way to choose words, and the one nobody would guess is here.
           A theme is Lexi's answer to "what should I learn next"; a text you
           actually want to read is the learner's, and it is the better one when
@@ -215,7 +220,7 @@ function Index({ onOpenGroup, onText, onConnectors }: {
 const THEMEN_TOUR: TourStep[] = [
   {
     title: 'Themen: words by topic',
-    body: <>Every word Lexi teaches, grouped by theme. Each group shows how much of it you already know. Open one to browse its decks or study it.</>,
+    body: <>Every word Lexi teaches, grouped by theme. Once you have studied, each group shows how much of it you know. Open one to browse its decks or study it.</>,
     target: '[data-tour="themes"] button',
   },
   {
@@ -236,6 +241,8 @@ function Taxonomy({ onOpenGroup }: { onOpenGroup: (g: string) => void }) {
       return { name: g, count, sectors: sectors.length, coverage: s?.coverage ?? 0, due: s?.due ?? 0 };
     }).sort((a, b) => b.count - a.count);
   }, []);
+
+  const started = rows.some((r) => r.coverage > 0);
 
   return (
     <section aria-labelledby="groups-heading" data-tour="themes">
@@ -262,8 +269,9 @@ function Taxonomy({ onOpenGroup }: { onOpenGroup: (g: string) => void }) {
                 {r.due > 0 && <> · <span className="text-accent font-semibold">{fmt(r.due)} due</span></>}
               </span>
               {/* Coverage rides the foot of the key: the fact that decides which
-                  one to press, at the size of a fact rather than a headline. */}
-              <span className="mt-2 flex items-center gap-2" aria-label={`${Math.round(r.coverage * 100)}% known`}>
+                  one to press, at the size of a fact rather than a headline. Nothing is drawn
+                  until some group has any: nine empty bars rank nothing. */}
+              {started && <span className="mt-2 flex items-center gap-2" aria-label={`${Math.round(r.coverage * 100)}% known`}>
                 <span className="flex-1 h-1 rounded-full bg-panel2 overflow-hidden">
                   <span className="block h-full rounded-full transition-[width] duration-500"
                     style={{ width: `${Math.max(3, Math.round(r.coverage * 100))}%`, background: heatText(r.coverage) }} />
@@ -271,7 +279,44 @@ function Taxonomy({ onOpenGroup }: { onOpenGroup: (g: string) => void }) {
                 <span className="font-mono text-2xs tabular-nums flex-shrink-0" style={{ color: heatText(r.coverage) }}>
                   {Math.round(r.coverage * 100)}%
                 </span>
+              </span>}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+/** The same cards by where you will need them (`data/situations.ts`). A theme is
+ *  browsed and a situation is practised, so a row opens a session of twenty. */
+function Situations({ onStudy }: { onStudy: (t: Target) => void }) {
+  const start = (s: (typeof SITUATIONS)[number]) => {
+    const pool = s.sectors.flatMap((x) => WORDS_BY_SECTOR.get(x) ?? []).filter((w) => levels().has(w.level));
+    const now = Date.now();
+    const ids = situationIds(pool, (id) => {
+      const c = cardOf(id);
+      if (!c || c.state === State.New) return 'new';
+      const at = new Date(c.due).getTime();
+      return at <= now ? at : null;
+    }, byFrequency, ALL_LEVELS);
+    onStudy({ kind: 'custom', name: s.name, ids });
+  };
+  return (
+    <section aria-labelledby="situations-heading" className="mt-6">
+      <h2 id="situations-heading" className="text-lg font-bold mb-1">Practise for a situation</h2>
+      <p className="text-dim text-xs mb-2">Up to twenty words at your levels: what is due first, then new ones.</p>
+      <ul className="border-t border-line">
+        {SITUATIONS.map((s) => (
+          <li key={s.name}>
+            <button onClick={() => start(s)}
+              className="-mx-3 sm:-mx-5 w-[calc(100%+1.5rem)] sm:w-[calc(100%+2.5rem)] border-b border-line
+                flex items-center gap-3 px-3 sm:px-5 py-3 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
+              <span className="flex-1 min-w-0">
+                <span lang="de" translate="no" className="block text-base font-semibold leading-tight">{s.name}</span>
+                <span className="block text-xs text-dim mt-0.5">{s.en}</span>
               </span>
+              <ChevronRight size={18} className="text-dim flex-shrink-0" />
             </button>
           </li>
         ))}

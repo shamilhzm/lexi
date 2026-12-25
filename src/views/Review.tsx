@@ -15,7 +15,7 @@ import { ArrowLeft, Check, X, Undo2, SkipForward, Flag, Share2, ClipboardList } 
 import { shareProgress } from '../lib/sharecard.ts';
 import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday } from '../store.ts';
 import { haptic, fmt } from '../lib/ui.ts';
-import { buildMixedSession, loadSession, saveSession, withRetry, SESSION_CEILING, type SessionItem } from '../session.ts';
+import { buildMixedSession, loadSession, saveSession, withRetry, easiestAhead, broughtForward, SESSION_CEILING, type SessionItem } from '../session.ts';
 import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
 import { loadTransfer } from '../lib/transfer.ts';
 // `Grade` is taken in this file — it is the FSRS rating type from srs.ts. The
@@ -27,7 +27,7 @@ import { useStore } from '../useStore.ts';
 import { useMedia } from '../lib/useMedia.ts';
 // `Card` here is the UI surface; the FSRS card type is aliased so the two
 // can coexist in this file.
-import { Rating, emptyCard, previewInterval, type Grade, type Card as SrsCard } from '../srs.ts';
+import { Rating, emptyCard, previewInterval, retrievability, type Grade, type Card as SrsCard } from '../srs.ts';
 import { familyOf } from '../lib/family.ts';
 import { valencyOf, valencyLabel } from '../lib/valency.ts';
 import { FOCUS } from '../lib/focus.ts';
@@ -433,6 +433,18 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
     setI((n) => n + 1);
   }, [item, i]);
 
+  // After four misses, the best-known review left can come next. It is only moved:
+  // the same cards are owed, and the answer is graded like any other. A second
+  // showing the learner's undo must still find moves along with the cards.
+  const easyAt = breather ? easiestAhead(queue, i + 1, (id) => { const c = cardOf(id); return c && retrievability(c); }) : -1;
+  const easyFirst = () => {
+    setBreather(false);
+    history.current = history.current.map((e) =>
+      e.retryAt !== undefined && e.retryAt >= i && e.retryAt < easyAt ? { ...e, retryAt: e.retryAt + 1 } : e);
+    setGrown({ from: built, items: broughtForward(queue, easyAt, i) });
+    setFlipped(false);
+  };
+
   // Skip: advance without grading — the card stays due for a later session.
   // A skipped exercise is a "zu steil" (too steep) signal: you couldn’t attempt
   // it, which is blind-spot information — so it feeds the miss log that ranks
@@ -617,7 +629,8 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
             <div className="flex gap-2">
               <Button variant="quiet" size="sm"
                 onClick={() => { setBreather(false); setI(queue.length); }}>Stop here</Button>
-              <Button size="sm" onClick={() => setBreather(false)}>Keep going</Button>
+              <Button variant={easyAt < 0 ? 'primary' : 'quiet'} size="sm" onClick={() => setBreather(false)}>Keep going</Button>
+              {easyAt >= 0 && <Button size="sm" onClick={easyFirst}>An easier one</Button>}
             </div>
           </div>
         )}

@@ -204179,5 +204179,19 @@
     "ant": [],
     "field": "Body & health",
     "kind": "word"
+  },
+  {
+    "id": "voc:B1:die Personalien",
+    "term": "die Personalien",
+    "en": "personal details",
+    "pos": "noun",
+    "level": "B1",
+    "gender": "die",
+    "plural": "nur Plural",
+    "ipa": "pɛʁzoˈnaːli̯ən",
+    "syn": [],
+    "ant": [],
+    "field": "Administration",
+    "kind": "word"
   }
 ]
