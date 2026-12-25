@@ -155,8 +155,11 @@ export function ExampleList({ items, max = 2 }: { items: Example[]; max?: number
     <ul className="space-y-2">
       {items.slice(0, max).map((e, k) => {
         return (
-          <li key={k} className="text-sm leading-relaxed">
-            <span lang="de" translate="no" className="text-txt">{e.de}</span>
+          // A word wider than the page breaks rather than widening the page
+          // (*Staatsangehörigkeit* at an accessibility size). Hyphens only there:
+          // at ordinary sizes a sentence should not be hyphenated to fill its line.
+          <li key={k} className="text-sm leading-relaxed break-words">
+            <span lang="de" translate="no" className="text-txt [[data-type=ax]_&]:hyphens-auto">{e.de}</span>
             {e.en && <span className="block text-dim italic pl-3.5 mt-0.5">{e.en}</span>}
           </li>
         );
