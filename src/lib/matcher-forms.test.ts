@@ -97,3 +97,17 @@ describe('a longer head beats a short one that leaves no word before it', () => 
     expect(read(m, 'Wandelstern', 'Wandelstern')).toBe('der Stern');
   });
 });
+
+describe('a card’s other accepted spelling reads as the card', () => {
+  const m = buildMatcher([
+    w('selbstständig', 'adjective'), w('der Club', 'noun', { gender: 'der', plural: 'die Clubs' }),
+    w('die Disco', 'noun', { gender: 'die', plural: 'die Discos' }), w('der Whisky', 'noun', { gender: 'der', plural: 'die Whiskys' }),
+  ]);
+  it('in the singular, the plural and inflected', () => {
+    expect(read(m, 'Der Klub ist neu.', 'Klub')).toBe('der Club');
+    expect(read(m, 'Zwei Klubs haben gewonnen.', 'Klubs')).toBe('der Club');
+    expect(read(m, 'Wir gehen in die Disko.', 'Disko')).toBe('die Disco');
+    expect(read(m, 'Er trinkt einen Whiskey.', 'Whiskey')).toBe('der Whisky');
+    expect(read(m, 'Sie ist eine selbständige Frau.', 'selbständige')).toBe('selbstständig');
+  });
+});

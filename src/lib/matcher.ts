@@ -406,6 +406,16 @@ export interface Matcher {
   isLikelyEntity(tok: string): boolean;
 }
 
+/** Accepted second spellings of a headword, with the plural where it differs, in lower
+ *  case. Only spellings that had a card and were merged into this one; a card's `syn`
+ *  is not used, because most of it is other words. */
+const OTHER_SPELLINGS: Record<string, string[]> = {
+  selbstständig: ['selbständig'],
+  'der Club': ['klub', 'klubs'],
+  'die Disco': ['disko', 'diskos'],
+  'der Whisky': ['whiskey', 'whiskeys'],
+};
+
 /** Build a matcher over the given corpus. Primes the conjugation engine and an
  *  index of surface forms (terms, article-stripped terms, plurals, and every
  *  conjugated verb form) so inflections resolve to their lemma card.
@@ -577,6 +587,16 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
           addNoun(f, w);
         }
       }
+    }
+  }
+  // A card's other accepted spelling. The 2026-12-25 merges left *Klub* and
+  // *selbständig* with no card of their own, and every text that has them read as if
+  // Lexi taught no such word.
+  for (const w of corpus) {
+    for (const spelling of OTHER_SPELLINGS[w.term] ?? []) {
+      add(spelling, w);
+      addNoun(spelling, w);
+      if (w.pos === 'adjective' && !adjIndex.has(spelling)) adjIndex.set(spelling, w);
     }
   }
   // Attested inflections, before anything generated.
