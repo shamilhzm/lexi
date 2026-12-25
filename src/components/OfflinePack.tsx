@@ -61,7 +61,7 @@ export default function OfflinePack() {
         <div className="flex flex-wrap gap-2 items-center">
           <Button variant={hasWords && !stale ? 'secondary' : 'primary'} className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: false }); }} disabled={!online}>
             <Download size={15} /> {hasWords ? 'Refresh the words' : 'Download the words'}
-            <span className="font-normal">· about 3.6 MB</span>
+            <span className="font-normal">· about 3.7 MB</span>
           </Button>
           <Button variant="secondary" className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: true }); }} disabled={!online}>
             <Download size={14} className="text-accent" /> {hasDictionary ? 'Refresh the dictionary' : 'Add the dictionary'}

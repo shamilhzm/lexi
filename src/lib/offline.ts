@@ -23,7 +23,7 @@
 //   the recordings   people saying the words, one small file each (lib/voice.ts,
 //                    2026-12-22). `VOICE_MB` is their size, held to the files by a test.
 //
-// Gzipped as a host serves them: **3.6 MB** for the words, the books, the chapters, the
+// Gzipped as a host serves them: **3.7 MB** for the words, the books, the chapters, the
 // films and the papers (the 2026-12-25 build), **4.40 MB** for the dictionary (2026-11-14,
 // 19.8 MB once stored). The first labels
 // on the buttons said 2 and 29, which were a guess and a `du`.

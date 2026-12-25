@@ -183,7 +183,9 @@ export async function initData(): Promise<void> {
   // scanned every card on every launch on every device to fix nine of them;
   // `corpus:split` now ships bytes that are already clean, and `data/split.test.ts`
   // asserts they stay that way.
+  // `ipa` is absent from the pack and present in the `cards.json` fallback (data/pack.ts).
   for (const w of words) {
+    w.ipa ??= null;
     w.ex = [];
     w.def = null;
     w.defDe = null;

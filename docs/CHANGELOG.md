@@ -41,7 +41,7 @@ and never tried. Past B1 there was almost nothing to read. Nothing said how Germ
   leave and return five times.
 - **The offline pack** fetched four screens under the words "nothing is missing offline". It
   now fetches every chunk the app loads on demand, and a test reads the list from the source.
-  The words download is 3.6 MB with A2's pictures, from 1.4.
+  The words download is 3.7 MB with A2's pictures and every IPA, from 1.4.
 - **Phones:** the session header with three pills fits 375 points; a unit's key and the
   course's clear the tab bar on an SE.
 - **Not built:** listening. A person can say a single A1 or A2 word (the entries below), but
@@ -50,9 +50,37 @@ and never tried. Past B1 there was almost nothing to read. Nothing said how Germ
 
 ---
 
+### 2026-12-25 · The pronunciations leave the boot file
+
+**Put live on 2026-12-25** (PR 8), on the owner's word.
+
+**Why.** `cards.pack.json` was at 469.8 of its 480 KB, about 300 cards short of the ceiling,
+and the next ~3,750 cards waited on it.
+
+- **The IPA moved to `detail/<level>.json`**, beside the examples, which every screen that
+  shows an IPA already asks for. The pack is 359.8 KB and everything before the first word
+  684.7 KB, from 794.3. No ceiling was raised.
+- **Why the IPA.** It was 110 KB, and no count, queue, drill, search or text match reads it,
+  so a card is right without it. `syn` and `plural` were larger savings together and stay:
+  the drills decide by them. Splitting by level stays refused, because completions and
+  snapshots are written from the whole corpus (`scripts/corpus/split.ts`).
+- **What a learner may notice.** On a slow first visit the word shows before its IPA. The
+  line is held open, so nothing moves. Offline, a level never opened and never downloaded
+  shows words and meanings without the IPA, as it already did without the examples.
+- **Three holes closed on the way.** A cached detail file from before the move is asked for
+  once more. The first visit's detail is now kept for offline use, which it was not when it
+  loaded before the worker did. The word map asks for the level it shows.
+- **Held by tests:** the pack drops nothing but the IPA and keeps every id; the detail
+  files carry every IPA; a source file that reads an IPA must also ask for its detail.
+- **Checked** in Chromium against the old and the new build, not on the simulator: first
+  visit, offline after one visit, search, a word link, and an update from the old build.
+- **Left:** the pack fills again near 18,250 cards. BACKLOG, path to 50,000, item 2.
+
+---
+
 ### 2026-12-25 · Five cards say their own word, and a check that keeps it so
 
-**Not live yet:** on a pull request, waiting for the owner's merge.
+**Put live on 2026-12-25** (PR 7), on the owner's word.
 
 **Why.** A branch of 2026-11-21 (`a37a58e`) repaired ten cards and was never merged. The
 sweep of 2026-12-14 repaired some of them again on main and could not see the rest (LESSONS).

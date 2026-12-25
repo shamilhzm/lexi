@@ -25,7 +25,7 @@ const read = <T>(p: string): T => JSON.parse(readFileSync(p, 'utf8')) as T;
 
 const vocab = read<Word[]>('public/data/vocab.json');
 const cards = read<Omit<Word, 'ex' | 'def' | 'defDe'>[]>('public/data/cards.json');
-type Detail = Record<string, { def?: string; defDe?: string; ex?: Example[] }>;
+type Detail = Record<string, { ipa?: string; def?: string; defDe?: string; ex?: Example[] }>;
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 const shards = LEVELS.map((l) => [l, read<Detail>(`public/data/detail/${l}.json`)] as const);
 const detail: Detail = Object.assign({}, ...shards.map(([, rows]) => rows)) as Detail;
@@ -58,6 +58,8 @@ describe('the corpus projection is in step with the corpus', () => {
     for (const w of vocab) {
       const d = detail[w.id] ?? {};
       expect(d.ex ?? [], `ex for ${w.id}`).toEqual(cleanExamples(w.ex ?? []));
+      // The boot pack leaves the IPA out (data/pack.ts), so this is the app's only copy.
+      expect(d.ipa ?? null, `ipa for ${w.id}`).toBe(w.ipa || null);
       expect(d.def ?? null, `def for ${w.id}`).toBe(w.def ?? null);
       expect(d.defDe ?? null, `defDe for ${w.id}`).toBe(w.defDe ?? null);
     }

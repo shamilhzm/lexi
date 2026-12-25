@@ -26,8 +26,11 @@
 // test files read it by literal path. This emits two *projections* beside it:
 //
 //   cards.json        the same array, same order, minus ex/def/defDe  -> fetched at boot
-//   detail/<L>.json   { id: { def, defDe, ex } }, id-sorted, one per   -> fetched per level,
-//                     CEFR level                                          on demand
+//   detail/<L>.json   { id: { ipa, def, defDe, ex } }, id-sorted, one  -> fetched per level,
+//                     per CEFR level                                      on demand
+//
+// `ipa` is in both (2026-12-25): the boot pack is built from `cards.json` without it
+// (src/data/pack.ts, `LATE`), and the app reads it from detail.
 //
 // ## Why detail *is* split by level, when cards is not
 //
@@ -70,7 +73,7 @@ const DETAIL_DIR = PATHS.vocab.replace(/vocab\.json$/, 'detail');
  *  boot file, so the app can name the shard it needs without fetching anything. */
 const shardOf = (w: { level?: string }) => w.level || 'A1';
 
-interface Detail { def?: string; defDe?: string; ex?: Example[] }
+interface Detail { ipa?: string; def?: string; defDe?: string; ex?: Example[] }
 
 const corpus = loadCorpus(PATHS.vocab);
 
@@ -94,6 +97,7 @@ for (const id of [...byId.keys()].sort()) {
   const row: Detail = {};
   // Absent fields are omitted rather than written as null — 7,389 `"defDe": null`
   // is bytes for nothing, and the loader materialises the defaults anyway.
+  if (w.ipa) row.ipa = w.ipa;
   if (w.def) row.def = w.def;
   if (w.defDe) row.defDe = w.defDe;
   if (ex.length) row.ex = ex;
