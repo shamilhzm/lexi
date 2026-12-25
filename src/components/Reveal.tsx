@@ -138,8 +138,11 @@ export function fitStyle(text: string): CSSProperties {
 export function RevealBlock({ label, children, className = '' }: {
   label?: string; children: React.ReactNode; className?: string;
 }) {
+  // A word wider than the page breaks rather than widening the page
+  // (*Staatsangehörigkeit* at an accessibility size). Hyphens only at those sizes:
+  // an ordinary sentence should not be hyphenated to fill its line.
   return (
-    <div className={`pt-3 mt-3 border-t border-line ${className}`}>
+    <div className={`pt-3 mt-3 border-t border-line break-words [[data-type=ax]_&_:lang(de)]:hyphens-auto ${className}`}>
       {label && <Kicker className="block mb-1.5">{label}</Kicker>}
       {children}
     </div>
@@ -155,11 +158,8 @@ export function ExampleList({ items, max = 2 }: { items: Example[]; max?: number
     <ul className="space-y-2">
       {items.slice(0, max).map((e, k) => {
         return (
-          // A word wider than the page breaks rather than widening the page
-          // (*Staatsangehörigkeit* at an accessibility size). Hyphens only there:
-          // at ordinary sizes a sentence should not be hyphenated to fill its line.
-          <li key={k} className="text-sm leading-relaxed break-words">
-            <span lang="de" translate="no" className="text-txt [[data-type=ax]_&]:hyphens-auto">{e.de}</span>
+          <li key={k} className="text-sm leading-relaxed">
+            <span lang="de" translate="no" className="text-txt">{e.de}</span>
             {e.en && <span className="block text-dim italic pl-3.5 mt-0.5">{e.en}</span>}
           </li>
         );
