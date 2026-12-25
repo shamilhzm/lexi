@@ -2,6 +2,7 @@
  "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-tools-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
  "key": {
   "046b285bc3": "voc:A2:das Schloss",
+  "073b8e2554": "voc:A2:die Schere",
   "0af40fe06d": "voc:A2:der Nagel",
   "0b721ba453": "voc:A2:der Elektriker",
   "1405e9a6f4": "voc:A2:das Werkzeug",
@@ -18,6 +19,7 @@
   "6b285c9938": "voc:A2:lenken",
   "77f66abacf": "voc:A2:das Loch",
   "a52b52c18c": "voc:A2:die SIM-Karte",
+  "aaa2abfe1d": "voc:A2:messen",
   "acf8b565b1": "voc:A2:die Schere",
   "ae918c8353": "voc:A2:der Stock",
   "b434fc265a": "voc:A2:der Mechaniker",
@@ -27,6 +29,8 @@
   "cf52f738c8": "voc:A2:die Schraube",
   "de571f6081": "voc:A2:die Taschenlampe",
   "dfd184a367": "voc:A2:das Benzin",
+  "e36cc610cb": "voc:A2:der Elektriker",
+  "e4502d3bca": "voc:A2:der Mechaniker",
   "fe5127efe4": "voc:A2:aufhängen"
  },
  "rounds": [
@@ -338,6 +342,76 @@
       "B": "craftsman, tradesman (der Handwerker)",
       "confidence": "sure",
       "why": "A works on a fuse box marked with a lightning bolt, while B is a general tradesman with ladder and toolbox."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "073b8e2554": {
+     "en": "scissors",
+     "alt": [
+      "pair of scissors",
+      "to cut"
+     ],
+     "de": "die Schere"
+    },
+    "aaa2abfe1d": {
+     "en": "to measure",
+     "alt": [
+      "tape measure",
+      "measurement"
+     ],
+     "de": "messen"
+    },
+    "e36cc610cb": {
+     "en": "electrician",
+     "alt": [
+      "fuse box",
+      "electricity"
+     ],
+     "de": "die Elektrikerin"
+    },
+    "e4502d3bca": {
+     "en": "mechanic",
+     "alt": [
+      "car mechanic",
+      "repair"
+     ],
+     "de": "der Mechaniker"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "39f7ffb5de",
+     "B": "e4502d3bca",
+     "reply": {
+      "A": "craftsman, tradesman (der Handwerker)",
+      "B": "mechanic (der Mechaniker)",
+      "confidence": "sure",
+      "why": "A carries a ladder and toolbox like a general tradesman, while B has a wrench, a wheel and an open car bonnet."
+     }
+    },
+    "p2": {
+     "A": "39f7ffb5de",
+     "B": "e36cc610cb",
+     "reply": {
+      "A": "craftsman, tradesman (der Handwerker)",
+      "B": "electrician (der Elektriker)",
+      "confidence": "sure",
+      "why": "B works at a fuse box with a lightning bolt and holds a cable with a plug, while A has only a ladder and toolbox."
      }
     }
    }

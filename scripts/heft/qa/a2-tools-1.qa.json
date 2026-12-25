@@ -90,7 +90,7 @@
    ]
   },
   "voc:A2:die Schere": {
-   "status": "untested",
+   "status": "passed",
    "sha": "073b8e2554",
    "bytes": 2398,
    "pencil": "coral",
@@ -108,10 +108,22 @@
      "de": "die Schere",
      "pass": true,
      "article": "die"
+    },
+    {
+     "sha": "073b8e2554",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "scissors",
+     "alt": [
+      "pair of scissors",
+      "to cut"
+     ],
+     "de": "die Schere",
+     "pass": true,
+     "article": "die"
     }
    ],
-   "pairs": [],
-   "todo": "redrawn since its test: test it again"
+   "pairs": []
   },
   "voc:A2:die Taschenlampe": {
    "status": "passed",
@@ -557,7 +569,7 @@
    ]
   },
   "voc:A2:messen": {
-   "status": "untested",
+   "status": "passed",
    "sha": "aaa2abfe1d",
    "bytes": 2048,
    "pencil": "camel",
@@ -575,10 +587,22 @@
      "de": "messen",
      "pass": true,
      "article": null
+    },
+    {
+     "sha": "aaa2abfe1d",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to measure",
+     "alt": [
+      "tape measure",
+      "measurement"
+     ],
+     "de": "messen",
+     "pass": true,
+     "article": null
     }
    ],
-   "pairs": [],
-   "todo": "redrawn since its test: test it again"
+   "pairs": []
   },
   "voc:A2:aufhängen": {
    "status": "passed",
@@ -604,7 +628,7 @@
    "pairs": []
   },
   "voc:A2:der Handwerker": {
-   "status": "untested",
+   "status": "passed",
    "sha": "39f7ffb5de",
    "bytes": 2927,
    "pencil": "ochre",
@@ -642,16 +666,33 @@
      "pass": true,
      "confidence": "sure",
      "why": "A works on a fuse box marked with a lightning bolt, while B is a general tradesman with ladder and toolbox."
+    },
+    {
+     "with": "voc:A2:der Mechaniker",
+     "round": 2,
+     "sha": "39f7ffb5de",
+     "withSha": "e4502d3bca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A carries a ladder and toolbox like a general tradesman, while B has a wrench, a wheel and an open car bonnet."
+    },
+    {
+     "with": "voc:A2:der Elektriker",
+     "round": 2,
+     "sha": "39f7ffb5de",
+     "withSha": "e36cc610cb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B works at a fuse box with a lightning bolt and holds a cable with a plug, while A has only a ladder and toolbox."
     }
-   ],
-   "todo": "test it beside der Elektriker"
+   ]
   },
   "voc:A2:der Mechaniker": {
-   "status": "failed",
-   "sha": "b434fc265a",
-   "bytes": 2739,
+   "status": "passed",
+   "sha": "e4502d3bca",
+   "bytes": 3959,
    "pencil": "sky",
-   "share": 0.91,
+   "share": 0.49,
    "tries": [
     {
      "sha": "b434fc265a",
@@ -665,6 +706,19 @@
      "de": "reparieren",
      "pass": false,
      "article": null
+    },
+    {
+     "sha": "e4502d3bca",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "mechanic",
+     "alt": [
+      "car mechanic",
+      "repair"
+     ],
+     "de": "der Mechaniker",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -676,12 +730,20 @@
      "pass": true,
      "confidence": "sure",
      "why": "B shows someone working on a car engine with a spanner, while A carries a ladder and toolbox."
+    },
+    {
+     "with": "voc:A2:der Handwerker",
+     "round": 2,
+     "sha": "e4502d3bca",
+     "withSha": "39f7ffb5de",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A carries a ladder and toolbox like a general tradesman, while B has a wrench, a wheel and an open car bonnet."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:der Elektriker": {
-   "status": "untested",
+   "status": "passed",
    "sha": "e36cc610cb",
    "bytes": 3870,
    "pencil": "coral",
@@ -699,6 +761,19 @@
      "de": "die Elektrikerin",
      "pass": true,
      "article": "die"
+    },
+    {
+     "sha": "e36cc610cb",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "electrician",
+     "alt": [
+      "fuse box",
+      "electricity"
+     ],
+     "de": "die Elektrikerin",
+     "pass": true,
+     "article": "die"
     }
    ],
    "pairs": [
@@ -710,9 +785,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A works on a fuse box marked with a lightning bolt, while B is a general tradesman with ladder and toolbox."
+    },
+    {
+     "with": "voc:A2:der Handwerker",
+     "round": 2,
+     "sha": "e36cc610cb",
+     "withSha": "39f7ffb5de",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B works at a fuse box with a lightning bolt and holds a cable with a plug, while A has only a ladder and toolbox."
     }
-   ],
-   "todo": "redrawn since its test: test it again"
+   ]
   }
  }
 }

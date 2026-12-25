@@ -508,26 +508,37 @@ function tube(segs: [Pt, Pt, Pt, Pt][], w: number): string {
 }
 
 {
-  // The car mechanic: the bonnet propped open, leaning into the engine bay with a big
-  // spanner.
-  const who = { skin: P.skin4, hair: 'short' as const, hairPencil: P.brown, top: P.sky, trousers: P.sky };
-  const f = figure({
-    head: [96, 72], neck: [82, 83], hip: [56, 114],
-    farArm: [[84, 88], [106, 106], [132, 108]], nearArm: [[79, 88], [88, 112], [116, 114]],
-    farLeg: [[56, 114], [64, 144], [66, 169]], nearLeg: [[56, 114], [46, 142], [40, 169]], tilt: 20,
-  }, who);
-  const CAR = 'M106 118 H214 C224 120 230 128 230 140 V158 H106 C102 144 102 130 106 118 Z';
-  const BONNET = 'M214 118 L162 36 L172 30 L226 116 Z';
-  const BAY = 'M122 118 C124 108 134 106 138 112 C140 102 156 102 158 112 H172 C174 106 188 106 190 118 Z';
+  // The car mechanic himself, standing to face us, cut off below the knee: cap, blue
+  // dungarees over a white shirt, a big spanner held up, a rag in the pocket, a hand
+  // resting on a wheel, the open bonnet of a car behind him.
+  const x = 110; const K = 1.45;
+  const big = ([px, py]: Pt): Pt => [x + (px - x) * K, 22 + (py - 29) * K];
+  const up = (m: string) => warp(m, big, () => K);
+  const who = { skin: P.skin4, hair: 'short' as const, hairPencil: P.brown };
+  const fp = person(x, who, {
+    left: [[x - 31, 86], [x - 35, 64]], right: [[x + 32, 82], [x + 50, 103]],
+    leftLeg: [[x - 8, 124], [x - 8, 134]], rightLeg: [[x + 8, 124], [x + 8, 134]], hands: { left: true, right: true },
+  });
+  const noShoes = (m: string) => m.replace(/<path [^>]*fill="paper" stroke-width="2.2"\/>/g, '').replace(/<path [^>]*stroke-width="5.5"\/>/g, '');
+  const dung = mapPath('M97 85 H123 V101 H124 L127 111 L128 139 H113 L110 119 L107 139 H92 L93 111 L96 101 H97 Z', big);
+  const STRAPS = mapPath('M99 85 L98 64 M121 85 L122 64', big);
+  const CAP = mapPath('M96 40 C94 24 126 24 124 40 Z', big);
+  const PEAK = mapPath('M95 40 C104 37 118 37 127 40', big);
+  const [hx, hy] = big([x - 35, 64]);
+  const SPAN = mapPath('M-6 -28 C-20 -32 -22 -52 -8 -60 L-8 -44 L0 -38 L8 -44 L8 -60 C22 -52 20 -32 6 -28 L6 22 C16 26 16 44 0 44 C-16 44 -16 26 -6 22 Z', ([a, b]) => [hx + a, hy + b]);
+  const EYE = circlePath(hx, hy + 33, 4.5, true);
+  const RAG = mapPath('M113 112 H124 C126 120 130 124 127 132 L122 128 L119 135 L115 126 C112 122 114 116 113 112 Z', big);
+  const TYRE = circlePath(188, 157, 27);
   draw('der Mechaniker', picture(
-    pen(path(BONNET), path('M190 118 L186 74'), path(BAY, { fill: 'paper' }), path('M128 114 V108 M144 112 V106 M162 114 V108 M180 114 V110', { 'stroke-width': 1.8 })),
-    pencil(path(BONNET, { fill: P.sky })),
-    ...layers3(f),
-    pen(path(CAR, { fill: 'paper' })),
-    pencil(path(CAR, { fill: P.sky })),
-    pen(path(CAR), ellipse(115, 130, 5, 7, { fill: 'paper', 'stroke-width': 2.2 }), circle(146, 160, 17, { fill: 'paper' }), circle(146, 160, 6), path('M214 130 H229', { 'stroke-width': 1.8 }), ground(10, 232),
-      path('M114 112 L134 100 C132 90 142 84 150 88 L142 93 L146 101 L155 97 C156 106 146 112 138 108 L118 120 Z', { fill: 'paper', 'stroke-width': 2.2 }),
-      circle(116, 114, 4, { fill: 'paper', 'stroke-width': 2.2 })),
+    pen(path('M34 134 L12 74 L22 70 L50 134 Z'), path('M10 184 V146 C10 136 18 134 26 134 H84 V184'), ellipse(24, 152, 6, 8), path('M40 168 H70', { 'stroke-width': 1.8 })),
+    pen(up(noShoes(fp.back))),
+    pencil(up(fp.fill)),
+    pen(up(fp.front), path(dung, { fill: 'paper' }), path(STRAPS, { 'stroke-width': 4 })),
+    pencil(path(dung, { fill: P.sky }), path(STRAPS, { fill: 'none', stroke: P.sky, 'stroke-width': 8 }), path(CAP, { fill: P.sky }), path(RAG, { fill: P.brown }), path(TYRE, { fill: P.brown })),
+    pen(path(dung), path(mapPath('M101 92 H119 V99 H101 Z', big), { 'stroke-width': 1.8 }), path(RAG), path(CAP), path(PEAK, { 'stroke-width': 4 }),
+      path(TYRE), circle(188, 157, 16, { fill: 'paper' }), circle(188, 157, 5)),
+    pen(path(SPAN + ' ' + EYE, { fill: 'paper' }), circle(hx, hy, 6.5, { fill: 'paper', 'stroke-width': 2.2 })),
+    pen(circle(big([x + 50, 103])[0], big([x + 50, 103])[1], 6.5, { fill: 'paper', 'stroke-width': 2.2 })),
   ));
 }
 
