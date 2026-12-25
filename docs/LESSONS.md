@@ -3984,3 +3984,15 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A choice is wrong only against its own prompt *(added 2026-12-25)*
+
+**Believed:** two readings of the 587 practice items had left no wrong option that is good
+German.
+**True:** a third, asking of every option "when would a German say this?", found more. *Ich
+trinke lieber Tee und Kaffee* is a sentence, *Wir wissen nicht, was wir tun sollten* is
+another, and *Der Plan ist eben teuer, aber nötig* is what people say. Written items took
+the past and never said so, and sentences to put in order refused the second clause first.
+**Rule:** read an item without its rule, because the learner does. For each wrong option look
+for the situation that makes it right, then change the option or say the situation in the
+prompt. For a sentence to order, try every piece in position 1.

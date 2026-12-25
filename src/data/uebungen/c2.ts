@@ -3,15 +3,15 @@ export default `
 == c2-idiome
 # An idiom is a picture with a fixed frame. Change one word and it stops being German.
 w Er ist ins Fettnäpfchen ___. | *getreten / gefallen / gesprungen | _ins Fettnäpfchen treten_: to put your foot in it.
-w Das ist nicht mein ___. | *Bier / Wein / Kaffee | It is none of my business.
+w Das ist nicht mein ___. (none of my business) | *Bier / Wein / Kaffee | It is none of my business.
 w Ich drücke dir die ___! | *Daumen / Hände / Finger | English crosses fingers, German presses thumbs.
 e Who has _Tomaten auf den Augen_? | *someone who misses the obvious / someone very tired / someone in love | They can’t see what is in front of them.
 w Sie hat den ___ auf den Kopf getroffen. | *Nagel / Hammer / Stein | The same picture as in English.
-w Da liegt der ___ begraben. | *Hund / Hase / Schatz | That is the root of the problem.
+w Da liegt der ___ begraben. (the root of the problem) | *Hund / Hase / Schatz | That is the root of the problem.
 w Er redet um den heißen ___ herum. | *Brei / Kaffee / Topf | He beats about the bush.
 e _Das kommt mir spanisch vor_ means it seems | *odd / foreign but nice / too loud | Something is not right here.
-w Jetzt haben wir den ___! | *Salat / Kuchen / Käse | Now look at the mess.
-o Don’t count your chickens before they hatch. | man / soll / den Tag / nicht / vor dem Abend / loben. | Literally: don’t praise the day before the evening.
+w Jetzt haben wir den ___! (What a mess!) | *Salat / Kuchen / Käse | Now look at the mess.
+o Don’t count your chickens before they hatch. | man / soll / den Tag / nicht / vor dem Abend / loben. || den Tag / soll / man / nicht / vor dem Abend / loben | Literally: don’t praise the day before the evening.
 == c2-register
 # The same thing has a price tag: _kriegen_ among friends, _bekommen_ anywhere, _erhalten_ on paper.
 w Sie ___ in Kürze eine Rechnung. (a formal letter) | kriegen / *erhalten | _erhalten_ belongs on paper.
@@ -25,14 +25,14 @@ e _Ich hätte da eine Frage_ sounds | *polite and a little hesitant / angry / li
 o We regret to inform you that the position has been filled. | leider / müssen / wir / Ihnen / mitteilen, / dass / die Stelle / bereits / besetzt / ist. || wir / müssen / Ihnen / leider / mitteilen, / dass / die Stelle / bereits / besetzt / ist | _leider_, _mitteilen_, _bereits_: three signs of a formal letter.
 == c2-wortbildung
 # _-bar_: it can be done. _-los_: without. _un-_ turns it round. A few have drifted: _kostbar_ is precious.
-t Das kann man essen. Es ist ___. | essbar | The verb stem and _-bar_.
-t Wer keine Arbeit hat, ist ___. | arbeitslos | The noun and _-los_: here with _-s-_.
+t Das kann man essen. Es ist ___. | essbar / genießbar | The verb stem and _-bar_.
+t Wer keine Arbeit hat, ist ___. | arbeitslos / erwerbslos | The noun and _-los_: here with _-s-_.
 w Die Broschüre ist ___. Man zahlt nichts. | *kostenlos / kostbar / köstlich | _kostbar_ is precious, _köstlich_ delicious.
 w Das ist ___ wahr. (There is no doubt.) | *zweifellos / zweifelhaft / verzweifelt | _zweifelhaft_ is the opposite: full of doubt.
 w Sei nicht so ___! (Stop behaving like a child.) | *kindisch / kindlich / kinderlos | _kindlich_ is childlike and can be praise. _kindisch_ never is.
 w Die Mieten sind ___. (Nobody can pay them.) | *unbezahlbar / unbezahlt / zahllos | _unbezahlt_ only means that nobody has paid yet.
 e _Zahllos_ means | *countless / unpaid / without a phone | From _die Zahl_, not from _zahlen_.
-t Das kann man kaum glauben. Es ist ___. | unglaublich | _glauben_ takes _-lich_, not _-bar_.
+t Das kann man kaum glauben. Es ist ___. | unglaublich / kaum zu glauben | _glauben_ takes _-lich_, not _-bar_.
 w Der Rat war ___. (It helped a lot.) | *hilfreich / hilflos / behilflich | _-reich_ is full of, _-los_ without.
 o This mistake was avoidable, but understandable. | dieser Fehler / war / vermeidbar, / aber / verständlich. | _-bar_ from a verb, _-lich_ from _verstehen_ with an umlaut.
 == c2-recht
@@ -48,7 +48,7 @@ e _Fristlos_ kündigen is to do it | *with immediate effect / without a reason /
 o The court acquitted the defendant. | das Gericht / hat / den Angeklagten / freigesprochen. || den Angeklagten / hat / das Gericht / freigesprochen | _den Angeklagten_ is the object even when it comes first.
 == c2-finanzen
 # Markets move in fixed pictures: _der Kurs bricht ein, die Bank hebt den Zins an, die Firma schreibt rote Zahlen_.
-w Die Zentralbank hat den Leitzins ___. | *angehoben / aufgehoben / hochgehoben | _anheben_ raises a rate. _aufheben_ abolishes it.
+w Die Zentralbank hat den Leitzins ___. (It is higher now.) | *angehoben / aufgehoben / hochgehoben | _anheben_ raises a rate. _aufheben_ abolishes it.
 w Die Aktie ___ um drei Prozent nach. | *gab / fiel / sank | _nachgeben_: to slip. Only _gab_ goes with _nach_.
 w Der Kurs ist ___. (a sharp fall) | *eingebrochen / ausgebrochen / aufgebrochen | _einbrechen_: to collapse, and to break in.
 w Das Unternehmen schreibt rote ___. | *Zahlen / Ziffern / Nummern | It makes a loss. In profit: _schwarze Zahlen_.
@@ -64,10 +64,10 @@ w Wir wohnen in ___ Haus, sie oben, ich unten. | *demselben / dem gleichen | Str
 w Die Maschine braucht wenig Strom. Sie ist ___. | *effizient / effektiv | _effektiv_ works. _effizient_ works without waste.
 e In a paper, a _signifikanter_ effect is one that is | *unlikely to be chance / very large / important for society | A tiny effect can be significant.
 e _Die beiden Werte korrelieren_ does not say that | *one causes the other / they change together | Correlation is _der Zusammenhang_, not _die Ursache_.
-w Der Befund ___ die These. | *stützt / stürzt / stutzt | _stützen_ supports, _stürzen_ topples, _stutzen_ trims.
+w Der Befund ___ die These. (It speaks for it.) | *stützt / stürzt / stutzt | _stützen_ supports, _stürzen_ topples, _stutzen_ trims.
 w Die Ergebnisse sind nicht auf andere Gruppen ___. | *übertragbar / tragbar / ertragbar | _übertragen auf_: to apply to.
 w Das ist ___ ein Messfehler. (I assume so.) | *vermutlich / vermeintlich / vermisst | _vermeintlich_ says that people wrongly think so.
-o The results can’t be generalised. | die Ergebnisse / lassen / sich / nicht / verallgemeinern. | Plural: _die Ergebnisse lassen sich_.
+o The results can’t be generalised. | die Ergebnisse / lassen / sich / nicht / verallgemeinern. || verallgemeinern / lassen / sich / die Ergebnisse / nicht | Plural: _die Ergebnisse lassen sich_.
 == c2-partikeln
 # Modal particles carry the tone and no facts. Take them out, and the sentence is still true, but colder.
 w Komm ___ rein! (warmly) | *doch / denn / etwa | _doch_ turns an order into an invitation.
@@ -79,7 +79,7 @@ w Hast du ___ kein Geld dabei? (dismayed) | *etwa / ruhig / halt | _etwa_ hopes 
 w Du kannst ___ hierbleiben. (I don’t mind.) | *ruhig / leise / etwa | _ruhig_ gives permission.
 e _Das weißt du doch!_ tells you that | *you already know it / you don’t know it / nobody knows it | _doch_ reminds you of something shared.
 w Kommst du nicht mit? – ___! (I am coming.) | Ja / *Doch / Eben | The yes to a negative question.
-o Then call him! (Why haven’t you?) | dann / ruf / ihn / doch / an! | _doch_ stands after the pronoun, before the end of the bracket.
+o Then call him! (Why haven’t you?) | dann / ruf / ihn / doch / an! || ruf / ihn / dann / doch / an | _doch_ stands after the pronoun, before the end of the bracket.
 == c2-stil
 # Style is choosing between words that are all correct. _preiswert_ praises a price, _billig_ may sneer at it.
 w To walk quietly, so that nobody hears | *schleichen / rasen / stolzieren | _schleichen, schlich, geschlichen_.
@@ -90,5 +90,5 @@ w _schlank_, but as a criticism: | *dürr / zierlich / sportlich | _zierlich_ is
 w Kein Wort zu viel: Der Text ist ___. | *prägnant / schwanger / langatmig | _prägnant_ is concise. The false friend is _schwanger_.
 w Der Roman ist lang. Das ___ hat 900 Seiten. (without repeating the word) | *Werk / Ding / Teil | _das Werk_ is the usual second name for a book.
 w Which verb casts doubt on what somebody says? | *behaupten / berichten / erklären | _behaupten_: to claim.
-o The film was not only long, it was also boring. | der Film / war / nicht nur / lang, / sondern / auch / langweilig. | _nicht nur … sondern auch_ balances two equal parts.
+o The film was not only long, it was also boring. | der Film / war / nicht nur / lang, / sondern / auch / langweilig. || nicht nur / lang / war / der Film, / sondern / auch / langweilig | _nicht nur … sondern auch_ balances two equal parts.
 `;

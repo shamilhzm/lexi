@@ -20,7 +20,7 @@ w ___ Labor ist heute geschlossen. | Der / Die / *Das | _-or_ is mostly _der_, l
 t Die ___ (diskutieren) dauerte zwei Stunden. | Diskussion | _-ieren_ becomes _-ion_: _die Diskussion_.
 t Die ___ (produzieren) wurde gestoppt. | Produktion | _produzieren, die Produktion_.
 t Die ___ (motivieren) der Gruppe ist hoch. | Motivation | _motivieren, die Motivation_.
-o The study shows that sleep is important for learning. | die Studie / zeigt, / dass / Schlaf / für das Lernen / wichtig / ist. || die Studie / zeigt, / dass / Schlaf / wichtig / für das Lernen / ist | After _dass_ the verb goes last.
+o The study shows that sleep is important for learning. | die Studie / zeigt, / dass / Schlaf / für das Lernen / wichtig / ist. || die Studie / zeigt, / dass / Schlaf / wichtig / für das Lernen / ist || die Studie / zeigt, / dass / für das Lernen / Schlaf / wichtig / ist || dass / Schlaf / für das Lernen / wichtig / ist, / zeigt / die Studie || dass / Schlaf / wichtig / für das Lernen / ist, / zeigt / die Studie | After _dass_ the verb goes last.
 == b2-wirtschaft
 # _um_ says by how much, _auf_ says to what. _steigen_ happens by itself; _erhöhen_ needs somebody who does it.
 w Die Preise sind ___ fünf Prozent gestiegen. (from 100 to 105) | *um / auf / von | _um_ gives the difference.
@@ -29,9 +29,9 @@ t Die Mieten sind stark ___ (steigen). | gestiegen | _steigen, stieg, gestiegen_
 w Der Umsatz ___ im letzten Jahr gesunken. | hat / *ist / wurde | A change of state takes _sein_.
 w Die Firma hat die Preise ___. | *erhöht / gestiegen / gewachsen | Somebody did it: _erhöhen_.
 w Die Zahl der Kunden hat ___. | *zugenommen / gestiegen / gewachsen | _zunehmen_ takes _haben_; the other two take _sein_.
-t Der Gewinn ___ (sinken) im Jahr darauf um die Hälfte. | sank | _sinken, sank, gesunken_.
+t Der Gewinn ___ (sinken) im Jahr darauf um die Hälfte. (past) | sank | _sinken, sank, gesunken_.
 w Die Preise sind nur ___ gestiegen, um 0,2 Prozent. | *leicht / stark / deutlich | _leicht_ is slightly in a report.
-o Sales rose from two to three million. | der Umsatz / ist / von zwei / auf drei Millionen / gestiegen. | _von … auf_: from one figure to the next.
+o Sales rose from two to three million. | der Umsatz / ist / von zwei / auf drei Millionen / gestiegen. || von zwei / auf drei Millionen / ist / der Umsatz / gestiegen | _von … auf_: from one figure to the next.
 == b2-politik
 # _werden_ and a participle: what happens counts, not who does it. Who is _von_. In the perfect it is _worden_.
 w Der Präsident ___ vom Volk gewählt. | *wird / hat / werden | _werden_ makes the passive.
@@ -45,9 +45,9 @@ o The law was passed yesterday. | das Gesetz / wurde / gestern / verabschiedet. 
 o Taxes must be lowered. | die Steuern / müssen / gesenkt / werden. | _müssen_ second, _gesenkt werden_ at the end.
 == b2-stadt
 # _wegen, trotz, während_ take the genitive: _des Regens, der Kälte_. In speech you will also hear the dative.
-w ___ des Regens fiel das Konzert aus. | *Wegen / Trotz / Während | The rain is the reason.
+w ___ des Regens fiel das Konzert aus. (because of it) | *Wegen / Trotz / Während | The rain is the reason.
 w Wir gingen ___ des Regens spazieren. (in spite of it) | wegen / *trotz / während | _trotz_: in spite of.
-w ___ der Fahrt darf man nicht mit dem Fahrer sprechen. | Wegen / Trotz / *Während | _während_: in the course of.
+w ___ der Fahrt darf man nicht mit dem Fahrer sprechen. (in the course of it) | Wegen / Trotz / *Während | _während_: in the course of.
 t Wegen ___ (der Stau) kam ich zu spät. | des Staus / des Staues | _der_ becomes _des_, and the noun adds _-s_.
 t Trotz ___ (die Kälte) saßen alle draußen. | der Kälte | _die_ becomes _der_, and the noun stays.
 w Während ich koche, ___. | du deckst den Tisch / *deckst du den Tisch / den Tisch deckst du | Here _während_ joins two sentences: its part is position 1.
@@ -64,7 +64,7 @@ w Damit bin ich nicht ___. | *einverstanden / zugestimmt / recht | _einverstande
 w Ich stimme ___ zu. | dich / *dir / deiner | _zustimmen_ takes the dative.
 t Im ___ zu dir finde ich die Idee gut. (unlike you) | Gegensatz / Unterschied | _im Gegensatz zu_, _im Unterschied zu_: both are right.
 w Einerseits ist es billig, ___ dauert es lange. | *andererseits / deshalb / nämlich | _einerseits … andererseits_.
-o In my opinion the plan is too expensive. | meiner Meinung nach / ist / der Plan / zu teuer. || der Plan / ist / meiner Meinung nach / zu teuer | The whole phrase is position 1, and no comma follows it.
+o In my opinion the plan is too expensive. | meiner Meinung nach / ist / der Plan / zu teuer. || der Plan / ist / meiner Meinung nach / zu teuer || zu teuer / ist / der Plan / meiner Meinung nach | The whole phrase is position 1, and no comma follows it.
 == b2-energie
 # In a compound for an idea the last part still rules: _der Klimawandel_ is a change, _die Energiewende_ a turn.
 t Energie aus Wind ist ___. | Windenergie / Windkraft | _die Windenergie_ or _die Windkraft_.
@@ -95,18 +95,18 @@ w Das hängt ___ Wetter ab. | *vom / am / zum | _abhängen von_, with the dative
 w Achten Sie ___ Ihre Ernährung! | an / *auf / für | _achten auf_.
 w Sie hat sich ___ Grippe angesteckt. | *mit / auf / von | _sich anstecken mit_ the illness, _bei_ the person.
 w Er ist ___ Krebs gestorben. | *an / auf / über | _sterben an_ an illness.
-w ___ hängt das ab? – Vom Arzt. | *Wovon / Woran / Worauf | _wo-_ and the preposition ask about a thing.
-t Das ist lange her. Ich erinnere mich kaum noch ___. (at all that) | daran | _da-_ and the preposition point back to a thing.
+w ___ hängt das ab? – Vom Preis. | *Wovon / Woran / Worauf | _wo-_ and the preposition ask about a thing. About a person: _Von wem?_
+t Das ist lange her. Ich erinnere mich kaum noch ___. (at all that) | daran / dran | _da-_ and the preposition point back to a thing.
 o The doctor advised me against the operation. | der Arzt / hat / mir / von der Operation / abgeraten. || von der Operation / hat / mir / der Arzt / abgeraten || mir / hat / der Arzt / von der Operation / abgeraten | _jemandem abraten von_.
 == b2-kultur
 # What is not real takes _würde_ and the basic verb. _sein, haben_ and the modals have their own form: _wäre, hätte, könnte_.
 w Wenn ich Zeit ___, würde ich mehr lesen. | habe / *hätte / würde | You don’t have it: _hätte_.
 t Wenn ich du ___ (sein), würde ich absagen. | wäre | _war_ with an umlaut: _wäre_.
-t ___ (können) Sie mir bitte helfen? (politely) | Könnten | The same form makes a request polite.
+t ___ (können) Sie mir bitte helfen? (Konjunktiv II) | Könnten | The same form makes a request more polite than _Können Sie_.
 w An deiner Stelle ___ ich das Buch kaufen. | *würde / werde / wurde | _würde_, with _ü_. _wurde_ is the passive of the past.
 w Ich wünschte, du ___ hier. | *wärst / bist / warst | A wish is not real yet.
 w Wenn ich das gewusst ___, wäre ich gekommen. | *hätte / habe / wäre | Unreal in the past: _hätte_ or _wäre_ and a participle.
-w Ich ___ gern einen Kaffee. | *hätte / habe / würde | _ich hätte gern_: what you say when you order.
+w Ich ___ gern einen Kaffee. (You are ordering.) | *hätte / habe / würde | _ich hätte gern_: what you say when you order.
 t Das ___ (müssen) eigentlich reichen. (It should.) | müsste | _musste_ with an umlaut.
-o If I were rich, I would travel a lot. | wenn / ich / reich / wäre, / würde / ich / viel / reisen. | _wäre_ last in its part, and _würde_ straight after the comma.
+o If I were rich, I would travel a lot. | wenn / ich / reich / wäre, / würde / ich / viel / reisen. || ich / würde / viel / reisen, / wenn / ich / reich / wäre | _wäre_ last in its part, and _würde_ straight after the comma.
 `;

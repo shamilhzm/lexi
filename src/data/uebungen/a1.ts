@@ -33,7 +33,7 @@ w Eine Suppe mit Tomaten ist eine ___. | Suppentomate / *Tomatensuppe | It is a 
 t Ein Brot mit Käse ist ein ___. | Käsebrot | _der Käse_ and _das Brot_: _das Käsebrot_.
 t Was ___ (essen) du gern? | isst | _essen_ changes its vowel: _ich esse, du isst, er isst_.
 t Er ___ (trinken) keinen Kaffee. | trinkt | _er, sie, es_ take _-t_.
-o I would like a cup of tea, please. | ich / möchte / eine Tasse Tee, / bitte. | German has no _of_ here: _eine Tasse Tee_.
+o I would like a cup of tea, please. | ich / möchte / eine Tasse Tee, / bitte. || ich / möchte / bitte / eine Tasse Tee || eine Tasse Tee / möchte / ich / bitte | German has no _of_ here: _eine Tasse Tee_.
 == a1-wohnen
 # _der_ and _das_ words take _ein_, _die_ words take _eine_. _kein_ and _mein_ follow the same pattern.
 w Das ist ___ Stuhl. | *ein / eine | _der Stuhl_, so _ein Stuhl_.
@@ -44,14 +44,14 @@ w Das ist ___ Haus, das ist eine Wohnung. | *kein / keine | _das Haus_, so _kein
 t Wo ist ___ (mein) Zimmer? | mein | _das Zimmer_ takes _mein_, with no ending.
 t ___ (mein) Wohnung ist im ersten Stock. | Meine | _die Wohnung_, so _meine_.
 t Die Wohnung ___ (haben) drei Zimmer. | hat | _haben_: _ich habe, du hast, er hat_.
-o The kitchen is not big. | die Küche / ist / nicht / groß. | _nicht_ stands before the word it denies.
+o The kitchen is not big. | die Küche / ist / nicht / groß. || groß / ist / die Küche / nicht | _nicht_ stands before the word it denies.
 == a1-tag
 # The verb is the second element of a statement. Whatever comes first, the verb comes next.
 w Which one is German? | Heute ich arbeite. / *Heute arbeite ich. | _Heute_ fills position 1, so the verb follows at once.
 o I get up at seven. | ich / stehe / um sieben / auf. || um sieben / stehe / ich / auf | _aufstehen_ comes apart: _stehe_ second, _auf_ last.
 o In the evening I watch TV. | am Abend / sehe / ich / fern. || ich / sehe / am Abend / fern | _fernsehen_ comes apart too.
 t Der Kurs ___ (anfangen) um neun an. | fängt | _anfangen_ comes apart, and _a_ becomes _ä_: _er fängt an_.
-w Ich rufe dich morgen ___. | *an / auf / ein | _anrufen_: the little word goes to the end.
+w Ich rufe dich morgen ___. | *an / mit / ein | _anrufen_: the little word goes to the end.
 e Es ist halb acht. What time is it? | *7:30 / 8:30 | _halb acht_ is halfway to eight.
 w Am Montag ___. | *habe ich Kurs / ich habe Kurs | The day is position 1, the verb position 2.
 o When do you go to bed? (to a friend) | wann / gehst / du / ins Bett? | Question word, verb, person.
@@ -86,7 +86,7 @@ t Er ___ (können) gut kochen. | kann | _können_: _ich kann, du kannst, er kann
 t ___ (können) du Gitarre spielen? | Kannst | _du kannst_, and the question starts with the verb.
 w Ich kann heute nicht ___. | komme / *kommen / kommt | After _können_ the second verb stays in its basic form.
 w Wir ___ am Samstag Tennis spielen. | *können / kann / könnt | _wir können_.
-w Ich trinke lieber Tee ___ Kaffee. | *als / wie / und | _lieber … als_: one thing rather than another.
+w Ich trinke lieber Tee ___ Kaffee. | *als / wie / dann | _lieber … als_: one thing rather than another.
 t Mein Bruder ___ (fahren) gern Rad. | fährt | _fahren_ changes its vowel: _du fährst, er fährt_.
 o Can you speak German? (to a friend) | kannst / du / Deutsch / sprechen? | _kannst_ first, _sprechen_ last.
 == a1-koerper

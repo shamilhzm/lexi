@@ -58,10 +58,13 @@
 > 2. **Easy running German at A1 and A2.** The library starts to be readable at B2; below
 >    that there are only the chapters. Needs texts written or found under an open licence,
 >    held to a level by the same check as the chapters.
-> 3. **The sheets have had one reader, twice.** Each item's own answer, order and vocabulary are
+> 3. **No German speaker has read the sheets.** Each item's own answer, order and vocabulary are
 >    checked by a test; that no wrong option is also good German was checked by reading all
->    587 twice. The second reading found nine to change, one of them a correct form marked wrong.
->    A reading by a German speaker comes before anybody relies on them.
+>    587 three times, each time by a Claude session. The third reading changed 69: options and
+>    prompts that allowed two right answers, and 24 sentences that refused a right order.
+>    A reading by a German speaker comes before anybody relies on them. Ask them first about
+>    *Antragformular* (refused), *scheinbar* and *anscheinend*, *dasselbe* and *das gleiche*,
+>    and the order of a time and an object, which the sheets only partly allow to change.
 > 4. **A sheet's second set.** Doing a sheet again shows the same items in the same order.
 > 5. **The plan's minutes are estimates** (`estimateMinutes`, one reading speed a level).
 >    Measuring the learner's own pace on the device would make them honest.

@@ -50,7 +50,7 @@ w Ich weiß nicht, ___ sie kommt. (at what time) | wenn / als / *wann | A questi
 w Ich war glücklich, ___ ich dich zum ersten Mal sah. | wenn / *als / wann | Once: _als_.
 w ___ du Zeit hast, ruf mich an. | *Wenn / Als / Wann | It has not happened yet: _wenn_.
 t Als ich nach Hause ___ (kommen), schlief sie schon. | kam | _als_ goes with the past: _kam_.
-o When I was ten, we moved to Berlin. | als / ich / zehn / war, / zogen / wir / nach Berlin. | The _als_ part is position 1, so the next verb follows.
+o When I was ten, we moved to Berlin. | als / ich / zehn / war, / zogen / wir / nach Berlin. || wir / zogen / nach Berlin, / als / ich / zehn / war | The _als_ part is position 1, so the next verb follows.
 == b1-konsum
 # The little word in front changes everything: _einkaufen, verkaufen, ausgeben, zurückgeben_.
 w Ich bringe die Schuhe ___. (back to the shop) | *zurück / aus / ab | _zurückbringen_.
@@ -65,13 +65,13 @@ o The shop opens at nine tomorrow. | das Geschäft / macht / morgen / um neun / 
 == b1-freizeit
 # The Präteritum is the past of stories and reports. _war, hatte_ and the modal verbs are used in speech too.
 t Wir ___ (sein) letztes Jahr in Italien. | waren | _ich war, wir waren_.
-t Ich ___ (haben) leider keine Zeit. | hatte | _ich hatte_, with two _t_.
-t Meine Schwester ___ (gehen) früh nach Hause. | ging | _gehen, ging, gegangen_.
-t Es ___ (geben) viel zu essen. | gab | _geben, gab, gegeben_.
-t Der Zug ___ (fahren) ohne uns ab. | fuhr | _fahren, fuhr, gefahren_.
+t Ich ___ (haben) gestern leider keine Zeit. | hatte | _ich hatte_, with two _t_.
+t Gestern ___ (gehen) meine Schwester früh nach Hause. | ging | _gehen, ging, gegangen_.
+t Gestern ___ (geben) es viel zu essen. | gab | _geben, gab, gegeben_.
+t Der Zug ___ (fahren) gestern ohne uns ab. | fuhr | _fahren, fuhr, gefahren_.
 w Er ___ gestern nicht kommen. | kann / *konnte / könnte | _konnte_ is could, in the past. _könnte_ is could, perhaps.
 w Als Kind ___ ich oft Karten. | *spielte / spielten / gespielt | Regular verbs add _-te_. _ich_ and _er_ are the same.
-w Wir ___ nicht, was wir tun sollten. | wissten / *wussten / wissen | _wissen, wusste, gewusst_.
+w Wir ___ gestern nicht, was wir tun sollten. | wissten / *wussten / wissen | _wissen, wusste, gewusst_.
 o We wanted to go to the cinema. | wir / wollten / ins Kino / gehen. || ins Kino / wollten / wir / gehen | _wollten_ second, _gehen_ last.
 == b1-nachrichten
 # _deshalb_ and _trotzdem_ fill position 1, so the verb follows at once. _weil_ and _obwohl_ send it to the end.
@@ -83,7 +83,7 @@ w Er war krank. ___ ist er zur Arbeit gegangen. | Deshalb / *Trotzdem / Obwohl |
 w Zuerst kamen die Nachrichten, ___ kam das Wetter. | *dann / denn / als | _dann_ is then. _denn_ is because.
 t Ich habe keine Zeit, ___ (that’s why) kann ich nicht kommen. | deshalb / daher / darum / deswegen / also | _deshalb, daher, darum, deswegen_: all of them work the same way.
 o The train was late, so I missed the appointment. | der Zug / hatte / Verspätung, / deshalb / habe / ich / den Termin / verpasst. | After _deshalb_ the verb, then the person.
-o Although he is ill, he goes to work. | obwohl / er / krank / ist, / geht / er / zur Arbeit. | The _obwohl_ part is position 1.
+o Although he is ill, he goes to work. | obwohl / er / krank / ist, / geht / er / zur Arbeit. || er / geht / zur Arbeit, / obwohl / er / krank / ist | The _obwohl_ part is position 1.
 == b1-gesellschaft
 # The pronoun takes its gender from the noun before it, and its case from its own part. The verb goes last.
 w Das ist der Nachbar, ___ immer laut ist. | *der / den / dem | He is the subject of _ist_: _der_.
@@ -92,9 +92,9 @@ w Das ist der Film, ___ ich sehen will. | der / *den / dem | What I want to see:
 w Der Mann, ___ ich geholfen habe, wohnt hier. | der / den / *dem | _helfen_ takes the dative: _dem_.
 w Die Leute, mit ___ ich arbeite, sind nett. | die / den / *denen | The dative plural is _denen_.
 w Das Haus, in ___ wir wohnen, ist alt. | das / *dem / den | _wo?_, so the dative: _in dem_.
-t Kennst du das Kind, ___ dort spielt? | das | _das Kind_, and it is the subject.
+t Kennst du das Kind, ___ dort spielt? | das / welches | _das Kind_, and it is the subject. _welches_ is right too, and stiffer.
 o That is the woman who lives upstairs. | das / ist / die Frau, / die / oben / wohnt. | A comma, _die_, and the verb last.
-o Here is the key that I lost. | hier / ist / der Schlüssel, / den / ich / verloren / habe. | German never leaves the pronoun out.
+o Here is the key that I lost. | hier / ist / der Schlüssel, / den / ich / verloren / habe. || der Schlüssel, / den / ich / verloren / habe, / ist / hier | German never leaves the pronoun out.
 == b1-amt
 # Read a long word from the back. The last part is what it is; everything before it says what kind.
 w Für ein langes Praktikum braucht sie eine ___. | Aufenthalterlaubnis / *Aufenthaltserlaubnis / Erlaubnisaufenthalt | _der Aufenthalt_ adds _-s-_, and _die Erlaubnis_ comes last.
