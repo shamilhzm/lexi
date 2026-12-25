@@ -84,6 +84,7 @@ review the git diff → commit.
 | Orchestrate | `build.ts` | `runBuild()` ties it together; deterministic ordering; `--write` gated. |
 | Coverage | `coverage.ts` | Goal 1 report. |
 | Validate | `validate.ts` | Goal 6 CI harness + reader-matching probe. |
+| IPA identity | `ipa-mismatch.ts` | Does each IPA transcribe its own card's word? Run by `validate`; hits that are right are ruled in `ipa-mismatch.tsv`. |
 | Cross-check | `crosscheck.ts` | Gender/plural agreement vs. the categorized wordlist; lists conflicts for review. |
 | Self-test | `selftest.ts` | Offline regression guard over `fixtures/`. |
 

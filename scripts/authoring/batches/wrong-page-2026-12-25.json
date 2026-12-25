@@ -1,0 +1,121 @@
+[
+  {
+    "id": "voc:B1:profitieren von + D",
+    "expect": {
+      "ipa": "ˈteːmənɡəˌbiːt"
+    },
+    "ipa": "pʁofiˈtiːʁən fɔn",
+    "src": "de.wiktionary.org/wiki/profitieren /pʁofiˈtiːʁən/ + von /fɔn/, as abhängen von + D is; the old value was Themengebiet's"
+  },
+  {
+    "id": "voc:B1:profitieren von + D",
+    "expect": {
+      "en": "to profit from",
+      "syn": [
+        "Arbeitsgebiet",
+        "Arbeitsbereich",
+        "Arbeitsfeld",
+        "Aufgabenbereich"
+      ]
+    },
+    "syn": [],
+    "src": "the four were synonyms of Themengebiet, the page the old IPA came from; de.wiktionary.org/wiki/profitieren lists none"
+  },
+  {
+    "id": "voc:A2:mintgrün",
+    "expect": {
+      "ipa": "ˈvɪkl̩ˌklaɪ̯t"
+    },
+    "ipa": "ˈmɪntˌɡʁyːn",
+    "src": "no de.wiktionary page; compose-ipa.ts from mint /mɪnt/ + grün /ɡʁyːn/; the old value was Wickelkleid's"
+  },
+  {
+    "id": "voc:B1:das Kulturerbe",
+    "expect": {
+      "ipa": "ˈɲɪkɔɦɔ"
+    },
+    "ipa": "kʊlˈtuːɐ̯ˌʔɛʁbə",
+    "src": "no de.wiktionary page; compose-ipa.ts from Kultur /kʊlˈtuːɐ̯/ + Erbe /ˈɛʁbə/; the old value was no German word's"
+  },
+  {
+    "id": "voc:B2:die Selbstfürsorge",
+    "expect": {
+      "ipa": "ˈp͡fleːɡəˌʔaphɛŋɪçkaɪ̯t"
+    },
+    "ipa": "ˈzɛlpstˌfyːɐ̯zɔʁɡə",
+    "src": "no de.wiktionary page; compose-ipa.ts from Selbst /zɛlpst/ + Fürsorge /ˈfyːɐ̯ˌzɔʁɡə/; the old value was Pflegeabhängigkeit's"
+  },
+  {
+    "id": "voc:B2:die Selbstfürsorge",
+    "expect": {
+      "plural": "die Selbstfürsorgen"
+    },
+    "plural": "nur Singular",
+    "src": "DWDS headword \"Selbstfürsorge\" consulted 2026-12-25: used only in the singular"
+  },
+  {
+    "id": "voc:B2:die Selbstfürsorge",
+    "expect": {
+      "en": "self-care",
+      "syn": [
+        "Selbstfürsorgedefizit",
+        "Selbstpflegedefizit"
+      ]
+    },
+    "syn": [],
+    "src": "both name a lack of self-care and were synonyms of Pflegeabhängigkeit, the page the old IPA came from"
+  },
+  {
+    "id": "voc:B2:die Selbstfürsorge",
+    "at": 0,
+    "expect": {
+      "de": "Ein Beispiel für Pflegeabhängigkeit ist, wenn jemand (teilweise) nicht in der Lage ist, sich zu waschen, weil er einen gebrochenen Arm hat.",
+      "en": "An example of care dependency is when someone is (partly) unable to wash themselves because they have a broken arm."
+    },
+    "de": "Zur Selbstfürsorge gehört auch, rechtzeitig Nein zu sagen.",
+    "en": "Self-care also means saying no in good time."
+  },
+  {
+    "id": "voc:C1:der Stakeholder",
+    "expect": {
+      "ipa": "ˈsteːkhoʊ̯ldɐ"
+    },
+    "ipa": "ˈstɛɪ̯kˌhɔʊ̯ldɐ",
+    "src": "de.wiktionary.org/wiki/Stakeholder"
+  },
+  {
+    "id": "voc:C1:der Stakeholder",
+    "expect": {
+      "plural": "-"
+    },
+    "plural": "die Stakeholder",
+    "src": "de.wiktionary.org/wiki/Stakeholder (Nominativ Plural)"
+  },
+  {
+    "id": "voc:C1:die Klimagerechtigkeit",
+    "expect": {
+      "def": "nur in Verbindungen mit Verben: (schweizerisch, süddeutsch) zu jemandes Vorteil, zu jemandes Gunsten"
+    },
+    "def": "The principle that the costs and duties of climate change should be shared fairly."
+  },
+  {
+    "id": "voc:C1:die Klimagerechtigkeit",
+    "at": 0,
+    "expect": {
+      "de": "Auf seine Doktorarbeit tat er sich einiges zugute.",
+      "en": "He was rather proud of his doctoral thesis."
+    },
+    "de": "Klimagerechtigkeit bedeutet, dass die Länder mit den höchsten Emissionen die größte Verantwortung tragen.",
+    "en": "Climate justice means that the countries with the highest emissions bear the greatest responsibility."
+  },
+  {
+    "id": "voc:C1:die Klimagerechtigkeit",
+    "at": 1,
+    "expect": {
+      "de": "„Alle Einnahmen kommen behinderten Kindern und Behinderteneinrichtungen in Wilhelmsburg zugute.“",
+      "en": "„All proceeds benefit disabled children and disability facilities in Wilhelmsburg.“"
+    },
+    "de": "Die Demonstrierenden forderten mehr Klimagerechtigkeit für den globalen Süden.",
+    "en": "The demonstrators called for more climate justice for the Global South."
+  }
+]
