@@ -75,7 +75,7 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadFrequency } from './sources/frequency.ts';
-import { encodeFreq } from '../../src/lib/freq.ts';
+import { encodeFreq, decodeFreq } from '../../src/lib/freq.ts';
 
 const ROOT = join(import.meta.dirname, '..', '..');
 const PROVENANCE = join(ROOT, 'public/data/provenance.json');
@@ -135,6 +135,27 @@ function referenceRanks(): Map<string, number> {
     }
   }
   return byForm;
+}
+
+// ## Without the download *(2026-12-25)*
+//
+// The reference list is a maintainer download and a cloud checkout has none, so a
+// batch written there had no way to keep `freq.json` in step with the corpus, and
+// `corpus:validate` refuses a file written against another card order. `new-cards.ts`
+// only appends: the cards the file was written against are the first `n`, and their
+// ranks still hold. They are carried over and the new cards stay unranked, which
+// sorts them last in their band, until this runs again where the list is.
+if (!existsSync(TSV)) {
+  const ids = (JSON.parse(readFileSync(VOCAB, 'utf8')) as VocabRow[]).map((w) => w.id);
+  const old = JSON.parse(readFileSync(OUT, 'utf8')) as { n: number };
+  const kept = decodeFreq(old, ids.slice(0, old.n));
+  if (!kept) {
+    console.error(`✗ ${TSV} is missing and freq.json does not match the first ${old.n} cards. Nothing written.`);
+    process.exit(1);
+  }
+  writeFileSync(OUT, JSON.stringify(encodeFreq(ids, kept)) + '\n');
+  console.warn(`⚠ ${TSV} missing: kept ${Object.keys(kept).length} ranks, ${ids.length - old.n} new cards left unranked. Run corpus:freq again where the download is.`);
+  process.exit(0);
 }
 
 const reference = referenceRanks();

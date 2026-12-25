@@ -55,6 +55,7 @@ import SessionRecap from '../components/SessionRecap.tsx';
 import Surface from '../components/ui/Card.tsx';
 import Button from '../components/ui/Button.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
+import { QUALIFIED_PLURALS } from '../data/qualified-plurals.ts';
 import type { Word, Example } from '../types.ts';
 
 export type Mode = 'gender' | 'plural' | 'recall' | 'reverse' | 'cloze' | 'usage' | 'conjugate' | 'degree' | 'synonym' | 'prep';
@@ -717,9 +718,11 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
  *  card states is excluded, not only the one asked: `pluralVariants` of *Pizza*
  *  builds «Pizzen», which is also right. So a correct plural the card leaves out is
  *  a wrong answer here, which is why the gate stores every form the dictionary
- *  lists without comment (LESSONS, 2026-12-14: *Porträte*, *Toaste*). */
+ *  lists without comment (LESSONS, 2026-12-14: *Porträte*, *Toaste*). A form the
+ *  dictionary lists *with* a comment is kept out too, and not taught
+ *  (`QUALIFIED_PLURALS`): «die Saisonen» is Austrian, not wrong. */
 export function pluralNearMisses(word: Word): string[] {
-  const attested = new Set(pluralsOf(word).map((p) => norm(stripArticle(p))));
+  const attested = new Set([...pluralsOf(word), ...(QUALIFIED_PLURALS[word.term] ?? [])].map((p) => norm(stripArticle(p))));
   return [...new Set(pluralVariants(stripArticle(word.term)))].filter((n) => !attested.has(norm(n)));
 }
 

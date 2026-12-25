@@ -348,6 +348,14 @@ back still do. A size written as CSS travels with the pixel width to draw at (`p
 
 ---
 
+### 2026-12-25 — "easy" was set at the recall a card comes due at, so it could not happen
+
+*An easier one* looked for a review remembered at 0.9 or better. A review comes due when its
+recall falls to 0.9, so nearly nothing in a session could reach it, and the unit test passed on
+invented recalls. Reading the scheduler's own target showed it. It is 0.8 now, and a real
+session was driven to four misses to see the button. **Before choosing a threshold, ask what
+values the thing can have where the threshold is read.**
+
 ## Class 2 — the check was the bug
 
 **The rule: a new check that fires on thousands of rows is a bug in the check until

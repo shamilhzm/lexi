@@ -1,0 +1,20 @@
+[
+ {
+  "term": "die Personalien",
+  "en": "personal details",
+  "pos": "noun",
+  "level": "B1",
+  "field": "Administration",
+  "ex": [
+   {
+    "de": "Die Polizei hat seine Personalien aufgenommen.",
+    "en": "The police took down his personal details."
+   },
+   {
+    "de": "Bitte geben Sie hier Ihre Personalien an.",
+    "en": "Please enter your personal details here."
+   }
+  ],
+  "plural": "nur Plural"
+ }
+]

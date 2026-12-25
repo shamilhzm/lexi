@@ -11,6 +11,41 @@ it is already built.
 
 ---
 
+### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
+
+**Why.** The owner asked for the remaining backlog to be worked through. Every open item was
+read against the code; BACKLOG opens with what is left and what each part waits for.
+
+- **297 everyday words are cards**, *der Leiter* and *der Berater* first, then jobs, food, the
+  kitchen and *die Personalien*. Every one passed the gate. The facts came from de.wiktionary,
+  read in a browser because this machine could not reach it; *die Personalien* rests on Duden.
+- **124 examples taught another word than their card** (*die Messe* «Uhren messen Zeit»): 117
+  were replaced and 7 removed. Eleven cards lost fields copied from another page.
+- **The reader** knows imperatives, surnames and place names at a sentence's start, *Der Leiter*
+  from *die Leiter*, *das Reisen* from the plural of *die Reise*, and *leid* as a particle. The gate
+  accepts a separated new verb and a governed verb without *sich*.
+- **Practise for a situation**, in Themen: nine places a life in Germany happens (the Amt, the
+  doctor, a flat, a job). Each opens twenty words at the learner's levels, due ones first. A
+  situation is a list of existing sectors, so no card is homed twice.
+- **After four misses Lexi offers *An easier one***: the best-remembered review left comes next. It
+  is moved, not added, and graded like any other.
+- **A first day without zeroes.** Fortschritt says what it will count, and Themen draws no bars
+  until one group has something in it.
+- **The plural drill** no longer offers a regional, rare or homograph plural as wrong (*die
+  Saisonen* is Austrian). It covers the forms the rulings of 2026-09-25 read.
+- **Smaller:** *Weiter* scrolls to the rest of a film's beat on a small phone; an address closes a
+  word left open; long words wrap at large text sizes; Settings says one learner per browser; the
+  legal page credits FrequencyWords as CC BY-SA 4.0; *abraten von* and *zielen auf* join the
+  preposition drill.
+- **The new cards are ranked and inflected** from the owner's word lists. The attested table caught
+  one wrong form before it shipped: the conjugator made *gesalzt* of *salzen*, now *gesalzen*.
+- **Checked** in Chromium at phone sizes, not on the simulator.
+
+Board: the Lexicographer, the Head of German, the Learning Scientist, the Product Designer, the
+Inclusion Lead, the Film Director and Legal & Licensing.
+
+---
+
 ### 2026-12-25 · The pronunciations leave the boot file
 
 **Put live on 2026-12-25** (PR 8), on the owner's word.

@@ -651,7 +651,7 @@
     ]
   },
   "voc:A1:Mir geht es gut": {
-    "ipa": "ˌɡeːt ˈɡuːt",
+    "ipa": "miːɐ̯ ˈɡeːt ɛs ˈɡuːt",
     "def": "A common reply meaning that you feel fine or well.",
     "ex": [
       {
@@ -988,8 +988,8 @@
     "def": "off, detached (not attached to anything anymore, having come off)",
     "ex": [
       {
-        "de": "Warte ab!",
-        "en": "Give it time.",
+        "de": "Ab morgen gilt der neue Fahrplan.",
+        "en": "The new timetable applies from tomorrow.",
         "lvl": "A1"
       },
       {
@@ -2040,8 +2040,8 @@
     "def": "To wash the body in water, or to swim for pleasure.",
     "ex": [
       {
-        "de": "Bade!",
-        "en": "Take a bath.",
+        "de": "Am Abend baden wir das Baby.",
+        "en": "In the evening we bath the baby.",
         "lvl": "A2"
       },
       {
@@ -2899,8 +2899,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Ich möchte mich noch einmal herzlich bei Ihnen bedanken.",
-        "en": "I would like to thank you once again warmly.",
+        "de": "Nein danke, ich bin schon satt.",
+        "en": "No thank you, I'm already full.",
         "lvl": "B1"
       }
     ]
@@ -2915,8 +2915,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Danke sehr!",
-        "en": "Thank you very much!",
+        "de": "Wir danken allen für die Geschenke.",
+        "en": "We thank everyone for the presents.",
         "lvl": "A2"
       }
     ]
@@ -5416,11 +5416,6 @@
         "lvl": "A1"
       },
       {
-        "de": "Meine Tochter möchte gern reiten lernen.",
-        "en": "My daughter would like to learn to ride.",
-        "lvl": "A2"
-      },
-      {
         "de": "Auf dem Bauernhof haben sie Pferde, Kühe und Hühner.",
         "en": "On the farm they have horses, cows and chickens.",
         "lvl": "B1"
@@ -5452,8 +5447,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Auf dem Markt kauft man oft pfundweise.",
-        "en": "At the market people often buy by the pound.",
+        "de": "Das Baby wiegt schon zwölf Pfund.",
+        "en": "The baby already weighs twelve pounds.",
         "lvl": "B1"
       }
     ]
@@ -6033,16 +6028,6 @@
       {
         "de": "Möchtest du noch ein Stück Kuchen?",
         "en": "Would you like another piece of cake?",
-        "lvl": "B2"
-      },
-      {
-        "de": "Ganz geschwinde, eins, zwei, drei",
-        "en": "Very quickly, one, two, three",
-        "lvl": "B2"
-      },
-      {
-        "de": ":Schneiden sie sich Brot entzwei",
-        "en": "cut your bread in two",
         "lvl": "B2"
       }
     ]
@@ -11002,11 +10987,6 @@
         "de": "Frisch gepresster Orangensaft schmeckt am besten.",
         "en": "Freshly squeezed orange juice tastes best.",
         "lvl": "A2"
-      },
-      {
-        "de": "Viele Säfte enthalten mehr Zucker, als man denkt.",
-        "en": "Many juices contain more sugar than you’d think.",
-        "lvl": "B1"
       }
     ]
   },
@@ -18841,8 +18821,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Können Sie mir sagen, wie spät es ist?",
-        "en": "Can you tell me what time it is?",
+        "de": "Stell die Uhr bitte eine Stunde vor.",
+        "en": "Please put the clock forward an hour.",
         "lvl": "B1"
       }
     ]
@@ -20062,8 +20042,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Von zehn Aufgaben habe ich nur eine falsch gemacht.",
-        "en": "Out of ten tasks I only got one wrong.",
+        "de": "Der Zug fährt um eins ab.",
+        "en": "The train leaves at one.",
         "lvl": "B1"
       }
     ]
@@ -20940,8 +20920,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Wenn du unsicher bist, frag einfach noch einmal nach.",
-        "en": "If you are unsure, just ask again.",
+        "de": "Wenn du unsicher bist, frag einfach den Lehrer.",
+        "en": "If you're not sure, just ask the teacher.",
         "lvl": "B1"
       },
       {
@@ -21002,8 +20982,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Über Erfahrungen mit dem Fremdsein sprechen wir.",
-        "en": "We talk about experiences of being a stranger.",
+        "de": "In der neuen Stadt fühlte sie sich fremd.",
+        "en": "She felt like a stranger in the new town.",
         "lvl": "B1"
       },
       {
@@ -23058,8 +23038,8 @@
         "lvl": "A1"
       },
       {
-        "de": "Kommst du morgen mit?",
-        "en": "Are you coming along tomorrow?",
+        "de": "Kommst du morgen zu mir?",
+        "en": "Are you coming to my place tomorrow?",
         "lvl": "A2"
       },
       {
@@ -24485,8 +24465,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Ich nehme mir vor, dieses Jahr mehr Sport zu treiben.",
-        "en": "I am resolving to do more exercise this year.",
+        "de": "Nimmst du den Bus oder das Rad?",
+        "en": "Are you taking the bus or the bike?",
         "lvl": "B1"
       }
     ]
@@ -24935,8 +24915,8 @@
         "lvl": "B1"
       },
       {
-        "de": "Die beiden passen wirklich gut zusammen, finde ich.",
-        "en": "The two really suit each other well, I think.",
+        "de": "Die Hose passt mir nicht mehr.",
+        "en": "The trousers don't fit me any more.",
         "lvl": "B2"
       },
       {
@@ -25040,8 +25020,8 @@
         "lvl": "A2"
       },
       {
-        "de": "In Deutschland wird Pünktlichkeit oft als Zeichen von Respekt verstanden.",
-        "en": "In Germany punctuality is often understood as a sign of respect.",
+        "de": "In Deutschland ist es wichtig, pünktlich zu sein.",
+        "en": "In Germany it is important to be on time.",
         "lvl": "B2"
       }
     ]
@@ -25405,8 +25385,8 @@
     "def": "to send, to dispatch (a person, letter, money etc. to a destination or a person); to hurry",
     "ex": [
       {
-        "de": "Wie geschickt!",
-        "en": "How clever!",
+        "de": "Kannst du mir das Foto schicken?",
+        "en": "Can you send me the photo?",
         "lvl": "A2"
       },
       {
@@ -25431,8 +25411,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Nach so einem langen Tag schlafe ich sofort ein.",
-        "en": "After such a long day I fall asleep immediately.",
+        "de": "Nach so einem langen Tag schlafe ich immer gut.",
+        "en": "After such a long day I always sleep well.",
         "lvl": "B1"
       },
       {
@@ -26707,8 +26687,8 @@
         "lvl": "A2"
       },
       {
-        "de": "Manche Dinge klärt man besser persönlich als am Telefon.",
-        "en": "Some things are better settled in person than on the phone.",
+        "de": "Manche Dinge klärt man besser persönlich, als lange zu telefonieren.",
+        "en": "Some things are better settled in person than in long phone calls.",
         "lvl": "B1"
       }
     ]
@@ -28824,8 +28804,8 @@
         "lvl": "A1"
       },
       {
-        "de": "überbleiben",
-        "en": "to be left over, to remain",
+        "de": "Das Bild hängt über dem Sofa.",
+        "en": "The picture hangs over the sofa.",
         "lvl": "A1"
       }
     ]

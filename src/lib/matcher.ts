@@ -82,6 +82,26 @@ const CLAUSE_JOIN = new Set(['und', 'oder', 'aber', 'sondern', 'denn', 'als', 'w
 const SUBORDINATOR = new Set(['dass', 'weil', 'wenn', 'ob', 'als', 'bis', 'obwohl', 'damit', 'nachdem',
   'bevor', 'während', 'sodass', 'falls', 'seit', 'seitdem', 'sobald', 'solange', 'indem', 'da', 'wo',
   'wie', 'was', 'warum', 'wann', 'wer', 'wen', 'wem', 'ehe', 'sofern', 'soweit', 'zumal']);
+/** The stems a separable verb leaves in second place, read off its attested table:
+ *  *zurückwies* is *wies … zurück*. The table writes only the joined form, and the
+ *  conjugator refuses a strong verb it has no root for, so *«Der Richter wies die
+ *  Klage zurück»* read as nothing *(2026-12-25)*. The infixed *zu* is the proof that
+ *  the verb splits: *zurückzuweisen*, but *zu übersetzen*. */
+function splitStems(infinitive: string, forms: readonly string[]): { particle: string; stems: string[] } | null {
+  const inf = infinitive.toLowerCase();
+  let particle = '';
+  for (const f of forms) {
+    for (let i = f.indexOf('zu', 1); i > 0; i = f.indexOf('zu', i + 1)) {
+      if (f.slice(0, i) + f.slice(i + 2) === inf) particle = f.slice(0, i);
+    }
+  }
+  if (!particle) return null;
+  // Not the participles, which never stand apart from their particle.
+  const stems = forms.filter((f) => f !== inf && f.startsWith(particle)
+    && !f.startsWith(`${particle}zu`) && !f.startsWith(`${particle}ge`) && !/end(?:e[nmrs]?)?$/.test(f))
+    .map((f) => f.slice(particle.length)).filter((f) => f.length > 1);
+  return { particle, stems };
+}
 const NO_SLOTS: ReadonlySet<string> = new Set();
 /** A separable reading of a stem: the card, and the particle that must land. */
 type SepEntry = { word: Word; particle: string };
@@ -89,6 +109,27 @@ type SepEntry = { word: Word; particle: string };
  *  colours (*das Rot*, *ein helles Mintgrün*) and the school grades (*ein
  *  Befriedigend*). The card is the right reading of these; of no other. */
 const BARE_NOMINAL = /(?:deutsch|isch|rot|blau|grün|gelb|schwarz|weiß|braun|grau|rosa|lila|pink|beige|orange|türkis|violett|befriedigend|ausreichend|mangelhaft|ungenügend)$/;
+/** …and the loan colours, which never decline: *das Marine* is the colour, *die
+ *  Marine* is the navy. The article tells them apart (rule 4b′). */
+const LOAN_COLOUR = /^(?:marine|beige|rosa|lila|pink|türkis)$/;
+/** What stands before a surname. An adjective after one is a name: *Frau Klein*. */
+const NAME_TITLE = new Set(['frau', 'herr', 'herrn', 'familie', 'dr', 'prof', 'professor', 'professorin']);
+/** Accusative determiners with no other reading after an imperative (rule 4e). */
+const OBJECT_DETERMINER = new Set(['den', 'einen', 'meinen', 'deinen', 'seinen', 'ihren', 'unseren', 'euren', 'diesen', 'jeden', 'das', 'die']);
+/** Town and state names whose letters are also two cards: *Dortmund* is no *Mund*
+ *  and *Salzburg* no castle. The ones `scripts/probe/place-names.ts` found; a
+ *  landscape a reader can take apart (*Schwarzwald*, *Bodensee*) stays a compound. */
+export const PLACE_NAMES: ReadonlySet<string> = new Set([
+  'salzburg', 'regensburg', 'freiburg', 'wolfsburg', 'würzburg', 'offenburg', 'brandenburg',
+  'königsberg', 'freiberg', 'rosenberg', 'lichtenberg', 'schöneberg', 'sonneberg',
+  'darmstadt', 'halberstadt', 'freudenstadt', 'eisenstadt', 'rosenheim', 'mannheim', 'heidenheim',
+  'hoffenheim', 'bergheim', 'neunkirchen', 'zweibrücken', 'greifswald', 'salzgitter', 'dortmund', 'offenbach',
+  'traunstein', 'lichtenstein', 'schönefeld', 'sauerland',
+]);
+/** A feminine noun fronts a compound with a linking -s only where it ends like this
+ *  (*Zeitungs-*, *Freiheits-*, *Arbeits-*). *Post* never does, so *Postsendung* is no
+ *  *Endung*. */
+const FEMININE_S = /(?:ung|heit|keit|schaft|ion|tät|ut|acht|icht|ucht|arbeit|liebe|hilfe|miete|fahrt|sicht|burt)$/;
 /** Words that join two clauses without a comma, each with its own verb. */
 const COORDINATOR = new Set(['und', 'oder', 'aber', 'sondern', 'denn']);
 /** What stands between *von* and the word that closes a circumposition: *von
@@ -129,7 +170,7 @@ export const FUNCTION_WORDS = new Set<string>([
   'in', 'an', 'auf', 'mit', 'von', 'bei', 'nach', 'aus', 'über', 'unter', 'vor', 'hinter', 'neben',
   'zwischen', 'um', 'durch', 'gegen', 'ohne', 'bis', 'seit', 'während', 'wegen', 'trotz', 'gegenüber',
   'und', 'oder', 'aber', 'denn', 'sondern', 'weil', 'dass', 'ob', 'als', 'wenn', 'damit', 'obwohl',
-  'am', 'im', 'beim', 'zum', 'zur', 'ans', 'ins', 'vom', 'aufs',
+  'am', 'im', 'beim', 'vorm', 'zum', 'zur', 'ans', 'ins', 'vom', 'aufs',
 
   // ---- added 2026-08-11, measured against the telc B1 paper ----------------
   // These were 3.9% of the paper's content tokens and none of them is learnable
@@ -849,6 +890,20 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     }
   }
 
+  // After the conjugator's forms, because a generated stem knows its person and has to
+  // stay the one in the list.
+  for (const w of corpus) {
+    const forms = attested?.[w.id];
+    if (!forms || !isVerbCard(w)) continue;
+    const g = government(w.term) ?? bareGoverned(w);
+    const split = splitStems(g?.lemma ?? w.term.replace(/^sich\s+/i, '').trim(), forms);
+    if (!split) continue;
+    for (const stem of split.stems) {
+      if (g) addPat(stem, g.prep, w, /^sich\s/i.test(w.term), null, false, split.particle);
+      else addSep(stem, split.particle, w);
+    }
+  }
+
   // Present tense of the verbs the conjugator refuses to drill.
   //
   // `canConjugate` is a gate on *teaching*, and the loop above used it as a gate
@@ -952,7 +1007,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   }
 
   /** Articles and contractions that cannot stand before a plural noun (rule 4b). */
-  const SINGULAR_ARTICLE = new Set(['das', 'dem', 'vom', 'zum', 'beim', 'im', 'ins', 'am', 'ans', 'aufs',
+  const SINGULAR_ARTICLE = new Set(['das', 'dem', 'vom', 'zum', 'beim', 'vorm', 'im', 'ins', 'am', 'ans', 'aufs',
     'einem', 'keinem', 'meinem', 'deinem', 'seinem', 'ihrem', 'unserem', 'eurem', 'diesem', 'jedem', 'dieses', 'jedes']);
   /** Prepositions without an article in them: a determiner never reaches across one. */
   const PREP_STOP = new Set(['in', 'an', 'auf', 'aus', 'bei', 'mit', 'nach', 'von', 'zu', 'für', 'über', 'unter', 'vor',
@@ -967,7 +1022,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   {
     const put = (forms: string[], g: string) => { for (const f of forms) DET_GENDER.set(f, g); };
     put(['der'], 'mf'); put(['den'], 'm'); put(['dem', 'des'], 'mn'); put(['die'], 'f'); put(['das'], 'n');
-    put(['im', 'am', 'vom', 'zum', 'beim'], 'mn'); put(['zur'], 'f'); put(['ins', 'ans', 'aufs', 'übers', 'ums', 'durchs', 'fürs'], 'n');
+    put(['im', 'am', 'vom', 'zum', 'beim', 'vorm'], 'mn'); put(['zur'], 'f'); put(['ins', 'ans', 'aufs', 'übers', 'ums', 'durchs', 'fürs'], 'n');
     for (const p of ['ein', 'kein', 'mein', 'dein', 'sein', 'ihr', 'unser', 'euer']) {
       // *unser* and *euer* end in -er already: their -er form is *unserer*, *eurer*.
       const stem = p === 'euer' ? 'eur' : p;
@@ -1177,6 +1232,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     //    own, and with no card for them they read as nothing. A noun straight
     //    after makes it part of a name (*die Smart City*).
     if (direct && direct.pos === 'adjective' && pos > 0 && tok[0] !== tok[0].toLowerCase()
+      && NAME_TITLE.has(prev) && !(next && !nextBound && next[0] !== next[0].toLowerCase())) return null;
+    if (direct && direct.pos === 'adjective' && pos > 0 && tok[0] !== tok[0].toLowerCase()
+      && LOAN_COLOUR.test(lc) && determinerGenders(before)?.genders.has('das') === false) return null;
+    if (direct && direct.pos === 'adjective' && pos > 0 && tok[0] !== tok[0].toLowerCase()
       && lc === stripArticle(direct.term).toLowerCase() && !lc.endsWith('e') && !BARE_NOMINAL.test(lc)
       && !(next && !nextBound && next[0] !== next[0].toLowerCase())) {
       const isAdjective = (t: string) => index.get(t)?.pos === 'adjective' || !!deinflectAdjective(t);
@@ -1231,6 +1290,15 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     //    The tell is what follows — a softener or an object pronoun directly after
     //    the first word is an imperative's company, not a noun's.
     if (direct && direct.pos === 'noun' && pos === 0 && next && IMPERATIVE_COMPANY.has(next)) {
+      const verb = verbIndex.get(lc);
+      if (verb) return verb;
+    }
+    //    An object says it as plainly: *Leere den Eimer!*. A noun never has *den*
+    //    directly after it at a sentence's start, and *die* or *das* only behind a
+    //    comma. An adjective needs the softener (*Leer mal den Eimer*), because
+    //    *Sicher das Beste* opens on one *(2026-12-25)*.
+    if (direct && pos === 0 && next && !nextBound && ((direct.pos === 'noun' && OBJECT_DETERMINER.has(next))
+      || (direct.pos === 'adjective' && (next === 'mal' || next === 'bitte')))) {
       const verb = verbIndex.get(lc);
       if (verb) return verb;
     }
@@ -1296,6 +1364,19 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         const pluralToo = twins.some((t) => pluralForms(t.term, t.plural).some((p) => p.toLowerCase() === lc));
         const one = twins.filter((t) => d.genders.has(t.gender!));
         if (one.length === 1 && !(pluralToo && PLURAL_CAPABLE.has(d.det))) return one[0];
+        // *der* leaves two, except where it opens the sentence: *Der Leiter spricht*
+        // is the subject, and a feminine there would be a dative put first (2026-12-25).
+        const he = twins.filter((t) => t.gender === 'der');
+        if (d.det === 'der' && before[0] === 'der' && he.length === 1) return he[0];
+      }
+      //  The same question where the claim is a plural: *Reisen* went to *die
+      //  Reise* even in *das Reisen* and *beim Reisen*, which are singular and so
+      //  are the noun spelled that way (2026-12-25). With no such noun it is the verb
+      //  used as one: *vorm Fliegen* is not *die Fliege*.
+      const spelled = twins ? undefined : nounHead.get(lc) ?? (verbHeads.has(lc) ? verbIndex.get(lc) : undefined);
+      if (spelled && spelled !== direct && stripArticle(direct.term).toLowerCase() !== lc) {
+        const s = determinerGenders(before);
+        if (s && !PLURAL_CAPABLE.has(s.det) && !s.det.endsWith('en') && s.genders.has(spelled.gender ?? 'das')) return spelled;
       }
     }
     if (direct) return direct;
@@ -1433,6 +1514,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   /** Resolve `lc` as a compound whose every element is known. Returns the head. */
   function splitCompound(lc: string, depth: number): Word | null {
     if (depth > 1 || lc.length < 6) return null;
+    if (depth === 0 && (PLACE_NAMES.has(lc) || PLACE_NAMES.has(lc.replace(/s$/, '')))) return null;
     // Shortest known head first — German puts the head last, and *Bundes|amt* is
     // right where *Bunde|samt* is not. But where the word before the short head is
     // no noun card (*Jagdflug*), a longer head after one that is beats it
@@ -1463,6 +1545,9 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         // such plural, where `er` also opens a longer noun, it belongs to that
         // noun: *Schaden|ersatz* headed *der Satz*, past *der Ersatz* (2026-12-22).
         if (fuge === 'er' && !erPlural.has(stem) && index.get(`er${tail}`)?.pos === 'noun') continue;
+        // The same for a linking -s after a feminine noun that takes none.
+        if (fuge === 's' && nounHead.get(stem)?.gender === 'die' && !FEMININE_S.test(stem)
+          && index.get(`s${tail}`)?.pos === 'noun') continue;
         if (!fuge && pluralOnly.has(stem) && /[aiouy]s$/.test(stem)) continue;
         if (first) {
           if (cut < first.stemLength && (nounHead.has(stem) || adjIndex.has(stem))) return head;

@@ -51,6 +51,17 @@ describe('once more, from memory', () => {
     expect(r.items[3].reason).toEqual({ kind: 'retry', missed: true });
   });
 
+  it('brings the best-remembered review forward, and never a new word or a retry', async () => {
+    const { session, srs, queue } = await flips(6);
+    const recall = (id: string) => ({ w1: 0.99, w3: 0.92, w4: 0.97, w5: 0.4 } as Record<string, number>)[id];
+    expect(session.easiestAhead(queue, 2, recall)).toBe(4);              // w1 is behind, w2 is new
+    expect(session.easiestAhead(queue, 5, recall)).toBe(-1);             // 0.4 is not easy
+    const moved = session.broughtForward(queue, 4, 2);
+    expect(moved.map((x) => x.srsId)).toEqual(['w0', 'w1', 'w4', 'w2', 'w3', 'w5']);
+    const again = session.withRetry(queue, 0, srs.Rating.Again, false)!;
+    expect(session.easiestAhead(again.items, again.at, () => 0.99)).toBe(-1);
+  });
+
   it('asks nothing back of a known card, an Easy first sight, or a second showing', async () => {
     const { session, srs, queue } = await flips(10);
     expect(session.withRetry(queue, 0, srs.Rating.Good, false)).toBeNull();

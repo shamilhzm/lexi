@@ -111,3 +111,35 @@ describe('a card’s other accepted spelling reads as the card', () => {
     expect(read(m, 'Sie ist eine selbständige Frau.', 'selbständige')).toBe('selbstständig');
   });
 });
+
+describe('a sentence that opens on an imperative, a name, or a town (2026-12-25)', () => {
+  const m = buildMatcher([
+    w('leeren', 'verb'), w('leer', 'adjective'), w('die Leere', 'noun', { gender: 'die' }),
+    w('sichern', 'verb'), w('sicher', 'adjective'), w('klein', 'adjective'), w('marine', 'adjective'),
+    w('dort', 'adverb'), w('der Mund', 'noun', { gender: 'der' }), w('die Post', 'noun', { gender: 'die' }),
+    w('die Sendung', 'noun', { gender: 'die' }), w('die Endung', 'noun', { gender: 'die' }),
+    w('der Versuch', 'noun', { gender: 'der' }), w('das Tier', 'noun', { gender: 'das' }), w('der Stier', 'noun', { gender: 'der' }),
+  ]);
+  it('an object after the first word makes it the verb', () => {
+    expect(read(m, 'Leere den Eimer!', 'Leere')).toBe('leeren');
+    expect(read(m, 'Leer mal den Eimer.', 'Leer')).toBe('leeren');
+    expect(read(m, 'Leere, die niemand füllt.', 'Leere')).toBe('die Leere');
+    expect(read(m, 'Sicher das Beste ist der Garten.', 'Sicher')).toBe('sicher');
+  });
+  it('an adjective after Frau or Herr is a surname', () => {
+    expect(read(m, 'Heute kommt Frau Klein.', 'Klein')).toBe(null);
+    expect(read(m, 'Klein ist er nicht.', 'Klein')).toBe('klein');
+  });
+  it('die Marine is the navy, das Marine the colour', () => {
+    expect(read(m, 'Er dient bei der Marine.', 'Marine')).toBe(null);
+    expect(read(m, 'Ich mag das Marine.', 'Marine')).toBe('marine');
+  });
+  it('a town is not the noun its last letters spell', () => {
+    expect(read(m, 'Er wohnt in Dortmund.', 'Dortmund')).toBe(null);
+    expect(read(m, 'Dortmunds Hafen', 'Dortmunds')).toBe(null);
+  });
+  it('Post takes no linking -s, Versuch does', () => {
+    expect(read(m, 'Die Postsendung ist da.', 'Postsendung')).toBe('die Sendung');
+    expect(read(m, 'Das Versuchstier lebt.', 'Versuchstier')).toBe('das Tier');
+  });
+});

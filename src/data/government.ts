@@ -22,6 +22,7 @@
 // case, recorded because a two-way preposition's case cannot be derived — and
 // shown only where `lib/focus.ts` shows cases at all.
 export const GOVERNMENT: Readonly<Record<string, readonly string[]>> = {
+  'abraten': ['von+D'],
   'anfangen': ['mit+D'],
   'antworten': ['auf+A'],
   'appellieren': ['an+A'],
@@ -103,6 +104,7 @@ export const GOVERNMENT: Readonly<Record<string, readonly string[]>> = {
   'wundern': ['über+A'],
   'zählen': ['zu+D'],
   'zweifeln': ['an+D'],
+  'zielen': ['auf+A'],
   'zwingen': ['zu+D'],
 };
 

@@ -287,8 +287,11 @@ export default function App() {
       // The Türsteher renders instead of the app (main.tsx), so reaching it from
       // inside means booting again.
       if (parseGateHash(location.hash)) { location.reload(); return; }
-      const l = readLink();
-      if (l) setLink(l);
+      // An address is a place, as a tab is: whatever was open over the last one
+      // closes. A word opened from a link used to stay on top of the page the next
+      // address named, a reminder's session included (2026-12-25).
+      setLink(readLink());
+      setSearching(false); setShowSaved(false); setDrill(null);
       fromHash.current = true;
       const r = routeFromHash();
       setView(r.view);
