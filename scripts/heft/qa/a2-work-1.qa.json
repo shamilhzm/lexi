@@ -87,15 +87,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows one person holding a microphone to another, while B shows a single person with a microphone in front of a camera."
+    },
+    {
+     "with": "voc:A2:das Interview",
+     "round": 2,
+     "sha": "ac9025d66d",
+     "withSha": "ac3e2fb26b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows one person holding a microphone to another who is answering, while B centres on a single person with a microphone and notepad speaking in front of a TV camera."
     }
    ]
   },
   "voc:A2:das Interview": {
-   "status": "failed",
-   "sha": "6f45814b42",
-   "bytes": 3115,
+   "status": "passed",
+   "sha": "ac3e2fb26b",
+   "bytes": 3681,
    "pencil": "coral",
-   "share": 0.6,
+   "share": 0.48,
    "tries": [
     {
      "sha": "6f45814b42",
@@ -109,6 +118,19 @@
      "de": "antippen",
      "pass": false,
      "article": null
+    },
+    {
+     "sha": "ac3e2fb26b",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "interview",
+     "alt": [
+      "reporter",
+      "to interview"
+     ],
+     "de": "das Interview",
+     "pass": true,
+     "article": "das"
     }
    ],
    "pairs": [
@@ -129,9 +151,26 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a microphone held to a person, while B has a CV and a candidate in a tie."
+    },
+    {
+     "with": "voc:A2:der Reporter",
+     "round": 2,
+     "sha": "ac3e2fb26b",
+     "withSha": "ac9025d66d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows one person holding a microphone to another who is answering, while B centres on a single person with a microphone and notepad speaking in front of a TV camera."
+    },
+    {
+     "with": "voc:A2:das Vorstellungsgespräch",
+     "round": 2,
+     "sha": "ac3e2fb26b",
+     "withSha": "d943b6f15f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a microphone interview, while B shows two people at a desk with one holding a CV."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:das Vorstellungsgespräch": {
    "status": "passed",
@@ -172,6 +211,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a microphone held to a person, while B has a CV and a candidate in a tie."
+    },
+    {
+     "with": "voc:A2:das Interview",
+     "round": 2,
+     "sha": "d943b6f15f",
+     "withSha": "ac3e2fb26b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a microphone interview, while B shows two people at a desk with one holding a CV."
     }
    ]
   },
@@ -602,11 +650,11 @@
    ]
   },
   "voc:A2:wählen": {
-   "status": "failed",
-   "sha": "479a311496",
-   "bytes": 1517,
-   "pencil": "graphite",
-   "share": 0.77,
+   "status": "passed",
+   "sha": "238026adec",
+   "bytes": 2471,
+   "pencil": "brown",
+   "share": 0.51,
    "tries": [
     {
      "sha": "479a311496",
@@ -620,10 +668,22 @@
      "de": "die Wahl",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "238026adec",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to vote",
+     "alt": [
+      "election",
+      "voter"
+     ],
+     "de": "wählen",
+     "pass": true,
+     "article": null
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:gestresst": {
    "status": "passed",

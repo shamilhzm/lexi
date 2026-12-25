@@ -5,6 +5,7 @@
   "093171a15b": "voc:A2:die Tafel",
   "0adb080cfe": "voc:A2:das Rätsel",
   "14baa56e09": "voc:A1:das Meeting",
+  "238026adec": "voc:A2:wählen",
   "37da228cce": "voc:A2:der Schulranzen",
   "39f7ffb5de": "voc:A2:der Handwerker",
   "479a311496": "voc:A2:wählen",
@@ -23,6 +24,7 @@
   "938de2fcbc": "voc:A2:das Labor",
   "9d971108d4": "voc:A2:fotografieren",
   "a86f0a872a": "voc:A2:das Experiment",
+  "ac3e2fb26b": "voc:A2:das Interview",
   "ac9025d66d": "voc:A2:der Reporter",
   "adf658a6bf": "voc:A2:das Klassenzimmer",
   "c964332b92": "voc:A2:der Arbeiter",
@@ -417,6 +419,60 @@
       "B": "poster (das Poster)",
       "confidence": "sure",
       "why": "A is a cork board with pinned notes, while B is a single large picture taped up."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "238026adec": {
+     "en": "to vote",
+     "alt": [
+      "election",
+      "voter"
+     ],
+     "de": "wählen"
+    },
+    "ac3e2fb26b": {
+     "en": "interview",
+     "alt": [
+      "reporter",
+      "to interview"
+     ],
+     "de": "das Interview"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "ac3e2fb26b",
+     "B": "ac9025d66d",
+     "reply": {
+      "A": "interview (das Interview)",
+      "B": "reporter (der Reporter)",
+      "confidence": "sure",
+      "why": "A shows one person holding a microphone to another who is answering, while B centres on a single person with a microphone and notepad speaking in front of a TV camera."
+     }
+    },
+    "p2": {
+     "A": "ac3e2fb26b",
+     "B": "d943b6f15f",
+     "reply": {
+      "A": "interview (das Interview)",
+      "B": "job interview (das Vorstellungsgespräch)",
+      "confidence": "sure",
+      "why": "A shows a microphone interview, while B shows two people at a desk with one holding a CV."
      }
     }
    }

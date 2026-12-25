@@ -161,19 +161,30 @@ function mic(x: number, y: number, deg: number, ball: string = P.graphite) {
 }
 
 {
-  // The interview: one holds the microphone to the other, who is answering; a note
-  // pad in the other hand.
-  const a = big(56, 66, { skin: P.skin3, hair: 'bun', hp: P.brown, top: P.coral }, 21, 36);
-  const b = big(186, 66, { skin: P.skin3, hair: 'short', hp: P.brown }, 21, 36);
-  const m = mic(142, 104, 152, P.brown);
-  const h = fist(116, 119, P.skin3, 10);
-  const ARM = tube([[82, a.s + 12], [86, 150], [110, 124]], 20, 14);
+  // The interview: a big microphone held in the clear between two faces turned to it;
+  // the one asked answers, in a speech bubble.
+  const head = (x: number, face: 1 | -1) => {
+    const y = 90; const r = 20; const X = (v: number) => x + v * face;
+    const skull = d`M${X(0)} ${y - r} C${X(12)} ${y - r} ${X(19)} ${y - 11} ${X(19)} ${y - 4} L${X(24)} ${y + 4} L${X(19)} ${y + 6} C${X(18)} ${y + 15} ${X(10)} ${y + r} ${X(0)} ${y + r} C${X(-12)} ${y + r} ${X(-r)} ${y + 11} ${X(-r)} ${y} C${X(-r)} ${y - 11} ${X(-12)} ${y - r} ${X(0)} ${y - r} Z`;
+    const cap = d`M${X(17)} ${y - 9} C${X(14)} ${y - 27} ${X(-20)} ${y - 27} ${X(-22)} ${y - 4} C${X(-23)} ${y + 6} ${X(-19)} ${y + 13} ${X(-12)} ${y + 15} C${X(-11)} ${y + 6} ${X(-6)} ${y - 5} ${X(2)} ${y - 8} C${X(8)} ${y - 10} ${X(13)} ${y - 9} ${X(17)} ${y - 9} Z`;
+    const torso = d`M${X(-7)} ${y + 24} C${X(12)} ${y + 24} ${X(23)} ${y + 34} ${X(23)} ${y + 54} L${X(23)} 192 L${X(-30)} 192 L${X(-30)} ${y + 54} C${X(-30)} ${y + 34} ${X(-22)} ${y + 24} ${X(-7)} ${y + 24} Z`;
+    const neck = d`M${X(-8)} ${y + 17} L${X(6)} ${y + 18} L${X(7)} ${y + 26} L${X(-7)} ${y + 26} Z`;
+    return { skull, cap, torso, neck };
+  };
+  const a = head(40, 1); const b = head(198, -1);
+  const BUN = 'M26 76 C12 62 4 82 19 92 Z';
+  const STEM = 'M108 102 L118 108 L99 148 L89 143 Z';
+  const BUBBLE = 'M168 14 C192 14 208 24 208 37 C208 49 198 57 188 60 L193 68 L176 61 C173 62 171 62 168 62 C144 62 128 51 128 37 C128 24 144 14 168 14 Z';
+  const h = fist(94, 140, P.skin3, 11);
+  const ARM = tube([[36, 138], [58, 176], [88, 146]], 19, 14);
   draw('das Interview', picture(
-    pen(a.back, b.back), pencil(a.fill, b.fill),
-    pen(a.front, b.front, paper(ARM), m.mask, h.mask),
-    pencil(path(ARM, { fill: P.coral }), m.fill, h.fill),
-    pen(path(ARM), m.ink, h.ink,
-      thin('M146 74 C151 72 155 74 158 78 M140 86 C146 84 150 86 152 88', 2.2)),
+    pen(paper(BUN), paper(a.torso), paper(b.torso), paper(a.neck), paper(b.neck), paper(a.skull), paper(b.skull)),
+    pencil(path(BUN, { fill: P.brown }), path(a.torso, { fill: P.coral }), ...[a, b].map((p) => path(p.neck, { fill: P.skin3 }) + path(p.skull, { fill: P.skin3 }) + path(p.cap, { fill: P.brown }))),
+    pen(path(BUN), ...[a, b].map((p) => path(p.torso) + path(p.neck) + path(p.skull) + path(p.cap)),
+      paper(BUBBLE), ...[150, 168, 186].map((x) => circle(x, 38, 3.5) + circle(x, 38, 1.3)),
+      paper(STEM), circle(120, 92, 18, { fill: 'paper' }), paper(ARM), h.mask),
+    pencil(circle(120, 92, 18, { fill: P.brown }), path(ARM, { fill: P.coral }), h.fill),
+    pen(path(STEM), circle(120, 92, 18), thin('M106 81 L131 106 M113 75 L137 99 M103 92 L120 109 M106 103 L131 78 M113 109 L137 85 M103 92 L120 75', 1.3), path(ARM), h.ink),
   ));
 }
 
@@ -477,20 +488,24 @@ function mic(x: number, y: number, deg: number, ball: string = P.graphite) {
 }
 
 {
-  // Voting: a hand drops the folded ballot into the slot of the ballot box.
-  const BOX = 'M52 112 H188 V184 H52 Z';
-  const LID = 'M52 112 L70 90 H170 L188 112 Z';
-  const SLOT = 'M92 98 H148 L150 104 H90 Z';
-  const PAPERB = 'M100 40 H142 V101 H100 Z';
-  const HAND = 'M136 58 C130 54 132 46 140 46 C146 34 160 28 172 32 C190 30 210 20 234 8 L234 52 C214 66 196 70 184 68 C176 76 160 74 160 66 C152 70 140 66 136 58 Z';
+  // Voting: someone at the ballot box, their hand letting the crossed ballot down
+  // into its slot.
+  const b = big(78, 48, { skin: P.skin3, hair: 'short', hp: P.brown, top: P.sky }, 23, 42);
+  const LID = 'M46 140 L62 118 H202 L218 140 Z';
+  const BOX = 'M46 140 H218 V190 H46 Z';
+  const SLOT = 'M124 125 H202 L204 133 H122 Z';
+  const BALLOT = 'M138 54 H190 V129 H138 Z';
+  const h = fist(143, 60, P.skin3, 13);
+  const ARM = tube([[106, b.s + 14], [128, 116], [138, 70]], 21, 15);
   draw('wählen', picture(
-    pen(paper(LID), paper(BOX), paper(SLOT)),
-    pencil(path(BOX, { fill: P.graphite }), path(LID, { fill: P.graphite }), path(SLOT, { fill: P.graphite })),
-    pen(path(BOX), path(LID), path(SLOT), paper(PAPERB),
-      circle(112, 54, 5, { 'stroke-width': 1.8 }), circle(112, 70, 5, { 'stroke-width': 1.8 }), circle(112, 86, 5, { 'stroke-width': 1.8 }),
-      path('M108 66 L116 74 M116 66 L108 74', { 'stroke-width': 2.2 }), thin('M122 54 H134 M122 70 H134 M122 86 H134'), thin('M82 140 H158 V160 H82 Z', 1.8), paper(HAND)),
-    pencil(path(HAND, { fill: P.skin3 })),
-    pen(path(HAND), thin('M140 46 C150 48 156 54 156 60 M172 32 C166 40 166 48 170 52'), ground(30, 212, 184)),
+    pen(b.back), pencil(b.fill),
+    pen(b.front, paper(LID), paper(BOX), paper(SLOT)),
+    pencil(path(LID, { fill: P.brown }), path(BOX, { fill: P.brown }), path(SLOT, { fill: P.brown })),
+    pen(path(LID), path(BOX), path(SLOT), paper(BALLOT),
+      circle(152, 72, 7, { 'stroke-width': 1.8 }), circle(152, 93, 7, { 'stroke-width': 1.8 }), circle(152, 113, 7, { 'stroke-width': 1.8 }),
+      path('M146 87 L158 99 M158 87 L146 99', { 'stroke-width': 3 }), thin('M166 72 H180 M166 93 H182 M166 113 H180'), paper(ARM), h.mask),
+    pencil(path(ARM, { fill: P.sky }), h.fill),
+    pen(path(ARM), h.ink),
   ));
 }
 
