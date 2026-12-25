@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-town-1.answers.json and a2-town-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **23 passed** · 1 failed · 0 untested · 0 skipped
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 1 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -15,7 +15,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Gebäude | building · das Gebäude | ✓ | 1 | das Hochhaus ✓ sure | ochre 67% | 1514 |
 | ✓ | das Hochhaus | high-rise building · das Hochhaus | ✓ | 1 | das Gebäude ✓ sure | graphite 61% | 2240 |
 | ✓ | das Reihenhaus | terraced house · das Reihenhaus | ✓ | 1 | das Haus ✓ sure | graphite 40% | 1597 |
-| ✗ | der Dom | church · die Kirche | ✗ die | 1 | die Kirche ✓ sure | camel 65% | 2101 |
+| ✓ | der Dom | cathedral · der Dom | ✓ | 2 | die Kirche ✓ sure | graphite 91% | 4450 |
 | ✓ | der Turm | tower · der Turm | ✓ | 1 | das Schloss (Gebäude) ✓ sure | graphite 77% | 1588 |
 | ✓ | die Altstadt | old town · die Altstadt | ✓ | 1 | der Platz ✓ fairly sure; der Hof ✓ sure | brick 44% | 1862 |
 | ✓ | das Schloss (Gebäude) | castle · das Schloss | ✓ | 1 | der Turm ✓ sure | camel 72% | 2185 |
@@ -37,9 +37,9 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Spielplatz | playground · der Spielplatz | ✓ | 1 | – | coral 50% | 1761 |
 | ✓ | die Flagge | flag · die Fahne | ✓ | 1 | – | coral 100% | 567 |
 
-## Open
+## Redrawn after a blind failure
 
-- **der Dom** (failed): redraw it.
+- **der Dom**: round 1, drawing d935f882ad: “church” · die Kirche ✗ → round 2, drawing bdbe453fb7: “cathedral” · der Dom ✓.
 
 ## Skipped
 
@@ -53,12 +53,12 @@ No pencil may predict the article (scripts/heft/gender.ts).
 chunk a2-town-1: 22 nouns
   pencil      der  die  das
   brick         ·    2    1
-  camel         2    1    1
+  camel         1    1    1
   coral         1    3    ·
-  graphite      2    1    4
+  graphite      3    1    4
   ochre         ·    1    2
   sky           1    ·    ·
   all           6    8    8
-  leave-one-out: pencil predicts 9/22, base rate 8/22, lift 5 points
+  leave-one-out: pencil predicts 6/22, base rate 8/22, lift -9 points
   next to a highlighter: sky→der 1/1 · coral→die 3/4 · leaf→das 0/0
 ```

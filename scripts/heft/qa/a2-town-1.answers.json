@@ -23,6 +23,7 @@
   "bd5ce62fef": "voc:A2:das Hochhaus",
   "bd904a681e": "voc:A2:die Fabrik",
   "bd98c7ea3a": "voc:A2:der Stau",
+  "bdbe453fb7": "voc:A2:der Dom",
   "c9df29432d": "voc:A2:der Turm",
   "d1262deccf": "voc:A2:der Spielplatz",
   "d935f882ad": "voc:A2:der Dom",
@@ -386,6 +387,42 @@
       "B": "traffic light (die Ampel)",
       "confidence": "sure",
       "why": "A shows a person walking across a zebra crossing, and B shows a traffic light."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "bdbe453fb7": {
+     "en": "cathedral",
+     "alt": [
+      "church",
+      "minster"
+     ],
+     "de": "der Dom"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "bdbe453fb7",
+     "B": "f152c56569",
+     "reply": {
+      "A": "cathedral (der Dom)",
+      "B": "church (die Kirche)",
+      "confidence": "sure",
+      "why": "A is a huge twin-towered building with a rose window dwarfing the houses and people, while B is a modest single-tower village church."
      }
     }
    }

@@ -101,11 +101,11 @@
    ]
   },
   "voc:A2:der Dom": {
-   "status": "failed",
-   "sha": "d935f882ad",
-   "bytes": 2101,
-   "pencil": "camel",
-   "share": 0.65,
+   "status": "passed",
+   "sha": "bdbe453fb7",
+   "bytes": 4450,
+   "pencil": "graphite",
+   "share": 0.91,
    "tries": [
     {
      "sha": "d935f882ad",
@@ -118,6 +118,19 @@
      "de": "die Kirche",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "bdbe453fb7",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "cathedral",
+     "alt": [
+      "church",
+      "minster"
+     ],
+     "de": "der Dom",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -129,9 +142,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a grand twin-spired building with a rose window, and B is a modest village church."
+    },
+    {
+     "with": "voc:A1:die Kirche",
+     "round": 2,
+     "sha": "bdbe453fb7",
+     "withSha": "f152c56569",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a huge twin-towered building with a rose window dwarfing the houses and people, while B is a modest single-tower village church."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:der Turm": {
    "status": "passed",
