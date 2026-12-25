@@ -801,8 +801,7 @@ function LautRow({ term, letters, ipa, like, delay }: { term: string; letters: s
         <Marked text={bare(w.term)} source={letters} flags="i" />
       </motion.span>
       <motion.span {...b} className="text-right">
-        {/* The IPA comes with the level's detail file: the line is held open until it lands,
-            and the word still says its piece on a phone that is offline without it. */}
+        {/* The IPA comes with the level's file: hold its line until then. */}
         <span className="block text-lg text-dim">{w.ipa ? <>/<Marked text={w.ipa} source={ipa} />/</> : '\u00a0'}</span>
         <span className="block text-sm">as in <b>{like}</b></span>
       </motion.span>
