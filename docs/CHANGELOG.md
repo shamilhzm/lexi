@@ -13,8 +13,7 @@ it is already built.
 
 ### 2026-12-25 · A person says the word: recordings for A2
 
-**Not live yet:** on the branch `voice/a2-recordings`, waiting for the owner's word. It holds
-production's `76ff899`.
+**Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
 
 **Why.** The owner heard A1's recordings ("Sounds good"), put them live and said "Do A2 next".
 

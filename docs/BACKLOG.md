@@ -103,11 +103,10 @@
 > ## A human voice — open work *(2026-12-22)*
 >
 > *A press plays a person saying the word, at A1 and A2 (VISION, *A human voice for single
-> words*; CHANGELOG 2026-12-25). A1 is live as `9b3512e`. A2 is on the branch
-> `voice/a2-recordings` and waits for the owner's word.*
+> words*; CHANGELOG 2026-12-25).*
 >
-> 1. ~~**Owner: ship or hold.**~~ ✅ Put live 2026-12-25 on the owner's word, before the
->    listening in item 3, which stays open.
+> 1. ~~**Owner: ship or hold.**~~ ✅ Both levels put live 2026-12-25 on the owner's word, before
+>    the listening in item 3, which stays open.
 > 2. **Owner, on your own iPhone.** The sound itself is settled (*Sounds good*, 2026-12-25).
 >    Is a word heard with the ring switch on silent, does music you are playing pause and come
 >    back, and does the first press after a night in the background still speak? A simulator
