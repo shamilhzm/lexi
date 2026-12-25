@@ -5,6 +5,7 @@
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
 - [Left open by the A2 run — 2026-12-25](#left-open-by-the-a2-run--2026-12-25)
+- [Left open by the borrowed pronunciations — 2026-12-25](#left-open-by-the-borrowed-pronunciations--2026-12-25)
 - [Found while closing tier 1 — 2026-12-14](#found-while-closing-tier-1--2026-12-14)
 - [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
 - [Die Welt heute — open work](#die-welt-heute--open-work-2026-12-12)
@@ -161,6 +162,26 @@
 >    the pace of the 17 films, and the worker's registration in a real browser. · S · 📱
 > 6. **Owner: pictures for B1.** Each level has less to draw: 28% of A1's cards have a
 >    picture and 24% of A2's. A2 took 18 chunks and 458 tested drawings. · L
+>
+> ---
+>
+> ## Left open by the borrowed pronunciations — 2026-12-25
+>
+> *Read while repairing the five cards (CHANGELOG 2026-12-25). None is an IPA of another word.*
+>
+> 1. **Four cards whose IPA is repaired still carry the other page's fields:** *seit Langem*
+>    (a German definition, and *beileibe* and *bei weitem* as synonyms), *die PIN eingeben*
+>    (*Bittschrift* and *Petition*, from *Eingabe*), and *silbern* and *golden*, defined as
+>    the chemical elements. · XS
+> 2. ***Mir geht es gut* is transcribed as *geht gut*** /ˌɡeːt ˈɡuːt/. Compose the whole
+>    phrase, as the governed cards were. · XS
+> 3. **Nouns whose example uses a verb that looks like them.** *die Messe* «Uhren messen
+>    Zeit», *die Klinge* «Sie klingen sehr müde», *das Gehör* «Ich gehöre dir», *die Klappe*
+>    «Dies wird klappen», *der Griff* «Sie griff ihn an», *die Dauer* «Das wird dauern», *das
+>    Maß* «Ich maß es nicht», *der Tausch*, *der Verlauf*, *das Fass*, *der Ruf*, *die Heirat*.
+>    `headwordEvidence` calls each `absent`, and `corpus:validate` stops only on `miscased`.
+>    The same verdict falls on good compounds (*Vollmond* on *der Mond*) and on *CO2* cards,
+>    so narrow it before it becomes a check. · S
 >
 > ---
 >

@@ -72350,14 +72350,9 @@
     "level": "B1",
     "gender": null,
     "plural": null,
-    "ipa": "ˈteːmənɡəˌbiːt",
+    "ipa": "pʁofiˈtiːʁən fɔn",
     "def": "To gain a clear advantage from something.",
-    "syn": [
-      "Arbeitsgebiet",
-      "Arbeitsbereich",
-      "Arbeitsfeld",
-      "Aufgabenbereich"
-    ],
+    "syn": [],
     "ant": [],
     "ex": [
       {
@@ -87713,8 +87708,8 @@
     "pos": "noun",
     "level": "C1",
     "gender": "der",
-    "plural": "-",
-    "ipa": "ˈsteːkhoʊ̯ldɐ",
+    "plural": "die Stakeholder",
+    "ipa": "ˈstɛɪ̯kˌhɔʊ̯ldɐ",
     "def": "A person or group with an interest in an organisation's affairs.",
     "syn": [
       "Anspruchsgruppe"
@@ -94851,18 +94846,18 @@
     "gender": "die",
     "plural": "nur Singular",
     "ipa": "ˈkliːmaɡəˌʁɛçtɪçkaɪ̯t",
-    "def": "nur in Verbindungen mit Verben: (schweizerisch, süddeutsch) zu jemandes Vorteil, zu jemandes Gunsten",
+    "def": "The principle that the costs and duties of climate change should be shared fairly.",
     "syn": [],
     "ant": [],
     "ex": [
       {
-        "de": "Auf seine Doktorarbeit tat er sich einiges zugute.",
-        "en": "He was rather proud of his doctoral thesis.",
+        "de": "Klimagerechtigkeit bedeutet, dass die Länder mit den höchsten Emissionen die größte Verantwortung tragen.",
+        "en": "Climate justice means that the countries with the highest emissions bear the greatest responsibility.",
         "lvl": "C1"
       },
       {
-        "de": "„Alle Einnahmen kommen behinderten Kindern und Behinderteneinrichtungen in Wilhelmsburg zugute.“",
-        "en": "„All proceeds benefit disabled children and disability facilities in Wilhelmsburg.“",
+        "de": "Die Demonstrierenden forderten mehr Klimagerechtigkeit für den globalen Süden.",
+        "en": "The demonstrators called for more climate justice for the Global South.",
         "lvl": "C1"
       }
     ],
@@ -102579,7 +102574,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "ˈvɪkl̩ˌklaɪ̯t",
+    "ipa": "ˈmɪntˌɡʁyːn",
     "def": "Of a pale blue-green colour, like mint leaves.",
     "syn": [],
     "ant": [],
@@ -114654,18 +114649,15 @@
     "pos": "noun",
     "level": "B2",
     "gender": "die",
-    "plural": "die Selbstfürsorgen",
-    "ipa": "ˈp͡fleːɡəˌʔaphɛŋɪçkaɪ̯t",
+    "plural": "nur Singular",
+    "ipa": "ˈzɛlpstˌfyːɐ̯zɔʁɡə",
     "def": "Deliberately looking after your own health and wellbeing.",
-    "syn": [
-      "Selbstfürsorgedefizit",
-      "Selbstpflegedefizit"
-    ],
+    "syn": [],
     "ant": [],
     "ex": [
       {
-        "de": "Ein Beispiel für Pflegeabhängigkeit ist, wenn jemand (teilweise) nicht in der Lage ist, sich zu waschen, weil er einen gebrochenen Arm hat.",
-        "en": "An example of care dependency is when someone is (partly) unable to wash themselves because they have a broken arm.",
+        "de": "Zur Selbstfürsorge gehört auch, rechtzeitig Nein zu sagen.",
+        "en": "Self-care also means saying no in good time.",
         "lvl": "B2"
       },
       {
@@ -122373,7 +122365,7 @@
     "level": "B1",
     "gender": "das",
     "plural": "nur Singular",
-    "ipa": "ˈɲɪkɔɦɔ",
+    "ipa": "kʊlˈtuːɐ̯ˌʔɛʁbə",
     "def": "The traditions and works passed down from past generations.",
     "syn": [],
     "ant": [],

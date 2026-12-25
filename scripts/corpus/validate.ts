@@ -21,6 +21,7 @@ const IPA_ABSENT = new Set(
     .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t')[0]));
 import { findFormCollisions, pairKey, FORM_RULINGS } from './form-rulings.ts';
 import { staleSectors } from './sectors.ts';
+import { checkIpaRulings, loadIpaRulings } from './ipa-mismatch.ts';
 import { parseRulings } from '../authoring/verify.ts';
 import { pluralForm, type Matcher } from '../../src/lib/matcher.ts';
 import { conjugate, canConjugate } from '../../src/lib/conjugate.ts';
@@ -524,6 +525,15 @@ async function main() {
         });
       }
     }
+  }
+
+  // An IPA that transcribes some other word (ipa-mismatch.ts).
+  const ipa = checkIpaRulings(full, loadIpaRulings());
+  for (const h of ipa.unruled) {
+    allErrors.push({ id: h.w.id, msg: `the IPA /${h.w.ipa}/ is far from the card's spelling — repair it with fix-authored, or rule it in ipa-mismatch.tsv if it is right` });
+  }
+  for (const r of ipa.stale) {
+    allErrors.push({ id: r.id, msg: `ipa-mismatch.tsv rules /${r.ipa}/, which is no longer a hit on this card — delete the row` });
   }
 
   // Size / perf.

@@ -30796,13 +30796,8 @@
     "level": "B1",
     "gender": null,
     "plural": null,
-    "ipa": "ˈteːmənɡəˌbiːt",
-    "syn": [
-      "Arbeitsgebiet",
-      "Arbeitsbereich",
-      "Arbeitsfeld",
-      "Aufgabenbereich"
-    ],
+    "ipa": "pʁofiˈtiːʁən fɔn",
+    "syn": [],
     "ant": [],
     "field": "Personal finance",
     "kind": "word"
@@ -38470,8 +38465,8 @@
     "pos": "noun",
     "level": "C1",
     "gender": "der",
-    "plural": "-",
-    "ipa": "ˈsteːkhoʊ̯ldɐ",
+    "plural": "die Stakeholder",
+    "ipa": "ˈstɛɪ̯kˌhɔʊ̯ldɐ",
     "syn": [
       "Anspruchsgruppe"
     ],
@@ -46297,7 +46292,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "ˈvɪkl̩ˌklaɪ̯t",
+    "ipa": "ˈmɪntˌɡʁyːn",
     "syn": [],
     "ant": [],
     "field": "Colours",
@@ -52693,12 +52688,9 @@
     "pos": "noun",
     "level": "B2",
     "gender": "die",
-    "plural": "die Selbstfürsorgen",
-    "ipa": "ˈp͡fleːɡəˌʔaphɛŋɪçkaɪ̯t",
-    "syn": [
-      "Selbstfürsorgedefizit",
-      "Selbstpflegedefizit"
-    ],
+    "plural": "nur Singular",
+    "ipa": "ˈzɛlpstˌfyːɐ̯zɔʁɡə",
+    "syn": [],
     "ant": [],
     "field": "Mental health concepts",
     "kind": "word"
@@ -56638,7 +56630,7 @@
     "level": "B1",
     "gender": "das",
     "plural": "nur Singular",
-    "ipa": "ˈɲɪkɔɦɔ",
+    "ipa": "kʊlˈtuːɐ̯ˌʔɛʁbə",
     "syn": [],
     "ant": [],
     "field": "Arts and culture",
