@@ -65,8 +65,11 @@ const Exam = lazy(() => import('./views/Exam.tsx'));
 // The course and its films (2026-11-27: Üben's second half, `#/kurs`). Its own chunk:
 // nothing on the boot path needs a film, and the recap's band prefetches it.
 const Kurs = lazy(() => import('./views/Kurs.tsx'));
+// The plan and the library (2026-12-25), each its own chunk for the same reason.
+const Plan = lazy(() => import('./views/Plan.tsx'));
+const Library = lazy(() => import('./views/Library.tsx'));
 import ErrorBoundary from './components/ErrorBoundary.tsx';
-import { recordVisit, recordSnapshot, setOnboarded, firstRunIds, buildBriefing, profileName, placementLevel, streak, studyLevel } from './store.ts';
+import { recordVisit, recordSnapshot, setOnboarded, firstRunIds, buildBriefing, profileName, placementLevel, streak, studyLevel, includeLevels } from './store.ts';
 import { useStore } from './useStore.ts';
 import { startReminderWatch } from './lib/reminder.ts';
 import { parseGateHash } from './lib/tuer.ts';
@@ -76,11 +79,11 @@ import { GROUPS, SECTORS, BY_ID } from './data/index.ts';
 import { ID_MAP } from './data/idmap.ts';
 import type { CEFR, Target, Word } from './types.ts';
 
-export type View = 'feed' | 'session' | 'kurs' | 'words' | 'exam' | 'progress' | 'placement' | 'interests' | 'profile' | 'settings' | 'text';
+export type View = 'feed' | 'session' | 'kurs' | 'plan' | 'bibliothek' | 'words' | 'exam' | 'progress' | 'placement' | 'interests' | 'profile' | 'settings' | 'text';
 const ALL: Target = { kind: 'all', name: 'All sectors' };
 /** What a scoped session's Back arrow names, by the surface that opened it. */
 const BACK_TO: Partial<Record<View, string>> = {
-  feed: 'Wörter', words: 'Themen', kurs: 'Kurs', progress: 'Fortschritt', text: 'your text', profile: 'your profile',
+  feed: 'Wörter', words: 'Themen', kurs: 'Kurs', progress: 'Fortschritt', text: 'your text', profile: 'your profile', plan: 'Plan',
 };
 /** The day's queue, rebuilt from the scheduler each time it is asked for. */
 const TODAY = (): Target => ({ kind: 'custom', name: 'Today’s session', ids: buildBriefing().ids });
@@ -196,7 +199,7 @@ export default function App() {
   // too; coming *back* to the index finds the offset it was left at, because a
   // list you return to should still be where you were reading it.
   const mainRef = useRef<HTMLElement>(null);
-  const place = `${view}:${navTick}:${drill ?? ''}:${words.level}:${words.group ?? ''}:${words.sector ?? ''}`;
+  const place = `${view}:${navTick}:${drill ?? ''}:${words.level}:${words.group ?? ''}:${words.sector ?? ''}:${course ?? ''}:${unit ?? ''}`;
   const livePlace = useRef(place);
   const offsets = useRef(new Map<string, number>());
   useLayoutEffect(() => {
@@ -319,6 +322,8 @@ export default function App() {
 
   /** Study a specific scope — a deck, a sector, a list of ids from a text. */
   const study = (t: Target) => {
+    // A lesson above the level filter opens its level, or its reviews never come back.
+    if (t.kind === 'custom' && t.course) includeLevels(t.ids);
     setOrigin(view === 'session' ? null : view);
     setGuided(false); setDrill(null); setTarget(t); setView('session'); setNavTick((n) => n + 1);
   };
@@ -339,7 +344,8 @@ export default function App() {
     if (v === 'session') setTarget(TODAY());
     if (v === 'words') setWords({ level: 'index' });
     // The course opens at the learner's own level, as the tab opens Themen at its index.
-    if (v === 'kurs') { setCourse(undefined); setUnit(undefined); }
+    if (v === 'kurs') setCourse(undefined);
+    if (v === 'kurs' || v === 'bibliothek') setUnit(undefined);
     // The tab you are already on, pressed again, goes to the top — the feed
     // otherwise resumes where you were (see `Feed`'s `kept`).
     if (v === 'feed' && view === 'feed') forgetFeedPosition();
@@ -505,7 +511,7 @@ export default function App() {
                   view === 'session' ? ' min-h-full' : ''}`}>
               {/* Keyed on where you are inside Themen too: Back from a broken course page
                   to the deck list kept showing the error (2026-11-20). */}
-              <ErrorBoundary resetKey={`${view}:${words.level}:${words.group ?? ''}:${words.sector ?? ''}:${course ?? ''}:${drill ?? ''}`}>
+              <ErrorBoundary resetKey={`${view}:${words.level}:${words.group ?? ''}:${words.sector ?? ''}:${course ?? ''}:${unit ?? ''}:${drill ?? ''}`}>
                 {drill
                   ? <Drill mode={drill} onExit={() => setDrill(null)} />
                   : <>
@@ -528,6 +534,8 @@ export default function App() {
                           go('kurs');
                           if (l) { setCourse(l); setUnit(u); }
                         }}
+                        onPlan={() => go('plan')}
+                        onMore={() => go('session')}
                         onBack={origin && BACK_TO[origin] ? () => returnTo(origin) : undefined}
                         backTo={origin ? BACK_TO[origin] : undefined}
                         onProfile={() => go('profile')}
@@ -538,7 +546,19 @@ export default function App() {
                         <Kurs level={course ?? studyLevel()} unit={unit}
                           onLevel={(l) => { setCourse(l); setUnit(undefined); }}
                           onUnit={(u) => { setCourse((c) => c ?? studyLevel()); setUnit(u); }}
-                          onStudy={study} onToday={() => go('session')} />
+                          onStudy={study} onToday={() => go('session')} onPlan={() => go('plan')}
+                          onLibrary={(b) => { go('bibliothek'); setUnit(b); }} />
+                      </Suspense>
+                    )}
+                    {view === 'plan' && (
+                      <Suspense fallback={<div className="grid place-items-center min-h-[240px] text-dim">Loading…</div>}>
+                        <Plan onToday={() => go('session')} onKurs={(l, u) => { go('kurs'); if (l) { setCourse(l); setUnit(u); } }}
+                          onLibrary={(b) => { go('bibliothek'); setUnit(b); }} />
+                      </Suspense>
+                    )}
+                    {view === 'bibliothek' && (
+                      <Suspense fallback={<div className="grid place-items-center min-h-[240px] text-dim">Loading…</div>}>
+                        <Library book={unit} onBook={setUnit} onBack={() => go('kurs')} />
                       </Suspense>
                     )}
                     {view === 'words' && <Words route={words} onNavigate={setWords} onStudy={study} onText={() => go('text')} />}

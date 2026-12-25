@@ -1,9 +1,10 @@
 // One unit of the course, as a course book's double page (2026-11-28).
 //
-// Five parts, in the order a good lesson runs them, which is Paul Nation's four
+// Six parts, in the order a good lesson runs them, which is Paul Nation's four
 // strands of a vocabulary course made into a sequence:
 //
 //   Film       language-focused: one idea about German, explained (never graded)
+//   Übung      language-focused: the same idea, tried out on a sheet (never graded)
 //   Kapitel    meaning-focused input: a chapter of the serial at this level
 //   Lektionen  language-focused: every word of the unit, twelve at a time, in Üben
 //   Schreiben  meaning-focused output: a task set in the unit's situation
@@ -14,21 +15,24 @@
 // be opened in any order, and only the lessons grade, because only they are Üben.
 import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import { AnimatePresence } from 'motion/react';
-import { ArrowLeft, BookOpen, Check, ChevronDown, ChevronRight, ClipboardCheck, GraduationCap, PenLine, Play } from 'lucide-react';
+import { ArrowLeft, BookOpen, Check, ChevronDown, ChevronRight, ClipboardCheck, GraduationCap, ListChecks, PenLine, Play } from 'lucide-react';
 import { lessonsOf, unitCards, unitsFor, type Lesson, type Unit } from '../../data/course.ts';
 import { CHAPTERS, FILM_INDEX } from '../../data/course-index.ts';
 import { useChapter } from '../../data/stories/load.ts';
+import { useSheet } from '../../data/uebungen/load.ts';
 import { useFilm } from '../../films/load.ts';
 import FilmPlayer from '../../components/film/FilmPlayer.tsx';
 import Quiz from '../exam/Quiz.tsx';
 import StoryLayer from './StoryLayer.tsx';
+import UebungLayer from './UebungLayer.tsx';
 import WriteLayer from './WriteLayer.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { buildQuiz, type QuizPreset } from '../../lib/quiz.ts';
 import { quizResults } from '../../lib/exam-store.ts';
 import { journal } from '../../lib/reader/library.ts';
-import { chapterRead, testKey, useKurs, writingId } from '../../lib/kurs-store.ts';
+import { chapterRead, sheetMark, testKey, useKurs, writingId } from '../../lib/kurs-store.ts';
 import { estimateMinutes } from '../../session.ts';
+import { READ_WPM } from '../../lib/plan.ts';
 import { loadDetailFor } from '../../data/detail.ts';
 import { filmsSeen, statusOf } from '../../store.ts';
 import { useStore } from '../../useStore.ts';
@@ -37,36 +41,41 @@ import type { Target, Word } from '../../types.ts';
 
 export const STRAND_LABEL = { kern: 'Kern', beruf: 'Beruf', hochschule: 'Hochschule' } as const;
 
-/** Reading speed for a chapter, words a minute, by level: a learner reads a text
- *  pitched at their level slowly, tapping words. An estimate, said as one. */
-const WPM = { A1: 35, A2: 50, B1: 65, B2: 80, C1: 95, C2: 110 } as const;
 const WRITE_MIN = 15;
+const SHEET_MIN = 5;
 const TEST_N = 15;
 
 const met = (w: Word) => statusOf(w.id) !== 'new';
 const known = (ws: Word[]) => (ws.length ? ws.filter((w) => statusOf(w.id) === 'known').length / ws.length : 0);
 
-/** About how long a unit takes the first time through, in minutes: the film, the
- *  chapter, a first sitting of every lesson, the writing and the test. Reviews come
- *  back in Heute afterwards and are not counted here. */
-export function unitMinutes(unit: Unit): number {
+/** A unit's minutes beside its lessons: the film, the chapter read at the level's pace,
+ *  the writing and the test. */
+export function otherMinutes(unit: Unit): number {
   const film = unit.film ? FILM_INDEX[unit.film]?.minutes ?? 0 : 0;
   const story = CHAPTERS[unit.id];
-  const read = story ? Math.max(5, Math.round(story.words / WPM[unit.level]) + 3) : 0;
-  const lessons = lessonsOf(unit).reduce((n, l) => n + estimateMinutes(l.cards.length), 0);
-  return film + read + lessons + (story ? WRITE_MIN : 0) + 6;
+  const read = story ? Math.max(5, Math.round(story.words / READ_WPM[unit.level]) + 3) : 0;
+  return film + SHEET_MIN + read + (story ? WRITE_MIN : 0) + 6;
+}
+
+/** About how long a unit takes the first time through, in minutes: those, and a first
+ *  sitting of every lesson. Reviews come back in Heute afterwards and are not counted. */
+export function unitMinutes(unit: Unit): number {
+  return otherMinutes(unit) + lessonsOf(unit).reduce((n, l) => n + estimateMinutes(l.cards.length), 0);
 }
 
 export const hours = (min: number) => (min < 90 ? `${Math.max(5, Math.round(min / 5) * 5)} min` : `${Math.round(min / 60)} h`);
 
+type LayerKind = 'film' | 'sheet' | 'story' | 'write';
+
 type Step =
-  | { kind: 'film' } | { kind: 'story' } | { kind: 'lesson'; lesson: Lesson }
+  | { kind: 'film' } | { kind: 'sheet' } | { kind: 'story' } | { kind: 'lesson'; lesson: Lesson }
   | { kind: 'write' } | { kind: 'test' } | { kind: 'next'; unit: Unit };
 
 /** The next part of a unit for this learner — the page's one yellow button. */
 export function nextStep(unit: Unit, seen = filmsSeen()): Step | null {
   const story = CHAPTERS[unit.id];
   if (unit.film && !seen.has(unit.film)) return { kind: 'film' };
+  if (!sheetMark(unit.id)) return { kind: 'sheet' };
   if (story && !chapterRead(unit.id)) return { kind: 'story' };
   const lesson = lessonsOf(unit).find((l) => l.cards.some((w) => !met(w)));
   if (lesson) return { kind: 'lesson', lesson };
@@ -99,6 +108,8 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
   // The film's beats, fetched when the page opens, like the chapter.
   const filmBeats = useFilm(unit.film);
   const beats = filmBeats.film;
+  const practice = useSheet(unit.id, unit.level);
+  const mark = sheetMark(unit.id);
   const seen = filmsSeen();
   const read = chapterRead(unit.id);
   const wrote = journal().some((e) => e.articleId === writingId(unit.id));
@@ -107,15 +118,16 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
   const pct = Math.round(known(words) * 100);
   const step = nextStep(unit, seen);
 
-  const [layer, setLayer] = useState<'film' | 'story' | 'write' | null>(null);
+  const [layer, setLayer] = useState<LayerKind | null>(null);
   // A layer whose content has not arrived opens when it does. If the fetch failed
   // (offline, before this level was ever cached), asking again is the tap's job.
-  const openLayer = (l: 'film' | 'story' | 'write') => {
+  const src = (l: LayerKind) => (l === 'film' ? { has: !!beats, ...filmBeats } : l === 'sheet' ? { has: !!practice.sheet, ...practice } : { has: !!text, ...chapterText });
+  const openLayer = (l: LayerKind) => {
     setLayer(l);
-    if (l === 'film' ? !beats : !text) (l === 'film' ? filmBeats : chapterText).retry();
+    if (!src(l).has) src(l).retry();
   };
-  const waiting = layer && (layer === 'film' ? !beats : !text);
-  const waitFailed = layer === 'film' ? filmBeats.failed : chapterText.failed;
+  const waiting = layer && !src(layer).has;
+  const waitFailed = layer && src(layer).failed;
   const [test, setTest] = useState<{ seed: number; run: number } | null>(null);
   const [open, setOpen] = useState<string | null>(null);
 
@@ -129,6 +141,7 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
   });
   const start = (s: Step) => {
     if (s.kind === 'film') openLayer('film');
+    else if (s.kind === 'sheet') openLayer('sheet');
     else if (s.kind === 'story') openLayer('story');
     else if (s.kind === 'lesson') study(s.lesson);
     else if (s.kind === 'write') openLayer('write');
@@ -162,13 +175,14 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
 
   const stepLabel = !step ? null
     : step.kind === 'film' ? `Film: ${film?.title ?? unit.focus}`
-      : step.kind === 'story' ? `Read chapter ${chapter}`
+      : step.kind === 'sheet' ? `Übung: ${unit.focus}`
+        : step.kind === 'story' ? `Read chapter ${chapter}`
         : step.kind === 'lesson' ? `Lektion ${step.lesson.n}: ${step.lesson.title}`
           : step.kind === 'write' ? 'Write'
             : step.kind === 'test' ? 'Take the unit test'
               : `Next unit: ${step.unit.title}`;
   const stepIcon = !step ? null
-    : step.kind === 'film' ? <Play size={15} /> : step.kind === 'story' ? <BookOpen size={15} />
+    : step.kind === 'film' ? <Play size={15} /> : step.kind === 'sheet' ? <ListChecks size={16} /> : step.kind === 'story' ? <BookOpen size={15} />
       : step.kind === 'lesson' ? <GraduationCap size={16} /> : step.kind === 'write' ? <PenLine size={15} />
         : step.kind === 'test' ? <ClipboardCheck size={15} /> : <ChevronRight size={16} />;
 
@@ -199,12 +213,15 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
         </button>
       )}
 
-      {/* The unit's five parts, as its contents. */}
+      {/* The unit's six parts, as its contents. */}
       <ol className="-mx-3 sm:-mx-5 border-y border-line divide-y divide-line mt-6" aria-label="This unit">
         {film && (
           <Part icon={<Play size={15} className="translate-x-[1px]" />} done={seen.has(film.id)} label="Film"
             title={film.title} line={`${unit.focus} · ${film.minutes} min`} onClick={() => openLayer('film')} />
         )}
+        <Part icon={<ListChecks size={16} />} done={!!mark} plain label="Übung" title={unit.focus}
+          line={mark ? `Best: ${mark.best} of ${mark.of} at the first try` : `Try the idea out${practice.sheet ? `: ${practice.sheet.items.length} short questions` : ''}`}
+          onClick={() => openLayer('sheet')} />
         {story && (
           <Part icon={<BookOpen size={15} />} done={read} label={`Kapitel ${chapter}`} title={story.title}
             line={`${story.en} · ${story.words} words`} onClick={() => openLayer('story')} />
@@ -225,7 +242,7 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
       {waiting && (
         <p role="status" className="text-xs text-dim mt-2">
           {waitFailed
-            ? `This ${layer === 'film' ? 'film' : layer === 'story' ? 'chapter' : 'writing task'} needs a connection the first time it opens.`
+            ? `This ${layer === 'film' ? 'film' : layer === 'sheet' ? 'sheet' : layer === 'story' ? 'chapter' : 'writing task'} needs a connection the first time it opens.`
             : 'Fetching it…'}
         </p>
       )}
@@ -251,13 +268,18 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
       )}
 
       <p className="text-2xs text-dim mt-5 max-w-[60ch]">
-        Everything here is open, in any order. Films, chapters and writing never grade. The lessons are Üben, and the test only reports.
+        Everything here is open, in any order. Films, practice, chapters and writing never grade. The lessons are Üben, and the test only reports.
       </p>
 
       <AnimatePresence>
         {layer === 'film' && beats && (
           <FilmPlayer key={beats.id} film={beats} unitTitle={unit.title} wordCount={lessons[0]?.cards.length ?? 0}
             onStudy={() => { setLayer(null); if (lessons[0]) study(lessons[0]); }}
+            onClose={() => setLayer(null)} />
+        )}
+        {layer === 'sheet' && practice.sheet && (
+          <UebungLayer key="sheet" sheet={practice.sheet} title={unit.focus} level={unit.level} back={unit.title}
+            onLesson={lessons[0] ? () => { setLayer(null); study(lessons.find((l) => l.cards.some((w) => !met(w))) ?? lessons[0]); } : undefined}
             onClose={() => setLayer(null)} />
         )}
         {layer === 'story' && text && (
@@ -274,7 +296,9 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
   );
 }
 
-function Part({ icon, done, label, title, line, onClick }: {
+function Part({ icon, done, label, title, line, onClick, plain }: {
+  /** The title is English, or mixed. */
+  plain?: boolean;
   icon: ReactNode; done: boolean; label: string; title: string; line: string; onClick: () => void;
 }) {
   return (
@@ -285,7 +309,7 @@ function Part({ icon, done, label, title, line, onClick }: {
         </span>
         <span className="flex-1 min-w-0">
           <span className="block text-2xs font-semibold uppercase tracking-widest text-dim">{label}</span>
-          <span lang="de" translate="no" className="block font-semibold leading-snug">{title}</span>
+          <span lang={plain ? undefined : 'de'} translate={plain ? undefined : 'no'} className="block font-semibold leading-snug">{title}</span>
           {/* Wraps: truncated, an accessibility text size kept *74 of 229 stu…*. */}
           <span className="block text-xs text-dim text-pretty">{line}</span>
         </span>

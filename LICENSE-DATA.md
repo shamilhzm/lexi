@@ -3,6 +3,10 @@
 Lexi's **code** is MIT — see [`LICENSE`](LICENSE). This file covers everything else
 that ships: the word data in [`public/data/`](public/data/).
 
+**One folder is different.** `public/data/library/` holds German books in the public
+domain. No licence applies to them, and none is added here (`ATTRIBUTIONS.md`,
+source 7).
+
 ## The word data is CC BY-SA 4.0
 
 `public/data/` — `cards.json`, `vocab.json`, `detail/*.json`, `lex/*.json`,

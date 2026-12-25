@@ -3950,6 +3950,36 @@ word starts at once.
 **Rule:** a source that pairs two lists by position is making a claim. Test it on the thing
 itself, on every row where the two could differ, before anything ships from it.
 
+## A shuffle nobody measured *(added 2026-12-25)*
+
+**Believed:** ordering a practice item's options by a small hash of its text would spread
+the right answer over the places.
+**True:** over the 66 sheets the hash put it in one place in most items, so a learner
+pressing the same button would have passed. It looked random on the three items I read.
+**Rule:** a shuffle is a claim about a distribution, so count it: `uebungen.test.ts` holds
+the right answer's place to a spread across every sheet. Seed a real generator (mulberry32)
+rather than taking a hash modulo the length.
+
+## A filter that hides what the app itself taught *(added 2026-12-25)*
+
+**Believed:** the level filter chose which new words a learner meets.
+**True:** it also filtered what came back. A lesson above the filter graded its words, wrote
+their schedules, and Heute never served them again. Nothing failed: the cards were simply
+due for ever, in a list no screen shows. `studyLevel()` had the same shape: it read the
+placement, so a learner who finished a level stayed in it.
+**Rule:** when a scope decides what is *offered*, check separately what it does to work
+already *done*. The test is one card graded outside the scope and a day passing.
+
+## "Nothing is missing" from a list written by hand *(added 2026-12-25)*
+
+**Believed:** *Download the words* put everything on the device, as its label said.
+**True:** it fetched four lazy screens. The chapters, films and exam papers had since been
+split into chunks of their own, and Settings, search and two feed slots were never listed.
+The test beside it walked `public/data/` and could not see a chunk.
+**Rule:** a claim of completeness needs a test that enumerates from the source.
+`offline.test.ts` now reads every `import()` in `src/` and fails on one the pack does not
+fetch.
+
 ## A class closed by one signature is closed only for that signature *(added 2026-12-25)*
 
 **Believed:** the sweep of 2026-12-14 had found every borrowed IPA, and `ipa-shared.test.ts`
@@ -3977,3 +4007,15 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A choice is wrong only against its own prompt *(added 2026-12-25)*
+
+**Believed:** two readings of the 587 practice items had left no wrong option that is good
+German.
+**True:** a third, asking of every option "when would a German say this?", found more. *Ich
+trinke lieber Tee und Kaffee* is a sentence, *Wir wissen nicht, was wir tun sollten* is
+another, and *Der Plan ist eben teuer, aber nötig* is what people say. Written items took
+the past and never said so, and sentences to put in order refused the second clause first.
+**Rule:** read an item without its rule, because the learner does. For each wrong option look
+for the situation that makes it right, then change the option or say the situation in the
+prompt. For a sentence to order, try every piece in position 1.

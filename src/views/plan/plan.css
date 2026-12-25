@@ -1,0 +1,56 @@
+/* The Stundenplan: a school timetable, a ruler and one chart (2026-12-25). Lazy, with
+   the view. The three chart colours are stepped apart for colour-blind readers and
+   checked against each ground (light #f4f1e8, dark #16181d); they mean nothing else in
+   the app, so they are declared here and not in the theme. */
+.plan {
+  --work-review: #4257c9;
+  --work-course: #c27200;
+  --work-out: #a8477f;
+}
+html.dark .plan {
+  --work-review: #7f90f5;
+  --work-course: #c98a1c;
+  --work-out: #cc6aa2;
+}
+/* The timetable. Ruled like the sheet stuck inside a school diary: a heavy frame,
+   hairline cells, and today's column under the highlighter. */
+.stundenplan {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  border: 2px solid var(--color-txt);
+  background: var(--color-card);
+}
+.stundenplan th, .stundenplan td { border: 1px solid var(--color-line); text-align: center; padding: 0; height: 2.75rem; }
+.stundenplan thead th { height: 1.875rem; font-size: 0.75rem; font-weight: 700; border-bottom: 2px solid var(--color-txt); }
+.stundenplan tbody th { width: 5.25rem; text-align: left; padding-left: 0.5rem; font-size: 0.75rem; font-weight: 600; overflow: hidden; text-overflow: ellipsis; }
+.stundenplan thead th:first-child { width: 5.25rem; }
+.stundenplan .heute { background: color-mix(in srgb, var(--color-key) 38%, transparent); }
+.stundenplan thead .heute { background: var(--color-key); color: var(--color-key-ink); }
+.stundenplan .frei { color: var(--color-dim); }
+/* A tick in blue ink, drawn once, a little past the box as a hand does. */
+.haken { width: 1.5rem; height: 1.5rem; margin: 0 auto; display: block; color: var(--color-accent); }
+.haken path { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.haken-neu path { stroke-dasharray: 30; animation: haken 320ms ease-out both; }
+@keyframes haken { from { stroke-dashoffset: 30; } to { stroke-dashoffset: 0; } }
+/* The ruler: the way to the goal, in centimetres of time. */
+.lineal {
+  position: relative;
+  height: 58px;
+  border: 1.5px solid var(--color-txt);
+  border-radius: 3px;
+  background:
+    repeating-linear-gradient(90deg, var(--color-txt) 0 1px, transparent 1px calc(100% / var(--ticks, 24))) 0 0 / 100% 9px no-repeat,
+    color-mix(in srgb, var(--color-key) 26%, var(--color-card));
+}
+.lineal-mark { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1.5px solid var(--color-txt); }
+.lineal-mark span { position: absolute; bottom: 5px; right: 5px; font-family: var(--font-mono); font-size: 12px; font-weight: 700; }
+.lineal-heute { position: absolute; top: -7px; width: 0; height: 0; margin-left: -6px; border: 6px solid transparent; border-top: 9px solid var(--color-red); }
+/* The chart's columns: a 2px gap of paper between the parts, round only at the top. */
+.saeulen { display: flex; align-items: flex-end; gap: 4px; height: 168px; border-bottom: 1px solid var(--color-line); }
+.saeule { flex: 1 1 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 2px; background: none; border-radius: 4px 4px 0 0; }
+.saeule[aria-pressed='true'] { background: color-mix(in srgb, var(--color-txt) 8%, transparent); }
+.saeule i { display: block; width: 100%; max-width: 24px; }
+.saeule i:first-child { border-radius: 4px 4px 0 0; }
+.legende { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex: none; }
+@media (prefers-reduced-motion: reduce) { .haken-neu path { animation: none; } }

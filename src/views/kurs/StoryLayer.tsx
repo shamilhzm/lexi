@@ -23,6 +23,7 @@ import { stateOf } from '../../lib/learnerState.ts';
 import { sentenceSpanAt } from '../../lib/reader/text.ts';
 import { cleanPaste } from '../../lib/matcher.ts';
 import { chapterRead, markChapterRead, useKurs } from '../../lib/kurs-store.ts';
+import { logDay } from '../../lib/plan-store.ts';
 import { useStore } from '../../useStore.ts';
 import { fmt, haptic } from '../../lib/ui.ts';
 import { WORDS } from '../../data/index.ts';
@@ -71,6 +72,8 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
   );
   const pct = all.counted ? Math.round((all.known / all.counted) * 100) : 0;
   const teaches = story.teaches.map((t) => cardByTerm(t)).filter((w): w is Word => !!w);
+  // The chapter's words count as read once, for the plan's *Lesen* (lib/plan-store.ts).
+  const finish = () => { if (!read) logDay('lesen', storyWords(story)); markChapterRead(story.unit); };
   const from = { title: `Lexi · ${story.title}`, url: `#/kurs/${story.level}/${story.unit}` };
 
   const pickEl = (el: HTMLElement) => {
@@ -182,12 +185,12 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
 
           <div className="mt-8 flex items-center gap-2 flex-wrap">
             <button disabled={read}
-              onClick={() => { markChapterRead(story.unit); haptic('grade'); }}
+              onClick={() => { finish(); haptic('grade'); }}
               className="tap-44 inline-flex items-center gap-2 rounded-full glass px-4 h-11 text-sm font-semibold active:scale-95 transition disabled:opacity-70">
               {read ? <><Check size={14} className="text-green" /> Read</> : <>Done reading</>}
             </button>
             {onLesson && (
-              <button onClick={() => { markChapterRead(story.unit); onLesson(); }}
+              <button onClick={() => { finish(); onLesson(); }}
                 className="tap-44 inline-flex items-center gap-2 rounded-full key bg-key text-key-ink px-4 h-11 text-sm font-semibold active:scale-95 transition">
                 <GraduationCap size={15} /> Learn these words
               </button>

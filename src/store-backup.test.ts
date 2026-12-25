@@ -38,11 +38,15 @@ describe('exportData', () => {
   it('carries the course: films watched and chapters read (2026-11-28)', async () => {
     localStorage.setItem('lexi.films.v1', JSON.stringify(['a1-artikel']));
     localStorage.setItem('lexi.kurs.v1', JSON.stringify({ read: { 'a1-hallo': 1 } }));
+    localStorage.setItem('lexi.plan.v1', JSON.stringify({ on: null, log: { '2026-12-25': { lesen: 300 } } }));
+    localStorage.setItem('lexi.library.v1', JSON.stringify({ tonio: { at: 4, done: [0, 1, 2, 3], t: 1 } }));
     const store = await import('./store.ts');
     await store.hydrate();
     const b = JSON.parse(store.exportData());
     expect(JSON.parse(b.settings['lexi.films.v1'])).toEqual(['a1-artikel']);
     expect(JSON.parse(b.settings['lexi.kurs.v1']).read['a1-hallo']).toBe(1);
+    expect(JSON.parse(b.settings['lexi.plan.v1']).log['2026-12-25'].lesen).toBe(300);
+    expect(JSON.parse(b.settings['lexi.library.v1']).tonio.at).toBe(4);
   });
 
   it('carries where they hear German, and whether answers chime (2026-11-30)', async () => {

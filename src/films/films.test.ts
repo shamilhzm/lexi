@@ -90,7 +90,7 @@ describe('the course plan', () => {
   });
 
   it('points every film at one unit or one level’s prelude, and every film named exists', () => {
-    const preludes = Object.values(PRELUDES).map((p) => p!.film);
+    const preludes = Object.values(PRELUDES).flat().map((p) => p.film);
     for (const u of COURSE) if (u.film) expect(FILM_BY_ID.has(u.film), u.id).toBe(true);
     for (const id of preludes) expect(FILM_BY_ID.has(id), id).toBe(true);
     for (const f of FILMS) expect(COURSE.filter((u) => u.film === f.id).length + preludes.filter((p) => p === f.id).length, f.id).toBe(1);
@@ -145,6 +145,7 @@ describe('every film', () => {
       if (b.kind === 'compound') named.push(...b.parts, b.whole);
       if (b.kind === 'scale') for (const s of b.steps) if (s.term) named.push(s.term);
       if (b.kind === 'shift' || b.kind === 'suffix') named.push(...b.terms);
+      if (b.kind === 'laut') named.push(...b.rows.map((r) => r.term));
       for (const t of named) if (!cardByTerm(t)) missing.push(`${f.id}: ${t}`);
     }
     expect(missing).toEqual([]);
@@ -204,6 +205,20 @@ describe('every film', () => {
         expect(markSpans(en, r.mark[1]).some((p) => p.on), `${f.id}: nothing to mark in ${en}`).toBe(true);
       }
     }
+  });
+
+  it('says of a spelling only what the card’s own IPA says', () => {
+    let rows = 0;
+    for (const f of FILMS) for (const b of f.beats) {
+      if (b.kind !== 'laut') continue;
+      for (const r of b.rows) {
+        rows++;
+        const w = card(r.term);
+        expect(bare(w.term), `${f.id}: ${r.term}`).toMatch(new RegExp(r.letters, 'i'));
+        expect(w.ipa, `${f.id}: ${r.term} /${w.ipa}/`).toMatch(new RegExp(r.ipa));
+      }
+    }
+    expect(rows).toBeGreaterThan(0);
   });
 
   it('shows a Latinate ending only on pairs the corpus measures, stressed where the line says', () => {

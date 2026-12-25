@@ -26,21 +26,26 @@ let the others follow.
 the two ever differ.*
 
 - **Lexi teaches German words.** A drill tests a property of the word, never a rule of the
-  language. A film may explain a rule and never grades.
+  language. A film may explain a rule, a unit's practice sheet tries it out, and neither
+  grades a card.
   ([The vocabulary ruling](#the-2026-09-05-refocus-and-the-ruling-that-did-the-cutting);
-  refusal *Drilling grammar*; *The course returns, as films*.)
+  refusal *Drilling grammar*; *The course returns, as films*; *Practice sheets*.)
 - **The front door is a feed, and there is no home screen.** One word per screen, nothing
   in it grades, and the bookmark is the instruction.
   ([There is no home screen](#there-is-no-home-screen-and-the-front-door-is-a-feed);
   refusals *A home screen* and *Grading the feed*.)
-- **Only a deliberate answer writes FSRS.** Films, chapters, the writing task, a unit's
-  test, Prüfung, Jetzt, Wortbau and the daily brief never do. In the course, only the
+- **Only a deliberate answer writes FSRS.** Films, chapters, the practice sheet, the
+  writing task, a unit's test, the library, Prüfung, Jetzt, Wortbau and the daily brief never do. In the course, only the
   lessons do. (*The course becomes a place to stay*; *The exam room returns*.)
 - **Exams guide the progression and are never the goal.** No exam date ranks work, and
   Lexi does not answer *am I ready*. (*The exams guide the progression*; Track E #10.)
-- **The course** is 66 units from A1 to C2, each with a film, a chapter, lessons, a
-  writing task and a test, and every card has one home unit. C1 is one line through
+- **The course** is 66 units from A1 to C2, each with a film, a practice sheet, a chapter,
+  lessons, a writing task and a test, and every card has one home unit. C1 is one line through
   Kern, Beruf and Hochschule. (*The course becomes a place to stay*.)
+- **The plan** is a learner's own level and date, and what each day has to hold to meet
+  every word on the way. It changes the pace and never the order. (*The plan*.)
+- **The library** is 18 public-domain German books, read a page at a time, with every word
+  one tap from its card or entry. (*The reading room returns as a library*.)
 - **Prüfung** holds tests generated from the cards and papers in the telc/Goethe format,
   sat without Hören. (*The exam room returns, and Lexi is silent*.)
 - **A person can say a word, and no model speaks.** A press plays a volunteer's own
@@ -324,7 +329,7 @@ changed.
 
 | Refusal | Why |
 |---|---|
-| **Drilling grammar** | *Narrowed 2026-11-19 — it was "Teaching grammar".* The drills still test properties of words and nothing else; the vocabulary ruling above governs every exercise and the scheduler. What changed is that grammar may now be **explained** — in the course's films, which never grade. See Settled decisions, *The course returns, as films*. A rule drill (Kasus, word order, tense transforms) is still refused, for the reason the ruling gives. |
+| **Drilling grammar** | *Narrowed 2026-11-19 — it was "Teaching grammar".* The drills still test properties of words and nothing else; the vocabulary ruling above governs every exercise and the scheduler. What changed is that grammar may now be **explained** — in the course's films, which never grade. See Settled decisions, *The course returns, as films*. A rule drill (Kasus, word order, tense transforms) is still refused, for the reason the ruling gives. *Narrowed again 2026-12-25, under the owner's delegation of that day:* a unit's **practice sheet** lets the learner try the unit's idea on eight to ten written items, once, inside the unit. It is not a drill: it has no schedule, no queue, no streak and no FSRS row, and Heute never serves it. See Settled decisions, *Practice sheets*. |
 | **AI conversation tutor** | Commoditizing category, needs a backend and keys, breaks the privacy-by-architecture story, six better-funded competitors already there. **Reopened 2026-09-09 against the GPT-6 Astra release and unchanged** — frontier inference got 2.5× *more* expensive, so the wrapper tutors move further from the frontier, not closer. Corrected while checking: this row said `lib/ai.ts` survives for build-time enrichment. **It does not exist. Lexi ships no LLM code**; the generator is a Claude session and the repo commits only the prompt, the batch and `verify.ts`. See BACKLOG's parked entry. **Narrowed 2026-09-24, at the owner's direction:** a *chatbot* is still refused; an optional, bring-your-own-key tutor that explains a sentence the learner is reading and corrects what they wrote back is built — see Settled decisions for what changed. **Closed again 2026-12-12, at the owner's direction:** the tutor went with the news stories it served. Lexi again ships no LLM code and runs no server code; a model returns only as an open one on the learner's device (`lib/engines/`, [LOCAL-AI.md](LOCAL-AI.md)). See Settled decisions, *Die Welt heute*. |
 | **Competing on content volume** | Duolingo shipped 20,500 units in a quarter. You lose. Do not enter. *Squared 2026-12-12 with the 30,000-card path (Two layers):* that path is verified words in frequency order, which a learner reaches only with the time they choose to give. It is not units shipped. |
 | **Leagues, streak-shaming, social pressure** | Four of six teachers and three of six learners in [PEDAGOGY.md](PEDAGOGY.md) named the absence as the reason they would recommend it. |
@@ -962,6 +967,72 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   drill or in a test. *Leaves open:* B1 to C2, through the same scripts; a drill that
   starts from the sound, which needs a ruling of its own; and sentences, which need a model
   ([LOCAL-AI.md](LOCAL-AI.md), decision 1).
+
+- **The plan** *(2026-12-25, under the owner's delegation: "you are now 100% responsible for
+  Lexi … make all of the changes that you believe will help")*. The brief was an English
+  speaker from nothing to C2 in a year. The default day could not do it: a year of it meets
+  1,975 cards (`scripts/corpus/path50k-load.ts`), the pace was hidden, and nothing in the
+  app said so. A learner now names a level and a date in Üben's third part (`#/plan`), and
+  Lexi says what a day costs **before** they agree: from zero, every card to C2 in a year of
+  six-day weeks is 44 new words a study day, from an hour and a half in the first month to
+  two and three quarter hours by the last. The review cost comes from the scheduler
+  (`scripts/corpus/plan-load.ts`), not from a guess, and the chart shows the last month as
+  plainly as the first.
+
+  *What it changes:* the new words a day and the cap on reviews, and which levels Heute
+  brings back. *What it does not:* the order (still ordered, not composed), any interval,
+  any card. Dropping it leaves every schedule as it was. It closes the **Open pace** the
+  owner approved on 2026-12-12, with a reason for the number in place of a setting.
+
+  *Squared with* Exams guide the progression *and* am I ready: the date is the learner's
+  own, ranks nothing, and the goal is **words met**. The page says that a level is for a
+  teacher or an examiner to say. It names the class hours the Goethe-Institut publishes
+  beside its own total, so nobody mistakes a word count for a course. *Squared with*
+  Focus: pace and retention stay hidden; the plan asks what a learner knows (how far, by
+  when, how many days) and derives the setting.
+
+  *What a day holds beyond Lexi:* listening and speaking are on the timetable, because no
+  one reaches C2 on words, and Lexi speaks no sentence. It names free sources to listen to and gives
+  one line to say aloud; both are ticked by the learner and never judged.
+
+  *Forbids:* a countdown, a warning for a missed day, a plan that ranks words, a claim that
+  meeting the words is the level.
+
+- **Levels move up** *(2026-12-25)*. `studyLevel()` was the placement for good: a learner
+  placed at A1 who finished A1 went on being an A1 learner, and the words of a lesson above
+  the level filter were graded once and then never came back in Heute. The level now moves
+  on when 95 of every hundred of its words are met, a level's words join Heute the day a lesson teaches
+  one, and the recap says so with a stamp.
+
+- **The reading room returns as a library** *(2026-12-25, same delegation)*. The refocus of
+  2026-09-05 cut a reading room with generated sentences; the refusal was of text made to
+  drill. What a learner past B1 lacks is running German: all 66 chapters are 17,412 words,
+  and the library adds 439,806 in 18 books. Each is by an author who died in 1955 or earlier,
+  from Project Gutenberg, out of copyright in the EU and the US, with its transcriber's
+  notes cut and its text otherwise as printed (ATTRIBUTIONS, source 7). The shelf is ordered
+  by a measurement, the share of a book's words that are cards at a level, and every word
+  opens its card or its entry as in the rest of the app. Finished pages count as words read
+  in the plan; nothing in a book is graded.
+
+  *Forbids:* a text that is not in the public domain or openly licensed; simplifying or
+  machine-translating one; questions on it.
+
+- **Practice sheets** *(2026-12-25, same delegation)*. **This overrides part of the refusal
+  *Drilling grammar*, on pedagogic grounds.** Lexi explained a rule in a film and the
+  learner's next contact with it was a real sentence. A person who has only read about the
+  Perfekt cannot form it, and Nation's language-focused strand, on which the course is
+  built, is practice as well as explanation. So each unit has one sheet of eight to ten
+  items on its own idea: choose, write or order, the reason under every answer, and the
+  wrong ones done again until they are right.
+
+  *Why it is not what was refused.* The ruling of 2026-09-05 refused rule drills in the
+  scheduler: a queue of items generated from rules, with intervals that assume a rule is a
+  thing one remembers, crowding out words. A sheet is written by hand, belongs to one unit,
+  is done when the learner opens it, and keeps only the best first pass in `lexi.kurs.v1`.
+
+  *Forbids:* an FSRS row for a sheet or a rule; a sheet in Heute; a generated sheet; a sheet
+  item whose words are above its level or whose answer the matcher would call wrong
+  (`src/uebungen.test.ts`).
 
 ---
 

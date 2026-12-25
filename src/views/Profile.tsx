@@ -4,11 +4,11 @@
 import { useState } from 'react';
 import { Flame, Pencil, Check, Heart, Compass, Target, SlidersHorizontal, ChevronRight, Scale, Feather } from 'lucide-react';
 import { FOCUS } from '../lib/focus.ts';
-import { profileName, setProfileName, placementLevel, streak, totals, goal, setGoal, localDayKey } from '../store.ts';
+import { profileName, setProfileName, placementLevel, streak, totals, goal, setGoal } from '../store.ts';
 import { useStore } from '../useStore.ts';
 import { supportLinkShown } from '../lib/platform.ts';
 import { fmt, initialOf } from '../lib/ui.ts';
-import { ALL_LEVELS, type CEFR } from '../types.ts';
+import { plan, usePlan } from '../lib/plan-store.ts';
 import TopicPicker from '../components/TopicPicker.tsx';
 import ReminderCard from '../components/ReminderCard.tsx';
 import FlaggedCards from '../components/FlaggedCards.tsx';
@@ -137,47 +137,28 @@ export default function Profile({ onSettings }: { onSettings: () => void }) {
   );
 }
 
+/** The goal is set in the plan (`views/Plan.tsx`), which says what it costs a day. It
+ *  was set here until 2026-12-25, where a level and a date were two fields and no
+ *  consequence. */
 function GoalCard() {
   const g = goal();
-  const [level, setLevel] = useState<CEFR>(g?.level ?? 'B1');
-  const [date, setDate] = useState(g?.date ?? '');
-  const today = localDayKey();   // a date input's value is a local date
-  const valid = date > today;
-  const dirty = !g || g.level !== level || g.date !== date;
+  usePlan();
+  const on = !!plan();
   return (
     <Card className="mb-3">
       <div className="flex items-center gap-2 mb-1">
         <Target size={16} className="text-accent" />
         <h2 className="text-base font-semibold">Your goal</h2>
       </div>
-      {/* It said "Today shows" — the briefing that went on 2026-09-05. The sentence
-          has lived on Fortschritt since; the card kept pointing at a screen that
-          no longer exists (found on the simulator, 2026-11-14). */}
-      <p className="text-xs text-dim mb-3">Set a level and a date, and Fortschritt shows whether your pace gets you there.</p>
-      <div className="flex items-center gap-2.5 flex-wrap">
-        <label className="sr-only" htmlFor="goal-level">Target level</label>
-        <select id="goal-level" value={level} onChange={(e) => setLevel(e.target.value as CEFR)}
-          className="tap-44 bg-panel2 border border-line rounded-md px-2.5 py-2 text-sm outline-none focus:border-accent">
-          {ALL_LEVELS.map((l) => <option key={l} value={l}>{l}</option>)}
-        </select>
-        <span className="text-dim text-xs" aria-hidden>by</span>
-        <label className="sr-only" htmlFor="goal-date">Target date</label>
-        {/* iOS draws an empty date field as an empty box — no placeholder, no
-            glyph — so an unset goal read as a blank beige rectangle after the word
-            "by". The hint sits under the field and lets every tap through. */}
-        <span className="relative inline-flex max-w-full">
-          <input id="goal-date" type="date" value={date} min={today} onChange={(e) => setDate(e.target.value)}
-            className="tap-44 min-w-[min(9.5rem,240px)] w-[min(10rem,240px)] max-w-full bg-panel2 border border-line rounded-md px-2.5 py-1.5 text-[length:min(0.875rem,24px)] leading-[normal] outline-none focus:border-accent" />
-          {!date && (
-            <span aria-hidden className="pointer-events-none absolute inset-0 flex items-center px-2.5 text-sm text-dim">
-              pick a date
-            </span>
-          )}
-        </span>
-        {dirty && valid && <Button size="sm" onClick={() => setGoal({ level, date })}>Set</Button>}
-        {g && (
-          <button onClick={() => { setGoal(null); setDate(''); }}
-            className="tap-hit text-xs text-dim underline underline-offset-2 hover:text-accent">Clear</button>
+      <p className="text-sm text-dim mb-3">
+        {g
+          ? <>Every word up to <b className="font-mono text-txt">{g.level}</b> by {new Date(`${g.date}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.</>
+          : 'Say how far and by when, and Lexi works out what each day has to hold.'}
+      </p>
+      <div className="flex flex-wrap items-center gap-3">
+        <Button variant="secondary" size="sm" onClick={() => { location.hash = '#/plan'; }}>{on ? 'Open the plan' : 'Make a plan'}</Button>
+        {g && !on && (
+          <button onClick={() => setGoal(null)} className="tap-44 text-xs text-dim underline underline-offset-2 hover:text-accent">Clear the goal</button>
         )}
       </div>
     </Card>

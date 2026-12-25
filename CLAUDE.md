@@ -61,14 +61,17 @@ Each has a VISION section behind it. Reversing one is a reserved matter.
 
 - **A drill tests a property of the word, never a rule of the language.** Gender, plural,
   production and the preposition a word takes stay. Kasus, word order, tenses and
-  dictation went as drills and stay gone. A film may *explain* a rule; no film grades.
+  dictation went as drills and stay gone. A film may *explain* a rule, and a unit's practice
+  sheet tries it out once (VISION, *Practice sheets*); neither grades a card.
 - **Only a deliberate answer writes FSRS.** "The learner has met this" is the strongest
   signal the scheduler takes, and inferring it from scrolling or watching would corrupt
-  every interval. The feed, films, story chapters, the writing task, a unit's test,
-  Prüfung, Jetzt, Wortbau and *Die Welt heute* never write FSRS. In the course, only the
+  every interval. The feed, films, practice sheets, story chapters, the writing task, a
+  unit's test, the library, the plan, Prüfung, Jetzt, Wortbau and *Die Welt heute* never
+  write FSRS. In the course, only the
   lessons do.
 - **Exams guide the progression and are never the goal.** Never rank work by an exam
-  date, and never answer *am I ready*.
+  date, and never answer *am I ready*. The plan's date is the learner's own and sets only
+  how many new words a day brings.
 - **A card and a dictionary entry never share chrome.** A card is machine-verified and
   studiable. An entry is an unverified Wiktionary gloss with one action, *note this
   word*. Never promise that a noted word will be added: the authoring gate decides

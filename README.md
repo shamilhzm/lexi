@@ -81,7 +81,8 @@ Lexi is small on purpose. What the others do better is real, and worth saying:
 | **Anki** with a shared deck | anything, in any language, exactly your way | there is no deck to build or debug, and every gender and plural is checked |
 | **LingQ, Readlang** | reading any text you bring | a word counts as known when the scheduler's evidence says you would recall it, not when you mark it, and it is free |
 
-> **What Lexi deliberately does not do:** drill grammar, mark your speech, run leagues,
+> **What Lexi deliberately does not do:** schedule grammar as drills (each course unit has
+> one short practice sheet on its idea, and nothing repeats it), mark your speech, run leagues,
 > or say "you can now…" from a word count. *Ruled 2026-09-05:* a drill earns its place
 > if it tests a property of the **word** (gender, plural, spelling, the German you have
 > to produce) and goes if it tests a **rule of the language**. Every gloss is in
@@ -138,7 +139,13 @@ article highlighters, red pen and a stamp.
   buttons, a hint ladder and near-miss tolerance
   on typed answers, and a line under each item saying *why it is here* ("you flipped
   *anbieten* a few cards ago — now produce it"). Silence when there is nothing
-  non-obvious to say.
+  non-obvious to say. Beside the day's session:
+  - **Kurs** — 66 units from A1 to C2, each with a two-minute film, a practice sheet, a
+    chapter of one story, lessons, a writing task and a test.
+  - **Plan** — name a level and a date, and see what each day has to hold, in words and in
+    minutes, before you agree to it.
+  - **Bibliothek** — 18 public-domain German books, from Grimm to Kafka, a page at a time,
+    every word one tap from its meaning.
 - **Prüfung** — *what does my level look like on paper?* Four short tests a level,
   generated from the cards, and one full practice paper a level (Goethe A1, A2, B2, C1,
   C2; telc B1) in *Übungsmodus* or *Prüfungsmodus*, on squared paper, the letter on

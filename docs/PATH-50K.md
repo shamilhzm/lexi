@@ -331,7 +331,9 @@ after the last card, minutes at ten seconds an item):
   phone and the desktop. A desktop with a keyboard makes a typed item faster, which
   changes the minutes, not the count. Lexi's minutes are an estimate, so measuring the
   learner's own pace on the device would make the price honest.
-- **Proposed (Phase 0):**
+- **Built 2026-12-25 as the plan** (VISION, *The plan*): the learner gives a level and a date,
+  and the pace, the cap and the cost follow. The settings below stay hidden.
+- **Proposed (Phase 0), as it stood:**
   - unhide pace and retention;
   - add an **Open** pace: 50 new a day, no due cap, sessions still 40 items each, so
     more time means more sessions, not one endless sitting;

@@ -45,13 +45,15 @@ describe('nothing on these surfaces runs off the phone at AX3', () => {
     expect(s).toContain('grow basis-[8rem] min-w-0');
   });
 
-  it('the profile’s date field and three counts fit, and Clear can be hit', () => {
+  // The goal's date field moved from the profile to the plan on 2026-12-25.
+  it('the plan’s date field and the profile’s three counts fit, and Clear can be hit', () => {
+    const plan = read('src/views/Plan.tsx');
+    expect(plan).toContain('min-w-[min(9.5rem,240px)]');
+    expect(plan).toContain('w-[min(10rem,240px)] max-w-full bg-panel2');
     const s = read('src/views/Profile.tsx');
-    expect(s).toContain('min-w-[min(9.5rem,240px)]');
     expect(s).toContain('text-[length:min(1.375rem,32px)]');
-    expect(s).toContain('w-[min(10rem,240px)] max-w-full bg-panel2');
     expect(s).toContain('grow basis-[8rem] min-w-0');
-    expect(s).toMatch(/tap-hit[^"]*underline/);
+    expect(s).toMatch(/tap-44[^"]*underline[^>]*>Clear the goal/);
   });
 
   it('Fortschritt’s six level buttons fit, and the two links under them can be hit', () => {

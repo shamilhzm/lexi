@@ -13,9 +13,9 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import { motion, useMotionValue, useTransform, useReducedMotion, animate } from 'motion/react';
 import { ArrowLeft, Check, X, Undo2, SkipForward, Flag, Share2, ClipboardList } from 'lucide-react';
 import { shareProgress } from '../lib/sharecard.ts';
-import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday } from '../store.ts';
+import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday, introducedToday, planGoal, levelUp, goal, reviewLog } from '../store.ts';
 import { haptic, fmt } from '../lib/ui.ts';
-import { buildMixedSession, loadSession, saveSession, withRetry, easiestAhead, broughtForward, SESSION_CEILING, type SessionItem } from '../session.ts';
+import { buildMixedSession, loadSession, saveSession, withRetry, easiestAhead, broughtForward, estimateMinutes, SESSION_CEILING, type SessionItem } from '../session.ts';
 import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
 import { loadTransfer } from '../lib/transfer.ts';
 // `Grade` is taken in this file — it is the FSRS rating type from srs.ts. The
@@ -129,7 +129,7 @@ export function showsGermanDefs(placed: CEFR | null): boolean {
   return !!placed && ALL_LEVELS.indexOf(placed) >= ALL_LEVELS.indexOf('B2');
 }
 
-export default function Review({ target, onDone, onPick, onKurs, onBack, backTo, onProfile, onPlacement, firstRun = false }:
+export default function Review({ target, onDone, onPick, onKurs, onPlan, onMore, onBack, backTo, onProfile, onPlacement, firstRun = false }:
   { target: Target;
     /** Leave the guided chain — the recap's "Got it". */
     onDone: () => void;
@@ -138,6 +138,9 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
     /** The other half of Üben, the course. Offered on the day's own queue only: a
      *  scoped session has a way back instead. */
     onKurs?: (level?: CEFR, unit?: string) => void;
+    onPlan?: () => void;
+    /** Another sitting of the day's queue, when more is due than one sitting holds. */
+    onMore?: () => void;
     /** Where a scoped session's Back arrow goes, and what it says — the surface
      *  that opened it (App keeps the origin). Absent: Themen, as before. */
     onBack?: () => void; backTo?: string;
@@ -530,13 +533,15 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
   // The switch belongs to the day's queue: a scoped session has a back arrow instead,
   // and the first run is a guided chain the course would only interrupt.
   const kurs = !scoped && !firstRun ? onKurs : undefined;
-  if (queue.length === 0) return <EmptyState target={target} scoped={scoped} onPick={onPick} onKurs={kurs} />;
+  if (queue.length === 0) return <EmptyState target={target} scoped={scoped} onPick={onPick} onKurs={kurs} onPlan={onPlan} />;
   if (!item) return <DoneState done={done} newLearned={newLearned} retrieved={retrieved} retrievedOk={retrievedOk} drills={drills} drillsOk={drillsOk} minedCount={minedCount} comeback={comeback} firstRun={firstRun} met={metWords.current} onPlacement={onPlacement}
     weakest={[...sessionMisses.current.entries()].sort((a, b) => b[1] - a[1])[0]?.[0]}
     composition={composition}
     onDone={onDone} onPick={onPick} onProfile={onProfile}
     // A unit's own session ends on the course too: it is where the learner came from,
     // and the band shows the unit's ring moving.
+    onMore={kurs ? onMore : undefined}
+    onPlan={kurs ? onPlan : undefined}
     onKurs={kurs ?? (target.kind === 'custom' && target.course && !firstRun ? onKurs : undefined)} />;
 
   const card = item.word;
@@ -584,7 +589,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
           {/* The day's queue carries Üben's switch where a scoped session carries its
               name: the name of the root ("Today's session") is what *Heute* says. */}
           {kurs
-            ? <><h1 className="sr-only">{target.name}</h1><UebenSwitch at="heute" onGo={(h) => { if (h === 'kurs') kurs(); }} /></>
+            ? <><h1 className="sr-only">{target.name}</h1><UebenSwitch at="heute" onGo={(h) => { if (h === 'kurs') kurs(); if (h === 'plan') onPlan?.(); }} /></>
             : <h1 className="text-base font-semibold truncate flex-1 min-w-0">{target.name}</h1>}
           {/* Position out of a total, not a raw countdown. "92 left" on a first
               session reads as a backlog with no floor; "7 / 92" is the same fact
@@ -1267,9 +1272,11 @@ function StatusPip({ id }: { id: string }) {
   );
 }
 
-function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk, minedCount, comeback, firstRun, weakest, composition, met, onDone, onPick, onKurs, onProfile, onPlacement }:
+function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk, minedCount, comeback, firstRun, weakest, composition, met, onDone, onPick, onKurs, onMore, onPlan, onProfile, onPlacement }:
   { done: number; newLearned: number; retrieved: number; retrievedOk: number; drills: number; drillsOk: number; minedCount: number; comeback: { term: string; lapses: number } | null; firstRun: boolean; weakest?: string;
     composition?: RecapData['composition']; met: Word[]; onDone: () => void; onPick: () => void;
+    onMore?: () => void;
+    onPlan?: () => void;
     /** The course's next unit, offered once the day's work is done. */
     onKurs?: (level?: CEFR, unit?: string) => void;
     onProfile: () => void;
@@ -1299,6 +1306,11 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
   // Finishing a sector is the one thing in this app you can actually complete.
   // Checked once, from the final state, like the milestone above it.
   const [finished] = useState(() => checkCompletions());
+  const up = useLevelUp();
+  const [due] = useState(() => (onMore ? buildBriefing().dueTotal : 0));
+  // Asked in the first two weeks, to a learner who has a level and no goal, and then
+  // never again: *Plan* is one tap away in the switch.
+  const askPlan = !!onPlan && !firstRun && !!placementLevel() && !goal() && Object.keys(reviewLog()).length <= 14;
   return (
     <div className="grid place-items-center min-h-[440px]">
       {/* `reviewed` is retrievals, not "items you got through": with the recall tile
@@ -1306,6 +1318,21 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
           second half of the same lie. An all-new session now reports what it did —
           twenty introduced, nothing recalled — and says the rest in prose below. */}
       <SessionRecap data={{ reviewed: retrieved || undefined, recall, newLearned, minedCount, milestone, weakest, composition, streak: streak() }}>
+        {up && <LevelUp up={up} />}
+        {/* **The day does not end at forty** *(2026-12-25)*. A sitting is capped so that it
+            has an end, but the recap offered nothing when more was due: a learner with two
+            hundred reviews had to leave Üben and come back five times to do them. It is an
+            offer with its size on it, below what was just finished. */}
+        {onMore && due > 0 && (
+          <div className="mb-5 text-left border-y border-line py-4 flex items-center gap-3 flex-wrap">
+            <p className="text-sm flex-1 min-w-[12rem]">
+              <span className="font-mono font-bold tabular-nums">{fmt(due)}</span> more {due === 1 ? 'word is' : 'words are'} due today.
+            </p>
+            <Button size="sm" onClick={onMore}>
+              {due > SESSION_CEILING ? `Next ${SESSION_CEILING}` : 'Review them'} · {estimateMinutes(Math.min(due, SESSION_CEILING))} min
+            </Button>
+          </div>
+        )}
         {finished.length > 0 && (
           <p className="text-sm mb-5">
             You finished <span lang="de" translate="no" className="text-green font-bold">{finished.map((f) => f.name).join(', ')}</span>. Every card in it is yours.
@@ -1345,6 +1372,12 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
             <Button size="sm" onClick={onPlacement}>Find my level</Button>
           </div>
         )}
+        {askPlan && (
+          <div className="mb-5 text-left border-y border-line py-4 flex items-center gap-3 flex-wrap">
+            <p className="text-sm flex-1 min-w-[12rem]">Is there a level you want by a date? Lexi can work out what each day has to hold.</p>
+            <Button size="sm" variant="secondary" onClick={onPlan}>Make a plan</Button>
+          </div>
+        )}
         {/* Local-first means device-bound. These used to live on the daily
             briefing; the recap is the better home for them anyway — it is the one
             moment in the app where the learner has just been reminded that they
@@ -1381,6 +1414,23 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
     </div>
   );
 }
+/** A level finished: said once, on whichever of the two end screens comes first. */
+function useLevelUp(): { finished: CEFR; next: CEFR } | null {
+  const [up, setUp] = useState<{ finished: CEFR; next: CEFR } | null>(null);
+  useEffect(() => { const u = levelUp(); if (u) setUp(u); }, []);
+  return up;
+}
+function LevelUp({ up }: { up: { finished: CEFR; next: CEFR } }) {
+  return (
+    <div className="my-6 text-center">
+      <span lang="de" translate="no" className="stamp stamp-in text-red text-3xl">{up.finished} fertig</span>
+      <p className="mt-5 text-base text-pretty">
+        You have met the words of {up.finished}. {up.next} is open now, and new words come from there.
+      </p>
+    </div>
+  );
+}
+
 /** Nothing to study.
  *
  *  This is a real destination now, not a dead end: it is what the app opens into
@@ -1388,15 +1438,28 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
  *  achievement rather than an absence — "the system holds until tomorrow" is the
  *  true thing to say to somebody who has served every review and spent the whole
  *  new-card budget. */
-function EmptyState({ target, scoped, onPick, onKurs }: {
-  target: Target; scoped: boolean; onPick: () => void; onKurs?: (level?: CEFR, unit?: string) => void;
+function EmptyState({ target, scoped, onPick, onKurs, onPlan }: {
+  target: Target; scoped: boolean; onPick: () => void; onKurs?: (level?: CEFR, unit?: string) => void; onPlan?: () => void;
 }) {
   const t = totals();
+  const up = useLevelUp();
+  // What the day held, said as it was. It claimed "the new-card budget spent" and "holds
+  // until tomorrow" whatever had happened, and neither was true for a learner with the
+  // course open: a lesson has no daily limit (2026-12-25).
+  const pg = scoped ? null : planGoal();
+  const introduced = introducedToday();
+  const said = pg
+    ? introduced >= pg.perDay
+      ? `Nothing is due, and you have met ${introduced} new words today: the plan’s day is done.`
+      : `Nothing is due. Today’s new words are in the course: ${introduced} of ${pg.perDay} so far.`
+    : introduced > 0
+      ? `Nothing is due, and you have met ${introduced} new ${introduced === 1 ? 'word' : 'words'} today. They come back tomorrow. The course is open if you want more.`
+      : 'Nothing is due right now. The course has the next words whenever you want them.';
   return (
     <div className="flex flex-col min-h-[440px]">
       {/* Where the session header would carry it, so the switch does not move when
           the day runs out. */}
-      {onKurs && <UebenSwitch at="heute" onGo={(h) => { if (h === 'kurs') onKurs(); }} className="self-start mt-[9px]" />}
+      {onKurs && <UebenSwitch at="heute" onGo={(h) => { if (h === 'kurs') onKurs(); if (h === 'plan') onPlan?.(); }} className="self-start mt-[9px]" />}
     <div className="grid place-items-center flex-1">
       <div className="text-center px-[min(2rem,32px)] sm:px-[min(2.5rem,40px)] py-12 max-w-md min-w-0">
         <span className="grid place-items-center w-[48px] h-[48px] rounded-full mx-auto mb-4" style={{ background: 'var(--color-green-d)' }}>
@@ -1405,10 +1468,11 @@ function EmptyState({ target, scoped, onPick, onKurs }: {
         <h2 className="text-xl font-bold mb-1.5">
           {scoped ? `Nothing due in ${target.name}` : 'All clear'}
         </h2>
+        {up && <LevelUp up={up} />}
         <p className="text-dim mb-1.5">
           {scoped
             ? 'Every card in this deck is either scheduled ahead or outside the levels you’re studying.'
-            : 'Every review served, the new-card budget spent. The system holds until tomorrow.'}
+            : said}
         </p>
         {/* A fact, as on the recap: "streak safe" was the loss framing the recap
             dropped on 2026-09-25 (a streak is only "safe" if it was in danger), and

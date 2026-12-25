@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { dirname, join, relative, resolve } from 'node:path';
 import { VOICE_MB, offlineUrls } from './offline.ts';
 import { VOICE_LEVELS } from './voice.ts';
 
@@ -28,6 +28,26 @@ describe('offline pack — the list is the shipped data, not a memory of it', ()
     const NEVER_SHIPPED = ['/data/vocab.json'];                                   // dropped from dist by vite.config.ts
     const listed = new Set(offlineUrls('/', { dictionary: true, shards }));
     const missing = shipped.filter((f) => !listed.has(f) && !BOOT.includes(f) && !NEVER_SHIPPED.includes(f));
+    expect(missing).toEqual([]);
+  });
+
+  it('fetches every chunk the app loads on demand', () => {
+    // "Nothing is missing offline" was false for every chapter, film and exam paper until
+    // 2026-12-25: the list was four screens long. So read the imports out of the source.
+    const SRC = join(import.meta.dirname, '..');
+    const files = (readdirSync(SRC, { recursive: true }) as string[])
+      .filter((f) => /\.tsx?$/.test(f) && !/\.test\.|devseed/.test(f));
+    const importsOf = (f: string) => [...readFileSync(join(SRC, f), 'utf8').matchAll(/import\('(\.[^']+)'\)/g)]
+      .map((m) => relative(SRC, resolve(SRC, dirname(f), m[1])));
+    const packed = new Set(importsOf('lib/offline.ts'));
+    // Fetched at boot (main.tsx; the feed imports data/detail.ts itself), or a page for
+    // setting up a shortcut that needs iOS.
+    const BOOT = ['data/detail.ts', 'store.ts', 'lib/build.ts', 'lib/inflections.ts', 'lib/shell.ts', 'views/Tuer.tsx'];
+    // These load a file a level or a paper; the pack calls them rather than their files.
+    const VIA = ['data/stories/load.ts', 'data/uebungen/load.ts', 'lib/exam.ts'];
+    for (const v of VIA) expect(packed.has(v), v).toBe(true);
+    const missing = files.filter((f) => f !== 'lib/offline.ts' && !VIA.includes(f))
+      .flatMap((f) => importsOf(f).filter((t) => !packed.has(t) && !BOOT.includes(t) && t !== 'lib/devseed.ts').map((t) => `${f} loads ${t}`));
     expect(missing).toEqual([]);
   });
 

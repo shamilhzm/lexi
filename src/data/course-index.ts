@@ -147,6 +147,7 @@ export const CHAPTERS: Record<string, ChapterIndex> = {
 
 export const FILM_INDEX: Record<string, FilmIndex> = {
   'a1-vorspann': {"id":"a1-vorspann","title":"Was du schon kannst","minutes":3,"terms":["die Hand","der Finger","der Arm","der Winter","das Glas","zehn","zwei","das Herz","das Salz","das Wasser","essen","groß","der Fuß","drei","denken","danken","dick","trinken","gut","kalt","die Tür","acht","das Licht","die Tochter","bekommen"]},
+  'a1-laute': {"id":"a1-laute","title":"Wie man es spricht","minutes":3,"terms":["das Wasser","vier","der Vater","zehn","sieben","groß","drei","klein","spielen","heute","träumen","das Haus","die Schule","der Stuhl","das Spiel","acht","das Buch","ich","die Milch","müde","hören","spät"]},
   'a1-artikel': {"id":"a1-artikel","title":"Der, die, das","minutes":2,"terms":["der Mann","die Frau","das Kind","der Tisch","die Tür","das Haus"]},
   'a1-position2': {"id":"a1-position2","title":"Das Verb an Position 2","minutes":2,"terms":["anrufen","aufstehen","einkaufen","einkaufen"]},
   'a1-plural': {"id":"a1-plural","title":"Einer, viele","minutes":2,"terms":["der Tisch","die Frau","das Kind","das Auto","der Lehrer","der Mann","die Mutter","die Stadt","das Kind"]},

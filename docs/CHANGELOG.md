@@ -11,6 +11,45 @@ it is already built.
 
 ---
 
+### 2026-12-25 · A year to C2: a plan, practice sheets, a library
+
+**On the branch `lexi/year-one`, as pull request 6; not merged, not live.**
+
+**Why.** The owner handed over the whole product with one test: take an English speaker from
+nothing to C2 in a year, using Lexi. Reading the app against that test found what stood in
+the way. The pace was hidden, and a year of it met 1,975 of 13,497 words. Words a lesson
+taught above the level filter never came back. The level never moved. A rule was explained
+and never tried. Past B1 there was almost nothing to read. Nothing said how German sounds.
+
+- **The plan** (`#/plan`, `src/lib/plan.ts`). A level, a date, days a week; Lexi answers with
+  new words a day, the minutes of each month to come and the day each level's words are met.
+  A running plan is a timetable of five subjects with a ruler to the goal. The review cost is
+  simulated with the app's own FSRS settings (`scripts/corpus/plan-load.ts` →
+  `src/data/review-load.ts`). Closes the Open pace. The recap offers one early on; Profile's
+  goal form went, for a row that opens it.
+- **Practice sheets** (`src/data/uebungen/`, `src/lib/uebung.ts`): 66 sheets, 587 items,
+  written by hand. 385 to choose, 123 to write, 79 to put in order, a reason under each, the
+  wrong ones done again until right. This overrides part of the refusal *Drilling grammar*
+  (VISION, *Practice sheets*).
+- **The library** (`#/bibliothek`, `scripts/library/`): 18 books from Project Gutenberg,
+  439,806 words on 1,545 pages, ordered by how much of each a level's cards cover.
+- **How German sounds:** a second A1 prelude film, *Wie man es spricht*, and a beat (`laut`)
+  that marks the letters and their sound in the card's own IPA.
+- **Three defects:** words taught above the filter come back (`includeLevels`); the level
+  moves up when 95 in a hundred of its words are met, with a stamp (`levelUp`); and the recap
+  offers the next sitting when more is due, where a learner with two hundred reviews had to
+  leave and return five times.
+- **The offline pack** fetched four screens under the words "nothing is missing offline". It
+  now fetches every chunk the app loads on demand, and a test reads the list from the source.
+  The words download is 3.7 MB with A2's pictures and every IPA, from 1.4.
+- **Phones:** the session header with three pills fits 375 points; a unit's key and the
+  course's clear the tab bar on an SE.
+- **Not built:** listening. A person can say a single A1 or A2 word (the entries below), but
+  no sentence is spoken until the voice question is ruled, so the plan names where to listen
+  instead.
+
+---
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was
