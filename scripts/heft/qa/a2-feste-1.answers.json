@@ -1,0 +1,397 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-feste-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "005ee578d2": "voc:A2:der Weihnachtsmann",
+  "06e134517b": "voc:A2:der Kinderwagen",
+  "08444f475d": "voc:A2:der Zirkus",
+  "0c5993a8c5": "voc:A2:die Königin",
+  "0da10684f3": "voc:A1:das Geschenk",
+  "1887b28241": "voc:A1:das Buch",
+  "1ac1eaa544": "voc:A2:das Feuerwerk",
+  "1d20d56f00": "voc:A2:der Weihnachtsbaum",
+  "2aaa134fc8": "voc:A2:der Tannenbaum",
+  "2e592b365e": "voc:A1:das Baby",
+  "4017568fc1": "voc:A2:das Monster",
+  "4652dc7822": "voc:A2:die Kerze",
+  "4be3a91862": "voc:A2:schenken",
+  "51b55aebdc": "voc:A2:der Teddybär",
+  "5cc0fba490": "voc:A2:der Advent",
+  "6340ccd824": "voc:A2:die Dekoration",
+  "6e5ddf9ad8": "voc:A2:die Puppe",
+  "79a67fe17e": "voc:A2:das Spielzeug",
+  "7a71e2d013": "voc:A2:der Luftballon",
+  "97db09ad64": "voc:A1:die Party",
+  "9885a2609b": "voc:A2:Ostern",
+  "9c518e8b7a": "voc:A2:die Hexe",
+  "a1bea1c38a": "voc:A2:das Märchen",
+  "b23632154c": "voc:A2:das Kaninchen",
+  "c777b3927e": "voc:A2:schmücken",
+  "d1262deccf": "voc:A2:der Spielplatz",
+  "d475461b1e": "voc:A2:die Prinzessin",
+  "dc85c22448": "voc:A2:das Nest",
+  "e597a3d27a": "voc:A2:der Osterhase",
+  "e916855db8": "voc:A2:der Engel",
+  "ec252df31b": "voc:A1:das Mädchen",
+  "fa524593fb": "voc:A2:die Schaukel",
+  "ffec84622a": "voc:A1:der König"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "005ee578d2": {
+     "en": "Santa Claus",
+     "alt": [
+      "Father Christmas",
+      "St. Nicholas"
+     ],
+     "de": "der Weihnachtsmann"
+    },
+    "0c5993a8c5": {
+     "en": "queen",
+     "alt": [
+      "empress",
+      "king"
+     ],
+     "de": "die Königin"
+    },
+    "2aaa134fc8": {
+     "en": "fir tree",
+     "alt": [
+      "conifer",
+      "forest"
+     ],
+     "de": "die Tanne"
+    },
+    "51b55aebdc": {
+     "en": "teddy bear",
+     "alt": [
+      "cuddly toy",
+      "bear"
+     ],
+     "de": "der Teddybär"
+    },
+    "6e5ddf9ad8": {
+     "en": "doll",
+     "alt": [
+      "rag doll",
+      "toy"
+     ],
+     "de": "die Puppe"
+    },
+    "9885a2609b": {
+     "en": "Easter",
+     "alt": [
+      "Easter eggs",
+      "Easter decoration"
+     ],
+     "de": "Ostern"
+    },
+    "c777b3927e": {
+     "en": "to decorate",
+     "alt": [
+      "decorating the Christmas tree",
+      "to hang up"
+     ],
+     "de": "schmücken"
+    },
+    "e916855db8": {
+     "en": "angel",
+     "alt": [
+      "guardian angel",
+      "heaven"
+     ],
+     "de": "der Engel"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "06e134517b": {
+     "en": "pram",
+     "alt": [
+      "baby carriage",
+      "stroller"
+     ],
+     "de": "der Kinderwagen"
+    },
+    "1ac1eaa544": {
+     "en": "fireworks",
+     "alt": [
+      "New Year's Eve",
+      "firework display"
+     ],
+     "de": "das Feuerwerk"
+    },
+    "4017568fc1": {
+     "en": "monster",
+     "alt": [
+      "creature",
+      "alien"
+     ],
+     "de": "das Monster"
+    },
+    "5cc0fba490": {
+     "en": "Advent wreath",
+     "alt": [
+      "Advent",
+      "candles"
+     ],
+     "de": "der Adventskranz"
+    },
+    "79a67fe17e": {
+     "en": "toys",
+     "alt": [
+      "spinning top",
+      "playthings"
+     ],
+     "de": "das Spielzeug"
+    },
+    "9c518e8b7a": {
+     "en": "witch",
+     "alt": [
+      "broom ride",
+      "sorceress"
+     ],
+     "de": "die Hexe"
+    },
+    "d475461b1e": {
+     "en": "princess",
+     "alt": [
+      "queen",
+      "fairy tale"
+     ],
+     "de": "die Prinzessin"
+    },
+    "fa524593fb": {
+     "en": "swing",
+     "alt": [
+      "to swing",
+      "rope swing"
+     ],
+     "de": "die Schaukel"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "08444f475d": {
+     "en": "circus",
+     "alt": [
+      "circus tent",
+      "marquee"
+     ],
+     "de": "der Zirkus"
+    },
+    "1d20d56f00": {
+     "en": "Christmas",
+     "alt": [
+      "Christmas tree"
+     ],
+     "de": "das Weihnachten"
+    },
+    "4be3a91862": {
+     "en": "to give a present",
+     "alt": [
+      "gift",
+      "present"
+     ],
+     "de": "schenken"
+    },
+    "6340ccd824": {
+     "en": "decoration",
+     "alt": [
+      "paper lanterns",
+      "party"
+     ],
+     "de": "die Dekoration"
+    },
+    "7a71e2d013": {
+     "en": "balloon",
+     "alt": [
+      "to hold"
+     ],
+     "de": "der Luftballon"
+    },
+    "a1bea1c38a": {
+     "en": "fairy tale",
+     "alt": [
+      "story",
+      "storybook"
+     ],
+     "de": "das Märchen"
+    },
+    "e597a3d27a": {
+     "en": "Easter bunny",
+     "alt": [
+      "Easter"
+     ],
+     "de": "der Osterhase"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "d1262deccf",
+     "B": "fa524593fb",
+     "reply": {
+      "A": "playground (der Spielplatz)",
+      "B": "swing (die Schaukel)",
+      "confidence": "sure",
+      "why": "A shows a slide, sandpit and swing together, while B shows a single swing."
+     }
+    },
+    "p2": {
+     "A": "1d20d56f00",
+     "B": "2aaa134fc8",
+     "reply": {
+      "A": "Christmas tree (der Weihnachtsbaum)",
+      "B": "fir tree; Christmas tree (der Tannenbaum)",
+      "confidence": "sure",
+      "why": "A is decorated with a star, candles and presents, while B shows plain firs with cones."
+     }
+    },
+    "p3": {
+     "A": "1d20d56f00",
+     "B": "c777b3927e",
+     "reply": {
+      "A": "Christmas tree (der Weihnachtsbaum)",
+      "B": "to decorate, adorn (schmücken)",
+      "confidence": "sure",
+      "why": "B shows someone hanging baubles on a tree, while A is the finished tree."
+     }
+    },
+    "p4": {
+     "A": "b23632154c",
+     "B": "e597a3d27a",
+     "reply": {
+      "A": "rabbit (das Kaninchen)",
+      "B": "Easter bunny (der Osterhase)",
+      "confidence": "sure",
+      "why": "B carries a basket of painted eggs, while A is an ordinary rabbit with a carrot."
+     }
+    },
+    "p5": {
+     "A": "9885a2609b",
+     "B": "dc85c22448",
+     "reply": {
+      "A": "Easter (Ostern)",
+      "B": "nest (das Nest)",
+      "confidence": "sure",
+      "why": "A shows decorated eggs hung on branches, while B is a bird's nest on a branch."
+     }
+    },
+    "p6": {
+     "A": "4652dc7822",
+     "B": "5cc0fba490",
+     "reply": {
+      "A": "candle (die Kerze)",
+      "B": "Advent (der Advent)",
+      "confidence": "sure",
+      "why": "B is an Advent wreath with four candles, two lit, while A is a single candle."
+     }
+    },
+    "p7": {
+     "A": "0da10684f3",
+     "B": "4be3a91862",
+     "reply": {
+      "A": "present, gift (das Geschenk)",
+      "B": "to give (as a gift) (schenken)",
+      "confidence": "sure",
+      "why": "B shows one person handing a present to another, while A is just the present."
+     }
+    },
+    "p8": {
+     "A": "1887b28241",
+     "B": "a1bea1c38a",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "fairy tale (das Märchen)",
+      "confidence": "sure",
+      "why": "B has a castle, moon and stars rising from an open book, while A is a plain book."
+     }
+    },
+    "p9": {
+     "A": "0c5993a8c5",
+     "B": "ffec84622a",
+     "reply": {
+      "A": "queen (die Königin)",
+      "B": "king (der König)",
+      "confidence": "fairly sure",
+      "why": "A has long hair and a gown, while B has short hair and a plain robe."
+     }
+    },
+    "p10": {
+     "A": "0c5993a8c5",
+     "B": "d475461b1e",
+     "reply": {
+      "A": "queen (die Königin)",
+      "B": "princess (die Prinzessin)",
+      "confidence": "sure",
+      "why": "A has a large crown, orb, sceptre and cloak, while B is a young figure with a small crown and a blue dress."
+     }
+    },
+    "p11": {
+     "A": "6e5ddf9ad8",
+     "B": "ec252df31b",
+     "reply": {
+      "A": "doll (die Puppe)",
+      "B": "girl (das Mädchen)",
+      "confidence": "sure",
+      "why": "A is a stitched, patched figure sitting with legs splayed, while B is a child standing with a balloon."
+     }
+    },
+    "p12": {
+     "A": "51b55aebdc",
+     "B": "79a67fe17e",
+     "reply": {
+      "A": "teddy bear (der Teddybär)",
+      "B": "toy, toys (das Spielzeug)",
+      "confidence": "sure",
+      "why": "A is a teddy bear, while B is a collection of blocks, a spinning top and a car."
+     }
+    },
+    "p13": {
+     "A": "06e134517b",
+     "B": "2e592b365e",
+     "reply": {
+      "A": "pram, pushchair (der Kinderwagen)",
+      "B": "baby (das Baby)",
+      "confidence": "sure",
+      "why": "A is a pram, while B is a baby sitting with a rattle."
+     }
+    },
+    "p14": {
+     "A": "6340ccd824",
+     "B": "97db09ad64",
+     "reply": {
+      "A": "decoration (die Dekoration)",
+      "B": "party (die Party)",
+      "confidence": "fairly sure",
+      "why": "A shows only hanging lanterns and paper chains, while B has balloons, bunting and confetti suggesting a party."
+     }
+    }
+   }
+  }
+ ]
+}
