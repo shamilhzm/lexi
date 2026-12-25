@@ -19,6 +19,7 @@ import { unitsFor, unitCards, lessonsOf, nextUnit, nextLesson, UNIT_BY_ID, PRELU
 import { CHAPTERS, FILM_INDEX } from '../data/course-index.ts';
 import { loadFilms, useFilm } from '../films/load.ts';
 import { loadChapters } from '../data/stories/load.ts';
+import { loadSheets } from '../data/uebungen/load.ts';
 import FilmPlayer from '../components/film/FilmPlayer.tsx';
 import UnitPage, { STRAND_LABEL, hours, nextStep, unitMinutes } from './kurs/UnitPage.tsx';
 import { statusOf, filmsSeen, studyLevel } from '../store.ts';
@@ -71,16 +72,16 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
 }) {
   useStore();
   useKurs();
-  const [prelude, setPrelude] = useState(false);
+  const [playing, setPlaying] = useState<string>();
   // The prelude's beats, fetched with the level page so the film is ready to play.
-  const preFetch = useFilm(PRELUDES[level]?.film);
-  const preBeats = preFetch.film;
-  // Then every level's chapters and the films, once the page has drawn: the same
+  const pres = PRELUDES[level] ?? [];
+  const beats = useFilm(playing ?? pres[0]?.film);
+  // Then every level's chapters, practice sheets and the films, once the page has drawn: the same
   // bytes the Kurs chunk carried before they were split out (2026-11-29), still
   // cached by the service worker, so the course reads offline once seen online.
   useEffect(() => {
     const t = setTimeout(() => {
-      for (const l of ALL_LEVELS) loadChapters(l).catch(() => {});
+      for (const l of ALL_LEVELS) { loadChapters(l).catch(() => {}); loadSheets(l).catch(() => {}); }
       loadFilms().catch(() => {});
     }, 2000);
     return () => clearTimeout(t);
@@ -92,8 +93,6 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
 
   const main = unitsFor(level);
   const seen = filmsSeen();
-  const pre = PRELUDES[level];
-  const preFilm = pre ? FILM_INDEX[pre.film] : undefined;
   const suggested = nextUnit(main, known);
   const words = main.reduce((n, x) => n + unitCards(x).length, 0);
   const knownN = main.reduce((n, x) => n + unitCards(x).filter((w) => statusOf(w.id) === 'known').length, 0);
@@ -110,10 +109,10 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
       {/* `hyphens-auto`: at an accessibility text size *Selbstständig* is wider than
           the phone, and German hyphenates it where a German would (2026-11-30). */}
       <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1 hyphens-auto break-words">{LEVEL_NAME[level]}</h1>
-      <p className="text-dim text-sm mb-4 max-w-[60ch] text-balance">{LEVEL_LINE[level]}</p>
+      <p className="text-dim text-sm mb-3 max-w-[60ch] text-pretty">{LEVEL_LINE[level]}</p>
 
       {/* Levels as chips — taps, never a swipe: one horizontal axis per app. */}
-      <div role="tablist" aria-label="Level" className="flex gap-1.5 mb-5">
+      <div role="tablist" aria-label="Level" className="flex gap-1.5 mb-3.5">
         {ALL_LEVELS.map((l) => (
           <button key={l} role="tab" aria-selected={l === level} onClick={() => onLevel(l)}
             className={`tap-44 flex-1 rounded-full h-10 font-mono text-sm font-bold transition-colors
@@ -137,7 +136,7 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
         </div>
         {suggested && (
           <button onClick={() => onUnit(suggested.id)}
-            className="tap-44 mt-3.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
+            className="tap-44 mt-2.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
             <GraduationCap size={16} className="shrink-0" />
             {/* Wraps rather than truncates: at an accessibility text size the unit's
                 name was cut to *Weiter: Be…*, which is the half that says where. */}
@@ -167,27 +166,27 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
         </section>
       )}
 
-      {pre && preFilm && (
-        <div className="-mx-3 sm:-mx-5 border-b border-line px-3 sm:px-5 py-4 flex gap-3.5">
-          <span className="grid place-items-center w-[44px] h-[44px] flex-shrink-0 rounded-full border-[3px] border-line" aria-hidden>
-            <Play size={15} className="text-accent translate-x-[1px]" />
-          </span>
-          <div className="flex-1 min-w-0">
-            <Kicker className="block">Before you start</Kicker>
-            <h2 lang="de" translate="no" className="headword text-xl font-bold leading-tight hyphens-auto break-words">{pre.title}</h2>
-            <p className="text-sm text-dim">{pre.en}</p>
-            <button onClick={() => { setPrelude(true); if (!preBeats) preFetch.retry(); }}
-              className="tap-44 mt-3 inline-flex items-center gap-1.5 rounded-full glass font-semibold text-sm px-4 h-10 active:scale-95 transition">
-              <Play size={14} className="text-accent" /> {seen.has(pre.film) ? 'Watch again' : 'Film'}
-            </button>
-            {prelude && !preBeats && (
-              <p role="status" className="text-xs text-dim mt-2">
-                {preFetch.failed ? 'This film needs a connection the first time it opens.' : 'Fetching it…'}
-              </p>
-            )}
-          </div>
+      {pres.map((pre, k) => (
+        <div key={pre.film} className={`-mx-3 sm:-mx-5 px-3 sm:px-5 flex gap-3.5 ${k ? 'pt-1' : 'pt-4'} ${k === pres.length - 1 ? 'pb-4 border-b border-line' : 'pb-3'}`}>
+          <button onClick={() => { setPlaying(pre.film); if (!beats.film) beats.retry(); }}
+            className="flex-1 min-w-0 flex gap-3.5 text-left">
+            <span className="grid place-items-center w-[44px] h-[44px] flex-shrink-0 rounded-full border-[3px] border-line" aria-hidden>
+              {seen.has(pre.film) ? <Check size={16} className="text-green" /> : <Play size={15} className="text-accent translate-x-[1px]" />}
+            </span>
+            <span className="flex-1 min-w-0">
+              {k === 0 && <Kicker className="block">Before you start</Kicker>}
+              <span lang="de" translate="no" className="block headword text-xl font-bold leading-tight hyphens-auto break-words">{pre.title}</span>
+              <span className="block text-sm text-dim">{pre.en} · film, {FILM_INDEX[pre.film].minutes} min</span>
+              {playing === pre.film && !beats.film && (
+                <span role="status" className="block text-xs text-dim mt-2">
+                  {beats.failed ? 'This film needs a connection the first time it opens.' : 'Fetching it…'}
+                </span>
+              )}
+            </span>
+            <ChevronRight size={16} className="text-dim self-center flex-shrink-0" aria-hidden />
+          </button>
         </div>
-      )}
+      ))}
 
       <ol className="-mx-3 sm:-mx-5 border-b border-line divide-y divide-line">
         {main.map((x, k) => (
@@ -202,9 +201,9 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
       </p>
 
       <AnimatePresence>
-        {prelude && preBeats && pre && (
-          <FilmPlayer key={preBeats.id} film={preBeats} unitTitle={pre.title} wordCount={0}
-            onStudy={() => setPrelude(false)} onClose={() => setPrelude(false)} />
+        {playing && beats.film && (
+          <FilmPlayer key={playing} film={beats.film} unitTitle={beats.film.title} wordCount={0}
+            onStudy={() => setPlaying(undefined)} onClose={() => setPlaying(undefined)} />
         )}
       </AnimatePresence>
     </div>

@@ -38,6 +38,62 @@ export const FILMS: Film[] = [
       { kind: 'outro', line: 'When a word you learn is related to English, its card says so after you answer. Look for the line marked English.' },
     ],
   },
+  // What an English reader gets wrong on sight. The sounds are the cards' own IPA; the
+  // English beside each is a standard comparison, and *ch* has none in most accents.
+  {
+    id: 'a1-laute', title: 'Wie man es spricht', minutes: 3,
+    beats: [
+      { kind: 'title', title: 'Wie man es spricht',
+        line: 'German is spelled much as it sounds. A few letters say something else than they do in English, and once you know them you can read most words aloud.' },
+      { kind: 'laut', line: 'Start with two that trade places. German w sounds like English v, and v usually sounds like f.',
+        rows: [
+          { term: 'das Wasser', letters: '^w', ipa: '^ˈv', like: 'van' },
+          { term: 'vier', letters: '^v', ipa: '^f', like: 'four' },
+          { term: 'der Vater', letters: '^v', ipa: '^ˈf', like: 'father' },
+        ] },
+      { kind: 'laut', line: 'Z is ts, even at the front of a word. S at the start of a word, before a vowel, buzzes like English z. And ß is a plain sharp s.',
+        rows: [
+          { term: 'zehn', letters: '^z', ipa: '^ts', like: 'cats' },
+          { term: 'sieben', letters: '^s', ipa: '^ˈz', like: 'zoo' },
+          { term: 'groß', letters: 'ß$', ipa: 's$', like: 'gross' },
+        ] },
+      { kind: 'laut', line: 'The pair everybody mixes up. Say the English name of the second letter: ei is I, and ie is E.',
+        rows: [
+          { term: 'drei', letters: 'ei', ipa: 'aɪ̯', like: 'my' },
+          { term: 'klein', letters: 'ei', ipa: 'aɪ̯', like: 'line' },
+          { term: 'spielen', letters: 'ie', ipa: 'iː', like: 'see' },
+        ] },
+      { kind: 'choice', prompt: 'der Wein', options: ['wine', 'vine', 'ween'], answer: 1,
+        line: 'Guess first. Which English word does Wein sound like?',
+        reveal: 'Like vine. W is v, and ei is I. It means wine.' },
+      { kind: 'laut', line: 'Two more vowels in pairs. Eu and äu sound the same, and au is an ow.',
+        rows: [
+          { term: 'heute', letters: 'eu', ipa: 'ɔɪ̯', like: 'boy' },
+          { term: 'träumen', letters: 'äu', ipa: 'ɔɪ̯', like: 'boy' },
+          { term: 'das Haus', letters: 'au', ipa: 'aʊ̯', like: 'house' },
+        ] },
+      { kind: 'laut', line: 'Sch is English sh. At the start of a word, st and sp begin with that sh too.',
+        rows: [
+          { term: 'die Schule', letters: '^sch', ipa: '^ˈʃ', like: 'shoe' },
+          { term: 'der Stuhl', letters: '^st', ipa: '^ʃt', like: 'fresh tea' },
+          { term: 'das Spiel', letters: '^sp', ipa: '^ʃp', like: 'fresh pea' },
+        ] },
+      { kind: 'laut', line: 'Ch usually makes one of two sounds. After a, o and u it scrapes at the back of the mouth. After most other letters it is soft, like a whispered h.',
+        rows: [
+          { term: 'acht', letters: 'ch', ipa: 'x', like: 'Scottish loch' },
+          { term: 'das Buch', letters: 'ch', ipa: 'x', like: 'Scottish loch' },
+          { term: 'ich', letters: 'ch', ipa: 'ç', like: 'the h of huge' },
+          { term: 'die Milch', letters: 'ch', ipa: 'ç', like: 'the h of huge' },
+        ] },
+      { kind: 'laut', line: 'For the dots, your lips do the work. Hold the English vowel and round them as if to whistle. Ä needs no rounding.',
+        rows: [
+          { term: 'müde', letters: 'ü', ipa: 'yː', like: 'see, lips round' },
+          { term: 'hören', letters: 'ö', ipa: 'øː', like: 'say, lips round' },
+          { term: 'spät', letters: 'ä', ipa: 'ɛː', like: 'bed, but longer' },
+        ] },
+      { kind: 'outro', line: 'Every card shows its sounds between two slashes, so you can check. Most German words put their weight on the first syllable.' },
+    ],
+  },
   {
     id: 'a1-artikel', title: 'Der, die, das', minutes: 2,
     beats: [

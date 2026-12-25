@@ -206,6 +206,7 @@ function render(beat: Beat, picked: number | undefined, onPick: (k: number) => v
     case 'chart': return <><Line>{beat.line}</Line><ChartBeat bars={beat.bars} de={beat.de} en={beat.en} /></>;
     case 'shift': return <><Line>{beat.line}</Line><ShiftBeat rule={beat.rule} terms={beat.terms} /></>;
     case 'suffix': return <><Line>{beat.line}</Line><SuffixBeat de={beat.de} en={beat.en} terms={beat.terms} /></>;
+    case 'laut': return <><Line>{beat.line}</Line><ul>{beat.rows.map((r, k) => <LautRow key={r.term} {...r} delay={0.12 * k} />)}</ul></>;
     case 'outro': return <OutroBeat line={beat.line} wordCount={wordCount} onStudy={onStudy} onDone={onDone} />;
   }
 }
@@ -777,6 +778,26 @@ function ShiftRow({ term, en, mark, delay }: { term: string; en?: string; mark?:
       <span className="text-dim text-center" aria-hidden>→</span>
       <motion.span {...b} className="headword text-xl font-bold min-w-0 break-words">
         {en ? <Marked text={en} source={mark?.[1]} /> : <span className="text-dim" aria-hidden>…</span>}
+      </motion.span>
+    </li>
+  );
+}
+
+/** A card, the letters in question, and the sound they make in its own IPA. */
+function LautRow({ term, letters, ipa, like, delay }: { term: string; letters: string; ipa: string; like: string; delay: number }) {
+  const w = cardByTerm(term);
+  const a = useIn(delay); const b = useIn(delay + 0.2);
+  if (!w?.ipa) return null;
+  const art = /^(der|die|das)\s+/i.exec(w.term)?.[1];
+  return (
+    <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2.5 border-b border-line last:border-0">
+      <motion.span {...a} lang="de" translate="no" className="headword text-xl font-bold">
+        {art && <span style={w.gender ? { color: genderColor(w.gender) } : undefined}>{art} </span>}
+        <Marked text={bare(w.term)} source={letters} flags="i" />
+      </motion.span>
+      <motion.span {...b} className="text-right">
+        <span className="block text-lg text-dim">/<Marked text={w.ipa} source={ipa} />/</span>
+        <span className="block text-sm">as in <b>{like}</b></span>
       </motion.span>
     </li>
   );
