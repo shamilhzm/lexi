@@ -82,15 +82,12 @@ export const TWO_PRESENTS: Record<string, string> = {
   schrecken: 'schreckst: the card is transitive *frighten*; *schrickst* is the intransitive *start*',
   bescheren: 'bescherst: *bring*; *beschirst* is the old strong verb *to shear*',
   bellen: 'bellst: *billst* is obsolete',
+  erschrecken: 'erschreckst: the card is transitive *frighten*; *erschrickst* is the intransitive *be frightened*',
 };
 
 /** Verbs the conjugator gets wrong for the card, waiting on `lib/conjugate.ts`.
  *  The fix that makes one right should delete its row; the test fails until it does. */
-export const CONJUGATOR_WRONG: Record<string, string> = {
-  // The card is glossed *to be frightened*: du erschrickst, er erschrak, ist
-  // erschrocken. The conjugator gives the transitive *frighten* (erschreckst).
-  erschrecken: 'gives the weak present of the transitive sense; the card says *to be frightened*',
-};
+export const CONJUGATOR_WRONG: Record<string, string> = {};
 
 /** The stem-vowel changes of a strong present, applied to one vowel at a time. */
 const VOWEL_SHIFTS: [RegExp, string][] = [[/a(?!u)/g, 'ä'], [/au/g, 'äu'], [/o/g, 'ö'], [/e/g, 'i'], [/e/g, 'ie']];

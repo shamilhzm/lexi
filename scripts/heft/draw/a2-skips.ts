@@ -9,7 +9,7 @@ export const { drawings, skips, notes } = c;
 const { skip } = c;
 
 // ---- Due to be merged into another card (BACKLOG, *Found while closing tier 1*, 1).
-skip('DOUBT', 'Carded twice and due to be merged; the merged card is judged then.', 'der Club', 'der Klub', 'die Disko', 'selbständig');
+skip('ABSTRACT', 'An association of people: a picture of it is a picture of its room or its badge.', 'der Club');
 
 // ---- The same picture as a word that has it. "→" names the word.
 const same = (has: string, ...words: string[]) => skip('DOUBT', `The same picture as ${has}, which has it.`, ...words);
