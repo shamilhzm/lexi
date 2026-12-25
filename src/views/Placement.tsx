@@ -182,7 +182,7 @@ export default function Placement({ onDone }: { onDone: () => void }) {
 
   return (
     <div className="w-full max-w-[520px] mx-auto">
-      <div className="flex items-center justify-between mb-3">
+      <div className="flex flex-wrap items-center justify-between gap-x-3 mb-3">
         <h1 className="display text-2xl sm:text-3xl">Placement test</h1>
         <button onClick={onDone} className="tap-hit text-xs text-dim hover:text-accent">skip</button>
       </div>
@@ -192,9 +192,9 @@ export default function Placement({ onDone }: { onDone: () => void }) {
       {/* The bar alone reads as empty on the first word, which makes a test with
           no stated length feel open-ended. The count is the reassurance: the test
           stops early when recognition drops, so this is a ceiling, not a quota. */}
-      <div className="flex items-baseline justify-between gap-2 mb-4">
-        <p className="text-2xs text-dim">Testing level {ALL_LEVELS[li]} · do you know this word?</p>
-        <p className="text-2xs text-dim font-mono tabular-nums flex-shrink-0">
+      <div className="flex flex-wrap items-baseline justify-between gap-x-2 mb-4">
+        <p className="grow basis-[8rem] min-w-0 text-2xs text-dim">Testing level {ALL_LEVELS[li]} · do you know this word?</p>
+        <p className="text-2xs text-dim font-mono tabular-nums">
           {qi + 1}/{PER_BATCH} · {totalAsked + 1} of {totalMax} max
         </p>
       </div>

@@ -73,19 +73,19 @@ export default function LevelProgress({ onStudy, onCourse }: {
           </button>
         </div>
       )}
-      <div className="flex gap-1.5">
+      <div className="flex gap-[min(0.375rem,6px)]">
         {stats.map((s, i) => {
           const active = focus.has(s.level);
           const kr = knownRatio(s);
           const pct = Math.round(kr * 100);
           return (
             <button key={s.level} onClick={() => focusUpTo(i)} title={`${s.known}/${s.count} known · ${s.learned} seen`}
-              className={`flex-1 rounded-md px-1 py-2 border transition-colors ${active ? 'border-accent bg-panel2' : 'border-line hover:border-dim'}`}>
-              <div className={`font-mono text-xs font-bold text-center ${active ? 'text-accent' : 'text-dim'}`}>{s.level}</div>
+              className={`flex-1 min-w-0 rounded-md px-[min(0.25rem,4px)] py-2 border transition-colors ${active ? 'border-accent bg-panel2' : 'border-line hover:border-dim'}`}>
+              <div className={`font-mono text-[length:min(0.8125rem,16px)] leading-[normal] font-bold text-center ${active ? 'text-accent' : 'text-dim'}`}>{s.level}</div>
               <div className="h-1.5 rounded-full bg-bg mt-1.5 overflow-hidden">
                 <div className="h-full transition-[width] duration-500" style={{ width: `${Math.max(pct, 2)}%`, background: heat(kr) }} />
               </div>
-              <div className="text-2xs text-dim text-center mt-1 font-mono">{pct}%</div>
+              <div className="text-[length:min(0.6875rem,14px)] leading-[normal] text-dim text-center mt-1 font-mono">{pct}%</div>
             </button>
           );
         })}
@@ -120,13 +120,13 @@ export default function LevelProgress({ onStudy, onCourse }: {
           <div className="flex gap-4 flex-wrap">
             {onCourse && (
               <button onClick={() => onCourse(edge)}
-                className="mt-2 inline-flex items-center gap-1 text-2xs text-accent hover:underline">
+                className="tap-hit mt-2 inline-flex items-center gap-1 text-2xs text-accent hover:underline">
                 The {edge} course <ChevronRight size={12} />
               </button>
             )}
             {onStudy && edgeStat.count > edgeStat.known && (
               <button onClick={() => { focusUpTo(edgeIdx); onStudy({ kind: 'all', name: `All ${edge}` }); }}
-                className="mt-2 inline-flex items-center gap-1 text-2xs text-accent hover:underline">
+                className="tap-hit mt-2 inline-flex items-center gap-1 text-2xs text-accent hover:underline">
                 Work through {edge} <ChevronRight size={12} />
               </button>
             )}
