@@ -11,6 +11,49 @@ it is already built.
 
 ---
 
+### 2026-12-25 · A person says the word: recordings for A2
+
+**Not live yet:** on the branch `voice/a2-recordings`, waiting for the owner's word. It holds
+production's `76ff899`.
+
+**Why.** The owner heard A1's recordings ("Sounds good"), put them live and said "Do A2 next".
+
+- **1,705 of A2's 1,779 word cards** play a person saying the word, on the same press and
+  under the same rules as A1's. With A1 that is 2,909 of 3,036. One speaker, Jeuwre, says
+  1,690 of the 1,705. The 74 that stay silent are mostly phrases and verbs with their
+  preposition.
+- **Four of A1's clips were somebody else.** German Wiktionary's page says a child speaks in
+  the main speaker's files for *Schule*, *Auto* and *Unterricht*, and the voice in the one for
+  *Hausaufgabe* is not theirs either. They have been live since `9b3512e`. All four now play
+  the main speaker. The pipeline drops a file the page marks as a child's, and the check lists
+  a clip pitched far from its speaker's others (LESSONS).
+- **Compared, not taken in the page's order.** For 82 words the speaker's other recordings
+  were fetched too, 85 files, to be measured against the card. The page had the two the wrong
+  way round for six: *zeugen*, *durstig*, *zweisprachig*, *salü*, *Operation* and *Star*.
+  Eighteen words play a recording that no page lists, found on Commons under the word itself.
+- **Silent though recorded.** *der Zirkus*'s recording says another word. *farbig*, *der
+  Trainer*, *der Snowboarder* and *der Teddybär* are said another way than their cards write,
+  and *der Schulranzen* has only a child's.
+- **54 cards changed their IPA**, each to a form German Wiktionary gives. Most were wrong:
+  *das Büfett* had the French ending, *die Sängerin* a [ɡ], *sexy* and *der Service* a [z] at
+  the start, *höchstens* no [s] before its *t*, and *sowieso* and *voraussichtlich* the wrong
+  stress. The others had an accepted form that their recording does not say, such as *der
+  Arbeitgeber*, *deshalb* and *alltäglich*.
+- **A sieve, not an ear.** `check.ts` asks which of the level's 1,697 pronunciations each clip
+  sounds most like. For 1,408 of the 1,705 it is the word's own, and for 1,638 that is in the
+  first ten. The least certain were looked at as spectrograms. A German speaker has still to
+  listen.
+- **Weight.** A2's clips are 11.7 MB, about 7 KB each, and its index is 23.5 KB compressed,
+  fetched when an A2 word is on screen. Nothing at boot changed. *Use Lexi offline* offers both
+  levels as one download, now 19 MB, and a phone that already holds A1's is told to refresh.
+  The budget for one level's clips rose from 10 to 12 MB (`scripts/budget.ts`).
+- **Seen on an iPhone 17e simulator:** an A2 word in the feed and in its entry, the speaker's
+  credit, and the refresh, which kept every file. At `accessibility-extra-large` the longest
+  pronunciation wraps inside its button and the offline card holds together.
+- **Left:** BACKLOG, *A human voice*.
+
+---
+
 ### 2026-12-25 · A2 is drawn, and the backlog's lanes are cleared
 
 **Live as `76ff899`** (2026-12-25, built 12:44:35Z). `main` was fast-forwarded from
