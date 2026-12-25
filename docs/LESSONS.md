@@ -3972,6 +3972,21 @@ The test beside it walked `public/data/` and could not see a chunk.
 `offline.test.ts` now reads every `import()` in `src/` and fails on one the pack does not
 fetch.
 
+## A class closed by one signature is closed only for that signature *(added 2026-12-25)*
+
+**Believed:** the sweep of 2026-12-14 had found every borrowed IPA, and `ipa-shared.test.ts`
+kept the class shut.
+**True:** it finds an IPA that two *cards* share. *profitieren von + D* (*Themengebiet*'s),
+*mintgrün* (*Wickelkleid*'s), *die Selbstfürsorge* (*Pflegeabhängigkeit*'s) and *das
+Kulturerbe* (no German word's) had borrowed from words that are not cards, so they stayed on
+main. A branch of 2026-11-21 had found and repaired all four by comparing each IPA with its
+own card's spelling, and that commit was never merged. And a page that lent its IPA often lent
+more: *die Klimagerechtigkeit* got its own IPA back and kept *zugute*'s definition and both
+its examples.
+**Rule:** before calling a class closed, write down what the check cannot see. When one field
+came from the wrong page, read every other field on the card. And look through the unmerged
+branches for the same finding before starting on it.
+
 ## A speaker's account is not one voice *(added 2026-12-25)*
 
 **Believed:** a file under the main speaker's name is the main speaker's voice, so a level

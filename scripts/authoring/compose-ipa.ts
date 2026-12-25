@@ -87,6 +87,11 @@ const SEGMENTS: Record<string, string[]> = {
   // pronunciation; de.wiktionary transcribes *Bundes* (the genitive of *Bund*) and
   // *Feiertag*.
   'voc:B1:der Bundesfeiertag':   ['Bundes', 'Feiertag'],
+  // 2026-12-25, three cards that carried another word's IPA: de.wiktionary has no page
+  // for any of them, and transcribes every part.
+  'voc:A2:mintgrün':             ['mint', 'grün'],
+  'voc:B1:das Kulturerbe':       ['Kultur', 'Erbe'],
+  'voc:B2:die Selbstfürsorge':   ['Selbst', 'Fürsorge'],
 };
 
 const arg = (n: string): string | undefined => {
