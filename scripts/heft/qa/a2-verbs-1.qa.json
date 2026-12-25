@@ -2,11 +2,11 @@
  "chunk": "a2-verbs-1",
  "words": {
   "voc:A2:reden": {
-   "status": "failed",
-   "sha": "c13ca439dc",
-   "bytes": 3539,
+   "status": "passed",
+   "sha": "ab66d96071",
+   "bytes": 3996,
    "pencil": "skin2",
-   "share": 0.49,
+   "share": 0.57,
    "tries": [
     {
      "sha": "9aff867a4c",
@@ -33,6 +33,19 @@
      "de": "erklären",
      "pass": false,
      "article": null
+    },
+    {
+     "sha": "ab66d96071",
+     "round": 3,
+     "date": "2026-12-25",
+     "en": "to talk",
+     "alt": [
+      "conversation",
+      "to tell"
+     ],
+     "de": "sprechen",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -53,9 +66,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows two people with raised fists and jagged angry bubbles, while B shows one person calmly speaking with a text bubble."
+    },
+    {
+     "with": "voc:A2:sich streiten",
+     "round": 3,
+     "sha": "ab66d96071",
+     "withSha": "1b62ee7a93",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people with raised fists, jagged angry bubbles and a lightning crack, while B shows two people calmly talking with a speech bubble."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:rufen": {
    "status": "passed",
@@ -138,6 +159,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows two people with raised fists and jagged angry bubbles, while B shows one person calmly speaking with a text bubble."
+    },
+    {
+     "with": "voc:A2:reden",
+     "round": 3,
+     "sha": "1b62ee7a93",
+     "withSha": "ab66d96071",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people with raised fists, jagged angry bubbles and a lightning crack, while B shows two people calmly talking with a speech bubble."
     }
    ]
   },

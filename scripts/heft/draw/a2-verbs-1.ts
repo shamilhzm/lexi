@@ -53,27 +53,27 @@ function bust(x: number, hy: number, skin: string, style: Style, hp: string, top
 // Talking and calling.
 
 {
-  // Talking: one person doing all of it, mouth open and a palm held out to explain,
-  // with one big speech bubble full of lines. Nobody answers.
+  // Talking: two heads close together, the left one's mouth open under the only speech
+  // bubble, the right one listening with mouth shut.
   const k = (q: Pt): Pt => [8 + (q[0] - 8) * 0.86, 194 + (q[1] - 194) * 0.86];
-  const HEAD = mapPath('M70 30 C96 30 112 50 112 70 L122 88 C124 92 120 94 114 94 L113 101 C110 103 104 104 98 105 C103 108 108 112 112 116 C112 124 106 130 96 128 L86 126 L88 142 L50 146 L48 118 C34 108 26 92 26 76 C26 50 46 30 70 30 Z', k);
-  const HAIR = mapPath('M26 82 C18 50 40 24 70 24 C96 24 112 38 113 62 C98 62 86 56 76 46 C72 62 62 68 54 70 C60 84 56 96 48 104 C38 102 30 94 26 82 Z', k);
-  const BODY = mapPath('M50 134 C26 138 10 158 8 194 H110 C108 164 100 144 86 136 C76 148 60 148 50 134 Z', k);
-  const BUBBLE = 'M130 14 H216 C226 14 232 20 232 30 V92 C232 102 226 108 216 108 H152 L112 118 L130 96 C122 94 118 88 118 80 V30 C118 20 122 14 130 14 Z';
-  const ARM = 'M62 160 L90 174 L132 146 L142 162 L98 188 C92 191 86 190 80 186 L52 176 Z';
-  const HAND = 'M132 146 C142 138 156 140 170 142 L186 134 C198 130 202 140 196 148 C188 158 170 168 156 168 C150 168 146 166 142 162 Z';
-  const THUMB = 'M144 143 C142 132 146 122 153 122 C160 124 156 136 157 143 Z';
-  const wave = (y: number, x1: number) => {
-    let w = d`M132 ${y}`;
-    for (let x = 132; x < x1; x += 14) w += d` C${x + 4} ${y - 6} ${x + 10} ${y + 6} ${x + 14} ${y}`;
+  const m = (q: Pt): Pt => { const [x, y] = k(q); return [240 - x, y]; };
+  const open = 'L113 101 C110 103 104 104 98 105 C103 108 108 112 112 116';
+  const shut = 'C116 104 111 105 111 108 C114 111 112 113 112 116';
+  const head = (mouth: string) => `M70 30 C96 30 112 50 112 70 L122 88 C124 92 120 94 114 94 ${mouth} C112 124 106 130 96 128 L86 126 L88 142 L50 146 L48 118 C34 108 26 92 26 76 C26 50 46 30 70 30 Z`;
+  const HAIR = 'M26 82 C18 50 40 24 70 24 C96 24 112 38 113 62 C98 62 86 56 76 46 C72 62 62 68 54 70 C60 84 56 96 48 104 C38 102 30 94 26 82 Z';
+  const BODY = 'M50 134 C26 138 10 158 8 194 H110 C108 164 100 144 86 136 C76 148 60 148 50 134 Z';
+  const A = { head: mapPath(head(open), k), hair: mapPath(HAIR, k), body: mapPath(BODY, k) };
+  const B = { head: mapPath(head(shut), m), hair: mapPath(HAIR, m), body: mapPath(BODY, m) };
+  const BUBBLE = 'M66 8 H166 C176 8 182 14 182 24 V34 C182 44 176 50 166 50 H134 L110 92 L112 50 H66 C56 50 50 44 50 34 V24 C50 14 56 8 66 8 Z';
+  const wave = (y: number) => {
+    let w = d`M66 ${y}`;
+    for (let x = 66; x < 164; x += 14) w += d` C${x + 4} ${y - 6} ${x + 10} ${y + 6} ${x + 14} ${y}`;
     return w;
   };
   draw('reden', picture(
-    pen(paper(BODY), paper(HEAD)),
-    pencil(path(BODY, { fill: P.sky }), path(HEAD, { fill: P.skin2 }), path(HAIR, { fill: P.brown })),
-    pen(path(BODY), path(HEAD), path(HAIR), paper(BUBBLE), thin(`${wave(34, 210)} ${wave(52, 214)} ${wave(70, 206)} ${wave(88, 176)}`, 2.4), paper(ARM), paper(THUMB), paper(HAND)),
-    pencil(path(ARM, { fill: P.sky }), path(THUMB, { fill: P.skin2 }), path(HAND, { fill: P.skin2 })),
-    pen(path(ARM), path(THUMB), path(HAND), thin('M170 150 L194 141 M168 158 L188 151', 1.8)),
+    pen(paper(A.body), paper(A.head), paper(B.body), paper(B.head)),
+    pencil(path(A.body, { fill: P.sky }), path(`${A.head} ${B.head}`, { fill: P.skin2 }), path(`${A.hair} ${B.hair}`, { fill: P.brown })),
+    pen(path(A.body), path(A.head), path(A.hair), path(B.body), path(B.head), path(B.hair), paper(BUBBLE), thin(`${wave(22)} ${wave(37)}`, 2.4)),
   ));
 }
 

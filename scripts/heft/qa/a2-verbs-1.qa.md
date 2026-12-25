@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-verbs-1.answers.json and a2-verbs-1.accept.json. Do not edit by hand. -->
 
-26 drawn · **25 passed** · 1 failed · 0 untested · 0 skipped · 2 of them on a later drawing
+26 drawn · **26 passed** · 0 failed · 0 untested · 0 skipped · 3 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -12,9 +12,9 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✗ | reden | to explain · erklären | – | 2 | sich streiten ✓ sure | skin2 49% | 3539 |
+| ✓ | reden | to talk · sprechen | – | 3 | sich streiten ✓ sure | skin2 57% | 3996 |
 | ✓ | rufen | to shout · rufen | – | 1 | singen ✓ sure; singen ✓ sure | skin3 53% | 2600 |
-| ✓ | sich streiten | argument · der Streit | – | 1 | reden ✓ sure; reden ✓ sure | skin3 42% | 3779 |
+| ✓ | sich streiten | argument · der Streit | – | 1 | reden ✓ sure; reden ✓ sure; reden ✓ sure | skin3 42% | 3779 |
 | ✓ | sich beeilen | to hurry · sich beeilen | – | 1 | laufen ✓ sure | brown 62% | 2754 |
 | ✓ | verstecken | to hide · sich verstecken | – | 1 | – | brown 54% | 3471 |
 | ✓ | stoppen | to stop · anhalten | – | 2 | – | brown 65% | 3907 |
@@ -39,13 +39,9 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Rolle | roll of tape · das Klebeband | ✗ das | 1 | – | camel 96% | 1321 |
 | ✓ | der Alarm | alarm · der Alarm | ✓ | 1 | – | brick 57% | 1292 |
 
-## Open
-
-- **reden** (failed): redraw it.
-
 ## Redrawn after a blind failure
 
-- **reden**: round 1, drawing 9aff867a4c: “conversation” · das Gespräch ✗ → round 2, drawing c13ca439dc: “to explain” · erklären ✗.
+- **reden**: round 1, drawing 9aff867a4c: “conversation” · das Gespräch ✗ → round 2, drawing c13ca439dc: “to explain” · erklären ✗ → round 3, drawing ab66d96071: “to talk” · sprechen ✓.
 - **stoppen**: round 1, drawing 86c21b69fa: “hand” · die Hand ✗ → round 2, drawing be97cdf217: “to stop” · anhalten ✓.
 - **aufheben**: round 1, drawing 1fcbbfcf75: “to lift” · heben ✗ → round 2, drawing dbdbcdf6ec: “to pick up” · aufheben ✓.
 
