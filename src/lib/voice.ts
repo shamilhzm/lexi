@@ -16,7 +16,7 @@
 import { audioContext, audioSession, dropAudioContext } from './sound.ts';
 
 /** The levels with recordings. `voice-clips.test.ts` holds this to what is in `public/data/voice`. */
-export const VOICE_LEVELS: readonly string[] = ['A1'];
+export const VOICE_LEVELS: readonly string[] = ['A1', 'A2'];
 
 export interface Recording {
   clip: string;

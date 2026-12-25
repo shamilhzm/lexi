@@ -71,6 +71,9 @@ export interface VoiceRow {
   bytes: number;
   /** The other ways the page says the word is pronounced, for check.ts to compare with. */
   others?: string[];
+  /** The same speaker's other recordings of the word. check.ts asks whether one of them says
+   *  the card's pronunciation better, because the page's order is not always right. */
+  rivals?: { file: string; sha1: string; bytes: number }[];
 }
 
 /** The licences a recording may carry, and where each one is written. An allow-list, as

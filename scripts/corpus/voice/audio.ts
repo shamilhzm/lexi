@@ -56,6 +56,22 @@ export const levels = (s: Float32Array): number[] => {
   }
   return out;
 };
+/** The middle pitch of a clip in Hz, 0 where nothing is voiced: how often the wave repeats in
+ *  40 ms, asked at 6 kHz. The first strong repeat counts, so an octave below is not taken for it. */
+export function pitch(x: Float32Array): number {
+  const D = 4; const R = RATE / D; const W = Math.round(0.04 * R); const lo = Math.floor(R / 420); const hi = Math.ceil(R / 60);
+  const y = Float64Array.from({ length: Math.floor(x.length / D) }, (_, i) => (x[D * i] + x[D * i + 1] + x[D * i + 2] + x[D * i + 3]) / D);
+  const hz: number[] = [];
+  for (let c = 0; c + W + hi <= y.length; c += R / 100) {
+    let power = 0; for (let i = 0; i < W; i++) power += y[c + i] ** 2;
+    if (power / W < 0.0012) continue;
+    const r = Array.from({ length: hi - lo + 1 }, (_, k) => { let s = 0; let e = 0; for (let i = 0; i < W; i++) { const v = y[c + i + lo + k]; s += y[c + i] * v; e += v * v; } return s / Math.sqrt(power * e + 1e-12); });
+    const top = Math.max(...r); if (top < 0.75) continue;
+    const k = r.findIndex((v, i) => i > 0 && i < r.length - 1 && v > 0.9 * top && v >= r[i - 1] && v >= r[i + 1]);
+    hz.push(R / (lo + (k < 0 ? r.indexOf(top) : k)));
+  }
+  return hz.length ? quantile(hz, 0.5) : 0;
+}
 const quantile = (xs: number[], q: number) => { const s = [...xs].sort((a, b) => a - b); return s[Math.min(s.length - 1, Math.max(0, Math.floor(q * s.length)))] ?? -120; };
 
 export interface Speech {

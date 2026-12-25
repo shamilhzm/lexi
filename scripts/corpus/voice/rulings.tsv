@@ -11,7 +11,7 @@ voc:A1:der Neffe	De-Neffe2.ogg	the main speaker's own recording, which German Wi
 voc:A1:die Website	De-Website.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
 voc:A1:nein	De-nein2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
 voc:A1:noch	De-noch2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
-voc:A1:weit	De-weit2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:weit	De-weit2.ogg	the main speaker's own; the page has an empty line of recordings before the one that lists it, and the word has one pronunciation there
 voc:A1:gleich	De-gleich2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
 voc:A1:mal	De-mal2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
 voc:A1:deutsch	De-deutsch.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
@@ -33,3 +33,39 @@ voc:A1:das Training	-	the one recording says the page's third pronunciation, [ˈ
 voc:A1:erst	-	the one recording of the standard language says the page's second pronunciation, [ɛʁst], with the open vowel of *Herbst*; the card has the first, [eːɐ̯st]
 voc:A1:der Cent	De-Cent.ogg	the page puts it beside [t͡sɛnt], but it says [sɛnt], which the page also gives: its first noise swells like the one of *Sofa*, where every [t͡s] word starts at once. The card now writes [sɛnt]
 voc:A1:der Orangensaft	De-Orangensaft.ogg	the page has the two recordings the wrong way round: this one keeps the card's nasal vowel up to the [ʒ], and De-Orangensaft2.ogg closes it with an [ŋ]
+voc:A1:die Hausaufgabe	De-Hausaufgabe2.ogg	the page's first recording is not the main speaker's voice, though it is under that name and has no note: its pitch ends near 190 Hz, where the speaker's own words end between 75 and 110
+voc:A2:zeugen	De-zeugen.ogg	the page has the two recordings the wrong way round: this one has the card's vowel between the [ɡ] and the [n], and De-zeugen2.ogg goes from the closure straight into the nasal
+voc:A2:durstig	De-durstig.ogg	the page has the two recordings the wrong way round: this one ends in the card's [ç], and De-durstig2.ogg in a closure and a burst
+voc:A2:zweisprachig	De-zweisprachig.ogg	the page has the two recordings the wrong way round: this one ends in the card's [ç], and De-zweisprachig2.ogg in a closure and a burst
+voc:A2:salü	De-salü.ogg	the page has the two recordings the wrong way round: this one is stressed on the first syllable, as the card is, and De-salü2.ogg on the second
+voc:A2:die Operation	De-Operation2.ogg	the page has the two recordings the wrong way round: this one begins with the card's closed [o], and De-Operation.ogg with the open vowel of *offen*
+voc:A2:na	De-na.ogg	the page has a short and a long one, and the card writes both; this is the short one, which its sentences have (*Na gut!*, *Na toll!*)
+voc:A2:sich unterhalten	De-unterhalten2.ogg	the page has two verbs; this is the main speaker's recording of the inseparable one, which is the card
+voc:A2:farbig	-	the one recording of the standard language ends in [k]: a closure and a burst, where the card writes [ç]
+voc:A2:der Trainer	-	the one recording says the page's third pronunciation, [ˈtʁɛɪ̯nɐ], with a gliding vowel; the card has the first, [ˈtʁɛːnɐ]
+voc:A2:der Azubi	De-Azubi2.ogg	stressed on the first syllable, with a vowel as short as the one of *Akku*: the page's third pronunciation, which is the card's. De-Azubi.ogg is its first, stressed on the second syllable
+voc:A2:der Snowboarder	-	the one recording says the page's fourth pronunciation, [ˈsnoʊˌbɔːdɐ], with a gliding vowel; the card has the first, with a German [oː]
+voc:A1:die Schule	De-schule.ogg	the page has a child's recording and an Austrian one; this is the main speaker's of the verb form *schule*, which sounds the same
+voc:A2:der Gipfel	De-gipfel.ogg	the page's first recording is not the main speaker's voice, though it is under that name; this is their recording of the verb form *gipfel*, which sounds the same
+voc:A2:der Star	De-Star2.ogg	the page has the celebrity's two recordings the wrong way round: this one begins with the card's [s], and De-Star.ogg, which is the bird's too, with [ʃ]
+voc:A2:die Parkmöglichkeit	De-Parkmöglichkeit.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Auslandserfahrung	De-Auslandserfahrung.ogg	on no page: the main speaker's own recording of the word
+voc:A2:das Bankgeschäft	De-Bankgeschäft.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Semesterbeitrag	De-Semesterbeitrag.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Versichertenkarte	De-Versichertenkarte.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Originalschauplatz	De-Originalschauplatz.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Gleitzeit	De-Gleitzeit.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Fortbildungskurs	De-Fortbildungskurs.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Fahrtkosten	De-Fahrtkosten.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Reisepartner	De-Reisepartner.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Städtereise	De-Städtereise.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Stellplatz	De-Stellplatz.ogg	on no page: the main speaker's own recording of the word
+voc:A2:ein Problem lösen	De-ein Problem lösen.ogg	on no page: the main speaker's own recording of the word
+voc:A2:unpraktisch	De-unpraktisch.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Verkehrsnachricht	De-Verkehrsnachricht.ogg	on no page: the main speaker's own recording of the word
+voc:A2:die Lebensstation	De-Lebensstation.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Teilzeitjob	De-Teilzeitjob.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Teddybär	-	the page has a child's recording and the main speaker's, both under its second pronunciation, [ˈtɛdiˌbeːɐ̯]; the card has the first, with the [ɛː] of *Bär*
+voc:A2:die Pommes	De-Pommes.ogg	on no page: the main speaker's own recording of the word
+voc:A2:der Staubsauger	De-Staubsauger2.ogg	the page's first recording is not the main speaker's voice, though it is under that name and has no note: it falls from 330 Hz to 190 and stays there
+voc:A2:der Zirkus	-	the page has a child's recording, and a second that says another word: it has no [t͡s], no [k] and no [s] in it

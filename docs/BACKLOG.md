@@ -53,7 +53,7 @@
 >
 > 1. **Listening is outside Lexi.** The timetable points at free sources and trusts a tick.
 >    It is the largest hole in a year to C2, and it waits for a voice for sentences
->    (refusal *A closed voice*). The A1 recordings are the first step (*A human voice* below).
+>    (refusal *A closed voice*). The A1 and A2 recordings are the first step (*A human voice* below).
 > 2. **Easy running German at A1 and A2.** The library starts to be readable at B2; below
 >    that there are only the chapters. Needs texts written or found under an open licence,
 >    held to a level by the same check as the chapters.
@@ -121,39 +121,51 @@
 >
 > ## A human voice — open work *(2026-12-22)*
 >
-> *A press plays a person saying the word, at A1 (VISION, *A human voice for single words*;
-> CHANGELOG 2026-12-25). Built on the branch `voice/a1-recordings`.*
+> *A press plays a person saying the word, at A1 and A2 (VISION, *A human voice for single
+> words*; CHANGELOG 2026-12-25).*
 >
-> 1. ~~**Owner: ship or hold.**~~ ✅ Put live 2026-12-25 on the owner's word, before the
->    listening in item 3, which stays open.
-> 2. **Owner, on your own iPhone, with your own ears.** Is the sound good enough to learn
->    from? Is a word heard with the ring switch on silent, does music you are playing pause
->    and come back, and does the first press after a night in the background still speak?
->    A simulator answers none of the four. · S · 📱
-> 3. **A German speaker listens to all of A1**, clip against card. `corpus:voice:check`
+> 1. ~~**Owner: ship or hold.**~~ ✅ Both levels put live 2026-12-25 on the owner's word, before
+>    the listening in item 3, which stays open.
+> 2. **Owner, on your own iPhone.** The sound itself is settled (*Sounds good*, 2026-12-25).
+>    Is a word heard with the ring switch on silent, does music you are playing pause and come
+>    back, and does the first press after a night in the background still speak? A simulator
+>    answers none of the three. · S · 📱
+> 3. **A German speaker listens to all of A1 and A2**, clip against card. `corpus:voice:check`
 >    lists the clips that sound least like their word; it is a sieve, not an ear. Start with
->    *der Kaffee*, whose last vowel measures like the one of *Lampe*, and with *der Kilometer*
->    and *die Kaffeemaschine*, whose stress measures between two accepted places. · S
-> 4. **A2, then B1 to C2**, with the four commands in `scripts/corpus/README.md`. With Lexi's
->    repository named (`--contact`) recordings come at about 45 a minute, and without it at
->    about one. The owner allowed it for A1 only (2026-12-25). Fetch every numbered file of a
->    word with several pronunciations and let `check` choose, because the page's order was
->    wrong for one word in A1. · M a level
+>    *der Kaffee*, whose last vowel measures like the one of *Lampe*, and with *der Kilometer*,
+>    *die Kaffeemaschine* and *die Kaffeetasse*, whose stress measures between two accepted
+>    places. Then *reinschreiben* and *das Anschreiben*, whose end measures nearer to [m]
+>    than to [n], and *großartig*, whose *a* measures between long and short. · M
+> 4. **B1, then B2 to C2**, with the four commands in `scripts/corpus/README.md`. Each level is
+>    its own yes: the owner has allowed naming Lexi's repository to Wikimedia (`--contact`) for
+>    A1 and A2 only (2026-12-25), and without it recordings come at about one a minute. B1 has
+>    3,141 word cards. Before it, *Use Lexi offline* needs a button a level: A1 and A2 are
+>    19 MB together. · M a level
 > 5. **Owner: a drill that starts from the sound.** Hear a word, then pick its picture, its
 >    spelling or its meaning. It tests a property of the word, so *A drill tests a property
 >    of the word* admits it, but *A human voice* leaves it to a ruling of its own. · M
 > 6. **Owner: sentences.** They need a model (LOCAL-AI.md, decision 1). The next step is one
 >    level rendered with Thorsten-Voice VITS, and a German speaker's verdict on it. · M
-> 7. **The A1 cards that stay silent** are nearly all phrases nobody has recorded (*Es
->    regnet.*, *Viel Spaß!*, *Klavier spielen*). *ledig*, *das Training* and *erst* have one
->    recording each, and it says another pronunciation than the card (`rulings.tsv`). A
->    volunteer could record them all for Commons, where every dictionary would gain them. · S
+> 7. **The cards that stay silent**, 53 at A1 and 74 at A2, are nearly all phrases nobody has
+>    recorded (*Es regnet.*, *Klavier spielen*, *sich freuen auf + A*). *ledig*, *das Training*
+>    and *erst* at A1, and *farbig*, *der Trainer*, *der Snowboarder*, *der Teddybär* and *der
+>    Zirkus* at A2, have a recording that says something else than the card (`rulings.tsv`). *der
+>    Schulranzen* has only a child's. A volunteer could record them all for Commons, where every
+>    dictionary would gain them. · S
 > 8. **`legal.html` credits FrequencyWords as "(MIT)"**, while ATTRIBUTIONS, LICENSE-DATA
 >    and NOTICE say CC BY-SA 4.0. Found while adding the speakers' credits. · XS
 > 9. **An example with a very long word widens the entry** at an iOS accessibility text size,
 >    and the page then scrolls sideways (*die Staatsangehörigkeit*, iPhone SE,
 >    `accessibility-extra-large`). The headword is hyphenated and the examples are not. Found
 >    while driving the play button there. · XS
+> 10. **Owner: A1's other recordings, one small download.** A2's were each compared with the
+>    speaker's other recording of the word, and A1's were not: 79 cards have one. Four silent
+>    A1 cards (*der Hochschulsport*, *der Rathausplatz*, *die Herrenhose*, *die Sommermode*) have
+>    a recording by the main speaker that no page lists. `pick --level=A1` names them all. · S
+> 11. **An address opened over a word link stays behind it.** `App.tsx` opens a word's entry when
+>    the address names one and never closes it when the next address does not. Seen going from
+>    a word's address to Settings'. The Mac app's reminder and widget open Üben by the same
+>    route, so a word left open from Spotlight should cover the session. · XS
 >
 > ---
 >

@@ -61,7 +61,7 @@ starting from zero, use it beside a course, not instead of one.
   self-assessed on the examiners' grids. Nothing there touches your schedule. Lexi is
   not affiliated with either board, and every text is written for Lexi.
 - **A person's voice, or none.** Press a word and hear somebody say it: volunteers'
-  recordings from Wikimedia Commons, each credited, for A1 so far. No model speaks here
+  recordings from Wikimedia Commons, each credited, for A1 and A2 so far. No model speaks here
   until an open-source German voice exists, and Lexi never opens the microphone. So the
   practice papers are sat without Hören, and the result says so.
 - **Your German, as a sky.** Every word Lexi teaches is a star, the commonest at the

@@ -12,14 +12,20 @@
 //
 // Where German Wiktionary gives a word several pronunciations, the clip is also asked which
 // of them it sounds like, and one that prefers another than the card's is listed: pick.ts
-// paired those by the order of the page, and this is the second opinion.
+// paired those by the order of the page, and this is the second opinion. Where the speaker
+// recorded the word more than once, their other recordings are asked too, and one that fits
+// the card better than the chosen one is listed: the page had them the wrong way round.
+//
+// Last, whose voice is it? One account can upload more than one, a child's among them, so the
+// clips whose pitch is far from their speaker's own are listed too.
 //
 // It is a sieve, not an ear. It cannot hear an accent or a poor microphone.
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { PATHS } from '../config.ts';
 import { loadCorpus, readJSON } from '../lib.ts';
-import { RATE, decode, pool } from './audio.ts';
+import { RATE, cut, decode, pitch, pool } from './audio.ts';
+import { originalPath } from './fetch.ts';
 import { VOICE, opt, type VoiceRow } from './lib.ts';
 
 // ---- the sounds of a card's IPA ----------------------------------------------------
@@ -110,7 +116,30 @@ function align(seq: Float64Array[], score: Float64Array, S: number, path?: Int32
   return best[end] / T;
 }
 
-interface Item { id: string; term: string; ph: string[]; f: Float64Array[]; others?: { ipa: string; ph: string[] }[] }
+/** The same walk when only its cost is wanted, over costs that are never below nothing: it
+ *  gives up once no way through can stay under `limit`, so a word unlike the clip is cheap. */
+function walk(table: Float64Array, width: number, st: number[], T: number, limit: number): number {
+  const S = st.length; const best = new Float64Array(S).fill(Infinity);
+  best[0] = table[st[0]]; if (S > 1) best[1] = table[st[1]];
+  for (let t = 1; t < T; t++) {
+    let least = Infinity;
+    for (let s = S - 1; s >= 0; s--) {
+      let b = best[s];
+      if (s > 0 && best[s - 1] < b) b = best[s - 1];
+      if (s > 1 && best[s - 2] + 6 < b) b = best[s - 2] + 6;
+      best[s] = b + table[t * width + st[s]];
+      if (best[s] < least) least = best[s];
+    }
+    if (least > limit) return Infinity;
+  }
+  return Math.min(best[S - 1], best[S - 2] ?? Infinity);
+}
+
+interface Item {
+  id: string; term: string; ph: string[]; f: Float64Array[]; others?: { ipa: string; ph: string[] }[];
+  /** The speaker's recordings of the word, straight from the originals: the chosen one first. */
+  takes?: { file: string; f: Float64Array[] }[];
+}
 function train(items: Item[], rounds = 12): Map<string, State> {
   let model = new Map<string, State>();
   for (let r = 0; r <= rounds; r++) {
@@ -139,22 +168,44 @@ function train(items: Item[], rounds = 12): Map<string, State> {
   return model;
 }
 
-export interface Heard { id: string; term: string; place: number; own: number; best: number; like: string; others: { ipa: string; by: number }[] }
+export interface Heard {
+  id: string; term: string; place: number; own: number; best: number; like: string; others: { ipa: string; by: number }[];
+  /** How much better the card's pronunciation fits each take than the nearest other one. */
+  takes: { file: string; by: number }[];
+}
 /** For each clip, how many of the level's words it sounds more like than its own. */
 export function listen(items: Item[], against: { term: string; ph: string[] }[]): Heard[] {
   const model = train(items); const keys = [...model.keys()]; const at = new Map(keys.map((k, i) => [k, i])); const M = keys.map((k) => model.get(k)!);
   const seqs = [...new Map(against.map((a) => [a.ph.join(' '), a])).values()].map((a) => ({ term: a.term, key: a.ph.join(' '), st: states(a.ph).map((k) => at.get(k) ?? -1) })).filter((s) => !s.st.includes(-1));
+  const hear = (seq: Float64Array[]) => {
+    const T = seq.length; const W = M.length; const table = new Float64Array(T * W); let floor = 0;
+    // Every frame is counted from its best-fitting state, which leaves the differences as they are.
+    seq.forEach((f, t) => {
+      let least = Infinity;
+      for (let k = 0; k < W; k++) { const c = cost(M[k], f); table[t * W + k] = c; if (c < least) least = c; }
+      for (let k = 0; k < W; k++) table[t * W + k] -= least;
+      floor += least;
+    });
+    return (st: number[], limit = Infinity) => (walk(table, W, st, T, limit * T - floor) + floor) / T;
+  };
   return items.map((it) => {
-    const T = it.f.length; const table = new Float64Array(T * M.length);
-    it.f.forEach((f, t) => M.forEach((m, k) => { table[t * M.length + k] = cost(m, f); }));
-    const scoreOf = (st: number[]) => { const S = st.length; const sc = new Float64Array(T * S); for (let t = 0; t < T; t++) for (let s = 0; s < S; s++) sc[t * S + s] = table[t * M.length + st[s]]; return align(it.f, sc, S); };
-    const own = scoreOf(states(it.ph).map((k) => at.get(k)!)); const key = it.ph.join(' ');
+    const scoreOf = hear(it.f); const mine = states(it.ph).map((k) => at.get(k)!);
+    const own = scoreOf(mine); const key = it.ph.join(' ');
     let place = 1; let best = own; let like = it.term;
-    for (const s of seqs) { if (s.key === key || Math.abs(s.st.length - 2 - it.ph.length * 3) > 18) continue; const c = scoreOf(s.st); if (c < own) place++; if (c < best) { best = c; like = s.term; } }
+    for (const s of seqs) { if (s.key === key || Math.abs(s.st.length - 2 - it.ph.length * 3) > 18) continue; const c = scoreOf(s.st, own); if (c < own) place++; if (c < best) { best = c; like = s.term; } }
     // How much better the card's own pronunciation fits than each other one (below nothing: worse).
-    const others = (it.others ?? []).filter((o) => o.ph.join(' ') !== key).flatMap((o) => { const st = states(o.ph).map((k) => at.get(k) ?? -1); return st.includes(-1) ? [] : [{ ipa: o.ipa, by: scoreOf(st) - own }]; });
-    return { id: it.id, term: it.term, place, own, best, like, others };
+    const else_ = (it.others ?? []).filter((o) => o.ph.join(' ') !== key).map((o) => ({ ipa: o.ipa, st: states(o.ph).map((k) => at.get(k) ?? -1) })).filter((o) => !o.st.includes(-1));
+    const others = else_.map((o) => ({ ipa: o.ipa, by: scoreOf(o.st) - own }));
+    const takes = else_.length ? (it.takes ?? []).map((t) => { const s = hear(t.f); return { file: t.file, by: Math.min(...else_.map((o) => s(o.st))) - s(mine) }; }) : [];
+    return { id: it.id, term: it.term, place, own, best, like, others, takes };
   });
+}
+
+/** The clips pitched far from their speaker's middle one. A question or an exclamation can be
+ *  as high as a child, so these are to be looked at, not thrown out. */
+export function otherVoices<T extends { by: string; hz: number }>(clips: T[]): (T & { usual: number })[] {
+  const usual = new Map([...new Set(clips.map((c) => c.by))].map((by) => { const hz = clips.filter((c) => c.by === by && c.hz).map((c) => c.hz).sort((a, b) => a - b); return [by, hz[hz.length >> 1] ?? 0] as const; }));
+  return clips.map((c) => ({ ...c, usual: usual.get(c.by)! })).filter((c) => c.hz && (c.hz > 1.8 * c.usual || c.hz < 0.6 * c.usual)).sort((a, b) => b.hz / b.usual - a.hz / a.usual);
 }
 
 if (process.argv[1] === import.meta.filename) {
@@ -166,7 +217,10 @@ if (process.argv[1] === import.meta.filename) {
   const items = (await pool(Object.entries(clips), async ([id, [name]]) => {
     const c = cards.get(id); const file = join(dir, `${name}.mp3`);
     if (!c?.ipa || !existsSync(file)) return [];
-    return [{ id, term: c.term, ph: phones(c.ipa), f: features(await decode(file)), others: rows[id]?.others?.map((ipa) => ({ ipa, ph: phones(ipa) })) }];
+    const r = rows[id]; const takes: Item['takes'] = [];
+    for (const t of r?.rivals ? [r, ...r.rivals] : []) if (existsSync(originalPath(t))) takes.push({ file: t.file, f: features(cut(await decode(originalPath(t))).samples) });
+    const x = await decode(file);
+    return [{ id, term: c.term, by: r?.by ?? '', hz: pitch(x), ph: phones(c.ipa), f: features(x), others: r?.others?.map((ipa) => ({ ipa, ph: phones(ipa) })), takes }];
   })).flat();
   const heard = listen(items, items).sort((a, b) => b.place - a.place || (b.own - b.best) - (a.own - a.best));
   const within = (n: number) => heard.filter((h) => h.place <= n).length;
@@ -176,5 +230,13 @@ if (process.argv[1] === import.meta.filename) {
   const both = heard.filter((h) => h.others.length);
   const doubt = both.filter((h) => h.others.some((o) => o.by < 0)).sort((a, b) => Math.min(...a.others.map((o) => o.by)) - Math.min(...b.others.map((o) => o.by)));
   console.log(`\nwords with several pronunciations: ${both.length}; the clip prefers another than the card's: ${doubt.length}`);
-  for (const h of doubt) console.log(`  ${h.term} [${cards.get(h.id)!.ipa}] (${rows[h.id].file})  ${h.others.map((o) => `${o.ipa} ${o.by >= 0 ? '+' : ''}${o.by.toFixed(2)}`).join(', ')}`);
+  const signed = (n: number) => `${n >= 0 ? '+' : ''}${n.toFixed(2)}`;
+  for (const h of doubt) console.log(`  ${h.term} [${cards.get(h.id)!.ipa}] (${rows[h.id].file})  ${h.others.map((o) => `${o.ipa} ${signed(o.by)}`).join(', ')}`);
+  const several = heard.filter((h) => h.takes.length > 1);
+  const swap = several.filter((h) => h.takes.slice(1).some((t) => t.by > h.takes[0].by));
+  console.log(`\nwords this speaker recorded more than once: ${several.length}; another recording fits the card better: ${swap.length}`);
+  for (const h of swap) console.log(`  ${h.term} [${cards.get(h.id)!.ipa}], not ${rows[h.id].others!.join(', ')}:  ${h.takes.map((t) => `${t.file} ${signed(t.by)}`).join(' · ')}`);
+  const strange = otherVoices(items);
+  console.log(`\npitched far from their speaker's other clips: ${strange.length}`);
+  for (const s of strange) console.log(`  ${s.term} (${rows[s.id].file}, ${s.by})  ${s.hz.toFixed(0)} Hz, usually ${s.usual.toFixed(0)}`);
 }

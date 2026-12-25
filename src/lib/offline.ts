@@ -53,8 +53,9 @@ const BOOKS = [
   'landarzt', 'maerchen', 'prozess', 'psychoanalyse', 'regentrude', 'relativitaet',
   'schimmelreiter', 'tonio', 'urteil', 'venedig', 'verwandlung',
 ] as const;
-/** What the recordings weigh, for the button. */
-export const VOICE_MB = 7;
+/** What the recordings weigh, for the button, and whose words they are. */
+export const VOICE_MB = 19;
+export { VOICE_LEVELS };
 const KEY = 'lexi.offline.v1';
 
 /** The data URLs a complete offline copy needs beyond the boot set. Pure, so the
