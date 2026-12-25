@@ -13,7 +13,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import { motion, useMotionValue, useTransform, useReducedMotion, animate } from 'motion/react';
 import { ArrowLeft, Check, X, Undo2, SkipForward, Flag, Share2, ClipboardList } from 'lucide-react';
 import { shareProgress } from '../lib/sharecard.ts';
-import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday, introducedToday, planGoal, levelUp } from '../store.ts';
+import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday, introducedToday, planGoal, levelUp, goal, reviewLog } from '../store.ts';
 import { haptic, fmt } from '../lib/ui.ts';
 import { buildMixedSession, loadSession, saveSession, withRetry, estimateMinutes, SESSION_CEILING, type SessionItem } from '../session.ts';
 import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
@@ -528,6 +528,7 @@ export default function Review({ target, onDone, onPick, onKurs, onPlan, onMore,
     // A unit's own session ends on the course too: it is where the learner came from,
     // and the band shows the unit's ring moving.
     onMore={kurs ? onMore : undefined}
+    onPlan={kurs ? onPlan : undefined}
     onKurs={kurs ?? (target.kind === 'custom' && target.course && !firstRun ? onKurs : undefined)} />;
 
   const card = item.word;
@@ -1251,10 +1252,11 @@ function StatusPip({ id }: { id: string }) {
   );
 }
 
-function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk, minedCount, comeback, firstRun, weakest, composition, met, onDone, onPick, onKurs, onMore, onProfile, onPlacement }:
+function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk, minedCount, comeback, firstRun, weakest, composition, met, onDone, onPick, onKurs, onMore, onPlan, onProfile, onPlacement }:
   { done: number; newLearned: number; retrieved: number; retrievedOk: number; drills: number; drillsOk: number; minedCount: number; comeback: { term: string; lapses: number } | null; firstRun: boolean; weakest?: string;
     composition?: RecapData['composition']; met: Word[]; onDone: () => void; onPick: () => void;
     onMore?: () => void;
+    onPlan?: () => void;
     /** The course's next unit, offered once the day's work is done. */
     onKurs?: (level?: CEFR, unit?: string) => void;
     onProfile: () => void;
@@ -1286,6 +1288,9 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
   const [finished] = useState(() => checkCompletions());
   const up = useLevelUp();
   const [due] = useState(() => (onMore ? buildBriefing().dueTotal : 0));
+  // Asked in the first two weeks, to a learner who has a level and no goal, and then
+  // never again: *Plan* is one tap away in the switch.
+  const askPlan = !!onPlan && !firstRun && !!placementLevel() && !goal() && Object.keys(reviewLog()).length <= 14;
   return (
     <div className="grid place-items-center min-h-[440px]">
       {/* `reviewed` is retrievals, not "items you got through": with the recall tile
@@ -1345,6 +1350,12 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
               skips the words you already know.
             </p>
             <Button size="sm" onClick={onPlacement}>Find my level</Button>
+          </div>
+        )}
+        {askPlan && (
+          <div className="mb-5 text-left border-y border-line py-4 flex items-center gap-3 flex-wrap">
+            <p className="text-sm flex-1 min-w-[12rem]">Is there a level you want by a date? Lexi can work out what each day has to hold.</p>
+            <Button size="sm" variant="secondary" onClick={onPlan}>Make a plan</Button>
           </div>
         )}
         {/* Local-first means device-bound. These used to live on the daily

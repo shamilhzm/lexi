@@ -408,7 +408,7 @@ html[data-type='ax'] nav[aria-label='Main'] .tab-icon { width: 26px; height: 26p
    rem padding, so at a 40px root on a 375px phone the switch alone measured 317px
    (its 35px words overflowing a 34px pill) and the row ended at 649px: the page
    scrolled sideways and the count, undo and skip sat off the right edge. */
-.ueben-switch button { font-size: min(0.875rem, 15px); padding-inline: min(0.875rem, 14px); }
+.ueben-switch button { font-size: min(0.875rem, 15px); padding-inline: min(0.875rem, 14px, 2.6vw); }
 .session-count { font-size: min(0.6875rem, 13px); padding: min(0.125rem, 2px) min(0.5rem, 8px); gap: min(0.25rem, 4px); }
 .session-head { column-gap: min(0.625rem, 10px); }
 .session-tools { gap: min(0.25rem, 4px); }
