@@ -78,6 +78,10 @@
     "mac:build": "node scripts/mac/build.ts",
     "corpus:homograph": "node scripts/corpus/homograph.ts",
     "corpus:spelling": "node scripts/corpus/spelling.ts",
+    "corpus:voice:pick": "node scripts/corpus/voice/pick.ts",
+    "corpus:voice:fetch": "node scripts/corpus/voice/fetch.ts",
+    "corpus:voice:build": "node scripts/corpus/voice/build.ts",
+    "corpus:voice:check": "node scripts/corpus/voice/check.ts",
     "golden:record": "node scripts/golden/record.ts",
     "pages:lock": "node scripts/pages/build.ts --lock"
   },

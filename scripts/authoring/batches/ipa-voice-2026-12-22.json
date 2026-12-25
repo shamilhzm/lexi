@@ -1,0 +1,34 @@
+[
+  {
+    "id": "voc:A1:wiederholen",
+    "expect": {
+      "ipa": "ˈviːdɐˌhoːlən"
+    },
+    "ipa": "ˌviːdɐˈhoːlən",
+    "src": "de.wiktionary.org/wiki/wiederholen (Verb, untrennbar: to say or do again, which is this card; it carried the separable verb's stress, to fetch back)"
+  },
+  {
+    "id": "voc:A1:die Nachricht (SMS)",
+    "expect": {
+      "ipa": "ɛsʔɛmˈʔɛs"
+    },
+    "ipa": "ˈnaːxˌʁɪçt",
+    "src": "de.wiktionary.org/wiki/Nachricht (it carried the transcription of the abbreviation in its bracket)"
+  },
+  {
+    "id": "voc:A1:Wie geht es Ihnen?",
+    "expect": {
+      "ipa": "ˌviː ˈɡeːt əs ˌdiːɐ̯"
+    },
+    "ipa": "ˌviː ˈɡeːt əs ˌiːnən",
+    "src": "de.wiktionary.org/wiki/wie_geht_es_dir for the first three words, de.wiktionary.org/wiki/Ihnen for the last (it carried the transcription of *Wie geht es dir?*)"
+  },
+  {
+    "id": "voc:A1:der Balkon",
+    "expect": {
+      "ipa": "balˈkoːn"
+    },
+    "ipa": "balˈkɔŋ",
+    "src": "en.wiktionary.org/wiki/Balkon (standard; balˈkoːn is southern German and Austrian) and de.wiktionary.org/wiki/Balkon, which writes balˈkɔŋ beside its first recording"
+  }
+]

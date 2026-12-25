@@ -233,7 +233,8 @@ export async function wikitext(page: string): Promise<string | null> {
   throw new Error(`could not reach de.wiktionary for "${page}"`);
 }
 
-const MISSING = '\0MISSING';
+/** What the cache holds for a page the dictionary says it does not have. */
+export const MISSING = '\0MISSING';
 
 /** A cache path that survives a case-insensitive filesystem: every capital is
  *  marked, so `Noch` and `noch` can never share a file. */

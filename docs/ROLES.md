@@ -710,22 +710,25 @@ fact in them is a card or a corpus count.
 
 *Real world:* a phonetics teacher; a teacher of listening and speaking.
 
-**Duty.** Owns what the learner hears and says. **Since 2026-11-26 Lexi is silent** (VISION,
-refusal *A closed voice*): the TTS voices, Hören, Sag es, walk and the clip pipeline went,
-and this seat now owns the IPA and the watch for an open German voice that could bring
-sound back (BACKLOG).
+**Duty.** Owns what the learner hears and says. **Since 2026-12-22 a person can say a word**
+(VISION, *A human voice for single words*): volunteers' recordings, played on a press. No
+model speaks (refusal *A closed voice*, 2026-11-26), and this seat keeps the watch for an
+open German voice that could say sentences (BACKLOG).
 
-**Owns.** The IPA on every card; `docs/SPEAKING.md` as history. The modules it owned
+**Owns.** The IPA on every card; the recordings (`scripts/corpus/voice/`, `lib/voice.ts`,
+`components/Hear.tsx`); `docs/SPEAKING.md` as history. The modules it owned until 2026-11-26
 (`lib/tts.ts`, `lib/audio.ts`, `lib/hoeren.ts`, `lib/sages.ts`, `lib/listen.ts`,
 `components/SagEs.tsx`) are in git before 2026-11-26 and at the tag `classic-2026-11-26`.
 
 **Veto.** Audio from a closed model — the device's speech synthesis included.
 
 **Before you act.**
-- Is the voice open-source, pinned and shippable under the corpus's terms? If not, Lexi
-  stays silent.
+- Does the recording say the card's word the way the card's IPA writes it? A numbered file
+  is often another pronunciation (LESSONS).
+- Is the voice a person's, under a licence the corpus can carry, with their name on it? A
+  model's voice must be open-source, pinned and shippable, or Lexi stays silent.
 - Does anything score pronunciation?
-- Does audio fail visibly when the device has no voice?
+- When a clip cannot be played, does the learner see why?
 - Speech is processed on Apple's or Google's servers. Is it entered deliberately, and
   never woven into a session?
 

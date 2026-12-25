@@ -1,11 +1,11 @@
 // Two tones, and nothing else *(2026-11-30)*.
 //
-// Lexi has no voice (VISION, *A closed voice*): no speech, no recorded audio. These
-// are not a voice. They are synthesized here from oscillators, at the moment an
-// answer is checked: a nib's tick and a small bell when it is right, two soft
-// falling notes when it is not. Nothing is fetched or decoded, and no AudioContext
-// exists until the first answer is checked. iOS allows one only inside a gesture,
-// and a page that never chimes should never hold one.
+// These are not a voice (VISION, *A closed voice*). They are synthesized here from
+// oscillators, at the moment an answer is checked: a nib's tick and a small bell when it
+// is right, two soft falling notes when it is not. Nothing here is fetched or decoded, and
+// no AudioContext exists until the first answer is checked or the first word is heard
+// (`voice.ts`, which plays a person's recording through the same context). iOS allows one
+// only inside a gesture, and a page that makes no sound should never hold one.
 //
 // The owner asked for them on 2026-11-30 (VISION, *Two tones*). They follow the
 // learner's switch (`chimeOn`, Settings → Sounds) and, on an iPhone, the silent
@@ -88,18 +88,32 @@ export function score(c: BaseAudioContext, out: AudioNode, tone: Tone, t: number
 
 let ctx: AudioContext | null = null;
 
-function context(): AudioContext | null {
+/** Who the phone thinks is speaking (Safari 17+). 'ambient' mixes with other audio and lets
+ *  the silent switch mute it, which is right for a tone nobody asked for. 'playback' is
+ *  heard with the switch on, which is right for a word somebody just pressed. */
+export function audioSession(type: 'ambient' | 'playback'): void {
+  try {
+    const session = (globalThis.navigator as (Navigator & { audioSession?: { type: string } }) | undefined)?.audioSession;
+    if (session && session.type !== type) session.type = type;
+  } catch { /* not settable here */ }
+}
+
+/** The app's one AudioContext. Ask for it inside a gesture. */
+export function audioContext(): AudioContext | null {
   if (ctx) return ctx;
   const Ctor = globalThis.AudioContext
     ?? (globalThis as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
   if (!Ctor) return null;
-  try {
-    // Safari 17+: mix with other audio, and let the silent switch mute it.
-    const session = (globalThis.navigator as (Navigator & { audioSession?: { type: string } }) | undefined)?.audioSession;
-    if (session) session.type = 'ambient';
-  } catch { /* not settable here */ }
+  audioSession('ambient');
   try { ctx = new Ctor({ latencyHint: 'interactive' }); } catch { return null; }
   return ctx;
+}
+
+/** Let go of a context that has stopped answering, so the next press makes a new one. */
+export function dropAudioContext(): void {
+  const dead = ctx;
+  ctx = null;
+  try { void dead?.close?.().catch(() => {}); } catch { /* already closed */ }
 }
 
 /** Play the tone for a checked answer, if the learner has the sounds on. Call it
@@ -109,7 +123,7 @@ export function chime(ok: boolean, opts: { force?: boolean } = {}): void {
   if (!opts.force && !chimeOn()) return;
   if (typeof document !== 'undefined' && document.hidden) return;
   try {
-    const c = context();
+    const c = audioContext();
     if (!c) return;
     // 'suspended' before the first gesture; Safari's own 'interrupted' after a
     // call or a trip to the home screen. A gesture may resume either.

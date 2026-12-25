@@ -7,7 +7,7 @@ Two decisions below are the owner's; the third closed on 2026-12-12, when the tu
 Lexi went silent on 2026-11-26 (VISION, refusal *A closed voice*), and on 2026-12-12 its
 hosted tutor went with the news stories it served. Both wait on the same thing: open
 models that are good enough at German to run on a phone or a laptop. Those models are arriving. Whisper and Parakeet transcribe German in a
-browser tab, Piper speaks it from a CC0 voice, and small instruction models answer in
+browser tab, Thorsten Müller's voices speak it, and small instruction models answer in
 it. WebGPU is on by default in Safari 26 and current Chrome. When one of these is good
 enough, adding it should be an implementation, not a rewrite. This document and
 `src/lib/engines/` are that implementation's shape.
@@ -52,10 +52,17 @@ by having no spec at all, and the test keeps them out of the code.
 
 ## What was looked at (2026-11-27)
 
+*Corrected 2026-12-22. Both Piper rows gave the voice's weights as CC0. That is the licence
+of Thorsten's recordings; the model was fine-tuned from Piper's Lessac voice, whose data is
+licensed for research and never for a commercial purpose (LESSONS, *A voice's licence is also
+its base voice's*). The two Thorsten-Voice rows are new.*
+
 | Engine | Job | Licence (code · weights) | Verdict | What would change it |
 |---|---|---|---|---|
-| Piper + Thorsten, clips rendered at build time | voice | GPL-3.0 · CC0-1.0 | candidate | The owner's decision 1 |
-| Piper + Thorsten, in the browser | voice | GPL-3.0 · CC0-1.0 | refused | It would ship GPL code (Piper and espeak-ng) inside the app |
+| Piper + Thorsten, clips rendered at build time | voice | GPL-3.0 · Lessac, research only | refused | A Thorsten voice trained without the Lessac base |
+| Piper + Thorsten, in the browser | voice | GPL-3.0 · Lessac, research only | refused | The same, and it would ship GPL code (Piper and espeak-ng) inside the app |
+| Thorsten-Voice VITS (Coqui), clips | voice | MPL-2.0 · Apache-2.0 | watch | Render one level, have a German speaker listen, then decision 1 |
+| Thorsten-Voice Kokoro, clips | voice | Apache-2.0, espeak-ng GPL-3.0 · Apache-2.0 | watch | The same, and a ruling: its base model learned partly from closed voices |
 | piper-plus | voice | MIT · CC0-1.0 | watch | Verify the claim that it drops espeak-ng, and its German phonemes |
 | Voxtral 4B TTS | voice | Apache-2.0 · CC-BY-NC-4.0 | refused | Only a licence change |
 | Whisper via Transformers.js | ears | Apache-2.0 · MIT | candidate | The owner's decision 2 |
@@ -73,19 +80,26 @@ clip route is not.
 Each one is a Reserved matter: it reopens a VISION refusal, changes a security header,
 or changes what leaves the device.
 
-### 1. Give Lexi a voice through clips (Piper + Thorsten, CC0)
+### 1. Give Lexi a voice for sentences, through clips
 
-A maintainer renders every card's headword, and the examples worth hearing, on their
-own machine. Lexi ships the audio files, never Piper. This does not breach *A closed
-voice*: the voice is CC0 and the engine is open source. VISION would record that the
-condition for silence has been met.
+*Rewritten 2026-12-22. It named Piper with the Thorsten voice, which cannot ship (above).
+Single words no longer wait on this decision: a person says them (VISION, *A human voice for
+single words*).*
 
-- **Cost.** Clips are data. The boot budget is unaffected if they are fetched per card
-  and cached by the service worker, as `detail/` is. The total size is unmeasured: run
-  a render of one level before deciding, and record the number from that run.
-- **Security.** The CSP has `media-src 'none'`, so it needs `'self'`.
-- **What comes back.** Hören in the exam papers (`SILENT` in `lib/exam.ts`), a
-  play button on a card, and listening drills, all graded as before.
+No open collection of human recordings covers Lexi's sentences, so they need a model. A
+maintainer would render the example sentences, and later the chapters and the papers'
+listening parts, on their own machine, and Lexi would ship the audio, never the model. The
+cleanest candidate is Thorsten-Voice VITS: its weights are Apache-2.0 and it was trained only
+on Thorsten's CC0 recordings. VISION would record that the condition for silence has been met
+for sentences too.
+
+- **Cost.** Clips are data, fetched when they are played, as the word recordings are. Measure
+  one level before deciding.
+- **Security.** None: a clip is fetched from Lexi's own host and played through Web Audio, so
+  the CSP keeps `media-src 'none'`.
+- **What comes back.** Hören in the exam papers (`SILENT` in `lib/exam.ts`) and listening
+  drills, graded as before.
+- **Acceptance.** A German speaker listens to a sample of every level before it ships.
 
 ### 2. Let Lexi hear the learner (Whisper, on the device)
 

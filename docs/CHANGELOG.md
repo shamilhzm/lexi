@@ -11,6 +11,52 @@ it is already built.
 
 ---
 
+### 2026-12-25 · A person says the word: recordings for A1
+
+**Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
+Begun 2026-12-22 on the branch `voice/a1-recordings`.
+
+**Why.** The owner asked how Lexi could work for someone who learns by seeing and hearing,
+and then said "Give it a voice". Lexi had been silent since 2026-11-26, because every voice
+it had came from a closed model. Volunteers have recorded nearly every word it teaches, under
+licences the corpus can carry, so a single word does not need a model (VISION, *A human voice
+for single words*).
+
+- **A press plays the word**, in the feed, in the entry and on a card's back: 1,204 of
+  A1's 1,258 word cards. The rest are nearly all phrases, and show their IPA as before.
+  Nothing plays by itself, a press writes nothing, and no front, drill, test or dictionary
+  entry has the button. The recordings say the bare word, so the button is named *Hear
+  Kuchen*, and the article stays on the page.
+- **Matched by pronunciation, not only by word.** The main speaker recorded each accepted
+  pronunciation once, and a numbered file is another pronunciation, not another take
+  (LESSONS). `pick.ts` takes the one the card's IPA writes, as German Wiktionary lists them;
+  the rulings made by hand give their reasons in `rulings.tsv`.
+- **Then the recordings were measured against the cards.** German Wiktionary has the two
+  recordings of *Orangensaft* the wrong way round. *ledig*, *das Training* and *erst* stay
+  silent: each has one recording, and it says a pronunciation the card does not have.
+- **Fourteen A1 cards changed their IPA**, each to one German Wiktionary gives. Most were
+  wrong: *wiederholen*, *die Nachricht (SMS)*, *Wie geht es Ihnen?*, *der Balkon*, *klar*,
+  *die Mathematik*, *Rad fahren*, *das Schwarze Brett*, *Guten Tag*, *der Tourist*, *die
+  Halbpension* and *der Polyester*. Two had an accepted form that their recording does not
+  say: *hallo* and *der Cent*.
+- **A sieve, not an ear.** `check.ts` trains a small model on the level's own clips and asks
+  which of its 1,194 pronunciations each one sounds most like. For 906 of the 1,204 it is the
+  word's own, and for 1,126 that is in the first ten. The clips it was least sure of were
+  looked at as spectrograms, and each has its word's sounds. A German speaker has still to
+  listen.
+- **Weight.** The clips are 7.5 MB, about 6 KB each, and the level's index is 15.4 KB
+  compressed. The index is fetched when one of its words is on screen, a clip when it is
+  pressed, and neither at boot. *Use Lexi offline* offers the recordings as a third download.
+- **Through Web Audio**, in the one context the two tones use. So the CSP keeps
+  `media-src 'none'` and the worker is unchanged. A pressed word is meant to be heard with the
+  ring switch on silent, which only a real iPhone can show (BACKLOG).
+- **Each speaker is credited** by name, licence and link under *Where this came from*, and in
+  `public/data/voice/CREDITS.txt`.
+- **Found on the way:** Piper's Thorsten voice, LOCAL-AI's candidate for sentences, cannot
+  ship. Its base voice is licensed for research only.
+
+---
+
 ### 2026-12-21 · Heftskizzen: Lexi's A1 words, drawn
 
 **Live as `9b30263`** (2026-12-21, built 14:39:56Z). `main` was fast-forwarded from

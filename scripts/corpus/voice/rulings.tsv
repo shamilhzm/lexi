@@ -1,0 +1,35 @@
+# Voice rulings: the recordings a person decided, where the page could not.
+#
+# `pick.ts` pairs a card with a recording through German Wiktionary: the card's IPA, the
+# page's pronunciations, the recordings in the same order. A row here is read before that.
+# It names the file to use, or `-` for none, and says what was compared to decide.
+#
+# card id	Commons file or -	why
+voc:A1:danke	De-danke.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:mögen	De-mögen2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:der Neffe	De-Neffe2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:die Website	De-Website.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:nein	De-nein2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:noch	De-noch2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:weit	De-weit2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:gleich	De-gleich2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:mal	De-mal2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:deutsch	De-deutsch.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:halb	De-halb2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:der Espresso	De-Espresso2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:der Hauptbahnhof	De-Hauptbahnhof2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:der Ball	De-Ball2.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:denn	De-denn3.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:Auf Wiedersehen	De-auf Wiedersehen.ogg	the main speaker's own recording, which German Wiktionary does not list; the word has one pronunciation there
+voc:A1:tschüss	De-tschüss.ogg	the page lists only a recording of the other spelling, *tschüs*; this one is the main speaker's, of this spelling
+voc:A1:die Jeans	De-Jeans.ogg	the page lists only an Austrian recording; this one is the main speaker's
+voc:A1:am liebsten	De-am liebsten.ogg	no page of its own on German Wiktionary; the recording is of these two words
+voc:A1:Wie geht's?	De-wie geht’s.ogg	German Wiktionary sends this phrase to *wie geht es dir*; the recording is of this wording
+voc:A1:Wie geht es Ihnen?	De-wie geht es Ihnen.ogg	no page of its own on German Wiktionary; the recording is of these four words
+voc:A1:die Toilette	De-Toilette2.ogg	the page's second recording is its second pronunciation, [to̯aˈlɛtə], which is the card's [tɔaˈlɛtə]; the first recording is [toˈlɛtə], without the a
+voc:A1:der Polyester	De-Polyester2.ogg	the page's second recording is its second pronunciation, [poliˈʔɛstɐ], four syllables as on the card; the first recording is [poˈli̯ɛstɐ], three
+voc:A1:ledig	-	the one recording of the standard language ends in [k]: a closure and a burst, where every other -ig word at A1 ends in the [ç] the card writes
+voc:A1:das Training	-	the one recording says the page's third pronunciation, [ˈtʁɛɪ̯nɪŋ], with a gliding vowel; the card has the second, [ˈtʁeːnɪŋ]
+voc:A1:erst	-	the one recording of the standard language says the page's second pronunciation, [ɛʁst], with the open vowel of *Herbst*; the card has the first, [eːɐ̯st]
+voc:A1:der Cent	De-Cent.ogg	the page puts it beside [t͡sɛnt], but it says [sɛnt], which the page also gives: its first noise swells like the one of *Sofa*, where every [t͡s] word starts at once. The card now writes [sɛnt]
+voc:A1:der Orangensaft	De-Orangensaft.ogg	the page has the two recordings the wrong way round: this one keeps the card's nasal vowel up to the [ʒ], and De-Orangensaft2.ogg closes it with an [ŋ]

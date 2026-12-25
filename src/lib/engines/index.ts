@@ -4,8 +4,8 @@
 // decisions still open.
 //
 // **No engine is installed.** `installed()` is empty, and the drills, the feed and
-// the exam room do not import this module. Lexi stays silent until the owner admits
-// a voice (VISION, *A closed voice*).
+// the exam room do not import this module. No model speaks until the owner admits one
+// (VISION, *A closed voice*). The recordings of people (`../voice.ts`) are not an engine.
 import { admissible } from './policy.ts';
 import { ENGINES } from './registry.ts';
 import { missing, type Capabilities } from './probe.ts';

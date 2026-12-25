@@ -1,0 +1,10 @@
+[
+  {
+    "id": "voc:A1:klar",
+    "expect": {
+      "ipa": "kläː(ɐ̯)"
+    },
+    "ipa": "klaːɐ̯",
+    "src": "de.wiktionary.org/wiki/klar (the card carried a narrow transcription whose centred a is written ä, which a learner reads as the letter; no other card writes one)"
+  }
+]

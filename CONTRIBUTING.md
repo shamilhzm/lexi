@@ -95,8 +95,9 @@ Not because the ideas are bad — because they were argued and declined on the r
   code and runs no server; a model returns only as an open one on the device
   ([`docs/LOCAL-AI.md`](docs/LOCAL-AI.md)). Anything that needs accounts, or that holds
   learner data on a server, is also refused.
-- Audio from a closed voice, the device's speech synthesis included. Lexi is silent
-  until an open-source German voice exists.
+- Audio from a closed voice, the device's speech synthesis included. People's own openly
+  licensed recordings say single words; no model speaks until an open-source German voice
+  exists.
 - Machine-translated German.
 - Machine-marked writing or speaking, or ASR pronunciation scoring
 - Leagues, streak-shaming, or social pressure mechanics

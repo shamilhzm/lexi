@@ -43,7 +43,8 @@
 // come back with a voice) and `sittable()` leaves them out. Scoring takes the
 // listening maximum out of the scheme and scales every floor and band by what is
 // left, so a pass is still 60% of what was sat — and the result says, on its
-// face, that Hören was not part of it.
+// face, that Hören was not part of it. Since 2026-12-22 a person can say a single
+// word (`voice.ts`). A listening part is speech at length, so this stands.
 import type { CEFR } from '../types.ts';
 
 // ---- the paper -------------------------------------------------------------

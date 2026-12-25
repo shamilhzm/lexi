@@ -103,7 +103,7 @@ governor for the reminder, the Lexicographer for Spotlight):
   VISION allows no second one, so it asks, shows the answer, and opens the word in Lexi.
 - **The reminder is the learner's own and stops by itself.** VISION lets a wrapper add "a
   notification that fires with no server". It fires only at the time the learner chose,
-  only after they allowed it on the reminder card, with no sound (Lexi is silent), and no
+  only after they allowed it on the reminder card, with no sound (a reminder is not a word somebody pressed), and no
   more than a week past the last time Lexi was opened. Push from a server stays undecided.
 - **Spotlight holds cards, never dictionary entries, and nothing about the learner.** An
   entry is an unverified gloss and must not look like a card (DICTIONARY.md). What is

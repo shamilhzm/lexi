@@ -5,6 +5,9 @@ The files in this folder are licensed under Creative Commons
 Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
 https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
+Not covered: voice/ holds people's recordings, each under its speaker's own licence
+(voice/CREDITS.txt); heft/ and picto/ carry their own LICENSE.txt.
+
 They are adapted (selected, reformatted, shortened; levels, topics and teaching
 order added; many glosses and examples written with an AI model and machine-
 checked) from:
@@ -12,8 +15,7 @@ checked) from:
 - Wiktionary contributors, via Wiktextract / kaikki.org — CC BY-SA 4.0
   https://www.wiktionary.org  https://kaikki.org
 - Tatoeba Project contributors (example sentences, where recorded in
-  provenance.json; recordings, per contributor in audio.json) — CC BY 2.0 FR for
-  sentences; each recording under the licence its contributor chose
+  provenance.json) — CC BY 2.0 FR
   https://tatoeba.org
 - Lange, Willi / Okamura, Saburo / Scharloth, Joachim (2016): Datengeleiteter
   Kernwortschatz Deutsch — CC BY-SA 4.0   http://www.basic-german.com
