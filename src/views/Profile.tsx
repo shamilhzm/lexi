@@ -18,7 +18,6 @@ import StrandedFavourites from '../components/StrandedFavourites.tsx';
 import Card from '../components/ui/Card.tsx';
 import Button from '../components/ui/Button.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
-import Kicker from '../components/ui/Kicker.tsx';
 
 export default function Profile({ onSettings }: { onSettings: () => void }) {
   useStore();
@@ -34,9 +33,11 @@ export default function Profile({ onSettings }: { onSettings: () => void }) {
     <div className="w-full max-w-[640px] mx-auto">
       <h1 className="display text-3xl sm:text-4xl mb-4">Profile</h1>
 
-      <Card className="mb-3 flex items-center gap-4">
+      <Card className="mb-3 flex flex-wrap items-center gap-4">
         <div className="grid place-items-center w-[56px] h-[56px] rounded-full bg-panel2 text-accent text-[24px] leading-none font-bold flex-shrink-0">{initial}</div>
-        <div className="flex-1 min-w-0">
+        {/* The name takes its own line when the avatar leaves it too little: the
+            input was 64px wide at AX3. */}
+        <div className="grow basis-[8rem] min-w-0">
           {editing ? (
             <div className="flex items-center gap-2">
               <label className="sr-only" htmlFor="profile-name">Your name</label>
@@ -164,9 +165,9 @@ function GoalCard() {
         {/* iOS draws an empty date field as an empty box — no placeholder, no
             glyph — so an unset goal read as a blank beige rectangle after the word
             "by". The hint sits under the field and lets every tap through. */}
-        <span className="relative inline-flex">
+        <span className="relative inline-flex max-w-full">
           <input id="goal-date" type="date" value={date} min={today} onChange={(e) => setDate(e.target.value)}
-            className="tap-44 min-w-[9.5rem] bg-panel2 border border-line rounded-md px-2.5 py-1.5 text-sm outline-none focus:border-accent" />
+            className="tap-44 min-w-[min(9.5rem,240px)] w-[min(10rem,240px)] max-w-full bg-panel2 border border-line rounded-md px-2.5 py-1.5 text-[length:min(0.875rem,24px)] leading-[normal] outline-none focus:border-accent" />
           {!date && (
             <span aria-hidden className="pointer-events-none absolute inset-0 flex items-center px-2.5 text-sm text-dim">
               pick a date
@@ -176,7 +177,7 @@ function GoalCard() {
         {dirty && valid && <Button size="sm" onClick={() => setGoal({ level, date })}>Set</Button>}
         {g && (
           <button onClick={() => { setGoal(null); setDate(''); }}
-            className="text-xs text-dim underline underline-offset-2 hover:text-accent">Clear</button>
+            className="tap-hit text-xs text-dim underline underline-offset-2 hover:text-accent">Clear</button>
         )}
       </div>
     </Card>
@@ -185,9 +186,10 @@ function GoalCard() {
 
 function Stat({ label, value }: { label: string; value: number }) {
   return (
-    <Card pad="none" className="px-3 py-3 text-center">
-      <Kicker className="block">{label}</Kicker>
-      <div className="font-mono font-bold text-2xl mt-0.5 tabular-nums">{fmt(value)}</div>
+    // Three to a row on a phone, so the tile's padding and type stop growing.
+    <Card pad="none" className="px-[4px] py-3 text-center">
+      <span className="block font-semibold uppercase tracking-widest text-dim text-[length:min(0.6875rem,13px)] leading-[normal]">{label}</span>
+      <div className="font-mono font-bold text-[length:min(1.375rem,32px)] leading-[normal] mt-0.5 tabular-nums">{fmt(value)}</div>
     </Card>
   );
 }

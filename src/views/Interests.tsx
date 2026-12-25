@@ -14,7 +14,8 @@ export default function Interests({ onDone }: { onDone: () => void }) {
   const count = interests().size;
   return (
     <div className="w-full max-w-[560px] mx-auto">
-      <Card pad="none" className="px-6 py-8">
+      {/* Capped: rem padding took 60px a side from a 375px phone at AX3. */}
+      <Card pad="none" className="px-[min(1.5rem,24px)] py-8">
         <Kicker tone="accent" className="flex items-center gap-1.5 mb-2">
           <Compass size={14} /> Personalise
         </Kicker>

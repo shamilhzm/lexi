@@ -128,6 +128,13 @@ export async function latestKept(): Promise<Brief | null> {
   return null;
 }
 
+/** What the feed's slot shows: today's edition, else the last one kept. A day
+ *  whose feed carries no news yet answers `null` rather than failing, and is as
+ *  much a day without an edition as an offline one. The slot prints the date. */
+export async function slotBrief(): Promise<Brief | null> {
+  try { return (await loadBrief()) ?? (await latestKept()); } catch { return latestKept(); }
+}
+
 /** The English article's lead for one of the brief's articles, fetched when the
  *  learner presses for it and kept with the edition. */
 export async function englishLead(b: Brief, title: string): Promise<string | null> {
