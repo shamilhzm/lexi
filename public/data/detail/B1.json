@@ -20126,16 +20126,27 @@
       }
     ]
   },
-  "voc:B1:der Whiskey": {
+  "voc:B1:der Whisky": {
+    "def": "whisky (alcoholic drink)",
     "ex": [
       {
-        "de": "Er trinkt gern einen Whiskey am Abend.",
-        "en": "He likes a whiskey in the evening.",
+        "de": "Zwei große Whisky, bitte.",
+        "en": "Two large whiskies, please.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Dieser Whisky ist zu stark.",
+        "en": "This whisky is too strong.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er trinkt gern einen Whisky am Abend.",
+        "en": "He likes a whisky in the evening.",
         "lvl": "B1"
       },
       {
-        "de": "Der Whiskey kommt aus Irland.",
-        "en": "The whiskey comes from Ireland.",
+        "de": "Der Whisky kommt aus Schottland.",
+        "en": "The whisky comes from Scotland.",
         "lvl": "B1"
       }
     ]
@@ -23647,9 +23658,14 @@
       }
     ]
   },
-  "voc:B1:die Dynastíe": {
+  "voc:B1:die Dynastie": {
     "def": "A line of rulers from the same family.",
     "ex": [
+      {
+        "de": "Die Familie baute eine Dynastie in der Formel 1 auf.",
+        "en": "The family built a dynasty in Formula 1.",
+        "lvl": "C1"
+      },
       {
         "de": "Die Dynastie herrschte über dreihundert Jahre.",
         "en": "The dynasty ruled for over three hundred years.",

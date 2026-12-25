@@ -7702,6 +7702,16 @@
         "de": "Der CO2-Ausstoß muss drastisch sinken.",
         "en": "CO2 emissions have to fall drastically.",
         "lvl": "B2"
+      },
+      {
+        "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
+        "en": "Traffic causes a large part of CO₂ emissions.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
+        "en": "Per capita CO₂ emissions are twice as high here.",
+        "lvl": "C1"
       }
     ]
   },
@@ -13083,21 +13093,6 @@
         "de": "Der Wertewandel vollzieht sich langsamer, als Umfragen vermuten lassen.",
         "en": "The shift in values happens more slowly than surveys suggest.",
         "lvl": "C1"
-      }
-    ]
-  },
-  "voc:B2:der Whisky": {
-    "def": "whisky (alcoholic drink)",
-    "ex": [
-      {
-        "de": "Zwei große Whisky, bitte.",
-        "en": "Two large whiskies, please.",
-        "lvl": "B2"
-      },
-      {
-        "de": "Dieser Whisky ist zu stark.",
-        "en": "This whisky is too strong.",
-        "lvl": "B2"
       }
     ]
   },

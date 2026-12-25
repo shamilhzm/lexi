@@ -13360,21 +13360,6 @@
       }
     ]
   },
-  "voc:C1:der CO₂-Ausstoß": {
-    "def": "The carbon dioxide released into the air, mainly by burning fuel.",
-    "ex": [
-      {
-        "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
-        "en": "Traffic causes a large part of CO₂ emissions.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
-        "en": "Per capita CO₂ emissions are twice as high here.",
-        "lvl": "C1"
-      }
-    ]
-  },
   "voc:C1:der Cache": {
     "ex": [
       {
@@ -26004,20 +25989,6 @@
       {
         "de": "Für die Durchsuchung braucht man einen Beschluss.",
         "en": "A warrant is needed for the search.",
-        "lvl": "C1"
-      }
-    ]
-  },
-  "voc:C1:die Dynastie": {
-    "ex": [
-      {
-        "de": "Die Dynastie regierte über dreihundert Jahre.",
-        "en": "The dynasty ruled for over three hundred years.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Die Familie baute eine Dynastie in der Formel 1 auf.",
-        "en": "The family built a dynasty in Formula 1.",
         "lvl": "C1"
       }
     ]

@@ -28,15 +28,6 @@ const HOMOPHONES = [
   'Rad fahren · das Radfahren',
 ];
 
-/** One word carded twice: a spelling variant or a stray character. Each pair is a
- *  merge, which moves a learner's schedule (`idmap.ts`), so it is owed in BACKLOG
- *  (path-50k 10) rather than done here. Delete a line when its merge lands. */
-const ONE_WORD_TWICE = [
-  'selbständig · selbstständig', 'der Whiskey · der Whisky', 'der Club · der Klub',
-  'die Disco · die Disko', 'der CO2-Ausstoß · der CO₂-Ausstoß',
-  'Herzlich willkommen · Herzlich willkommen!', 'die Dynastie · die Dynastíe',
-];
-
 /** A governed or phrase card transcribed as its head word alone. Incomplete, not
  *  wrong: the head word is the card's own. */
 const HEAD_WORD_ONLY = [
@@ -50,7 +41,7 @@ const lemma = (t: string) => t.replace(/^(der\/die|der|die|das)\s+/, '').replace
 const groupKey = (terms: string[]) =>
   [...terms].sort((a, b) => lemma(a).localeCompare(lemma(b)) || a.localeCompare(b)).join(' · ');
 
-const RULED = new Set([...HOMOPHONES, ...ONE_WORD_TWICE, ...HEAD_WORD_ONLY].map((g) => groupKey(g.split(' · '))));
+const RULED = new Set([...HOMOPHONES, ...HEAD_WORD_ONLY].map((g) => groupKey(g.split(' · '))));
 
 function sharedIpaGroups(corpus: Word[]): string[] {
   const byIpa = new Map<string, Word[]>();

@@ -19908,25 +19908,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:selbständig",
-    "term": "selbständig",
-    "en": "independent, self-employed",
-    "pos": "adjective",
-    "level": "A2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈzɛlpstˌʃtɛndɪç",
-    "syn": [
-      "eigenständig",
-      "unabhängig"
-    ],
-    "ant": [
-      "angestellt"
-    ],
-    "field": "Work",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:die Bewerbungsunterlagen",
     "term": "die Bewerbungsunterlagen",
     "en": "application documents",
@@ -22640,8 +22621,14 @@
     "gender": null,
     "plural": null,
     "ipa": "ˈzɛlpstˌʃtɛndɪç",
-    "syn": [],
-    "ant": [],
+    "syn": [
+      "eigenständig",
+      "unabhängig",
+      "selbständig"
+    ],
+    "ant": [
+      "angestellt"
+    ],
     "field": "Adjectives",
     "kind": "word"
   },
@@ -33041,20 +33028,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A1:Herzlich willkommen!",
-    "term": "Herzlich willkommen!",
-    "en": "Welcome!",
-    "pos": "phrase",
-    "level": "A1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈhɛʁt͡slɪç vɪlˈkɔmən",
-    "syn": [],
-    "ant": [],
-    "field": "Useful Phrases",
-    "kind": "word"
-  },
-  {
     "id": "voc:A1:Freut mich!",
     "term": "Freut mich!",
     "en": "Pleased to meet you!",
@@ -35149,7 +35122,8 @@
     "plural": "nur Singular",
     "ipa": "t͡seːʔoːˈt͡svaɪ̯ʔaʊ̯sˌʃtoːs",
     "syn": [
-      "CO2-Emission"
+      "CO2-Emission",
+      "CO₂-Ausstoß"
     ],
     "ant": [],
     "field": "Climate Change",
@@ -43532,20 +43506,6 @@
     "gender": "die",
     "plural": "nur Singular",
     "ipa": "ˈvaːlbətaɪ̯lɪɡʊŋ",
-    "syn": [],
-    "ant": [],
-    "field": "Politics & Sustainability",
-    "kind": "word"
-  },
-  {
-    "id": "voc:C1:der CO₂-Ausstoß",
-    "term": "der CO₂-Ausstoß",
-    "en": "CO₂ emissions",
-    "pos": "noun",
-    "level": "C1",
-    "gender": "der",
-    "plural": "die CO₂-Ausstöße",
-    "ipa": "t͡seːʔoːt͡svaɪ̯ˈʔaʊ̯sʃtoːs",
     "syn": [],
     "ant": [],
     "field": "Politics & Sustainability",
@@ -55449,20 +55409,6 @@
       "Ungewissheit",
       "Verklärung"
     ],
-    "field": "Political and legal philosophy",
-    "kind": "word"
-  },
-  {
-    "id": "voc:B1:die Dynastíe",
-    "term": "die Dynastíe",
-    "en": "dynasty",
-    "pos": "noun",
-    "level": "B1",
-    "gender": "die",
-    "plural": "die Dynastien",
-    "ipa": "dynasˈtiː",
-    "syn": [],
-    "ant": [],
     "field": "Political and legal philosophy",
     "kind": "word"
   },
@@ -89525,15 +89471,17 @@
     "kind": "word"
   },
   {
-    "id": "voc:B2:der Whisky",
+    "id": "voc:B1:der Whisky",
     "term": "der Whisky",
     "en": "whisky",
     "pos": "noun",
-    "level": "B2",
+    "level": "B1",
     "gender": "der",
     "plural": "die Whiskys",
     "ipa": "ˈvɪski",
-    "syn": [],
+    "syn": [
+      "der Whiskey"
+    ],
     "ant": [],
     "field": "Food and beverages",
     "kind": "word"
@@ -92943,20 +92891,6 @@
     "syn": [],
     "ant": [],
     "field": "Core Vocabulary",
-    "kind": "word"
-  },
-  {
-    "id": "voc:A2:der Klub",
-    "term": "der Klub",
-    "en": "alternative spelling of Club",
-    "pos": "noun",
-    "level": "A2",
-    "gender": "der",
-    "plural": "die Klubs",
-    "ipa": "klʊp",
-    "syn": [],
-    "ant": [],
-    "field": "Free time",
     "kind": "word"
   },
   {
@@ -102527,7 +102461,9 @@
     "gender": "der",
     "plural": "die Clubs",
     "ipa": "klʊp",
-    "syn": [],
+    "syn": [
+      "der Klub"
+    ],
     "ant": [],
     "field": "Free time",
     "kind": "word"
@@ -107573,11 +107509,11 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:die Dynastie",
+    "id": "voc:B1:die Dynastie",
     "term": "die Dynastie",
     "en": "dynasty",
     "pos": "noun",
-    "level": "C1",
+    "level": "B1",
     "gender": "die",
     "plural": "die Dynastien",
     "ipa": "dynasˈtiː",
@@ -145835,20 +145771,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:der Whiskey",
-    "term": "der Whiskey",
-    "en": "whiskey",
-    "pos": "noun",
-    "level": "B1",
-    "gender": "der",
-    "plural": "die Whiskeys",
-    "ipa": "ˈvɪski",
-    "syn": [],
-    "ant": [],
-    "field": "Food and beverages",
-    "kind": "word"
-  },
-  {
     "id": "voc:C1:prognostizieren",
     "term": "prognostizieren",
     "en": "to forecast",
@@ -151555,7 +151477,9 @@
     "gender": "die",
     "plural": "die Discos",
     "ipa": "ˈdɪsko",
-    "syn": [],
+    "syn": [
+      "die Disko"
+    ],
     "ant": [],
     "field": "Free time",
     "kind": "word"
@@ -164410,20 +164334,6 @@
     "syn": [],
     "ant": [],
     "field": "Literature",
-    "kind": "word"
-  },
-  {
-    "id": "voc:A2:die Disko",
-    "term": "die Disko",
-    "en": "disco, club",
-    "pos": "noun",
-    "level": "A2",
-    "gender": "die",
-    "plural": "die Diskos",
-    "ipa": "ˈdɪsko",
-    "syn": [],
-    "ant": [],
-    "field": "Free time",
     "kind": "word"
   },
   {

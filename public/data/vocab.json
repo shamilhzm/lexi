@@ -47268,43 +47268,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:selbständig",
-    "term": "selbständig",
-    "en": "independent, self-employed",
-    "pos": "adjective",
-    "level": "A2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈzɛlpstˌʃtɛndɪç",
-    "def": "ohne Hilfe anderer oder Anleitung (auskommend)",
-    "syn": [
-      "eigenständig",
-      "unabhängig"
-    ],
-    "ant": [
-      "angestellt"
-    ],
-    "ex": [
-      {
-        "de": "Meine Schwester ist selbständig.",
-        "en": "My sister is self-employed.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Die Kinder arbeiten schon recht selbständig.",
-        "en": "The children already work quite independently.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Wer selbständig ist, trägt das ganze Risiko allein.",
-        "en": "Those who are self-employed bear all the risk alone.",
-        "lvl": "B2"
-      }
-    ],
-    "field": "Work",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:die Bewerbungsunterlagen",
     "term": "die Bewerbungsunterlagen",
     "en": "application documents",
@@ -53596,8 +53559,14 @@
     "plural": null,
     "ipa": "ˈzɛlpstˌʃtɛndɪç",
     "def": "independent",
-    "syn": [],
-    "ant": [],
+    "syn": [
+      "eigenständig",
+      "unabhängig",
+      "selbständig"
+    ],
+    "ant": [
+      "angestellt"
+    ],
     "ex": [
       {
         "de": "Sie arbeitet selbstständig.",
@@ -53613,6 +53582,21 @@
         "de": "Selbstständig zu arbeiten bedeutet Freiheit, aber auch volle Verantwortung.",
         "en": "Working independently means freedom, but also full responsibility.",
         "lvl": "C1"
+      },
+      {
+        "de": "Meine Schwester ist selbstständig.",
+        "en": "My sister is self-employed.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Kinder arbeiten schon recht selbstständig.",
+        "en": "The children already work quite independently.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wer selbstständig ist, trägt das ganze Risiko allein.",
+        "en": "Those who are self-employed bear all the risk alone.",
+        "lvl": "B2"
       }
     ],
     "field": "Adjectives",
@@ -76878,33 +76862,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A1:Herzlich willkommen!",
-    "term": "Herzlich willkommen!",
-    "en": "Welcome!",
-    "pos": "phrase",
-    "level": "A1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈhɛʁt͡slɪç vɪlˈkɔmən",
-    "def": "A warm greeting used to welcome someone.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Herzlich willkommen in unserer Stadt!",
-        "en": "Welcome to our city!",
-        "lvl": "A1"
-      },
-      {
-        "de": "Herzlich willkommen zu Hause!",
-        "en": "Welcome home!",
-        "lvl": "A1"
-      }
-    ],
-    "field": "Useful Phrases",
-    "kind": "word"
-  },
-  {
     "id": "voc:A1:Freut mich!",
     "term": "Freut mich!",
     "en": "Pleased to meet you!",
@@ -81593,7 +81550,8 @@
     "ipa": "t͡seːʔoːˈt͡svaɪ̯ʔaʊ̯sˌʃtoːs",
     "def": "The carbon dioxide released into the air, mainly by burning fuel.",
     "syn": [
-      "CO2-Emission"
+      "CO2-Emission",
+      "CO₂-Ausstoß"
     ],
     "ant": [],
     "ex": [
@@ -81606,6 +81564,16 @@
         "de": "Der CO2-Ausstoß muss drastisch sinken.",
         "en": "CO2 emissions have to fall drastically.",
         "lvl": "B2"
+      },
+      {
+        "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
+        "en": "Traffic causes a large part of CO₂ emissions.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
+        "en": "Per capita CO₂ emissions are twice as high here.",
+        "lvl": "C1"
       }
     ],
     "field": "Climate Change",
@@ -97174,33 +97142,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:der CO₂-Ausstoß",
-    "term": "der CO₂-Ausstoß",
-    "en": "CO₂ emissions",
-    "pos": "noun",
-    "level": "C1",
-    "gender": "der",
-    "plural": "die CO₂-Ausstöße",
-    "ipa": "t͡seːʔoːt͡svaɪ̯ˈʔaʊ̯sʃtoːs",
-    "def": "The carbon dioxide released into the air, mainly by burning fuel.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
-        "en": "Traffic causes a large part of CO₂ emissions.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
-        "en": "Per capita CO₂ emissions are twice as high here.",
-        "lvl": "C1"
-      }
-    ],
-    "field": "Politics & Sustainability",
-    "kind": "word"
-  },
-  {
     "id": "voc:C1:die Subvention",
     "term": "die Subvention",
     "en": "subsidy",
@@ -100783,6 +100724,16 @@
       {
         "de": "Herzlich willkommen an unserer Schule!",
         "en": "A warm welcome to our school!",
+        "lvl": "A1"
+      },
+      {
+        "de": "Herzlich willkommen in unserer Stadt!",
+        "en": "Welcome to our city!",
+        "lvl": "A1"
+      },
+      {
+        "de": "Herzlich willkommen zu Hause!",
+        "en": "Welcome home!",
         "lvl": "A1"
       }
     ],
@@ -120030,33 +119981,6 @@
         "de": "Eltern überlassen die sexuelle Aufklärung größtenteils immer noch der Schule.",
         "en": "Parents still leave sex education mostly to the school.",
         "lvl": "B1"
-      }
-    ],
-    "field": "Political and legal philosophy",
-    "kind": "word"
-  },
-  {
-    "id": "voc:B1:die Dynastíe",
-    "term": "die Dynastíe",
-    "en": "dynasty",
-    "pos": "noun",
-    "level": "B1",
-    "gender": "die",
-    "plural": "die Dynastien",
-    "ipa": "dynasˈtiː",
-    "def": "A line of rulers from the same family.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Die Dynastie herrschte über dreihundert Jahre.",
-        "en": "The dynasty ruled for over three hundred years.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Nach dem Tod des Königs endete die Dynastie.",
-        "en": "After the king's death the dynasty ended.",
-        "lvl": "B2"
       }
     ],
     "field": "Political and legal philosophy",
@@ -182694,16 +182618,18 @@
     "kind": "word"
   },
   {
-    "id": "voc:B2:der Whisky",
+    "id": "voc:B1:der Whisky",
     "term": "der Whisky",
     "en": "whisky",
     "pos": "noun",
-    "level": "B2",
+    "level": "B1",
     "gender": "der",
     "plural": "die Whiskys",
     "ipa": "ˈvɪski",
     "def": "whisky (alcoholic drink)",
-    "syn": [],
+    "syn": [
+      "der Whiskey"
+    ],
     "ant": [],
     "ex": [
       {
@@ -182715,6 +182641,16 @@
         "de": "Dieser Whisky ist zu stark.",
         "en": "This whisky is too strong.",
         "lvl": "B2"
+      },
+      {
+        "de": "Er trinkt gern einen Whisky am Abend.",
+        "en": "He likes a whisky in the evening.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Whisky kommt aus Schottland.",
+        "en": "The whisky comes from Scotland.",
+        "lvl": "B1"
       }
     ],
     "field": "Food and beverages",
@@ -189119,33 +189055,6 @@
       }
     ],
     "field": "Core Vocabulary",
-    "kind": "word"
-  },
-  {
-    "id": "voc:A2:der Klub",
-    "term": "der Klub",
-    "en": "alternative spelling of Club",
-    "pos": "noun",
-    "level": "A2",
-    "gender": "der",
-    "plural": "die Klubs",
-    "ipa": "klʊp",
-    "def": "The continuation of a political party in the National Council of Austria and the parliament of an Austrian federal state, in other parliaments called Fraktion",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Willkommen im Klub!",
-        "en": "Welcome to the club.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Der Klub hat dreißig Mitglieder.",
-        "en": "The club has thirty members.",
-        "lvl": "A2"
-      }
-    ],
-    "field": "Free time",
     "kind": "word"
   },
   {
@@ -208023,8 +207932,10 @@
     "gender": "der",
     "plural": "die Clubs",
     "ipa": "klʊp",
-    "def": null,
-    "syn": [],
+    "def": "A group of people who meet for a shared interest.",
+    "syn": [
+      "der Klub"
+    ],
     "ant": [],
     "ex": [
       {
@@ -208035,6 +207946,16 @@
       {
         "de": "Beide Clubs spielen am Samstag gegeneinander.",
         "en": "Both clubs play against each other on Saturday.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Willkommen im Club!",
+        "en": "Welcome to the club.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Club hat dreißig Mitglieder.",
+        "en": "The club has thirty members.",
         "lvl": "A2"
       }
     ],
@@ -217762,27 +217683,32 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:die Dynastie",
+    "id": "voc:B1:die Dynastie",
     "term": "die Dynastie",
     "en": "dynasty",
     "pos": "noun",
-    "level": "C1",
+    "level": "B1",
     "gender": "die",
     "plural": "die Dynastien",
     "ipa": "dynasˈtiː",
-    "def": null,
+    "def": "A line of rulers from the same family.",
     "syn": [],
     "ant": [],
     "ex": [
       {
-        "de": "Die Dynastie regierte über dreihundert Jahre.",
-        "en": "The dynasty ruled for over three hundred years.",
-        "lvl": "C1"
-      },
-      {
         "de": "Die Familie baute eine Dynastie in der Formel 1 auf.",
         "en": "The family built a dynasty in Formula 1.",
         "lvl": "C1"
+      },
+      {
+        "de": "Die Dynastie herrschte über dreihundert Jahre.",
+        "en": "The dynasty ruled for over three hundred years.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Nach dem Tod des Königs endete die Dynastie.",
+        "en": "After the king's death the dynasty ended.",
+        "lvl": "B2"
       }
     ],
     "field": "Politics & History",
@@ -291553,33 +291479,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:der Whiskey",
-    "term": "der Whiskey",
-    "en": "whiskey",
-    "pos": "noun",
-    "level": "B1",
-    "gender": "der",
-    "plural": "die Whiskeys",
-    "ipa": "ˈvɪski",
-    "def": null,
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Er trinkt gern einen Whiskey am Abend.",
-        "en": "He likes a whiskey in the evening.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Der Whiskey kommt aus Irland.",
-        "en": "The whiskey comes from Ireland.",
-        "lvl": "B1"
-      }
-    ],
-    "field": "Food and beverages",
-    "kind": "word"
-  },
-  {
     "id": "voc:C1:prognostizieren",
     "term": "prognostizieren",
     "en": "to forecast",
@@ -302578,7 +302477,9 @@
     "plural": "die Discos",
     "ipa": "ˈdɪsko",
     "def": null,
-    "syn": [],
+    "syn": [
+      "die Disko"
+    ],
     "ant": [],
     "ex": [
       {
@@ -302590,6 +302491,11 @@
         "de": "Die Disco ist bis vier Uhr offen.",
         "en": "The club is open until four.",
         "lvl": "A1"
+      },
+      {
+        "de": "Die Disco schließt um fünf Uhr morgens.",
+        "en": "The disco closes at five in the morning.",
+        "lvl": "A2"
       }
     ],
     "field": "Free time",
@@ -327379,33 +327285,6 @@
       }
     ],
     "field": "Literature",
-    "kind": "word"
-  },
-  {
-    "id": "voc:A2:die Disko",
-    "term": "die Disko",
-    "en": "disco, club",
-    "pos": "noun",
-    "level": "A2",
-    "gender": "die",
-    "plural": "die Diskos",
-    "ipa": "ˈdɪsko",
-    "def": null,
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Am Samstag gehen wir in die Disko.",
-        "en": "On Saturday we're going to the disco.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Die Disko schließt um fünf Uhr morgens.",
-        "en": "The disco closes at five in the morning.",
-        "lvl": "A2"
-      }
-    ],
-    "field": "Free time",
     "kind": "word"
   },
   {

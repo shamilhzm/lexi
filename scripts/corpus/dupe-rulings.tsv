@@ -2,6 +2,7 @@
 # Only groups whose copies agreed on gender, part of speech and gloss are here.
 # Cumulative across every pass: a merged duplicate cannot be re-derived, so rows are never dropped.
 # kept	kept level/sector	retired	absorbed	note
+Herzlich willkommen	A1/Everyday greetings and farewells	A2/Useful Phrases	ex	sector differs — resector?
 Rad fahren	A1/Sport & Exercise	A2/Everyday life basics	syn+ex+en	sector differs — resector?
 Rad fahren	A1/Sport & Exercise	A2/Fitness and training	syn+ex	sector differs — resector?
 abholen	A1/Core verbs	A2/Core verbs	ex	re-sectored from Miscellaneous
@@ -89,6 +90,8 @@ der Beruf	A1/Identity	A2/Core Vocabulary	syn+ex	sector differs — resector?
 der Bildschirm	A2/Communication	B1/Technology	ex	sector differs — resector?
 der Boden	A1/Home	A2/The Apartment	ex	sector differs — resector?
 der Bundestag	B1/History of Berlin	B2/Politics & Sustainability	ex	sector differs — resector?
+der CO2-Ausstoß	B2/Climate Change	C1/Politics & Sustainability	ex	sector differs — resector?
+der Club	A2/Free time	B1/Free time	ex	
 der Eingang	A1/Town & travel	B1/Home	ex	sector differs — resector?
 der Fehler	A1/Work	A2/Miscellaneous	ex	sector differs — resector?
 der Freund	A1/People	A2/Relationships, B1/Family relationships	ex	sector differs — resector?
@@ -130,6 +133,7 @@ der Verbraucher	B1/Advertising & Consumption	B2/Money & shopping	ex+en	sector di
 der Vertrag	B1/Political and legal philosophy	B2/Core Vocabulary	ex	sector differs — resector?
 der Vorschlag	A1/Weekend & Events	A2/Weekend & Events, B1/Communication	syn+ex	re-sectored from Miscellaneous
 der Wald	A1/Weather & nature	A2/Core Vocabulary	ex	sector differs — resector?
+der Whisky	B1/Food and beverages	B2/Food and beverages	ex	
 der Zug	A1/Town & travel	A2/Everyday life basics, B1/Games	ex+en	sector differs — resector?
 der Zusammenhang	B1/Abstract	B2/Core Vocabulary	ex	sector differs — resector?
 der öffentliche Nahverkehr	B1/Urban life	B2/Transport & Mobility	ex	sector differs — resector?
@@ -162,6 +166,8 @@ die Bewegung	B1/Health	B2/Prevention & Wellbeing	ex	sector differs — resector?
 die Bewerbung	A2/Work	B1/Work & career, B2/Job Applications	ex	sector differs — resector?
 die Briefmarke	A1/Post & Communication	B1/Communication	ex	sector differs — resector?
 die Brust	A2/Body	B1/Body parts	ex	sector differs — resector?
+die Disco	A1/Free time	A2/Free time	ex	
+die Dynastie	B1/Politics & History	C1/Political and legal philosophy	def+ex	sector differs — resector?
 die Düne	A2/Landscape & nature	B1/Skiing and snowboarding	ex	sector differs — resector?
 die Epoche	B1/Society	B2/Visual Arts	ex+en	sector differs — resector?
 die Figur	B1/Literature	B2/Literature & Film	ex	sector differs — resector?
@@ -323,6 +329,7 @@ scharf	A2/Food & drink	B1/Food and beverages	ex	sector differs — resector?
 schließen	A1/Core verbs	A2/Basic verbs, B2/Core Vocabulary	ex	sector differs — resector?
 schlüssig	C1/Rhetoric & Debate	C2/Rhetoric & Debate	ex	re-sectored from Core Vocabulary
 schnell	A1/Adjectives	A2/Core Vocabulary	ex	sector differs — resector?
+selbstständig	A1/Adjectives	A2/Work	syn+ant+ex	sector differs — resector?
 sich einschreiben	B1/University & study	B2/Studies & Training	ex	sector differs — resector?
 sich engagieren	B1/Social life	C1/Civil Society & Engagement	syn+ex	sector differs — resector?
 sich erholen	A2/Health	B1/Intermediate everyday verbs, B2/Body & Illness	ex+syn+en	sector differs — resector?
