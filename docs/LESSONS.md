@@ -53,7 +53,7 @@ One line each. The full story behind every line is under
 - **…finish a pass that drives something to zero.** Write the check that keeps it there in the same commit, and prove it fires by injecting the defect into a copy, never the shipped file.
 - **…revert a data file to undo something.** `git checkout` returns to the last commit, not the last good state. Undo with the tool that wrote it or a saved copy.
 - **…look a term up in a corpus with known duplicates.** Ask "does a row matching X exist?", never "what does the map say X is?" ([Class 3](#class-3--a-lookup-over-data-with-duplicates)).
-- **…move, rename, relevel or merge a card.** Ship `ID_MAP` entries. Four files hold a card id: `vocab.json`, `provenance.json`, `freq.json` and `idmap.ts` ([Class 4](#class-4--an-id-is-a-promise-and-moving-one-breaks-it-silently)).
+- **…move, rename, relevel or merge a card.** Ship `ID_MAP` entries. Four files hold a card id: `vocab.json`, `provenance.json`, `freq.json` and `idmap.ts`; a word that goes also needs its page redirected (`scripts/pages/redirects.json`) ([Class 4](#class-4--an-id-is-a-promise-and-moving-one-breaks-it-silently)).
 - **…claim a fact about the product in a doc.** Check it against `src/` at that moment ([Class 5](#class-5--a-document-asserting-something-the-code-contradicts)).
 - **…review the running product.** Get the build from the deployment (`version.json`), not from the checkout you were handed.
 - **…cite a rule in this repo's docs to refuse something.** Restate the rule as what it prevents, and check that the thing in front of you does that.
@@ -929,6 +929,17 @@ being read in texts, because the card it lived on was gone.
 
 **Rule:** a merge is read field by field like a new card, above all the fields the keeper
 lacked. And the spelling that goes needs a reader: `OTHER_SPELLINGS` in `matcher.ts`.
+
+### 2026-12-25 — I passed a merge on the tests I thought it touched
+
+After the seven merges I ran `src/lib`, `src/data` and `scripts/corpus`, 3,348 tests, all
+green, and called the lane verified. Six of the spellings that went had published word
+pages (`/wort/klub`), and the test that no published page may 404 lives in `scripts/pages`.
+The full suite on a clean clone found it.
+
+**Rule:** a merged or renamed card moves its public address too. Add the old slug to
+`scripts/pages/redirects.json` in the same commit as its `ID_MAP` entry, and pass a corpus
+batch on the whole suite, never on the folders that look related.
 
 ### 2026-12-25 — three backlog examples were no longer true
 
