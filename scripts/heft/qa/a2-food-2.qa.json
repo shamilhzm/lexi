@@ -1,0 +1,674 @@
+{
+ "chunk": "a2-food-2",
+ "words": {
+  "voc:A2:der Kakao": {
+   "status": "passed",
+   "sha": "2a6408474d",
+   "bytes": 1571,
+   "pencil": "coral",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "2a6408474d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hot chocolate",
+     "alt": [
+      "cocoa",
+      "chocolate"
+     ],
+     "de": "der Kakao",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kaffee",
+     "round": 1,
+     "sha": "2a6408474d",
+     "withSha": "5107051acf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has whipped cream and a chocolate bar, while B is a steaming cup on a saucer."
+    }
+   ]
+  },
+  "voc:A2:die Limonade": {
+   "status": "passed",
+   "sha": "95c84a446d",
+   "bytes": 2176,
+   "pencil": "ochre",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "95c84a446d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "lemonade",
+     "alt": [
+      "lemon juice",
+      "jug"
+     ],
+     "de": "die Limonade",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Saft",
+     "round": 1,
+     "sha": "95c84a446d",
+     "withSha": "6e88d2a6a7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a glass beside an apple, while B has a jug with lemon slices and a bubbly glass."
+    }
+   ]
+  },
+  "voc:A2:der Alkohol": {
+   "status": "passed",
+   "sha": "43b7fa98de",
+   "bytes": 2277,
+   "pencil": "brown",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "43b7fa98de",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "alcohol",
+     "alt": [
+      "drinks",
+      "alcoholic beverages"
+     ],
+     "de": "der Alkohol",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Büfett": {
+   "status": "passed",
+   "sha": "06fde9f7ec",
+   "bytes": 1911,
+   "pencil": "graphite",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "06fde9f7ec",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "buffet",
+     "alt": [
+      "set table",
+      "food"
+     ],
+     "de": "das Büfett",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Schale": {
+   "status": "passed",
+   "sha": "2280a6fca4",
+   "bytes": 1542,
+   "pencil": "ochre",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "2280a6fca4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "banana peel",
+     "alt": [
+      "peel",
+      "skin"
+     ],
+     "de": "die Bananenschale",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:scharf": {
+   "status": "passed",
+   "sha": "c678aa4138",
+   "bytes": 1619,
+   "pencil": "brick",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "c678aa4138",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "spicy",
+     "alt": [
+      "hot",
+      "chili pepper"
+     ],
+     "de": "scharf",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Getreide": {
+   "status": "passed",
+   "sha": "ae47cdaef3",
+   "bytes": 3989,
+   "pencil": "ochre",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "ae47cdaef3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "grain",
+     "alt": [
+      "cereal",
+      "wheat"
+     ],
+     "de": "das Getreide",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Feld",
+     "round": 1,
+     "sha": "ae47cdaef3",
+     "withSha": "ed7cd088d1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows ears of cereal and grains, while B is a ploughed field."
+    }
+   ]
+  },
+  "voc:A2:das Feld": {
+   "status": "passed",
+   "sha": "ed7cd088d1",
+   "bytes": 1039,
+   "pencil": "ochre",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "ed7cd088d1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "field",
+     "alt": [
+      "farmland",
+      "countryside"
+     ],
+     "de": "das Feld",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Getreide",
+     "round": 1,
+     "sha": "ed7cd088d1",
+     "withSha": "ae47cdaef3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows ears of cereal and grains, while B is a ploughed field."
+    }
+   ]
+  },
+  "voc:A2:durstig": {
+   "status": "passed",
+   "sha": "9b8c5ac30e",
+   "bytes": 2651,
+   "pencil": "coral",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "9b8c5ac30e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "thirst",
+     "alt": [
+      "thirsty",
+      "heat"
+     ],
+     "de": "der Durst",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:satt": {
+   "status": "passed",
+   "sha": "ac22f440ed",
+   "bytes": 3143,
+   "pencil": "sky",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "ac22f440ed",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "full",
+     "alt": [
+      "to be stuffed",
+      "satisfied"
+     ],
+     "de": "satt",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Kantine": {
+   "status": "passed",
+   "sha": "5b3f868911",
+   "bytes": 4674,
+   "pencil": "coral",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "5b3f868911",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "canteen",
+     "alt": [
+      "cafeteria",
+      "self-service"
+     ],
+     "de": "die Kantine",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Kellner": {
+   "status": "passed",
+   "sha": "88b03d8b1b",
+   "bytes": 2608,
+   "pencil": "graphite",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "88b03d8b1b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "waiter",
+     "alt": [
+      "to serve",
+      "service"
+     ],
+     "de": "der Kellner",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kellnerin",
+     "round": 1,
+     "sha": "88b03d8b1b",
+     "withSha": "0237ee49e4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a woman with a bun and dress carrying a tray, and B a man in a waistcoat."
+    }
+   ]
+  },
+  "voc:A2:die Köchin": {
+   "status": "passed",
+   "sha": "4f68b0de73",
+   "bytes": 3766,
+   "pencil": "coral",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "4f68b0de73",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cook",
+     "alt": [
+      "chef",
+      "to cook"
+     ],
+     "de": "die Köchin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Koch",
+     "round": 1,
+     "sha": "4f68b0de73",
+     "withSha": "e3e9e1d305",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cook with a long braid and skirt, while B is a cook without them."
+    }
+   ]
+  },
+  "voc:A2:der Konditor": {
+   "status": "passed",
+   "sha": "de5f11f8a8",
+   "bytes": 3100,
+   "pencil": "coral",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "de5f11f8a8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pastry chef",
+     "alt": [
+      "baker",
+      "to decorate a cake"
+     ],
+     "de": "der Konditor",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Bäcker",
+     "round": 1,
+     "sha": "de5f11f8a8",
+     "withSha": "bd9f8b8a19",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A takes bread out of an oven, while B decorates a tiered cake."
+    }
+   ]
+  },
+  "voc:A2:die Kneipe": {
+   "status": "passed",
+   "sha": "88ba986750",
+   "bytes": 1761,
+   "pencil": "brown",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "88ba986750",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pub",
+     "alt": [
+      "bar",
+      "tavern"
+     ],
+     "de": "die Kneipe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Theke",
+     "round": 1,
+     "sha": "88ba986750",
+     "withSha": "a398b3cd02",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a building with a beer sign, while B is a counter with a tap and stools."
+    }
+   ]
+  },
+  "voc:A2:die Theke": {
+   "status": "passed",
+   "sha": "a398b3cd02",
+   "bytes": 2070,
+   "pencil": "ochre",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "a398b3cd02",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bar",
+     "alt": [
+      "pub",
+      "counter"
+     ],
+     "de": "die Kneipe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Kneipe",
+     "round": 1,
+     "sha": "a398b3cd02",
+     "withSha": "88ba986750",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a building with a beer sign, while B is a counter with a tap and stools."
+    }
+   ]
+  },
+  "voc:A2:der Biergarten": {
+   "status": "passed",
+   "sha": "e21ef83f4d",
+   "bytes": 2422,
+   "pencil": "leaf",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "e21ef83f4d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "beer garden",
+     "alt": [
+      "picnic table",
+      "Oktoberfest"
+     ],
+     "de": "der Biergarten",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Gartenmöbel",
+     "round": 1,
+     "sha": "e21ef83f4d",
+     "withSha": "4c047a6db3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows chairs, a table and a parasol, while B has beer mugs and a pretzel under a tree."
+    }
+   ]
+  },
+  "voc:A2:das Bierfass": {
+   "status": "passed",
+   "sha": "381b4a831a",
+   "bytes": 1766,
+   "pencil": "camel",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "381b4a831a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "barrel of beer",
+     "alt": [
+      "keg",
+      "beer"
+     ],
+     "de": "das Fass",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Eis": {
+   "status": "passed",
+   "sha": "41ab1f60f1",
+   "bytes": 1916,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "41ab1f60f1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ice cubes",
+     "alt": [
+      "ice",
+      "to melt"
+     ],
+     "de": "das Eis",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Glas",
+     "round": 1,
+     "sha": "41ab1f60f1",
+     "withSha": "95d6e86c12",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows melting ice cubes and B a drinking glass."
+    }
+   ]
+  },
+  "voc:A2:die Metzgerei": {
+   "status": "passed",
+   "sha": "793982e3b3",
+   "bytes": 3409,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "793982e3b3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "butcher's shop",
+     "alt": [
+      "meat",
+      "sausages"
+     ],
+     "de": "die Metzgerei",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Bäckerei",
+     "round": 1,
+     "sha": "793982e3b3",
+     "withSha": "6716b38058",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A displays bread and pretzels, while B displays sausages and meat."
+    }
+   ]
+  },
+  "voc:A2:das Rauchverbot": {
+   "status": "passed",
+   "sha": "0416c367fd",
+   "bytes": 832,
+   "pencil": "brick",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "0416c367fd",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "no smoking",
+     "alt": [
+      "smoking ban",
+      "non-smoker"
+     ],
+     "de": "das Rauchverbot",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Zigarette",
+     "round": 1,
+     "sha": "0416c367fd",
+     "withSha": "b45b46a500",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a prohibition sign over the cigarette and B shows only the cigarette."
+    }
+   ]
+  },
+  "voc:A2:trocknen": {
+   "status": "passed",
+   "sha": "ec4b13a2d0",
+   "bytes": 3139,
+   "pencil": "sky",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "ec4b13a2d0",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to dry the dishes",
+     "alt": [
+      "to wash up",
+      "dishwashing"
+     ],
+     "de": "abtrocknen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Wäsche",
+     "round": 1,
+     "sha": "ec4b13a2d0",
+     "withSha": "3adb7106f9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows clothes on a line, while B shows someone drying a plate with a cloth."
+    }
+   ]
+  },
+  "voc:A2:der Abstellraum": {
+   "status": "passed",
+   "sha": "57515e665b",
+   "bytes": 1251,
+   "pencil": "camel",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "57515e665b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "storage room",
+     "alt": [
+      "cupboard",
+      "closet"
+     ],
+     "de": "die Abstellkammer",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

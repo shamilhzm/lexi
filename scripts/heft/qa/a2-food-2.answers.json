@@ -1,0 +1,380 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-food-2.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0237ee49e4": "voc:A1:die Kellnerin",
+  "0416c367fd": "voc:A2:das Rauchverbot",
+  "06fde9f7ec": "voc:A2:das Büfett",
+  "2280a6fca4": "voc:A2:die Schale",
+  "2a6408474d": "voc:A2:der Kakao",
+  "381b4a831a": "voc:A2:das Bierfass",
+  "3adb7106f9": "voc:A1:die Wäsche",
+  "41ab1f60f1": "voc:A2:das Eis",
+  "43b7fa98de": "voc:A2:der Alkohol",
+  "4c047a6db3": "voc:A1:die Gartenmöbel",
+  "4f68b0de73": "voc:A2:die Köchin",
+  "5107051acf": "voc:A1:der Kaffee",
+  "57515e665b": "voc:A2:der Abstellraum",
+  "5b3f868911": "voc:A2:die Kantine",
+  "6716b38058": "voc:A1:die Bäckerei",
+  "6e88d2a6a7": "voc:A1:der Saft",
+  "793982e3b3": "voc:A2:die Metzgerei",
+  "88b03d8b1b": "voc:A2:der Kellner",
+  "88ba986750": "voc:A2:die Kneipe",
+  "95c84a446d": "voc:A2:die Limonade",
+  "95d6e86c12": "voc:A1:das Glas",
+  "9b8c5ac30e": "voc:A2:durstig",
+  "a398b3cd02": "voc:A2:die Theke",
+  "ac22f440ed": "voc:A2:satt",
+  "ae47cdaef3": "voc:A2:das Getreide",
+  "b45b46a500": "voc:A1:die Zigarette",
+  "bd9f8b8a19": "voc:A1:der Bäcker",
+  "c678aa4138": "voc:A2:scharf",
+  "de5f11f8a8": "voc:A2:der Konditor",
+  "e21ef83f4d": "voc:A2:der Biergarten",
+  "e3e9e1d305": "voc:A1:der Koch",
+  "ec4b13a2d0": "voc:A2:trocknen",
+  "ed7cd088d1": "voc:A2:das Feld"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0416c367fd": {
+     "en": "no smoking",
+     "alt": [
+      "smoking ban",
+      "non-smoker"
+     ],
+     "de": "das Rauchverbot"
+    },
+    "2a6408474d": {
+     "en": "hot chocolate",
+     "alt": [
+      "cocoa",
+      "chocolate"
+     ],
+     "de": "der Kakao"
+    },
+    "43b7fa98de": {
+     "en": "alcohol",
+     "alt": [
+      "drinks",
+      "alcoholic beverages"
+     ],
+     "de": "der Alkohol"
+    },
+    "5b3f868911": {
+     "en": "canteen",
+     "alt": [
+      "cafeteria",
+      "self-service"
+     ],
+     "de": "die Kantine"
+    },
+    "88ba986750": {
+     "en": "pub",
+     "alt": [
+      "bar",
+      "tavern"
+     ],
+     "de": "die Kneipe"
+    },
+    "ac22f440ed": {
+     "en": "full",
+     "alt": [
+      "to be stuffed",
+      "satisfied"
+     ],
+     "de": "satt"
+    },
+    "c678aa4138": {
+     "en": "spicy",
+     "alt": [
+      "hot",
+      "chili pepper"
+     ],
+     "de": "scharf"
+    },
+    "ec4b13a2d0": {
+     "en": "to dry the dishes",
+     "alt": [
+      "to wash up",
+      "dishwashing"
+     ],
+     "de": "abtrocknen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "06fde9f7ec": {
+     "en": "buffet",
+     "alt": [
+      "set table",
+      "food"
+     ],
+     "de": "das Büfett"
+    },
+    "381b4a831a": {
+     "en": "barrel of beer",
+     "alt": [
+      "keg",
+      "beer"
+     ],
+     "de": "das Fass"
+    },
+    "4f68b0de73": {
+     "en": "cook",
+     "alt": [
+      "chef",
+      "to cook"
+     ],
+     "de": "die Köchin"
+    },
+    "793982e3b3": {
+     "en": "butcher's shop",
+     "alt": [
+      "meat",
+      "sausages"
+     ],
+     "de": "die Metzgerei"
+    },
+    "95c84a446d": {
+     "en": "lemonade",
+     "alt": [
+      "lemon juice",
+      "jug"
+     ],
+     "de": "die Limonade"
+    },
+    "a398b3cd02": {
+     "en": "bar",
+     "alt": [
+      "pub",
+      "counter"
+     ],
+     "de": "die Kneipe"
+    },
+    "de5f11f8a8": {
+     "en": "pastry chef",
+     "alt": [
+      "baker",
+      "to decorate a cake"
+     ],
+     "de": "der Konditor"
+    },
+    "ed7cd088d1": {
+     "en": "field",
+     "alt": [
+      "farmland",
+      "countryside"
+     ],
+     "de": "das Feld"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "2280a6fca4": {
+     "en": "banana peel",
+     "alt": [
+      "peel",
+      "skin"
+     ],
+     "de": "die Bananenschale"
+    },
+    "41ab1f60f1": {
+     "en": "ice cubes",
+     "alt": [
+      "ice",
+      "to melt"
+     ],
+     "de": "das Eis"
+    },
+    "57515e665b": {
+     "en": "storage room",
+     "alt": [
+      "cupboard",
+      "closet"
+     ],
+     "de": "die Abstellkammer"
+    },
+    "88b03d8b1b": {
+     "en": "waiter",
+     "alt": [
+      "to serve",
+      "service"
+     ],
+     "de": "der Kellner"
+    },
+    "9b8c5ac30e": {
+     "en": "thirst",
+     "alt": [
+      "thirsty",
+      "heat"
+     ],
+     "de": "der Durst"
+    },
+    "ae47cdaef3": {
+     "en": "grain",
+     "alt": [
+      "cereal",
+      "wheat"
+     ],
+     "de": "das Getreide"
+    },
+    "e21ef83f4d": {
+     "en": "beer garden",
+     "alt": [
+      "picnic table",
+      "Oktoberfest"
+     ],
+     "de": "der Biergarten"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2a6408474d",
+     "B": "5107051acf",
+     "reply": {
+      "A": "cocoa / hot chocolate (der Kakao)",
+      "B": "coffee (der Kaffee)",
+      "confidence": "sure",
+      "why": "A has whipped cream and a chocolate bar, while B is a steaming cup on a saucer."
+     }
+    },
+    "p2": {
+     "A": "6e88d2a6a7",
+     "B": "95c84a446d",
+     "reply": {
+      "A": "juice (der Saft)",
+      "B": "lemonade / fizzy drink (die Limonade)",
+      "confidence": "sure",
+      "why": "A is a glass beside an apple, while B has a jug with lemon slices and a bubbly glass."
+     }
+    },
+    "p3": {
+     "A": "0237ee49e4",
+     "B": "88b03d8b1b",
+     "reply": {
+      "A": "waitress, waiter (die Kellnerin)",
+      "B": "waiter (der Kellner)",
+      "confidence": "sure",
+      "why": "A shows a woman with a bun and dress carrying a tray, and B a man in a waistcoat."
+     }
+    },
+    "p4": {
+     "A": "4f68b0de73",
+     "B": "e3e9e1d305",
+     "reply": {
+      "A": "cook, a cooker (die Köchin)",
+      "B": "cook, chef (der Koch)",
+      "confidence": "sure",
+      "why": "A is a cook with a long braid and skirt, while B is a cook without them."
+     }
+    },
+    "p5": {
+     "A": "bd9f8b8a19",
+     "B": "de5f11f8a8",
+     "reply": {
+      "A": "baker (der Bäcker)",
+      "B": "pastry chef (der Konditor)",
+      "confidence": "sure",
+      "why": "A takes bread out of an oven, while B decorates a tiered cake."
+     }
+    },
+    "p6": {
+     "A": "88ba986750",
+     "B": "a398b3cd02",
+     "reply": {
+      "A": "pub (die Kneipe)",
+      "B": "bar (die Theke)",
+      "confidence": "sure",
+      "why": "A is a building with a beer sign, while B is a counter with a tap and stools."
+     }
+    },
+    "p7": {
+     "A": "4c047a6db3",
+     "B": "e21ef83f4d",
+     "reply": {
+      "A": "garden furniture (die Gartenmöbel)",
+      "B": "beer garden (der Biergarten)",
+      "confidence": "sure",
+      "why": "A shows chairs, a table and a parasol, while B has beer mugs and a pretzel under a tree."
+     }
+    },
+    "p8": {
+     "A": "41ab1f60f1",
+     "B": "95d6e86c12",
+     "reply": {
+      "A": "ice (das Eis)",
+      "B": "glass (das Glas)",
+      "confidence": "sure",
+      "why": "A shows melting ice cubes and B a drinking glass."
+     }
+    },
+    "p9": {
+     "A": "ae47cdaef3",
+     "B": "ed7cd088d1",
+     "reply": {
+      "A": "grain, cereal (das Getreide)",
+      "B": "square / field (das Feld)",
+      "confidence": "sure",
+      "why": "A shows ears of cereal and grains, while B is a ploughed field."
+     }
+    },
+    "p10": {
+     "A": "0416c367fd",
+     "B": "b45b46a500",
+     "reply": {
+      "A": "smoking ban (das Rauchverbot)",
+      "B": "cigarette (die Zigarette)",
+      "confidence": "sure",
+      "why": "A has a prohibition sign over the cigarette and B shows only the cigarette."
+     }
+    },
+    "p11": {
+     "A": "3adb7106f9",
+     "B": "ec4b13a2d0",
+     "reply": {
+      "A": "laundry, washing (die Wäsche)",
+      "B": "to dry (trocknen)",
+      "confidence": "sure",
+      "why": "A shows clothes on a line, while B shows someone drying a plate with a cloth."
+     }
+    },
+    "p12": {
+     "A": "6716b38058",
+     "B": "793982e3b3",
+     "reply": {
+      "A": "bakery (die Bäckerei)",
+      "B": "butcher's (shop) (die Metzgerei)",
+      "confidence": "sure",
+      "why": "A displays bread and pretzels, while B displays sausages and meat."
+     }
+    }
+   }
+  }
+ ]
+}
