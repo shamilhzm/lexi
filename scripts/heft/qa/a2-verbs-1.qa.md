@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-verbs-1.answers.json and a2-verbs-1.accept.json. Do not edit by hand. -->
 
-26 drawn · **23 passed** · 3 failed · 0 untested · 0 skipped
+26 drawn · **25 passed** · 1 failed · 0 untested · 0 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -12,14 +12,14 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✗ | reden | conversation · das Gespräch | – | 1 | sich streiten ✓ sure | sky 36% | 2836 |
+| ✗ | reden | to explain · erklären | – | 2 | sich streiten ✓ sure | skin2 49% | 3539 |
 | ✓ | rufen | to shout · rufen | – | 1 | singen ✓ sure; singen ✓ sure | skin3 53% | 2600 |
-| ✓ | sich streiten | argument · der Streit | – | 1 | reden ✓ sure | skin3 42% | 3779 |
+| ✓ | sich streiten | argument · der Streit | – | 1 | reden ✓ sure; reden ✓ sure | skin3 42% | 3779 |
 | ✓ | sich beeilen | to hurry · sich beeilen | – | 1 | laufen ✓ sure | brown 62% | 2754 |
 | ✓ | verstecken | to hide · sich verstecken | – | 1 | – | brown 54% | 3471 |
-| ✗ | stoppen | hand · die Hand | – | 1 | – | skin2 83% | 1170 |
+| ✓ | stoppen | to stop · anhalten | – | 2 | – | brown 65% | 3907 |
 | ✓ | brechen | to break · brechen | – | 1 | – | brown 38% | 1951 |
-| ✗ | aufheben | to lift · heben | – | 1 | putzen ✓ sure | coral 63% | 2376 |
+| ✓ | aufheben | to pick up · aufheben | – | 2 | putzen ✓ sure | sky 45% | 3075 |
 | ✓ | rollen | to roll · rollen | – | 1 | – | graphite 77% | 594 |
 | ✓ | tauschen | to exchange · tauschen | – | 1 | – | coral 35% | 2588 |
 | ✓ | gießen | to water · gießen | – | 1 | der Garten ✓ sure | sky 62% | 3180 |
@@ -42,8 +42,12 @@ words given, and pass only if told apart with the drawings that ship.
 ## Open
 
 - **reden** (failed): redraw it.
-- **stoppen** (failed): redraw it.
-- **aufheben** (failed): redraw it.
+
+## Redrawn after a blind failure
+
+- **reden**: round 1, drawing 9aff867a4c: “conversation” · das Gespräch ✗ → round 2, drawing c13ca439dc: “to explain” · erklären ✗.
+- **stoppen**: round 1, drawing 86c21b69fa: “hand” · die Hand ✗ → round 2, drawing be97cdf217: “to stop” · anhalten ✓.
+- **aufheben**: round 1, drawing 1fcbbfcf75: “to lift” · heben ✗ → round 2, drawing dbdbcdf6ec: “to pick up” · aufheben ✓.
 
 ## Skipped
 

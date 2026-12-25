@@ -53,19 +53,27 @@ function bust(x: number, hy: number, skin: string, style: Style, hp: string, top
 // Talking and calling.
 
 {
-  // Talking: two people turned to each other, each with a calm round speech bubble of
-  // wavy lines, one a hand lifted as they explain.
-  const a = bust(58, 108, P.skin2, 'short', P.brown, P.sky, 22, 40);
-  const b = bust(182, 108, P.skin2, 'long', P.brown, '', 22, 40);
-  const B1 = 'M28 18 H100 C110 18 116 24 116 34 V50 C116 60 110 66 100 66 H74 L62 82 L60 66 H28 C18 66 12 60 12 50 V34 C12 24 18 18 28 18 Z';
-  const B2 = 'M140 30 H212 C222 30 228 36 228 46 V54 C228 64 222 70 212 70 H184 L180 84 L168 70 H140 C130 70 124 64 124 54 V46 C124 36 130 30 140 30 Z';
+  // Talking: one person doing all of it, mouth open and a palm held out to explain,
+  // with one big speech bubble full of lines. Nobody answers.
+  const k = (q: Pt): Pt => [8 + (q[0] - 8) * 0.86, 194 + (q[1] - 194) * 0.86];
+  const HEAD = mapPath('M70 30 C96 30 112 50 112 70 L122 88 C124 92 120 94 114 94 L113 101 C110 103 104 104 98 105 C103 108 108 112 112 116 C112 124 106 130 96 128 L86 126 L88 142 L50 146 L48 118 C34 108 26 92 26 76 C26 50 46 30 70 30 Z', k);
+  const HAIR = mapPath('M26 82 C18 50 40 24 70 24 C96 24 112 38 113 62 C98 62 86 56 76 46 C72 62 62 68 54 70 C60 84 56 96 48 104 C38 102 30 94 26 82 Z', k);
+  const BODY = mapPath('M50 134 C26 138 10 158 8 194 H110 C108 164 100 144 86 136 C76 148 60 148 50 134 Z', k);
+  const BUBBLE = 'M130 14 H216 C226 14 232 20 232 30 V92 C232 102 226 108 216 108 H152 L112 118 L130 96 C122 94 118 88 118 80 V30 C118 20 122 14 130 14 Z';
+  const ARM = 'M62 160 L90 174 L132 146 L142 162 L98 188 C92 191 86 190 80 186 L52 176 Z';
+  const HAND = 'M132 146 C142 138 156 140 170 142 L186 134 C198 130 202 140 196 148 C188 158 170 168 156 168 C150 168 146 166 142 162 Z';
+  const THUMB = 'M144 143 C142 132 146 122 153 122 C160 124 156 136 157 143 Z';
+  const wave = (y: number, x1: number) => {
+    let w = d`M132 ${y}`;
+    for (let x = 132; x < x1; x += 14) w += d` C${x + 4} ${y - 6} ${x + 10} ${y + 6} ${x + 14} ${y}`;
+    return w;
+  };
   draw('reden', picture(
-    pen(a.back, b.back), pencil(a.fill, b.fill),
-    pen(a.front, b.front, paper(B1), paper(B2),
-      thin('M28 34 C34 29 40 39 46 34 C52 29 58 39 64 34 C70 29 76 39 82 34 C88 29 94 39 100 34', 2.2),
-      thin('M28 50 C34 45 40 55 46 50 C52 45 58 55 64 50 C70 45 76 55 82 50', 2.2),
-      thin('M140 46 C146 41 152 51 158 46 C164 41 170 51 176 46 C182 41 188 51 194 46 C200 41 206 51 212 46', 2.2),
-      thin('M140 58 C146 53 152 63 158 58 C164 53 170 63 176 58', 2.2)),
+    pen(paper(BODY), paper(HEAD)),
+    pencil(path(BODY, { fill: P.sky }), path(HEAD, { fill: P.skin2 }), path(HAIR, { fill: P.brown })),
+    pen(path(BODY), path(HEAD), path(HAIR), paper(BUBBLE), thin(`${wave(34, 210)} ${wave(52, 214)} ${wave(70, 206)} ${wave(88, 176)}`, 2.4), paper(ARM), paper(THUMB), paper(HAND)),
+    pencil(path(ARM, { fill: P.sky }), path(THUMB, { fill: P.skin2 }), path(HAND, { fill: P.skin2 })),
+    pen(path(ARM), path(THUMB), path(HAND), thin('M170 150 L194 141 M168 158 L188 151', 1.8)),
   ));
 }
 
@@ -160,16 +168,25 @@ function bust(x: number, hy: number, skin: string, style: Style, hp: string, top
 }
 
 {
-  // Stop: a big open palm held up at you, the sleeve below it, short lines of the halt
-  // either side.
-  const HAND = 'M88 144 C80 130 66 116 54 104 C46 94 56 84 66 90 L86 108 V48 C86 36 103 36 103 48 V96 H106 V30 C106 18 123 18 123 30 V96 H126 V38 C126 26 143 26 143 38 V100 H146 V58 C146 47 162 47 162 58 V118 C162 134 158 144 152 152 H94 Z';
-  const CUFF = 'M90 152 H156 L160 170 H86 Z';
-  const SLEEVE = 'M88 170 H158 L164 194 H82 Z';
+  // Stopping: someone holds out a flat hand, and the car has braked right in front of
+  // it, nose dipped, its skid marks still behind.
+  const f = figure({
+    head: [56, 52], neck: [54, 67], hip: [50, 114],
+    farArm: [[52, 74], [46, 96], [50, 116]], nearArm: [[55, 74], [78, 80], [98, 76]],
+    farLeg: [[48, 114], [36, 140], [28, 168]], nearLeg: [[52, 114], [64, 140], [70, 170]],
+  }, { skin: P.skin2, hair: 'short', hairPencil: P.brown, top: P.coral });
+  const HAND = mapPath('M88 144 C80 130 66 116 54 104 C46 94 56 84 66 90 L86 108 V48 C86 36 103 36 103 48 V96 H106 V30 C106 18 123 18 123 30 V96 H126 V38 C126 26 143 26 143 38 V100 H146 V58 C146 47 162 47 162 58 V118 C162 134 158 144 152 152 H94 Z',
+    (q) => [97 + (q[0] - 86) * 0.33, 78 + (q[1] - 148) * 0.33]);
+  const tip = turn([152, 160], -4);
+  const CAR = mapPath('M128 160 V136 C128 128 134 126 144 124 L158 102 C160 98 164 96 170 96 H194 C200 96 204 100 206 106 L212 124 C218 126 220 130 220 136 V160 Z', tip);
+  const WIN = mapPath('M153 124 L164 105 H178 V124 Z M185 105 H196 L202 124 H185 Z', tip);
   draw('stoppen', picture(
-    pen(paper(HAND), paper(CUFF), paper(SLEEVE)),
-    pencil(path(HAND, { fill: P.skin2 }), path(SLEEVE, { fill: P.brick })),
-    pen(path(HAND), path(CUFF), path(SLEEVE), thin('M98 118 C112 112 130 118 136 134 M98 118 C106 128 108 138 106 148'),
-      path('M44 34 L60 48 M30 68 H50 M196 34 L180 48 M210 68 H190', { 'stroke-width': 3.5 })),
+    ...layers3(f),
+    pen(paper(HAND), paper(CAR)),
+    pencil(path(HAND, { fill: P.skin2 }), path(CAR, { fill: P.brown })),
+    pen(path(HAND), path(CAR), paper(WIN), circle(150, 162, 13, { fill: 'paper' }), circle(150, 162, 4), circle(201, 160, 13, { fill: 'paper' }), circle(201, 160, 4),
+      path('M216 176 H234 M212 170 H224 M228 170 H234', { 'stroke-width': 4 }),
+      thin('M224 156 C232 154 234 146 228 142', 2.2), ground(12, 210)),
   ));
 }
 
@@ -199,21 +216,24 @@ function bust(x: number, hy: number, skin: string, style: Style, hp: string, top
 }
 
 {
-  // Picking up: bent right down, knees soft, the fingers closing on a fallen cap; one
-  // bold arrow says which way it goes.
+  // Picking up: crouched down, the fingers closing on the cuff of a dropped glove, a
+  // short dashed curve showing its way up off the ground.
   const f = figure({
-    head: [146, 82], neck: [129, 88], hip: [74, 104],
-    farArm: [[126, 94], [140, 122], [154, 150]], nearArm: [[124, 94], [136, 128], [153, 154]],
-    farLeg: [[72, 104], [108, 132], [96, 170]], nearLeg: [[78, 104], [86, 140], [58, 170]],
-  }, { skin: P.skin3, hair: 'bun', hairPencil: P.brown, top: P.coral });
-  const HAT = 'M138 170 C136 150 150 144 162 146 C176 148 182 158 182 170 Z';
-  const ARROW = 'M198 160 V90 H186 L206 62 L226 90 H214 V160 Z';
+    head: [128, 66], neck: [115, 78], hip: [72, 124],
+    farArm: [[112, 86], [128, 116], [148, 138]], nearArm: [[110, 86], [118, 120], [142, 140]],
+    farLeg: [[70, 124], [112, 128], [94, 170]], nearLeg: [[74, 124], [104, 152], [56, 168]],
+  }, { skin: P.skin3, hair: 'bun', hairPencil: P.brown, top: P.sky });
+  const GLOVE = mapPath('M142 136 H158 L160 150 C168 146 176 150 172 156 L164 162 V172 C164 177 158 177 157 172 L156 166 V174 C156 179 149 179 149 174 V166 L147 172 C146 177 140 176 140 171 L141 150 Z', turn([150, 140], -14));
   draw('aufheben', picture(
-    pen(paper(HAT), paper(ARROW)),
-    pencil(path(ARROW, { fill: P.coral }), path(HAT, { fill: P.brown })),
-    pen(path(ARROW), path(HAT), thin('M140 163 H181', 2.2), circle(163, 143, 5, { fill: 'paper' })),
     ...layers3(f),
-    pen(ground(36, 188)),
+    pen(paper(GLOVE)),
+    pencil(path(GLOVE, { fill: P.brown })),
+    pen(path(GLOVE), thin(mapPath('M142 144 H159', turn([150, 140], -14)), 2),
+      circle(146, 138, 5, { fill: 'paper', 'stroke-width': 2.2 }),
+      path('M196 170 C198 162 197 156 194 150 M190 142 C186 137 182 134 176 132 M180 126 L174 132 L181 137', { 'stroke-width': 2.4 }),
+      ground(34, 204)),
+    pencil(circle(146, 138, 5, { fill: P.skin3 })),
+    pen(circle(146, 138, 5, { 'stroke-width': 2.2 })),
   ));
 }
 

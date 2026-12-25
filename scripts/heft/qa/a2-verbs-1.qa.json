@@ -3,10 +3,10 @@
  "words": {
   "voc:A2:reden": {
    "status": "failed",
-   "sha": "9aff867a4c",
-   "bytes": 2836,
-   "pencil": "sky",
-   "share": 0.36,
+   "sha": "c13ca439dc",
+   "bytes": 3539,
+   "pencil": "skin2",
+   "share": 0.49,
    "tries": [
     {
      "sha": "9aff867a4c",
@@ -20,6 +20,19 @@
      "de": "das Gespräch",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "c13ca439dc",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to explain",
+     "alt": [
+      "to speak",
+      "to tell"
+     ],
+     "de": "erklären",
+     "pass": false,
+     "article": null
     }
    ],
    "pairs": [
@@ -31,6 +44,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows fists and jagged angry bubbles, while B shows calm speech bubbles."
+    },
+    {
+     "with": "voc:A2:sich streiten",
+     "round": 2,
+     "sha": "c13ca439dc",
+     "withSha": "1b62ee7a93",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people with raised fists and jagged angry bubbles, while B shows one person calmly speaking with a text bubble."
     }
    ],
    "todo": "redraw it"
@@ -107,6 +129,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows fists and jagged angry bubbles, while B shows calm speech bubbles."
+    },
+    {
+     "with": "voc:A2:reden",
+     "round": 2,
+     "sha": "1b62ee7a93",
+     "withSha": "c13ca439dc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people with raised fists and jagged angry bubbles, while B shows one person calmly speaking with a text bubble."
     }
    ]
   },
@@ -167,11 +198,11 @@
    "pairs": []
   },
   "voc:A2:stoppen": {
-   "status": "failed",
-   "sha": "86c21b69fa",
-   "bytes": 1170,
-   "pencil": "skin2",
-   "share": 0.83,
+   "status": "passed",
+   "sha": "be97cdf217",
+   "bytes": 3907,
+   "pencil": "brown",
+   "share": 0.65,
    "tries": [
     {
      "sha": "86c21b69fa",
@@ -185,10 +216,22 @@
      "de": "die Hand",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "be97cdf217",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to stop",
+     "alt": [
+      "stop",
+      "to halt"
+     ],
+     "de": "anhalten",
+     "pass": true,
+     "article": null
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:brechen": {
    "status": "passed",
@@ -214,11 +257,11 @@
    "pairs": []
   },
   "voc:A2:aufheben": {
-   "status": "failed",
-   "sha": "1fcbbfcf75",
-   "bytes": 2376,
-   "pencil": "coral",
-   "share": 0.63,
+   "status": "passed",
+   "sha": "dbdbcdf6ec",
+   "bytes": 3075,
+   "pencil": "sky",
+   "share": 0.45,
    "tries": [
     {
      "sha": "1fcbbfcf75",
@@ -232,6 +275,19 @@
      "de": "heben",
      "pass": false,
      "article": null
+    },
+    {
+     "sha": "dbdbcdf6ec",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to pick up",
+     "alt": [
+      "to lift",
+      "to put down"
+     ],
+     "de": "aufheben",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -243,9 +299,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A bends to lift an object with an up arrow and B wipes a window."
+    },
+    {
+     "with": "voc:A1:putzen",
+     "round": 2,
+     "sha": "dbdbcdf6ec",
+     "withSha": "51ff27df35",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone wiping a window with a spray bottle, while B shows someone bending to lift an object off the floor with an upward arrow."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:rollen": {
    "status": "passed",

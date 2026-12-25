@@ -1,6 +1,15 @@
 {
  "chunk": "a2-sport-1",
  "words": {
+  "voc:A2:der Musiker": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Every picture names the instrument's own player: der Geiger, der Gitarrist."
+   },
+   "tries": [],
+   "pairs": []
+  },
   "voc:A2:das Tor": {
    "status": "passed",
    "sha": "0a98389bfe",
@@ -153,6 +162,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a person riding a snowboard, B is a pair of skis with poles."
+    },
+    {
+     "with": "voc:A2:der Snowboarder",
+     "round": 2,
+     "sha": "6b1233e436",
+     "withSha": "1b4f09a831",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person holding a snowboard, while B shows a pair of skis with poles standing in the snow."
     }
    ]
   },
@@ -262,7 +280,7 @@
      "round": 1,
      "sha": "460cbc2756",
      "withSha": "5f3e79f7b5",
-     "pass": true,
+     "pass": false,
      "confidence": "sure",
      "why": "A is a guitar alone, B a person playing a violin."
     }
@@ -314,11 +332,11 @@
    "pairs": []
   },
   "voc:A2:der Sportplatz": {
-   "status": "failed",
-   "sha": "6415c90551",
-   "bytes": 1603,
-   "pencil": "brick",
-   "share": 0.63,
+   "status": "passed",
+   "sha": "ecc4fea992",
+   "bytes": 1785,
+   "pencil": "leaf",
+   "share": 0.52,
    "tries": [
     {
      "sha": "6415c90551",
@@ -332,10 +350,22 @@
      "de": "das Stadion",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "ecc4fea992",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "sports ground",
+     "alt": [
+      "sports field",
+      "stadium"
+     ],
+     "de": "der Sportplatz",
+     "pass": true,
+     "article": "der"
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:die Turnhalle": {
    "status": "passed",
@@ -535,11 +565,11 @@
    "pairs": []
   },
   "voc:A2:der Snowboarder": {
-   "status": "failed",
-   "sha": "5efb323dd8",
-   "bytes": 5088,
+   "status": "passed",
+   "sha": "1b4f09a831",
+   "bytes": 4164,
    "pencil": "sky",
-   "share": 0.46,
+   "share": 0.45,
    "tries": [
     {
      "sha": "5efb323dd8",
@@ -553,6 +583,19 @@
      "de": "das Snowboarden",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "1b4f09a831",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "snowboarder",
+     "alt": [
+      "snowboarding",
+      "snowboard"
+     ],
+     "de": "der Snowboarder",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -564,9 +607,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a person riding a snowboard, B is a pair of skis with poles."
+    },
+    {
+     "with": "voc:A2:der Ski",
+     "round": 2,
+     "sha": "1b4f09a831",
+     "withSha": "6b1233e436",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person holding a snowboard, while B shows a pair of skis with poles standing in the snow."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:die Band": {
    "status": "passed",
@@ -661,7 +712,7 @@
      "round": 1,
      "sha": "f780949623",
      "withSha": "5f3e79f7b5",
-     "pass": true,
+     "pass": false,
      "confidence": "sure",
      "why": "A plays a violin, B sings into a microphone."
     },
@@ -673,51 +724,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A cups a hand by an open mouth, B sings into a microphone with music notes."
-    }
-   ]
-  },
-  "voc:A2:der Musiker": {
-   "status": "failed",
-   "sha": "5f3e79f7b5",
-   "bytes": 4184,
-   "pencil": "sky",
-   "share": 0.69,
-   "tries": [
-    {
-     "sha": "5f3e79f7b5",
-     "round": 1,
-     "date": "2026-12-25",
-     "en": "violinist",
-     "alt": [
-      "to play the violin",
-      "violin"
-     ],
-     "de": "der Geiger",
-     "pass": false,
-     "article": "der"
-    }
-   ],
-   "pairs": [
-    {
-     "with": "voc:A2:die Gitarre",
-     "round": 1,
-     "sha": "5f3e79f7b5",
-     "withSha": "460cbc2756",
-     "pass": true,
-     "confidence": "sure",
-     "why": "A is a guitar alone, B a person playing a violin."
     },
     {
-     "with": "voc:A2:singen",
+     "with": "voc:A2:rufen",
      "round": 1,
-     "sha": "5f3e79f7b5",
-     "withSha": "f780949623",
+     "sha": "f780949623",
+     "withSha": "f06bdbf8f3",
      "pass": true,
      "confidence": "sure",
-     "why": "A plays a violin, B sings into a microphone."
+     "why": "A cups a hand to the mouth to shout and B has a microphone and musical notes."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:der Sportler": {
    "status": "passed",

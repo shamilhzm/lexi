@@ -236,18 +236,22 @@ function guitar(c: Pt, deg: number, k = 1, body: string = P.camel, wood: string 
 // Places.
 
 {
-  // The sports field: a green pitch inside a running track, seen from above and a
-  // little to the front, a goal at each end.
-  const o = (dx: number, dy: number) => roundRect(10 + dx, 36 + dy, 220 - 2 * dx, 136 - 2 * dy, 66 - dy);
-  const TRACK = o(0, 0); const IN = o(22, 20);
-  const PITCH = 'M54 66 H186 V142 H54 Z';
+  // The sports field, seen from the ground: the running lanes in front, the grass with
+  // its goal, a low fence, two trees behind and one floodlight mast.
+  const CROWN = (x: number, y: number) => d`M${x - 20} ${y + 16} C${x - 32} ${y + 12} ${x - 30} ${y - 8} ${x - 18} ${y - 10} C${x - 20} ${y - 28} ${x + 2} ${y - 34} ${x + 10} ${y - 22} C${x + 26} ${y - 26} ${x + 34} ${y - 2} ${x + 22} ${y + 4} C${x + 26} ${y + 18} ${x + 6} ${y + 24} ${x} ${y + 16} C${x - 6} ${y + 24} ${x - 18} ${y + 22} ${x - 20} ${y + 16} Z`;
+  const A = CROWN(46, 70); const B = CROWN(100, 76);
+  const TRUNKS = 'M42 86 H50 V122 H42 Z M96 92 H104 V122 H96 Z';
+  const GRASS = 'M8 122 H232 V150 H8 Z';
+  const TRACK = 'M8 150 H232 V190 H8 Z';
   draw('der Sportplatz', picture(
-    pencil(path(TRACK, { fill: P.brick })),
-    pen(path(TRACK), paper(IN)),
-    pencil(path(IN, { fill: P.leaf })),
-    pen(path(IN), thin(o(7, 6.5), 1.3), thin(o(14.5, 13.5), 1.3),
-      thin(PITCH + ' M120 66 V142 ' + circlePath(120, 104, 17) + ' M54 84 H74 V124 H54 M186 84 H166 V124 H186', 1.8),
-      paper('M54 90 L42 94 V114 L54 118 Z', 2.2), paper('M186 90 L198 94 V114 L186 118 Z', 2.2), thin('M120 158 V172 M108 158 V171', 1.8)),
+    pencil(path(TRUNKS, { fill: P.brown }), path(A, { fill: P.leaf }), path(B, { fill: P.leaf })),
+    pen(path(TRUNKS), path(A), path(B),
+      thin('M8 106 H232 M8 114 H232 ' + seq(12).map((i) => `M${14 + i * 19} 102 V122`).join(' '), 1.8),
+      path('M208 122 V34', { 'stroke-width': 3.5 }), paper(roundRect(192, 16, 32, 20, 3)), circle(201, 26, 4, { 'stroke-width': 1.8 }), circle(215, 26, 4, { 'stroke-width': 1.8 })),
+    pencil(path(GRASS, { fill: P.leaf }), path(TRACK, { fill: P.brick })),
+    pen(thin('M8 122 H232 M8 150 H232', 2.2), thin('M8 162 H232 M8 176 H232 M8 190 H232', 2.2), thin('M150 150 L142 190 M62 150 L46 190', 1.8),
+      thin(seq(6).map((i) => `M${126 + i * 11} 92 L${132 + i * 10} 108 V132`).join(' ') + ' M120 104 L130 108 H184 L194 104 M130 120 H184', 1.3),
+      paper('M116 144 V86 H198 V144 H192 V92 H122 V144 Z'), circle(100, 141, 8, { fill: 'paper' })),
   ));
 }
 
@@ -460,25 +464,25 @@ function note(x: number, y: number, k = 1) {
 }
 
 {
-  // The snowboarder: in the air off the ramp, knees bent wide, arms out, the board
-  // under both boots; helmet, goggles, a padded jacket.
-  const t = turn([116, 156], -9);
-  const BOARD = mapPath('M30 140 C32 154 44 152 60 152 H172 C188 152 198 150 204 138 C214 150 204 166 184 166 H54 C38 166 24 154 30 140 Z', t);
-  const LEGS = tube([[106, 102], [70, 114], [78, 144]], 24, 20); const LEGR = tube([[130, 102], [166, 108], [154, 134]], 24, 20);
-  const BOOTL = mapPath(roundRect(62, 138, 32, 16, 6), t); const BOOTR = mapPath(roundRect(140, 138, 32, 16, 6), t);
-  const ARML = tube([[100, 72], [72, 82], [50, 62]], 20, 14); const ARMR = tube([[134, 72], [164, 68], [182, 44]], 20, 14);
-  const TORSO = 'M104 60 C112 56 124 56 132 60 C140 64 142 74 140 82 L136 108 C124 114 112 114 100 108 L96 82 C94 72 96 64 104 60 Z';
-  const HELMET = 'M98 36 C96 8 140 8 138 36 C124 30 112 30 98 36 Z';
-  const RAMP = 'M10 192 C70 190 130 184 170 158 V192 Z';
-  const m1 = fist(46, 57, P.skin2, 9); const m2 = fist(185, 38, P.skin2, 9);
+  // The snowboarder: standing in the snow facing us in helmet, goggles and a big
+  // jacket, the board upright beside them with its two bindings.
+  const BOARD = 'M150 46 C150 28 156 20 168 20 C180 20 186 28 186 46 C181 80 181 124 186 158 C186 176 180 182 168 182 C156 182 150 176 150 158 C155 124 155 80 150 46 Z';
+  const LEGS = 'M66 124 H118 L122 174 H100 L92 144 L84 174 H62 Z';
+  const BOOTL = roundRect(56, 168, 30, 16, 6); const BOOTR = roundRect(98, 168, 30, 16, 6);
+  const TORSO = 'M78 72 C86 68 98 68 106 72 C122 76 126 86 124 98 L122 132 C104 138 80 138 62 132 L60 98 C58 86 62 76 78 72 Z';
+  const ARML = tube([[70, 86], [50, 110], [52, 134]], 22, 17); const ARMR = tube([[114, 86], [134, 112], [152, 104]], 22, 17);
+  const HELMET = 'M68 46 C66 12 118 12 116 46 C100 38 84 38 68 46 Z';
+  const m1 = fist(52, 142, P.skin2, 9); const m2 = fist(156, 102, P.skin2, 10);
+  const SNOW = 'M16 188 C36 172 58 178 76 180 C100 174 128 174 146 180 C170 170 204 174 226 188 Z';
   draw('der Snowboarder', picture(
-    pencil(path(RAMP, { fill: P.sky })),
-    pen(path(RAMP), paper(LEGS), paper(LEGR), paper(ARML), paper(ARMR), paper(TORSO), circle(118, 40, 19, { fill: 'paper' })),
-    pencil(path(LEGS, { fill: P.sky }), path(LEGR, { fill: P.sky }), path(ARML, { fill: P.coral }), path(ARMR, { fill: P.coral }), path(TORSO, { fill: P.coral }), circle(118, 40, 19, { fill: P.skin2 }), path(HELMET, { fill: P.coral }), m1.fill, m2.fill),
-    pen(path(LEGS), path(LEGR), paper(TORSO), thin('M118 62 V110', 1.8), path(ARML), path(ARMR), m1.ink, m2.ink, circle(118, 40, 19), path(HELMET),
-      paper(roundRect(101, 34, 34, 13, 6)), thin('M106 40 H112', 2.2), paper(BOARD), paper(BOOTL), paper(BOOTR)),
-    pencil(path(TORSO, { fill: P.coral }), path(BOARD, { fill: P.sky })),
-    pen(thin('M118 62 V110', 1.8), path(BOARD), path(BOOTL), path(BOOTR), thin('M28 178 L48 170 M14 166 L30 160 M58 184 L78 178', 2.2), circle(36, 188, 2.5), circle(20, 180, 2.5)),
+    pen(paper(BOARD)), pencil(path(BOARD, { fill: P.sky })),
+    pen(path(BOARD), thin('M164 34 C168 30 174 30 176 34', 1.8), paper(roundRect(154, 52, 28, 26, 7)), thin('M154 61 H182 M154 69 H182', 2.2),
+      paper(roundRect(154, 126, 28, 26, 7)), thin('M154 135 H182 M154 143 H182', 2.2),
+      paper(LEGS), paper(TORSO), paper(ARML), paper(ARMR), circle(92, 48, 22, { fill: 'paper' }), m1.mask, m2.mask),
+    pencil(path(LEGS, { fill: P.sky }), path(TORSO, { fill: P.coral }), path(ARML, { fill: P.coral }), path(ARMR, { fill: P.coral }), circle(92, 48, 22, { fill: P.skin2 }), path(HELMET, { fill: P.coral }), m1.fill, m2.fill),
+    pen(path(LEGS), path(TORSO), thin('M92 76 V133 M70 116 L80 112 M114 116 L104 112', 1.8), path(ARML), path(ARMR), m1.ink, m2.ink, circle(92, 48, 22), path(HELMET),
+      paper(roundRect(72, 41, 40, 15, 7)), thin('M68 47 H72 M112 47 H116', 3.5), thin('M78 46 L86 46', 1.6), paper(BOOTL), paper(BOOTR)),
+    pen(paper(SNOW), circle(32, 60, 2.5), circle(210, 50, 2.5), circle(214, 120, 2.5), circle(28, 130, 2.5)),
   ));
 }
 
@@ -553,27 +557,7 @@ function note(x: number, y: number, k = 1) {
   ));
 }
 
-{
-  // The musician: playing the violin, the bow across the strings, a music stand
-  // beside.
-  const x = 106; const b = big(x, 62, { skin: P.skin4, hair: 'short', hp: P.brown, top: P.sky }, 23, 44);
-  const c0: Pt = [x + 30, 108];
-  const t = place(c0, -14);
-  const BODY = mapPath('M-28 -12 C-18 -18 -10 -14 -6 -9 C-2 -7 2 -7 6 -9 C12 -15 26 -14 26 0 C26 14 12 15 6 9 C2 7 -2 7 -6 9 C-10 14 -18 18 -28 12 C-34 6 -34 -6 -28 -12 Z', t);
-  const NECK = mapPath('M24 -4 H68 C72 -10 84 -8 80 0 C84 8 72 10 68 4 H24 Z', t);
-  const BOW = bar(x - 26, 156, x + 44, 66, 5);
-  const h1 = fist(x + 82, 98, P.skin4, 10); const h2 = fist(x - 22, 151, P.skin4, 11);
-  const A1 = tube([[x + 34, b.s + 14], [x + 66, 140], [x + 80, 106]], 20, 14);
-  const A2 = tube([[x - 34, b.s + 14], [x - 52, 166], [x - 28, 154]], 20, 14);
-  draw('der Musiker', picture(
-    pen(b.back), pencil(b.fill),
-    pen(b.front, paper(A1), paper(BODY), paper(NECK)),
-    pencil(path(A1, { fill: P.sky }), path(BODY, { fill: P.brown }), path(NECK, { fill: P.brown })),
-    pen(path(A1), path(BODY), path(NECK), thin(mapPath('M-20 -3 H66 M-20 3 H66 M-20 -6 V6 M0 -4 C4 -5 8 -4 9 -2', t), 1.3), h1.mask, paper(A2), paper(BOW), h2.mask),
-    pencil(h1.fill, path(A2, { fill: P.sky }), h2.fill),
-    pen(h1.ink, path(A2), path(BOW), h2.ink, note(24, 70, 1), note(38, 36, 0.85)),
-  ));
-}
+c.skip('DOUBT', "Every picture names the instrument's own player: der Geiger, der Gitarrist.", 'der Musiker');
 
 {
   // The athlete, good at all of it: sweatband and vest, a racket over the shoulder in
