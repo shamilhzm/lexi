@@ -27,8 +27,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Paar | couple · das Paar | ✓ | 1 | küssen ✓ sure; küssen ✓ sure | brown 49% | 5172 |
 | ✓ | weinen | to cry · weinen | – | 1 | – | sky 40% | 3352 |
 | ✓ | der Radfahrer | cyclist · der Radfahrer | ✓ | 2 | das Fahrrad ✓ sure | skin2 52% | 3344 |
-| ✓ | der Motorradfahrer | motorcyclist · der Motorradfahrer | ✓ | 2 | – | coral 59% | 4558 |
-| ✓ | stark | strong · stark | – | 1 | – | coral 64% | 4717 |
+| ✓ | der Motorradfahrer | motorcyclist · der Motorradfahrer | ✓ | 2 | der Motorroller ✓ sure | coral 59% | 4558 |
+| ✓ | stark | strong · stark | – | 1 | der Muskel ✓ sure | coral 64% | 4717 |
 | ✓ | der Astronaut | astronaut · der Astronaut | ✓ | 1 | – | ochre 37% | 2942 |
 | ✓ | der Feuerwehrmann | firefighter · der Feuerwehrmann | ✓ | 1 | – | brick 75% | 2912 |
 | ✓ | die Polizistin | policewoman · die Polizistin | ✓ | 1 | der Polizist ✓ sure | sky 57% | 3646 |

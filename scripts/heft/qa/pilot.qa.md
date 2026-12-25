@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from pilot.answers.json and pilot.accept.json. Do not edit by hand. -->
 
-24 drawn · **23 passed** · 0 failed · 1 untested · 0 skipped · 3 of them on a later drawing
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 3 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -22,24 +22,20 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Fenster | window · das Fenster | ✓ | 1 | – | coral 56% | 2386 |
 | ✓ | der Schlüssel | key · der Schlüssel | ✓ | 1 | – | coral 59% | 1829 |
 | ✓ | die Uhr | clock · die Uhr | ✓ | 1 | der Wecker ✓ sure; die Prüfung ✓ sure | brick 100% | 873 |
-| … | das Fahrrad | bicycle · das Fahrrad | ✓ | 1 | der Radfahrer ✓ sure; der Radfahrer ✓ sure; reparieren ✓ sure | graphite 64% | 1418 |
+| ✓ | das Fahrrad | bicycle · das Fahrrad | ✓ | 1 | der Radfahrer ✓ sure; der Radfahrer ✓ sure; das Rad ✓ sure; reparieren ✓ sure | graphite 64% | 1418 |
 | ✓ | der Bahnhof | train station · der Bahnhof | ✓ | 1 | der Bahnsteig ✓ fairly sure; der Bahnsteig ✓ fairly sure | sky 56% | 1789 |
 | ✓ | die Küche | kitchen · die Küche | ✓ | 1 | – | graphite 65% | 1454 |
-| ✓ | der Lehrer | teacher · der Lehrer | ✓ | 1 | die Lehrerin ✓ fairly sure; der Schüler ✓ sure | leaf 67% | 2856 |
+| ✓ | der Lehrer | teacher · der Lehrer | ✓ | 1 | die Präsentation ✓ sure; die Lehrerin ✓ fairly sure; der Schüler ✓ sure | leaf 67% | 2856 |
 | ✓ | die Lehrerin | teacher · die Lehrerin | ✓ | 1 | der Lehrer ✓ fairly sure | leaf 67% | 2956 |
 | ✓ | der Koch | cook (chef) · der Koch | ✓ | 1 | die Köchin ✓ sure; kochen ✓ fairly sure; kochen ✓ fairly sure; der Bäcker ✓ sure | camel 41% | 2720 |
-| ✓ | gehen | to walk · gehen | – | 1 | laufen ✓ sure | leaf 57% | 1820 |
-| ✓ | laufen | to run · laufen | – | 1 | springen ✓ sure; gehen ✓ sure; wandern (Freizeit) ✓ sure | coral 51% | 1619 |
+| ✓ | gehen | to walk · gehen | – | 1 | der Spaziergang ✓ sure; laufen ✓ sure | leaf 57% | 1820 |
+| ✓ | laufen | to run · laufen | – | 1 | springen ✓ sure; das Rennen ✓ sure; sich beeilen ✓ sure; gehen ✓ sure; wandern (Freizeit) ✓ sure | coral 51% | 1619 |
 | ✓ | schlafen | sleep · schlafen | – | 1 | träumen ✓ sure; krank ✓ sure; krank ✓ sure; das Bett ✓ sure; liegen ✓ fairly sure; aufstehen ✓ sure; aufstehen ✓ sure | sky 56% | 2025 |
 | ✓ | trinken | to drink · trinken | – | 1 | essen ✓ sure | sky 44% | 2367 |
 | ✓ | lesen | to read · lesen | – | 1 | lernen ✓ fairly sure | coral 55% | 2914 |
 | ✓ | nass | wet · nass | – | 1 | neu ✓ sure; voll ✓ fairly sure | coral 63% | 2451 |
 | ✓ | kalt | cold · kalt | – | 1 | heiß ✓ sure | sky 70% | 3808 |
 | ✓ | kaputt | broken · kaputt | – | 1 | alt ✓ fairly sure; reparieren ✓ sure | graphite 63% | 1861 |
-
-## Open
-
-- **das Fahrrad** (untested): test it beside das Rad.
 
 ## Redrawn after a blind failure
 

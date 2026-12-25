@@ -746,7 +746,7 @@
    ]
   },
   "voc:A1:der Kugelschreiber": {
-   "status": "untested",
+   "status": "passed",
    "sha": "00ca16aeca",
    "bytes": 1094,
    "pencil": "sky",
@@ -768,6 +768,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Füller",
+     "round": 1,
+     "sha": "00ca16aeca",
+     "withSha": "02080c4cd2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a nib and cap, while A has a click button."
+    },
+    {
      "with": "voc:A1:der Bleistift",
      "round": 1,
      "sha": "00ca16aeca",
@@ -785,8 +794,7 @@
      "confidence": "sure",
      "why": "A is a pen object with a squiggle; B shows a hand writing on a page."
     }
-   ],
-   "todo": "test it beside der Füller"
+   ]
   },
   "voc:A1:der Radiergummi": {
    "status": "passed",
@@ -822,7 +830,7 @@
    ]
   },
   "voc:A1:das Heft": {
-   "status": "untested",
+   "status": "passed",
    "sha": "ef3170428a",
    "bytes": 1688,
    "pencil": "coral",
@@ -856,6 +864,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Notizbuch",
+     "round": 1,
+     "sha": "ef3170428a",
+     "withSha": "23aa04ad0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows thin school exercise books with squared paper, while A is a spiral notebook."
+    },
     {
      "with": "voc:A1:das Buch",
      "round": 1,
@@ -910,11 +927,10 @@
      "confidence": "sure",
      "why": "A is a hand with a pen writing on a page; B is a notebook object."
     }
-   ],
-   "todo": "test it beside das Notizbuch"
+   ]
   },
   "voc:A1:das Papier": {
-   "status": "untested",
+   "status": "passed",
    "sha": "0a47ee81be",
    "bytes": 460,
    "pencil": "graphite",
@@ -936,6 +952,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Zettel",
+     "round": 1,
+     "sha": "0a47ee81be",
+     "withSha": "e509ba17b0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of blank sheets, while B is a torn, taped scrap with writing."
+    },
+    {
      "with": "voc:A1:das Heft",
      "round": 1,
      "sha": "0a47ee81be",
@@ -953,11 +978,10 @@
      "confidence": "sure",
      "why": "A is a stack of loose sheets; B is a notebook with a label and a grid page."
     }
-   ],
-   "todo": "test it beside der Zettel"
+   ]
   },
   "voc:A1:der Brief": {
-   "status": "untested",
+   "status": "passed",
    "sha": "540fef6d66",
    "bytes": 1575,
    "pencil": "camel",
@@ -979,6 +1003,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Umschlag",
+     "round": 1,
+     "sha": "540fef6d66",
+     "withSha": "8379b7acc8",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a written sheet coming out, while B shows an envelope with no writing."
+    },
+    {
      "with": "voc:A1:die Briefmarke",
      "round": 1,
      "sha": "540fef6d66",
@@ -996,8 +1029,7 @@
      "confidence": "sure",
      "why": "A is an envelope with a letter; B is a hand writing with a pen on paper."
     }
-   ],
-   "todo": "test it beside der Umschlag"
+   ]
   },
   "voc:A1:die Briefmarke": {
    "status": "passed",
@@ -1093,7 +1125,7 @@
    ]
   },
   "voc:A1:die Zeitung": {
-   "status": "untested",
+   "status": "passed",
    "sha": "a063c3dd0f",
    "bytes": 830,
    "pencil": "sky",
@@ -1114,6 +1146,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Zeitschrift",
+     "round": 1,
+     "sha": "a063c3dd0f",
+     "withSha": "e6684e4b8a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has columns and headlines, while B has a glossy cover with a portrait."
+    },
     {
      "with": "voc:A1:der Kiosk",
      "round": 2,
@@ -1141,8 +1182,7 @@
      "confidence": "sure",
      "why": "A is a small striped-awning stand with papers on display; B is a newspaper page."
     }
-   ],
-   "todo": "test it beside die Zeitschrift"
+   ]
   },
   "voc:A1:die Musik": {
    "status": "passed",
@@ -1313,7 +1353,7 @@
    ]
   },
   "voc:A1:der Kalender": {
-   "status": "untested",
+   "status": "passed",
    "sha": "55078e7f1d",
    "bytes": 1026,
    "pencil": "coral",
@@ -1333,8 +1373,17 @@
      "article": "der"
     }
    ],
-   "pairs": [],
-   "todo": "test it beside die Tabelle"
+   "pairs": [
+    {
+     "with": "voc:A2:die Tabelle",
+     "round": 1,
+     "sha": "55078e7f1d",
+     "withSha": "7698c4bc98",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a hanging sheet of days, while B has row and column headers."
+    }
+   ]
   },
   "voc:A1:die Idee": {
    "status": "passed",

@@ -325,7 +325,7 @@
    ]
   },
   "voc:A1:das Meer": {
-   "status": "untested",
+   "status": "passed",
    "sha": "aee89159c9",
    "bytes": 1531,
    "pencil": "sky",
@@ -347,6 +347,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Strand",
+     "round": 1,
+     "sha": "aee89159c9",
+     "withSha": "18fe083952",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows sand with a parasol and towel, while B is open water with waves and a boat."
+    },
+    {
      "with": "voc:A1:der See",
      "round": 1,
      "sha": "aee89159c9",
@@ -355,8 +364,7 @@
      "confidence": "sure",
      "why": "A is a small pond-like water body ringed by land, trees and reeds; B is open water to the horizon with waves, a sailboat and gulls."
     }
-   ],
-   "todo": "test it beside der Strand"
+   ]
   },
   "voc:A1:der Hund": {
    "status": "passed",

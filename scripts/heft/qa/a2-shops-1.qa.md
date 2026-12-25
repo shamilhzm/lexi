@@ -18,7 +18,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Bekleidungsgeschäft | clothing store · das Modegeschäft | ✓ | 1 | die Umkleidekabine ✓ sure | sky 68% | 2347 |
 | ✓ | die Handtasche | handbag · die Handtasche | ✓ | 1 | die Tasche ✓ sure; das Portemonnaie ✓ sure | brick 88% | 1198 |
 | ✓ | das Portemonnaie | wallet · das Portemonnaie | ✓ | 1 | die Handtasche ✓ sure | brown 64% | 1694 |
-| ✓ | der Rucksack | backpack · der Rucksack | ✓ | 1 | der Koffer ✓ sure | leaf 74% | 1897 |
+| ✓ | der Rucksack | backpack · der Rucksack | ✓ | 1 | der Koffer ✓ sure; der Schulranzen ✓ sure | leaf 74% | 1897 |
 | ✓ | die Münze | coin · die Münze | ✓ | 1 | das Geld ✓ sure | ochre 66% | 2179 |
 | ✓ | der Geldautomat | ATM · der Geldautomat | ✓ | 1 | der Automat ✓ sure | graphite 72% | 2493 |
 | ✓ | sparen | to save money · sparen | – | 1 | – | coral 84% | 3783 |
@@ -26,7 +26,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Buchhandlung | bookshop · die Buchhandlung | ✓ | 1 | die Bibliothek ✓ sure | leaf 44% | 1851 |
 | ✓ | das Einkaufszentrum | shopping centre · das Einkaufszentrum | ✓ | 1 | – | ochre 59% | 2178 |
 | ✓ | die Rolltreppe | escalator · die Rolltreppe | ✓ | 2 | die Treppe ✓ sure | graphite 67% | 2430 |
-| ✓ | der Flohmarkt | flea market · der Flohmarkt | ✓ | 1 | der Markt ✓ sure | camel 50% | 2279 |
+| ✓ | der Flohmarkt | flea market · der Flohmarkt | ✓ | 1 | der Markt ✓ sure; das Fundbüro ✓ sure | camel 50% | 2279 |
 | ✓ | das Parfüm | perfume · das Parfüm | ✓ | 1 | – | coral 73% | 1271 |
 | ✓ | die Seife | soap · die Seife | ✓ | 1 | die Creme ✓ sure | leaf 66% | 1588 |
 | ✓ | die Creme | cream · die Creme | ✓ | 1 | die Seife ✓ sure | sky 61% | 2657 |

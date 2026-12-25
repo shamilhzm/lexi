@@ -473,7 +473,7 @@
    "note": "Two glints on the glass read as extra ticks; removed."
   },
   "voc:A1:das Fahrrad": {
-   "status": "untested",
+   "status": "passed",
    "sha": "47e45f4704",
    "bytes": 1418,
    "pencil": "graphite",
@@ -513,6 +513,15 @@
      "why": "A shows a bicycle alone, while B shows a helmeted person riding one."
     },
     {
+     "with": "voc:A2:das Rad",
+     "round": 1,
+     "sha": "47e45f4704",
+     "withSha": "3e66e0e7d2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single wheel and B a complete bicycle."
+    },
+    {
      "with": "voc:A1:reparieren",
      "round": 1,
      "sha": "47e45f4704",
@@ -521,8 +530,7 @@
      "confidence": "sure",
      "why": "A is a plain bicycle; B is a person fixing an upside-down bike."
     }
-   ],
-   "todo": "test it beside das Rad"
+   ]
   },
   "voc:A1:der Bahnhof": {
    "status": "passed",
@@ -611,6 +619,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Präsentation",
+     "round": 1,
+     "sha": "f6dd5858c8",
+     "withSha": "008cf86cb5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A presents charts to an audience, while B points at writing on a blackboard."
+    },
     {
      "with": "voc:A1:die Lehrerin",
      "round": 3,
@@ -748,6 +765,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Spaziergang",
+     "round": 1,
+     "sha": "457c6f0ba1",
+     "withSha": "2a3c012580",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a leisurely outing with a dog and a tree, while B shows only the act of walking."
+    },
+    {
      "with": "voc:A1:laufen",
      "round": 1,
      "sha": "457c6f0ba1",
@@ -789,6 +815,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a figure off the ground with arms up; B is a figure striding with speed lines."
+    },
+    {
+     "with": "voc:A2:das Rennen",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "3841ac54fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several runners at a finish tape, B a single person running."
+    },
+    {
+     "with": "voc:A2:sich beeilen",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "6572707c35",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a watch and flying papers that signal being late, while B is plain running."
     },
     {
      "with": "voc:A1:gehen",

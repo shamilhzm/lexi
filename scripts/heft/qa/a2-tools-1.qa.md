@@ -33,8 +33,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Benzin | petrol · das Benzin | ✓ | 1 | – | brick 95% | 1367 |
 | ✓ | lenken | to steer · lenken | – | 1 | fahren ✓ sure | graphite 64% | 3260 |
 | ✓ | messen | to measure · messen | – | 2 | – | camel 55% | 2048 |
-| ✓ | aufhängen | to hang up laundry · die Wäsche aufhängen | – | 1 | – | sky 79% | 2752 |
-| ✓ | der Handwerker | handyman · der Handwerker | ✓ | 1 | der Mechaniker ✓ sure; der Elektriker ✓ sure; der Mechaniker ✓ sure; der Elektriker ✓ sure | ochre 63% | 2927 |
+| ✓ | aufhängen | to hang up laundry · die Wäsche aufhängen | – | 1 | das Poster ✓ sure | sky 79% | 2752 |
+| ✓ | der Handwerker | handyman · der Handwerker | ✓ | 1 | der Mechaniker ✓ sure; der Elektriker ✓ sure; der Mechaniker ✓ sure; der Elektriker ✓ sure; der Arbeiter ✓ sure | ochre 63% | 2927 |
 | ✓ | der Mechaniker | mechanic · der Mechaniker | ✓ | 2 | der Handwerker ✓ sure | sky 49% | 3959 |
 | ✓ | der Elektriker | electrician · die Elektrikerin | ✗ die | 2 | der Handwerker ✓ sure | coral 79% | 3870 |
 

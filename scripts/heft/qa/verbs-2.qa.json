@@ -924,6 +924,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Unterschrift",
+     "round": 1,
+     "sha": "bb40975795",
+     "withSha": "27cd7a76fc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a large signature on a line, while B shows a hand writing rows of script."
+    },
+    {
      "with": "voc:A1:der Kugelschreiber",
      "round": 1,
      "sha": "bb40975795",
@@ -1080,6 +1089,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:aufwachen",
+     "round": 1,
+     "sha": "532590ef56",
+     "withSha": "87a64ed56a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone rising from the bed to stand, while B shows someone stretching in bed at sunrise."
+    },
     {
      "with": "voc:A1:schlafen",
      "round": 1,

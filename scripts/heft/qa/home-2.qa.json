@@ -400,6 +400,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:trocknen",
+     "round": 1,
+     "sha": "3adb7106f9",
+     "withSha": "ec4b13a2d0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows clothes on a line, while B shows someone drying a plate with a cloth."
+    },
+    {
      "with": "voc:A1:der Waschkorb",
      "round": 1,
      "sha": "97006a2183",
@@ -571,6 +580,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:aufheben",
+     "round": 1,
+     "sha": "51ff27df35",
+     "withSha": "1fcbbfcf75",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A bends to lift an object with an up arrow and B wipes a window."
+    },
+    {
+     "with": "voc:A2:aufheben",
+     "round": 2,
+     "sha": "51ff27df35",
+     "withSha": "dbdbcdf6ec",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone wiping a window with a spray bottle, while B shows someone bending to lift an object off the floor with an upward arrow."
+    },
     {
      "with": "voc:A1:wischen",
      "round": 1,

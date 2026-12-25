@@ -16,14 +16,14 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Rind | cow · die Kuh | ✗ die | 1 | – | brown 79% | 2456 |
 | ✓ | die Ente | duck · die Ente | ✓ | 1 | die Gans ✓ sure | sky 76% | 2283 |
 | ✓ | die Gans | goose · die Gans | ✓ | 1 | die Ente ✓ sure | graphite 63% | 1775 |
-| ✓ | das Kaninchen | rabbit · das Kaninchen | ✓ | 1 | – | graphite 95% | 2497 |
+| ✓ | das Kaninchen | rabbit · das Kaninchen | ✓ | 1 | der Osterhase ✓ sure | graphite 95% | 2497 |
 | ✓ | die Maus | mouse · die Maus | ✓ | 1 | die Ratte ✓ sure; der Hamster ✓ sure | graphite 81% | 1926 |
 | ✓ | die Ratte | rat · die Ratte | ✓ | 1 | die Maus ✓ sure | brown 85% | 2176 |
 | ✓ | der Hamster | hamster · der Hamster | ✓ | 1 | die Maus ✓ sure | camel 71% | 2496 |
 | ✓ | die Biene | bee · die Biene | ✓ | 1 | das Insekt ✓ sure; das Insekt ✓ sure | ochre 46% | 1987 |
 | ✓ | der Esel | donkey · der Esel | ✓ | 1 | das Pferd ✓ sure | graphite 96% | 2596 |
 | ✓ | das Insekt | insect · das Insekt | ✓ | 2 | die Biene ✓ sure | sky 43% | 4025 |
-| ✓ | das Nest | nest · das Nest | ✓ | 1 | – | camel 68% | 2358 |
+| ✓ | das Nest | nest · das Nest | ✓ | 1 | Ostern ✓ sure | camel 68% | 2358 |
 | ✓ | das Kätzchen | kitten · das Kätzchen | ✓ | 2 | die Katze ✓ sure | graphite 97% | 3932 |
 | ✓ | die Schlange | snake · die Schlange | ✓ | 1 | – | leaf 93% | 2490 |
 | ✓ | der Dinosaurier | dinosaur · der Dinosaurier | ✓ | 1 | – | leaf 93% | 2424 |

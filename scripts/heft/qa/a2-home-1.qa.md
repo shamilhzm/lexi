@@ -12,7 +12,7 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | das Schlafzimmer | bedroom · das Schlafzimmer | ✓ | 1 | das Bett ✓ sure; das Zimmer ✓ sure; das Wohnzimmer ✓ sure | sky 41% | 2307 |
+| ✓ | das Schlafzimmer | bedroom · das Schlafzimmer | ✓ | 1 | das Bett ✓ sure; das Zimmer ✓ sure; das Wohnzimmer ✓ sure; das Hotelzimmer ✓ sure | sky 41% | 2307 |
 | ✓ | das Wohnzimmer | living room · das Wohnzimmer | ✓ | 1 | das Sofa ✓ sure; das Schlafzimmer ✓ sure | coral 59% | 2269 |
 | ✓ | der Keller | cellar · der Keller | ✓ | 1 | – | graphite 62% | 4536 |
 | ✓ | die Garage | garage · die Garage | ✓ | 1 | – | graphite 69% | 1458 |
@@ -24,14 +24,14 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Steckdose | socket · die Steckdose | ✓ | 1 | – | sky 61% | 803 |
 | ✓ | das Kissen | pillow · das Kissen | ✓ | 1 | – | ochre 93% | 634 |
 | ✓ | die Decke (Bett) | blanket · die Decke | ✓ | 1 | – | leaf 82% | 2175 |
-| ✓ | der Wecker | alarm clock · der Wecker | ✓ | 1 | die Uhr ✓ sure | coral 60% | 1367 |
+| ✓ | der Wecker | alarm clock · der Wecker | ✓ | 1 | aufwachen ✓ sure; die Uhr ✓ sure | coral 60% | 1367 |
 | ✓ | der Esstisch | dining table · der Esstisch | ✓ | 1 | der Tisch ✓ sure | brown 67% | 1361 |
 | ✓ | die Möbel | furniture · die Möbel | ✓ | 1 | – | coral 49% | 1658 |
 | ✓ | die Haustür | front door · die Haustür | ✓ | 1 | die Tür ✓ sure | brick 85% | 1194 |
 | ✓ | der Ofen | stove · der Ofen | ✓ | 1 | der Herd ✓ sure | graphite 78% | 1526 |
 | ✓ | die Vase | vase · die Vase | ✓ | 1 | – | sky 85% | 1313 |
 | ✓ | das Handtuch | towel · das Handtuch | ✓ | 1 | – | coral 100% | 864 |
-| ✓ | der Staubsauger | vacuum cleaner · der Staubsauger | ✓ | 1 | – | sky 88% | 1150 |
+| ✓ | der Staubsauger | vacuum cleaner · der Staubsauger | ✓ | 1 | saugen ✓ sure | sky 88% | 1150 |
 | ✓ | der Mülleimer | trash can · der Mülleimer | ✓ | 1 | die Mülltonne ✓ sure; der Eimer ✓ sure | leaf 100% | 951 |
 | ✓ | die Mülltonne | garbage can · die Mülltonne | ✓ | 1 | der Mülleimer ✓ sure | graphite 100% | 761 |
 | ✓ | der Kleiderbügel | coat hanger · der Kleiderbügel | ✓ | 1 | – | camel 100% | 714 |

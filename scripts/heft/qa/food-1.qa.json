@@ -613,6 +613,15 @@
      "why": "A shows thin pink frankfurters with mustard, while B shows thicker grilled sausages."
     },
     {
+     "with": "voc:A2:das Würstchen",
+     "round": 2,
+     "sha": "f0713a41fb",
+     "withSha": "0949eed5da",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a linked pair of thin sausages lifted from hot water, as frankfurters are served, while B shows grilled sausages on a plate."
+    },
+    {
      "with": "voc:A1:grillen",
      "round": 1,
      "sha": "f0713a41fb",

@@ -31,7 +31,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Rätsel | puzzle · das Rätsel | ✓ | 1 | – | graphite 55% | 2150 |
 | ✓ | das Poster | poster · das Poster | ✓ | 1 | aufhängen ✓ sure; die Pinnwand ✓ sure | sky 93% | 1430 |
 | ✓ | wählen | to vote · wählen | – | 2 | – | brown 51% | 2471 |
-| ✓ | gestresst | stress · der Stress | – | 1 | – | sky 55% | 3822 |
+| ✓ | gestresst | stress · der Stress | – | 1 | der Kopfschmerz ✓ sure | sky 55% | 3822 |
 | ✓ | der Lärm | noise · der Lärm | ✓ | 1 | – | coral 53% | 3788 |
 | ✓ | klingeln | to ring the doorbell · klingeln | – | 1 | klopfen ✓ sure | brick 64% | 1506 |
 | ✓ | klopfen | to knock · klopfen | – | 1 | klingeln ✓ sure | camel 76% | 1120 |

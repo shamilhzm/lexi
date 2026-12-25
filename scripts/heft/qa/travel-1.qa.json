@@ -198,6 +198,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:lenken",
+     "round": 1,
+     "sha": "bed5cd1b65",
+     "withSha": "6b285c9938",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows hands turning a steering wheel, while B shows a car moving along the road."
+    },
+    {
      "with": "voc:A1:das Auto",
      "round": 1,
      "sha": "bed5cd1b65",
@@ -372,7 +381,7 @@
    ]
   },
   "voc:A1:das Schiff": {
-   "status": "untested",
+   "status": "passed",
    "sha": "e84fa52314",
    "bytes": 2293,
    "pencil": "sky",
@@ -394,6 +403,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Hafen",
+     "round": 1,
+     "sha": "e84fa52314",
+     "withSha": "470c076c64",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a quay and a crane, while B is a single ship at sea."
+    },
+    {
      "with": "voc:A1:rudern",
      "round": 1,
      "sha": "e84fa52314",
@@ -402,11 +420,10 @@
      "confidence": "sure",
      "why": "A shows a person in a small boat with an oar. B shows a large ship with a funnel."
     }
-   ],
-   "todo": "test it beside der Hafen"
+   ]
   },
   "voc:A1:das Flugzeug": {
-   "status": "untested",
+   "status": "passed",
    "sha": "0719dddcc1",
    "bytes": 2423,
    "pencil": "coral",
@@ -428,6 +445,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:landen",
+     "round": 1,
+     "sha": "0719dddcc1",
+     "withSha": "e82571aa34",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plane among clouds, while B is touching down on a runway."
+    },
+    {
      "with": "voc:A1:abfliegen",
      "round": 1,
      "sha": "0719dddcc1",
@@ -436,8 +462,7 @@
      "confidence": "sure",
      "why": "A is a plane in level flight among clouds. B is nose-up leaving a runway, with the wheel just up."
     }
-   ],
-   "todo": "test it beside landen"
+   ]
   },
   "voc:A1:das Zugrestaurant": {
    "status": "passed",
@@ -499,7 +524,7 @@
    "pairs": []
   },
   "voc:A1:die Autobahn": {
-   "status": "untested",
+   "status": "passed",
    "sha": "7836911b65",
    "bytes": 2101,
    "pencil": "graphite",
@@ -530,6 +555,15 @@
      "why": "A is a divided multi-lane road with a motorway sign, and B is a queue of stopped cars."
     },
     {
+     "with": "voc:A2:die Ausfahrt",
+     "round": 1,
+     "sha": "7836911b65",
+     "withSha": "89721ce161",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a divided multi-lane road and B shows a slip road branching off with an arrow."
+    },
+    {
      "with": "voc:A1:die Straße",
      "round": 1,
      "sha": "7836911b65",
@@ -538,8 +572,7 @@
      "confidence": "fairly sure",
      "why": "A has two carriageways with a central reservation, several cars and a motorway sign. B is a single road with lamps and trees."
     }
-   ],
-   "todo": "test it beside die Ausfahrt"
+   ]
   },
   "voc:A1:die Kreuzung": {
    "status": "passed",

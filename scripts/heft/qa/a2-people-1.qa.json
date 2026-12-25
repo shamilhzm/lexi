@@ -526,7 +526,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Motorroller",
+     "round": 1,
+     "sha": "771c347541",
+     "withSha": "e0f73911f2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a helmeted rider on a motorcycle and B shows a scooter alone."
+    }
+   ]
   },
   "voc:A2:stark": {
    "status": "passed",
@@ -549,7 +559,17 @@
      "article": null
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Muskel",
+     "round": 1,
+     "sha": "f00056bddf",
+     "withSha": "84cda22333",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the biceps, while B shows a person lifting a heavy barbell."
+    }
+   ]
   },
   "voc:A2:der Astronaut": {
    "status": "passed",

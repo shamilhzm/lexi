@@ -283,7 +283,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:das Reihenhaus",
+     "round": 1,
+     "sha": "44aaf0e1b2",
+     "withSha": "979b986991",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a row of joined houses with one highlighted, and A is a single detached house."
+    }
+   ]
   },
   "voc:A1:das Zimmer": {
    "status": "passed",
@@ -396,6 +406,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:gießen",
+     "round": 1,
+     "sha": "d3aa805856",
+     "withSha": "6f14ff306c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a watering can pouring and B shows a garden scene."
+    },
+    {
      "with": "voc:A1:der Park",
      "round": 1,
      "sha": "d3aa805856",
@@ -469,7 +488,26 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Rolltreppe",
+     "round": 1,
+     "sha": "41eec42bf7",
+     "withSha": "9e11cda394",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has moving handrails and a person standing on it, while A is a fixed staircase with a banister."
+    },
+    {
+     "with": "voc:A2:die Rolltreppe",
+     "round": 2,
+     "sha": "41eec42bf7",
+     "withSha": "a35da08b5e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain fixed staircase with a railing, while B has a moving handrail, standing riders and an upward motion arrow."
+    }
+   ]
   },
   "voc:A1:der Aufzug": {
    "status": "passed",
@@ -1016,6 +1054,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Bildschirm",
+     "round": 1,
+     "sha": "ca46be3c91",
+     "withSha": "9d159cf2d4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a monitor with a cursor, while B stands on a TV cabinet."
+    },
+    {
      "with": "voc:A1:fernsehen",
      "round": 1,
      "sha": "ca46be3c91",
@@ -1047,10 +1094,20 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:das Poster",
+     "round": 1,
+     "sha": "5919128bfb",
+     "withSha": "7e6f6e062a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cork board with pinned notes, while B is a single large picture taped up."
+    }
+   ]
   },
   "voc:A1:das Buch": {
-   "status": "untested",
+   "status": "passed",
    "sha": "1887b28241",
    "bytes": 652,
    "pencil": "coral",
@@ -1072,6 +1129,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Märchen",
+     "round": 1,
+     "sha": "1887b28241",
+     "withSha": "a1bea1c38a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a castle, moon and stars rising from an open book, while A is a plain book."
+    },
+    {
      "with": "voc:A2:das Kochbuch",
      "round": 1,
      "sha": "1887b28241",
@@ -1079,6 +1145,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a plain closed book, while B is open to a cake and recipe lines."
+    },
+    {
+     "with": "voc:A2:das Kochbuch",
+     "round": 2,
+     "sha": "1887b28241",
+     "withSha": "a01e729ce5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain closed book with a bookmark, while B has a chef's hat, whisk, spoon and bowl."
     },
     {
      "with": "voc:A1:das Heft",
@@ -1107,8 +1182,7 @@
      "confidence": "sure",
      "why": "A is a thick hardcover book with a bookmark; B is a thin soft notebook with a label and a squared-grid page."
     }
-   ],
-   "todo": "test it beside das Kochbuch"
+   ]
   },
   "voc:A1:das Holz": {
    "status": "passed",

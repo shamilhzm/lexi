@@ -13,9 +13,9 @@ words given, and pass only if told apart with the drawings that ship.
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
 | ✓ | das Telefon | telephone · das Telefon | ✓ | 1 | das Handy ✓ sure; das Fax ✓ sure | brick 92% | 2923 |
-| ✓ | das Handy | smartphone · das Handy | ✓ | 1 | das Telefon ✓ sure; das Tablet ✓ fairly sure | graphite 61% | 4075 |
-| ✓ | das Tablet | tablet · das Tablet | ✓ | 1 | der Laptop ✓ sure; das Handy ✓ fairly sure | graphite 59% | 2563 |
-| ✓ | der Computer | computer · der Computer | ✓ | 1 | der Laptop ✓ sure; klicken ✓ sure | graphite 63% | 1877 |
+| ✓ | das Handy | smartphone · das Handy | ✓ | 1 | die App ✓ sure; das Telefon ✓ sure; das Tablet ✓ fairly sure | graphite 61% | 4075 |
+| ✓ | das Tablet | tablet · das Tablet | ✓ | 1 | das E-Book ✓ sure; der Laptop ✓ sure; das Handy ✓ fairly sure | graphite 59% | 2563 |
+| ✓ | der Computer | computer · der Computer | ✓ | 1 | der Bildschirm ✓ sure; der Laptop ✓ sure; klicken ✓ sure | graphite 63% | 1877 |
 | ✓ | der Laptop | laptop · der Laptop | ✓ | 1 | der Computer ✓ sure; das Tablet ✓ sure; das Meeting ✓ sure; arbeiten ✓ sure | graphite 68% | 1300 |
 | ✓ | die Kamera | camera · die Kamera | ✓ | 1 | das Foto ✓ sure | brown 55% | 1174 |
 | ✓ | das Foto | photos · die Fotos | ✗ die | 1 | die Kamera ✓ sure; die Postkarte ✓ sure | sky 81% | 2269 |

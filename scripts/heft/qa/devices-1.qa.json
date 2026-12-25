@@ -263,6 +263,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die App",
+     "round": 1,
+     "sha": "bdddcc0ff9",
+     "withSha": "588cd26a37",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows app icons alone, while B shows a whole phone."
+    },
+    {
      "with": "voc:A1:das Telefon",
      "round": 1,
      "sha": "bdddcc0ff9",
@@ -304,6 +313,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das E-Book",
+     "round": 1,
+     "sha": "8066566301",
+     "withSha": "fcad0072fd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a book on a screen, while A is just the device."
+    },
     {
      "with": "voc:A1:der Laptop",
      "round": 1,
@@ -359,6 +377,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Bildschirm",
+     "round": 1,
+     "sha": "2bea87cbae",
+     "withSha": "9d159cf2d4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A includes a keyboard and mouse, while B is only a monitor."
+    },
     {
      "with": "voc:A1:der Laptop",
      "round": 1,

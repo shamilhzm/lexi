@@ -620,6 +620,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows a person walking across a zebra crossing, and B shows a traffic light."
+    },
+    {
+     "with": "voc:A2:gegenüber",
+     "round": 1,
+     "sha": "3dfbdd6615",
+     "withSha": "a5f185fdbf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A walks over a zebra crossing and B shows two houses facing each other across a road."
     }
    ]
   },
@@ -756,7 +765,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Schaukel",
+     "round": 1,
+     "sha": "d1262deccf",
+     "withSha": "fa524593fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a slide, sandpit and swing together, while B shows a single swing."
+    }
+   ]
   },
   "voc:A2:die Flagge": {
    "status": "passed",

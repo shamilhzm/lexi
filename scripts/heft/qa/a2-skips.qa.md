@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-skips.answers.json and a2-skips.accept.json. Do not edit by hand. -->
 
-0 drawn · **0 passed** · 0 failed · 0 untested · 1266 skipped
+0 drawn · **0 passed** · 0 failed · 0 untested · 1263 skipped
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -15,10 +15,7 @@ words given, and pass only if told apart with the drawings that ship.
 
 ## Skipped
 
-- **der Club** (DOUBT): Carded twice and due to be merged; the merged card is judged then.
-- **der Klub** (DOUBT): Carded twice and due to be merged; the merged card is judged then.
-- **die Disko** (DOUBT): Carded twice and due to be merged; the merged card is judged then.
-- **selbständig** (DOUBT): Carded twice and due to be merged; the merged card is judged then.
+- **der Club** (ABSTRACT): An association of people: a picture of it is a picture of its room or its badge.
 - **die Couch** (DOUBT): The same picture as das Sofa, which has it.
 - **der Lift** (DOUBT): The same picture as der Aufzug, which has it.
 - **der Fahrstuhl** (DOUBT): The same picture as der Aufzug, which has it.

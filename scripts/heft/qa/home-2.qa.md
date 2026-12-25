@@ -22,12 +22,12 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Kaffeemaschine | coffee maker · die Kaffeemaschine | ✓ | 1 | – | graphite 85% | 1688 |
 | ✓ | die Waschmaschine | washing machine · die Waschmaschine | ✓ | 1 | der Waschsalon ✓ sure; der Geschirrspüler ✓ sure | sky 63% | 1814 |
 | ✓ | der Waschsalon | laundromat · der Waschsalon | ✓ | 1 | die Waschmaschine ✓ sure | sky 90% | 2455 |
-| ✓ | die Wäsche | laundry · die Wäsche | ✓ | 2 | der Waschkorb ✓ sure | coral 36% | 2354 |
+| ✓ | die Wäsche | laundry · die Wäsche | ✓ | 2 | trocknen ✓ sure; der Waschkorb ✓ sure | coral 36% | 2354 |
 | ✓ | der Waschkorb | laundry basket · der Wäschekorb | ✓ | 1 | der Korb ✓ sure; die Wäsche ✓ sure; die Wäsche ✓ sure | camel 73% | 2044 |
 | ✓ | das Bügeln | ironing · bügeln | (none) | 1 | – | leaf 60% | 3290 |
 | ✓ | der Eimer | bucket · der Eimer | ✓ | 1 | der Mülleimer ✓ sure | coral 87% | 1115 |
 | ✓ | der Müll | trash · der Müll | ✓ | 1 | – | graphite 95% | 1516 |
-| ✓ | putzen | clean · putzen | – | 1 | wischen ✓ fairly sure | sky 76% | 2761 |
+| ✓ | putzen | clean · putzen | – | 1 | aufheben ✓ sure; aufheben ✓ sure; wischen ✓ fairly sure | sky 76% | 2761 |
 | ✓ | wischen | mop · wischen | – | 1 | putzen ✓ fairly sure | ochre 45% | 2376 |
 | ✓ | aufräumen | tidy up · aufräumen | – | 1 | umziehen ✓ sure | camel 69% | 2170 |
 | ✓ | umziehen | moving · umziehen | – | 1 | aufräumen ✓ sure | camel 73% | 2407 |

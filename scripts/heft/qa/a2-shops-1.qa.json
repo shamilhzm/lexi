@@ -231,6 +231,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a wheeled case and B is a backpack with straps and a bedroll."
+    },
+    {
+     "with": "voc:A2:der Schulranzen",
+     "round": 1,
+     "sha": "591a97784e",
+     "withSha": "37da228cce",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a boxy bag with a ruler sticking out, while B is a hiking pack with a rolled mat on top."
     }
    ]
   },
@@ -487,6 +496,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a table of used odds and ends with price tags and B is produce stalls."
+    },
+    {
+     "with": "voc:A2:das Fundbüro",
+     "round": 1,
+     "sha": "50d824294b",
+     "withSha": "fc06139a5b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a market table of second-hand goods with price tags, while B has shelves of typically lost items such as an umbrella, key and mitten."
     }
    ]
   },

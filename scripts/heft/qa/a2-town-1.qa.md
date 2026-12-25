@@ -29,12 +29,12 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Baustelle | construction site · die Baustelle | ✓ | 1 | – | ochre 46% | 1833 |
 | ✓ | das Parkhaus | parking garage · das Parkhaus | ✓ | 1 | parken ✓ sure | graphite 67% | 3170 |
 | ✓ | parken | to park · parken | – | 1 | das Parkhaus ✓ sure | graphite 59% | 2505 |
-| ✓ | überqueren | to cross (the street) · überqueren | – | 1 | die Ampel ✓ sure | graphite 87% | 2205 |
+| ✓ | überqueren | to cross (the street) · überqueren | – | 1 | die Ampel ✓ sure; gegenüber ✓ sure | graphite 87% | 2205 |
 | ✓ | die Fabrik | factory · die Fabrik | ✓ | 1 | – | brick 80% | 1662 |
 | ✓ | die Etage | floor (storey) · der Stock | ✗ der | 1 | das Erdgeschoss ✓ sure | coral 65% | 1031 |
 | ✓ | das Erdgeschoss | ground floor · das Erdgeschoss | ✓ | 1 | die Etage ✓ sure | ochre 65% | 1032 |
 | ✓ | die Hütte | cabin · die Hütte | ✓ | 1 | – | camel 77% | 1994 |
-| ✓ | der Spielplatz | playground · der Spielplatz | ✓ | 1 | – | coral 50% | 1761 |
+| ✓ | der Spielplatz | playground · der Spielplatz | ✓ | 1 | die Schaukel ✓ sure | coral 50% | 1761 |
 | ✓ | die Flagge | flag · die Fahne | ✓ | 1 | – | coral 100% | 567 |
 
 ## Redrawn after a blind failure

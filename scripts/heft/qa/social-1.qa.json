@@ -417,6 +417,24 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:schenken",
+     "round": 1,
+     "sha": "0da10684f3",
+     "withSha": "4be3a91862",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows one person handing a present to another, while A is just the present."
+    },
+    {
+     "with": "voc:A2:das Paket",
+     "round": 1,
+     "sha": "0da10684f3",
+     "withSha": "3c31e046d3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is wrapped with a bow, while B has string and an address label."
+    },
+    {
      "with": "voc:A1:die Schachtel",
      "round": 1,
      "sha": "0da10684f3",
@@ -472,6 +490,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Dekoration",
+     "round": 1,
+     "sha": "97db09ad64",
+     "withSha": "6340ccd824",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows only hanging lanterns and paper chains, while B has balloons, bunting and confetti suggesting a party."
+    },
     {
      "with": "voc:A1:der Geburtstag",
      "round": 1,
@@ -673,6 +700,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:zeichnen",
+     "round": 1,
+     "sha": "87a21fcccf",
+     "withSha": "7e12941909",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a hand making a line drawing with a stick, while B is a coloured picture on an easel with a brush."
+    },
     {
      "with": "voc:A1:die Farbe",
      "round": 1,

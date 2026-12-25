@@ -27,7 +27,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Kochbuch | cookbook · das Kochbuch | ✓ | 2 | das Buch ✓ sure | coral 90% | 2227 |
 | ✓ | die Waage | kitchen scale · die Küchenwaage | ✓ | 1 | wiegen ✓ sure | leaf 72% | 1227 |
 | ✓ | die Kiste | crate · die Kiste | ✓ | 1 | der Karton ✓ sure | brown 53% | 1633 |
-| ✓ | der Karton | box · der Karton | ✓ | 1 | die Kiste ✓ sure; die Schachtel ✓ fairly sure | camel 84% | 1396 |
+| ✓ | der Karton | box · der Karton | ✓ | 1 | die Kiste ✓ sure; die Schachtel ✓ fairly sure; das Paket ✓ sure | camel 84% | 1396 |
 | ✓ | der Korb | basket · der Korb | ✓ | 1 | der Waschkorb ✓ sure | ochre 75% | 1642 |
 | ✓ | das Mehl | flour · das Mehl | ✓ | 1 | der Zucker ✓ sure | camel 90% | 2181 |
 | ✓ | der Pfeffer | pepper · der Pfeffer | ✓ | 1 | das Salz ✓ sure | brown 86% | 1968 |

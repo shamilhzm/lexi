@@ -58,6 +58,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has a bed and a moon in the window, while B has a sofa and coffee table."
+    },
+    {
+     "with": "voc:A2:das Hotelzimmer",
+     "round": 1,
+     "sha": "c91e327595",
+     "withSha": "d73346193f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has folded towels, a sweet on the pillow and a door hanger."
     }
    ]
   },
@@ -375,6 +384,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:aufwachen",
+     "round": 1,
+     "sha": "f55484d23e",
+     "withSha": "87a64ed56a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person waking in bed, while B shows a ringing alarm clock."
+    },
+    {
      "with": "voc:A1:die Uhr",
      "round": 1,
      "sha": "f55484d23e",
@@ -572,7 +590,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:saugen",
+     "round": 1,
+     "sha": "ee537583f1",
+     "withSha": "0b7ed18316",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person doing the vacuuming and B shows the appliance alone."
+    }
+   ]
   },
   "voc:A2:der Mülleimer": {
    "status": "passed",

@@ -12,23 +12,23 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | die Straße | road · die Straße | ✓ | 1 | die Autobahn ✓ fairly sure | leaf 57% | 1214 |
+| ✓ | die Straße | road · die Straße | ✓ | 1 | die Gasse ✓ sure; der Weg ✓ sure; die Grenze ✓ sure; die Autobahn ✓ fairly sure | leaf 57% | 1214 |
 | ✓ | die Stadt | city · die Stadt | ✓ | 1 | das Dorf ✓ sure | camel 46% | 2045 |
 | ✓ | das Dorf | village · das Dorf | ✓ | 1 | der Bauernhof ✓ sure; die Stadt ✓ sure; die Kirche ✓ sure | leaf 92% | 1583 |
-| ✓ | die Schule | school · die Schule | ✓ | 3 | – | ochre 66% | 1605 |
+| ✓ | die Schule | school · die Schule | ✓ | 3 | das Rathaus ✓ sure | ochre 66% | 1605 |
 | ✓ | das Krankenhaus | hospital · das Krankenhaus | ✓ | 1 | – | sky 88% | 2177 |
-| ✓ | die Kirche | church · die Kirche | ✓ | 1 | das Dorf ✓ sure | graphite 69% | 1240 |
+| ✓ | die Kirche | church · die Kirche | ✓ | 1 | der Dom ✓ sure; der Dom ✓ sure; das Dorf ✓ sure | graphite 69% | 1240 |
 | ✓ | das Hotel | hotel · das Hotel | ✓ | 1 | – | camel 74% | 3236 |
 | ✓ | das Geschäft | shop · der Laden | ✗ der | 1 | der Supermarkt ✓ sure; der Markt ✓ sure; der Kiosk ✓ sure; der Kiosk ✓ sure; die Bäckerei ✓ sure | sky 70% | 2478 |
-| ✓ | die Bäckerei | bakery · die Bäckerei | ✓ | 1 | das Geschäft ✓ sure; der Bäcker ✓ sure | brown 52% | 2009 |
+| ✓ | die Bäckerei | bakery · die Bäckerei | ✓ | 1 | die Metzgerei ✓ sure; das Geschäft ✓ sure; der Bäcker ✓ sure | brown 52% | 2009 |
 | ✓ | die Apotheke | pharmacy · die Apotheke | ✓ | 1 | – | camel 68% | 2490 |
 | ✓ | das Kino | cinema · das Kino | ✓ | 1 | der Film ✓ sure; das Theater ✓ fairly sure | sky 45% | 3192 |
 | ✓ | das Theater | theater · das Theater | ✓ | 1 | das Museum ✓ sure; das Kino ✓ fairly sure | brick 85% | 1718 |
-| ✓ | die Bibliothek | library · die Bibliothek | ✓ | 1 | das Regal ✓ sure | sky 36% | 3405 |
+| ✓ | die Bibliothek | library · die Bibliothek | ✓ | 1 | die Buchhandlung ✓ sure; das Regal ✓ sure | sky 36% | 3405 |
 | ✓ | das Schwimmbad | swimming pool · das Schwimmbad | ✓ | 1 | schwimmen ✓ sure | sky 100% | 2407 |
 | ✓ | der Park | park · der Park | ✓ | 1 | der Garten ✓ sure; die Bank ✓ sure | leaf 94% | 1216 |
 | ✓ | die Bank | bench · die Bank | ✓ | 1 | der Park ✓ sure | camel 72% | 820 |
-| ✓ | der Platz | town square · der Marktplatz | ✓ | 1 | – | camel 90% | 1969 |
+| ✓ | der Platz | town square · der Marktplatz | ✓ | 1 | die Altstadt ✓ fairly sure | camel 90% | 1969 |
 | ✓ | die Brücke | bridge · die Brücke | ✓ | 1 | – | sky 45% | 1552 |
 | ✓ | der Flughafen | airport · der Flughafen | ✓ | 1 | – | graphite 52% | 1254 |
 | ✓ | die Haltestelle | bus stop · die Bushaltestelle | ✓ | 1 | – | sky 89% | 877 |

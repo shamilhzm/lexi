@@ -132,7 +132,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Osterhase",
+     "round": 1,
+     "sha": "b23632154c",
+     "withSha": "e597a3d27a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B carries a basket of painted eggs, while A is an ordinary rabbit with a carrot."
+    }
+   ]
   },
   "voc:A2:die Maus": {
    "status": "passed",
@@ -392,7 +402,17 @@
      "article": "das"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:Ostern",
+     "round": 1,
+     "sha": "dc85c22448",
+     "withSha": "9885a2609b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows decorated eggs hung on branches, while B is a bird's nest on a branch."
+    }
+   ]
   },
   "voc:A2:das Kätzchen": {
    "status": "passed",

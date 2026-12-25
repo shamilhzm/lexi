@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from nature-2.answers.json and nature-2.accept.json. Do not edit by hand. -->
 
-11 drawn · **10 passed** · 0 failed · 1 untested · 1 skipped · 1 of them on a later drawing
+11 drawn · **11 passed** · 0 failed · 0 untested · 1 skipped · 1 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -18,15 +18,11 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Rose | rose · die Rose | ✓ | 1 | die Blume ✓ fairly sure | brick 77% | 1203 |
 | ✓ | der See | lake · der See | ✓ | 1 | der Berg ✓ sure; das Meer ✓ sure; der Fluss ✓ sure; der Fluss ✓ sure | leaf 76% | 1631 |
 | ✓ | der Fluss | river · der Fluss | ✓ | 2 | der See ✓ sure | leaf 73% | 1326 |
-| … | das Meer | sea · das Meer | ✓ | 1 | der See ✓ sure | sky 97% | 1531 |
+| ✓ | das Meer | sea · das Meer | ✓ | 1 | der Strand ✓ sure; der See ✓ sure | sky 97% | 1531 |
 | ✓ | der Hund | dog · der Hund | ✓ | 1 | bellen ✓ sure | camel 94% | 2150 |
 | ✓ | die Katze | cat · die Katze | ✓ | 1 | das Kätzchen ✓ sure; das Kätzchen ✓ sure | ochre 99% | 1824 |
 | ✓ | der Vogel | bird · der Vogel | ✓ | 1 | – | sky 40% | 1441 |
 | ✓ | das Pferd | horse · das Pferd | ✓ | 1 | der Esel ✓ sure; reiten ✓ sure | camel 79% | 2409 |
-
-## Open
-
-- **das Meer** (untested): test it beside der Strand.
 
 ## Redrawn after a blind failure
 

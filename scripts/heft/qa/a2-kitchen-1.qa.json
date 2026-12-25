@@ -527,6 +527,15 @@
      "pass": true,
      "confidence": "fairly sure",
      "why": "A is a large shipping carton with flaps and tape, while B is a small box with a hinged lid."
+    },
+    {
+     "with": "voc:A2:das Paket",
+     "round": 1,
+     "sha": "2078c5eb3a",
+     "withSha": "3c31e046d3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty open cardboard box, while B is tied and addressed for posting."
     }
    ]
   },

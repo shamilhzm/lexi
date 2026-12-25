@@ -4,35 +4,8 @@
   "voc:A2:der Club": {
    "status": "skipped",
    "skip": {
-    "code": "DOUBT",
-    "why": "Carded twice and due to be merged; the merged card is judged then."
-   },
-   "tries": [],
-   "pairs": []
-  },
-  "voc:A2:der Klub": {
-   "status": "skipped",
-   "skip": {
-    "code": "DOUBT",
-    "why": "Carded twice and due to be merged; the merged card is judged then."
-   },
-   "tries": [],
-   "pairs": []
-  },
-  "voc:A2:die Disko": {
-   "status": "skipped",
-   "skip": {
-    "code": "DOUBT",
-    "why": "Carded twice and due to be merged; the merged card is judged then."
-   },
-   "tries": [],
-   "pairs": []
-  },
-  "voc:A2:selbständig": {
-   "status": "skipped",
-   "skip": {
-    "code": "DOUBT",
-    "why": "Carded twice and due to be merged; the merged card is judged then."
+    "code": "ABSTRACT",
+    "why": "An association of people: a picture of it is a picture of its room or its badge."
    },
    "tries": [],
    "pairs": []

@@ -156,6 +156,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Kakao",
+     "round": 1,
+     "sha": "5107051acf",
+     "withSha": "2a6408474d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has whipped cream and a chocolate bar, while B is a steaming cup on a saucer."
+    },
+    {
      "with": "voc:A1:die Tasse",
      "round": 1,
      "sha": "5107051acf",
@@ -239,6 +248,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Limonade",
+     "round": 1,
+     "sha": "6e88d2a6a7",
+     "withSha": "95c84a446d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a glass beside an apple, while B has a jug with lemon slices and a bubbly glass."
+    },
     {
      "with": "voc:A1:der Orangensaft",
      "round": 1,

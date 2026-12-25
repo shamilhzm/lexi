@@ -12,17 +12,17 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | die Hand | hand · die Hand | ✓ | 1 | – | skin2 74% | 1154 |
-| ✓ | der Fuß | foot · der Fuß | ✓ | 1 | – | skin2 68% | 928 |
+| ✓ | die Hand | hand · die Hand | ✓ | 1 | der Daumen ✓ sure | skin2 74% | 1154 |
+| ✓ | der Fuß | foot · der Fuß | ✓ | 1 | der Zeh ✓ sure | skin2 68% | 928 |
 | ✓ | der Zahn | tooth · der Zahn | ✓ | 1 | der Zahnarzt ✓ sure | sky 62% | 675 |
 | ✓ | das Herz | heart · das Herz | ✓ | 1 | – | brick 100% | 420 |
-| ✓ | der Arzt | doctor · der Arzt | ✓ | 1 | der Tierarzt ✓ sure; die Ärztin ✓ fairly sure; der Zahnarzt ✓ sure | sky 59% | 1874 |
+| ✓ | der Arzt | doctor · der Arzt | ✓ | 1 | der Tierarzt ✓ sure; untersuchen ✓ sure; die Ärztin ✓ fairly sure; der Zahnarzt ✓ sure | sky 59% | 1874 |
 | ✓ | die Ärztin | doctor · die Ärztin | ✓ | 1 | der Arzt ✓ fairly sure | sky 40% | 2063 |
 | ✓ | der Zahnarzt | dentist · der Zahnarzt | ✓ | 1 | der Arzt ✓ sure; der Zahn ✓ sure | sky 53% | 2627 |
-| ✓ | krank | sick · krank | – | 2 | schlafen ✓ sure | leaf 79% | 1863 |
+| ✓ | krank | sick · krank | – | 2 | die Erkältung ✓ sure; schlafen ✓ sure | leaf 79% | 1863 |
 | ✓ | träumen | dream · der Traum | – | 1 | schlafen ✓ sure; denken ✓ sure | sky 56% | 2364 |
 | ✓ | rauchen | smoking · rauchen | – | 2 | die Zigarette ✓ sure | coral 43% | 1001 |
-| ✓ | die Zigarette | cigarette · die Zigarette | ✓ | 1 | rauchen ✓ sure | graphite 59% | 758 |
+| ✓ | die Zigarette | cigarette · die Zigarette | ✓ | 1 | das Rauchverbot ✓ sure; rauchen ✓ sure | graphite 59% | 758 |
 
 ## Redrawn after a blind failure
 

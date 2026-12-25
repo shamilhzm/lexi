@@ -12,17 +12,17 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | der Ball | ball · der Ball | ✓ | 1 | der Fußball ✓ fairly sure; spielen ✓ sure; über ✓ sure | coral 76% | 501 |
-| ✓ | der Fußball | football · der Fußball | ✓ | 1 | der Ball ✓ fairly sure; der Sport ✓ sure | graphite 91% | 1367 |
+| ✓ | der Ball | ball · der Ball | ✓ | 1 | die Kugel ✓ sure; der Fußball ✓ fairly sure; spielen ✓ sure; über ✓ sure | coral 76% | 501 |
+| ✓ | der Fußball | football · der Fußball | ✓ | 1 | der Fußballer ✓ sure; der Ball ✓ fairly sure; der Sport ✓ sure | graphite 91% | 1367 |
 | ✓ | schwimmen | swimming · schwimmen | – | 1 | tauchen ✓ sure; das Schwimmbad ✓ sure | sky 93% | 1112 |
-| ✓ | wandern (Freizeit) | hiking · wandern | – | 1 | laufen ✓ sure | leaf 85% | 2035 |
+| ✓ | wandern (Freizeit) | hiking · wandern | – | 1 | der Spaziergang ✓ sure; laufen ✓ sure | leaf 85% | 2035 |
 | ✓ | reiten | horse riding · reiten | – | 1 | das Pferd ✓ sure | camel 68% | 3436 |
-| ✓ | rudern | rowing · rudern | – | 1 | das Schiff ✓ sure | brown 69% | 2154 |
+| ✓ | rudern | rowing · rudern | – | 1 | das Boot ✓ sure; das Schiff ✓ sure | brown 69% | 2154 |
 | ✓ | tauchen | diving · tauchen | – | 1 | schwimmen ✓ sure | sky 91% | 2456 |
-| ✓ | turnen | handstand · der Handstand | – | 1 | – | sky 46% | 1649 |
+| ✓ | turnen | handstand · der Handstand | – | 1 | die Turnhalle ✓ sure | sky 46% | 1649 |
 | ✓ | der Sport | sports equipment · der Sport | ✓ | 1 | der Fußball ✓ sure | graphite 61% | 1811 |
 | ✓ | die Mannschaft | team · die Mannschaft | ✓ | 1 | die Leute ✓ sure; der Sieger ✓ sure | coral 75% | 5668 |
-| ✓ | der Sieger | winner · der Sieger | ✓ | 1 | die Mannschaft ✓ sure | coral 73% | 2781 |
+| ✓ | der Sieger | winner · der Sieger | ✓ | 1 | der Sportler ✓ sure; die Mannschaft ✓ sure | coral 73% | 2781 |
 | ✓ | spielen | playing catch · werfen | – | 1 | werfen ✓ sure; der Ball ✓ sure | coral 41% | 4177 |
 
 ## Skipped

@@ -13,9 +13,9 @@ words given, and pass only if told apart with the drawings that ship.
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
 | ✓ | das Wasser | water · das Wasser | ✓ | 1 | voll ✓ fairly sure; das Glas ✓ sure | sky 91% | 786 |
-| ✓ | der Kaffee | coffee · der Kaffee | ✓ | 1 | die Tasse ✓ sure; der Tee ✓ sure; das Café ✓ sure | sky 74% | 888 |
+| ✓ | der Kaffee | coffee · der Kaffee | ✓ | 1 | der Kakao ✓ sure; die Tasse ✓ sure; der Tee ✓ sure; das Café ✓ sure | sky 74% | 888 |
 | ✓ | der Tee | tea · der Tee | ✓ | 1 | der Kaffee ✓ sure | coral 92% | 2198 |
-| ✓ | der Saft | apple juice · der Apfelsaft | ✓ | 1 | der Orangensaft ✓ fairly sure; das Getränk ✓ sure | ochre 54% | 1710 |
+| ✓ | der Saft | apple juice · der Apfelsaft | ✓ | 1 | die Limonade ✓ sure; der Orangensaft ✓ fairly sure; das Getränk ✓ sure | ochre 54% | 1710 |
 | ✓ | der Orangensaft | orange juice · der Orangensaft | ✓ | 1 | der Saft ✓ fairly sure | coral 88% | 902 |
 | ✓ | die Milch | milk · die Milch | ✓ | 1 | – | sky 52% | 976 |
 | ✓ | der Wein | wine · der Wein | ✓ | 1 | die Flasche ✓ sure | leaf 68% | 1015 |

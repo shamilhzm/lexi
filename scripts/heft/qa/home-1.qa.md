@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from home-1.answers.json and home-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **23 passed** · 0 failed · 1 untested · 29 skipped · 1 of them on a later drawing
+24 drawn · **24 passed** · 0 failed · 0 untested · 29 skipped · 1 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -12,12 +12,12 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | das Haus | house · das Haus | ✓ | 1 | – | brick 54% | 1223 |
+| ✓ | das Haus | house · das Haus | ✓ | 1 | das Reihenhaus ✓ sure | brick 54% | 1223 |
 | ✓ | das Zimmer | room · das Zimmer | ✓ | 1 | das Schlafzimmer ✓ sure | camel 73% | 701 |
 | ✓ | das Bad | bathroom · das Badezimmer | ✓ | 1 | die Badewanne ✓ sure; baden ✓ sure | sky 87% | 1293 |
-| ✓ | der Garten | garden · der Garten | ✓ | 2 | der Park ✓ sure; die Gartenmöbel ✓ sure | leaf 87% | 2507 |
+| ✓ | der Garten | garden · der Garten | ✓ | 2 | gießen ✓ sure; der Park ✓ sure; die Gartenmöbel ✓ sure | leaf 87% | 2507 |
 | ✓ | der Balkon | balcony · der Balkon | ✓ | 1 | die Terrasse ✓ sure | sky 75% | 1697 |
-| ✓ | die Treppe | stairs · die Treppe | ✓ | 1 | – | camel 100% | 734 |
+| ✓ | die Treppe | stairs · die Treppe | ✓ | 1 | die Rolltreppe ✓ sure; die Rolltreppe ✓ sure | camel 100% | 734 |
 | ✓ | der Aufzug | elevator · der Aufzug | ✓ | 1 | – | graphite 100% | 739 |
 | ✓ | die Tür | door · die Tür | ✓ | 1 | die Haustür ✓ sure | brown 94% | 578 |
 | ✓ | der Tisch | table · der Tisch | ✓ | 1 | der Esstisch ✓ sure; der Schreibtisch ✓ sure; unter ✓ sure | camel 77% | 904 |
@@ -32,14 +32,10 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Lampe | lamp · die Lampe | ✓ | 1 | die Kerze ✓ sure; die Idee ✓ sure | coral 63% | 642 |
 | ✓ | der Spiegel | mirror · der Spiegel | ✓ | 1 | – | brown 59% | 492 |
 | ✓ | der Teppich | rug · der Teppich | ✓ | 1 | – | ochre 57% | 841 |
-| ✓ | der Fernseher | TV · der Fernseher | ✓ | 1 | fernsehen ✓ sure | graphite 78% | 664 |
-| ✓ | die Pinnwand | bulletin board · die Pinnwand | ✓ | 1 | – | brown 56% | 1105 |
-| … | das Buch | book · das Buch | ✓ | 1 | das Kochbuch ✓ sure; das Heft ✓ fairly sure; die Zeitung ✓ sure; das Heft ✓ sure | coral 80% | 652 |
+| ✓ | der Fernseher | TV · der Fernseher | ✓ | 1 | der Bildschirm ✓ sure; fernsehen ✓ sure | graphite 78% | 664 |
+| ✓ | die Pinnwand | bulletin board · die Pinnwand | ✓ | 1 | das Poster ✓ sure | brown 56% | 1105 |
+| ✓ | das Buch | book · das Buch | ✓ | 1 | das Märchen ✓ sure; das Kochbuch ✓ sure; das Kochbuch ✓ sure; das Heft ✓ fairly sure; die Zeitung ✓ sure; das Heft ✓ sure | coral 80% | 652 |
 | ✓ | das Holz | firewood · das Brennholz | ✓ | 1 | – | brown 58% | 1566 |
-
-## Open
-
-- **das Buch** (untested): test it beside das Kochbuch.
 
 ## Redrawn after a blind failure
 

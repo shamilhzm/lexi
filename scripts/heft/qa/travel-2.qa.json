@@ -132,6 +132,24 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Rucksack",
+     "round": 1,
+     "sha": "52e49605ad",
+     "withSha": "591a97784e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a wheeled case and B is a backpack with straps and a bedroll."
+    },
+    {
+     "with": "voc:A2:packen",
+     "round": 1,
+     "sha": "52e49605ad",
+     "withSha": "e74215508e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a person putting clothes into a case, while A is just the suitcase."
+    },
+    {
      "with": "voc:A1:das Gepäck",
      "round": 1,
      "sha": "52e49605ad",
@@ -252,6 +270,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Führerschein",
+     "round": 1,
+     "sha": "6daef07dbd",
+     "withSha": "4f8c5f35f9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a car and key on the card, while B is a plain photo card with a chip."
+    },
     {
      "with": "voc:A1:der Pass",
      "round": 1,

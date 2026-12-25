@@ -150,6 +150,33 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Gasse",
+     "round": 1,
+     "sha": "f33e3b50d8",
+     "withSha": "e3edd906be",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a narrow cobbled passage between houses, and B is a wide road with street lamps."
+    },
+    {
+     "with": "voc:A2:der Weg",
+     "round": 1,
+     "sha": "f33e3b50d8",
+     "withSha": "a3627e6f23",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a winding dirt path and B is a paved road with street lamps."
+    },
+    {
+     "with": "voc:A2:die Grenze",
+     "round": 1,
+     "sha": "f33e3b50d8",
+     "withSha": "2dba4c2b05",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a barrier, guard hut and boundary line, while B is a road."
+    },
+    {
      "with": "voc:A1:die Autobahn",
      "round": 1,
      "sha": "f33e3b50d8",
@@ -291,7 +318,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:das Rathaus",
+     "round": 1,
+     "sha": "1292e76d03",
+     "withSha": "5b920c2fc9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a children-crossing sign, and B has flags, a large clock and a stepped gable."
+    }
+   ]
   },
   "voc:A1:das Krankenhaus": {
    "status": "passed",
@@ -338,6 +375,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Dom",
+     "round": 1,
+     "sha": "f152c56569",
+     "withSha": "d935f882ad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a grand twin-spired building with a rose window, and B is a modest village church."
+    },
+    {
+     "with": "voc:A2:der Dom",
+     "round": 2,
+     "sha": "f152c56569",
+     "withSha": "bdbe453fb7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a huge twin-towered building with a rose window dwarfing the houses and people, while B is a modest single-tower village church."
+    },
     {
      "with": "voc:A1:das Dorf",
      "round": 1,
@@ -463,6 +518,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Metzgerei",
+     "round": 1,
+     "sha": "6716b38058",
+     "withSha": "793982e3b3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A displays bread and pretzels, while B displays sausages and meat."
+    },
     {
      "with": "voc:A1:das Geschäft",
      "round": 1,
@@ -613,6 +677,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Buchhandlung",
+     "round": 1,
+     "sha": "2668adefff",
+     "withSha": "3dcfe4c8ca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has full shelves with a ladder and reading desk, and B is a shopfront selling books."
+    },
+    {
      "with": "voc:A1:das Regal",
      "round": 1,
      "sha": "2668adefff",
@@ -752,7 +825,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Altstadt",
+     "round": 1,
+     "sha": "15642dcb48",
+     "withSha": "603baa82ad",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A emphasises a wide paved open square, while B shows half-timbered old houses."
+    }
+   ]
   },
   "voc:A1:die Brücke": {
    "status": "passed",

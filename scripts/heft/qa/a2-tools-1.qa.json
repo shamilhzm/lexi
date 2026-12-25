@@ -625,7 +625,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:das Poster",
+     "round": 1,
+     "sha": "fe5127efe4",
+     "withSha": "7e6f6e062a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a rocket picture taped up, while B shows someone hanging a shirt on a line."
+    }
+   ]
   },
   "voc:A2:der Handwerker": {
    "status": "passed",
@@ -684,6 +694,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "B works at a fuse box with a lightning bolt and holds a cable with a plug, while A has only a ladder and toolbox."
+    },
+    {
+     "with": "voc:A2:der Arbeiter",
+     "round": 1,
+     "sha": "39f7ffb5de",
+     "withSha": "c964332b92",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A carries a toolbox and ladder, while B wears a hard hat and vest with a shovel on a building site."
     }
    ]
   },

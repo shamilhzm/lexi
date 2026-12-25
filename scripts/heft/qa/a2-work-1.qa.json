@@ -706,7 +706,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Kopfschmerz",
+     "round": 1,
+     "sha": "9356f737ec",
+     "withSha": "f46cac22bc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone clutching their head between stacks of work, while B shows pain bolts around the head."
+    }
+   ]
   },
   "voc:A2:der Lärm": {
    "status": "passed",

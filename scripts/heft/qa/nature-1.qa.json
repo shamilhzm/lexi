@@ -65,7 +65,7 @@
    "pairs": []
   },
   "voc:A1:die Sonne": {
-   "status": "untested",
+   "status": "passed",
    "sha": "7e9c94f701",
    "bytes": 435,
    "pencil": "ochre",
@@ -86,6 +86,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Sonnenuntergang",
+     "round": 1,
+     "sha": "7e9c94f701",
+     "withSha": "200dcaf624",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the sun half sunk into the sea under an orange sky, while B is just the sun."
+    },
     {
      "with": "voc:A1:der Sommer",
      "round": 1,
@@ -113,8 +122,7 @@
      "confidence": "sure",
      "why": "A is a sweating person under the sun with heat waves; B is the sun alone."
     }
-   ],
-   "todo": "test it beside der Sonnenuntergang"
+   ]
   },
   "voc:A1:der Mond": {
    "status": "passed",
@@ -245,7 +253,7 @@
    ]
   },
   "voc:A1:der Himmel": {
-   "status": "untested",
+   "status": "passed",
    "sha": "61e99d82cb",
    "bytes": 830,
    "pencil": "sky",
@@ -267,6 +275,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Wolke",
+     "round": 1,
+     "sha": "61e99d82cb",
+     "withSha": "8b076d013e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a wide blue expanse with small clouds and birds, while B is one cloud alone."
+    },
+    {
      "with": "voc:A1:die Nacht",
      "round": 4,
      "sha": "61e99d82cb",
@@ -275,11 +292,10 @@
      "confidence": "sure",
      "why": "A is a daytime blue sky with clouds and birds; B is a dark sky with a moon and stars over houses."
     }
-   ],
-   "todo": "test it beside die Wolke"
+   ]
   },
   "voc:A1:der Regen": {
-   "status": "untested",
+   "status": "passed",
    "sha": "8180a241b5",
    "bytes": 2719,
    "pencil": "graphite",
@@ -310,6 +326,15 @@
      "why": "A shows an umbrella with drops around it; B is a rain cloud with falling drops and puddles."
     },
     {
+     "with": "voc:A2:das Gewitter",
+     "round": 1,
+     "sha": "8180a241b5",
+     "withSha": "f924132109",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a lightning bolt and A has only raindrops and puddles."
+    },
+    {
      "with": "voc:A1:das Wetter",
      "round": 1,
      "sha": "8180a241b5",
@@ -318,11 +343,10 @@
      "confidence": "sure",
      "why": "A combines sun, rain cloud, snow cloud and wind; B is a rain cloud with drops and puddles"
     }
-   ],
-   "todo": "test it beside das Gewitter"
+   ]
   },
   "voc:A1:der Schnee": {
-   "status": "untested",
+   "status": "passed",
    "sha": "1024c55f8f",
    "bytes": 1366,
    "pencil": "graphite",
@@ -370,6 +394,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Hagel",
+     "round": 1,
+     "sha": "1024c55f8f",
+     "withSha": "cb171c366f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has snowflakes and a snowdrift, while B has round pellets bouncing off the ground."
+    },
+    {
      "with": "voc:A1:der Winter",
      "round": 1,
      "sha": "80d8c5c7bc",
@@ -405,11 +438,10 @@
      "confidence": "sure",
      "why": "A is a snowing cloud over snow on the ground; B is a grid of sun, rain, snow and wind symbols."
     }
-   ],
-   "todo": "test it beside der Hagel"
+   ]
   },
   "voc:A1:der Wind": {
-   "status": "untested",
+   "status": "passed",
    "sha": "3983079b0c",
    "bytes": 1316,
    "pencil": "leaf",
@@ -431,6 +463,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Sturm",
+     "round": 1,
+     "sha": "3983079b0c",
+     "withSha": "470015d324",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a bent tree and a blown-out umbrella, while A shows only gusts carrying a few leaves."
+    },
+    {
      "with": "voc:A1:der Herbst",
      "round": 1,
      "sha": "3983079b0c",
@@ -439,8 +480,7 @@
      "confidence": "sure",
      "why": "A shows swirling wind lines with leaves; B is an orange tree with falling leaves"
     }
-   ],
-   "todo": "test it beside der Sturm"
+   ]
   },
   "voc:A1:das Wetter": {
    "status": "passed",

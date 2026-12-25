@@ -14,9 +14,9 @@ words given, and pass only if told apart with the drawings that ship.
 |---|---|---|---|---|---|---|---|
 | ✓ | der Mann | man · der Mann | ✓ | 1 | der Vater ✓ sure; der Junge ✗ guessing; der Junge ✓ fairly sure; der Bauer ✓ sure; der König ✓ sure; der Junge ✓ fairly sure | sky 52% | 1932 |
 | ✓ | die Frau | woman · die Frau | ✓ | 1 | die Mutter ✓ sure; das Mädchen ✓ sure | coral 65% | 2003 |
-| ✓ | das Mädchen | girl · das Mädchen | ✓ | 1 | der Junge ✓ fairly sure; die Frau ✓ sure; der Junge ✓ sure; die Schülerin ✓ sure; der Junge ✓ sure | coral 67% | 2747 |
+| ✓ | das Mädchen | girl · das Mädchen | ✓ | 1 | die Puppe ✓ sure; der Junge ✓ fairly sure; die Frau ✓ sure; der Junge ✓ sure; die Schülerin ✓ sure; der Junge ✓ sure | coral 67% | 2747 |
 | ✓ | der Junge | boy · der Junge | ✓ | 3 | der Schüler ✓ sure; das Mädchen ✓ sure; der Mann ✓ fairly sure | leaf 47% | 1931 |
-| ✓ | das Baby | baby · das Baby | ✓ | 1 | die Mutter ✓ sure | skin1 39% | 1360 |
+| ✓ | das Baby | baby · das Baby | ✓ | 1 | der Kinderwagen ✓ sure; die Mutter ✓ sure | skin1 39% | 1360 |
 | ✓ | die Leute | people · die Leute | ✓ | 1 | die Familie ✓ fairly sure; die Mannschaft ✓ sure | sky 69% | 7031 |
 | ✓ | die Familie | family · die Familie | ✓ | 1 | die Leute ✓ fairly sure | coral 46% | 6942 |
 | ✓ | die Mutter | mother · die Mutter | ✓ | 1 | die Frau ✓ sure; das Baby ✓ sure; die Großmutter ✓ sure | sky 60% | 2895 |
