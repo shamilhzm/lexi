@@ -103,7 +103,8 @@
 > *A press plays a person saying the word, at A1 (VISION, *A human voice for single words*;
 > CHANGELOG 2026-12-25). Built on the branch `voice/a1-recordings`.*
 >
-> 1. **Owner: ship or hold.** Nothing is pushed. · XS
+> 1. ~~**Owner: ship or hold.**~~ ✅ Put live 2026-12-25 on the owner's word, before the
+>    listening in item 3, which stays open.
 > 2. **Owner, on your own iPhone, with your own ears.** Is the sound good enough to learn
 >    from? Is a word heard with the ring switch on silent, does music you are playing pause
 >    and come back, and does the first press after a night in the background still speak?

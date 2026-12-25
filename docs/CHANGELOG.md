@@ -13,7 +13,8 @@ it is already built.
 
 ### 2026-12-25 · A person says the word: recordings for A1
 
-**On the branch `voice/a1-recordings`, not pushed.** Begun 2026-12-22.
+**Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
+Begun 2026-12-22 on the branch `voice/a1-recordings`.
 
 **Why.** The owner asked how Lexi could work for someone who learns by seeing and hearing,
 and then said "Give it a voice". Lexi had been silent since 2026-11-26, because every voice
