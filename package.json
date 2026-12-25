@@ -37,6 +37,7 @@
     "corpus:resector": "node scripts/corpus/resector.ts",
     "corpus:sector-merge": "node scripts/corpus/sector-merge.ts",
     "corpus:misc-sector": "node scripts/corpus/misc-sector.ts",
+    "corpus:ipa-mismatch": "node scripts/corpus/ipa-mismatch.ts",
     "corpus:gender-audit": "node scripts/corpus/gender-audit.ts",
     "corpus:genderfix": "node scripts/corpus/genderfix.ts",
     "corpus:cardfix": "node scripts/corpus/cardfix.ts",
