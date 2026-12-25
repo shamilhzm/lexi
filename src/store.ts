@@ -1698,9 +1698,10 @@ export function setChimeOn(on: boolean) {
 }
 
 // ---- sound: retired 2026-11-26 ---------------------------------------------
-// Lexi is silent (VISION), so nothing reads `lexi.sound.v1` any more and its
-// getter and setter went. The key stays in SETTING_KEYS: a learner's choice
-// still round-trips through a backup, ready for the day an open voice exists.
+// `lexi.sound.v1` switched the closed voices (VISION, *A closed voice*), so nothing
+// reads it any more and its getter and setter went. The key stays in SETTING_KEYS: a
+// learner's choice still round-trips through a backup, ready for the day an open voice
+// exists. A person's recording plays only on a press (lib/voice.ts) and needs no switch.
 
 // ---- daily reminder (the habit anchor) -----------------------------------
 // A time of day, not a notification schedule. Local-first means there is no

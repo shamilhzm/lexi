@@ -10,9 +10,9 @@ source 7).
 ## The word data is CC BY-SA 4.0
 
 `public/data/` — `cards.json`, `vocab.json`, `detail/*.json`, `lex/*.json`,
-`inflections.json`, `sectors.json`, `freq.json`, `provenance.json` and `audio.json` —
-is licensed under the **Creative Commons Attribution-ShareAlike 4.0 International
-licence**: <https://creativecommons.org/licenses/by-sa/4.0/legalcode>.
+`inflections.json`, `sectors.json`, `freq.json` and `provenance.json` — is licensed under
+the **Creative Commons Attribution-ShareAlike 4.0 International licence**:
+<https://creativecommons.org/licenses/by-sa/4.0/legalcode>.
 
 It is not a choice, and it is not ours to change: the glosses, facts and dictionary
 entries are adapted from Wiktionary (CC BY-SA 4.0), the teaching order from the
@@ -28,8 +28,7 @@ including commercially.
 1. **Credit the sources.** The short form is in [`public/data/NOTICE.txt`](public/data/NOTICE.txt),
    which ships beside the data; the full record, with what each source supplied, is
    [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md). Example sentences from Tatoeba are CC BY 2.0 FR
-   and are credited per sentence where `provenance.json` records the id; recordings
-   are credited per contributor from `audio.json`.
+   and are credited per sentence where `provenance.json` records the id.
 2. **Say that you changed it**, if you did.
 3. **Share adaptations under CC BY-SA 4.0** (or a licence the CC lists as compatible).
 4. **Add no terms or technical restrictions** that stop the next person doing the same.
@@ -44,6 +43,10 @@ under the same licence so the data set stays one thing.
 
 ## What this does not cover
 
+- **Recordings** (`public/data/voice/`) are people's own, from Wikimedia Commons. Each stays
+  under the licence its speaker chose, and
+  [`CREDITS.txt`](public/data/voice/CREDITS.txt) in that folder names the speaker, the
+  licence and the original of every one.
 - **News stories** are never in this repository. The learner's browser fetches them
   from each publisher for private reading; they remain © their publishers.
 - **Typefaces** (`src/fonts/`) are under the SIL Open Font License 1.1; their licence

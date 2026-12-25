@@ -10,8 +10,8 @@
 //    asked for, never a nag that outlives their interest (VISION, commitment 3:
 //    nothing that works by manufacturing anxiety);
 //  - **not today once today's reviews are done**, as the web's reminder does;
-//  - **silent**: a banner and no sound, because Lexi is silent (VISION, refusal
-//    *A closed voice*). The system's sound is not a voice, but it is not Lexi's to add.
+//  - **silent**: a banner and no sound. Lexi makes a sound only when the learner presses
+//    for one or answers, and a reminder is neither.
 import Foundation
 import UserNotifications
 

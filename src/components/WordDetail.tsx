@@ -23,6 +23,7 @@ import { placementLevel, isSaved, toggleSaved } from '../store.ts';
 import { haptic } from '../lib/ui.ts';
 import { WORDS } from '../data/index.ts';
 import { GenderTerm, RevealBlock, ExampleList, TermList, FalseFriendNote, TransferNote, CardSource } from './Reveal.tsx';
+import Hear from './Hear.tsx';
 import Heft from './Heft.tsx';
 import Kicker from './ui/Kicker.tsx';
 import ReportFlag from './ReportFlag.tsx';
@@ -86,7 +87,7 @@ export function WordEntry({ word, onPractise, stack = false }: {
           className="headword hw-entry font-bold leading-tight" />
         {word.ipa && (
           <p className="mt-3 flex items-center justify-center">
-            <span aria-hidden className="ipa text-sm text-dim">{word.ipa}</span>
+            <Hear id={word.id} term={word.term} ipa={word.ipa} />
           </p>
         )}
         <p className="mt-3.5 text-lg leading-snug">

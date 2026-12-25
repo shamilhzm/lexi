@@ -58,6 +58,10 @@ One line each. The full story behind every line is under
 - **…review the running product.** Get the build from the deployment (`version.json`), not from the checkout you were handed.
 - **…cite a rule in this repo's docs to refuse something.** Restate the rule as what it prevents, and check that the thing in front of you does that.
 - **…ship a ranking, a sort or a form control.** Look at it rendered, with real data, before you believe it.
+- **…name a model's licence.** Follow its training line down to the base model, and record the strictest licence on the way ([A voice's licence](#a-voices-licence-is-also-its-base-voices-added-2026-12-22)).
+- **…pair a new source with a field the card already has.** Compare the two before trusting either ([A numbered recording](#a-numbered-recording-is-another-pronunciation-not-another-take-added-2026-12-22)).
+- **…trust two lists because they stand side by side.** Measure the thing itself wherever the two could differ ([Two lists](#two-lists-side-by-side-are-not-a-pairing-until-one-is-measured-added-2026-12-25)).
+- **…promise how long a download takes.** Ask for a few dozen files first and see where the service stops ([A ration](#a-services-limit-can-be-a-ration-not-a-pace-added-2026-12-22)).
 - **…generate content in bulk.** Spot-check before writing, and check the count that must not move ([Class 6](#class-6--generated-content-unspot-checked)).
 - **…state a grammar rule as absolute.** Find the sentence the rule would mark wrong.
 - **…write English prose about German.** Say "the masculine article", never a bare `der`, and check the guard before obeying it.
@@ -3810,6 +3814,61 @@ again and 404ed.
 **Rule:** before driving a change, check that the page runs the code with the change in
 it. To drive a worktree from a running server, build it with `--base ./` into an ignored
 folder under that server's root, and build again after every edit.
+
+## A voice's licence is also its base voice's *(added 2026-12-22)*
+
+**Believed:** Piper with the Thorsten voice was the one admissible German voice.
+`registry.ts` gave its weights as `CC0-1.0`, and LOCAL-AI.md's decision 1 said "the voice is
+CC0 and the engine is open source".
+**True:** CC0 is the licence of Thorsten Müller's recordings. The model card's last line reads
+"Finetuned from U.S. English lessac voice", and that voice was trained on the Lessac
+recordings of the Blizzard Challenge 2013, whose licence is for research and forbids
+commercial use. `admissible()` refuses weights like that, and it passed these because it was
+told the dataset's licence instead of the model's. Nothing had been rendered or shipped.
+**Rule:** a model carries every licence in its training line. Read the card down to *finetuned
+from*, follow that voice to its own data, and record the strictest licence found. "The dataset
+is CC0" is a statement about the dataset.
+
+## A numbered recording is another pronunciation, not another take *(added 2026-12-22)*
+
+**Believed:** `De-Restaurant2.ogg` and `De-Restaurant3.ogg` are two takes of one word, so the
+first one listed for the card will do. The A1 picker chose that way from the English
+Wiktionary dump.
+**True:** the speaker recorded each accepted pronunciation once. Take 2 ends in a nasal
+vowel, as the card's IPA does, and take 3 says [ʁant]. *Orange* and *daneben* were wrong in
+the same way, and nothing looked wrong: every file existed, named the right word and carried
+an open licence. German Wiktionary lists the pronunciations on one line and the recordings on
+the next, as a rule in the same order, or writes the pronunciation beside the recording.
+**Rule:** match a recording to the card's own transcription, never to its word alone
+(`scripts/corpus/voice/pages.ts`). When a new source sits beside an old field, compare the
+two in both directions: the same check found cards whose IPA belonged to another word.
+
+## A service's limit can be a ration, not a pace *(added 2026-12-22)*
+
+**Believed:** Wikimedia's policy allows ten requests a minute from a client that names no
+contact, so one recording every 6.7 seconds was inside it and a level would take over two
+hours. The README said so before a level had been fetched.
+**True:** it served ten or eleven recordings and then refused for ten minutes, at 7, 12 and
+18 seconds apart alike. Going slower changed nothing until the pace fell under ten files in
+ten minutes, which is most of a day for a level. With Lexi's repository named in the request,
+the same service sent 886 files in twenty minutes and refused none (2026-12-25).
+**Rule:** measure a service before writing down how long it takes. When two paces stop at the
+same count, the limit is a count: pace the whole window, and stop knocking. Then read what the
+service asks of a client. Saying who is asking can lift the limit, and whom to name is the
+owner's to give.
+
+## Two lists side by side are not a pairing until one is measured *(added 2026-12-25)*
+
+**Believed:** German Wiktionary's recordings stand in the order of its pronunciations, so a
+word's place on the page says which pronunciation its recording has. The picker was built on
+that, and it moved *Orangensaft* to the file the page lists first.
+**True:** nearly always. But the page has *Orangensaft*'s two recordings the wrong way round.
+*Cent*, *erst*, *ledig* and *Training* each have one recording for several pronunciations, and
+it does not say the card's. The sieve (`check.ts`) names four of the five as fitting another
+pronunciation better. It misses *Cent*, whose first noise swells like an [s] where every [t͡s]
+word starts at once.
+**Rule:** a source that pairs two lists by position is making a claim. Test it on the thing
+itself, on every row where the two could differ, before anything ships from it.
 
 ## A shuffle nobody measured *(added 2026-12-25)*
 

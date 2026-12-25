@@ -2,9 +2,12 @@
 // licence, and the verdict. Nothing here is downloaded, imported or switched on.
 // An entry is a decision record with a shape the policy can check.
 //
-// Checked 2026-11-27. Licences move (Piper's did in 2025), so `engines.test.ts`
-// holds every verdict to `policy.ts`, and docs/LOCAL-AI.md says what would promote
-// a `watch` to a `candidate`.
+// Checked 2026-11-27, and the German voices again on 2026-12-21. Licences move (Piper's
+// did in 2025), so `engines.test.ts` holds every verdict to `policy.ts`, and
+// docs/LOCAL-AI.md says what would promote a `watch` to a `candidate`.
+//
+// `weights` is the strictest licence in a model's training line, its base voice
+// included (LESSONS, *A voice's licence is also its base voice's*).
 import type { EngineKind, EngineSpec } from './types.ts';
 
 export const ENGINES: readonly EngineSpec[] = [
@@ -12,20 +15,38 @@ export const ENGINES: readonly EngineSpec[] = [
   {
     id: 'piper-thorsten-clips', kind: 'voice', name: 'Piper with the Thorsten voice', by: 'Open Home Foundation; Thorsten Müller',
     where: 'build-time', ships: 'build-time',
-    licence: { code: 'GPL-3.0-or-later', weights: 'CC0-1.0' },
+    licence: { code: 'GPL-3.0-or-later', weights: 'LicenseRef-Lessac-Research' },
     needs: [],
-    german: 'A German voice recorded for open use. Rendered to clips on a maintainer’s machine, so the device only plays audio.',
-    source: 'https://github.com/OHF-Voice/piper1-gpl',
-    status: 'candidate',
+    german: 'A clear German voice. Its recordings are CC0, but the model was fine-tuned from Piper’s Lessac voice, whose data is licensed for research only.',
+    source: 'https://huggingface.co/rhasspy/piper-voices',
+    status: 'refused',
   },
   {
     id: 'piper-thorsten-browser', kind: 'voice', name: 'Piper with the Thorsten voice, in the browser', by: 'Open Home Foundation',
     where: 'device', ships: 'download',
-    licence: { code: 'GPL-3.0-or-later', weights: 'CC0-1.0' },
+    licence: { code: 'GPL-3.0-or-later', weights: 'LicenseRef-Lessac-Research' },
     needs: ['wasm'],
-    german: 'The same voice, live. It would ship espeak-ng and Piper, both GPL, inside an MIT app.',
+    german: 'The same voice, live. It would also ship espeak-ng and Piper, both GPL, inside an MIT app.',
     source: 'https://github.com/OHF-Voice/piper1-gpl',
     status: 'refused',
+  },
+  {
+    id: 'thorsten-coqui-clips', kind: 'voice', name: 'Thorsten-Voice VITS', by: 'Thorsten Müller',
+    where: 'build-time', ships: 'build-time',
+    licence: { code: 'MPL-2.0', weights: 'Apache-2.0' },
+    needs: [],
+    german: 'Trained on Thorsten’s own CC0 recordings and nothing else. Not yet rendered or listened to.',
+    source: 'https://huggingface.co/Thorsten-Voice/Coqui',
+    status: 'watch',
+  },
+  {
+    id: 'thorsten-kokoro-clips', kind: 'voice', name: 'Thorsten-Voice Kokoro', by: 'Thorsten Müller',
+    where: 'build-time', ships: 'build-time',
+    licence: { code: 'GPL-3.0-or-later', weights: 'Apache-2.0' },
+    needs: [],
+    german: 'The newest Thorsten voice. Its base model learned partly from the output of closed voices, which *A closed voice* has not ruled on. Not yet rendered or listened to.',
+    source: 'https://huggingface.co/Thorsten-Voice/Kokoro',
+    status: 'watch',
   },
   {
     id: 'piper-plus', kind: 'voice', name: 'piper-plus', by: 'ayutaz',

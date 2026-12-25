@@ -60,10 +60,10 @@ starting from zero, use it beside a course, not instead of one.
   at every level in the telc and Goethe formats — timed or not, the letter and the oral
   self-assessed on the examiners' grids. Nothing there touches your schedule. Lexi is
   not affiliated with either board, and every text is written for Lexi.
-- **Silent, on purpose.** Lexi plays no audio and never opens the microphone. Every
-  voice it had came from a model nobody can inspect or ship; it speaks again with an
-  open-source German voice, or not at all. So the practice papers are sat without
-  Hören, and the result says so.
+- **A person's voice, or none.** Press a word and hear somebody say it: volunteers'
+  recordings from Wikimedia Commons, each credited, for A1 so far. No model speaks here
+  until an open-source German voice exists, and Lexi never opens the microphone. So the
+  practice papers are sat without Hören, and the result says so.
 - **Your German, as a sky.** Every word Lexi teaches is a star, the commonest at the
   centre, and the ones you know are lit as brightly as you would recall them today.
   Share it, and the picture carries the link.
@@ -149,7 +149,7 @@ article highlighters, red pen and a stamp.
 - **Prüfung** — *what does my level look like on paper?* Four short tests a level,
   generated from the cards, and one full practice paper a level (Goethe A1, A2, B2, C1,
   C2; telc B1) in *Übungsmodus* or *Prüfungsmodus*, on squared paper, the letter on
-  ruled paper, the result stamped. Hören is not set while Lexi is silent, and every
+  ruled paper, the result stamped. Hören is not set until an open voice can read it, and every
   maximum and pass line is scaled to what was sat.
 - **Fortschritt** — *how is it going?* **Dein Deutsch**, the sky of every word Lexi
   teaches with the ones you know lit, a replay of how it filled, and each word's own

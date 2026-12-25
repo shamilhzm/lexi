@@ -48,8 +48,11 @@ the two ever differ.*
   one tap from its card or entry. (*The reading room returns as a library*.)
 - **Prüfung** holds tests generated from the cards and papers in the telc/Goethe format,
   sat without Hören. (*The exam room returns, and Lexi is silent*.)
-- **Lexi is silent** until an open-source German voice exists. Two synthesized tones mark
-  a checked answer. (Refusal *A closed voice*; *Two tones*.)
+- **A person can say a word, and no model speaks.** A press plays a volunteer's own
+  recording where an open one exists, at A1 so far. Sentences, Hören and the papers'
+  listening parts stay silent until an open-source German voice exists. Two synthesized
+  tones mark a checked answer. (*A human voice for single words*; refusal *A closed voice*;
+  *Two tones*.)
 - **A card and a dictionary entry never wear the same chrome.** The corpus grows toward
   about 30,000 verified cards, and the lexicon answers the rest.
   ([Two layers](#two-layers-and-they-never-wear-the-same-chrome-2026-09-05).)
@@ -335,7 +338,7 @@ changed.
 | **A teacher dashboard** | Needs accounts, which every teacher persona named as the thing they would lose. |
 | **Saying "you can now …" from a word count** | It would be the most dishonest sentence in the app. |
 | **A home screen** | *New, 2026-09-05.* A briefing whose job is to reach a word is a word you have not shown yet. The app opens on the feed. |
-| **A closed voice** | *New, 2026-11-26, at the owner's direction.* Lexi speaks with an open model or not at all. Every voice it had — the device's speech synthesis, a hosted neural voice, pre-rendered clips — came from a model nobody can inspect, reproduce or ship under the corpus's terms, and recognition the same. Until an open-source German voice exists that can be pinned and shipped, Lexi is **silent**: no pronunciation audio, no Hören, no listening parts in the exam room. IPA stays; it is text. *Narrowed 2026-11-30, at the owner's direction:* two synthesized tones mark a checked answer. They say no German and come from no model, so they are not a voice (Settled decisions, *Two tones*). |
+| **A closed voice** | *New, 2026-11-26, at the owner's direction.* Lexi speaks with an open model or not at all. Every voice it had — the device's speech synthesis, a hosted neural voice, pre-rendered clips — came from a model nobody can inspect, reproduce or ship under the corpus's terms, and recognition the same. Until an open-source German voice exists that can be pinned and shipped, Lexi is **silent**: no pronunciation audio, no Hören, no listening parts in the exam room. IPA stays; it is text. *Narrowed 2026-11-30, at the owner's direction:* two synthesized tones mark a checked answer. They say no German and come from no model, so they are not a voice (Settled decisions, *Two tones*). *Narrowed 2026-12-22, at the owner's direction:* a person's own recording of a single word, under an open licence, may be played when the learner presses for it. A person is not a model, and the file can be inspected and shipped under the corpus's terms (Settled decisions, *A human voice for single words*). Whatever a model would have to say stays silent. |
 | **Grading the feed** | *New, 2026-09-05.* Scrolling is not evidence. A feed that marked words *seen* would feed the scheduler its strongest signal from the app's weakest event. Bookmark is deliberate; a thumb is not. |
 
 ---
@@ -771,7 +774,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   *Forbids:* switching an engine on without the owner's yes, since each is a Reserved
   matter; a download from a host that the CSP and the legal page do not name; a cloud
   engine; non-commercial or use-restricted weights. *Leaves open:* the three decisions
-  in LOCAL-AI.md: clips rendered by Piper in the CC0 Thorsten voice, Whisper on the
+  in LOCAL-AI.md: clips rendered by Piper in the CC0 Thorsten voice *(struck 2026-12-22:
+  that voice's base model is licensed for research only)*, Whisper on the
   device, and a learner's own local model server as the tutor (the third closed
   2026-12-12, with the tutor).
 - **The course becomes a place to stay** *(2026-11-28, at the owner's direction: "develop
@@ -926,6 +930,42 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   every card to B1 knows 63.0% of its words on average, and to C2 79.3% (names
   counted, as the script always has; the app leaves out the ones de.wiktionary
   confirms).
+- **A human voice for single words** *(2026-12-22, at the owner's direction: "Give it a
+  voice")*. **What it settles.** A card may carry one recording of a person saying its
+  word, and a press plays it: under the word in the feed, in the entry, and on the card's
+  back in Üben. The recordings were made by volunteers for Wiktionary and are kept on
+  Wikimedia Commons, each under CC0, CC BY, CC BY-SA or in the public domain. Lexi ships
+  trimmed and levelled copies from its own host. It credits every speaker by name, licence
+  and link, under *Where this came from* and in the folder beside the clips. A1 comes
+  first, with 1,204 of its 1,258 word cards. A card without a recording shows its IPA, as
+  before.
+
+  *Why the refusal gives way here.* *A closed voice* is about who speaks: a model nobody
+  can inspect, reproduce or ship under the corpus's terms. Someone who recorded a word and
+  licensed the file is none of those things. The original is public, its licence is one the
+  corpus can carry, and anyone can rebuild the clip from it (`scripts/corpus/voice/`). The
+  refusal waited for a model that can say anything. Single words never needed one: of the
+  13,497 word cards, 12,813 have a recording listed on Wiktionary.
+
+  *Why it helps every learner.* IPA is a notation a learner has to be taught first, and a
+  word met only in print is not yet a word they would catch in speech. German spelling also
+  hides what an English speaker gets wrong: *z*, *ch*, the hardened last consonant, a long
+  vowel against a short one. The sound sits beside the spelling and the meaning, and nobody
+  is sorted into a visual or an audio learner to get it.
+
+  *The rules it keeps.* Lexi plays a word only when it is pressed. A play is not evidence: it
+  writes no FSRS, no exposure and no bookmark, because hearing a word is not recalling it.
+  The recording says the bare word, so the button is named after what is heard, and the
+  article stays on the page. The closed voices stay out, and a test holds that
+  (`engines.test.ts`). The papers are still sat without Hören: a listening part is speech at
+  length, and no word list can say it.
+
+  *Forbids:* a synthetic clip among the recordings, or one passed off as a person; a
+  recording whose licence is not on the allow-list or whose speaker is not credited; a word
+  that plays by itself; a play that writes anything; the button on a card's front, in a
+  drill or in a test. *Leaves open:* A2 to C2, through the same scripts; a drill that
+  starts from the sound, which needs a ruling of its own; and sentences, which need a model
+  ([LOCAL-AI.md](LOCAL-AI.md), decision 1).
 
 - **The plan** *(2026-12-25, under the owner's delegation: "you are now 100% responsible for
   Lexi … make all of the changes that you believe will help")*. The brief was an English
@@ -951,7 +991,7 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   when, how many days) and derives the setting.
 
   *What a day holds beyond Lexi:* listening and speaking are on the timetable, because no
-  one reaches C2 on words, and Lexi is silent. It names free sources to listen to and gives
+  one reaches C2 on words, and Lexi speaks no sentence. It names free sources to listen to and gives
   one line to say aloud; both are ticked by the learner and never judged.
 
   *Forbids:* a countdown, a warning for a missed day, a plan that ranks words, a claim that

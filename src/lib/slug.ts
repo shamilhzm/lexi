@@ -17,6 +17,12 @@
 export const bare = (term: string) =>
   term.normalize('NFC').replace(/^(?:der|die|das)(?:\/(?:der|die|das))*\s+/, '').trim();
 
+/** What is said when the word is said: *Kuchen* for *der Kuchen*, *kümmern* for *sich
+ *  kümmern*, *es gibt* for `es gibt + A`. The people who recorded the words said the bare one
+ *  (lib/voice.ts), so the play button is named after it. */
+export const said = (term: string) => bare(term)
+  .replace(/\s*\([^)]*\)$/, '').replace(/\s*\+\s*[ADG]$/, '').replace(/^sich\s+/, '').trim();
+
 /** The page's path segment. Never empty for a real term (`pages.test.ts`). */
 export const slug = (term: string) =>
   bare(term).toLocaleLowerCase('de').replace(/\s+/g, '-').replace(/[^\p{L}\p{N}-]/gu, '').replace(/-+/g, '-').replace(/^-|-$/g, '');

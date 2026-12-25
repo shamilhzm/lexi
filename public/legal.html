@@ -12,7 +12,7 @@
     `legal.js` fills in two things that live in data rather than prose: the
     Impressum (from `legal.json`, which only the operator fills — nothing here
     ever invents a name or an address). Without JavaScript the page still says
-    everything else. (The recording credits went with the audio on 2026-11-26.)
+    everything else.
 
     Keep "Features that contact a third party" in step with the code:
     `src/lib/legal-page.test.ts` fails when a network host appears in `src/`
@@ -102,11 +102,11 @@
         <td>de.wiktionary.org (Wikimedia Foundation, USA)</td>
         <td>The capitalised words of the edition you open, to check which are names</td></tr>
       <tr><td>Links you open</td>
-        <td>A Wikipedia article, DeepL, a Tatoeba sentence page, GitHub</td>
+        <td>A Wikipedia article, DeepL, a Tatoeba sentence page, a recording’s page on Wikimedia Commons, GitHub</td>
         <td>Ordinary browsing. Lexi adds nothing to the address.</td></tr>
     </tbody>
   </table>
-  <p><strong>Lexi is silent.</strong> Since 26 November 2026 it plays no audio, uses no voice and never opens the microphone, so nothing you say is recorded or sent anywhere. Audio returns only with an open-source German voice that runs on your device.</p>
+  <p><strong>Hearing a word.</strong> Some words can be pressed to hear a person say them. The recording is one of Lexi’s own files, fetched when you press, so no other website is asked. Like every file you load, it appears under its name in the host’s request log (<em>Hosting</em>, above). Lexi uses no synthetic voice and never opens the microphone, so nothing you say is recorded or sent anywhere.</p>
 
   <h2 id="brief">Die Welt heute, the daily brief</h2>
   <p>Once a day the feed can carry the news as German Wikipedia’s editors write it on their main page, in the box <i lang="de">In den Nachrichten</i>, with the opening of each article it links as background. It is written in German by people, so nothing is machine-translated. The English names beside the topics come from Wikidata. An English opening, when you ask for one, is English Wikipedia’s own article, written separately; Lexi labels it as not a translation.</p>
@@ -123,6 +123,7 @@
     <li>Teaching order: Lange, Okamura &amp; Scharloth (2016), <em>Datengeleiteter Kernwortschatz Deutsch</em>, <a href="http://www.basic-german.com">basic-german.com</a>. CC BY-SA 4.0.</li>
     <li>Frequency: the <a href="https://wortschatz.uni-leipzig.de">Leipzig Corpora Collection</a> (CC BY 4.0), and Hermit Dave’s <a href="https://github.com/hermitdave/FrequencyWords">FrequencyWords</a> (MIT) from OpenSubtitles/OPUS.</li>
     <li>Gender cross-check: <a href="https://github.com/ynsrc/german-categorized-wordlist">German Categorized Wordlist</a>. CC BY 4.0.</li>
+    <li>Recordings of words: volunteers of <a href="https://commons.wikimedia.org">Wikimedia Commons</a>, most of them by Jeuwre. Each is under the licence its speaker chose (Creative Commons, or the public domain), and Lexi trimmed it and evened out its loudness. <a href="data/voice/CREDITS.txt">CREDITS.txt</a> names the speaker, the licence and the original of every one.</li>
     <li>Typefaces: Bricolage Grotesque and IBM Plex Mono, SIL Open Font License 1.1. Icons: Lucide, ISC licence.</li>
     <li>Pictures: original drawings made for Lexi by an AI model, drawn as code, checked by a validator and by fresh AI models asked to name each one without seeing the word. <strong>AI-drawn</strong>; dedicated to the public domain (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>).</li>
   </ul>

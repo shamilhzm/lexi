@@ -76,9 +76,11 @@ Each has a VISION section behind it. Reversing one is a reserved matter.
   studiable. An entry is an unverified Wiktionary gloss with one action, *note this
   word*. Never promise that a noted word will be added: the authoring gate decides
   (`docs/DICTIONARY.md`).
-- **Lexi is silent** until an open-source German voice exists. Add no audio through a
-  closed model, the device's speech synthesis included. The one sound is `lib/sound.ts`:
-  two synthesized tones when an answer is checked, never a sample, off with
+- **A person may say a word; no model speaks** until an open-source German voice exists.
+  `lib/voice.ts` plays a volunteer's openly licensed recording of a single word, only on a
+  press, and writes nothing. Never on a card's front, in a drill or in a test. Add no audio
+  through a closed model, the device's speech synthesis included. The only other sound is
+  `lib/sound.ts`: two synthesized tones when an answer is checked, never a sample, off with
   `lexi.chime.v1`.
 - **Nothing runs off the device.** No server, no LLM code, no telemetry. A model returns
   only as an open one on the learner's machine (`src/lib/engines/`, `docs/LOCAL-AI.md`),

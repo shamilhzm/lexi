@@ -1,5 +1,5 @@
 // Einstellungen — device-local settings: appearance, review intensity and backup /
-// restore. (The HD voice and the sound cues went on 2026-11-26: Lexi is silent until
+// restore. (The HD voice and the sound cues went on 2026-11-26. No model speaks until
 // an open-source German voice exists — VISION.) Everything here lives in localStorage / the browser; nothing is sent
 // anywhere.
 import { useState, useRef, type ChangeEvent } from 'react';

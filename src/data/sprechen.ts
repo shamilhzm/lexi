@@ -1,6 +1,6 @@
 // Something to say aloud, for each day of the week, at each level (2026-12-25).
 //
-// Lexi is silent and never listens (VISION, *A closed voice*), so speaking happens away
+// Lexi speaks no sentence and never listens (VISION, *A closed voice*), so speaking happens away
 // from it: to a tandem partner, a teacher, a phone recording, or the kitchen. What the
 // plan can give is the task. The rule is the same at every level and comes from Paul
 // Nation's fluency strand: say it three times, each time faster, with nothing new in it.

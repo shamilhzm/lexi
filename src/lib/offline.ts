@@ -14,21 +14,22 @@
 // (dev, or a browser that refused it) the fetches still succeed and simply are not
 // kept — which is why the result is read back from `caches`, not from the fetches.
 //
-// Two sizes, because they are different promises:
+// Three sizes, because they are different promises:
 //
 //   the words        every card's examples and definitions, the inflection table,
 //                    the pictograms and the Heftskizzen, the library's 18 books, and the
 //                    screens, chapters, films, sheets and papers that load on demand
 //   the dictionary   the 93,046-headword lookup layer, 232 shards
+//   the recordings   people saying the words, one small file each (lib/voice.ts,
+//                    2026-12-22). `VOICE_MB` is their size, held to the files by a test.
 //
 // Gzipped as a host serves them: **3.4 MB** for the words, the books, the chapters, the
 // films and the papers (the 2026-12-25 build), **4.40 MB** for the dictionary (2026-11-14,
 // 19.8 MB once stored). The first labels
 // on the buttons said 2 and 29, which were a guess and a `du`.
-//
-// No audio: Lexi is silent until an open-source German voice exists (VISION, 2026-11-26).
+import { VOICE_LEVELS, clipUrls } from './voice.ts';
 
-export interface OfflineOptions { dictionary: boolean }
+export interface OfflineOptions { dictionary: boolean; voice?: boolean }
 export interface OfflineProgress { done: number; total: number }
 export interface OfflineResult {
   fetched: number;
@@ -52,11 +53,13 @@ const BOOKS = [
   'landarzt', 'maerchen', 'prozess', 'psychoanalyse', 'regentrude', 'relativitaet',
   'schimmelreiter', 'tonio', 'urteil', 'venedig', 'verwandlung',
 ] as const;
+/** What the recordings weigh, for the button. */
+export const VOICE_MB = 7;
 const KEY = 'lexi.offline.v1';
 
 /** The data URLs a complete offline copy needs beyond the boot set. Pure, so the
  *  list can be tested against what is actually in `public/data/`. */
-export function offlineUrls(base: string, opts: OfflineOptions & { shards?: number }): string[] {
+export function offlineUrls(base: string, opts: OfflineOptions & { shards?: number; clips?: string[] }): string[] {
   const d = `${base}data/`;
   const out = [
     ...DETAIL_LEVELS.map((l) => `${d}detail/${l}.json`),
@@ -66,9 +69,11 @@ export function offlineUrls(base: string, opts: OfflineOptions & { shards?: numb
     ...PICTO.map((f) => `${d}picto/${f}`),
     ...HEFT.map((f) => `${d}heft/${f}`),
     ...BOOKS.map((b) => `${d}library/${b}.json`),
+    ...VOICE_LEVELS.map((l) => `${d}voice/${l}.json`),
     `${d}lex/index.json`,
   ];
   if (opts.dictionary) for (let i = 0; i < (opts.shards ?? 0); i++) out.push(`${d}lex/${i}.json`);
+  if (opts.voice) out.push(...(opts.clips ?? []));
   return out;
 }
 
@@ -101,7 +106,7 @@ const LAZY: (() => Promise<unknown>)[] = [
 ];
 const lazyScreens = (): Promise<unknown>[] => LAZY.map((f) => f());
 
-export interface OfflineRecord { at: string; dictionary: boolean; sha: string }
+export interface OfflineRecord { at: string; dictionary: boolean; voice?: boolean; sha: string }
 
 /** What the last completed download covered, or null. Device state, not learner
  *  state: deliberately absent from the backup, because a restore onto another
@@ -130,10 +135,12 @@ export async function downloadOffline(
       shards = m?.bounds?.length ?? 0;
     } catch { /* counted as a failure below, when index.json is fetched again */ }
   }
-  const urls = offlineUrls(base, { ...opts, shards });
+  const clips = opts.voice ? await clipUrls() : [];
+  const urls = offlineUrls(base, { ...opts, shards, clips });
   const screens = lazyScreens();
   const total = urls.length + screens.length;
-  let done = 0, failed = 0;
+  // Asked for the recordings and could not learn which there are: that is a failure too.
+  let done = 0, failed = opts.voice && !clips.length ? 1 : 0;
   const tick = () => onProgress({ done: ++done, total });
 
   await Promise.all(screens.map((p) => p.then(tick, () => { failed++; tick(); })));
@@ -170,7 +177,15 @@ export async function downloadOffline(
   }
 
   if (!failed && !signal?.aborted && kept === urls.length) {
-    try { localStorage.setItem(KEY, JSON.stringify({ at: new Date().toISOString(), dictionary: opts.dictionary, sha })); }
+    // What this build had already put here is still here, so one button never forgets
+    // what another one fetched.
+    const had = offlineRecord();
+    const same = had?.sha === sha ? had : null;
+    const record: OfflineRecord = {
+      at: new Date().toISOString(), sha,
+      dictionary: opts.dictionary || !!same?.dictionary, voice: !!opts.voice || !!same?.voice,
+    };
+    try { localStorage.setItem(KEY, JSON.stringify(record)); }
     catch { /* a full or blocked localStorage loses the label, not the download */ }
   }
   return { fetched: total - failed, failed, kept, wanted: urls.length, persisted };

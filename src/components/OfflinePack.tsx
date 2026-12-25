@@ -5,7 +5,7 @@ import { useRef, useState } from 'react';
 import { PlaneTakeoff, Check, Loader2, Download, X } from 'lucide-react';
 import Card from './ui/Card.tsx';
 import Button from './ui/Button.tsx';
-import { downloadOffline, offlineRecord, type OfflineProgress, type OfflineResult } from '../lib/offline.ts';
+import { downloadOffline, offlineRecord, VOICE_MB, type OfflineOptions, type OfflineProgress, type OfflineResult } from '../lib/offline.ts';
 import { BUILD, buildLabel } from '../lib/build.ts';
 
 export default function OfflinePack() {
@@ -14,11 +14,11 @@ export default function OfflinePack() {
   const [result, setResult] = useState<OfflineResult | null>(null);
   const abort = useRef<AbortController | null>(null);
 
-  const run = async (dictionary: boolean) => {
+  const run = async (opts: OfflineOptions) => {
     setResult(null);
     setProgress({ done: 0, total: 1 });
     abort.current = new AbortController();
-    const r = await downloadOffline({ dictionary }, BUILD.sha, setProgress, abort.current.signal);
+    const r = await downloadOffline(opts, BUILD.sha, setProgress, abort.current.signal);
     setProgress(null);
     setResult(r);
     setRecord(offlineRecord());
@@ -27,6 +27,9 @@ export default function OfflinePack() {
   const online = typeof navigator === 'undefined' || navigator.onLine !== false;
   const hasWords = !!record;
   const hasDictionary = !!record?.dictionary;
+  const hasVoice = !!record?.voice;
+  const parts = ['Words', hasDictionary && 'dictionary', hasVoice && 'recordings'].filter(Boolean);
+  const onDevice = parts.length < 2 ? parts[0] : `${parts.slice(0, -1).join(', ')} and ${parts.at(-1)}`;
   // A new build names new screen files; the data mostly carries over, but the
   // honest label for "downloaded under a different build" is "refresh it".
   const stale = !!record && record.sha !== BUILD.sha;
@@ -38,7 +41,7 @@ export default function OfflinePack() {
         <h2 className="text-base font-semibold">Use Lexi offline</h2>
       </div>
       <p className="text-dim text-xs mb-3 max-w-[60ch]">
-        Lexi keeps what you have opened. This downloads the rest too: every word’s examples at every level, every chapter, film and exam paper, and the 18 books, so nothing is missing offline. The dictionary is a separate, larger download, about 20 MB once unpacked.
+        Lexi keeps what you have opened. This downloads the rest too: every word’s examples at every level, every chapter, film and exam paper, and the 18 books. The dictionary, about 20 MB once unpacked, and the recordings of A1’s words are separate downloads.
       </p>
 
       {progress ? (
@@ -55,13 +58,17 @@ export default function OfflinePack() {
         </div>
       ) : (
         <div className="flex flex-wrap gap-2 items-center">
-          <Button variant={hasWords && !stale ? 'secondary' : 'primary'} onClick={() => { void run(false); }} disabled={!online}>
+          <Button variant={hasWords && !stale ? 'secondary' : 'primary'} onClick={() => { void run({ dictionary: false }); }} disabled={!online}>
             <Download size={15} /> {hasWords ? 'Refresh the words' : 'Download the words'}
             <span className="font-normal">· about 3.5 MB</span>
           </Button>
-          <Button variant="secondary" onClick={() => { void run(true); }} disabled={!online}>
-            <Download size={14} className="text-accent" /> {hasDictionary ? 'Refresh the dictionary too' : 'Add the dictionary'}
+          <Button variant="secondary" onClick={() => { void run({ dictionary: true }); }} disabled={!online}>
+            <Download size={14} className="text-accent" /> {hasDictionary ? 'Refresh the dictionary' : 'Add the dictionary'}
             <span className="font-normal">· about 4.5 MB</span>
+          </Button>
+          <Button variant="secondary" onClick={() => { void run({ dictionary: false, voice: true }); }} disabled={!online}>
+            <Download size={14} className="text-accent" /> {hasVoice ? 'Refresh the recordings' : 'Add the recordings'}
+            <span className="font-normal">· about {VOICE_MB} MB</span>
           </Button>
         </div>
       )}
@@ -82,7 +89,7 @@ export default function OfflinePack() {
         <p className="text-xs mt-2 flex items-center gap-1.5 text-green">
           <Check size={14} />
           <span>
-            {record.dictionary ? 'Words and dictionary' : 'Words'} on this device since {buildLabel(record.at)}
+            {onDevice} on this device since {buildLabel(record.at)}
             {stale && <span className="text-dim">. From an earlier version, so refresh to update it.</span>}
           </span>
         </p>

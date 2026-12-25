@@ -24,6 +24,8 @@ const HOMOPHONES = [
   'der Wal · die Wahl', 'der Coup · die Kuh', 'das Rad · der Rat', 'die Waise · die Weise',
   'der Tod · tot', 'der Code · der Kot', 'die Mine · die Miene', 'der Block · der Blog',
   'die Waage · vage', 'die Leerstelle · die Lehrstelle', 'die Mathe · die Matte',
+  // The verb and its own noun, once *Rad fahren* had its page's stress (2026-12-25).
+  'Rad fahren · das Radfahren',
 ];
 
 /** One word carded twice: a spelling variant or a stray character. Each pair is a

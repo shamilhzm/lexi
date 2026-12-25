@@ -18,6 +18,7 @@ output.
 - [How it works](#how-it-works)
 - [CEFR leveling (the defensible bit)](#cefr-leveling-the-defensible-bit)
 - [Extending](#extending)
+- [`voice/` — people saying the words](#voice--people-saying-the-words)
 - [`lessons.ts` — grammar lessons (`npm run corpus:lessons`)](#lessonsts--grammar-lessons-npm-run-corpuslessons)
 
 *Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
@@ -110,6 +111,43 @@ to trust it before committing a batch.
   it only ever adds genuinely new terms and never touches user (`usr:`) or grammar
   (`gram:`) cards.
 - Add fixtures + assertions to `selftest.ts` when you add a source or rule.
+
+## `voice/` — people saying the words
+
+The recordings behind the play button (VISION, *A human voice for single words*; licences in
+ATTRIBUTIONS 3c). One level at a time, in this order:
+
+```bash
+npm run corpus:voice:pick -- --level=A1 --write    # which recording says each card's word → rows/A1.json
+npm run corpus:voice:fetch -- --level=A1           # the originals, into the git-ignored cache
+npm run corpus:voice:build -- --level=A1 --write   # clips, credits and the level's index → public/data/voice/
+npm run corpus:voice:check -- --level=A1           # does each clip sound like its word?
+```
+
+- **`pick` matches the pronunciation, not only the word.** One speaker recorded many words
+  once per accepted pronunciation, and the file names only number them. German Wiktionary
+  lists the recordings in the order of the pronunciations, and `choose.ts` takes the one the
+  card's IPA writes. That order is nearly always right, and `check` tests it. What `pick`
+  cannot settle, it lists; `rulings.tsv` settles it by hand, with a reason on every line. A `-`
+  there keeps the card silent, because its one recording says something else.
+- **`fetch` is slow unless it may say who is asking.** Wikimedia rations a client that names
+  no contact: ten or eleven recordings, then a ten-minute refusal (measured 2026-12-22). So it
+  takes nine in ten minutes, most of a day for a level, and a second run asks only for what is
+  missing. `--contact=<web page or e-mail address>` goes to Wikimedia with every request. With
+  Lexi's repository named, 886 files came in twenty minutes and none was refused (2026-12-25).
+  That yes was for A1; whom to name is the owner's to give each time.
+- **Every file must match the hash in its row.** Speakers do replace their recordings: two of
+  A1's changed between the choice and the download. `pick --fresh --write` asks Commons again
+  and takes the new ones.
+- **`build` needs `ffmpeg`** with `libmp3lame`. It cuts the silence, evens the loudness and
+  prints the clips that measure oddly.
+- **`check` is a sieve, not an ear.** It trains a small model on the level's own clips and
+  IPA, then asks which word each clip sounds most like, and whether it fits another of the
+  word's own pronunciations better than the card's. A person who speaks German still has to
+  listen to a level before it ships.
+
+A new level also goes into `VOICE_LEVELS` in `src/lib/voice.ts`; `voice-clips.test.ts` fails
+until the two agree.
 
 ## `lessons.ts` — grammar lessons (`npm run corpus:lessons`)
 
