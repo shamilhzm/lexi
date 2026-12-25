@@ -141,22 +141,23 @@ cheap the first time and invisible the second.
 
 - **URL:** https://commons.wikimedia.org (the pronunciation files German Wiktionary's
   entries list, https://de.wiktionary.org)
-- **License:** **per recording, chosen by the person who made it.** Of A1's 1,204:
-  1,196 CC BY-SA 4.0, 6 CC BY-SA 3.0, 1 CC BY-SA 2.5 and 1 in the public domain.
-- **Used for:** the play button on a word (VISION, *A human voice for single words*). A1
-  only so far: 1,204 of its 1,258 word cards.
-- **What ships:** one clip a card in `public/data/voice/A1/`, served from Lexi's own host.
+- **License:** **per recording, chosen by the person who made it.** Of the 2,909 at A1 and
+  A2: 2,893 CC BY-SA 4.0, 10 CC BY-SA 3.0, 1 CC BY-SA 2.5, 2 CC BY 3.0 US and 3 in the public
+  domain.
+- **Used for:** the play button on a word (VISION, *A human voice for single words*). So far
+  1,204 of A1's 1,257 word cards and 1,705 of A2's 1,779.
+- **What ships:** one clip a card in `public/data/voice/<level>/`, served from Lexi's own host.
   Nothing is requested from Commons while the app runs. The originals are cached on the
   maintainer's machine and not redistributed.
 - **How the obligation is met.** `scripts/corpus/voice/lib.ts` holds an allow-list, as the
   Tatoeba filter did: CC0, public domain, CC BY and CC BY-SA. A recording under anything
   else, GFDL alone included, is left out. The choice made for every card is committed in
-  `scripts/corpus/voice/rows/A1.json` with the file, the credit, the licence and the hash of
+  `scripts/corpus/voice/rows/<level>.json` with the file, the credit, the licence and the hash of
   the original. `src/lib/voice-clips.test.ts` fails if a shipped clip has no credit.
 - **What Lexi changed:** silence trimmed, low rumble filtered, loudness evened, converted to
   mono MP3. The voice itself is not altered.
 - **Attribution:** the speaker, the licence and a link to the original are on the card's
-  *Where this came from*, in `public/data/voice/A1.json`, and in
+  *Where this came from*, in `public/data/voice/<level>.json`, and in
   `public/data/voice/CREDITS.txt`, which lists every recording.
 - **Share-alike:** each clip stays under its own recording's licence. It is not relicensed
   with the rest of `public/data/`.

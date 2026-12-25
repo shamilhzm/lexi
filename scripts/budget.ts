@@ -74,7 +74,9 @@ const BUDGET = {
   heftLevel: 320 * KB,    // data/heft/<level>.json, lazy: one level's pictures
   voiceLevel: 64 * KB,    // data/voice/<level>.json, lazy: who says which word
   voiceClip: 16 * KB,     // the largest recording, on a press
-  voiceClips: 10 * 1024 * KB, // one level's recordings, all of them, for offline use
+  // One level's recordings, all of them, for offline use (10 MB until 2026-12-25). The bitrate is
+  // the same, but A2 has 1,705 words to A1's 1,204, and longer ones.
+  voiceClips: 12 * 1024 * KB,
 };
 
 const gz = (file: string) => gzipSync(readFileSync(file), { level: 9 }).length;

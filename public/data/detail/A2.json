@@ -571,7 +571,7 @@
     ]
   },
   "voc:A2:alltäglich": {
-    "ipa": "ˈaltɛːklɪç",
+    "ipa": "alˈtɛːklɪç",
     "def": "everyday (representative of day-to-day life or operations)",
     "ex": [
       {
@@ -691,7 +691,7 @@
     ]
   },
   "voc:A2:anderer": {
-    "ipa": "ˈandərər",
+    "ipa": "ˈandəʁɐ",
     "def": "Not the same as the one already mentioned.",
     "ex": [
       {
@@ -950,7 +950,7 @@
     ]
   },
   "voc:A2:anstatt": {
-    "ipa": "ʔan.ʼʃtat",
+    "ipa": "anˈʃtat",
     "def": "In place of something else.",
     "ex": [
       {
@@ -3066,7 +3066,7 @@
     ]
   },
   "voc:A2:das Bildungssystem": {
-    "ipa": "ˈbɪldʊŋsʏsˌteːm",
+    "ipa": "ˈbɪldʊŋszʏsˌteːm",
     "def": "educational system",
     "ex": [
       {
@@ -3151,7 +3151,7 @@
     ]
   },
   "voc:A2:das Büfett": {
-    "ipa": "byˈfeː",
+    "ipa": "byˈfɛt",
     "def": "A meal where dishes are set out for people to serve themselves.",
     "ex": [
       {
@@ -3827,7 +3827,7 @@
     ]
   },
   "voc:A2:das Frühstücksbüfett": {
-    "ipa": "ˈfʁyːʃtʏksbyˌfeː",
+    "ipa": "ˈfʁyːʃtʏksbyˌfɛt",
     "def": "A breakfast laid out for guests to serve themselves, as in a hotel.",
     "defDe": "zum Frühstück zur Selbstbedienung aufgebaute Speisen und Getränke in einem Restaurant, Hotel oder dergleichen",
     "ex": [
@@ -4501,7 +4501,7 @@
     ]
   },
   "voc:A2:das Kabarett": {
-    "ipa": "kabaˈʁɛt",
+    "ipa": "ˈkabaʁɛt",
     "def": "a show with satirical songs and sketches",
     "ex": [
       {
@@ -4607,7 +4607,7 @@
     ]
   },
   "voc:A2:das Kilogramm": {
-    "ipa": "kiloˈɡʁam",
+    "ipa": "ˈkiːloɡʁam",
     "def": "kilogram (unit of mass equal to 1000 grams)",
     "ex": [
       {
@@ -5134,7 +5134,7 @@
     ]
   },
   "voc:A2:das Mountainbike": {
-    "ipa": "ˈmaʊ̯ntn̩ˌbaɪ̯k",
+    "ipa": "ˈmaʊ̯ntɪnˌbaɪ̯k",
     "def": "A sturdy bicycle built for riding on rough ground.",
     "ex": [
       {
@@ -5213,7 +5213,7 @@
     ]
   },
   "voc:A2:das Nachthemd": {
-    "ipa": "ˈnaχtˌɛmt",
+    "ipa": "ˈnaxtˌhɛmt",
     "def": "nightie (sleeping garment worn by women)",
     "ex": [
       {
@@ -6008,7 +6008,7 @@
     ]
   },
   "voc:A2:das Sekretariat": {
-    "ipa": "zekʁetaʁiˈaːt",
+    "ipa": "zekʁetaˈʁi̯aːt",
     "def": "the administrative office of a school or institution",
     "ex": [
       {
@@ -7148,7 +7148,7 @@
     ]
   },
   "voc:A2:der Aktivurlaub": {
-    "ipa": "akˈtiːfʔʊʁˌlaʊ̯p",
+    "ipa": "akˈtiːfʔuːɐ̯ˌlaʊ̯p",
     "def": "A holiday built around sport and exertion rather than rest.",
     "defDe": "Urlaub, bei dem sportliche Betätigung (zum Beispiel Wandern, Radfahren oder Wassersport) im Vordergrund steht, oft in der Natur oder im Freien",
     "ex": [
@@ -7377,7 +7377,7 @@
     ]
   },
   "voc:A2:der Arbeitgeber": {
-    "ipa": "ˈaʁbaɪ̯tˌɡeːbɐ",
+    "ipa": "ˌaʁbaɪ̯tˈɡeːbɐ",
     "def": "employer (male or of unspecified gender)",
     "ex": [
       {
@@ -7408,7 +7408,7 @@
     ]
   },
   "voc:A2:der Arbeitnehmer": {
-    "ipa": "ˈaʁbaɪ̯tˌneːmɐ",
+    "ipa": "ˌaʁbaɪ̯tˈneːmɐ",
     "def": "employee, worker (chiefly in the context of labor contracts and the labor market, male or of unspecified gender)",
     "ex": [
       {
@@ -7439,7 +7439,7 @@
     ]
   },
   "voc:A2:der Artikel": {
-    "ipa": "a(ʁ)ˈtɪkəl",
+    "ipa": "ˌaʁˈtiːkl̩",
     "def": "article; article, item, ware",
     "ex": [
       {
@@ -7535,7 +7535,7 @@
     ]
   },
   "voc:A2:der Augenoptiker": {
-    "ipa": "ˈaʊ̯ɡn̩ʔɔpˌtiːkɐ",
+    "ipa": "ˈaʊ̯ɡn̩ˌʔɔptɪkɐ",
     "def": "A person who tests eyes and sells glasses.",
     "ex": [
       {
@@ -7655,7 +7655,7 @@
     ]
   },
   "voc:A2:der Azubi": {
-    "ipa": "ˈat͡suˌbiː",
+    "ipa": "ˈat͡suːbi",
     "def": "short for Auszubildender, (male) apprentice, trainee, person doing an Ausbildung",
     "ex": [
       {
@@ -7692,7 +7692,7 @@
     ]
   },
   "voc:A2:der Badeurlaub": {
-    "ipa": "ˈbaːdəʔʊʁˌlaʊ̯p",
+    "ipa": "ˈbaːdəˌʔuːɐ̯laʊ̯p",
     "def": "Urlaub am Meer oder einem Strand an einem See",
     "ex": [
       {
@@ -8108,7 +8108,7 @@
     ]
   },
   "voc:A2:der Burger": {
-    "ipa": "ˈbœʁɡɐ",
+    "ipa": "ˈbœːɐ̯ɡɐ",
     "def": "A burger; a hamburger, cheeseburger, or similar American-style sandwich.",
     "ex": [
       {
@@ -8253,7 +8253,7 @@
     ]
   },
   "voc:A2:der Container": {
-    "ipa": "kɔnˈtɛːnɐ",
+    "ipa": "kɔnˈteːnɐ",
     "def": "A large metal box for storing or shipping goods.",
     "ex": [
       {
@@ -9463,7 +9463,7 @@
     ]
   },
   "voc:A2:der Hausarzt": {
-    "ipa": "ˈhaʊsˌaʁtst",
+    "ipa": "ˈhaʊ̯sˌʔaːɐ̯t͡st",
     "def": "family doctor, GP (male or of unspecified gender)",
     "ex": [
       {
@@ -9494,7 +9494,7 @@
     ]
   },
   "voc:A2:der Heiligabend": {
-    "ipa": "ˈhaɪ̯lɪçˌʔaːbn̩t",
+    "ipa": "ˌhaɪ̯lɪçˈʔaːbn̩t",
     "def": "The evening of 24 December, before Christmas Day.",
     "ex": [
       {
@@ -9756,7 +9756,7 @@
     ]
   },
   "voc:A2:der Karton": {
-    "ipa": "karˈtɔ̃",
+    "ipa": "kaʁˈtɔ̃ː",
     "def": "carton; cardboard box (e.g. a moving box); cardboard, paperboard",
     "ex": [
       {
@@ -10906,7 +10906,7 @@
     ]
   },
   "voc:A2:der Nachbar": {
-    "ipa": "ˈnaːxbaːɐ̯",
+    "ipa": "ˈnaxˌbaːɐ̯",
     "def": "female: die Nachbarin",
     "ex": [
       {
@@ -11337,7 +11337,7 @@
     ]
   },
   "voc:A2:der Pkw": {
-    "ipa": "peːkaːˈveː",
+    "ipa": "ˈpeːkaveː",
     "def": "A motor vehicle for carrying a small number of passengers.",
     "ex": [
       {
@@ -11746,7 +11746,7 @@
     ]
   },
   "voc:A2:der Rosenmontag": {
-    "ipa": "ˈʁoːzn̩ˌmoːntaːk",
+    "ipa": "ʁoːzn̩ˈmoːntaːk",
     "def": "Shrove Monday, Collop Monday, Rose Monday, Merry Monday, Hall Monday (the Monday before Ash Wednesday, highlight of the German carnival season)",
     "ex": [
       {
@@ -12047,7 +12047,7 @@
     ]
   },
   "voc:A2:der Schnupfen": {
-    "ipa": "ˌʃnʊpfən",
+    "ipa": "ˈʃnʊp͡fn̩",
     "def": "nasal congestion",
     "ex": [
       {
@@ -12216,7 +12216,7 @@
     ]
   },
   "voc:A2:der Service": {
-    "ipa": "ˈzœːɐ̯vɪs",
+    "ipa": "ˈsœːɐ̯vɪs",
     "def": "service (e.g. in a restaurant); service",
     "ex": [
       {
@@ -12647,7 +12647,7 @@
     ]
   },
   "voc:A2:der Star": {
-    "ipa": "ʃtaːɐ̯",
+    "ipa": "staːɐ̯",
     "ex": [
       {
         "de": "Der Star gibt nach dem Konzert Autogramme.",
@@ -14275,7 +14275,7 @@
     ]
   },
   "voc:A2:deshalb": {
-    "ipa": "ˈdɛshalp",
+    "ipa": "dɛsˈhalp",
     "def": "therefore; for that (reason), because of that",
     "ex": [
       {
@@ -14306,7 +14306,7 @@
     ]
   },
   "voc:A2:deswegen": {
-    "ipa": "ˈdɛsˈveːɡn̩",
+    "ipa": "ˈdɛsˌveːɡn̩",
     "def": "For that reason.",
     "ex": [
       {
@@ -14861,7 +14861,7 @@
     ]
   },
   "voc:A2:die Auktion": {
-    "ipa": "aʊktˈsi̯oːn",
+    "ipa": "aʊ̯kˈt͡si̯oːn",
     "def": "a sale where things go to the highest bidder",
     "ex": [
       {
@@ -21756,7 +21756,7 @@
     ]
   },
   "voc:A2:die Sängerin": {
-    "ipa": "ˈzɛŋɡəʁɪn",
+    "ipa": "ˈzɛŋəʁɪn",
     "def": "A woman who sings, especially as a job.",
     "ex": [
       {
@@ -22838,7 +22838,7 @@
     ]
   },
   "voc:A2:die Vollpension": {
-    "ipa": "ˈfɔlpɑ̃ˌzi̯oːn",
+    "ipa": "ˈfɔlpaŋˌzi̯oːn",
     "def": "A hotel booking that includes breakfast, lunch and dinner.",
     "defDe": "meist ohne Artikel: Reiseaufenthalt mit Frühstück, Mittagessen und Abendessen",
     "ex": [
@@ -22870,7 +22870,7 @@
     ]
   },
   "voc:A2:die Voraussetzung": {
-    "ipa": "ˈfoːɐ̯aʊ̯szɛt͡sʊŋ",
+    "ipa": "foˈʁaʊ̯szɛt͡sʊŋ",
     "def": "requirement, prerequisite",
     "ex": [
       {
@@ -23088,7 +23088,7 @@
     ]
   },
   "voc:A2:die Wegbeschreibung": {
-    "ipa": "veːkbəˈʃʁaɪ̯bʊŋ",
+    "ipa": "ˈveːkbəˌʃʁaɪ̯bʊŋ",
     "def": "Instructions telling you how to get somewhere.",
     "ex": [
       {
@@ -23535,7 +23535,7 @@
     ]
   },
   "voc:A2:die Übersetzung": {
-    "ipa": "ˌyːbɐˈzɛtsʊŋ(k)",
+    "ipa": "ˌyːbɐˈzɛt͡sʊŋ",
     "def": "Words changed from one language into another.",
     "ex": [
       {
@@ -23719,7 +23719,7 @@
     ]
   },
   "voc:A2:dorthin": {
-    "ipa": "dɔʁtˈhɪn",
+    "ipa": "ˈdɔʁthɪn",
     "def": "there (to that place), thither",
     "ex": [
       {
@@ -24253,7 +24253,7 @@
     ]
   },
   "voc:A2:eineinhalb": {
-    "ipa": "ˈaɪ̯naɪ̯nˌhalp",
+    "ipa": "aɪ̯nʔaɪ̯nˈhalp",
     "def": "The number one and a half (1.5).",
     "ex": [
       {
@@ -25503,7 +25503,7 @@
     ]
   },
   "voc:A2:furchtbar": {
-    "ipa": "ˈfuʁçtbaːɐ̯",
+    "ipa": "ˈfʊʁçtbaːɐ̯",
     "def": "Very bad; also used to mean 'very' or 'extremely'.",
     "ex": [
       {
@@ -25998,7 +25998,7 @@
     ]
   },
   "voc:A2:großartig": {
-    "ipa": "ˈɡʁoːsˌʔaʁtɪç",
+    "ipa": "ˈɡʁoːsˌʔaːɐ̯tɪç",
     "def": "terrific, superb, etc.",
     "ex": [
       {
@@ -26071,7 +26071,7 @@
     ]
   },
   "voc:A2:gucken": {
-    "ipa": "ˈkʊkən",
+    "ipa": "ˈɡʊkn̩",
     "def": "to look, to direct one's gaze at something; to watch, to direct one's gaze at something for some time",
     "ex": [
       {
@@ -26351,7 +26351,7 @@
     ]
   },
   "voc:A2:herum": {
-    "ipa": "hɛɐ̯ˈʁʊm",
+    "ipa": "hɛˈʁʊm",
     "def": "In or to various places surrounding a point.",
     "ex": [
       {
@@ -26673,7 +26673,7 @@
     ]
   },
   "voc:A2:höchstens": {
-    "ipa": "ˈhøːçtəns",
+    "ipa": "ˈhøːçstn̩s",
     "def": "No more than a stated amount; as a maximum.",
     "ex": [
       {
@@ -27815,7 +27815,7 @@
     ]
   },
   "voc:A2:mitfahren": {
-    "ipa": "ˈmɪtfaːɐn̩",
+    "ipa": "ˈmɪtˌfaːʁən",
     "def": "To travel with someone in their vehicle.",
     "ex": [
       {
@@ -28483,7 +28483,7 @@
     ]
   },
   "voc:A2:parken": {
-    "ipa": "paʁkən",
+    "ipa": "ˈpaʁkn̩",
     "def": "To leave a vehicle in a place for a time.",
     "ex": [
       {
@@ -28980,7 +28980,7 @@
     ]
   },
   "voc:A2:recht haben": {
-    "ipa": "ʁɛçt ˈhaːbn̩",
+    "ipa": "ˈʁɛçt ˌhaːbn̩",
     "ex": [
       {
         "de": "Sie will immer recht haben.",
@@ -29327,7 +29327,7 @@
     ]
   },
   "voc:A2:runter": {
-    "ipa": "rʊntɐ",
+    "ipa": "ˈʁʊntɐ",
     "def": "down, down here, downstairs (towards the speaker); down, down there, downstairs (away from the speaker)",
     "ex": [
       {
@@ -29975,7 +29975,7 @@
     ]
   },
   "voc:A2:sexy": {
-    "ipa": "ˈzɛksi",
+    "ipa": "ˈsɛksi",
     "def": "Sexually attractive.",
     "ex": [
       {
@@ -30842,7 +30842,7 @@
     ]
   },
   "voc:A2:sowieso": {
-    "ipa": "ˈzoːvizo",
+    "ipa": "zoviˈzoː",
     "def": "In any case; regardless of anything else.",
     "ex": [
       {
@@ -31263,7 +31263,7 @@
     ]
   },
   "voc:A2:stören": {
-    "ipa": "ʃtøːɐ̯n",
+    "ipa": "ˈʃtøːʁən",
     "def": "To interrupt or bother someone.",
     "ex": [
       {
@@ -32808,7 +32808,7 @@
     ]
   },
   "voc:A2:voraussichtlich": {
-    "ipa": "ˈfoːɐ̯aʊ̯szɪçtlɪç",
+    "ipa": "foˈʁaʊ̯szɪçtlɪç",
     "def": "presumably, probably",
     "ex": [
       {
@@ -33151,7 +33151,7 @@
     ]
   },
   "voc:A2:wecken": {
-    "ipa": "ˈvɛkŋ̩",
+    "ipa": "ˈvɛkn̩",
     "def": "To make someone stop sleeping.",
     "ex": [
       {
@@ -33876,7 +33876,7 @@
     ]
   },
   "voc:A2:zurückgeben": {
-    "ipa": "tsuˈʁʏkˌɡeːbm̩",
+    "ipa": "t͡suˈʁʏkˌɡeːbn̩",
     "def": "To return something to its owner.",
     "ex": [
       {

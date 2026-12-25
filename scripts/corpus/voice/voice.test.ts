@@ -5,9 +5,10 @@ import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Word } from '../../../src/types.ts';
-import type { VoiceFile } from '../../../src/lib/voice.ts';
+import { VOICE_LEVELS, type VoiceFile } from '../../../src/lib/voice.ts';
 import { PATHS } from '../config.ts';
-import { LEAD, PEAK, RATE, TAIL, TARGET_RMS, cut, findSpeech, levels } from './audio.ts';
+import { LEAD, PEAK, RATE, TAIL, TARGET_RMS, cut, findSpeech, levels, pitch } from './audio.ts';
+import { features, listen, otherVoices, phones } from './check.ts';
 import { TEACHER, choose, credit, fileWord, plainIpa } from './choose.ts';
 import { VOICE, clipName, creditsText, licenceAllowed, licenceUrl, originalUrl, spokenForm, userAgent, wordCards, type VoiceRow } from './lib.ts';
 import { sections } from './pages.ts';
@@ -81,6 +82,23 @@ describe('the recording for a card', () => {
     expect(pick(card('billig', 'ˈbɪlɪk', 'adjective'), billig).take?.file).toBe('De-billig2.ogg');
   });
 
+  it('keeps the same speaker’s other takes to compare it with, and nobody else’s', () => {
+    const rivals = (ipa: string, audio: string) => pick(card('billig', 'ˈbɪlɪç', 'adjective'), page('{{Wortart|Adjektiv|Deutsch}}', ipa, audio)).rivals.map((t) => t.file);
+    const both = `${L('ˈbɪlɪç')}, ${L('ˈbɪlɪk')}`;
+    expect(rivals(both, `${A('De-billig.ogg')}, ${A('De-billig2.ogg')}, ${A('LL-Q188 (deu)-Someone-billig.wav')}, ${A('De-at-billig.ogg', '|spr=at')}`)).toEqual(['De-billig2.ogg']);
+    // Written beside the recording, a pronunciation can still be the wrong one (*Cent*).
+    expect(rivals(both, `${A('De-billig.ogg', '|[ˈbɪlɪç]')}, ${A('De-billig2.ogg', '|[ˈbɪlɪk]')}`)).toEqual(['De-billig2.ogg']);
+    // One pronunciation leaves nothing to tell two takes apart by.
+    expect(rivals(L('ˈbɪlɪç'), `${A('De-billig.ogg')}, ${A('De-billig2.ogg')}`)).toEqual([]);
+  });
+
+  it('is reported when the card and the page differ by a length or a stress alone', () => {
+    const nachbar = page('{{Wortart|Substantiv|Deutsch}}, {{m}}', L('ˈnaxˌbaːɐ̯'), A('De-Nachbar.ogg'));
+    expect(pick(card('der Nachbar', 'ˈnaːxbaːɐ̯', 'noun', 'der'), nachbar)).toMatchObject({ take: { file: 'De-Nachbar.ogg' }, doubt: expect.stringContaining('a length differs') });
+    expect(pick(card('der Nachbar', 'naxˈbaːɐ̯', 'noun', 'der'), nachbar).doubt).toContain('the stress differs');
+    expect(pick(card('der Nachbar', 'ˈnaxˌbaːɐ̯', 'noun', 'der'), nachbar).doubt).toBe('');
+  });
+
   it('follows the pronunciation written beside the recording, whatever the order', () => {
     const balkon = page('{{Wortart|Substantiv|Deutsch}}, {{m}}', `${L('balˈkɔ̃ː')}, ${L('balˈkɔŋ')}, ${L('balˈkoːn')}`,
       `${A('De-Balkon.ogg', '|[balˈkɔŋ]')}, ${A('De-Balkon2.ogg', '|[balˈkɔ̃ː]')}`);
@@ -111,6 +129,22 @@ describe('the recording for a card', () => {
   it('is the main speaker’s where there is a choice', () => {
     const haus = page('{{Wortart|Substantiv|Deutsch}}, {{n}}', L('haʊ̯s'), `${A('LL-Q188 (deu)-Someone-Haus.wav')}, ${A('De-Haus.ogg')}`);
     expect(pick(card('das Haus', 'haʊ̯s', 'noun', 'das'), haus).take?.file).toBe('De-Haus.ogg');
+  });
+
+  it('is never a child’s, wherever the page says so, and the card stays silent if there is no other', () => {
+    const child = A('De-Zirkus.ogg', '|Zirkus (kindliche Stimme)');
+    const zirkus = (audio: string) => pick(card('der Zirkus', 'ˈt͡sɪʁkʊs', 'noun', 'der'), page('{{Wortart|Substantiv|Deutsch}}, {{m}}', L('ˈt͡sɪʁkʊs'), audio));
+    expect(zirkus(`${child}, ${A('De-Zirkus2.ogg')}`).take?.file).toBe('De-Zirkus2.ogg');
+    expect(zirkus(`${child}, ${A('De-Zirkus.ogg')}`)).toMatchObject({ take: null, doubt: expect.stringContaining('child') });
+    // A grown-up's is said the same way on the page, and is no reason to leave a word out.
+    expect(zirkus(A('De-Zirkus.ogg', '|Zirkus (männliche Stimme)')).take?.file).toBe('De-Zirkus.ogg');
+  });
+
+  it('names the recordings it passes over: a second pronunciation with a line of its own', () => {
+    const teddy = page('{{Wortart|Substantiv|Deutsch}}, {{m}}', L('ˈtɛdiˌbɛːɐ̯'), '{{Audio}}').replace(/\n$/, `\n:{{IPA}} ${L('ˈtɛdiˌbeːɐ̯')}\n:{{Hörbeispiele}} ${A('De-Teddybär.ogg', '|Teddybär (Kinderstimme)')}, ${A('De-Teddybär2.ogg')}\n`);
+    expect(sections(teddy)[0]).toMatchObject({ takes: [], unread: ['De-Teddybär.ogg', 'De-Teddybär2.ogg'] });
+    expect(pick(card('der Teddybär', 'ˈtɛdiˌbɛːɐ̯', 'noun', 'der'), teddy).take).toBeNull();
+    expect(sections(page('{{Wortart|Verb|Deutsch}}', L('duː'), A('De-du.ogg')))[0].unread).toEqual([]);
   });
 
   it('ignores the marks a file name can carry unseen', () => {
@@ -167,6 +201,46 @@ describe('a cut', () => {
   });
 });
 
+describe('the check', () => {
+  // Every sound is a steady pattern of its own here, so a clip is exactly what it is said to be.
+  const DIM = features(new Float32Array(RATE)).at(0)!.length;
+  const pattern = (sound: string, d: number) => { let h = d + 1; for (const c of sound) h = (h * 31 + c.codePointAt(0)!) % 9973; return ((h * 7919) % 201) / 50 - 2; };
+  const clip = (ipa: string, take = 0) => ['', ...phones(ipa), ''].flatMap((p, i) => Array.from({ length: 9 }, (_, t) => Float64Array.from({ length: DIM }, (_, d) => pattern(p, d) + 0.1 * pattern(`${take}.${i}.${t}`, d))));
+  const words = ['bɪlɪç', 'bɪlɪk', 'haʊ̯s', 'tyːɐ̯', 'kuːxən', 'ʃøːn', 'ziːbən', 'maxən', 'ʃtaʊ̯p', 'fʏnf', 'bɔʏ̯tə', 'ɡʁyːn', 'noːtə', 'lɪçt', 'kaːləndɐ', 'bʊxən', 'tsaɪ̯t', 'hɛmt', 'ʃuːlə', 'viːzə'];
+  const items = [0, 1, 2, 3].flatMap((take) => words.map((ipa) => ({ id: `${ipa} ${take}`, term: ipa, ph: phones(ipa), f: clip(ipa, take) })));
+
+  it('finds a clip’s own word first, and a clip of another word far down', () => {
+    expect(listen(items, items).filter((h) => h.place !== 1).map((h) => h.term)).toEqual([]);
+    const wrong = items.map((x) => (x.id === 'haʊ̯s 0' ? { ...x, f: clip('ʃuːlə') } : x));
+    const haus = listen(wrong, wrong).find((h) => h.id === 'haʊ̯s 0')!;
+    expect(haus.place).toBeGreaterThan(1);
+    expect(haus.like).toBe('ʃuːlə');
+  });
+
+  it('tells a speaker’s two takes apart, and says when the page has them the wrong way round', () => {
+    const takes = (...said: string[]) => listen(items.map((x) => (x.id === 'bɪlɪç 0'
+      ? { ...x, others: [{ ipa: 'bɪlɪk', ph: phones('bɪlɪk') }], takes: said.map((ipa) => ({ file: ipa, f: clip(ipa) })) } : x)), items).find((h) => h.id === 'bɪlɪç 0')!.takes;
+    const right = takes('bɪlɪç', 'bɪlɪk');
+    expect(right[0].by).toBeGreaterThan(0);
+    expect(right[1].by).toBeLessThan(0);
+    const swapped = takes('bɪlɪk', 'bɪlɪç');
+    expect(swapped[1].by).toBeGreaterThan(swapped[0].by);
+  });
+});
+
+describe('whose voice it is', () => {
+  // A voice is a pulse and its overtones, each weaker than the one below.
+  const voice = (hz: number) => Float32Array.from({ length: RATE / 2 }, (_, i) => [1, 2, 3, 4].reduce((t, h) => t + (0.3 / h) * Math.sin((2 * Math.PI * hz * h * i) / RATE + h), 0));
+  it('is measured by its pitch, a grown-up’s and a child’s', () => {
+    for (const hz of [85, 107, 150, 240, 316]) expect(Math.abs(pitch(voice(hz)) - hz) / hz, `${hz} Hz`).toBeLessThan(0.03);
+    expect(pitch(new Float32Array(RATE))).toBe(0);
+  });
+  it('is asked of each clip beside its own speaker’s others, never beside another speaker’s', () => {
+    const clips = [100, 107, 110, 240].map((hz) => ({ by: 'A', hz })).concat([210, 215].map((hz) => ({ by: 'B', hz })), { by: 'C', hz: 300 });
+    expect(otherVoices(clips)).toEqual([{ by: 'A', hz: 240, usual: 110 }]);
+  });
+});
+
 describe('names', () => {
   it('gives a clip a name any disk can hold beside the others', () => {
     expect(clipName('der Weg')).toBe('der-weg');
@@ -181,18 +255,19 @@ describe('names', () => {
   });
 });
 
-describe('the committed choice', () => {
-  const rows = JSON.parse(readFileSync(VOICE.rows('A1'), 'utf8')) as Record<string, VoiceRow>;
-  const cards = new Map(wordCards(JSON.parse(readFileSync(PATHS.vocab, 'utf8')) as Word[], 'A1').map((c) => [c.id, c]));
+describe.each(VOICE_LEVELS)('the committed choice for %s', (level) => {
+  const rows = JSON.parse(readFileSync(VOICE.rows(level), 'utf8')) as Record<string, VoiceRow>;
+  const cards = new Map(wordCards(JSON.parse(readFileSync(PATHS.vocab, 'utf8')) as Word[], level).map((c) => [c.id, c]));
 
   it('is a card of the level each time, with a speaker, an allowed licence and the bytes that were reviewed', () => {
-    const bad = Object.entries(rows).filter(([id, r]) => !cards.has(id) || !r.by.trim() || !licenceAllowed(r.licence) || !/^[0-9a-f]{40}$/.test(r.sha1) || !(r.bytes > 0));
+    const bytes = (r: { sha1: string; bytes: number }) => /^[0-9a-f]{40}$/.test(r.sha1) && r.bytes > 0;
+    const bad = Object.entries(rows).filter(([id, r]) => !cards.has(id) || !r.by.trim() || !licenceAllowed(r.licence) || !bytes(r) || !(r.rivals ?? []).every(bytes));
     expect(bad).toEqual([]);
   });
 
-  it('holds a recording of the word on the card', () => {
+  it('holds a recording of the word on the card, and compares it with others of the same word', () => {
     const plain = (s: string) => s.toLocaleLowerCase('de').replace(/[’']/g, '');
-    const off = Object.entries(rows).filter(([id, r]) => plain(fileWord(r.file)) !== plain(spokenForm(cards.get(id)!.term) ?? '')).map(([id, r]) => `${id}: ${r.file}`);
+    const off = Object.entries(rows).flatMap(([id, r]) => [r, ...(r.rivals ?? [])].filter((x) => plain(fileWord(x.file)) !== plain(spokenForm(cards.get(id)!.term) ?? '')).map((x) => `${id}: ${x.file}`));
     expect(off).toEqual([]);
   });
 
@@ -204,7 +279,7 @@ describe('the committed choice', () => {
   it('follows every ruling, and every ruling gives its reason', () => {
     const ruled = rulings(readFileSync(join(PATHS.corpusDir, 'voice', 'rulings.tsv'), 'utf8'));
     expect(ruled.size).toBeGreaterThan(0);
-    for (const [id, r] of ruled) if (id.startsWith('voc:A1:')) expect(rows[id]?.file ?? null, id).toBe(r.file);
+    for (const [id, r] of ruled) if (id.startsWith(`voc:${level}:`)) expect(rows[id]?.file ?? null, id).toBe(r.file);
     expect(() => rulings('voc:A1:Haus\tDe-Haus.ogg\n')).toThrow(/no reason/);
   });
 });
