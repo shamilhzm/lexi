@@ -5,6 +5,7 @@
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
 - [Left open by the A2 run — 2026-12-25](#left-open-by-the-a2-run--2026-12-25)
+- [Left open by the borrowed pronunciations — 2026-12-25](#left-open-by-the-borrowed-pronunciations--2026-12-25)
 - [Found while closing tier 1 — 2026-12-14](#found-while-closing-tier-1--2026-12-14)
 - [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
 - [Die Welt heute — open work](#die-welt-heute--open-work-2026-12-12)
@@ -58,7 +59,7 @@
 >   pass); `costs.ts` §5 (Focus and Hören, engineering 4); the plural rulings (panel
 >   review, 7).~~ ✅ all nine closed 2026-12-14, `97f51a2` to `2cacb97`. What they turned
 >   up is under *Found while closing tier 1*, below.
-> - **Tier 2, the corpus's critical path, in sequence:** path-50k 2 (chunk the boot pack),
+> - **Tier 2, the corpus's critical path, in sequence:** ~~path-50k 2 (chunk the boot pack)~~ first cut 2026-12-25,
 >   3 (registers home in Themen), 1 (the Open pace).
 > - **Tier 3, the language engine:** ~~path-50k 4 and 5; the circumposition rule
 >   (frequency-gap 3); capitalised nouns (panel review, engineering 1); *mehreren*
@@ -173,6 +174,26 @@
 >    the pace of the 17 films, and the worker's registration in a real browser. · S · 📱
 > 6. **Owner: pictures for B1.** Each level has less to draw: 28% of A1's cards have a
 >    picture and 24% of A2's. A2 took 18 chunks and 458 tested drawings. · L
+>
+> ---
+>
+> ## Left open by the borrowed pronunciations — 2026-12-25
+>
+> *Read while repairing the five cards (CHANGELOG 2026-12-25). None is an IPA of another word.*
+>
+> 1. **Four cards whose IPA is repaired still carry the other page's fields:** *seit Langem*
+>    (a German definition, and *beileibe* and *bei weitem* as synonyms), *die PIN eingeben*
+>    (*Bittschrift* and *Petition*, from *Eingabe*), and *silbern* and *golden*, defined as
+>    the chemical elements. · XS
+> 2. ***Mir geht es gut* is transcribed as *geht gut*** /ˌɡeːt ˈɡuːt/. Compose the whole
+>    phrase, as the governed cards were. · XS
+> 3. **Nouns whose example uses a verb that looks like them.** *die Messe* «Uhren messen
+>    Zeit», *die Klinge* «Sie klingen sehr müde», *das Gehör* «Ich gehöre dir», *die Klappe*
+>    «Dies wird klappen», *der Griff* «Sie griff ihn an», *die Dauer* «Das wird dauern», *das
+>    Maß* «Ich maß es nicht», *der Tausch*, *der Verlauf*, *das Fass*, *der Ruf*, *die Heirat*.
+>    `headwordEvidence` calls each `absent`, and `corpus:validate` stops only on `miscased`.
+>    The same verdict falls on good compounds (*Vollmond* on *der Mond*) and on *CO2* cards,
+>    so narrow it before it becomes a check. · S
 >
 > ---
 >
@@ -305,10 +326,19 @@
 >    what binds a session, and nothing counts a day's reviews. The cost Settings shows
 >    must therefore be per session a day (one, two, three), generated from
 >    `path50k-load.ts`, never typed in. · M
-> 2. *Build, tier 2, first. Re-measured 2026-12-14: the pack is 471.9 of 480 KB (`scripts/budget.ts`).* **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
+> 2. 🟡 *First cut done 2026-12-25; item 9 is unblocked.* The IPA left the pack for
+>    `detail/<level>.json` (`src/data/pack.ts`, `LATE`): 469.8 → 359.8 of 480 KB. A card
+>    past A2 costs the pack 26.5 bytes, so there is room for about 4,650 more and the
+>    ~3,750 of item 9 land near 457 KB (both projected, from holding 3,000 B2–C2 cards out
+>    of the pack). `detail/` has a ceiling in `budget.ts` now.
+>    **Still open, and due before Phase 2:** the pack would pass 480 KB near 18,250 rows, and
+>    30,000 project to about 784 KB. Register packs need registers homed first (item 3), and
+>    an answer to why cards are not split today: completions and snapshots are written from
+>    the whole corpus (`scripts/corpus/split.ts`).
+>    *The item as it stood. Re-measured 2026-12-14: the pack is 471.9 of 480 KB (`scripts/budget.ts`).* **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
 >    merge, 2026-12-12). This means per-register packs, a persisted list of packs with
 >    schedules (never drop a row), `detail/` and inflections by pack, and a `budget.ts`
->    ceiling per pack. **This now blocks item 9.** The batches stopped at 13,497 word
+>    ceiling per pack. The batches stopped at 13,497 word
 >    cards (live 2026-12-14) with the pack at 471.9 of 480 KB, about 240 cards short of
 >    the ceiling (build and budget, 2026-12-14). · L
 > 3. *Build, tier 2, second.* **Phase 0: home registers in Themen, not units.** The course homes every card at

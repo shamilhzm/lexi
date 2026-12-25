@@ -31,12 +31,14 @@ const Name = ({ term }: { term: string }) => (
 /** The IPA line. The IPA keeps its place with or without a recording: the speaker hangs in
  *  a margin both have, so nothing moves when a level's recordings arrive. Both grow with the
  *  learner's text size, up to the point where a long pronunciation would lose its room. */
-export default function Hear({ id, term, ipa, className = '' }: {
-  id: string; term: string; ipa?: string | null; className?: string;
+export default function Hear({ id, term, ipa, pending = false, className = '' }: {
+  id: string; term: string; ipa?: string | null;
+  /** The level's file is still on its way: hold the line, so nothing moves when it lands. */
+  pending?: boolean; className?: string;
 }) {
   const { recording, state, trouble, Icon, spin } = useHear(id);
-  if (!ipa) return null;
   const line = `inline-block text-sm ${className}`;
+  if (!ipa) return pending ? <span aria-hidden className={line}><span className="ipa">{'\u00a0'}</span></span> : null;
   const margin = { paddingInline: 'min(1.86em, 38px)' };
   if (!recording) return <span aria-hidden className={`${line} text-dim`} style={margin}><span className="ipa">{ipa}</span></span>;
   return (

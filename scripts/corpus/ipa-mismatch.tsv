@@ -1,0 +1,18 @@
+# Cards whose IPA is far from their spelling and right all the same. Each was read, and the
+# loans were compared with de.wiktionary. corpus:validate refuses a hit of ipa-mismatch.ts
+# that is not here, and a row here that is no longer a hit (the id and the IPA both count).
+# id	ipa	reason	date
+voc:B1:das Engagement	ãɡaʒəˈmãː	French loan; de.wiktionary has this pronunciation (nasal written ɑ̃)	2026-12-25
+voc:B1:das Budget	byˈd͡ʒeː	French loan, as de.wiktionary	2026-12-25
+voc:C1:der Fonds	fɔ̃ː	French loan, as de.wiktionary	2026-12-25
+voc:C1:das Arrangement	aʁɑ̃ʒəˈmɑ̃ː	French loan, as de.wiktionary	2026-12-25
+voc:B2:der CO2-Ausstoß	t͡seːʔoːˈt͡svaɪ̯ʔaʊ̯sˌʃtoːs	the digit is read out: C-O-zwei	2026-12-25
+voc:C1:die CO2-Steuer	t͡seːʔoːˈt͡svaɪ̯ʃtɔɪ̯ɐ	the digit is read out: C-O-zwei	2026-12-25
+voc:A2:d. h. (das heißt)	das haɪ̯st	abbreviation, transcribed as the words it stands for	2026-12-25
+voc:A2:i. d. R. (in der Regel)	ɪn deːɐ̯ ˈʁeːɡl̩	abbreviation, transcribed as the words it stands for	2026-12-25
+voc:A2:z. B. (zum Beispiel)	t͡sʊm ˈbaɪ̯ʃpiːl	abbreviation, transcribed as the words it stands for	2026-12-25
+voc:B2:das Know-how	noːˈhaʊ̯	English loan, as de.wiktionary	2026-12-25
+voc:B1:der Jazz	d͡ʒɛːs	English loan, as de.wiktionary	2026-12-25
+voc:C1:das Pendant	pɑ̃ˈdɑ̃ː	French loan, as de.wiktionary	2026-12-25
+voc:C1:das Highlight	ˈhaɪ̯laɪ̯t	English loan, as de.wiktionary	2026-12-25
+voc:A1:Die Miete beträgt 300 €.	diː ˈmiːtə bəˈtʁɛːkt ˈdʁaɪ̯hʊndɐt ˈʔɔɪ̯ʁo	the number and the currency sign are read out	2026-12-25

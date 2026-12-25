@@ -11,6 +11,61 @@ it is already built.
 
 ---
 
+### 2026-12-25 · The pronunciations leave the boot file
+
+**Put live on 2026-12-25** (PR 8), on the owner's word.
+
+**Why.** `cards.pack.json` was at 469.8 of its 480 KB, about 300 cards short of the ceiling,
+and the next ~3,750 cards waited on it.
+
+- **The IPA moved to `detail/<level>.json`**, beside the examples, which every screen that
+  shows an IPA already asks for. The pack is 359.8 KB and everything before the first word
+  684.7 KB, from 794.3. No ceiling was raised.
+- **Why the IPA.** It was 110 KB, and no count, queue, drill, search or text match reads it,
+  so a card is right without it. `syn` and `plural` were larger savings together and stay:
+  the drills decide by them. Splitting by level stays refused, because completions and
+  snapshots are written from the whole corpus (`scripts/corpus/split.ts`).
+- **What a learner may notice.** On a slow first visit the word shows before its IPA. The
+  line is held open, so nothing moves. Offline, a level never opened and never downloaded
+  shows words and meanings without the IPA, as it already did without the examples.
+- **Three holes closed on the way.** A cached detail file from before the move is asked for
+  once more. The first visit's detail is now kept for offline use, which it was not when it
+  loaded before the worker did. The word map asks for the level it shows.
+- **Held by tests:** the pack drops nothing but the IPA and keeps every id; the detail
+  files carry every IPA; a source file that reads an IPA must also ask for its detail.
+- **Checked** in Chromium against the old and the new build, not on the simulator: first
+  visit, offline after one visit, search, a word link, and an update from the old build.
+- **Left:** the pack fills again near 18,250 cards. BACKLOG, path to 50,000, item 2.
+
+---
+
+### 2026-12-25 · Five cards say their own word, and a check that keeps it so
+
+**Put live on 2026-12-25** (PR 7), on the owner's word.
+
+**Why.** A branch of 2026-11-21 (`a37a58e`) repaired ten cards and was never merged. The
+sweep of 2026-12-14 repaired some of them again on main and could not see the rest (LESSONS).
+
+- **Four borrowed IPAs:** *profitieren von + D* had *Themengebiet*'s, *mintgrün*
+  *Wickelkleid*'s, *die Selbstfürsorge* *Pflegeabhängigkeit*'s, and *das Kulturerbe* one that
+  is not German. The first is de.wiktionary's; the other three have no page there and are
+  composed from parts that do (`compose-ipa.ts`).
+- **What came with them:** *Selbstfürsorge* loses an example about *Pflegeabhängigkeit* and
+  two synonyms that mean a lack of self-care, and is *nur Singular* (DWDS consulted);
+  *profitieren* loses four synonyms of *Themengebiet*. *die Klimagerechtigkeit*, whose IPA was
+  repaired on 2026-12-14, still had *zugute*'s definition and examples, and has its own now.
+- **der Stakeholder** has de.wiktionary's IPA and its plural, *die Stakeholder*.
+- **`corpus:validate` asks whether an IPA transcribes its own card's word**
+  (`scripts/corpus/ipa-mismatch.ts`). Before the repair it named the four and 14 others, each
+  read and right: loans, abbreviations and numbers read aloud, ruled in `ipa-mismatch.tsv`.
+  It compares consonants, so it cannot see a wrong vowel, as *Stakeholder* had.
+- **Left:** BACKLOG, *Left open by the borrowed pronunciations*.
+
+Board: the Lexicographer, the Head of German, the Corpus Engineer, the Speech & Listening
+Teacher and the QA Lead.
+
+---
+
 ### 2026-12-25 · A person says the word: recordings for A2
 
 **Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.
