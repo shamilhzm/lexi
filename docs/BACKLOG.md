@@ -58,11 +58,11 @@
 >   up is under *Found while closing tier 1*, below.
 > - **Tier 2, the corpus's critical path, in sequence:** path-50k 2 (chunk the boot pack),
 >   3 (registers home in Themen), 1 (the Open pace).
-> - **Tier 3, the language engine:** path-50k 4 and 5; the circumposition rule
+> - **Tier 3, the language engine:** ~~path-50k 4 and 5; the circumposition rule
 >   (frequency-gap 3); capitalised nouns (panel review, engineering 1); *mehreren*
 >   (stories, smaller); `conjugate-check` and the present (the 2026-11-20 persona pass);
->   the compound splitter (2026-09-06). Then the owed cards, *angleichen*, *ausarbeiten*,
->   *gutmachen*, *anspielen* and *ausbessern*, and path-50k 13.
+>   the compound splitter (2026-09-06).~~ ✅ 2026-12-25. Then the owed cards, *angleichen*,
+>   *ausarbeiten*, *gutmachen*, *anspielen* and *ausbessern*, and path-50k 13.
 > - **Tier 4, corpus growth, after chunking:** path-50k 9 and 8; the exam audit's 1–4;
 >   the first learner's chats, 1 and 3; noted words into a batch (stories, 3); the German
 >   Commons miner (Focus and Hören, engineering 2).
@@ -120,7 +120,7 @@
 >    tables, because `inflections.json` mixes cases (*Berufen*, *Vaters*) and over-counts.
 >    The gate could store the page's other plurals for the drill to exclude without teaching
 >    them. · M
-> 5. *Build, tier 1.* **The gate's report calls a ruled fact a dictionary fact.** With no
+> 5. ~~*Build, tier 1.* **The gate's report calls a ruled fact a dictionary fact.**~~ ✅ 2026-12-25, `c2b9f81`: the note names the ruling. With no
 >    page, `--report` prints "gender die from dictionary" beside the ruling that supplied
 >    it (*die Präparation*, 2026-12-14). The ruled block is right; the note is not. · XS
 >
@@ -233,13 +233,17 @@
 >    the ceiling (build and budget, 2026-12-14). · L
 > 3. *Build, tier 2, second.* **Phase 0: home registers in Themen, not units.** The course homes every card at
 >    its level, and C2 (254 cards) would gain thousands. Do this before Phase 2. · M
-> 4. *Build, tier 3.* **Three gate gaps that cost time on every batch:**
->    - It writes a Singularetantum's plural as null, and `validate --strict` fails
->      (batch 1 needed `fetch-plurals` for three nouns).
->    - It cannot prove a new verb's irregular past or participle (*wies*,
->      *zurückgewiesen*, *verhängte*), because a draft has no attested table.
->    - It sends a reflexive verb (*sich verbünden*) down the phrase check. · M
-> 5. *Build, tier 3.* **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
+> 4. ✅ *Done 2026-12-25.* **Three gate gaps that cost time on every batch:**
+>    - ~~It writes a Singularetantum's plural as null, and `validate --strict` fails
+>      (batch 1 needed `fetch-plurals` for three nouns).~~ `e7441c2`: *nur Singular*
+>      where the page says there is no plural.
+>    - ~~It cannot prove a new verb's irregular past or participle (*wies*,
+>      *zurückgewiesen*, *verhängte*), because a draft has no attested table.~~ Already
+>      proved by the draft's own table since 2026-12-12; `ed39b25` holds it with a test.
+>    - ~~It sends a reflexive verb (*sich verbünden*) down the phrase check.~~ `c875cd9`:
+>      inflected, beside its pronoun. What the gate still refuses is under *Left open by
+>      the A2 run*.
+> 5. ✅ *The matcher's half done 2026-12-25, `63761db`; the card is owed.* **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
 >    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
 >    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
 > 6. ~~*Build, tier 1.* **verify-rulings rows for *Präparation* and *Kommerz***~~ ✅ 2026-12-14, `7c9dfaf`: ruled from Wikidata L869016 and L759248; both cards now verify, and writing them waits for tier 4. (no de.wiktionary page),
@@ -278,7 +282,7 @@
 >     gloss had to be reworded around it (CHANGELOG, 2026-12-12, batch 7). Make it
 >     leave the device alone, or flag it rather than guess. Then check the shipped
 >     glosses and examples for a *metre* that means a device. · S
-> 13. *Build, tier 3. Re-measured 2026-12-14: «Ich leere den Briefkasten» still reads* leer. **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
+> 13. *The matcher is ready since 2026-12-25 (`5ffe9f3`: «Kühle Getränke» stays the adjective); the two cards are owed. Until they exist, «Ich leere den Briefkasten» still reads* leer. **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
 >     «Ich leere den Briefkasten» is read as *leer*. Adding either verb needs the
 >     check *schrillen* needed: the verb must not take the adjective's forms (*leere*,
 >     *kühle*), and the adjective must not take the verb's. · S
@@ -647,7 +651,7 @@
 >    `attested.ts`, which `corpus:inflections` now shares (its output byte-identical).
 >    *gescholten*, *droschen*, *gor* and *bargen* pass; *schalt* is still refused,
 >    rightly, because the app reads it as *schalten*.
-> 3. *Build, tier 3.* **A clause-final adverb or circumposition read as a separable particle.** *von zu
+> 3. ✅ *The rule landed 2026-12-25 (`20b3872`, `63761db`); the four cards are owed.* **A clause-final adverb or circumposition read as a separable particle.** *von zu
 >    Hause aus* resolved to *ausarbeiten* and *mach's gut* to *gutmachen*, so both
 >    cards were held back. Not decidable by the particle alone: *von X aus* is
 >    *ausgehen* in «Ich gehe von einem Erfolg aus». Needs a rule that knows the
@@ -662,8 +666,8 @@
 >
 > The blind-spot logs, the conjugator (33 verbs, not 23), *die Geraden*, the blank cloze
 > and the gate hash. See CHANGELOG 2026-11-21 *the persona pass's leftovers*.
-> - *Still open from it (Build, tier 3):* `corpus:conjugate-check` compares only the Präteritum and
->   the Partizip II; a wrong present (*du lädst*) would pass it. ~~*schaffen*~~ ✅
+> - ✅ *The present is compared since 2026-12-25 (`f44fb06`).* ~~`corpus:conjugate-check` compares only the Präteritum and
+>   the Partizip II; a wrong present (*du lädst*) would pass it.~~ ~~*schaffen*~~ ✅
 >   2026-11-21: the conjugator gives the card's weak sense now, and the check rules every
 >   verb with two pasts (`TWO_PASTS`), which found *hauen*, *abhauen* and *mahlen*.
 >   It cannot see a strong participle with a vowel change from the weak side
@@ -751,7 +755,7 @@
 > 1. *Build, tier 4.* **Twelve listed words the gate refused** for want of a de.wiktionary page
 >    (*der Volkswirt, das Nebenfach, minderbemittelt …* — CHANGELOG has the list). Each
 >    needs a row in `verify-rulings.tsv` with a citation somebody consulted.
-> 2. *Build, tier 5.* **Two-slip typos.** *verantwörtlung*, *tatschalg*, *äusserrungen* are two edits
+> 2. ✅ *Measured 2026-12-25 and left as it is (`1eb4ad3`, `scripts/probe/typo-distance.ts`): one edit already offers a wrong card for 2.9% of correctly spelled words that are no card, and a second would add 6.5%.* **Two-slip typos.** *verantwörtlung*, *tatschalg*, *äusserrungen* are two edits
 >    from their card; `nearHeadword` stops at one, on purpose. Wider needs a measure of
 >    how often the second edit lands on a different word.
 > 3. *Build, tier 4.* **Separable or not — *um*fahren and um*fahren*.** Asked about twice. Which reading
@@ -929,7 +933,7 @@
 >
 > **Engineering, next:**
 >
-> 1. *Build, tier 3. Re-measured 2026-12-14: *Leben* and *Lokal* read as their nouns now; *Elend* reads as the adjective, and there is no noun card.* **Capitalised nouns resolve to a same-spelled verb/adjective card.** *das Leben*,
+> 1. ✅ *Done 2026-12-25, `04eba0a`: «das Elend» reads as nothing, which is right while no noun card exists.* **Capitalised nouns resolve to a same-spelled verb/adjective card.** *das Leben*,
 >    *das Lokal*, *das Elend* cannot pass the gate's example check because the matcher sends
 >    *Leben* to `leben`. A reading-meter bug as much as a gate one. · M, `lib/matcher.ts`
 > 2. *Build, tier 5. A1 shipped 2026-12-21 (CHANGELOG).* **Heftskizzen, A2:** the rest of A2 under the same hand and gates
@@ -969,7 +973,7 @@
 >    Bundesagentur's Jobsuche API returned 403 to a probe, so this may wait on VISION
 >    open decision 3b), an *Anschreiben* paragraph and an *Über mich* corrected by the
 >    tutor, interview questions answered by dictation.
-> 3. *Build, tier 4: no script reads `exportWanted`'s file yet.* **Noted words, with their sentences, into an authoring batch.** · S — the reader
+> 3. ✅ *Done 2026-12-25, `dee516f`: `node scripts/authoring/wanted-batch.ts <export>`.* **Noted words, with their sentences, into an authoring batch.** · S — the reader
 >    now records the sentence and article for every noted word (`WantedWord.ex/src`).
 >    A learner who reads the news generates exactly the list `authoring:new` needs, and
 >    an attested example sentence. `exportWanted` already carries both fields.
@@ -985,7 +989,7 @@
 > 7. ~~**Drive stories on the iPhone simulator.**~~ Dead 2026-12-14: the stories are gone. · S — verified in the browser pane at
 >    375×812 in both themes; this repo's own rule is that the pane is not a phone.
 >
-> *Triage 2026-12-14: `mehreren` still reads as nothing (Build, tier 3); the other three went with the stories.* *Smaller, noted while building:* `mehreren` does not resolve to the `mehrere` card;
+> *Triage 2026-12-14: the last three went with the stories;* `mehreren` *reads the* mehrere *card since 2026-12-25 (`0287170`).* *Smaller, noted while building:* `mehreren` does not resolve to the `mehrere` card;
 > one invasive-species story still files under Immigration via *Einwanderer*; the
 > story card shows its meter only from 50% up, which should be revisited once real
 > learners' numbers are seen; `npm run corpus:news -- --live` has not been run since it
@@ -1010,7 +1014,7 @@
 >   `konzentrieren` card that does not exist. Adding that card makes `corpus:validate`
 >   fail until the merge is run; the merge is a corpus-wide decision, not something an
 >   authoring batch gets to make.
-> - *Build, tier 3.* **The compound splitter's wrong answers are marked but not fixed.**
+> - ✅ *Done as far as a rule reaches, 2026-12-25 (`2dcbe3f`, `df593f1`): the linking -er and the longer head; the wrong heads left are under* Left open by the A2 run. **The compound splitter's wrong answers are marked but not fixed.**
 >   *Schadenfreude* still resolves to *die Freude* — now flagged `viaCompound` so
 >   nothing claims it as known or offers it as an unlock, but a lexicalised-compound
 >   list would be better than a flag. *(2026-11-27: `data/wortbau.ts` is a first such
