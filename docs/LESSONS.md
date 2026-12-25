@@ -61,6 +61,7 @@ One line each. The full story behind every line is under
 - **…name a model's licence.** Follow its training line down to the base model, and record the strictest licence on the way ([A voice's licence](#a-voices-licence-is-also-its-base-voices-added-2026-12-22)).
 - **…pair a new source with a field the card already has.** Compare the two before trusting either ([A numbered recording](#a-numbered-recording-is-another-pronunciation-not-another-take-added-2026-12-22)).
 - **…trust two lists because they stand side by side.** Measure the thing itself wherever the two could differ ([Two lists](#two-lists-side-by-side-are-not-a-pairing-until-one-is-measured-added-2026-12-25)).
+- **…take an account's files for one person's voice.** Read what the page writes beside each file, and measure the voice as well as the word ([A speaker's account](#a-speakers-account-is-not-one-voice-added-2026-12-25)).
 - **…promise how long a download takes.** Ask for a few dozen files first and see where the service stops ([A ration](#a-services-limit-can-be-a-ration-not-a-pace-added-2026-12-22)).
 - **…generate content in bulk.** Spot-check before writing, and check the count that must not move ([Class 6](#class-6--generated-content-unspot-checked)).
 - **…state a grammar rule as absolute.** Find the sentence the rule would mark wrong.
@@ -3955,3 +3956,16 @@ its examples.
 **Rule:** before calling a class closed, write down what the check cannot see. When one field
 came from the wrong page, read every other field on the card. And look through the unmerged
 branches for the same finding before starting on it.
+
+## A speaker's account is not one voice *(added 2026-12-25)*
+
+**Believed:** a file under the main speaker's name is the main speaker's voice, so a level
+sounds like one teacher. A1 went live on that. Every file named its word, carried its licence
+and matched its card's IPA.
+**True:** four of A1's clips are somebody else. German Wiktionary says so beside three of them
+(*die Schule*, *das Auto*, *der Unterricht*): "kindliche Stimme", a child's voice, written where
+other entries write a pronunciation. `pages.ts` looked there for IPA, found none and dropped the
+note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pitch does.
+**Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
+let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
+the word: `check.ts` lists the clips whose pitch is far from their speaker's own.

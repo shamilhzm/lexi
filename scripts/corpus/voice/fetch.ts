@@ -17,14 +17,17 @@ import { CONTACT, USER_AGENT, VOICE, opt, originalUrl, type VoiceRow } from './l
  *  it, it asks for one a second: 886 came in twenty minutes and none was refused (2026-12-25).
  *  Always one at a time, and a third slower after each refusal. */
 const PAUSE_MS = CONTACT ? 1_000 : 66_000;
-export const originalPath = (r: Pick<VoiceRow, 'sha1' | 'file'>) => join(VOICE.originals, `${r.sha1}${extname(r.file).toLowerCase()}`);
+type Original = Pick<VoiceRow, 'sha1' | 'file'>;
+export const originalPath = (r: Original) => join(VOICE.originals, `${r.sha1}${extname(r.file).toLowerCase()}`);
 const sha1 = (b: Buffer) => createHash('sha1').update(b).digest('hex');
 
 export async function fetchOriginals(rows: VoiceRow[], log: (s: string) => void = console.log): Promise<string[]> {
   mkdirSync(VOICE.originals, { recursive: true });
-  // Words with several pronunciations first: they are the ones check.ts has to settle.
-  const todo = [...new Map(rows.map((r) => [r.sha1, r])).values()].filter((r) => !existsSync(originalPath(r)))
-    .sort((a, b) => Number(!!b.others) - Number(!!a.others));
+  // Words with several pronunciations first, with the recordings they are compared with:
+  // they are the ones check.ts has to settle.
+  const wanted: Original[] = [...rows].sort((a, b) => Number(!!b.others) - Number(!!a.others)).flatMap((r) => [r, ...(r.rivals ?? [])]);
+  const all = [...new Map(wanted.map((r) => [r.sha1, r])).values()];
+  const todo = all.filter((r) => !existsSync(originalPath(r)));
   const failed: string[] = [];
   let bytes = 0;
   let pause = PAUSE_MS;
@@ -50,7 +53,7 @@ export async function fetchOriginals(rows: VoiceRow[], log: (s: string) => void 
     if ((i + 1) % 25 === 0) log(`  ${new Date().toTimeString().slice(0, 8)}  ${i + 1} of ${todo.length}, ${(bytes / 1e6).toFixed(1)} MB`);
     await sleep(pause);
   }
-  log(`${todo.length - failed.length} downloaded (${(bytes / 1e6).toFixed(1)} MB), ${rows.length - todo.length} already here, ${failed.length} failed`);
+  log(`${todo.length - failed.length} downloaded (${(bytes / 1e6).toFixed(1)} MB), ${all.length - todo.length} already here, ${failed.length} failed`);
   return failed;
 }
 
