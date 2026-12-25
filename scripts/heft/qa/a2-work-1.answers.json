@@ -1,0 +1,425 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-work-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "008cf86cb5": "voc:A2:die Präsentation",
+  "093171a15b": "voc:A2:die Tafel",
+  "0adb080cfe": "voc:A2:das Rätsel",
+  "14baa56e09": "voc:A1:das Meeting",
+  "37da228cce": "voc:A2:der Schulranzen",
+  "39f7ffb5de": "voc:A2:der Handwerker",
+  "479a311496": "voc:A2:wählen",
+  "4ef2d24eda": "voc:A2:der Pilot",
+  "4f8c5f35f9": "voc:A2:der Führerschein",
+  "5919128bfb": "voc:A1:die Pinnwand",
+  "591a97784e": "voc:A2:der Rucksack",
+  "6daef07dbd": "voc:A1:der Ausweis",
+  "6f45814b42": "voc:A2:das Interview",
+  "76120c80dd": "voc:A2:klopfen",
+  "7e12941909": "voc:A2:zeichnen",
+  "7e6f6e062a": "voc:A2:das Poster",
+  "7f50769961": "voc:A2:der Wissenschaftler",
+  "87a21fcccf": "voc:A1:malen",
+  "9356f737ec": "voc:A2:gestresst",
+  "938de2fcbc": "voc:A2:das Labor",
+  "9d971108d4": "voc:A2:fotografieren",
+  "a86f0a872a": "voc:A2:das Experiment",
+  "ac9025d66d": "voc:A2:der Reporter",
+  "adf658a6bf": "voc:A2:das Klassenzimmer",
+  "c964332b92": "voc:A2:der Arbeiter",
+  "cb8af8b5e5": "voc:A2:klingeln",
+  "d4ea7b045a": "voc:A2:der Lärm",
+  "d943b6f15f": "voc:A2:das Vorstellungsgespräch",
+  "ef90d51662": "voc:A2:der Kurier",
+  "f2121147d6": "voc:A2:basteln",
+  "f6dd5858c8": "voc:A1:der Lehrer",
+  "fd6bded05d": "voc:A2:die Rede",
+  "fe5127efe4": "voc:A2:aufhängen"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "008cf86cb5": {
+     "en": "presentation",
+     "alt": [
+      "to present",
+      "lecture"
+     ],
+     "de": "die Präsentation"
+    },
+    "37da228cce": {
+     "en": "school bag",
+     "alt": [
+      "backpack",
+      "satchel"
+     ],
+     "de": "der Schulranzen"
+    },
+    "4f8c5f35f9": {
+     "en": "driving licence",
+     "alt": [
+      "car registration",
+      "car rental"
+     ],
+     "de": "der Führerschein"
+    },
+    "7e12941909": {
+     "en": "to draw",
+     "alt": [
+      "drawing",
+      "crayon"
+     ],
+     "de": "zeichnen"
+    },
+    "9356f737ec": {
+     "en": "stress",
+     "alt": [
+      "overwhelmed",
+      "despair"
+     ],
+     "de": "der Stress"
+    },
+    "a86f0a872a": {
+     "en": "experiment",
+     "alt": [
+      "chemistry",
+      "laboratory"
+     ],
+     "de": "das Experiment"
+    },
+    "adf658a6bf": {
+     "en": "classroom",
+     "alt": [
+      "school",
+      "lesson"
+     ],
+     "de": "das Klassenzimmer"
+    },
+    "d943b6f15f": {
+     "en": "job interview",
+     "alt": [
+      "application",
+      "CV"
+     ],
+     "de": "das Vorstellungsgespräch"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "093171a15b": {
+     "en": "blackboard",
+     "alt": [
+      "chalkboard",
+      "board"
+     ],
+     "de": "die Tafel"
+    },
+    "479a311496": {
+     "en": "election",
+     "alt": [
+      "to vote",
+      "ballot box"
+     ],
+     "de": "die Wahl"
+    },
+    "6f45814b42": {
+     "en": "to tap on the shoulder",
+     "alt": [
+      "to nudge",
+      "to touch"
+     ],
+     "de": "antippen"
+    },
+    "7e6f6e062a": {
+     "en": "poster",
+     "alt": [
+      "rocket",
+      "picture"
+     ],
+     "de": "das Poster"
+    },
+    "938de2fcbc": {
+     "en": "laboratory",
+     "alt": [
+      "science",
+      "research"
+     ],
+     "de": "das Labor"
+    },
+    "c964332b92": {
+     "en": "construction worker",
+     "alt": [
+      "builder",
+      "bricklayer"
+     ],
+     "de": "der Bauarbeiter"
+    },
+    "cb8af8b5e5": {
+     "en": "to ring the doorbell",
+     "alt": [
+      "doorbell",
+      "to press"
+     ],
+     "de": "klingeln"
+    },
+    "ef90d51662": {
+     "en": "delivery rider",
+     "alt": [
+      "bicycle courier",
+      "to deliver"
+     ],
+     "de": "der Fahrradkurier"
+    },
+    "fd6bded05d": {
+     "en": "speech",
+     "alt": [
+      "speaker",
+      "politician"
+     ],
+     "de": "die Rede"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "0adb080cfe": {
+     "en": "puzzle",
+     "alt": [
+      "crossword",
+      "brain teaser"
+     ],
+     "de": "das Rätsel"
+    },
+    "4ef2d24eda": {
+     "en": "pilot",
+     "alt": [
+      "captain",
+      "airline pilot"
+     ],
+     "de": "der Pilot"
+    },
+    "76120c80dd": {
+     "en": "to knock",
+     "alt": [
+      "knock on the door"
+     ],
+     "de": "klopfen"
+    },
+    "7f50769961": {
+     "en": "scientist",
+     "alt": [
+      "chemist",
+      "researcher"
+     ],
+     "de": "die Wissenschaftlerin"
+    },
+    "9d971108d4": {
+     "en": "to photograph",
+     "alt": [
+      "to take a photo",
+      "camera"
+     ],
+     "de": "fotografieren"
+    },
+    "ac9025d66d": {
+     "en": "reporter",
+     "alt": [
+      "journalist",
+      "TV presenter"
+     ],
+     "de": "die Reporterin"
+    },
+    "d4ea7b045a": {
+     "en": "noise",
+     "alt": [
+      "loud",
+      "din"
+     ],
+     "de": "der Lärm"
+    },
+    "f2121147d6": {
+     "en": "to do crafts",
+     "alt": [
+      "handicrafts",
+      "decorations"
+     ],
+     "de": "basteln"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "37da228cce",
+     "B": "591a97784e",
+     "reply": {
+      "A": "school satchel (der Schulranzen)",
+      "B": "rucksack, backpack (der Rucksack)",
+      "confidence": "sure",
+      "why": "A is a boxy bag with a ruler sticking out, while B is a hiking pack with a rolled mat on top."
+     }
+    },
+    "p2": {
+     "A": "7e6f6e062a",
+     "B": "fe5127efe4",
+     "reply": {
+      "A": "poster (das Poster)",
+      "B": "to hang (up) (aufhängen)",
+      "confidence": "sure",
+      "why": "A is a rocket picture taped up, while B shows someone hanging a shirt on a line."
+     }
+    },
+    "p3": {
+     "A": "39f7ffb5de",
+     "B": "c964332b92",
+     "reply": {
+      "A": "craftsman, tradesman (der Handwerker)",
+      "B": "worker, labourer (der Arbeiter)",
+      "confidence": "sure",
+      "why": "A carries a toolbox and ladder, while B wears a hard hat and vest with a shovel on a building site."
+     }
+    },
+    "p4": {
+     "A": "6f45814b42",
+     "B": "ac9025d66d",
+     "reply": {
+      "A": "interview (das Interview)",
+      "B": "reporter (der Reporter)",
+      "confidence": "sure",
+      "why": "A shows one person holding a microphone to another, while B shows a single person with a microphone in front of a camera."
+     }
+    },
+    "p5": {
+     "A": "14baa56e09",
+     "B": "d943b6f15f",
+     "reply": {
+      "A": "meeting (das Meeting)",
+      "B": "job interview (das Vorstellungsgespräch)",
+      "confidence": "sure",
+      "why": "A shows colleagues around a table with papers and a laptop, while B shows someone holding a CV across from a candidate."
+     }
+    },
+    "p6": {
+     "A": "6f45814b42",
+     "B": "d943b6f15f",
+     "reply": {
+      "A": "interview (das Interview)",
+      "B": "job interview (das Vorstellungsgespräch)",
+      "confidence": "sure",
+      "why": "A is a microphone held to a person, while B has a CV and a candidate in a tie."
+     }
+    },
+    "p7": {
+     "A": "008cf86cb5",
+     "B": "fd6bded05d",
+     "reply": {
+      "A": "presentation (die Präsentation)",
+      "B": "speech, address (die Rede)",
+      "confidence": "sure",
+      "why": "A shows charts on a screen before an audience, while B shows a speaker at a lectern with a microphone."
+     }
+    },
+    "p8": {
+     "A": "008cf86cb5",
+     "B": "f6dd5858c8",
+     "reply": {
+      "A": "presentation (die Präsentation)",
+      "B": "teacher (der Lehrer)",
+      "confidence": "sure",
+      "why": "A presents charts to an audience, while B points at writing on a blackboard."
+     }
+    },
+    "p9": {
+     "A": "938de2fcbc",
+     "B": "a86f0a872a",
+     "reply": {
+      "A": "laboratory (das Labor)",
+      "B": "experiment (das Experiment)",
+      "confidence": "sure",
+      "why": "A is a bench with equipment and shelves, while B is a flask foaming over a flame as something is added."
+     }
+    },
+    "p10": {
+     "A": "7f50769961",
+     "B": "938de2fcbc",
+     "reply": {
+      "A": "scientist (der Wissenschaftler)",
+      "B": "laboratory (das Labor)",
+      "confidence": "sure",
+      "why": "A is a person in a lab coat holding a flask, while B is a room's bench and equipment with nobody there."
+     }
+    },
+    "p11": {
+     "A": "093171a15b",
+     "B": "adf658a6bf",
+     "reply": {
+      "A": "panel, board (die Tafel)",
+      "B": "classroom (das Klassenzimmer)",
+      "confidence": "sure",
+      "why": "A is only a blackboard, while B is a room with desks, chairs, a board and a window."
+     }
+    },
+    "p12": {
+     "A": "7e12941909",
+     "B": "87a21fcccf",
+     "reply": {
+      "A": "to draw (zeichnen)",
+      "B": "to paint, draw (malen)",
+      "confidence": "fairly sure",
+      "why": "A shows a hand making a line drawing with a stick, while B is a coloured picture on an easel with a brush."
+     }
+    },
+    "p13": {
+     "A": "76120c80dd",
+     "B": "cb8af8b5e5",
+     "reply": {
+      "A": "to knock, to rap (klopfen)",
+      "B": "to ring (the bell) (klingeln)",
+      "confidence": "sure",
+      "why": "A is a fist against a door, while B is a finger pressing a doorbell."
+     }
+    },
+    "p14": {
+     "A": "4f8c5f35f9",
+     "B": "6daef07dbd",
+     "reply": {
+      "A": "driving licence (der Führerschein)",
+      "B": "ID card (der Ausweis)",
+      "confidence": "sure",
+      "why": "A shows a car and key on the card, while B is a plain photo card with a chip."
+     }
+    },
+    "p15": {
+     "A": "5919128bfb",
+     "B": "7e6f6e062a",
+     "reply": {
+      "A": "pinboard (die Pinnwand)",
+      "B": "poster (das Poster)",
+      "confidence": "sure",
+      "why": "A is a cork board with pinned notes, while B is a single large picture taped up."
+     }
+    }
+   }
+  }
+ ]
+}
