@@ -920,6 +920,16 @@ action before the person, the thing before its property, and whatever is largest
 **Rule:** ask of a sheet what the largest shape is and what the figure is doing, before
 asking whether it is right. The A2 list is in PICTOGRAMS, H10.
 
+### 2026-12-25 — a merge moved the wrong definition onto the right card
+
+*der Klub* was merged into *der Club*, which had no definition, so the merge carried
+Klub's over: a parliamentary group in Austria. The keeper would have been taught with a
+sense its gloss and its examples do not have. The spelling that went had also stopped
+being read in texts, because the card it lived on was gone.
+
+**Rule:** a merge is read field by field like a new card, above all the fields the keeper
+lacked. And the spelling that goes needs a reader: `OTHER_SPELLINGS` in `matcher.ts`.
+
 ### 2026-12-25 — three backlog examples were no longer true
 
 *Schadenfreude* had become a card, a gate gap had been closed on 2026-12-12 without its

@@ -63,8 +63,8 @@
 > - **Tier 3, the language engine:** ~~path-50k 4 and 5; the circumposition rule
 >   (frequency-gap 3); capitalised nouns (panel review, engineering 1); *mehreren*
 >   (stories, smaller); `conjugate-check` and the present (the 2026-11-20 persona pass);
->   the compound splitter (2026-09-06).~~ ✅ 2026-12-25. Then the owed cards, *angleichen*,
->   *ausarbeiten*, *gutmachen*, *anspielen* and *ausbessern*, and path-50k 13.
+>   the compound splitter (2026-09-06).~~ ✅ 2026-12-25, with the seven owed cards: *angleichen*, *ausarbeiten*, *gutmachen*,
+>   *anspielen*, *ausbessern*, *leeren* and *kühlen*.
 > - **Tier 4, corpus growth, after chunking:** path-50k 9 and 8; the exam audit's 1–4;
 >   the first learner's chats, 1 and 3; noted words into a batch (stories, 3); the German
 >   Commons miner (Focus and Hören, engineering 2).
@@ -162,17 +162,17 @@
 >
 > ## Found while closing tier 1 — 2026-12-14
 >
-> 1. *Build, tier 1.* **Seven words are carded twice.** Grouping the corpus by IPA found them:
+> 1. ✅ *Done 2026-12-25 (`6a14ac1`), each with `ID_MAP` entries; the matcher reads the spelling that went as the card that stayed.* **Seven words are carded twice.** Grouping the corpus by IPA found them:
 >    *selbständig · selbstständig*, *der Whiskey · der Whisky*, *der Club · der Klub*,
 >    *die Disco · die Disko*, *der CO2-Ausstoß · der CO₂-Ausstoß*, *Herzlich willkommen ·
 >    Herzlich willkommen!*, and *die Dynastie · die Dynastíe*, which is misspelt. Each is
 >    a merge with `ID_MAP` entries. `ipa-shared.test.ts` lists them in `ONE_WORD_TWICE`;
 >    delete a line when its merge lands. · S
-> 2. *Build, tier 4, with the IPA work.* **Five governed cards are transcribed as their
+> 2. ✅ *Done 2026-12-25 (`b0b4194`).* **Five governed cards are transcribed as their
 >    head word alone:** *ein Problem lösen*, *denken an + A*, *warten auf + A*,
 >    *angewiesen sein auf*, *ausrichten auf*. Their IPA is incomplete, not wrong; compose the
 >    rest as *rechnen mit + D* does (`HEAD_WORD_ONLY` in the same test). · XS
-> 3. *Build, tier 1; the Head of German's call.* **Three mass nouns say *nur Singular*
+> 3. *Build, tier 1; the Head of German's call. Looked up again 2026-12-25: Wikidata lists plural forms for* der Sand *and only singular ones for the other two, and says nowhere that there is no plural; a ruling row cannot record one either.* **Three mass nouns say *nur Singular*
 >    against their page:** *der Sand*, *das Aktienkapital*, *das Eigenkapital*. de.wiktionary
 >    lists two plurals for each without comment. Writing them adds a plural drill whose
 >    answer is a sort-plural (*die Sande*); keeping *nur Singular* needs a source that
@@ -307,7 +307,7 @@
 >    - ~~It sends a reflexive verb (*sich verbünden*) down the phrase check.~~ `c875cd9`:
 >      inflected, beside its pronoun. What the gate still refuses is under *Left open by
 >      the A2 run*.
-> 5. ✅ *The matcher's half done 2026-12-25, `63761db`; the card is owed.* **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
+> 5. ✅ *The matcher's half done 2026-12-25, `63761db`; and* angleichen *is a card since then (`979d47b`).* **The matcher gives a particle to the clause's finite verb.** The new *angleichen*
 >    took «Der Film fängt **gleich an**» from *anfangen* and *gleich*, so it waits.
 >    Adverb-homograph stems (*gleich*, *fest*, *frei*, *los*) will recur at scale. · M
 > 6. ~~*Build, tier 1.* **verify-rulings rows for *Präparation* and *Kommerz***~~ ✅ 2026-12-14, `7c9dfaf`: ruled from Wikidata L869016 and L759248; both cards now verify, and writing them waits for tier 4. (no de.wiktionary page),
@@ -346,7 +346,7 @@
 >     gloss had to be reworded around it (CHANGELOG, 2026-12-12, batch 7). Make it
 >     leave the device alone, or flag it rather than guess. Then check the shipped
 >     glosses and examples for a *metre* that means a device. · S
-> 13. *The matcher is ready since 2026-12-25 (`5ffe9f3`: «Kühle Getränke» stays the adjective); the two cards are owed. Until they exist, «Ich leere den Briefkasten» still reads* leer. **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
+> 13. ✅ *Done 2026-12-25: the matcher (`5ffe9f3`) and both cards (`979d47b`).* **No card for *leeren* or *kühlen*,** although *leer* and *kühl* are cards, so
 >     «Ich leere den Briefkasten» is read as *leer*. Adding either verb needs the
 >     check *schrillen* needed: the verb must not take the adjective's forms (*leere*,
 >     *kühle*), and the adjective must not take the verb's. · S
@@ -716,7 +716,7 @@
 >    `attested.ts`, which `corpus:inflections` now shares (its output byte-identical).
 >    *gescholten*, *droschen*, *gor* and *bargen* pass; *schalt* is still refused,
 >    rightly, because the app reads it as *schalten*.
-> 3. ✅ *The rule landed 2026-12-25 (`20b3872`, `63761db`); the four cards are owed.* **A clause-final adverb or circumposition read as a separable particle.** *von zu
+> 3. ✅ *The rule landed 2026-12-25 (`20b3872`, `63761db`), and the four cards with it (`979d47b`).* **A clause-final adverb or circumposition read as a separable particle.** *von zu
 >    Hause aus* resolved to *ausarbeiten* and *mach's gut* to *gutmachen*, so both
 >    cards were held back. Not decidable by the particle alone: *von X aus* is
 >    *ausgehen* in «Ich gehe von einem Erfolg aus». Needs a rule that knows the
@@ -1009,7 +1009,7 @@
 >    download; a stall timer on voice downloads; UI/UX's proposal that locked-screen grades
 >    be confirmed on next unlock, if the device test shows accidental presses. · S–M
 > 4. ~~**The tutor should keep `usage`**~~ Closed 2026-12-12: the tutor is gone.
-> 5. *Build, tier 5. Re-measured 2026-12-14 (`tatoeba-credit.ts`): 2,812 not credited.* **Tatoeba links for 2,725 matched sentences** that ship without one. · S
+> 5. *Build, tier 5. Re-measured 2026-12-25 (`tatoeba-credit.ts`): 2,813 not credited. Bigger than it looks: `provenance.json` holds one link for a card, 1,766 of these cards already cite another sentence, and no script writes the links. It needs a link per example, a script, and a look at what that adds to the detail files.* **Tatoeba links for 2,725 matched sentences** that ship without one. · S
 > 6. *Blocked on VISION* Focus *(Focus and Hören, parked); the preposition drill shipped.* **Drills the Germanist asked for:** principal parts of strong verbs, verb +
 >    preposition + case, and a redraw of `degree` and `cloze`. · M each
 > 7. ~~**`corpus:validate --strict`:** 8 non-plural warnings left.~~ Dead 2026-12-14, stale: `--strict` passes with 0 warnings. · XS
