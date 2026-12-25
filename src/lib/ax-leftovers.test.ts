@@ -60,4 +60,12 @@ describe('nothing on these surfaces runs off the phone at AX3', () => {
     expect(s).toContain('text-[length:min(0.8125rem,16px)]');
     expect(s.match(/tap-hit mt-2/g)).toHaveLength(2);
   });
+
+  // *Appearan/ce* in the card's heading, and *Download the words* ran off the right
+  // edge: a pill's label is one line until the pill may shrink.
+  it('Settings’ headings stop growing before a word breaks, and the download keys wrap', () => {
+    expect(read('src/views/Settings.tsx')).not.toMatch(/break-words text-base/);
+    expect(read('src/views/Settings.tsx')).toContain('text-[length:min(0.9375rem,28px)]');
+    expect(read('src/components/OfflinePack.tsx').match(/<Button [^>]*max-w-full flex-wrap/g)).toHaveLength(3);
+  });
 });

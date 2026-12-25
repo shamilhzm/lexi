@@ -58,15 +58,15 @@ export default function OfflinePack() {
         </div>
       ) : (
         <div className="flex flex-wrap gap-2 items-center">
-          <Button variant={hasWords && !stale ? 'secondary' : 'primary'} onClick={() => { void run({ dictionary: false }); }} disabled={!online}>
+          <Button variant={hasWords && !stale ? 'secondary' : 'primary'} className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: false }); }} disabled={!online}>
             <Download size={15} /> {hasWords ? 'Refresh the words' : 'Download the words'}
             <span className="font-normal">· about 1.5 MB</span>
           </Button>
-          <Button variant="secondary" onClick={() => { void run({ dictionary: true }); }} disabled={!online}>
+          <Button variant="secondary" className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: true }); }} disabled={!online}>
             <Download size={14} className="text-accent" /> {hasDictionary ? 'Refresh the dictionary' : 'Add the dictionary'}
             <span className="font-normal">· about 4.5 MB</span>
           </Button>
-          <Button variant="secondary" onClick={() => { void run({ dictionary: false, voice: true }); }} disabled={!online}>
+          <Button variant="secondary" className="max-w-full flex-wrap" onClick={() => { void run({ dictionary: false, voice: true }); }} disabled={!online}>
             <Download size={14} className="text-accent" /> {hasVoice ? 'Refresh the recordings' : 'Add the recordings'}
             <span className="font-normal">· about {VOICE_MB} MB</span>
           </Button>
