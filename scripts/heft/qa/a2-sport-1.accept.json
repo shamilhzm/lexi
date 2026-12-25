@@ -1,0 +1,260 @@
+{
+ "_rule": "Fixed before the blind test and before drawing, from each card's en and syn. No accepted German answer is the headword of another card (not die Sporthalle, der Coach, das Feld, das Stadion). A picture passes when the tester's first English answer or its German answer names the card's meaning (any inflection; a phrase passes when it contains the term). The article is recorded, not scored. Alternates never count.",
+ "voc:A2:das Tor": {
+  "en": [
+   "goal",
+   "football goal",
+   "soccer goal",
+   "goalpost",
+   "goalposts",
+   "gate"
+  ],
+  "de": [
+   "Tor",
+   "Fußballtor"
+  ]
+ },
+ "voc:A2:das Tennis": {
+  "en": [
+   "tennis"
+  ],
+  "de": [
+   "Tennis"
+  ]
+ },
+ "voc:A2:der Basketball": {
+  "en": [
+   "basketball"
+  ],
+  "de": [
+   "Basketball"
+  ]
+ },
+ "voc:A2:der Volleyball": {
+  "en": [
+   "volleyball"
+  ],
+  "de": [
+   "Volleyball"
+  ]
+ },
+ "voc:A2:der Fußballer": {
+  "en": [
+   "footballer",
+   "football player",
+   "soccer player"
+  ],
+  "de": [
+   "Fußballer",
+   "Fußballerin",
+   "Fußballspieler",
+   "Fußballspielerin",
+   "Kicker",
+   "Kickerin"
+  ]
+ },
+ "voc:A2:der Sportplatz": {
+  "en": [
+   "sports field",
+   "sports ground",
+   "playing field",
+   "sports pitch",
+   "athletics field"
+  ],
+  "de": [
+   "Sportplatz",
+   "Sportfeld"
+  ]
+ },
+ "voc:A2:die Turnhalle": {
+  "en": [
+   "gym",
+   "gymnasium",
+   "sports hall"
+  ],
+  "de": [
+   "Turnhalle"
+  ]
+ },
+ "voc:A2:das Rennen": {
+  "en": [
+   "race",
+   "running race",
+   "racing"
+  ],
+  "de": [
+   "Rennen",
+   "Wettrennen",
+   "Wettlauf"
+  ]
+ },
+ "voc:A2:der Trainer": {
+  "en": [
+   "trainer",
+   "coach",
+   "sports coach"
+  ],
+  "de": [
+   "Trainer",
+   "Trainerin"
+  ]
+ },
+ "voc:A2:der Ski": {
+  "en": [
+   "ski",
+   "skis"
+  ],
+  "de": [
+   "Ski",
+   "Skier",
+   "Schi"
+  ]
+ },
+ "voc:A2:der Skischuh": {
+  "en": [
+   "ski boot",
+   "ski boots"
+  ],
+  "de": [
+   "Skischuh",
+   "Skischuhe",
+   "Skistiefel"
+  ]
+ },
+ "voc:A2:der Snowboarder": {
+  "en": [
+   "snowboarder"
+  ],
+  "de": [
+   "Snowboarder",
+   "Snowboarderin"
+  ]
+ },
+ "voc:A2:der Schlitten": {
+  "en": [
+   "sledge",
+   "sled",
+   "toboggan"
+  ],
+  "de": [
+   "Schlitten",
+   "Rodel",
+   "Rodelschlitten"
+  ]
+ },
+ "voc:A2:die Sporttasche": {
+  "en": [
+   "sports bag",
+   "gym bag"
+  ],
+  "de": [
+   "Sporttasche"
+  ]
+ },
+ "voc:A2:das Klavier": {
+  "en": [
+   "piano",
+   "upright piano"
+  ],
+  "de": [
+   "Klavier",
+   "Piano"
+  ]
+ },
+ "voc:A2:die Gitarre": {
+  "en": [
+   "guitar",
+   "acoustic guitar"
+  ],
+  "de": [
+   "Gitarre"
+  ]
+ },
+ "voc:A2:das Instrument": {
+  "en": [
+   "instrument",
+   "instruments",
+   "musical instrument",
+   "musical instruments"
+  ],
+  "de": [
+   "Instrument",
+   "Instrumente",
+   "Musikinstrument",
+   "Musikinstrumente"
+  ]
+ },
+ "voc:A2:die Band": {
+  "en": [
+   "band",
+   "music band",
+   "rock band"
+  ],
+  "de": [
+   "Band"
+  ]
+ },
+ "voc:A2:das Konzert": {
+  "en": [
+   "concert",
+   "gig"
+  ],
+  "de": [
+   "Konzert"
+  ]
+ },
+ "voc:A2:singen": {
+  "en": [
+   "to sing",
+   "sing",
+   "singing"
+  ],
+  "de": [
+   "singen"
+  ]
+ },
+ "voc:A2:der Musiker": {
+  "en": [
+   "musician"
+  ],
+  "de": [
+   "Musiker",
+   "Musikerin",
+   "Musikant"
+  ]
+ },
+ "voc:A2:der Sportler": {
+  "en": [
+   "athlete",
+   "sportsman",
+   "sportswoman",
+   "sportsperson"
+  ],
+  "de": [
+   "Sportler",
+   "Sportlerin",
+   "Athlet",
+   "Athletin"
+  ]
+ },
+ "voc:A2:das Karussell": {
+  "en": [
+   "carousel",
+   "merry-go-round",
+   "merry go round"
+  ],
+  "de": [
+   "Karussell",
+   "Ringelspiel"
+  ]
+ },
+ "voc:A2:das Riesenrad": {
+  "en": [
+   "Ferris wheel",
+   "big wheel"
+  ],
+  "de": [
+   "Riesenrad"
+  ]
+ }
+}

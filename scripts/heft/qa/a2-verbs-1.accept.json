@@ -1,0 +1,335 @@
+{
+ "_rule": "Fixed before drawing, from each card's en and syn, with plain variants only (plural, article, -ing form, US/UK spelling). A German answer that is another card's headword (sprechen, schreien, anhalten, halt, staubsaugen, herum, hinauf, hinunter, Ball, Sirene) is left out. A picture passes when the tester's first English answer or its German answer names the card's meaning. The article is recorded, not scored. Alternates never count.",
+ "voc:A2:reden": {
+  "en": [
+   "talk",
+   "talking",
+   "to talk",
+   "speak",
+   "speaking",
+   "to speak"
+  ],
+  "de": [
+   "reden",
+   "Reden",
+   "miteinander reden"
+  ]
+ },
+ "voc:A2:rufen": {
+  "en": [
+   "call out",
+   "calling out",
+   "to call out",
+   "call",
+   "calling",
+   "shout",
+   "shouting",
+   "to shout",
+   "cry out"
+  ],
+  "de": [
+   "rufen",
+   "Rufen"
+  ]
+ },
+ "voc:A2:sich streiten": {
+  "en": [
+   "argue",
+   "arguing",
+   "to argue",
+   "argument",
+   "quarrel",
+   "quarrelling",
+   "quarreling",
+   "to quarrel"
+  ],
+  "de": [
+   "sich streiten",
+   "streiten",
+   "sich zanken",
+   "zanken"
+  ]
+ },
+ "voc:A2:sich beeilen": {
+  "en": [
+   "hurry",
+   "hurrying",
+   "to hurry",
+   "be in a hurry",
+   "in a hurry",
+   "hurry up"
+  ],
+  "de": [
+   "sich beeilen",
+   "beeilen",
+   "Beeilung"
+  ]
+ },
+ "voc:A2:verstecken": {
+  "en": [
+   "hide",
+   "hiding",
+   "to hide"
+  ],
+  "de": [
+   "verstecken",
+   "sich verstecken"
+  ]
+ },
+ "voc:A2:stoppen": {
+  "en": [
+   "stop",
+   "stopping",
+   "to stop"
+  ],
+  "de": [
+   "stoppen",
+   "Stopp",
+   "Stop"
+  ]
+ },
+ "voc:A2:brechen": {
+  "en": [
+   "break",
+   "breaking",
+   "to break"
+  ],
+  "de": [
+   "brechen"
+  ]
+ },
+ "voc:A2:aufheben": {
+  "en": [
+   "pick up",
+   "picking up",
+   "to pick up"
+  ],
+  "de": [
+   "aufheben",
+   "aufsammeln",
+   "auflesen",
+   "etwas aufheben"
+  ]
+ },
+ "voc:A2:rollen": {
+  "en": [
+   "roll",
+   "rolling",
+   "to roll"
+  ],
+  "de": [
+   "rollen",
+   "Rollen"
+  ]
+ },
+ "voc:A2:tauschen": {
+  "en": [
+   "trade",
+   "trading",
+   "to trade",
+   "exchange",
+   "exchanging",
+   "to exchange",
+   "swap",
+   "swapping",
+   "to swap",
+   "barter",
+   "bartering"
+  ],
+  "de": [
+   "tauschen",
+   "Tauschen",
+   "Tausch"
+  ]
+ },
+ "voc:A2:gießen": {
+  "en": [
+   "water",
+   "watering",
+   "to water",
+   "water plants",
+   "watering plants",
+   "pour",
+   "pouring",
+   "to pour"
+  ],
+  "de": [
+   "gießen",
+   "Blumen gießen",
+   "Gießen"
+  ]
+ },
+ "voc:A2:saugen": {
+  "en": [
+   "vacuum",
+   "vacuuming",
+   "to vacuum",
+   "hoover",
+   "hoovering"
+  ],
+  "de": [
+   "saugen"
+  ]
+ },
+ "voc:A2:verliebt": {
+  "en": [
+   "in love",
+   "being in love",
+   "lovestruck",
+   "love-struck",
+   "enamoured",
+   "enamored"
+  ],
+  "de": [
+   "verliebt",
+   "Verliebtsein",
+   "verliebt sein"
+  ]
+ },
+ "voc:A2:romantisch": {
+  "en": [
+   "romantic"
+  ],
+  "de": [
+   "romantisch"
+  ]
+ },
+ "voc:A2:der Spaziergang": {
+  "en": [
+   "walk",
+   "a walk",
+   "stroll",
+   "a stroll",
+   "going for a walk"
+  ],
+  "de": [
+   "Spaziergang"
+  ]
+ },
+ "voc:A2:das Fundbüro": {
+  "en": [
+   "lost-and-found office",
+   "lost and found office",
+   "lost and found",
+   "lost property office",
+   "lost property"
+  ],
+  "de": [
+   "Fundbüro",
+   "Fundamt"
+  ]
+ },
+ "voc:A2:gegenüber": {
+  "en": [
+   "opposite",
+   "across from",
+   "vis-à-vis"
+  ],
+  "de": [
+   "gegenüber",
+   "vis-à-vis"
+  ]
+ },
+ "voc:A2:entlang": {
+  "en": [
+   "along"
+  ],
+  "de": [
+   "entlang"
+  ]
+ },
+ "voc:A2:um": {
+  "en": [
+   "around",
+   "round"
+  ],
+  "de": [
+   "um",
+   "um das Haus",
+   "um ... herum"
+  ]
+ },
+ "voc:A2:rauf": {
+  "en": [
+   "up",
+   "upstairs",
+   "up the stairs",
+   "going up"
+  ],
+  "de": [
+   "rauf",
+   "herauf",
+   "nach oben"
+  ]
+ },
+ "voc:A2:runter": {
+  "en": [
+   "down",
+   "downstairs",
+   "down the stairs",
+   "going down"
+  ],
+  "de": [
+   "runter",
+   "herunter",
+   "herab",
+   "hinab",
+   "nach unten"
+  ]
+ },
+ "voc:A2:das Kreuz": {
+  "en": [
+   "cross",
+   "a cross"
+  ],
+  "de": [
+   "Kreuz"
+  ]
+ },
+ "voc:A2:der Kreis": {
+  "en": [
+   "circle",
+   "a circle"
+  ],
+  "de": [
+   "Kreis"
+  ]
+ },
+ "voc:A2:die Kugel": {
+  "en": [
+   "ball",
+   "a ball",
+   "solid ball",
+   "sphere",
+   "a sphere",
+   "orb"
+  ],
+  "de": [
+   "Kugel"
+  ]
+ },
+ "voc:A2:die Rolle": {
+  "en": [
+   "roll",
+   "a roll",
+   "paper roll",
+   "roll of paper",
+   "reel",
+   "spool"
+  ],
+  "de": [
+   "Rolle",
+   "Papierrolle"
+  ]
+ },
+ "voc:A2:der Alarm": {
+  "en": [
+   "alarm",
+   "alert",
+   "an alarm"
+  ],
+  "de": [
+   "Alarm"
+  ]
+ }
+}
