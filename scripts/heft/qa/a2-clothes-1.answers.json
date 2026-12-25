@@ -8,6 +8,7 @@
   "1f0ee835e7": "voc:A2:der Schlafanzug",
   "43e464ec3e": "voc:A2:der Schmuck",
   "46b1afb25a": "voc:A1:die Brille",
+  "4d7d11d6c1": "voc:A2:gestreift",
   "4f2e70ee82": "voc:A2:die Lederjacke",
   "5c65c09175": "voc:A1:die Jacke",
   "5c72c3a859": "voc:A1:das Kleid",
@@ -29,7 +30,8 @@
   "c4237e2ee4": "voc:A2:die Sonnenbrille",
   "c860a43bcb": "voc:A2:der Ohrring",
   "d07a67dfb9": "voc:A2:der Hausschuh",
-  "e96d1d6884": "voc:A2:die Unterhose"
+  "e96d1d6884": "voc:A2:die Unterhose",
+  "fa247f25ee": "voc:A2:kariert"
  },
  "rounds": [
   {
@@ -402,6 +404,59 @@
       "B": "sunglasses (die Sonnenbrille)",
       "confidence": "sure",
       "why": "B has tinted lenses and a sun above it, while A has clear lenses."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "4d7d11d6c1": {
+     "en": "striped",
+     "alt": [
+      "stripes",
+      "clothes"
+     ],
+     "de": "gestreift"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b2",
+   "model": "sonnet",
+   "replies": {
+    "fa247f25ee": {
+     "en": "checked",
+     "alt": [
+      "plaid",
+      "gingham pattern"
+     ],
+     "de": "kariert"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "4d7d11d6c1",
+     "B": "fa247f25ee",
+     "reply": {
+      "A": "striped (gestreift)",
+      "B": "checked (pattern) (kariert)",
+      "confidence": "sure",
+      "why": "Picture A shows items with parallel stripes, while picture B shows items with a crossing check pattern."
      }
     }
    }

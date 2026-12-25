@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from pilot.answers.json and pilot.accept.json. Do not edit by hand. -->
 
-24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 3 of them on a later drawing
+24 drawn · **22 passed** · 0 failed · 2 untested · 0 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -13,9 +13,9 @@ words given, and pass only if told apart with the drawings that ship.
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
 | ✓ | der Mantel | coat · der Mantel | ✓ | 1 | die Jacke ✓ sure | camel 100% | 1074 |
-| ✓ | die Jacke | jacket · die Jacke | ✓ | 1 | der Mantel ✓ sure | leaf 100% | 1599 |
+| ✓ | die Jacke | jacket · die Jacke | ✓ | 1 | die Lederjacke ✓ sure; der Mantel ✓ sure | leaf 100% | 1599 |
 | ✓ | die Tasse | cup · die Tasse | ✓ | 2 | der Kaffee ✓ sure; das Glas ✓ sure | sky 62% | 694 |
-| ✓ | das Glas | glass · das Glas | ✓ | 2 | leer ✓ fairly sure; das Wasser ✓ sure; die Tasse ✓ sure; anstoßen ✓ sure | sky 55% | 478 |
+| … | das Glas | glass · das Glas | ✓ | 2 | leer ✓ fairly sure; das Wasser ✓ sure; die Tasse ✓ sure; anstoßen ✓ sure | sky 55% | 478 |
 | ✓ | das Brötchen | bread roll · das Brötchen | ✓ | 2 | das Brot ✓ sure | camel 83% | 1527 |
 | ✓ | der Stuhl | chair · der Stuhl | ✓ | 1 | der Sessel ✓ sure; sitzen ✓ sure; die Gartenmöbel ✓ sure | brown 88% | 1037 |
 | ✓ | der Sessel | armchair · der Sessel | ✓ | 1 | gemütlich ✓ sure; das Sofa ✓ sure; der Stuhl ✓ sure | coral 93% | 2043 |
@@ -27,7 +27,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Küche | kitchen · die Küche | ✓ | 1 | – | graphite 65% | 1454 |
 | ✓ | der Lehrer | teacher · der Lehrer | ✓ | 1 | die Lehrerin ✓ fairly sure; der Schüler ✓ sure | leaf 67% | 2856 |
 | ✓ | die Lehrerin | teacher · die Lehrerin | ✓ | 1 | der Lehrer ✓ fairly sure | leaf 67% | 2956 |
-| ✓ | der Koch | cook (chef) · der Koch | ✓ | 1 | kochen ✓ fairly sure; kochen ✓ fairly sure; der Bäcker ✓ sure | camel 41% | 2720 |
+| … | der Koch | cook (chef) · der Koch | ✓ | 1 | kochen ✓ fairly sure; kochen ✓ fairly sure; der Bäcker ✓ sure | camel 41% | 2720 |
 | ✓ | gehen | to walk · gehen | – | 1 | laufen ✓ sure | leaf 57% | 1820 |
 | ✓ | laufen | to run · laufen | – | 1 | springen ✓ sure; gehen ✓ sure; wandern (Freizeit) ✓ sure | coral 51% | 1619 |
 | ✓ | schlafen | sleep · schlafen | – | 1 | träumen ✓ sure; krank ✓ sure; krank ✓ sure; das Bett ✓ sure; liegen ✓ fairly sure; aufstehen ✓ sure; aufstehen ✓ sure | sky 56% | 2025 |
@@ -36,6 +36,11 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | nass | wet · nass | – | 1 | neu ✓ sure; voll ✓ fairly sure | coral 63% | 2451 |
 | ✓ | kalt | cold · kalt | – | 1 | heiß ✓ sure | sky 70% | 3808 |
 | ✓ | kaputt | broken · kaputt | – | 1 | alt ✓ fairly sure; reparieren ✓ sure | graphite 63% | 1861 |
+
+## Open
+
+- **das Glas** (untested): test it beside das Eis.
+- **der Koch** (untested): test it beside die Köchin.
 
 ## Redrawn after a blind failure
 

@@ -299,49 +299,57 @@ function chords(p: Pt[], at: number, axis: 0 | 1): [number, number][] {
 }
 
 // ====================================================================================
-// Patterns: one shirt, two cloths.
+// Patterns. One garment is named as the garment, so each pattern is shown on three
+// different things in the same pencil: what they share is the word.
 
-const SHIRT = 'M96 24 C86 30 68 32 58 42 C44 72 34 112 30 158 L58 162 C62 132 66 104 74 82 C76 112 74 146 72 180 C100 186 140 186 168 180 C166 146 164 112 166 82 C174 104 178 132 182 162 L210 158 C206 112 196 72 182 42 C172 32 154 30 144 24 C134 30 106 30 96 24 Z';
-const shirtInk = () => [
-  path(SHIRT),
-  path('M96 24 L100 48 L120 36 L140 48 L144 24 C130 32 110 32 96 24 Z', { fill: 'paper' }),
-  path('M120 36 V183', thin(2)), ...[60, 86, 112, 138, 164].map((y) => circle(120, y, 3, { fill: 'paper', 'stroke-width': 1.8 })),
-  path('M31 146 L59 150 M209 146 L181 150 M74 82 C74 72 72 62 68 54 M166 82 C166 72 168 62 172 54', thin(1.8)),
-].join('');
-/** Bands `w` wide along x = const (axis 0) or y = const (axis 1), filling the shirt. */
-function bands(axis: 0 | 1, starts: number[], w: number, color: string): string {
-  const p = poly(SHIRT); let out = '';
+/** Bands `w` wide along x = const (axis 0) or y = const (axis 1), filling a shape. */
+function bands(shape: string, axis: 0 | 1, starts: number[], w: number, color: string): string {
+  const p = poly(shape); let out = '';
   for (const s of starts) {
     for (let k = 0; k < w; k += 4) {
       const at = s + k + 2;
       for (const [a, b] of chords(p, at, axis)) {
-        if (b - a < 4) continue;
+        if (b - a < 5) continue;
         out += axis === 0 ? d`M${at} ${a + 2} V${b - 2} ` : d`M${a + 2} ${at} H${b - 2} `;
       }
     }
   }
-  return line(out.trim(), color, 5);
+  return out ? line(out.trim(), color, 5) : '';
 }
+const every = (from: number, to: number, step: number) => Array.from({ length: Math.floor((to - from) / step) + 1 }, (_, i) => from + i * step);
+
+const TEE = 'M50 20 L14 44 L30 72 L46 64 V124 C70 129 104 129 128 124 V64 L144 72 L160 44 L124 20 L106 18 C102 34 72 34 68 18 Z';
 
 {
-  // Striped: broad upright stripes, body and sleeves.
+  // Striped: a T-shirt, a sock and a long scarf in the same stripes.
+  const SOCK = 'M178 18 H216 V84 C216 110 202 124 188 134 C176 144 156 140 156 124 C156 112 170 108 176 100 C180 94 178 88 178 80 Z';
+  const SCARF = 'M30 142 C68 130 108 156 150 146 C172 140 194 140 210 144 L212 174 C194 170 172 172 152 176 C110 186 70 162 32 172 Z';
   draw('gestreift', picture(
-    pencil(bands(0, [40, 64, 88, 112, 136, 160, 184], 10, P.leaf)),
-    pen(shirtInk()),
+    pencil(bands(TEE, 1, every(30, 110, 20), 10, P.leaf), bands(SOCK, 1, every(30, 110, 20), 10, P.leaf), bands(SCARF, 0, every(40, 190, 24), 12, P.leaf)),
+    pen(path(TEE), path('M68 18 C72 28 102 28 106 18 M22 40 L37 68 M152 40 L137 68', thin(1.8))),
+    pen(path(SOCK), path('M178 28 H216 M158 118 C170 120 174 130 172 139', thin(1.8))),
+    pen(path(SCARF), path('M30 147 L18 146 M31 154 L18 155 M31 160 L19 163 M32 167 L20 171 M210 149 L224 148 M211 156 L224 157 M211 163 L224 165 M212 170 L223 173', thin(2))),
   ));
 }
 
 {
-  // Checked: bands both ways, darker where they cross.
-  const xs = [64, 96, 136, 168, 196, 36]; const ys = [56, 92, 128, 164];
-  const p = poly(SHIRT);
-  let cross = '';
-  for (const x of xs) for (const y of ys) {
-    for (const [a, b] of chords(p, x + 6, 0)) if (y > a && y + 12 < b) cross += rect(x, y, 12, 12, { fill: P.brick });
-  }
+  // Checked: a shirt, a cushion and a flat cap in the same check.
+  const CUSHION = 'M162 50 C178 60 210 60 232 52 C222 76 222 122 233 152 C210 142 186 144 160 156 C170 128 170 80 162 50 Z';
+  const CAP = 'M26 178 C22 154 48 140 78 140 C108 140 128 156 138 170 C152 172 158 180 152 184 C136 188 116 184 106 178 C80 176 52 182 26 178 Z';
+  const check = (shape: string, xs: number[], ys: number[]) => {
+    const p = poly(shape); let cross = '';
+    for (const x of xs) for (const y of ys) {
+      const inside = (at: number) => chords(p, at, 0).some(([a, b]) => y > a + 1 && y + 10 < b - 1);
+      if (inside(x + 1) && inside(x + 9)) cross += rect(x, y, 10, 10, { fill: P.brick });
+    }
+    return bands(shape, 0, xs, 10, P.coral) + bands(shape, 1, ys, 10, P.coral) + cross;
+  };
   draw('kariert', picture(
-    pencil(bands(0, xs, 12, P.coral), bands(1, ys, 12, P.coral), cross),
-    pen(shirtInk()),
+    pencil(check(TEE, every(34, 134, 24), every(34, 106, 24)), check(CUSHION, every(176, 218, 24), every(68, 140, 24)), check(CAP, every(40, 136, 22), every(152, 174, 20))),
+    pen(path(TEE), path('M68 18 L72 40 L87 28 L102 40 L106 18 C98 28 76 28 68 18 M87 28 V126 M22 40 L37 68 M152 40 L137 68', thin(1.8)),
+      ...[46, 66, 86, 106].map((y) => circle(87, y, 2.6, { fill: 'paper', 'stroke-width': 1.8 }))),
+    pen(path(CUSHION), path('M170 62 C184 68 208 68 222 63 M170 144 C186 137 210 137 224 143', thin())),
+    pen(path(CAP), path('M106 178 C108 166 124 166 138 170 M74 140 C74 134 86 134 86 140', thin(2.2))),
   ));
 }
 

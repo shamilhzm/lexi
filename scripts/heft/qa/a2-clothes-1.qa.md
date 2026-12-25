@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-clothes-1.answers.json and a2-clothes-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **22 passed** · 2 failed · 0 untested · 0 skipped
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -25,8 +25,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | das Nachthemd | nightgown · das Nachthemd | ✓ | 1 | das Kleid ✓ sure | coral 93% | 2214 |
 | ✓ | die Unterhose | underpants · die Unterhose | ✓ | 1 | die Badehose ✓ sure | graphite 92% | 959 |
 | ✓ | die Badehose | swimming trunks · die Badehose | ✓ | 1 | die Unterhose ✓ sure | coral 76% | 1705 |
-| ✗ | gestreift | shirt · das Hemd | – | 1 | kariert ✓ sure | leaf 100% | 1272 |
-| ✗ | kariert | shirt · das Hemd | – | 1 | gestreift ✓ sure | coral 89% | 2504 |
+| ✓ | gestreift | striped · gestreift | – | 2 | kariert ✓ sure | leaf 100% | 1688 |
+| ✓ | kariert | checked · kariert | – | 2 | gestreift ✓ sure | coral 90% | 3941 |
 | ✓ | das Dirndl | dirndl · das Dirndl | ✓ | 1 | die Tracht ✓ sure | leaf 53% | 1606 |
 | ✓ | die Tracht | traditional costume · die Tracht | ✓ | 1 | das Dirndl ✓ sure | leaf 44% | 2822 |
 | ✓ | das Kostüm | costume · das Kostüm | ✓ | 1 | die Maske ✓ sure | sky 51% | 2583 |
@@ -37,10 +37,10 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Kette | necklace · die Halskette | ✓ | 1 | der Schmuck ✓ sure | graphite 73% | 4213 |
 | ✓ | der Schmuck | jewellery · der Schmuck | ✓ | 1 | die Kette ✓ sure | brick 84% | 2209 |
 
-## Open
+## Redrawn after a blind failure
 
-- **gestreift** (failed): redraw it.
-- **kariert** (failed): redraw it.
+- **gestreift**: round 1, drawing 8f3d381967: “shirt” · das Hemd ✗ → round 2, drawing 4d7d11d6c1: “striped” · gestreift ✓.
+- **kariert**: round 1, drawing a2027bdc2d: “shirt” · das Hemd ✗ → round 2, drawing fa247f25ee: “checked” · kariert ✓.
 
 ## Skipped
 

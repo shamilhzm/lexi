@@ -57,6 +57,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Lederjacke",
+     "round": 1,
+     "sha": "5c65c09175",
+     "withSha": "4f2e70ee82",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brown biker jacket with lapels and a belt, while B is a plain zip jacket."
+    },
+    {
      "with": "voc:A1:der Mantel",
      "round": 1,
      "sha": "5c65c09175",
@@ -133,7 +142,7 @@
    "note": "Round 1 named the cup of coffee with steam \"coffee\". Redrawn empty, the spoon on its saucer, so the vessel is the subject."
   },
   "voc:A1:das Glas": {
-   "status": "passed",
+   "status": "untested",
    "sha": "95d6e86c12",
    "bytes": 478,
    "pencil": "sky",
@@ -213,7 +222,8 @@
      "why": "A shows two hands clinking glasses; B is a single plain drinking glass."
     }
    ],
-   "note": "Round 1 named the tumbler of bubbly water \"water\". Redrawn empty: a tinted base and light down its side."
+   "note": "Round 1 named the tumbler of bubbly water \"water\". Redrawn empty: a tinted base and light down its side.",
+   "todo": "test it beside das Eis"
   },
   "voc:A1:das Brötchen": {
    "status": "passed",
@@ -646,7 +656,7 @@
    ]
   },
   "voc:A1:der Koch": {
-   "status": "passed",
+   "status": "untested",
    "sha": "e3e9e1d305",
    "bytes": 2720,
    "pencil": "camel",
@@ -695,7 +705,8 @@
      "why": "A: baker with oven and bread loaf; B: chef in a tall toque stirring a pot"
     }
    ],
-   "note": "His shoes showed under the counter; the legs now end behind it."
+   "note": "His shoes showed under the counter; the legs now end behind it.",
+   "todo": "test it beside die Köchin"
   },
   "voc:A1:gehen": {
    "status": "passed",

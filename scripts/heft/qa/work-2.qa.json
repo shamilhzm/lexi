@@ -719,7 +719,7 @@
    ]
   },
   "voc:A1:der Bäcker": {
-   "status": "passed",
+   "status": "untested",
    "sha": "bd9f8b8a19",
    "bytes": 2406,
    "pencil": "brick",
@@ -767,10 +767,11 @@
      "confidence": "sure",
      "why": "A: person at a bread oven; B: loaf with a slice on a board"
     }
-   ]
+   ],
+   "todo": "test it beside der Konditor"
   },
   "voc:A1:die Kellnerin": {
-   "status": "passed",
+   "status": "untested",
    "sha": "0237ee49e4",
    "bytes": 2499,
    "pencil": "coral",
@@ -809,10 +810,11 @@
      "confidence": "sure",
      "why": "A: person with an apron carrying a tray of drinks; B: foamy beer mug"
     }
-   ]
+   ],
+   "todo": "test it beside der Kellner"
   },
   "voc:A1:der Kassierer": {
-   "status": "passed",
+   "status": "untested",
    "sha": "3befd7ebcc",
    "bytes": 2588,
    "pencil": "sky",
@@ -851,7 +853,8 @@
      "confidence": "sure",
      "why": "A is a person behind a checkout counter; B is shelves of goods with a shopping cart."
     }
-   ]
+   ],
+   "todo": "test it beside die Kassiererin"
   },
   "voc:A1:der Schüler": {
    "status": "passed",
@@ -1100,7 +1103,7 @@
    ]
   },
   "voc:A1:die Gartenmöbel": {
-   "status": "passed",
+   "status": "untested",
    "sha": "4c047a6db3",
    "bytes": 1072,
    "pencil": "leaf",
@@ -1148,7 +1151,8 @@
      "confidence": "sure",
      "why": "A: outdoor table set with parasol; B: a single chair"
     }
-   ]
+   ],
+   "todo": "test it beside der Biergarten"
   }
  }
 }

@@ -427,9 +427,9 @@
    ]
   },
   "voc:A2:gestreift": {
-   "status": "failed",
-   "sha": "8f3d381967",
-   "bytes": 1272,
+   "status": "passed",
+   "sha": "4d7d11d6c1",
+   "bytes": 1688,
    "pencil": "leaf",
    "share": 1,
    "tries": [
@@ -445,6 +445,19 @@
      "de": "das Hemd",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "4d7d11d6c1",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "striped",
+     "alt": [
+      "stripes",
+      "clothes"
+     ],
+     "de": "gestreift",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -456,16 +469,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has vertical stripes and B has a crossing check pattern."
+    },
+    {
+     "with": "voc:A2:kariert",
+     "round": 2,
+     "sha": "4d7d11d6c1",
+     "withSha": "fa247f25ee",
+     "pass": true,
+     "confidence": "sure",
+     "why": "Picture A shows items with parallel stripes, while picture B shows items with a crossing check pattern."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:kariert": {
-   "status": "failed",
-   "sha": "a2027bdc2d",
-   "bytes": 2504,
+   "status": "passed",
+   "sha": "fa247f25ee",
+   "bytes": 3941,
    "pencil": "coral",
-   "share": 0.89,
+   "share": 0.9,
    "tries": [
     {
      "sha": "a2027bdc2d",
@@ -479,6 +500,19 @@
      "de": "das Hemd",
      "pass": false,
      "article": "das"
+    },
+    {
+     "sha": "fa247f25ee",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "checked",
+     "alt": [
+      "plaid",
+      "gingham pattern"
+     ],
+     "de": "kariert",
+     "pass": true,
+     "article": null
     }
    ],
    "pairs": [
@@ -490,9 +524,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has vertical stripes and B has a crossing check pattern."
+    },
+    {
+     "with": "voc:A2:gestreift",
+     "round": 2,
+     "sha": "fa247f25ee",
+     "withSha": "4d7d11d6c1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "Picture A shows items with parallel stripes, while picture B shows items with a crossing check pattern."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:das Dirndl": {
    "status": "passed",

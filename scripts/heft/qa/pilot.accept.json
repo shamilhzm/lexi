@@ -13,7 +13,7 @@
   "voc:A1:das Fahrrad": { "en": ["bicycle", "bike"], "de": ["Fahrrad", "Rad", "Velo"] },
   "voc:A1:der Lehrer": { "en": ["teacher"], "de": ["Lehrer", "Lehrkraft"] },
   "voc:A1:die Lehrerin": { "en": ["teacher"], "de": ["Lehrerin", "Lehrkraft"] },
-  "voc:A1:der Koch": { "en": ["cook", "chef"], "de": ["Koch", "Köchin", "Küchenchef"] },
+  "voc:A1:der Koch": { "en": ["cook", "chef"], "de": ["Koch", "Küchenchef"] },
   "voc:A1:der Bahnhof": { "en": ["train station", "railway station", "station", "rail station"], "de": ["Bahnhof", "Hauptbahnhof", "Bahnhofshalle"] },
   "voc:A1:die Küche": { "en": ["kitchen"], "de": ["Küche"] },
   "voc:A1:gehen": { "en": ["walk", "go", "stroll"], "de": ["gehen", "spazieren"] },

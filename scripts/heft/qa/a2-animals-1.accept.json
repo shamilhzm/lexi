@@ -20,7 +20,7 @@
   "voc:A2:das Tierheim": {"en": ["animal shelter", "shelter", "animal home"], "de": ["Tierheim"]},
   "voc:A2:der Zoo": {"en": ["zoo"], "de": ["Zoo", "Tiergarten", "Tierpark"]},
   "voc:A2:der Tierarzt": {"en": ["veterinarian", "vet"], "de": ["Tierarzt", "Tierärztin", "Tierdoktor", "Tiermediziner", "Veterinär"]},
-  "voc:A2:der Bauernhof": {"en": ["farm", "farmyard", "farmstead"], "de": ["Bauernhof", "Hof"]},
+  "voc:A2:der Bauernhof": {"en": ["farm", "farmyard", "farmstead"], "de": ["Bauernhof"]},
   "voc:A2:die Pflanze": {"en": ["plant", "houseplant", "potted plant"], "de": ["Pflanze", "Zimmerpflanze", "Topfpflanze"]},
   "voc:A2:das Gras": {"en": ["grass"], "de": ["Gras"]},
   "voc:A2:die Sonnenblume": {"en": ["sunflower"], "de": ["Sonnenblume"]}
