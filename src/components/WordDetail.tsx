@@ -14,7 +14,7 @@
 import { useEffect, useState } from 'react';
 import { Bookmark, GraduationCap } from 'lucide-react';
 import Layer from './Layer.tsx';
-import { loadDetailFor } from '../data/detail.ts';
+import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
 import { valencyOf, valencyLabel } from '../lib/valency.ts';
 import { FOCUS } from '../lib/focus.ts';
 import { familyOf } from '../lib/family.ts';
@@ -85,9 +85,9 @@ export function WordEntry({ word, onPractise, stack = false }: {
         <Heft id={word.id} width="clamp(120px, calc((100dvh - 444px) * 1.2), 180px)" px={180} className="mb-2" caption="AI-drawn" />
         <GenderTerm term={word.term} gender={word.gender} swash fit stack={stack}
           className="headword hw-entry font-bold leading-tight" />
-        {word.ipa && (
+        {(word.ipa || !detailLoadedFor(word.level)) && (
           <p className="mt-3 flex items-center justify-center">
-            <Hear id={word.id} term={word.term} ipa={word.ipa} />
+            <Hear id={word.id} term={word.term} ipa={word.ipa} pending />
           </p>
         )}
         <p className="mt-3.5 text-lg leading-snug">

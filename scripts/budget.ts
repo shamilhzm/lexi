@@ -52,6 +52,12 @@
 // counted as they ship, because an MP3 does not compress. The ceilings hold a clip to what
 // a slow connection brings in a moment, and a level to what a phone can keep. Neither
 // belongs in the worker's install list.
+//
+// **The IPA out of the boot (2026-12-25).** The pack 469.8 → 359.8 KB, the boot set 794.3 →
+// 684.7, with no ceiling moved (src/data/pack.ts). The IPA rides in `data/detail/`, which
+// had no line here, so weight moved out of the boot could have piled up unseen: it has one
+// now. The largest, C1, measured 415 KB that day; a card costs its level about 110 bytes,
+// and the ceiling is C1 with all of the ~3,750 cards still to come in Phase 1.
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
@@ -64,6 +70,7 @@ const BUDGET = {
   lazyChunk: 64 * KB,     // any other script (the Anthropic SDK chunk is ~50)
   cards: 480 * KB,        // data/cards.pack.json (cards.json until 2026-11-23) — grows with the corpus
   boot: 860 * KB,         // entry + css + cards + sectors + freq: everything before first paint (820 until 2026-11-19)
+  detailLevel: 832 * KB,  // data/detail/<level>.json, lazy: one level's IPA, definitions and examples
   heftLevel: 320 * KB,    // data/heft/<level>.json, lazy: one level's pictures
   voiceLevel: 64 * KB,    // data/voice/<level>.json, lazy: who says which word
   voiceClip: 16 * KB,     // the largest recording, on a press
@@ -99,6 +106,9 @@ const cards = gz(join(DIST, 'data', 'cards.pack.json'));
 rows.push({ what: 'data/cards.pack.json', size: cards, limit: BUDGET.cards });
 boot += cards + gz(join(DIST, 'data', 'sectors.json')) + gz(join(DIST, 'data', 'freq.json'));
 rows.push({ what: 'boot set (before first paint)', size: boot, limit: BUDGET.boot });
+for (const f of readdirSync(join(DIST, 'data', 'detail')).filter((x) => /^[A-C][12]\.json$/.test(x))) {
+  rows.push({ what: `data/detail/${f}`, size: gz(join(DIST, 'data', 'detail', f)), limit: BUDGET.detailLevel });
+}
 const heftDir = join(DIST, 'data', 'heft');
 for (const f of existsSync(heftDir) ? readdirSync(heftDir).filter((x) => /^[A-C][12]\.json$/.test(x)) : []) {
   rows.push({ what: `data/heft/${f}`, size: gz(join(heftDir, f)), limit: BUDGET.heftLevel });

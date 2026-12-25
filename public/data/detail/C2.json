@@ -30,6 +30,7 @@
     "def": "A small, formal set of verbs takes a genitive object: gedenken (commemorate) — wir gedenken der Opfer; bedürfen (require) — es bedarf großer Geduld; sich rühmen, sich schämen, sich bemächtigen, sich entledigen; and jn. + gen. anklagen / beschuldigen / verdächtigen — man klagte ihn des Betrugs an. They belong to written, elevated register; everyday German often substitutes (brauchen for bedürfen, denken an for gedenken)."
   },
   "voc:C2:Einzug halten": {
+    "ipa": "ˈaɪ̯nt͡suːk ˈhaltn̩",
     "def": "To become established and start to spread.",
     "ex": [
       {
@@ -45,6 +46,7 @@
     ]
   },
   "voc:C2:Tomaten auf den Augen haben": {
+    "ipa": "toˈmaːtn̩ aʊ̯f deːn ˈʔaʊ̯ɡn̩ ˈhaːbn̩",
     "def": "To fail to see something plainly in front of one.",
     "ex": [
       {
@@ -60,6 +62,7 @@
     ]
   },
   "voc:C2:abklappern": {
+    "ipa": "ˈapˌklapɐn",
     "ex": [
       {
         "de": "Wir haben alle Geschäfte in der Stadt abgeklappert.",
@@ -74,6 +77,7 @@
     ]
   },
   "voc:C2:absehen": {
+    "ipa": "ˈapzeːən",
     "def": "To predict something; also to choose not to do something.",
     "ex": [
       {
@@ -89,6 +93,7 @@
     ]
   },
   "voc:C2:abtönen": {
+    "ipa": "ˈaptøːnən",
     "def": "To adjust a colour or a meaning by a subtle degree.",
     "ex": [
       {
@@ -104,6 +109,7 @@
     ]
   },
   "voc:C2:ahnden": {
+    "ipa": "ˈaːndn̩",
     "def": "To punish an offence officially.",
     "ex": [
       {
@@ -119,6 +125,7 @@
     ]
   },
   "voc:C2:ambivalent": {
+    "ipa": "ambivaˈlɛnt",
     "def": "Having mixed or contradictory feelings about something.",
     "ex": [
       {
@@ -134,6 +141,7 @@
     ]
   },
   "voc:C2:anfechtbar": {
+    "ipa": "ˈanˌfɛçtbaːɐ̯",
     "ex": [
       {
         "de": "Der Vertrag ist wegen eines Irrtums anfechtbar.",
@@ -148,6 +156,7 @@
     ]
   },
   "voc:C2:anhängig": {
+    "ipa": "ˈanhɛŋɪç",
     "ex": [
       {
         "de": "Das Verfahren ist noch anhängig.",
@@ -162,6 +171,7 @@
     ]
   },
   "voc:C2:antizipieren": {
+    "ipa": "antit͡siˈpiːʁən",
     "def": "To foresee and act in advance of something.",
     "ex": [
       {
@@ -177,6 +187,7 @@
     ]
   },
   "voc:C2:auf dem Holzweg sein": {
+    "ipa": "aʊ̯f deːm ˈhɔlt͡sveːk zaɪ̯n",
     "def": "To be following a mistaken line of thought.",
     "ex": [
       {
@@ -192,6 +203,7 @@
     ]
   },
   "voc:C2:aus dem Nähkästchen plaudern": {
+    "ipa": "aʊ̯s deːm ˈnɛːkɛstçən ˈplaʊ̯dɐn",
     "def": "To share private details or inside gossip.",
     "ex": [
       {
@@ -207,6 +219,7 @@
     ]
   },
   "voc:C2:bannen": {
+    "ipa": "ˈbanən",
     "ex": [
       {
         "de": "Die Gefahr ist noch nicht gebannt.",
@@ -221,6 +234,7 @@
     ]
   },
   "voc:C2:begriffsstutzig": {
+    "ipa": "bəˈɡʁɪfsˌʃtʊt͡sɪç",
     "ex": [
       {
         "de": "Sorry, heute bin ich etwas begriffsstutzig.",
@@ -235,6 +249,7 @@
     ]
   },
   "voc:C2:beheimaten": {
+    "ipa": "bəˈhaɪ̯maːtn̩",
     "ex": [
       {
         "de": "Die Stadt beheimatet viele Start-ups.",
@@ -249,6 +264,7 @@
     ]
   },
   "voc:C2:behufs": {
+    "ipa": "bəˈhuːfs",
     "def": "For the purpose of (archaic, official).",
     "ex": [
       {
@@ -264,6 +280,7 @@
     ]
   },
   "voc:C2:beschönigen": {
+    "ipa": "bəˈʃøːnɪɡn̩",
     "def": "To describe something as better than it was, playing down what is ugly in it.",
     "defDe": "etwas als besser, schöner darstellen, als es in Wirklichkeit ist",
     "ex": [
@@ -280,6 +297,7 @@
     ]
   },
   "voc:C2:darlegen": {
+    "ipa": "ˈdaːɐ̯leːɡn̩",
     "def": "To present and explain something clearly and in full.",
     "ex": [
       {
@@ -295,6 +313,7 @@
     ]
   },
   "voc:C2:das Ableben": {
+    "ipa": "ˈapˌleːbn̩",
     "ex": [
       {
         "de": "Nach dem Ableben des Gründers wurde die Firma verkauft.",
@@ -309,6 +328,7 @@
     ]
   },
   "voc:C2:das Artefakt": {
+    "ipa": "aʁtəˈfakt",
     "ex": [
       {
         "de": "Im Museum liegen Artefakte aus der Römerzeit.",
@@ -323,6 +343,7 @@
     ]
   },
   "voc:C2:das Bewusstsein": {
+    "ipa": "bəˈvʊstzaɪ̯n",
     "def": "Awareness of oneself and the world; also the state of being awake.",
     "ex": [
       {
@@ -338,6 +359,7 @@
     ]
   },
   "voc:C2:das Dasein": {
+    "ipa": "ˈdaːzaɪ̯n",
     "def": "The fact or manner of existing.",
     "ex": [
       {
@@ -353,6 +375,7 @@
     ]
   },
   "voc:C2:das Erdreich": {
+    "ipa": "ˈeːɐ̯tˌʁaɪ̯ç",
     "ex": [
       {
         "de": "Das Wasser versickert im Erdreich.",
@@ -367,6 +390,7 @@
     ]
   },
   "voc:C2:das Erhabene": {
+    "ipa": "ɛɐ̯ˈhaːbənə",
     "def": "A quality of awe-inspiring grandeur beyond ordinary beauty.",
     "ex": [
       {
@@ -382,6 +406,7 @@
     ]
   },
   "voc:C2:das Gedankengut": {
+    "ipa": "ɡəˈdankn̩ˌɡuːt",
     "ex": [
       {
         "de": "Die Gruppe verbreitet rechtes Gedankengut.",
@@ -396,6 +421,7 @@
     ]
   },
   "voc:C2:das Gemäuer": {
+    "ipa": "ɡəˈmɔɪ̯ɐ",
     "ex": [
       {
         "de": "Im alten Gemäuer soll es spuken.",
@@ -410,6 +436,7 @@
     ]
   },
   "voc:C2:das Handtuch werfen": {
+    "ipa": "das ˈhanttuːx ˈvɛʁfn̩",
     "def": "To admit defeat and give up.",
     "ex": [
       {
@@ -425,6 +452,7 @@
     ]
   },
   "voc:C2:das Luftfahrzeug": {
+    "ipa": "ˈlʊftfaːɐ̯ˌt͡sɔɪ̯k",
     "ex": [
       {
         "de": "Drohnen gelten rechtlich als Luftfahrzeug.",
@@ -439,6 +467,7 @@
     ]
   },
   "voc:C2:das Maschinengewehr": {
+    "ipa": "maˈʃiːnənɡəˌveːɐ̯",
     "ex": [
       {
         "de": "Der Soldat trägt ein Maschinengewehr.",
@@ -453,6 +482,7 @@
     ]
   },
   "voc:C2:das Narrativ": {
+    "ipa": "naʁaˈtiːf",
     "def": "A story, or a way of framing events to convey a viewpoint.",
     "ex": [
       {
@@ -468,6 +498,7 @@
     ]
   },
   "voc:C2:das Paradigma": {
+    "ipa": "paʁaˈdɪɡma",
     "def": "A model or framework of thought accepted in a field.",
     "ex": [
       {
@@ -483,6 +514,7 @@
     ]
   },
   "voc:C2:das Register": {
+    "ipa": "ʁeˈɡɪstɐ",
     "def": "The style of language suited to a particular situation.",
     "ex": [
       {
@@ -498,6 +530,7 @@
     ]
   },
   "voc:C2:das Schlagwort": {
+    "ipa": "ˈʃlaːkˌvɔʁt",
     "def": "A catchy phrase that stands in for a whole idea, and is often repeated without thought.",
     "defDe": "weithin bekannte, griffige Formulierung einer Idee oder Vorstellung, die vor allem in der gesellschaftlichen oder politischen Auseinandersetzung oder auch in der Werbung als programmatisch oder vorbildlich hingestellt werden soll",
     "ex": [
@@ -514,6 +547,7 @@
     ]
   },
   "voc:C2:das Sekret": {
+    "ipa": "zeˈkʁeːt",
     "ex": [
       {
         "de": "Die Drüse produziert ein klebriges Sekret.",
@@ -528,6 +562,7 @@
     ]
   },
   "voc:C2:das Sprichwort": {
+    "ipa": "ˈʃpʁɪçvɔʁt",
     "def": "A short, well-known saying that states a general truth.",
     "ex": [
       {
@@ -543,6 +578,7 @@
     ]
   },
   "voc:C2:das Ungemach": {
+    "ipa": "ˈʊnɡəˌmaːx",
     "ex": [
       {
         "de": "Den Firmen droht neues Ungemach.",
@@ -557,6 +593,7 @@
     ]
   },
   "voc:C2:das Urinsekt": {
+    "ipa": "ˈuːɐ̯ʔɪnˌzɛkt",
     "ex": [
       {
         "de": "Das Urinsekt lebte vor Millionen von Jahren.",
@@ -571,6 +608,7 @@
     ]
   },
   "voc:C2:das Vermächtnis": {
+    "ipa": "fɛɐ̯ˈmɛçtnɪs",
     "def": "Something handed down by a predecessor; also property left in a will.",
     "ex": [
       {
@@ -586,6 +624,7 @@
     ]
   },
   "voc:C2:das Werturteil": {
+    "ipa": "ˈveːɐ̯tʔʊʁtaɪ̯l",
     "def": "A judgement based on personal values rather than fact.",
     "ex": [
       {
@@ -601,6 +640,7 @@
     ]
   },
   "voc:C2:den Nagel auf den Kopf treffen": {
+    "ipa": "deːn ˈnaːɡl̩ aʊ̯f deːn kɔpf ˈtʁɛfn̩",
     "def": "To describe or identify something exactly right.",
     "ex": [
       {
@@ -616,6 +656,7 @@
     ]
   },
   "voc:C2:der Anrainer": {
+    "ipa": "ˈanˌʁaɪ̯nɐ",
     "ex": [
       {
         "de": "Die Anrainer beschweren sich über den Lärm der Baustelle.",
@@ -630,6 +671,7 @@
     ]
   },
   "voc:C2:der Beiklang": {
+    "ipa": "ˈbaɪ̯klaŋ",
     "def": "A secondary meaning or feeling that a word carries.",
     "ex": [
       {
@@ -645,6 +687,7 @@
     ]
   },
   "voc:C2:der Bube": {
+    "ipa": "ˈbuːbə",
     "ex": [
       {
         "de": "Er spielte den Buben aus und gewann den Stich.",
@@ -659,6 +702,7 @@
     ]
   },
   "voc:C2:der Eiferer": {
+    "ipa": "ˈaɪ̯fəʁɐ",
     "ex": [
       {
         "de": "Mit religiösen Eiferern kann man kaum diskutieren.",
@@ -673,6 +717,7 @@
     ]
   },
   "voc:C2:der Emittent": {
+    "ipa": "emɪˈtɛnt",
     "ex": [
       {
         "de": "Der Emittent der Anleihe ist ein Staat.",
@@ -687,6 +732,7 @@
     ]
   },
   "voc:C2:der Erzähler": {
+    "ipa": "ɛɐ̯ˈt͡sɛːlɐ",
     "def": "The voice that tells a story.",
     "ex": [
       {
@@ -702,6 +748,7 @@
     ]
   },
   "voc:C2:der Euphemismus": {
+    "ipa": "ɔɪ̯feˈmɪsmʊs",
     "def": "A mild word used in place of a harsher or blunter one.",
     "ex": [
       {
@@ -717,6 +764,7 @@
     ]
   },
   "voc:C2:der Gemeinplatz": {
+    "ipa": "ɡəˈmaɪ̯nplat͡s",
     "def": "A dull, overused remark offered as if it were meaningful.",
     "ex": [
       {
@@ -732,6 +780,7 @@
     ]
   },
   "voc:C2:der Habitus": {
+    "ipa": "ˈhaːbitʊs",
     "ex": [
       {
         "de": "Sein Habitus verrät seine Herkunft.",
@@ -746,6 +795,7 @@
     ]
   },
   "voc:C2:der Kitsch": {
+    "ipa": "kɪt͡ʃ",
     "def": "Art or objects seen as cheap, sentimental, and in poor taste.",
     "ex": [
       {
@@ -761,6 +811,7 @@
     ]
   },
   "voc:C2:der Leerverkauf": {
+    "ipa": "ˈleːɐ̯fɛɐ̯ˌkaʊ̯f",
     "ex": [
       {
         "de": "Mit einem Leerverkauf wettet man auf fallende Kurse.",
@@ -775,6 +826,7 @@
     ]
   },
   "voc:C2:der Leichnam": {
+    "ipa": "ˈlaɪ̯çˌnaːm",
     "def": "The dead body of a person, especially in formal use.",
     "ex": [
       {
@@ -790,6 +842,7 @@
     ]
   },
   "voc:C2:der Mainstream": {
+    "ipa": "ˈmeːnstʁiːm",
     "def": "The ideas or tastes shared by most ordinary people.",
     "ex": [
       {
@@ -805,6 +858,7 @@
     ]
   },
   "voc:C2:der Meineid": {
+    "ipa": "ˈmaɪ̯nˌʔaɪ̯t",
     "ex": [
       {
         "de": "Er wurde wegen Meineid verurteilt.",
@@ -819,6 +873,7 @@
     ]
   },
   "voc:C2:der Okzident": {
+    "ipa": "ˈɔkt͡sidɛnt",
     "ex": [
       {
         "de": "Das Buch vergleicht die Kulturen von Orient und Okzident.",
@@ -833,6 +888,7 @@
     ]
   },
   "voc:C2:der Redefluss": {
+    "ipa": "ˈʁeːdəflʊs",
     "def": "The smooth, uninterrupted flow of spoken language.",
     "ex": [
       {
@@ -848,6 +904,7 @@
     ]
   },
   "voc:C2:der Rückblick": {
+    "ipa": "ˈʁʏkblɪk",
     "def": "A look back at earlier events; in a story, a scene from the past.",
     "ex": [
       {
@@ -863,6 +920,7 @@
     ]
   },
   "voc:C2:der Schuft": {
+    "ipa": "ʃʊft",
     "def": "A dishonourable, contemptible person.",
     "ex": [
       {
@@ -878,6 +936,7 @@
     ]
   },
   "voc:C2:der Strang": {
+    "ipa": "ʃtʁaŋ",
     "ex": [
       {
         "de": "Der Strang ist gerissen.",
@@ -892,6 +951,7 @@
     ]
   },
   "voc:C2:der Tatbestand": {
+    "ipa": "ˈtaːtbəʃtant",
     "def": "The facts that make up an offence in law; the essential facts.",
     "ex": [
       {
@@ -907,6 +967,7 @@
     ]
   },
   "voc:C2:der Topos": {
+    "ipa": "ˈtoːpɔs",
     "def": "A traditional theme or standard formula in writing.",
     "ex": [
       {
@@ -922,6 +983,7 @@
     ]
   },
   "voc:C2:der Trugschluss": {
+    "ipa": "ˈtʁuːkʃlʊs",
     "def": "A mistaken belief based on faulty reasoning.",
     "ex": [
       {
@@ -937,6 +999,7 @@
     ]
   },
   "voc:C2:der Unrat": {
+    "ipa": "ˈʊnʁaːt",
     "ex": [
       {
         "de": "Am Ufer liegt viel Unrat.",
@@ -951,6 +1014,7 @@
     ]
   },
   "voc:C2:der Unterton": {
+    "ipa": "ˈʊntɐtoːn",
     "def": "A quality of feeling beneath what is openly said.",
     "ex": [
       {
@@ -966,6 +1030,7 @@
     ]
   },
   "voc:C2:der Vollzug": {
+    "ipa": "ˈfɔlˌt͡suːk",
     "ex": [
       {
         "de": "Der Vollzug des Urteils wurde ausgesetzt.",
@@ -980,6 +1045,7 @@
     ]
   },
   "voc:C2:der Vormund": {
+    "ipa": "ˈfoːɐ̯ˌmʊnt",
     "ex": [
       {
         "de": "Das Gericht hat einen Vormund bestimmt.",
@@ -994,6 +1060,7 @@
     ]
   },
   "voc:C2:deuten": {
+    "ipa": "ˈdɔɪ̯tn̩",
     "def": "To explain the meaning of something; also to point.",
     "ex": [
       {
@@ -1009,6 +1076,7 @@
     ]
   },
   "voc:C2:dezidiert": {
+    "ipa": "det͡siˈdiːɐ̯t",
     "def": "Firm and clearly expressed; resolute.",
     "ex": [
       {
@@ -1024,6 +1092,7 @@
     ]
   },
   "voc:C2:diametral": {
+    "ipa": "di̯ameˈtʁaːl",
     "def": "Completely opposed; as far apart as possible.",
     "ex": [
       {
@@ -1039,6 +1108,7 @@
     ]
   },
   "voc:C2:die Akribie": {
+    "ipa": "aˈkʁiːbi̯ə",
     "def": "Extreme care and precision in doing something.",
     "ex": [
       {
@@ -1054,6 +1124,7 @@
     ]
   },
   "voc:C2:die Allegorie": {
+    "ipa": "aleɡoˈʁiː",
     "def": "A story whose characters and events stand for deeper meanings.",
     "ex": [
       {
@@ -1069,6 +1140,7 @@
     ]
   },
   "voc:C2:die Ambiguität": {
+    "ipa": "ambiɡuiˈtɛːt",
     "def": "The quality of being open to more than one interpretation.",
     "ex": [
       {
@@ -1084,6 +1156,7 @@
     ]
   },
   "voc:C2:die Anode": {
+    "ipa": "aˈnoːdə",
     "ex": [
       {
         "de": "Die Anode ist der Minuspol der Batterie.",
@@ -1098,6 +1171,7 @@
     ]
   },
   "voc:C2:die Antinomie": {
+    "ipa": "antinoˈmiː",
     "def": "A contradiction between two apparently valid principles.",
     "ex": [
       {
@@ -1113,6 +1187,7 @@
     ]
   },
   "voc:C2:die Argumentation": {
+    "ipa": "aʁɡumɛntaˈt͡si̯oːn",
     "def": "The set of reasons and their arrangement used to support a claim.",
     "ex": [
       {
@@ -1128,6 +1203,7 @@
     ]
   },
   "voc:C2:die Autorität": {
+    "ipa": "aʊ̯toʁiˈtɛːt",
     "def": "The power or right to give orders; also an expert.",
     "ex": [
       {
@@ -1143,6 +1219,7 @@
     ]
   },
   "voc:C2:die Avantgarde": {
+    "ipa": "avãˈɡaʁdə",
     "def": "Artists whose work is experimental and ahead of its time.",
     "ex": [
       {
@@ -1158,6 +1235,7 @@
     ]
   },
   "voc:C2:die Beckmesserei": {
+    "ipa": "bɛkmɛsəˈʁaɪ̯",
     "ex": [
       {
         "de": "Seine Kritik ist reine Beckmesserei.",
@@ -1172,6 +1250,7 @@
     ]
   },
   "voc:C2:die Beweisführung": {
+    "ipa": "bəˈvaɪ̯sfyːʁʊŋ",
     "def": "The way evidence is presented to prove a point.",
     "ex": [
       {
@@ -1187,6 +1266,7 @@
     ]
   },
   "voc:C2:die Bildsprache": {
+    "ipa": "ˈbɪltʃpʁaːxə",
     "def": "Figurative language that creates vivid pictures in the mind.",
     "ex": [
       {
@@ -1202,6 +1282,7 @@
     ]
   },
   "voc:C2:die Chiffre": {
+    "ipa": "ˈʃɪfʁə",
     "def": "A secret code; also a symbol standing for something hidden.",
     "ex": [
       {
@@ -1217,6 +1298,7 @@
     ]
   },
   "voc:C2:die Daumen drücken": {
+    "ipa": "diː ˈdaʊ̯mən ˈdʁʏkn̩",
     "def": "To wish someone good luck.",
     "ex": [
       {
@@ -1232,6 +1314,7 @@
     ]
   },
   "voc:C2:die Dialektik": {
+    "ipa": "di̯aˈlɛktɪk",
     "def": "Reasoning that seeks truth through the clash of opposing ideas.",
     "ex": [
       {
@@ -1247,6 +1330,7 @@
     ]
   },
   "voc:C2:die Dichotomie": {
+    "ipa": "dɪçotoˈmiː",
     "def": "A division into two sharply opposed parts.",
     "ex": [
       {
@@ -1262,6 +1346,7 @@
     ]
   },
   "voc:C2:die Differenzierung": {
+    "ipa": "dɪfəʁɛnˈt͡siːʁʊŋ",
     "def": "The drawing of fine distinctions between things.",
     "ex": [
       {
@@ -1277,6 +1362,7 @@
     ]
   },
   "voc:C2:die Diskursanalyse": {
+    "ipa": "dɪsˈkʊʁsʔanaˌlyːzə",
     "def": "The study of how language is used in texts and talk.",
     "ex": [
       {
@@ -1292,6 +1378,7 @@
     ]
   },
   "voc:C2:die Disruption": {
+    "ipa": "dɪsʁʊpˈt͡si̯oːn",
     "def": "A radical change that overturns an existing market or order.",
     "ex": [
       {
@@ -1307,6 +1394,7 @@
     ]
   },
   "voc:C2:die Dramaturgie": {
+    "ipa": "ˌdʁamatʊʁˈɡiː",
     "ex": [
       {
         "de": "Die Dramaturgie des Films ist sorgfältig aufgebaut.",
@@ -1321,6 +1409,7 @@
     ]
   },
   "voc:C2:die Eindringlichkeit": {
+    "ipa": "ˈaɪ̯ndʁɪŋlɪçkaɪ̯t",
     "def": "The compelling, insistent quality that makes something strike home.",
     "ex": [
       {
@@ -1336,6 +1425,7 @@
     ]
   },
   "voc:C2:die Einlagensicherung": {
+    "ipa": "ˈaɪ̯nlaːɡn̩ˌzɪçəʁʊŋ",
     "ex": [
       {
         "de": "Die Einlagensicherung schützt bis 100.000 Euro.",
@@ -1350,6 +1440,7 @@
     ]
   },
   "voc:C2:die Empirie": {
+    "ipa": "ɛmpiˈʁiː",
     "def": "Knowledge based on observation and experience.",
     "ex": [
       {
@@ -1365,6 +1456,7 @@
     ]
   },
   "voc:C2:die Engführung": {
+    "ipa": "ˈɛŋfyːʁʊŋ",
     "def": "A tightening of focus onto a single point; a close overlapping of themes.",
     "ex": [
       {
@@ -1380,6 +1472,7 @@
     ]
   },
   "voc:C2:die Erwiderung": {
+    "ipa": "ɛɐ̯ˈviːdəʁʊŋ",
     "def": "A reply that answers or counters what was said.",
     "ex": [
       {
@@ -1395,6 +1488,7 @@
     ]
   },
   "voc:C2:die Falsifizierung": {
+    "ipa": "falzifiˈt͡siːʁʊŋ",
     "def": "The proving of a theory to be false through testing.",
     "ex": [
       {
@@ -1410,6 +1504,7 @@
     ]
   },
   "voc:C2:die Flinte ins Korn werfen": {
+    "ipa": "diː ˈflɪntə ɪns kɔʁn ˈvɛʁfn̩",
     "def": "To give up too soon in the face of difficulty.",
     "ex": [
       {
@@ -1425,6 +1520,7 @@
     ]
   },
   "voc:C2:die Floskel": {
+    "ipa": "ˈflɔskl̩",
     "def": "A worn-out phrase used with little real meaning.",
     "ex": [
       {
@@ -1440,6 +1536,7 @@
     ]
   },
   "voc:C2:die Fortdauer": {
+    "ipa": "ˈfɔʁtˌdaʊ̯ɐ",
     "ex": [
       {
         "de": "Die Fortdauer der Krise belastet die Firmen.",
@@ -1454,6 +1551,7 @@
     ]
   },
   "voc:C2:die Gefolgschaft": {
+    "ipa": "ɡəˈfɔlkʃaft",
     "ex": [
       {
         "de": "Der Politiker verliert seine Gefolgschaft.",
@@ -1468,6 +1566,7 @@
     ]
   },
   "voc:C2:die Gegenthese": {
+    "ipa": "ˈɡeːɡn̩teːzə",
     "def": "A claim put forward to oppose another.",
     "ex": [
       {
@@ -1483,6 +1582,7 @@
     ]
   },
   "voc:C2:die Haftung": {
+    "ipa": "ˈhaftʊŋ",
     "def": "Legal responsibility for damage or debt.",
     "ex": [
       {
@@ -1498,6 +1598,7 @@
     ]
   },
   "voc:C2:die Harmonie": {
+    "ipa": "haʁmoˈniː",
     "def": "A pleasing arrangement of parts; agreement and balance.",
     "ex": [
       {
@@ -1513,6 +1614,7 @@
     ]
   },
   "voc:C2:die Hermeneutik": {
+    "ipa": "hɛʁmeˈnɔɪ̯tɪk",
     "def": "The theory and method of interpreting texts.",
     "ex": [
       {
@@ -1528,6 +1630,7 @@
     ]
   },
   "voc:C2:die Heuristik": {
+    "ipa": "hɔɪ̯ˈʁɪstɪk",
     "def": "A practical method or rule of thumb for solving problems.",
     "ex": [
       {
@@ -1543,6 +1646,7 @@
     ]
   },
   "voc:C2:die Hingabe": {
+    "ipa": "ˈhɪnˌɡaːbə",
     "def": "Wholehearted commitment and self-giving to something.",
     "ex": [
       {
@@ -1558,6 +1662,7 @@
     ]
   },
   "voc:C2:die Hochrechnung": {
+    "ipa": "ˈhoːxʁɛçnʊŋ",
     "def": "An estimate of a whole based on a partial sample.",
     "ex": [
       {
@@ -1573,6 +1678,7 @@
     ]
   },
   "voc:C2:die Hyperbel": {
+    "ipa": "hyˈpɛʁbl̩",
     "def": "Deliberate exaggeration used for effect, not meant literally.",
     "ex": [
       {
@@ -1588,6 +1694,7 @@
     ]
   },
   "voc:C2:die Implikation": {
+    "ipa": "ɪmplikaˈt͡si̯oːn",
     "def": "Something suggested or logically entailed without being stated.",
     "ex": [
       {
@@ -1603,6 +1710,7 @@
     ]
   },
   "voc:C2:die Inbetriebnahme": {
+    "ipa": "ɪnbəˈtʁiːpˌnaːmə",
     "ex": [
       {
         "de": "Die Inbetriebnahme des Werks ist für 2027 geplant.",
@@ -1617,6 +1725,7 @@
     ]
   },
   "voc:C2:die Instrumentalisierung": {
+    "ipa": "ɪnstʁumɛntaliˈziːʁʊŋ",
     "def": "The use of a person or cause merely as a means to an end.",
     "ex": [
       {
@@ -1632,6 +1741,7 @@
     ]
   },
   "voc:C2:die Ironie": {
+    "ipa": "iʁoˈniː",
     "def": "The expression of meaning through language that signifies the opposite.",
     "ex": [
       {
@@ -1647,6 +1757,7 @@
     ]
   },
   "voc:C2:die Kathode": {
+    "ipa": "kaˈtoːdə",
     "ex": [
       {
         "de": "Die Kathode enthält Lithium und Nickel.",
@@ -1661,6 +1772,7 @@
     ]
   },
   "voc:C2:die Katze im Sack kaufen": {
+    "ipa": "diː ˈkat͡sə ɪm zak ˈkaʊ̯fn̩",
     "def": "To buy something without checking it first.",
     "ex": [
       {
@@ -1676,6 +1788,7 @@
     ]
   },
   "voc:C2:die Kausalität": {
+    "ipa": "kaʊ̯zaliˈtɛːt",
     "def": "The relationship between cause and effect.",
     "ex": [
       {
@@ -1691,6 +1804,7 @@
     ]
   },
   "voc:C2:die Kontextualisierung": {
+    "ipa": "kɔntɛkstu̯aliˈziːʁʊŋ",
     "def": "The placing of something within its wider context to explain it.",
     "ex": [
       {
@@ -1706,6 +1820,7 @@
     ]
   },
   "voc:C2:die Kontingenz": {
+    "ipa": "kɔntɪnˈɡɛnt͡s",
     "def": "The quality of being possible but not necessary; dependence on chance.",
     "ex": [
       {
@@ -1721,6 +1836,7 @@
     ]
   },
   "voc:C2:die Körperschaft": {
+    "ipa": "ˈkœʁpɐʃaft",
     "ex": [
       {
         "de": "Die Kirche ist eine Körperschaft des öffentlichen Rechts.",
@@ -1735,6 +1851,7 @@
     ]
   },
   "voc:C2:die Marginalisierung": {
+    "ipa": "maʁɡinaliˈziːʁʊŋ",
     "def": "The pushing of a group to the edges of society or attention.",
     "ex": [
       {
@@ -1750,6 +1867,7 @@
     ]
   },
   "voc:C2:die Mehrdeutigkeit": {
+    "ipa": "ˈmeːɐ̯dɔɪ̯tɪçkaɪ̯t",
     "def": "The quality of having more than one possible meaning.",
     "ex": [
       {
@@ -1765,6 +1883,7 @@
     ]
   },
   "voc:C2:die Metapher": {
+    "ipa": "meˈtafɐ",
     "def": "A figure of speech that describes one thing as if it were another.",
     "ex": [
       {
@@ -1780,6 +1899,7 @@
     ]
   },
   "voc:C2:die Mitleidenschaft": {
+    "ipa": "ˈmɪtˌlaɪ̯dn̩ʃaft",
     "ex": [
       {
         "de": "Der Sturm hat auch unser Dach in Mitleidenschaft gezogen.",
@@ -1794,6 +1914,7 @@
     ]
   },
   "voc:C2:die Nuance": {
+    "ipa": "nyˈãːsə",
     "def": "A fine shade of meaning, feeling, or tone.",
     "ex": [
       {
@@ -1809,6 +1930,7 @@
     ]
   },
   "voc:C2:die Obrigkeit": {
+    "ipa": "ˈoːbʁɪçkaɪ̯t",
     "ex": [
       {
         "de": "Er misstraut jeder Obrigkeit.",
@@ -1823,6 +1945,7 @@
     ]
   },
   "voc:C2:die Parität": {
+    "ipa": "paʁiˈtɛːt",
     "ex": [
       {
         "de": "Die Partei fordert Parität im Parlament.",
@@ -1837,6 +1960,7 @@
     ]
   },
   "voc:C2:die Parole": {
+    "ipa": "paˈʁoːlə",
     "def": "Kennwort, Codewort (meist bei militärischen, polizeilichen, verbrecherischen oder anderweitig zu tarnenden, geheimzuhaltenden Handlungen)",
     "ex": [
       {
@@ -1852,6 +1976,7 @@
     ]
   },
   "voc:C2:die Pauschalisierung": {
+    "ipa": "paʊ̯ʃaliˈziːʁʊŋ",
     "def": "The treating of a whole group as if all its members were alike.",
     "ex": [
       {
@@ -1867,6 +1992,7 @@
     ]
   },
   "voc:C2:die Perspektive": {
+    "ipa": "pɛʁspɛkˈtiːvə",
     "def": "A particular point of view; also the sense of depth in a picture.",
     "ex": [
       {
@@ -1882,6 +2008,7 @@
     ]
   },
   "voc:C2:die Pointe": {
+    "ipa": "po̯ɛ̃ːtə",
     "def": "The sharp, telling point of a joke or remark.",
     "ex": [
       {
@@ -1897,6 +2024,7 @@
     ]
   },
   "voc:C2:die Propaganda": {
+    "ipa": "pʁopaˈɡanda",
     "def": "Information spread to promote a cause and shape opinion, often one-sidedly.",
     "ex": [
       {
@@ -1912,6 +2040,7 @@
     ]
   },
   "voc:C2:die Provenienz": {
+    "ipa": "pʁoveˈni̯ɛnt͡s",
     "ex": [
       {
         "de": "Die Provenienz des Gemäldes ist unklar.",
@@ -1926,6 +2055,7 @@
     ]
   },
   "voc:C2:die Prämisse": {
+    "ipa": "pʁɛˈmɪsə",
     "def": "A statement taken as true and used as the basis of an argument.",
     "ex": [
       {
@@ -1941,6 +2071,7 @@
     ]
   },
   "voc:C2:die Quellenkritik": {
+    "ipa": "ˈkvɛlənkʁiˌtiːk",
     "def": "The scholarly assessment of how reliable a source is.",
     "ex": [
       {
@@ -1956,6 +2087,7 @@
     ]
   },
   "voc:C2:die Quintessenz": {
+    "ipa": "kvɪntʔɛˈsɛnt͡s",
     "def": "The most essential part or core of something.",
     "ex": [
       {
@@ -1971,6 +2103,7 @@
     ]
   },
   "voc:C2:die Rechtsprechung": {
+    "ipa": "ˈʁɛçtʃpʁɛçʊŋ",
     "def": "The body of decisions made by courts; the administration of justice.",
     "ex": [
       {
@@ -1986,6 +2119,7 @@
     ]
   },
   "voc:C2:die Relativierung": {
+    "ipa": "ʁelativiˈʁeːʁʊŋ",
     "def": "The playing-down of something by setting it against other factors.",
     "ex": [
       {
@@ -2001,6 +2135,7 @@
     ]
   },
   "voc:C2:die Ressourcenknappheit": {
+    "ipa": "ʁeˈsʊʁsn̩knaphaɪ̯t",
     "def": "A shortage of the materials needed to meet demand.",
     "ex": [
       {
@@ -2016,6 +2151,7 @@
     ]
   },
   "voc:C2:die Sittlichkeit": {
+    "ipa": "ˈzɪtlɪçkaɪ̯t",
     "def": "The principles of right conduct in a society.",
     "ex": [
       {
@@ -2031,6 +2167,7 @@
     ]
   },
   "voc:C2:die Stichhaltigkeit": {
+    "ipa": "ˈʃtɪçhaltɪçkaɪ̯t",
     "def": "The quality of being sound and able to withstand scrutiny.",
     "ex": [
       {
@@ -2046,6 +2183,7 @@
     ]
   },
   "voc:C2:die Stigmatisierung": {
+    "ipa": "ʃtɪɡmatiˈziːʁʊŋ",
     "def": "The marking of a person or group as shameful or unacceptable.",
     "ex": [
       {
@@ -2061,6 +2199,7 @@
     ]
   },
   "voc:C2:die Stilebene": {
+    "ipa": "ˈʃtiːlʔeˌbeːnə",
     "def": "The level of formality or tone of a piece of language.",
     "ex": [
       {
@@ -2076,6 +2215,7 @@
     ]
   },
   "voc:C2:die Stringenz": {
+    "ipa": "ʃtʁɪnˈɡɛnt͡s",
     "def": "Tight logical consistency and exactness.",
     "ex": [
       {
@@ -2091,6 +2231,7 @@
     ]
   },
   "voc:C2:die Subtilität": {
+    "ipa": "zʊptiliˈtɛːt",
     "def": "Fine, delicate distinction that is not obvious.",
     "ex": [
       {
@@ -2106,6 +2247,7 @@
     ]
   },
   "voc:C2:die Suggestion": {
+    "ipa": "zʊɡɛsˈti̯oːn",
     "def": "An idea planted in someone’s mind without being stated outright.",
     "defDe": "etwas, das jemandem suggeriert wird",
     "ex": [
@@ -2122,6 +2264,7 @@
     ]
   },
   "voc:C2:die Tantieme": {
+    "ipa": "tɑ̃ˈti̯eːmə",
     "ex": [
       {
         "de": "Die Sängerin lebt von Tantiemen.",
@@ -2136,6 +2279,7 @@
     ]
   },
   "voc:C2:die Tugend": {
+    "ipa": "ˈtuːɡn̩t",
     "def": "A trait of good moral character.",
     "ex": [
       {
@@ -2151,6 +2295,7 @@
     ]
   },
   "voc:C2:die Umwälzung": {
+    "ipa": "ˈʊmvɛlt͡sʊŋ",
     "def": "A profound and far-reaching change.",
     "ex": [
       {
@@ -2166,6 +2311,7 @@
     ]
   },
   "voc:C2:die Ungewissheit": {
+    "ipa": "ˈʊnɡəvɪshaɪ̯t",
     "def": "The state of not knowing what will happen.",
     "ex": [
       {
@@ -2181,6 +2327,7 @@
     ]
   },
   "voc:C2:die Vakanz": {
+    "ipa": "vaˈkant͡s",
     "ex": [
       {
         "de": "Die Vakanz im Vorstand soll schnell besetzt werden.",
@@ -2195,6 +2342,7 @@
     ]
   },
   "voc:C2:die Vehemenz": {
+    "ipa": "veheˈmɛnt͡s",
     "def": "Great force and intensity of feeling or expression.",
     "ex": [
       {
@@ -2210,6 +2358,7 @@
     ]
   },
   "voc:C2:die Verabreichung": {
+    "ipa": "fɛɐ̯ˈʔapˌʁaɪ̯çʊŋ",
     "ex": [
       {
         "de": "Die Verabreichung des Medikaments erfolgt per Spritze.",
@@ -2224,6 +2373,7 @@
     ]
   },
   "voc:C2:die Veranlassung": {
+    "ipa": "fɛɐ̯ˈʔanˌlasʊŋ",
     "ex": [
       {
         "de": "Es gibt keine Veranlassung zur Sorge.",
@@ -2238,6 +2388,7 @@
     ]
   },
   "voc:C2:die Vernunft": {
+    "ipa": "fɛɐ̯ˈnʊnft",
     "def": "The power of the mind to think logically and judge soundly.",
     "ex": [
       {
@@ -2253,6 +2404,7 @@
     ]
   },
   "voc:C2:die Vorbemerkung": {
+    "ipa": "ˈfoːɐ̯bəˌmɛʁkʊŋ",
     "ex": [
       {
         "de": "In einer kurzen Vorbemerkung erklärt die Autorin ihre Methode.",
@@ -2267,6 +2419,7 @@
     ]
   },
   "voc:C2:die Vorhut": {
+    "ipa": "ˈfoːɐ̯ˌhuːt",
     "ex": [
       {
         "de": "Die Vorhut ist schon angekommen.",
@@ -2281,6 +2434,7 @@
     ]
   },
   "voc:C2:die Weitsicht": {
+    "ipa": "ˈvaɪ̯tzɪçt",
     "def": "The ability to judge wisely what the future may bring.",
     "ex": [
       {
@@ -2296,6 +2450,7 @@
     ]
   },
   "voc:C2:die Widrigkeit": {
+    "ipa": "ˈviːdʁɪçkaɪ̯t",
     "ex": [
       {
         "de": "Trotz aller Widrigkeiten hat sie ihr Studium beendet.",
@@ -2310,6 +2465,7 @@
     ]
   },
   "voc:C2:die Willensfreiheit": {
+    "ipa": "ˈvɪlənsfʁaɪ̯haɪ̯t",
     "def": "The idea that people can choose their actions freely.",
     "ex": [
       {
@@ -2325,6 +2481,7 @@
     ]
   },
   "voc:C2:die Zurechnungsfähigkeit": {
+    "ipa": "ˈt͡suːʁɛçnʊŋsfɛːɪçkaɪ̯t",
     "def": "The mental capacity to be held responsible for one's acts.",
     "ex": [
       {
@@ -2340,6 +2497,7 @@
     ]
   },
   "voc:C2:die Zuspitzung": {
+    "ipa": "ˈt͡suːʃpɪt͡sʊŋ",
     "def": "A sharpening of an issue to its critical point.",
     "ex": [
       {
@@ -2355,6 +2513,7 @@
     ]
   },
   "voc:C2:die Ästhetik": {
+    "ipa": "ɛsˈteːtɪk",
     "def": "The study of beauty and taste in art.",
     "ex": [
       {
@@ -2370,6 +2529,7 @@
     ]
   },
   "voc:C2:die Übertreibung": {
+    "ipa": "yːbɐˈtʁaɪ̯bʊŋ",
     "def": "A statement that makes something seem greater than it is.",
     "ex": [
       {
@@ -2385,6 +2545,7 @@
     ]
   },
   "voc:C2:dingfest": {
+    "ipa": "ˈdɪŋfɛst",
     "ex": [
       {
         "de": "Die Polizei konnte den Täter dingfest machen.",
@@ -2399,6 +2560,7 @@
     ]
   },
   "voc:C2:einhergehend": {
+    "ipa": "aɪ̯nˈhɛɐ̯ˌɡeːənt",
     "ex": [
       {
         "de": "Die Krise und die damit einhergehende Unsicherheit belasten viele.",
@@ -2413,6 +2575,7 @@
     ]
   },
   "voc:C2:eklatant": {
+    "ipa": "eklaˈtant",
     "def": "Strikingly obvious, especially of something bad.",
     "ex": [
       {
@@ -2428,6 +2591,7 @@
     ]
   },
   "voc:C2:entkräften": {
+    "ipa": "ɛntˈkʁɛftn̩",
     "def": "To weaken or disprove an argument.",
     "ex": [
       {
@@ -2443,6 +2607,7 @@
     ]
   },
   "voc:C2:entmieten": {
+    "ipa": "ɛntˈmiːtn̩",
     "ex": [
       {
         "de": "Der neue Eigentümer will das Haus entmieten und teuer verkaufen.",
@@ -2457,6 +2622,7 @@
     ]
   },
   "voc:C2:entsagen": {
+    "ipa": "ɛntˈzaːɡn̩",
     "ex": [
       {
         "de": "Er will dem Alkohol ganz entsagen.",
@@ -2471,6 +2637,7 @@
     ]
   },
   "voc:C2:ergründen": {
+    "ipa": "ɛɐ̯ˈɡʁʏndn̩",
     "def": "To explore something deeply until it is understood.",
     "ex": [
       {
@@ -2486,6 +2653,7 @@
     ]
   },
   "voc:C2:erörtern": {
+    "ipa": "ɛɐ̯ˈʔœʁtɐn",
     "def": "To consider a question carefully from various sides.",
     "ex": [
       {
@@ -2501,6 +2669,7 @@
     ]
   },
   "voc:C2:eskalieren": {
+    "ipa": "ɛskaˈliːʁən",
     "def": "To grow more intense or serious.",
     "ex": [
       {
@@ -2516,6 +2685,7 @@
     ]
   },
   "voc:C2:etwaig": {
+    "ipa": "ˈɛtvaɪ̯ç",
     "ex": [
       {
         "de": "Etwaige Fragen beantworten wir gern per E-Mail.",
@@ -2530,6 +2700,7 @@
     ]
   },
   "voc:C2:exemplarisch": {
+    "ipa": "ɛksɛmˈplaːʁɪʃ",
     "def": "Serving as a model or typical example.",
     "ex": [
       {
@@ -2545,6 +2716,7 @@
     ]
   },
   "voc:C2:forcieren": {
+    "ipa": "fɔʁˈsiːʁən",
     "ex": [
       {
         "de": "Die Regierung will den Ausbau der Netze forcieren.",
@@ -2559,6 +2731,7 @@
     ]
   },
   "voc:C2:frappierend": {
+    "ipa": "fʁaˈpiːʁənt",
     "def": "Surprisingly striking; remarkable.",
     "ex": [
       {
@@ -2574,6 +2747,7 @@
     ]
   },
   "voc:C2:fundieren": {
+    "ipa": "fʊnˈdiːʁən",
     "def": "To give something a firm basis in evidence or reason.",
     "ex": [
       {
@@ -2589,6 +2763,7 @@
     ]
   },
   "voc:C2:geschmackvoll": {
+    "ipa": "ɡəˈʃmakfɔl",
     "def": "Showing good judgement of what is beautiful or fitting.",
     "ex": [
       {
@@ -2604,6 +2779,7 @@
     ]
   },
   "voc:C2:gliedern": {
+    "ipa": "ˈɡliːdɐn",
     "def": "To divide something into clear, ordered parts.",
     "ex": [
       {
@@ -2619,6 +2795,7 @@
     ]
   },
   "voc:C2:gravitätisch": {
+    "ipa": "ɡʁaviˈtɛːtɪʃ",
     "def": "Dignified and grave in a stately way.",
     "ex": [
       {
@@ -2634,6 +2811,7 @@
     ]
   },
   "voc:C2:hartherzig": {
+    "ipa": "ˈhaʁtˌhɛʁt͡sɪç",
     "ex": [
       {
         "de": "Wie kann man nur so hartherzig sein?",
@@ -2648,6 +2826,7 @@
     ]
   },
   "voc:C2:idiosynkratisch": {
+    "ipa": "idiozʏŋkʁaˈtɪʃ",
     "def": "Peculiar to one individual; distinctively personal.",
     "ex": [
       {
@@ -2663,6 +2842,7 @@
     ]
   },
   "voc:C2:immanent": {
+    "ipa": "ɪmaˈnɛnt",
     "def": "Existing within something as a natural part of it.",
     "ex": [
       {
@@ -2678,6 +2858,7 @@
     ]
   },
   "voc:C2:indes": {
+    "ipa": "ɪnˈdɛs",
     "def": "Yet; on the other hand; also in the meantime.",
     "ex": [
       {
@@ -2693,6 +2874,7 @@
     ]
   },
   "voc:C2:inhärent": {
+    "ipa": "ɪnhɛˈʁɛnt",
     "def": "Belonging to something as a permanent, essential quality.",
     "ex": [
       {
@@ -2708,6 +2890,7 @@
     ]
   },
   "voc:C2:ins Fettnäpfchen treten": {
+    "ipa": "ɪns ˈfɛtnɛpfçən ˈtʁeːtn̩",
     "def": "To say or do something socially clumsy.",
     "ex": [
       {
@@ -2723,6 +2906,7 @@
     ]
   },
   "voc:C2:ins Wanken geraten": {
+    "ipa": "ɪns ˈvaŋkn̩ ɡəˈʁaːtn̩",
     "def": "To begin to become unsteady or lose certainty.",
     "ex": [
       {
@@ -2738,6 +2922,7 @@
     ]
   },
   "voc:C2:jemandem auf die Nerven gehen": {
+    "ipa": "aʊ̯f diː ˈnɛʁfn̩ ˈɡeːən",
     "def": "To irritate or annoy someone.",
     "ex": [
       {
@@ -2753,6 +2938,7 @@
     ]
   },
   "voc:C2:jemandem reinen Wein einschenken": {
+    "ipa": "ˈʁaɪ̯nən vaɪ̯n ˈaɪ̯nʃɛŋkn̩",
     "def": "To tell someone the plain, honest truth.",
     "ex": [
       {
@@ -2768,6 +2954,7 @@
     ]
   },
   "voc:C2:kaschieren": {
+    "ipa": "kaˈʃiːʁən",
     "def": "To hide a flaw or fact so it is not noticed.",
     "ex": [
       {
@@ -2783,6 +2970,7 @@
     ]
   },
   "voc:C2:katalogisieren": {
+    "ipa": "kataloɡiˈziːʁən",
     "ex": [
       {
         "de": "Das Museum will alle Werke katalogisieren.",
@@ -2797,6 +2985,7 @@
     ]
   },
   "voc:C2:kategorisch": {
+    "ipa": "kateˈɡoːʁɪʃ",
     "def": "Stated absolutely, without any qualification.",
     "ex": [
       {
@@ -2812,6 +3001,7 @@
     ]
   },
   "voc:C2:kohärent": {
+    "ipa": "kohɛˈʁɛnt",
     "def": "Fitting together in a clear, logical, consistent way.",
     "ex": [
       {
@@ -2827,6 +3017,7 @@
     ]
   },
   "voc:C2:konnotieren": {
+    "ipa": "kɔnoˈtiːʁən",
     "def": "To imply a further meaning beyond the literal one.",
     "ex": [
       {
@@ -2842,6 +3033,7 @@
     ]
   },
   "voc:C2:konstatieren": {
+    "ipa": "kɔnstaˈtiːʁən",
     "def": "To state formally that something is the case.",
     "ex": [
       {
@@ -2857,6 +3049,7 @@
     ]
   },
   "voc:C2:konstituieren": {
+    "ipa": "kɔnstituˈiːʁən",
     "ex": [
       {
         "de": "Der neue Bundestag wird sich im Oktober konstituieren.",
@@ -2871,6 +3064,7 @@
     ]
   },
   "voc:C2:konterkarieren": {
+    "ipa": "kɔntɐkaˈʁiːʁən",
     "def": "To work against and frustrate a plan or effect.",
     "ex": [
       {
@@ -2886,6 +3080,7 @@
     ]
   },
   "voc:C2:kontextualisieren": {
+    "ipa": "kɔntɛkstu̯aliˈziːʁən",
     "def": "To set something within its context to make sense of it.",
     "ex": [
       {
@@ -2901,6 +3096,7 @@
     ]
   },
   "voc:C2:kontraproduktiv": {
+    "ipa": "ˈkɔntʁapʁodʊkˌtiːf",
     "def": "Having the opposite effect to the one intended.",
     "ex": [
       {
@@ -2916,6 +3112,7 @@
     ]
   },
   "voc:C2:konziliant": {
+    "ipa": "kɔnt͡siˈli̯ant",
     "def": "Willing to reconcile; accommodating and agreeable.",
     "ex": [
       {
@@ -2931,6 +3128,7 @@
     ]
   },
   "voc:C2:kraft": {
+    "ipa": "kʁaft",
     "def": "On the strength of; by the authority of.",
     "ex": [
       {
@@ -2946,6 +3144,7 @@
     ]
   },
   "voc:C2:kulminieren": {
+    "ipa": "kʊlmiˈniːʁən",
     "def": "To reach the highest or decisive point.",
     "ex": [
       {
@@ -2961,6 +3160,7 @@
     ]
   },
   "voc:C2:lapidar": {
+    "ipa": "lapiˈdaːɐ̯",
     "def": "Brief and to the point, often bluntly so.",
     "ex": [
       {
@@ -2976,6 +3176,7 @@
     ]
   },
   "voc:C2:marginal": {
+    "ipa": "maʁɡiˈnaːl",
     "def": "Of minor importance; at the edge.",
     "ex": [
       {
@@ -2991,6 +3192,7 @@
     ]
   },
   "voc:C2:missgönnen": {
+    "ipa": "mɪsˈɡœnən",
     "ex": [
       {
         "de": "Sie missgönnt ihrer Schwester den Erfolg.",
@@ -3005,6 +3207,7 @@
     ]
   },
   "voc:C2:mithin": {
+    "ipa": "mɪtˈhɪn",
     "def": "Therefore; as a result.",
     "ex": [
       {
@@ -3020,6 +3223,7 @@
     ]
   },
   "voc:C2:mittelbar": {
+    "ipa": "ˈmɪtl̩baːɐ̯",
     "ex": [
       {
         "de": "Die Firma ist mittelbar beteiligt.",
@@ -3034,6 +3238,7 @@
     ]
   },
   "voc:C2:negieren": {
+    "ipa": "neˈɡiːʁən",
     "def": "To deny or reject something as untrue or invalid.",
     "ex": [
       {
@@ -3049,6 +3254,7 @@
     ]
   },
   "voc:C2:nuanciert": {
+    "ipa": "nyãˈsiːɐ̯t",
     "def": "Marked by fine, subtle distinctions.",
     "ex": [
       {
@@ -3064,6 +3270,7 @@
     ]
   },
   "voc:C2:obsolet": {
+    "ipa": "ɔpzoˈleːt",
     "def": "No longer in use; out of date.",
     "ex": [
       {
@@ -3079,6 +3286,7 @@
     ]
   },
   "voc:C2:oszillieren": {
+    "ipa": "ɔst͡sɪˈliːʁən",
     "def": "To move or waver back and forth between positions.",
     "ex": [
       {
@@ -3094,6 +3302,7 @@
     ]
   },
   "voc:C2:paradox": {
+    "ipa": "paʁaˈdɔks",
     "def": "Seemingly self-contradictory yet perhaps true.",
     "ex": [
       {
@@ -3109,6 +3318,7 @@
     ]
   },
   "voc:C2:patentieren": {
+    "ipa": "patɛnˈtiːʁən",
     "ex": [
       {
         "de": "Die Firma will die Erfindung patentieren.",
@@ -3123,6 +3333,7 @@
     ]
   },
   "voc:C2:perpetuieren": {
+    "ipa": "pɛʁpetuˈiːʁən",
     "def": "To cause something to continue indefinitely.",
     "ex": [
       {
@@ -3138,6 +3349,7 @@
     ]
   },
   "voc:C2:pointieren": {
+    "ipa": "po̯ɛ̃ˈtiːʁən",
     "def": "To sharpen a statement so that its point stands out.",
     "ex": [
       {
@@ -3153,6 +3365,7 @@
     ]
   },
   "voc:C2:polemisch": {
+    "ipa": "poˈleːmɪʃ",
     "def": "Strongly attacking or defending an opinion in a controversy.",
     "ex": [
       {
@@ -3168,6 +3381,7 @@
     ]
   },
   "voc:C2:profund": {
+    "ipa": "pʁoˈfʊnt",
     "def": "Deep and far-reaching in thought or knowledge.",
     "ex": [
       {
@@ -3183,6 +3397,7 @@
     ]
   },
   "voc:C2:prägnant": {
+    "ipa": "pʁɛˈɡnant",
     "def": "Expressed briefly and strikingly, with nothing wasted.",
     "ex": [
       {
@@ -3198,6 +3413,7 @@
     ]
   },
   "voc:C2:redundant": {
+    "ipa": "ʁedʊnˈdant",
     "def": "More than is needed; repeated unnecessarily.",
     "ex": [
       {
@@ -3213,6 +3429,7 @@
     ]
   },
   "voc:C2:rekurrent": {
+    "ipa": "ʁekʊˈʁɛnt",
     "def": "Occurring again and again.",
     "ex": [
       {
@@ -3228,6 +3445,7 @@
     ]
   },
   "voc:C2:replizieren": {
+    "ipa": "ʁepliˈt͡siːʁən",
     "ex": [
       {
         "de": "Andere Forscher konnten die Studie nicht replizieren.",
@@ -3242,6 +3460,7 @@
     ]
   },
   "voc:C2:rudimentär": {
+    "ipa": "ʁudimɛnˈtɛːɐ̯",
     "def": "Basic and undeveloped; at an early stage.",
     "ex": [
       {
@@ -3257,6 +3476,7 @@
     ]
   },
   "voc:C2:sich einverleiben": {
+    "ipa": "ˈaɪ̯nfɛɐ̯ˌlaɪ̯bn̩",
     "ex": [
       {
         "de": "Der Konzern will sich den Konkurrenten einverleiben.",
@@ -3271,6 +3491,7 @@
     ]
   },
   "voc:C2:sich entledigen": {
+    "ipa": "ɛntˈleːdɪɡn̩",
     "ex": [
       {
         "de": "Die Firma will sich ihrer Schulden entledigen.",
@@ -3285,6 +3506,7 @@
     ]
   },
   "voc:C2:sich verselbstständigen": {
+    "ipa": "fɛɐ̯ˈzɛlpstʃtɛndɪɡn̩",
     "def": "To become independent of its origin and beyond control.",
     "ex": [
       {
@@ -3300,6 +3522,7 @@
     ]
   },
   "voc:C2:stringent": {
+    "ipa": "ʃtʁɪnˈɡɛnt",
     "def": "Tightly reasoned and consistent throughout.",
     "ex": [
       {
@@ -3315,6 +3538,7 @@
     ]
   },
   "voc:C2:subsumieren": {
+    "ipa": "zʊpzuˈmiːʁən",
     "def": "To include something within a larger category or principle.",
     "ex": [
       {
@@ -3330,6 +3554,7 @@
     ]
   },
   "voc:C2:subversiv": {
+    "ipa": "zʊpvɛʁˈziːf",
     "def": "Seeking to undermine an established system or authority.",
     "ex": [
       {
@@ -3345,6 +3570,7 @@
     ]
   },
   "voc:C2:suggerieren": {
+    "ipa": "zʊɡeˈʁiːʁən",
     "def": "To lead someone to believe something indirectly.",
     "ex": [
       {
@@ -3360,6 +3586,7 @@
     ]
   },
   "voc:C2:suggestiv": {
+    "ipa": "zʊɡɛsˈtiːf",
     "def": "Tending to lead the mind toward a particular idea.",
     "ex": [
       {
@@ -3375,6 +3602,7 @@
     ]
   },
   "voc:C2:tendenziös": {
+    "ipa": "tɛndɛnˈt͡si̯øːs",
     "def": "Biased in favour of a particular point of view.",
     "ex": [
       {
@@ -3390,6 +3618,7 @@
     ]
   },
   "voc:C2:transzendieren": {
+    "ipa": "tʁanst͡sɛnˈdiːʁən",
     "def": "To rise above or go beyond ordinary limits.",
     "ex": [
       {
@@ -3405,6 +3634,7 @@
     ]
   },
   "voc:C2:treffend": {
+    "ipa": "ˈtʁɛfn̩t",
     "def": "Exactly right and well chosen.",
     "ex": [
       {
@@ -3420,6 +3650,7 @@
     ]
   },
   "voc:C2:ubiquitär": {
+    "ipa": "ubikviˈtɛːɐ̯",
     "def": "Present or found everywhere.",
     "ex": [
       {
@@ -3435,6 +3666,7 @@
     ]
   },
   "voc:C2:unbeschadet": {
+    "ipa": "ˈʊnbəʃaːdət",
     "def": "Without being affected by; regardless of.",
     "ex": [
       {
@@ -3450,6 +3682,7 @@
     ]
   },
   "voc:C2:unterbleiben": {
+    "ipa": "ˌʊntɐˈblaɪ̯bn̩",
     "ex": [
       {
         "de": "Solche Fehler sollten künftig unterbleiben.",
@@ -3464,6 +3697,7 @@
     ]
   },
   "voc:C2:unterprivilegiert": {
+    "ipa": "ˈʊntɐpʁivileˌɡiːɐ̯t",
     "ex": [
       {
         "de": "Das Projekt unterstützt Kinder aus unterprivilegierten Familien.",
@@ -3478,6 +3712,7 @@
     ]
   },
   "voc:C2:unverfroren": {
+    "ipa": "ˈʊnfɛɐ̯ˌfʁoːʁən",
     "ex": [
       {
         "de": "Das ist eine unverfrorene Lüge.",
@@ -3492,6 +3727,7 @@
     ]
   },
   "voc:C2:urkundlich": {
+    "ipa": "ˈuːɐ̯ˌkʊntlɪç",
     "ex": [
       {
         "de": "Das Dorf wurde 1150 zum ersten Mal urkundlich erwähnt.",
@@ -3506,6 +3742,7 @@
     ]
   },
   "voc:C2:verantworten": {
+    "ipa": "fɛɐ̯ˈʔantvɔʁtn̩",
     "def": "To take responsibility and be accountable for something.",
     "ex": [
       {
@@ -3521,6 +3758,7 @@
     ]
   },
   "voc:C2:vergelten": {
+    "ipa": "fɛɐ̯ˈɡɛltn̩",
     "ex": [
       {
         "de": "Wie kann ich dir das jemals vergelten?",
@@ -3535,6 +3773,7 @@
     ]
   },
   "voc:C2:verifizieren": {
+    "ipa": "veʁifiˈt͡siːʁən",
     "def": "To check and confirm that something is true.",
     "ex": [
       {
@@ -3550,6 +3789,7 @@
     ]
   },
   "voc:C2:verjähren": {
+    "ipa": "fɛɐ̯ˈjɛːʁən",
     "ex": [
       {
         "de": "Die Tat ist inzwischen verjährt.",
@@ -3564,6 +3804,7 @@
     ]
   },
   "voc:C2:vermittels": {
+    "ipa": "fɛɐ̯ˈmɪtl̩s",
     "def": "Through the use of; by way of.",
     "ex": [
       {
@@ -3579,6 +3820,7 @@
     ]
   },
   "voc:C2:vertretbar": {
+    "ipa": "fɛɐ̯ˈtʁeːtbaːɐ̯",
     "def": "Able to be defended as reasonable or acceptable.",
     "ex": [
       {
@@ -3594,6 +3836,7 @@
     ]
   },
   "voc:C2:vieldeutig": {
+    "ipa": "ˈfiːldɔɪ̯tɪç",
     "def": "Open to several meanings.",
     "ex": [
       {
@@ -3609,6 +3852,7 @@
     ]
   },
   "voc:C2:vollstrecken": {
+    "ipa": "fɔlˈʃtʁɛkn̩",
     "ex": [
       {
         "de": "Das Urteil wurde nie vollstreckt.",
@@ -3623,6 +3867,7 @@
     ]
   },
   "voc:C2:vorbehaltlich": {
+    "ipa": "ˈfoːɐ̯bəˌhaltlɪç",
     "ex": [
       {
         "de": "Das Angebot gilt vorbehaltlich der Zustimmung der Bank.",
@@ -3637,6 +3882,7 @@
     ]
   },
   "voc:C2:vorderhand": {
+    "ipa": "ˈfɔʁdɐhant",
     "def": "For now; until something changes.",
     "ex": [
       {
@@ -3652,6 +3898,7 @@
     ]
   },
   "voc:C2:wahrlich": {
+    "ipa": "ˈvaːɐ̯lɪç",
     "def": "In truth; really (formal or literary).",
     "ex": [
       {
@@ -3667,6 +3914,7 @@
     ]
   },
   "voc:C2:walten": {
+    "ipa": "ˈvaltn̩",
     "ex": [
       {
         "de": "Hier sollte man Vorsicht walten lassen.",
@@ -3681,6 +3929,7 @@
     ]
   },
   "voc:C2:würdigen": {
+    "ipa": "ˈvʏʁdɪɡn̩",
     "def": "To recognise and honour the worth of something.",
     "ex": [
       {
@@ -3696,6 +3945,7 @@
     ]
   },
   "voc:C2:zukunftsfähig": {
+    "ipa": "ˈt͡suːkʊnft͡sfɛːɪç",
     "def": "Able to remain workable and sustainable in the years ahead.",
     "ex": [
       {
@@ -3711,6 +3961,7 @@
     ]
   },
   "voc:C2:zurechnungsfähig": {
+    "ipa": "ˈt͡suːˌʁɛçnʊŋsˌfɛːɪç",
     "ex": [
       {
         "de": "Das Gericht hält den Täter für zurechnungsfähig.",
@@ -3725,6 +3976,7 @@
     ]
   },
   "voc:C2:zutage treten": {
+    "ipa": "t͡suˈtaːɡə ˈtʁeːtn̩",
     "def": "To become visible or known.",
     "ex": [
       {
@@ -3740,6 +3992,7 @@
     ]
   },
   "voc:C2:zwecks": {
+    "ipa": "t͡svɛks",
     "def": "In order to achieve; for the purpose of.",
     "ex": [
       {
@@ -3755,6 +4008,7 @@
     ]
   },
   "voc:C2:Überhand nehmen": {
+    "ipa": "yːbɐˈhant ˈneːmən",
     "def": "To grow excessive and hard to control.",
     "ex": [
       {
@@ -3770,6 +4024,7 @@
     ]
   },
   "voc:C2:über den Tellerrand schauen": {
+    "ipa": "yːbɐ deːn ˈtɛlɐʁant ˈʃaʊ̯ən",
     "def": "To look beyond one's own narrow point of view.",
     "ex": [
       {

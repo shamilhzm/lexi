@@ -350,6 +350,10 @@ after the last card, minutes at ten seconds an item):
 | `detail/` (6 level files, lazy) | 1,196.7 KB | 104.1 B | ~3,050 KB | — |
 | `inflections.json` | 172.9 KB | 15.0 B | ~440 KB | — |
 
+*Since 2026-12-25 the IPA is in `detail/`, not the pack: 359.8 KB, room for about 4,650 more
+cards, and about 784 KB projected at 30,000. Phase 1 fits; Phase 2 still needs the chunking
+below (BACKLOG, item 2).*
+
 The pack has **73.3 KB of headroom, about 2,100 cards**. Chunking needs:
 
 - the core pack boots and register packs load on demand;

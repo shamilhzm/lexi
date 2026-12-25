@@ -9,9 +9,8 @@
 // `cards.json` had also reached its 480 KB ceiling (scripts/budget.ts), which blocked
 // the next batch of cards.
 //
-// Nothing is moved or derived. Every field stays in the boot file (the feed's first
-// screen shows the IPA and the gloss, so moving either would make it pop in late), and every card id is carried
-// verbatim. An id rebuilt from `level` + `term` would save another 40 KB. But it is the
+// Nothing is derived, and since 2026-12-25 one field is moved: `ipa` (`LATE`, below).
+// Every card is still here, and every card id is carried verbatim. An id rebuilt from `level` + `term` would save another 40 KB. But it is the
 // key every learner's FSRS schedule hangs on, and a derivation that ever disagreed with
 // the stored id would re-point a schedule without a sound (CONTRIBUTING, *a card id is a
 // promise*).
@@ -28,7 +27,23 @@
 // that case. The reverse direction (an old shell reading the pack) never happens, because
 // the pack has its own URL and an old shell never asks for it.
 
+// ## What waits *(2026-12-25)*
+//
+// The pack was at 469.8 of 480 KB, and the IPA was 110 KB of it: the least compressible
+// field on a card, and the only one here that is **shown and never read**. No count,
+// queue, drill, search or text match looks at it, so a card without it is wrong nowhere.
+// `syn` and `plural` would free more, and may not go: the drills use `syn` to keep a
+// right answer from being marked wrong, and `plural` decides which drills a noun gets.
+// Splitting by *card* (levels, registers) is refused for now for the reason in
+// scripts/corpus/split.ts: completions and snapshots are written from the whole corpus.
+//
+// The IPA travels in `detail/<level>.json`, beside the examples, and `data/detail.ts`
+// attaches both. `cards.json` keeps it, for the word pages and as the boot's fallback.
+
 export type CardRow = Record<string, unknown>;
+
+/** The fields the boot file leaves to `detail/<level>.json`. */
+export const LATE: readonly string[] = ['ipa'];
 
 /** Bump when the row layout changes, and teach `unpackCards` the old one first. */
 export const PACK_VERSION = 1;
@@ -57,11 +72,12 @@ export function unpackCards(json: unknown): CardRow[] | null {
   return out;
 }
 
-/** Pack the rows. **Throws** rather than return a pack that would not unpack to exactly
+/** Pack the rows, without the fields in `late`. **Throws** rather than return a pack that would not unpack to exactly
  *  these cards: a row missing a key (a positional row cannot say "absent"), or any
  *  value JSON would change. The build runs this, so a lossy pack fails the build
  *  instead of reaching a phone. */
-export function packCards(cards: CardRow[]): CardPack {
+export function packCards(all: CardRow[], late: readonly string[] = []): CardPack {
+  const cards = late.length ? all.map((c) => Object.fromEntries(Object.entries(c).filter(([k]) => !late.includes(k)))) : all;
   // The key list comes from the data, in first-seen order (LESSONS: count the cases in
   // the data before writing the list).
   const keys: string[] = [];

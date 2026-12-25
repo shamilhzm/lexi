@@ -144,6 +144,12 @@ window.addEventListener('vite:preloadError', (event) => {
 
 // Register the service worker for offline use (production only).
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
+  // The first visit's detail was fetched before this worker existed (data/detail.ts).
+  if (!navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      void import('./data/detail.ts').then((m) => m.keepLoadedDetail());
+    }, { once: true });
+  }
   window.addEventListener('load', () => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
   });
