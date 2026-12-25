@@ -28,20 +28,13 @@ const HOMOPHONES = [
   'Rad fahren · das Radfahren',
 ];
 
-/** A governed or phrase card transcribed as its head word alone. Incomplete, not
- *  wrong: the head word is the card's own. */
-const HEAD_WORD_ONLY = [
-  'das Problem · ein Problem lösen', 'denken · denken an + A', 'warten · warten auf + A',
-  'angewiesen · angewiesen sein auf', 'ausrichten · ausrichten auf',
-];
-
 const lemma = (t: string) => t.replace(/^(der\/die|der|die|das)\s+/, '').replace(/^sich\s+/, '')
   .replace(/\s*\+\s*[ADG]$/, '').replace(/\s*\(.*\)$/, '').toLowerCase();
 /** One spelling of a group, whatever order its terms were written in. */
 const groupKey = (terms: string[]) =>
   [...terms].sort((a, b) => lemma(a).localeCompare(lemma(b)) || a.localeCompare(b)).join(' · ');
 
-const RULED = new Set([...HOMOPHONES, ...HEAD_WORD_ONLY].map((g) => groupKey(g.split(' · '))));
+const RULED = new Set([...HOMOPHONES].map((g) => groupKey(g.split(' · '))));
 
 function sharedIpaGroups(corpus: Word[]): string[] {
   const byIpa = new Map<string, Word[]>();
@@ -59,7 +52,7 @@ describe('a pronunciation two cards share', () => {
   const corpus: Word[] = JSON.parse(readFileSync('public/data/vocab.json', 'utf8'));
   const groups = sharedIpaGroups(corpus);
 
-  it('is a ruled homophone, a ruled duplicate, or a head word, never a borrowed IPA', () => {
+  it('is a ruled homophone, never a borrowed IPA', () => {
     expect(groups.filter((g) => !RULED.has(g))).toEqual([]);
   });
 
