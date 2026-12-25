@@ -13,19 +13,19 @@ words given, and pass only if told apart with the drawings that ship.
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
 | ✓ | der Bleistift | pencil · der Bleistift | ✓ | 1 | der Kugelschreiber ✓ sure; der Radiergummi ✓ sure | ochre 77% | 920 |
-| ✓ | der Kugelschreiber | pen · der Kugelschreiber | ✓ | 1 | der Bleistift ✓ sure; schreiben ✓ sure | sky 93% | 1094 |
+| ✓ | der Kugelschreiber | pen · der Kugelschreiber | ✓ | 1 | der Füller ✓ sure; der Bleistift ✓ sure; schreiben ✓ sure | sky 93% | 1094 |
 | ✓ | der Radiergummi | eraser · der Radiergummi | ✓ | 1 | der Bleistift ✓ sure | coral 62% | 804 |
-| ✓ | das Heft | notebook · das Heft | ✓ | 2 | das Buch ✓ sure; das Papier ✓ sure; schreiben ✓ sure | coral 60% | 1688 |
-| ✓ | das Papier | papers · die Papiere | ✗ die | 1 | das Heft ✓ sure; das Heft ✓ sure | graphite 100% | 460 |
-| ✓ | der Brief | letter · der Brief | ✓ | 1 | die Briefmarke ✓ sure; schreiben ✓ sure | camel 100% | 1575 |
+| ✓ | das Heft | notebook · das Heft | ✓ | 2 | das Notizbuch ✓ sure; das Buch ✓ sure; das Papier ✓ sure; schreiben ✓ sure | coral 60% | 1688 |
+| ✓ | das Papier | papers · die Papiere | ✗ die | 1 | der Zettel ✓ sure; das Heft ✓ sure; das Heft ✓ sure | graphite 100% | 460 |
+| ✓ | der Brief | letter · der Brief | ✓ | 1 | der Umschlag ✓ fairly sure; die Briefmarke ✓ sure; schreiben ✓ sure | camel 100% | 1575 |
 | ✓ | die Briefmarke | stamp · die Briefmarke | ✓ | 1 | der Brief ✓ sure; die Postkarte ✓ sure | sky 84% | 3065 |
 | ✓ | die Postkarte | postcard · die Postkarte | ✓ | 1 | das Foto ✓ sure; die Briefmarke ✓ sure; die Karte ✓ sure | sky 78% | 2261 |
-| ✓ | die Zeitung | newspaper · die Zeitung | ✓ | 1 | der Kiosk ✓ sure; das Buch ✓ sure; der Kiosk ✓ sure | sky 54% | 830 |
+| ✓ | die Zeitung | newspaper · die Zeitung | ✓ | 1 | die Zeitschrift ✓ sure; der Kiosk ✓ sure; das Buch ✓ sure; der Kiosk ✓ sure | sky 54% | 830 |
 | ✓ | die Musik | music · die Musik | ✓ | 1 | das Radio ✓ sure; hören ✓ sure; tanzen ✓ sure | coral 50% | 1207 |
 | ✓ | der Film | film · der Film | ✓ | 1 | das Kino ✓ sure | graphite 85% | 1759 |
 | ✓ | das Radio | radio · das Radio | ✓ | 1 | die Musik ✓ sure | coral 78% | 1264 |
 | ✓ | die Karte | playing cards · die Spielkarten | ✓ | 1 | die Kreditkarte ✓ sure; die Postkarte ✓ sure; die Kinokarte ✓ sure | sky 82% | 2292 |
-| ✓ | der Kalender | calendar · der Kalender | ✓ | 1 | – | coral 100% | 1026 |
+| ✓ | der Kalender | calendar · der Kalender | ✓ | 1 | die Tabelle ✓ sure | coral 100% | 1026 |
 | ✓ | die Idee | idea · die Idee | ✓ | 1 | die Lampe ✓ sure; denken ✓ sure | ochre 58% | 2898 |
 
 ## Redrawn after a blind failure

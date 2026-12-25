@@ -768,6 +768,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Füller",
+     "round": 1,
+     "sha": "00ca16aeca",
+     "withSha": "02080c4cd2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a nib and cap, while A has a click button."
+    },
+    {
      "with": "voc:A1:der Bleistift",
      "round": 1,
      "sha": "00ca16aeca",
@@ -856,6 +865,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Notizbuch",
+     "round": 1,
+     "sha": "ef3170428a",
+     "withSha": "23aa04ad0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows thin school exercise books with squared paper, while A is a spiral notebook."
+    },
+    {
      "with": "voc:A1:das Buch",
      "round": 1,
      "sha": "afb3fe609c",
@@ -934,6 +952,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Zettel",
+     "round": 1,
+     "sha": "0a47ee81be",
+     "withSha": "e509ba17b0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of blank sheets, while B is a torn, taped scrap with writing."
+    },
+    {
      "with": "voc:A1:das Heft",
      "round": 1,
      "sha": "0a47ee81be",
@@ -975,6 +1002,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Umschlag",
+     "round": 1,
+     "sha": "540fef6d66",
+     "withSha": "8379b7acc8",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a written sheet coming out, while B shows an envelope with no writing."
+    },
     {
      "with": "voc:A1:die Briefmarke",
      "round": 1,
@@ -1110,6 +1146,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Zeitschrift",
+     "round": 1,
+     "sha": "a063c3dd0f",
+     "withSha": "e6684e4b8a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has columns and headlines, while B has a glossy cover with a portrait."
+    },
     {
      "with": "voc:A1:der Kiosk",
      "round": 2,
@@ -1328,7 +1373,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Tabelle",
+     "round": 1,
+     "sha": "55078e7f1d",
+     "withSha": "7698c4bc98",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a hanging sheet of days, while B has row and column headers."
+    }
+   ]
   },
   "voc:A1:die Idee": {
    "status": "passed",

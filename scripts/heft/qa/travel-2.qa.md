@@ -12,10 +12,10 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | der Koffer | suitcase · der Koffer | ✓ | 1 | das Gepäck ✓ sure | brick 88% | 1288 |
+| ✓ | der Koffer | suitcase · der Koffer | ✓ | 1 | der Rucksack ✓ sure; packen ✓ sure; das Gepäck ✓ sure | brick 88% | 1288 |
 | ✓ | das Gepäck | luggage · das Gepäck | ✓ | 1 | der Koffer ✓ sure | brick 43% | 2952 |
 | ✓ | der Pass | passport · der Reisepass | ✓ | 2 | der Ausweis ✓ sure | brick 88% | 2300 |
-| ✓ | der Ausweis | ID card · der Ausweis | ✓ | 1 | der Pass ✓ fairly sure; der Pass ✓ sure | sky 95% | 1764 |
+| ✓ | der Ausweis | ID card · der Ausweis | ✓ | 1 | der Führerschein ✓ sure; der Pass ✓ fairly sure; der Pass ✓ sure | sky 95% | 1764 |
 | ✓ | die Fahrkarte | ticket · die Fahrkarte | ✓ | 1 | die Kinokarte ✓ sure; die Kinokarte ✓ sure | camel 89% | 1877 |
 | ✓ | die Kinokarte | movie ticket · die Kinokarte | ✓ | 2 | die Fahrkarte ✓ sure; die Karte ✓ sure | brick 76% | 2339 |
 | ✓ | der Reiseführer | tour guide · der Reiseleiter | ✓ | 1 | der Tourist ✓ fairly sure | leaf 67% | 2615 |

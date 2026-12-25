@@ -1,0 +1,431 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-town-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "1292e76d03": "voc:A1:die Schule",
+  "13e51083e6": "voc:A2:die Flagge",
+  "15642dcb48": "voc:A1:der Platz",
+  "2448cf1307": "voc:A2:der Verkehr",
+  "2681385b7a": "voc:A2:das Gebäude",
+  "3dfbdd6615": "voc:A2:überqueren",
+  "44aaf0e1b2": "voc:A1:das Haus",
+  "5b920c2fc9": "voc:A2:das Rathaus",
+  "603baa82ad": "voc:A2:die Altstadt",
+  "6f12bf50c6": "voc:A2:das Parkhaus",
+  "72a4731341": "voc:A2:das Schloss (Gebäude)",
+  "781396e561": "voc:A2:parken",
+  "7836911b65": "voc:A1:die Autobahn",
+  "7d98625c38": "voc:A2:das Erdgeschoss",
+  "87bc91d0d6": "voc:A2:die Ampel",
+  "94676cb637": "voc:A2:die Etage",
+  "979b986991": "voc:A2:das Reihenhaus",
+  "ab10c0128e": "voc:A2:der Hof",
+  "b1ce37ee48": "voc:A2:die Hütte",
+  "bd5ce62fef": "voc:A2:das Hochhaus",
+  "bd904a681e": "voc:A2:die Fabrik",
+  "bd98c7ea3a": "voc:A2:der Stau",
+  "bdbe453fb7": "voc:A2:der Dom",
+  "c9df29432d": "voc:A2:der Turm",
+  "d1262deccf": "voc:A2:der Spielplatz",
+  "d935f882ad": "voc:A2:der Dom",
+  "e3edd906be": "voc:A2:die Gasse",
+  "ef41a89bdc": "voc:A2:die Baustelle",
+  "f152c56569": "voc:A1:die Kirche",
+  "f33e3b50d8": "voc:A1:die Straße",
+  "f843a5608f": "voc:A2:das Denkmal"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "13e51083e6": {
+     "en": "flag",
+     "alt": [
+      "banner",
+      "flagpole"
+     ],
+     "de": "die Fahne"
+    },
+    "3dfbdd6615": {
+     "en": "to cross (the street)",
+     "alt": [
+      "zebra crossing",
+      "pedestrian"
+     ],
+     "de": "überqueren"
+    },
+    "6f12bf50c6": {
+     "en": "parking garage",
+     "alt": [
+      "multi-storey car park",
+      "car park"
+     ],
+     "de": "das Parkhaus"
+    },
+    "7d98625c38": {
+     "en": "ground floor",
+     "alt": [
+      "downstairs",
+      "basement"
+     ],
+     "de": "das Erdgeschoss"
+    },
+    "979b986991": {
+     "en": "terraced house",
+     "alt": [
+      "row house",
+      "neighbour"
+     ],
+     "de": "das Reihenhaus"
+    },
+    "bd5ce62fef": {
+     "en": "high-rise building",
+     "alt": [
+      "skyscraper",
+      "tower block"
+     ],
+     "de": "das Hochhaus"
+    },
+    "c9df29432d": {
+     "en": "tower",
+     "alt": [
+      "castle tower",
+      "castle"
+     ],
+     "de": "der Turm"
+    },
+    "e3edd906be": {
+     "en": "alley",
+     "alt": [
+      "lane",
+      "narrow street"
+     ],
+     "de": "die Gasse"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "2448cf1307": {
+     "en": "traffic",
+     "alt": [
+      "road",
+      "street"
+     ],
+     "de": "der Verkehr"
+    },
+    "5b920c2fc9": {
+     "en": "town hall",
+     "alt": [
+      "school",
+      "city hall"
+     ],
+     "de": "das Rathaus"
+    },
+    "72a4731341": {
+     "en": "castle",
+     "alt": [
+      "palace",
+      "fortress"
+     ],
+     "de": "das Schloss"
+    },
+    "87bc91d0d6": {
+     "en": "traffic light",
+     "alt": [
+      "stoplight",
+      "signal"
+     ],
+     "de": "die Ampel"
+    },
+    "ab10c0128e": {
+     "en": "courtyard",
+     "alt": [
+      "backyard",
+      "yard"
+     ],
+     "de": "der Hof"
+    },
+    "bd904a681e": {
+     "en": "factory",
+     "alt": [
+      "plant",
+      "industry"
+     ],
+     "de": "die Fabrik"
+    },
+    "d1262deccf": {
+     "en": "playground",
+     "alt": [
+      "slide",
+      "swing"
+     ],
+     "de": "der Spielplatz"
+    },
+    "ef41a89bdc": {
+     "en": "construction site",
+     "alt": [
+      "building site",
+      "crane"
+     ],
+     "de": "die Baustelle"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "2681385b7a": {
+     "en": "building",
+     "alt": [
+      "apartment building",
+      "old building"
+     ],
+     "de": "das Gebäude"
+    },
+    "603baa82ad": {
+     "en": "old town",
+     "alt": [
+      "town square",
+      "village"
+     ],
+     "de": "die Altstadt"
+    },
+    "781396e561": {
+     "en": "to park",
+     "alt": [
+      "parking space",
+      "parallel parking"
+     ],
+     "de": "parken"
+    },
+    "94676cb637": {
+     "en": "floor (storey)",
+     "alt": [
+      "first floor",
+      "upstairs"
+     ],
+     "de": "der Stock"
+    },
+    "b1ce37ee48": {
+     "en": "cabin",
+     "alt": [
+      "log cabin",
+      "hut"
+     ],
+     "de": "die Hütte"
+    },
+    "bd98c7ea3a": {
+     "en": "traffic jam",
+     "alt": [
+      "traffic",
+      "congestion"
+     ],
+     "de": "der Stau"
+    },
+    "d935f882ad": {
+     "en": "church",
+     "alt": [
+      "cathedral"
+     ],
+     "de": "die Kirche"
+    },
+    "f843a5608f": {
+     "en": "monument",
+     "alt": [
+      "memorial",
+      "obelisk"
+     ],
+     "de": "das Denkmal"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2681385b7a",
+     "B": "bd5ce62fef",
+     "reply": {
+      "A": "building (das Gebäude)",
+      "B": "skyscraper, high-rise building (das Hochhaus)",
+      "confidence": "sure",
+      "why": "B shows a tall tower block among small houses, while A is an ordinary generic building."
+     }
+    },
+    "p2": {
+     "A": "44aaf0e1b2",
+     "B": "979b986991",
+     "reply": {
+      "A": "house (das Haus)",
+      "B": "terraced house, townhouse, row house (das Reihenhaus)",
+      "confidence": "sure",
+      "why": "B shows a row of joined houses with one highlighted, and A is a single detached house."
+     }
+    },
+    "p3": {
+     "A": "d935f882ad",
+     "B": "f152c56569",
+     "reply": {
+      "A": "cathedral (der Dom)",
+      "B": "church (die Kirche)",
+      "confidence": "sure",
+      "why": "A is a grand twin-spired building with a rose window, and B is a modest village church."
+     }
+    },
+    "p4": {
+     "A": "72a4731341",
+     "B": "c9df29432d",
+     "reply": {
+      "A": "castle, palace (das Schloss (Gebäude))",
+      "B": "tower (der Turm)",
+      "confidence": "sure",
+      "why": "A is a castle with several turrets and a gate, and B is a single tower."
+     }
+    },
+    "p5": {
+     "A": "15642dcb48",
+     "B": "603baa82ad",
+     "reply": {
+      "A": "square; seat, space (der Platz)",
+      "B": "old town (die Altstadt)",
+      "confidence": "fairly sure",
+      "why": "A emphasises a wide paved open square, while B shows half-timbered old houses."
+     }
+    },
+    "p6": {
+     "A": "2448cf1307",
+     "B": "bd98c7ea3a",
+     "reply": {
+      "A": "traffic (der Verkehr)",
+      "B": "traffic jam (der Stau)",
+      "confidence": "sure",
+      "why": "A shows vehicles moving in both directions, and B shows cars packed bumper to bumper."
+     }
+    },
+    "p7": {
+     "A": "7836911b65",
+     "B": "bd98c7ea3a",
+     "reply": {
+      "A": "motorway, highway (die Autobahn)",
+      "B": "traffic jam (der Stau)",
+      "confidence": "sure",
+      "why": "A is a divided multi-lane road with a motorway sign, and B is a queue of stopped cars."
+     }
+    },
+    "p8": {
+     "A": "6f12bf50c6",
+     "B": "781396e561",
+     "reply": {
+      "A": "multi-storey car park (das Parkhaus)",
+      "B": "to park (parken)",
+      "confidence": "sure",
+      "why": "A is a building with cars on several levels, and B shows a car manoeuvring into a space."
+     }
+    },
+    "p9": {
+     "A": "7d98625c38",
+     "B": "94676cb637",
+     "reply": {
+      "A": "ground floor (das Erdgeschoss)",
+      "B": "floor, storey (die Etage)",
+      "confidence": "sure",
+      "why": "A highlights the level with the entrance door, and B highlights an upper storey."
+     }
+    },
+    "p10": {
+     "A": "e3edd906be",
+     "B": "f33e3b50d8",
+     "reply": {
+      "A": "alley, lane (die Gasse)",
+      "B": "street, road (die Straße)",
+      "confidence": "sure",
+      "why": "A is a narrow cobbled passage between houses, and B is a wide road with street lamps."
+     }
+    },
+    "p11": {
+     "A": "603baa82ad",
+     "B": "ab10c0128e",
+     "reply": {
+      "A": "old town (die Altstadt)",
+      "B": "courtyard (der Hof)",
+      "confidence": "sure",
+      "why": "B is a space enclosed by building walls with bins and a bike, and A shows half-timbered houses and a fountain."
+     }
+    },
+    "p12": {
+     "A": "1292e76d03",
+     "B": "5b920c2fc9",
+     "reply": {
+      "A": "school (die Schule)",
+      "B": "town hall (das Rathaus)",
+      "confidence": "sure",
+      "why": "A has a children-crossing sign, and B has flags, a large clock and a stepped gable."
+     }
+    },
+    "p13": {
+     "A": "3dfbdd6615",
+     "B": "87bc91d0d6",
+     "reply": {
+      "A": "to cross (a street) (überqueren)",
+      "B": "traffic light (die Ampel)",
+      "confidence": "sure",
+      "why": "A shows a person walking across a zebra crossing, and B shows a traffic light."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "bdbe453fb7": {
+     "en": "cathedral",
+     "alt": [
+      "church",
+      "minster"
+     ],
+     "de": "der Dom"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "bdbe453fb7",
+     "B": "f152c56569",
+     "reply": {
+      "A": "cathedral (der Dom)",
+      "B": "church (die Kirche)",
+      "confidence": "sure",
+      "why": "A is a huge twin-towered building with a rose window dwarfing the houses and people, while B is a modest single-tower village church."
+     }
+    }
+   }
+  }
+ ]
+}

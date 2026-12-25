@@ -1,0 +1,617 @@
+{
+ "chunk": "a2-food-1",
+ "words": {
+  "voc:A2:das Würstchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "drawn on a plate with mustard and lifted out of the pot with tongs; both testers said *sausage*, which is die Wurst. A third try, tiny ones beside a big one, was too poor to test. Beside die Wurst it was told apart."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A2:der Schokoladenkuchen": {
+   "status": "skipped",
+   "skip": {
+    "code": "BLIND",
+    "why": "drawn as a slice, as a whole cake with a bar of chocolate, and as a slice with a square of chocolate and curls on it; the testers said *cake*, *chocolate* and *cake*, with *chocolate cake* only second. Beside die Torte it was told apart."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A2:die Brezel": {
+   "status": "passed",
+   "sha": "18e4c2c8b7",
+   "bytes": 4200,
+   "pencil": "brown",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "18e4c2c8b7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pretzel",
+     "alt": [
+      "soft pretzel",
+      "pastry"
+     ],
+     "de": "die Brezel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Burger": {
+   "status": "passed",
+   "sha": "18024bcd38",
+   "bytes": 2152,
+   "pencil": "camel",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "18024bcd38",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hamburger",
+     "alt": [
+      "burger"
+     ],
+     "de": "der Hamburger",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Sandwich": {
+   "status": "passed",
+   "sha": "dabf144ba3",
+   "bytes": 1547,
+   "pencil": "camel",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "dabf144ba3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sandwich",
+     "alt": [
+      "club sandwich"
+     ],
+     "de": "das Sandwich",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Toast": {
+   "status": "passed",
+   "sha": "6a3b79c7e9",
+   "bytes": 2188,
+   "pencil": "graphite",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "6a3b79c7e9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "toast",
+     "alt": [
+      "slice of bread",
+      "toaster"
+     ],
+     "de": "der Toast",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Pommes": {
+   "status": "passed",
+   "sha": "b0652596bb",
+   "bytes": 3413,
+   "pencil": "ochre",
+   "share": 0.71,
+   "tries": [
+    {
+     "sha": "b0652596bb",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fries",
+     "alt": [
+      "chips",
+      "French fries"
+     ],
+     "de": "die Pommes frites",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Schnitzel": {
+   "status": "passed",
+   "sha": "c25211558d",
+   "bytes": 2282,
+   "pencil": "camel",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "c25211558d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "schnitzel",
+     "alt": [
+      "cutlet",
+      "breaded escalope"
+     ],
+     "de": "das Schnitzel",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Steak",
+     "round": 1,
+     "sha": "c25211558d",
+     "withSha": "9008d6681f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has grill marks and a pink cut face, while B is a breaded flat piece with lemon."
+    }
+   ]
+  },
+  "voc:A2:das Steak": {
+   "status": "passed",
+   "sha": "9008d6681f",
+   "bytes": 1707,
+   "pencil": "brown",
+   "share": 0.58,
+   "tries": [
+    {
+     "sha": "9008d6681f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "steak",
+     "alt": [
+      "meat",
+      "roast"
+     ],
+     "de": "das Steak",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Schnitzel",
+     "round": 1,
+     "sha": "9008d6681f",
+     "withSha": "c25211558d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has grill marks and a pink cut face, while B is a breaded flat piece with lemon."
+    },
+    {
+     "with": "voc:A1:das Fleisch",
+     "round": 1,
+     "sha": "9008d6681f",
+     "withSha": "f876715514",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a single grilled cut, while B shows an assortment of raw meats."
+    }
+   ]
+  },
+  "voc:A2:das Hackfleisch": {
+   "status": "passed",
+   "sha": "0f02025ee9",
+   "bytes": 2958,
+   "pencil": "coral",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "0f02025ee9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "minced meat",
+     "alt": [
+      "ground beef",
+      "noodle bake"
+     ],
+     "de": "das Hackfleisch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Pfannkuchen": {
+   "status": "passed",
+   "sha": "f54e97f3f1",
+   "bytes": 1911,
+   "pencil": "camel",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "f54e97f3f1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pancakes",
+     "alt": [
+      "pancake",
+      "stack of pancakes"
+     ],
+     "de": "der Pfannkuchen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Torte": {
+   "status": "passed",
+   "sha": "2070b465d6",
+   "bytes": 4132,
+   "pencil": "camel",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "2070b465d6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cake",
+     "alt": [
+      "gateau",
+      "layer cake"
+     ],
+     "de": "die Torte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kuchen",
+     "round": 1,
+     "sha": "2070b465d6",
+     "withSha": "c28ad1a776",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a decorated layered cake on a stand, while B is a plain sponge cake."
+    },
+    {
+     "with": "voc:A2:der Schokoladenkuchen",
+     "round": 1,
+     "sha": "2070b465d6",
+     "withSha": "09e8514004",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is brown with chocolate icing and a chocolate piece on top, while B is a decorated layer cake."
+    },
+    {
+     "with": "voc:A2:der Schokoladenkuchen",
+     "round": 2,
+     "sha": "2070b465d6",
+     "withSha": "01267b55f8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brown cake next to a chocolate bar, while B is a decorated cream cake with visible layers on a stand."
+    },
+    {
+     "with": "voc:A2:der Schokoladenkuchen",
+     "round": 3,
+     "sha": "2070b465d6",
+     "withSha": "f9bece86c7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall layered cake with decorations on a stand, while B is a brown chocolate slice topped with a piece of chocolate bar."
+    }
+   ]
+  },
+  "voc:A2:der Keks": {
+   "status": "passed",
+   "sha": "1efdb91d68",
+   "bytes": 4230,
+   "pencil": "camel",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "1efdb91d68",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cookies",
+     "alt": [
+      "biscuit",
+      "cookie"
+     ],
+     "de": "der Keks",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Süßigkeit": {
+   "status": "passed",
+   "sha": "d98f9a18e3",
+   "bytes": 2655,
+   "pencil": "coral",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "d98f9a18e3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sweets",
+     "alt": [
+      "candy",
+      "lollipop"
+     ],
+     "de": "die Süßigkeiten",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Kaugummi": {
+   "status": "passed",
+   "sha": "7536c1c4a1",
+   "bytes": 1127,
+   "pencil": "coral",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "7536c1c4a1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bubble gum",
+     "alt": [
+      "to blow a bubble",
+      "chewing gum"
+     ],
+     "de": "der Kaugummi",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Ananas": {
+   "status": "passed",
+   "sha": "11f57b599a",
+   "bytes": 1594,
+   "pencil": "ochre",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "11f57b599a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pineapple",
+     "alt": [
+      "fruit"
+     ],
+     "de": "die Ananas",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Olive": {
+   "status": "passed",
+   "sha": "97ee8ee488",
+   "bytes": 2006,
+   "pencil": "leaf",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "97ee8ee488",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "olive",
+     "alt": [
+      "olives",
+      "olive branch"
+     ],
+     "de": "die Olive",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Traube": {
+   "status": "passed",
+   "sha": "7d6c9098d7",
+   "bytes": 2132,
+   "pencil": "leaf",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "7d6c9098d7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "grapes",
+     "alt": [
+      "grape",
+      "bunch of grapes"
+     ],
+     "de": "die Traube",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Kirsche": {
+   "status": "passed",
+   "sha": "05eb885754",
+   "bytes": 1179,
+   "pencil": "brick",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "05eb885754",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cherries",
+     "alt": [
+      "cherry",
+      "fruit"
+     ],
+     "de": "die Kirsche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Pflaume",
+     "round": 1,
+     "sha": "05eb885754",
+     "withSha": "6c037e20cd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pair of red cherries on stems, while B is a blue fruit with a stone."
+    },
+    {
+     "with": "voc:A1:der Apfel",
+     "round": 1,
+     "sha": "05eb885754",
+     "withSha": "26aa95f05a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two cherries on joined stems, while B is a single apple."
+    }
+   ]
+  },
+  "voc:A2:die Nuss": {
+   "status": "passed",
+   "sha": "b6cbabc05e",
+   "bytes": 1609,
+   "pencil": "camel",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "b6cbabc05e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "walnut",
+     "alt": [
+      "nut"
+     ],
+     "de": "die Walnuss",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Pflaume": {
+   "status": "passed",
+   "sha": "6c037e20cd",
+   "bytes": 1470,
+   "pencil": "sky",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "6c037e20cd",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "plum",
+     "alt": [
+      "damson"
+     ],
+     "de": "die Pflaume",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Kirsche",
+     "round": 1,
+     "sha": "6c037e20cd",
+     "withSha": "05eb885754",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pair of red cherries on stems, while B is a blue fruit with a stone."
+    }
+   ]
+  },
+  "voc:A2:die Zitrone": {
+   "status": "passed",
+   "sha": "4c775f46d8",
+   "bytes": 2600,
+   "pencil": "ochre",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "4c775f46d8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "lemon",
+     "alt": [
+      "citrus fruit"
+     ],
+     "de": "die Zitrone",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Vanille": {
+   "status": "passed",
+   "sha": "8390c9aed0",
+   "bytes": 1282,
+   "pencil": "brown",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "8390c9aed0",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "vanilla",
+     "alt": [
+      "vanilla pod",
+      "spice"
+     ],
+     "de": "die Vanille",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Pilz": {
+   "status": "passed",
+   "sha": "2f270c8673",
+   "bytes": 1990,
+   "pencil": "brown",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "2f270c8673",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "mushroom",
+     "alt": [
+      "porcini"
+     ],
+     "de": "der Pilz",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

@@ -28,6 +28,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { buildMatcher } from '../../src/lib/matcher.ts';
+import { conjugate } from '../../src/lib/conjugate.ts';
 import { headwordEvidence } from '../corpus/lib.ts';
 import type { CEFR, Word } from '../../src/types.ts';
 
@@ -375,6 +376,35 @@ export function taughtPlurals(wt: string, gender: 'der' | 'die' | 'das' | null):
   return { forms: LEUTE_FIRST(readings[0]), unsure: null };
 }
 
+/** Does the page itself say the noun of this gender has no plural?
+ *
+ *  A page that lists no plural is silent, and silence is not a fact. The statement is a
+ *  dash in the table's `Nominativ Plural` field (*Anonymität*, *Knochenmark*), and it
+ *  has to be made by every Substantiv section of the card's gender: a homograph with a
+ *  plural, a variant field (`Nominativ Plural*`) or a `{{Pl.}}` in the Worttrennung
+ *  line withholds it. An adjectival table has no such field and states nothing. */
+export function statesNoPlural(wt: string, gender: 'der' | 'die' | 'das' | null): boolean {
+  const de = wt.split(/^==\s*[^=]+\s*\(\{\{Sprache\|/m).find((s) => s.startsWith('Deutsch}}')) ?? wt;
+  let stated = false;
+  for (const s of de.split(/^(?====\s*\{\{Wortart\|)/m)) {
+    if (!/^===\s*\{\{Wortart\|Substantiv\|Deutsch\}\}/.test(s)) continue;
+    const table = s.match(/\{\{Deutsch Substantiv Übersicht[\s\S]*?\n\}\}/)?.[0] ?? '';
+    const genus = new Map<string, 'der' | 'die' | 'das'>();
+    for (const m of table.matchAll(/\|\s*Genus(?:\s*(\d+))?\s*=\s*([mfn])\b/g)) genus.set(m[1] ?? '', GENUS[m[2]]);
+    if (gender && genus.size && ![...genus.values()].includes(gender)) continue;
+    const paired = genus.size > 1 && !genus.has('');
+    const values: string[] = [];
+    for (const m of table.matchAll(/\|\s*Nominativ Plural(?:\s*(\d+))?\**\s*=\s*([^\n|}]*)/g)) {
+      if (paired && gender && genus.get(m[1] ?? '') !== gender) continue;
+      values.push(m[2].trim());
+    }
+    const line = s.match(/\{\{Worttrennung\}\}\s*\n:([^\n]*)/)?.[1] ?? '';
+    if (!values.length || values.some((v) => !/^[–—―-]+$/.test(v)) || /\{\{Pl\.\d*\}\}/.test(line)) return false;
+    stated = true;
+  }
+  return stated;
+}
+
 /** de.wiktionary's part-of-speech names → the corpus vocabulary. */
 const POS_MAP: Record<string, string> = {
   Substantiv: 'noun', Verb: 'verb', Adjektiv: 'adjective', Adverb: 'adverb',
@@ -425,6 +455,46 @@ export function exampleTeachesWord(card: Word, de: string, corpus: Word[] = [],
   // cannot generate (*gekniffen*, *errang*) refused a correct sentence.
   const m = buildMatcher([...corpus.filter((w) => w.kind !== 'grammar'), card], attested);
   return headwordEvidence(m, card, de).ok;
+}
+
+/** `sich` + verb, with or without its preposition — what `corpus:validate` calls a
+ *  reflexive verb, and refuses to see filed as a phrase. */
+const REFLEXIVE_VERB = /^sich\s+(\p{Ll}+)(?:\s+(?:an|auf|aus|bei|für|gegen|in|mit|nach|über|um|unter|von|vor|zu)(?:\s*\+\s*[ADG])?)?$/u;
+
+/** The pronoun each person takes, in `conjugate`'s order. */
+const REFLEXIVE_PRONOUNS = [['mich', 'mir'], ['dich', 'dir'], ['sich'], ['uns'], ['euch'], ['sich']];
+const AUXILIARY = /^(habe|hast|hat|haben|habt|hatte|hattest|hatten|hattet|bin|bist|ist|sind|seid|war|warst|waren|wart)$/;
+
+/** Is a reflexive verb used as one here? The matcher says the verb is in the sentence
+ *  but not that the pronoun is, so *Er verbündet die Parteien* would pass. The pronoun
+ *  has to stand in the verb's own clause and agree with it where the form says who the
+ *  subject is. A form that does not say (infinitive, participle beside an auxiliary,
+ *  opening imperative, a form only the dictionary table has) takes any of them. */
+function reflexiveIn(card: Word, de: string, lemma: string, corpus: Word[],
+                     attested: Record<string, string[]> | null): boolean {
+  const m = buildMatcher([...corpus.filter((w) => w.kind !== 'grammar'), card], attested);
+  const found = headwordEvidence(m, card, de);
+  if (!found.ok || !found.token) return false;
+  const token = found.token.toLowerCase();
+  const word = new RegExp(`(?<!\\p{L})${escapeRe(found.token)}(?!\\p{L})`, 'u');
+  const clause = de.split(/[,;:.!?()„“”"»«–—]/).find((s) => word.test(s)) ?? '';
+  const words = clause.toLowerCase().match(/\p{L}+/gu) ?? [];
+
+  let persons: number[] = [];
+  let participle = false;
+  try {
+    const c = conjugate(lemma);
+    for (const tense of [c.praesens, c.praeteritum]) {
+      tense.forEach((f, i) => { if (f.toLowerCase().split(' ')[0] === token) persons.push(i); });
+    }
+    participle = c.partizip.toLowerCase() === token;
+  } catch { /* no forms to read a person from */ }
+  const open = token === lemma.toLowerCase()
+    || (participle && words.some((w) => AUXILIARY.test(w)))
+    || words[0] === token;
+  if (open || !persons.length) persons = [0, 1, 2, 3, 4, 5];
+  const fits = new Set(persons.flatMap((n) => REFLEXIVE_PRONOUNS[n]));
+  return words.some((w) => fits.has(w));
 }
 
 const GLOSS_MAX = 80;
@@ -479,6 +549,7 @@ async function verifyPhrase(c: Candidate, reasons: string[], notes: string[], ru
   else if (gloss.length > GLOSS_MAX) reasons.push(`gloss over ${GLOSS_MAX} chars`);
   if (/[äöüß]/i.test(gloss.replace(/\b[A-ZÄÖÜ][\wäöüß-]*/g, ''))) reasons.push('gloss looks like German, not English');
   if (c.gender) reasons.push('a phrase carries no gender');
+  if (REFLEXIVE_VERB.test(c.term.trim())) reasons.push('a reflexive verb is not a phrase — set pos "verb"');
   if ((c.ex ?? []).length < 2) reasons.push('needs at least two examples (corpus floor)');
 
   const verbatim = new RegExp(`(?<!\\p{L})${escapeRe(core)}(?!\\p{L})`, 'u');
@@ -574,8 +645,13 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
     genderRuled = true;
   });
   let pluralRuled = false;
-  if (!facts.plurals.length) fill('plural', (r) => { facts.plurals.push(stripArticle(r.value)); pluralRuled = true; });
-  if (!facts.ipa) fill('ipa', (r) => { facts.ipa = r.value; });
+  let ipaRuled = false;
+  // A dash is the page speaking, so a ruling may not fill over it.
+  const oneGender = c.gender ?? (facts.genders.size === 1 ? [...facts.genders][0] : null);
+  if (!facts.plurals.length && !(wt && statesNoPlural(wt, oneGender))) fill('plural', (r) => { facts.plurals.push(stripArticle(r.value)); pluralRuled = true; });
+  if (!facts.ipa) fill('ipa', (r) => { facts.ipa = r.value; ipaRuled = true; });
+  /** Where a fact the card takes came from: the two must never read alike. */
+  const from = (byRuling: boolean) => (byRuling ? 'from the ruling' : 'from dictionary');
 
   // --- part of speech ---
   const attested = new Set([...facts.pos].map((p) => POS_MAP[p]).filter(Boolean));
@@ -609,7 +685,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
         reasons.push(`dictionary attests ${[...facts.genders].join('/')} — state the gender explicitly`);
       } else {
         gender = [...facts.genders][0];
-        notes.push(`gender ${gender} from dictionary`);
+        notes.push(`gender ${gender} ${from(genderRuled)}`);
       }
     } else if (genderRuled) notes.push(`gender ${gender} matches the ruling; the dictionary states none`);
     else notes.push(`gender ${gender} confirmed (page also attests ${[...facts.genders].join('/')})`);
@@ -622,7 +698,16 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
 
   // --- plural ---
   let plural = c.plural ?? null;
-  if (c.pos === 'noun' && facts.plurals.length) {
+  if (c.pos === 'noun' && wt && !dual && statesNoPlural(wt, gender)) {
+    // The corpus writes this as words, not as null, which `corpus:validate --strict`
+    // counts as a missing plural. `fetch-plurals` writes the same.
+    if (/^die\s/i.test(plural ?? '')) {
+      reasons.push(`plural "${plural}" contradicted — the page says there is none`);
+    } else if (!plural) {
+      plural = 'nur Singular';
+      notes.push('plural "nur Singular": the page says there is none');
+    }
+  } else if (c.pos === 'noun' && facts.plurals.length) {
     const attestedPl = facts.plurals.map((p) => p.toLowerCase());
     // A candidate may state one form or several (`die Pizzas / die Pizzen`); every
     // one of them has to be attested.
@@ -635,7 +720,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
       notes.push(`plurals attested (${facts.plurals.join(' / ')}), but ${taught.unsure} — left unset`);
     } else if (!plural && taught.forms.length) {
       plural = whole;
-      notes.push(`plural "${plural}" from dictionary`);
+      notes.push(`plural "${plural}" ${from(pluralRuled)}`);
     } else if (!plural) {
       notes.push(`plurals attested (${facts.plurals.join(' / ')}), none of them unqualified — left unset`);
     } else if (!taught.unsure && taught.forms.length > stated.length
@@ -663,7 +748,7 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
     notes.push('IPA chosen from the page\'s two verb sections');
   } else if (!ipa && verbIpas.length > 1) {
     notes.push(`two verbs on this page (${verbIpas.join(' · ')}) — IPA withheld; state the one this card teaches`);
-  } else if (!ipa && facts.ipa) { ipa = facts.ipa; notes.push('IPA from dictionary'); }
+  } else if (!ipa && facts.ipa) { ipa = facts.ipa; notes.push(`IPA ${from(ipaRuled)}`); }
 
   // --- gloss sanity ---
   const gloss = (c.en || '').trim();
@@ -696,12 +781,19 @@ export async function verify(c: Candidate, existing: Set<string>, corpus: Word[]
   // it the gate's blind spot and not the cards' fault. The chunk is the surface
   // form (*Tag der Deutschen Einheit*, *ohne dass*), so containing it, case and
   // all, is the strong check here, exactly as `verifyPhrase` argues.
+  // A reflexive verb has two words and is still a verb: it inflects, and `sich`
+  // changes with the subject, so it is read by the matcher as well as verbatim.
+  const reflexive = c.pos === 'verb' ? c.term.trim().match(REFLEXIVE_VERB) : null;
   const multi = /\s/.test(head.trim());
   const chunk = new RegExp(`(?<!\\p{L})${escapeRe(head.trim())}(?!\\p{L})`, 'u');
   for (const [i, e] of (c.ex ?? []).entries()) {
     if (!e.de?.trim() || !e.en?.trim()) { reasons.push(`example ${i + 1} is incomplete`); continue; }
     if (!/[.!?]$/.test(e.de.trim())) reasons.push(`example ${i + 1} has no sentence-final punctuation`);
-    if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus, inflected)) {
+    if (reflexive) {
+      if (!chunk.test(e.de) && !reflexiveIn(draft, e.de, reflexive[1], corpus, inflected)) {
+        reasons.push(`example ${i + 1} does not use "${head}" with its pronoun — "${e.de}"`);
+      }
+    } else if (multi ? !chunk.test(e.de) : !exampleTeachesWord(draft, e.de, corpus, inflected)) {
       reasons.push(`example ${i + 1} does not contain "${head}"${multi ? ' verbatim' : ''} — "${e.de}"`);
     }
     // Umlauts inside a capitalised word are a name — "Mr Müller", "Köln" — and a

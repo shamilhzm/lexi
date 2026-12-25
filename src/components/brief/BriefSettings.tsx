@@ -15,7 +15,7 @@ export default function BriefSettings() {
     <Card as="section" className="mb-4">
       <div className="flex items-center gap-2 mb-1">
         <Newspaper size={16} className="text-accent" />
-        <h2 className="min-w-0 break-words text-base font-semibold"><span lang="de" translate="no">Die Welt heute</span>, the world brief</h2>
+        <h2 className="min-w-0 break-words text-[length:min(0.9375rem,28px)] leading-[normal] font-semibold"><span lang="de" translate="no">Die Welt heute</span>, the world brief</h2>
       </div>
       <p className="text-dim text-xs mb-3">
         Once a day in the feed: the news German Wikipedia’s editors chose, with the background to it. Your browser fetches it

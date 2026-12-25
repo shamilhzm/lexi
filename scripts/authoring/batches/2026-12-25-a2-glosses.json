@@ -1,0 +1,219 @@
+[
+ {
+  "id": "voc:A1:das Menü",
+  "expect": {
+   "en": "a set of dishes with few choices to be made, usually consisting of two or more courses"
+  },
+  "en": "set meal, set menu"
+ },
+ {
+  "id": "voc:A1:das Oktoberfest",
+  "expect": {
+   "en": "A two-week public festival in Munich, held yearly in late September and early October, known especially for the large party tents in which revellers consume beer on long benches."
+  },
+  "en": "Munich beer festival"
+ },
+ {
+  "id": "voc:A2:dabei",
+  "expect": {
+   "en": "pronominal adverb of bei"
+  },
+  "en": "with it, there"
+ },
+ {
+  "id": "voc:A2:der Amerikaner",
+  "expect": {
+   "en": "American)"
+  },
+  "en": "American"
+ },
+ {
+  "id": "voc:A2:der Autofahrer",
+  "expect": {
+   "en": "A motorist."
+  },
+  "en": "motorist, car driver"
+ },
+ {
+  "id": "voc:A2:der Beutel",
+  "expect": {
+   "en": "a small to medium-sized bag, usually of fabric"
+  },
+  "en": "bag, pouch"
+ },
+ {
+  "id": "voc:A2:der Burger",
+  "expect": {
+   "en": "A burger"
+  },
+  "en": "burger"
+ },
+ {
+  "id": "voc:A2:der Weißwein",
+  "expect": {
+   "en": "white wine)"
+  },
+  "en": "white wine"
+ },
+ {
+  "id": "voc:A2:die Badehose",
+  "expect": {
+   "en": "A pair of swimming trunks"
+  },
+  "en": "swimming trunks"
+ },
+ {
+  "id": "voc:A2:die Kugel",
+  "expect": {
+   "en": "a ball, usually solid"
+  },
+  "en": "scoop, ball, bullet"
+ },
+ {
+  "id": "voc:A2:die Leine",
+  "expect": {
+   "en": "line, cord, especially"
+  },
+  "en": "line, cord, lead"
+ },
+ {
+  "id": "voc:A2:halt",
+  "expect": {
+   "en": "Indicating that something is generally known, or cannot be changed, or the like"
+  },
+  "en": "just, simply"
+ },
+ {
+  "id": "voc:A2:rausfinden",
+  "expect": {
+   "en": "clipping of herausfinden"
+  },
+  "en": "to find out"
+ },
+ {
+  "id": "voc:A2:setzen",
+  "expect": {
+   "en": "causative of sitzen: to set"
+  },
+  "en": "to sit down; put"
+ },
+ {
+  "id": "voc:A2:öfter",
+  "expect": {
+   "en": "comparative degree of oft"
+  },
+  "en": "often, more often"
+ },
+ {
+  "id": "voc:B1:das Kindermädchen",
+  "expect": {
+   "en": "nanny)"
+  },
+  "en": "nanny"
+ },
+ {
+  "id": "voc:B1:die Autorin",
+  "expect": {
+   "en": "female equivalent of Autor: female author, authoress"
+  },
+  "en": "(female) author"
+ },
+ {
+  "id": "voc:B1:die Spur",
+  "expect": {
+   "en": "trace any small amount)"
+  },
+  "en": "trail, trace, sign"
+ },
+ {
+  "id": "voc:B1:eben",
+  "expect": {
+   "en": "just, simply, indicating that something is generally known or cannot be changed, and is therefore to be accepted"
+  },
+  "en": "just, simply"
+ },
+ {
+  "id": "voc:B1:eher",
+  "expect": {
+   "en": "comparative degree of bald / früh: sooner, earlier"
+  },
+  "en": "more, rather, sooner"
+ },
+ {
+  "id": "voc:B1:gewöhnlich",
+  "expect": {
+   "en": "usual, ordinary; usually"
+  },
+  "en": "usually; usual, ordinary"
+ },
+ {
+  "id": "voc:B1:rausholen",
+  "expect": {
+   "en": "clipping of herausholen"
+  },
+  "en": "to get out"
+ },
+ {
+  "id": "voc:B2:der Infekt",
+  "expect": {
+   "en": "infection (especially a cold or a bug)"
+  },
+  "en": "infection, bug"
+ },
+ {
+  "id": "voc:B2:die Etappe",
+  "expect": {
+   "en": "stage, leg of a cycle race or rally)"
+  },
+  "en": "stage, leg"
+ },
+ {
+  "id": "voc:B2:ohnmächtig",
+  "expect": {
+   "en": "unconscious.)"
+  },
+  "en": "unconscious"
+ },
+ {
+  "id": "voc:C1:das Gefilde",
+  "expect": {
+   "en": "(usually plural) realms, parts, territory"
+  },
+  "en": "territory, parts (usually plural)"
+ },
+ {
+  "id": "voc:C1:der Komfort",
+  "expect": {
+   "en": "a state of relative luxury, ample sufficiency, especially with regard to mod cons"
+  },
+  "en": "comfort, luxury"
+ },
+ {
+  "id": "voc:C1:dürr",
+  "expect": {
+   "en": "dried up, desiccated, especially"
+  },
+  "en": "parched, scrawny"
+ },
+ {
+  "id": "voc:A2:die Köchin",
+  "expect": {
+   "en": "cook, a cooker"
+  },
+  "en": "(female) cook"
+ },
+ {
+  "id": "voc:A2:der Motorradfahrer",
+  "expect": {
+   "en": "motorcyclist: someone who rides a motorcycle"
+  },
+  "en": "motorcyclist, biker"
+ },
+ {
+  "id": "voc:B1:erschrecken",
+  "expect": {
+   "en": "to be frightened"
+  },
+  "en": "to frighten, to startle"
+ }
+]

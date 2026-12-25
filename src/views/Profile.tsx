@@ -18,7 +18,6 @@ import StrandedFavourites from '../components/StrandedFavourites.tsx';
 import Card from '../components/ui/Card.tsx';
 import Button from '../components/ui/Button.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
-import Kicker from '../components/ui/Kicker.tsx';
 
 export default function Profile({ onSettings }: { onSettings: () => void }) {
   useStore();
@@ -34,9 +33,11 @@ export default function Profile({ onSettings }: { onSettings: () => void }) {
     <div className="w-full max-w-[640px] mx-auto">
       <h1 className="display text-3xl sm:text-4xl mb-4">Profile</h1>
 
-      <Card className="mb-3 flex items-center gap-4">
+      <Card className="mb-3 flex flex-wrap items-center gap-4">
         <div className="grid place-items-center w-[56px] h-[56px] rounded-full bg-panel2 text-accent text-[24px] leading-none font-bold flex-shrink-0">{initial}</div>
-        <div className="flex-1 min-w-0">
+        {/* The name takes its own line when the avatar leaves it too little: the
+            input was 64px wide at AX3. */}
+        <div className="grow basis-[8rem] min-w-0">
           {editing ? (
             <div className="flex items-center gap-2">
               <label className="sr-only" htmlFor="profile-name">Your name</label>
@@ -154,7 +155,7 @@ function GoalCard() {
           ? <>Every word up to <b className="font-mono text-txt">{g.level}</b> by {new Date(`${g.date}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.</>
           : 'Say how far and by when, and Lexi works out what each day has to hold.'}
       </p>
-      <div className="flex items-center gap-3">
+      <div className="flex flex-wrap items-center gap-3">
         <Button variant="secondary" size="sm" onClick={() => { location.hash = '#/plan'; }}>{on ? 'Open the plan' : 'Make a plan'}</Button>
         {g && !on && (
           <button onClick={() => setGoal(null)} className="tap-44 text-xs text-dim underline underline-offset-2 hover:text-accent">Clear the goal</button>
@@ -166,9 +167,10 @@ function GoalCard() {
 
 function Stat({ label, value }: { label: string; value: number }) {
   return (
-    <Card pad="none" className="px-3 py-3 text-center">
-      <Kicker className="block">{label}</Kicker>
-      <div className="font-mono font-bold text-2xl mt-0.5 tabular-nums">{fmt(value)}</div>
+    // Three to a row on a phone, so the tile's padding and type stop growing.
+    <Card pad="none" className="px-[4px] py-3 text-center">
+      <span className="block font-semibold uppercase tracking-widest text-dim text-[length:min(0.6875rem,13px)] leading-[normal]">{label}</span>
+      <div className="font-mono font-bold text-[length:min(1.375rem,32px)] leading-[normal] mt-0.5 tabular-nums">{fmt(value)}</div>
     </Card>
   );
 }

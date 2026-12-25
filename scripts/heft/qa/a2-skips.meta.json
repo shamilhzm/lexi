@@ -1,0 +1,10 @@
+{
+ "chunk": "a2-skips",
+ "date": "2026-12-25",
+ "author": "Claude (claude-opus-5-6), in an authoring session",
+ "guide": "docs/PICTOGRAMS.md, Part II (Heftskizze)",
+ "prompt": "The owner's go of 2026-12-22 for A2: mark every open word draw or skip, with a code and a reason. This file holds the skips decided before the first chunk was drawn; it draws nothing.",
+ "testers": "none: no drawing",
+ "qa": "none",
+ "licence": "CC0 1.0 (public/data/heft/LICENSE.txt)"
+}

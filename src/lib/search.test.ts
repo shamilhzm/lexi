@@ -17,6 +17,10 @@ registerWords([
   word('t:haus', 'das Haus', 'house', { gender: 'das' }),
   word('t:autohaus', 'das Autohaus', 'car dealership', { gender: 'das' }),
   word('t:schoen', 'schön', 'beautiful', { pos: 'adjective' }),
+  word('t:club', 'der Club', 'club, association', { gender: 'der' }),
+  word('t:disco', 'die Disco', 'disco, nightclub', { gender: 'die' }),
+  word('t:selbst', 'selbstständig', 'independent, self-employed', { pos: 'adjective' }),
+  word('t:co2', 'der CO2-Ausstoß', 'CO2 emissions', { gender: 'der' }),
 ]);
 
 const first = (q: string) => search(q)[0]?.id;
@@ -32,6 +36,17 @@ describe('search — umlauts, however they are typed', () => {
   it('half-typed, written out', () => expect(first('Geschwindigkeitsbeschrae')).toBe('t:limit'));
   it('a real ue is still itself', () => expect(first('Feuer')).toBe('t:feuer'));
   it('the base word still beats its compounds', () => expect(first('haus')).toBe('t:haus'));
+});
+
+// The 2026-12-25 merges took the second card away, and the word went out of search with it.
+describe('search — a card’s other accepted spelling', () => {
+  it('finds the card that stayed', () => {
+    expect(first('Klub')).toBe('t:club');
+    expect(first('Disko')).toBe('t:disco');
+    expect(first('selbständig')).toBe('t:selbst');
+    expect(first('selbstandig')).toBe('t:selbst');
+    expect(first('CO₂')).toBe('t:co2');
+  });
 });
 
 describe('the two folds', () => {

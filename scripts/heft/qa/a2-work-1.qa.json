@@ -1,0 +1,866 @@
+{
+ "chunk": "a2-work-1",
+ "words": {
+  "voc:A2:der Pilot": {
+   "status": "passed",
+   "sha": "4ef2d24eda",
+   "bytes": 2540,
+   "pencil": "graphite",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "4ef2d24eda",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pilot",
+     "alt": [
+      "captain",
+      "airline pilot"
+     ],
+     "de": "der Pilot",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Arbeiter": {
+   "status": "passed",
+   "sha": "c964332b92",
+   "bytes": 2663,
+   "pencil": "ochre",
+   "share": 0.58,
+   "tries": [
+    {
+     "sha": "c964332b92",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "construction worker",
+     "alt": [
+      "builder",
+      "bricklayer"
+     ],
+     "de": "der Bauarbeiter",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Handwerker",
+     "round": 1,
+     "sha": "c964332b92",
+     "withSha": "39f7ffb5de",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A carries a toolbox and ladder, while B wears a hard hat and vest with a shovel on a building site."
+    }
+   ]
+  },
+  "voc:A2:der Reporter": {
+   "status": "passed",
+   "sha": "ac9025d66d",
+   "bytes": 3565,
+   "pencil": "coral",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "ac9025d66d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "reporter",
+     "alt": [
+      "journalist",
+      "TV presenter"
+     ],
+     "de": "die Reporterin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Interview",
+     "round": 1,
+     "sha": "ac9025d66d",
+     "withSha": "6f45814b42",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows one person holding a microphone to another, while B shows a single person with a microphone in front of a camera."
+    },
+    {
+     "with": "voc:A2:das Interview",
+     "round": 2,
+     "sha": "ac9025d66d",
+     "withSha": "ac3e2fb26b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows one person holding a microphone to another who is answering, while B centres on a single person with a microphone and notepad speaking in front of a TV camera."
+    }
+   ]
+  },
+  "voc:A2:das Interview": {
+   "status": "passed",
+   "sha": "ac3e2fb26b",
+   "bytes": 3681,
+   "pencil": "coral",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "6f45814b42",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to tap on the shoulder",
+     "alt": [
+      "to nudge",
+      "to touch"
+     ],
+     "de": "antippen",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "ac3e2fb26b",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "interview",
+     "alt": [
+      "reporter",
+      "to interview"
+     ],
+     "de": "das Interview",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Reporter",
+     "round": 1,
+     "sha": "6f45814b42",
+     "withSha": "ac9025d66d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows one person holding a microphone to another, while B shows a single person with a microphone in front of a camera."
+    },
+    {
+     "with": "voc:A2:das Vorstellungsgespräch",
+     "round": 1,
+     "sha": "6f45814b42",
+     "withSha": "d943b6f15f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a microphone held to a person, while B has a CV and a candidate in a tie."
+    },
+    {
+     "with": "voc:A2:der Reporter",
+     "round": 2,
+     "sha": "ac3e2fb26b",
+     "withSha": "ac9025d66d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows one person holding a microphone to another who is answering, while B centres on a single person with a microphone and notepad speaking in front of a TV camera."
+    },
+    {
+     "with": "voc:A2:das Vorstellungsgespräch",
+     "round": 2,
+     "sha": "ac3e2fb26b",
+     "withSha": "d943b6f15f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a microphone interview, while B shows two people at a desk with one holding a CV."
+    }
+   ]
+  },
+  "voc:A2:das Vorstellungsgespräch": {
+   "status": "passed",
+   "sha": "d943b6f15f",
+   "bytes": 3222,
+   "pencil": "brown",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "d943b6f15f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "job interview",
+     "alt": [
+      "application",
+      "CV"
+     ],
+     "de": "das Vorstellungsgespräch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Meeting",
+     "round": 1,
+     "sha": "d943b6f15f",
+     "withSha": "14baa56e09",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows colleagues around a table with papers and a laptop, while B shows someone holding a CV across from a candidate."
+    },
+    {
+     "with": "voc:A2:das Interview",
+     "round": 1,
+     "sha": "d943b6f15f",
+     "withSha": "6f45814b42",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a microphone held to a person, while B has a CV and a candidate in a tie."
+    },
+    {
+     "with": "voc:A2:das Interview",
+     "round": 2,
+     "sha": "d943b6f15f",
+     "withSha": "ac3e2fb26b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a microphone interview, while B shows two people at a desk with one holding a CV."
+    }
+   ]
+  },
+  "voc:A2:die Präsentation": {
+   "status": "passed",
+   "sha": "008cf86cb5",
+   "bytes": 2969,
+   "pencil": "coral",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "008cf86cb5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "presentation",
+     "alt": [
+      "to present",
+      "lecture"
+     ],
+     "de": "die Präsentation",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Rede",
+     "round": 1,
+     "sha": "008cf86cb5",
+     "withSha": "fd6bded05d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows charts on a screen before an audience, while B shows a speaker at a lectern with a microphone."
+    },
+    {
+     "with": "voc:A1:der Lehrer",
+     "round": 1,
+     "sha": "008cf86cb5",
+     "withSha": "f6dd5858c8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A presents charts to an audience, while B points at writing on a blackboard."
+    }
+   ]
+  },
+  "voc:A2:die Rede": {
+   "status": "passed",
+   "sha": "fd6bded05d",
+   "bytes": 2996,
+   "pencil": "coral",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "fd6bded05d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "speech",
+     "alt": [
+      "speaker",
+      "politician"
+     ],
+     "de": "die Rede",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Präsentation",
+     "round": 1,
+     "sha": "fd6bded05d",
+     "withSha": "008cf86cb5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows charts on a screen before an audience, while B shows a speaker at a lectern with a microphone."
+    }
+   ]
+  },
+  "voc:A2:der Wissenschaftler": {
+   "status": "passed",
+   "sha": "7f50769961",
+   "bytes": 2821,
+   "pencil": "skin2",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "7f50769961",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "scientist",
+     "alt": [
+      "chemist",
+      "researcher"
+     ],
+     "de": "die Wissenschaftlerin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Labor",
+     "round": 1,
+     "sha": "7f50769961",
+     "withSha": "938de2fcbc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person in a lab coat holding a flask, while B is a room's bench and equipment with nobody there."
+    }
+   ]
+  },
+  "voc:A2:das Labor": {
+   "status": "passed",
+   "sha": "938de2fcbc",
+   "bytes": 3236,
+   "pencil": "graphite",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "938de2fcbc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "laboratory",
+     "alt": [
+      "science",
+      "research"
+     ],
+     "de": "das Labor",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Experiment",
+     "round": 1,
+     "sha": "938de2fcbc",
+     "withSha": "a86f0a872a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bench with equipment and shelves, while B is a flask foaming over a flame as something is added."
+    },
+    {
+     "with": "voc:A2:der Wissenschaftler",
+     "round": 1,
+     "sha": "938de2fcbc",
+     "withSha": "7f50769961",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person in a lab coat holding a flask, while B is a room's bench and equipment with nobody there."
+    }
+   ]
+  },
+  "voc:A2:das Experiment": {
+   "status": "passed",
+   "sha": "a86f0a872a",
+   "bytes": 2260,
+   "pencil": "leaf",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "a86f0a872a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "experiment",
+     "alt": [
+      "chemistry",
+      "laboratory"
+     ],
+     "de": "das Experiment",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Labor",
+     "round": 1,
+     "sha": "a86f0a872a",
+     "withSha": "938de2fcbc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bench with equipment and shelves, while B is a flask foaming over a flame as something is added."
+    }
+   ]
+  },
+  "voc:A2:das Klassenzimmer": {
+   "status": "passed",
+   "sha": "adf658a6bf",
+   "bytes": 2111,
+   "pencil": "leaf",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "adf658a6bf",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "classroom",
+     "alt": [
+      "school",
+      "lesson"
+     ],
+     "de": "das Klassenzimmer",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Tafel",
+     "round": 1,
+     "sha": "adf658a6bf",
+     "withSha": "093171a15b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is only a blackboard, while B is a room with desks, chairs, a board and a window."
+    }
+   ]
+  },
+  "voc:A2:die Tafel": {
+   "status": "passed",
+   "sha": "093171a15b",
+   "bytes": 1927,
+   "pencil": "camel",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "093171a15b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "blackboard",
+     "alt": [
+      "chalkboard",
+      "board"
+     ],
+     "de": "die Tafel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Klassenzimmer",
+     "round": 1,
+     "sha": "093171a15b",
+     "withSha": "adf658a6bf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is only a blackboard, while B is a room with desks, chairs, a board and a window."
+    }
+   ]
+  },
+  "voc:A2:der Schulranzen": {
+   "status": "passed",
+   "sha": "37da228cce",
+   "bytes": 3416,
+   "pencil": "coral",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "37da228cce",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "school bag",
+     "alt": [
+      "backpack",
+      "satchel"
+     ],
+     "de": "der Schulranzen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Rucksack",
+     "round": 1,
+     "sha": "37da228cce",
+     "withSha": "591a97784e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a boxy bag with a ruler sticking out, while B is a hiking pack with a rolled mat on top."
+    }
+   ]
+  },
+  "voc:A2:zeichnen": {
+   "status": "passed",
+   "sha": "7e12941909",
+   "bytes": 1462,
+   "pencil": "skin2",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "7e12941909",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to draw",
+     "alt": [
+      "drawing",
+      "crayon"
+     ],
+     "de": "zeichnen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:malen",
+     "round": 1,
+     "sha": "7e12941909",
+     "withSha": "87a21fcccf",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a hand making a line drawing with a stick, while B is a coloured picture on an easel with a brush."
+    }
+   ]
+  },
+  "voc:A2:basteln": {
+   "status": "passed",
+   "sha": "f2121147d6",
+   "bytes": 3016,
+   "pencil": "ochre",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "f2121147d6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to do crafts",
+     "alt": [
+      "handicrafts",
+      "decorations"
+     ],
+     "de": "basteln",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:fotografieren": {
+   "status": "passed",
+   "sha": "9d971108d4",
+   "bytes": 3824,
+   "pencil": "graphite",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "9d971108d4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to photograph",
+     "alt": [
+      "to take a photo",
+      "camera"
+     ],
+     "de": "fotografieren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Rätsel": {
+   "status": "passed",
+   "sha": "0adb080cfe",
+   "bytes": 2150,
+   "pencil": "graphite",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "0adb080cfe",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "puzzle",
+     "alt": [
+      "crossword",
+      "brain teaser"
+     ],
+     "de": "das Rätsel",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Poster": {
+   "status": "passed",
+   "sha": "7e6f6e062a",
+   "bytes": 1430,
+   "pencil": "sky",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "7e6f6e062a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "poster",
+     "alt": [
+      "rocket",
+      "picture"
+     ],
+     "de": "das Poster",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:aufhängen",
+     "round": 1,
+     "sha": "7e6f6e062a",
+     "withSha": "fe5127efe4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a rocket picture taped up, while B shows someone hanging a shirt on a line."
+    },
+    {
+     "with": "voc:A1:die Pinnwand",
+     "round": 1,
+     "sha": "7e6f6e062a",
+     "withSha": "5919128bfb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cork board with pinned notes, while B is a single large picture taped up."
+    }
+   ]
+  },
+  "voc:A2:wählen": {
+   "status": "passed",
+   "sha": "238026adec",
+   "bytes": 2471,
+   "pencil": "brown",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "479a311496",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "election",
+     "alt": [
+      "to vote",
+      "ballot box"
+     ],
+     "de": "die Wahl",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "238026adec",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to vote",
+     "alt": [
+      "election",
+      "voter"
+     ],
+     "de": "wählen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:gestresst": {
+   "status": "passed",
+   "sha": "9356f737ec",
+   "bytes": 3822,
+   "pencil": "sky",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "9356f737ec",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "stress",
+     "alt": [
+      "overwhelmed",
+      "despair"
+     ],
+     "de": "der Stress",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Kopfschmerz",
+     "round": 1,
+     "sha": "9356f737ec",
+     "withSha": "f46cac22bc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone clutching their head between stacks of work, while B shows pain bolts around the head."
+    }
+   ]
+  },
+  "voc:A2:der Lärm": {
+   "status": "passed",
+   "sha": "d4ea7b045a",
+   "bytes": 3788,
+   "pencil": "coral",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "d4ea7b045a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "noise",
+     "alt": [
+      "loud",
+      "din"
+     ],
+     "de": "der Lärm",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:klingeln": {
+   "status": "passed",
+   "sha": "cb8af8b5e5",
+   "bytes": 1506,
+   "pencil": "brick",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "cb8af8b5e5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to ring the doorbell",
+     "alt": [
+      "doorbell",
+      "to press"
+     ],
+     "de": "klingeln",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:klopfen",
+     "round": 1,
+     "sha": "cb8af8b5e5",
+     "withSha": "76120c80dd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a fist against a door, while B is a finger pressing a doorbell."
+    }
+   ]
+  },
+  "voc:A2:klopfen": {
+   "status": "passed",
+   "sha": "76120c80dd",
+   "bytes": 1120,
+   "pencil": "camel",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "76120c80dd",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to knock",
+     "alt": [
+      "knock on the door"
+     ],
+     "de": "klopfen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:klingeln",
+     "round": 1,
+     "sha": "76120c80dd",
+     "withSha": "cb8af8b5e5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a fist against a door, while B is a finger pressing a doorbell."
+    }
+   ]
+  },
+  "voc:A2:der Kurier": {
+   "status": "passed",
+   "sha": "ef90d51662",
+   "bytes": 3157,
+   "pencil": "coral",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "ef90d51662",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "delivery rider",
+     "alt": [
+      "bicycle courier",
+      "to deliver"
+     ],
+     "de": "der Fahrradkurier",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Führerschein": {
+   "status": "passed",
+   "sha": "4f8c5f35f9",
+   "bytes": 2581,
+   "pencil": "coral",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "4f8c5f35f9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "driving licence",
+     "alt": [
+      "car registration",
+      "car rental"
+     ],
+     "de": "der Führerschein",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Ausweis",
+     "round": 1,
+     "sha": "4f8c5f35f9",
+     "withSha": "6daef07dbd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a car and key on the card, while B is a plain photo card with a chip."
+    }
+   ]
+  }
+ }
+}

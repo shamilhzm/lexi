@@ -53,7 +53,7 @@ One line each. The full story behind every line is under
 - **…finish a pass that drives something to zero.** Write the check that keeps it there in the same commit, and prove it fires by injecting the defect into a copy, never the shipped file.
 - **…revert a data file to undo something.** `git checkout` returns to the last commit, not the last good state. Undo with the tool that wrote it or a saved copy.
 - **…look a term up in a corpus with known duplicates.** Ask "does a row matching X exist?", never "what does the map say X is?" ([Class 3](#class-3--a-lookup-over-data-with-duplicates)).
-- **…move, rename, relevel or merge a card.** Ship `ID_MAP` entries. Four files hold a card id: `vocab.json`, `provenance.json`, `freq.json` and `idmap.ts` ([Class 4](#class-4--an-id-is-a-promise-and-moving-one-breaks-it-silently)).
+- **…move, rename, relevel or merge a card.** Ship `ID_MAP` entries. Four files hold a card id: `vocab.json`, `provenance.json`, `freq.json` and `idmap.ts`; a word that goes also needs its page redirected (`scripts/pages/redirects.json`) ([Class 4](#class-4--an-id-is-a-promise-and-moving-one-breaks-it-silently)).
 - **…claim a fact about the product in a doc.** Check it against `src/` at that moment ([Class 5](#class-5--a-document-asserting-something-the-code-contradicts)).
 - **…review the running product.** Get the build from the deployment (`version.json`), not from the checkout you were handed.
 - **…cite a rule in this repo's docs to refuse something.** Restate the rule as what it prevents, and check that the thing in front of you does that.
@@ -880,6 +880,77 @@ matched no card and been left out of the round without a word.
 
 **Rule:** a tool that takes a bare word resolves it against the cards it holds and
 stops when it finds none or two. It never builds an id from a level it assumes.
+
+### 2026-12-25 — I changed the scorer when the accept list was wrong
+
+An A2 tester named *der Kellner* for the waitress, and *die Kellnerin*'s list accepted it.
+I first taught the scorer to refuse a rival's name, and it began failing words the
+testers had got right. The fault was in the list: each level draws words the level before
+had accepted as synonyms (*Rad* for *das Fahrrad*, *Hof* for *der Bauernhof*, *zeichnen*
+for *malen*). The change to the scorer went back out.
+
+**Rule:** when an answer passes that should not, or the reverse, read the accept list
+before the scorer. `qa.test.ts` now fails a list that names another drawn card, and
+`gate.py take` prints the clash before the test, while the list may still change.
+
+### 2026-12-25 — a new verb's gate test could pass because the page never loaded
+
+A test of the authoring gate looked its verb up on de.wiktionary and expected a refusal.
+Offline, the look-up failed, the gate refused, and the test was green for a reason it did
+not name.
+
+**Rule:** a test that expects *no* gives its subject every fact from a fixture, and
+asserts the reason as well as the refusal. No unit test calls a network.
+
+### 2026-12-25 — one Vitest flag without its partner reads as a broken suite
+
+`--maxWorkers=2` alone, meant to be kind to a Mac other sessions share, crashes Vitest:
+its default minimum is higher than the maximum asked for. Two agents reported a broken
+suite before one read the message.
+
+**Rule:** cap Vitest with `--minWorkers=1 --maxWorkers=2`, both.
+
+### 2026-12-25 — five things a blind tester reads that the drawer did not mean
+
+A mechanic bent over an engine was *to repair* and a hiker on a trail *to hike*; one
+striped shirt was *shirt*; a map drawn as an object was *map* and never *route*; a
+microphone near a shoulder was a tap on it. Each was drawn correctly. The tester names the
+action before the person, the thing before its property, and whatever is largest.
+
+**Rule:** ask of a sheet what the largest shape is and what the figure is doing, before
+asking whether it is right. The A2 list is in PICTOGRAMS, H10.
+
+### 2026-12-25 — a merge moved the wrong definition onto the right card
+
+*der Klub* was merged into *der Club*, which had no definition, so the merge carried
+Klub's over: a parliamentary group in Austria. The keeper would have been taught with a
+sense its gloss and its examples do not have. The spelling that went had also stopped
+being read in texts, because the card it lived on was gone.
+
+**Rule:** a merge is read field by field like a new card, above all the fields the keeper
+lacked. And the spelling that goes needs its readers, all of them: I gave it back to the
+matcher and not to the search box, so *Klub*, *Disko* and *selbständig* found nothing
+there until the last look. `OTHER_SPELLINGS` (`src/lib/spellings.ts`) now serves both.
+
+### 2026-12-25 — I passed a merge on the tests I thought it touched
+
+After the seven merges I ran `src/lib`, `src/data` and `scripts/corpus`, 3,348 tests, all
+green, and called the lane verified. Six of the spellings that went had published word
+pages (`/wort/klub`), and the test that no published page may 404 lives in `scripts/pages`.
+The full suite on a clean clone found it.
+
+**Rule:** a merged or renamed card moves its public address too. Add the old slug to
+`scripts/pages/redirects.json` in the same commit as its `ID_MAP` entry, and pass a corpus
+batch on the whole suite, never on the folders that look related.
+
+### 2026-12-25 — three backlog examples were no longer true
+
+*Schadenfreude* had become a card, a gate gap had been closed on 2026-12-12 without its
+line being struck, and the sentence that proved a misreading read right. Each cost an
+agent a search for a fault that was gone.
+
+**Rule:** the first step of a backlog item is to reproduce its example on the tree in
+hand. If it no longer fails, say so on the item before looking for one that does.
 
 ---
 

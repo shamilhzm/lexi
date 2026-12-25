@@ -1,0 +1,1292 @@
+# Heftskizze QA: a2-skips
+
+<!-- Written by scripts/heft/qa.ts from a2-skips.answers.json and a2-skips.accept.json. Do not edit by hand. -->
+
+0 drawn · **0 passed** · 0 failed · 0 untested · 1263 skipped
+
+Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
+in English and in German. It passes when the first English answer or the German one names the card,
+against answers fixed before the first round (a2-skips.accept.json). The alternatives never count, and the
+article is recorded but not scored. Confusable pairs (pairs.json) were then shown side by side, with both
+words given, and pass only if told apart with the drawings that ship.
+
+| | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
+|---|---|---|---|---|---|---|---|
+
+## Skipped
+
+- **der Club** (ABSTRACT): An association of people: a picture of it is a picture of its room or its badge.
+- **die Couch** (DOUBT): The same picture as das Sofa, which has it.
+- **der Lift** (DOUBT): The same picture as der Aufzug, which has it.
+- **der Fahrstuhl** (DOUBT): The same picture as der Aufzug, which has it.
+- **das Badezimmer** (DOUBT): The same picture as das Bad, which has it.
+- **die Einbauküche** (DOUBT): The same picture as die Küche, which has it.
+- **das Klo** (DOUBT): The same picture as die Toilette, which has it.
+- **der Küchentisch** (DOUBT): The same picture as der Tisch, which has it.
+- **die Kaffeetasse** (DOUBT): The same picture as die Tasse, which has it.
+- **die Wäscherei** (DOUBT): The same picture as der Waschsalon, which has it.
+- **die Tonne** (DOUBT): The same picture as die Mülltonne, which has it.
+- **die Box** (DOUBT): The same picture as der Karton or die Kiste, which has it.
+- **der Kasten** (DOUBT): The same picture as der Karton or die Kiste, which has it.
+- **der Umzug** (DOUBT): The same picture as umziehen, which has it.
+- **ziehen nach + D** (DOUBT): The same picture as umziehen, which has it.
+- **das Stockwerk** (DOUBT): The same picture as die Etage, which has it.
+- **das Geschoss** (DOUBT): The same picture as die Etage, which has it.
+- **das Treppenhaus** (DOUBT): The same picture as die Treppe, which has it.
+- **der Altbau** (DOUBT): The same picture as das Gebäude, which has it.
+- **die Frucht** (DOUBT): The same picture as das Obst, which has it.
+- **die Pasta** (DOUBT): The same picture as die Nudel, which has it.
+- **das Hühnchen** (DOUBT): The same picture as das Hähnchen, which has it.
+- **der Gänsebraten** (DOUBT): The same picture as das Hähnchen, which has it.
+- **der Esslöffel** (DOUBT): The same picture as der Löffel, which has it.
+- **der Rotwein** (DOUBT): The same picture as der Wein, which has it.
+- **der Weißwein** (DOUBT): The same picture as der Wein, which has it.
+- **das Gasthaus** (DOUBT): The same picture as das Restaurant, which has it.
+- **der Gasthof** (DOUBT): The same picture as das Restaurant, which has it.
+- **die Pizzeria** (DOUBT): The same picture as das Restaurant, which has it.
+- **die Gastronomie** (DOUBT): The same picture as das Restaurant, which has it.
+- **die Cafeteria** (DOUBT): The same picture as die Kantine, which has it.
+- **zubereiten** (DOUBT): The same picture as kochen, which has it.
+- **die Grillparty** (DOUBT): The same picture as grillen, which has it.
+- **das Frühstücksbüfett** (DOUBT): The same picture as das Büfett, which has it.
+- **das Mineralwasser** (DOUBT): The same picture as das Wasser, which has it.
+- **der Getränkeautomat** (DOUBT): The same picture as der Automat, which has it.
+- **servieren** (DOUBT): The same picture as die Kellnerin or der Kellner, which has it.
+- **die Bedienung** (DOUBT): The same picture as die Kellnerin or der Kellner, which has it.
+- **die Pension** (DOUBT): The same picture as das Hotel, which has it.
+- **die Unterkunft** (DOUBT): The same picture as das Hotel, which has it.
+- **der Pkw** (DOUBT): The same picture as das Auto, which has it.
+- **der Wagen** (DOUBT): The same picture as das Auto, which has it.
+- **der Lastwagen** (DOUBT): The same picture as der LKW, which has it.
+- **der Autofahrer** (DOUBT): The same picture as fahren, which has it.
+- **der Kraftfahrer** (DOUBT): The same picture as fahren, which has it.
+- **hinfahren** (DOUBT): The same picture as fahren, which has it.
+- **mitfahren** (DOUBT): The same picture as fahren, which has it.
+- **die Fahrt** (DOUBT): The same picture as fahren, which has it.
+- **der Autounfall** (DOUBT): The same picture as der Unfall, which has it.
+- **die Tiefgarage** (DOUBT): The same picture as die Garage or das Parkhaus, which has it.
+- **die Parkmöglichkeit** (DOUBT): The same picture as die Garage or das Parkhaus, which has it.
+- **der Stellplatz** (DOUBT): The same picture as die Garage or das Parkhaus, which has it.
+- **die Bushaltestelle** (DOUBT): The same picture as die Haltestelle, which has it.
+- **die Station** (DOUBT): The same picture as die Haltestelle, which has it.
+- **die Hauptstraße** (DOUBT): The same picture as die Straße, which has it.
+- **die Landstraße** (DOUBT): The same picture as die Straße, which has it.
+- **einbiegen** (DOUBT): The same picture as abbiegen, which has it.
+- **der Diesel** (DOUBT): The same picture as das Benzin, which has it.
+- **die Kathedrale** (DOUBT): The same picture as der Dom, which has it.
+- **der Stadtplan** (DOUBT): The same picture as die Route, which has it.
+- **die Landkarte** (DOUBT): The same picture as die Route, which has it.
+- **der Ausblick** (DOUBT): The same picture as die Aussicht, which has it.
+- **spazieren** (DOUBT): The same picture as der Spaziergang, which has it.
+- **der Stadtbummel** (DOUBT): The same picture as der Spaziergang, which has it.
+- **der Rundgang** (DOUBT): The same picture as der Spaziergang, which has it.
+- **wandern** (DOUBT): The same picture as wandern (Freizeit), drawn at A1, which has it.
+- **die Wanderung** (DOUBT): The same picture as wandern (Freizeit), drawn at A1, which has it.
+- **der Urlauber** (DOUBT): The same picture as der Tourist, which has it.
+- **der/die Reisende** (DOUBT): The same picture as der Tourist, which has it.
+- **der Reisepartner** (DOUBT): The same picture as der Tourist, which has it.
+- **die Besichtigung** (DOUBT): The same picture as der Tourist, which has it.
+- **die Reise** (DOUBT): The same picture as reisen, which has it.
+- **verreisen** (DOUBT): The same picture as reisen, which has it.
+- **die Tour** (DOUBT): The same picture as reisen, which has it.
+- **die Fernreise** (DOUBT): The same picture as reisen, which has it.
+- **die Abreise** (DOUBT): The same picture as reisen, which has it.
+- **abreisen** (DOUBT): The same picture as reisen, which has it.
+- **der Flug** (DOUBT): The same picture as das Flugzeug, which has it.
+- **der Badeurlaub** (DOUBT): The same picture as der Strand, which has it.
+- **die Liegewiese** (DOUBT): The same picture as der Strand, which has it.
+- **einpacken** (DOUBT): The same picture as packen, which has it.
+- **auspacken** (DOUBT): The same picture as packen, which has it.
+- **der Personalausweis** (DOUBT): The same picture as der Ausweis, which has it.
+- **die EC-Karte** (DOUBT): The same picture as die Kreditkarte, which has it.
+- **die Versichertenkarte** (DOUBT): The same picture as die Kreditkarte, which has it.
+- **die Eintrittskarte** (DOUBT): The same picture as die Kinokarte or die Fahrkarte, which has it.
+- **die Tageskarte** (DOUBT): The same picture as die Kinokarte or die Fahrkarte, which has it.
+- **das Deutschlandticket** (DOUBT): The same picture as die Kinokarte or die Fahrkarte, which has it.
+- **das Bargeld** (DOUBT): The same picture as das Geld, which has it.
+- **die Barzahlung** (DOUBT): The same picture as das Geld, which has it.
+- **die Brieftasche** (DOUBT): The same picture as das Portemonnaie, which has it.
+- **der Geldbeutel** (DOUBT): The same picture as das Portemonnaie, which has it.
+- **die Geldbörse** (DOUBT): The same picture as das Portemonnaie, which has it.
+- **der Bankautomat** (DOUBT): The same picture as der Geldautomat, which has it.
+- **abheben** (DOUBT): The same picture as der Geldautomat, which has it.
+- **das Sparkonto** (DOUBT): The same picture as sparen, which has it.
+- **das Taschengeld** (DOUBT): The same picture as sparen, which has it.
+- **einzahlen** (DOUBT): The same picture as sparen, which has it.
+- **die Sparkasse** (DOUBT): The same picture as die Bank, which has it.
+- **die Filiale** (DOUBT): The same picture as die Bank, which has it.
+- **der Bankschalter** (DOUBT): The same picture as die Bank, which has it.
+- **die Zahlung** (DOUBT): The same picture as bezahlen, which has it.
+- **shoppen** (DOUBT): The same picture as einkaufen, which has it.
+- **die Ware** (DOUBT): The same picture as einkaufen, which has it.
+- **das Kaufhaus** (DOUBT): The same picture as das Einkaufszentrum, which has it.
+- **der Tausch** (DOUBT): The same picture as tauschen, which has it.
+- **umtauschen** (DOUBT): The same picture as tauschen, which has it.
+- **der Beutel** (DOUBT): The same picture as die Tasche or die Tüte, which has it.
+- **die Kabine** (DOUBT): The same picture as die Umkleidekabine, which has it.
+- **anhaben** (DOUBT): The same picture as anziehen, which has it.
+- **tragen (Kleidung)** (DOUBT): The same picture as anziehen, which has it.
+- **der Wintermantel** (DOUBT): The same picture as der Mantel, which has it.
+- **die Skijacke** (DOUBT): The same picture as die Regenjacke, which has it.
+- **das Tuch** (DOUBT): The same picture as der Schal, which has it.
+- **der Schirm** (DOUBT): The same picture as der Regenschirm, which has it.
+- **der Fotoapparat** (DOUBT): The same picture as die Kamera, which has it.
+- **das Mobiltelefon** (DOUBT): The same picture as das Handy, which has it.
+- **das Festnetz** (DOUBT): The same picture as das Telefon, which has it.
+- **der Anrufbeantworter** (DOUBT): The same picture as das Telefon, which has it.
+- **die Mailbox** (DOUBT): The same picture as das Telefon, which has it.
+- **telefonisch** (DOUBT): The same picture as das Telefon, which has it.
+- **zurückrufen** (DOUBT): The same picture as das Telefon, which has it.
+- **chatten** (DOUBT): The same picture as der Chat, which has it.
+- **die Internetseite** (DOUBT): The same picture as die Webseite, which has it.
+- **die Homepage** (DOUBT): The same picture as die Webseite, which has it.
+- **der Blog** (DOUBT): The same picture as die Webseite, which has it.
+- **der Onlineshop** (DOUBT): The same picture as die Webseite, which has it.
+- **der Link** (DOUBT): The same picture as die Webseite, which has it.
+- **die EDV** (DOUBT): The same picture as der Computer, which has it.
+- **digital** (DOUBT): The same picture as der Computer, which has it.
+- **online** (DOUBT): The same picture as der Computer, which has it.
+- **elektrisch** (DOUBT): The same picture as das Ladegerät or das Kabel, which has it.
+- **abschicken** (DOUBT): The same picture as der Brief, which has it.
+- **die Mail** (DOUBT): The same picture as der Brief, which has it.
+- **mailen** (DOUBT): The same picture as der Brief, which has it.
+- **die Verpackung** (DOUBT): The same picture as das Paket, which has it.
+- **der Lieferdienst** (DOUBT): The same picture as das Paket, which has it.
+- **liefern** (DOUBT): The same picture as das Paket, which has it.
+- **das Dokument** (DOUBT): The same picture as das Papier, which has it.
+- **die Bewerbungsunterlagen** (DOUBT): The same picture as das Papier, which has it.
+- **der Bescheid** (DOUBT): The same picture as das Papier, which has it.
+- **der Vertrag** (DOUBT): The same picture as das Papier, which has it.
+- **der Mietvertrag** (DOUBT): The same picture as das Papier, which has it.
+- **notieren** (DOUBT): The same picture as schreiben, which has it.
+- **reinschreiben** (DOUBT): The same picture as schreiben, which has it.
+- **eintragen** (DOUBT): The same picture as schreiben, which has it.
+- **die Schriftstellerin** (DOUBT): The same picture as schreiben, which has it.
+- **schriftlich** (DOUBT): The same picture as schreiben, which has it.
+- **das Lesen** (DOUBT): The same picture as lesen, which has it.
+- **die Lesung** (DOUBT): The same picture as lesen, which has it.
+- **die Literatur** (DOUBT): The same picture as das Buch, which has it.
+- **das Kapitel** (DOUBT): The same picture as das Buch, which has it.
+- **die Lektion** (DOUBT): The same picture as das Buch, which has it.
+- **das Drehbuch** (DOUBT): The same picture as das Buch, which has it.
+- **die Bücherei** (DOUBT): The same picture as die Bibliothek, which has it.
+- **der Artikel** (DOUBT): The same picture as die Zeitung, which has it.
+- **der Bericht** (DOUBT): The same picture as die Zeitung, which has it.
+- **das Plakat** (DOUBT): The same picture as das Poster, which has it.
+- **die Prüfung (Uni)** (DOUBT): The same picture as die Prüfung, drawn at A1, which has it.
+- **die Klausur** (DOUBT): The same picture as die Prüfung, drawn at A1, which has it.
+- **das Examen** (DOUBT): The same picture as die Prüfung, drawn at A1, which has it.
+- **üben** (DOUBT): The same picture as lernen, which has it.
+- **erlernen** (DOUBT): The same picture as lernen, which has it.
+- **sich vorbereiten auf + A** (DOUBT): The same picture as lernen, which has it.
+- **vorbereiten** (DOUBT): The same picture as lernen, which has it.
+- **der Klassenraum** (DOUBT): The same picture as das Klassenzimmer, which has it.
+- **die Grundschule** (DOUBT): The same picture as die Schule, which has it.
+- **die Hauptschule** (DOUBT): The same picture as die Schule, which has it.
+- **die Realschule** (DOUBT): The same picture as die Schule, which has it.
+- **das Gymnasium** (DOUBT): The same picture as die Schule, which has it.
+- **die Berufsschule** (DOUBT): The same picture as die Schule, which has it.
+- **die Berufsfachschule** (DOUBT): The same picture as die Schule, which has it.
+- **der Klassenlehrer** (DOUBT): The same picture as der Lehrer, which has it.
+- **die Sporthalle** (DOUBT): The same picture as die Turnhalle, which has it.
+- **der Gymnastikkurs** (DOUBT): The same picture as turnen, which has it.
+- **die Sportart** (DOUBT): The same picture as der Sport, which has it.
+- **sportlich** (DOUBT): The same picture as der Sport, which has it.
+- **aktiv** (DOUBT): The same picture as der Sport, which has it.
+- **die Nationalmannschaft** (DOUBT): The same picture as die Mannschaft, which has it.
+- **der Weltmeister** (DOUBT): The same picture as der Sieger, which has it.
+- **die Spielerin** (DOUBT): The same picture as der Fußballer, which has it.
+- **das Snowboardfahren** (DOUBT): The same picture as der Snowboarder, which has it.
+- **das Mountainbike** (DOUBT): The same picture as das Fahrrad, which has it.
+- **der Sprung** (DOUBT): The same picture as springen, which has it.
+- **weglaufen** (DOUBT): The same picture as laufen, which has it.
+- **klauen** (DOUBT): The same picture as der Dieb or stehlen, which has it.
+- **anklopfen** (DOUBT): The same picture as klopfen, which has it.
+- **schreien** (DOUBT): The same picture as rufen, which has it.
+- **sich unterhalten** (DOUBT): The same picture as reden, which has it.
+- **die Unterhaltung** (DOUBT): The same picture as reden, which has it.
+- **diskutieren** (DOUBT): The same picture as reden, which has it.
+- **die Kommunikation** (DOUBT): The same picture as reden, which has it.
+- **mündlich** (DOUBT): The same picture as reden, which has it.
+- **die Beratung** (DOUBT): The same picture as reden, which has it.
+- **beraten** (DOUBT): The same picture as reden, which has it.
+- **ansprechen (Person)** (DOUBT): The same picture as reden, which has it.
+- **der Streit** (DOUBT): The same picture as sich streiten, which has it.
+- **das Streitgespräch** (DOUBT): The same picture as sich streiten, which has it.
+- **schimpfen** (DOUBT): The same picture as sich streiten, which has it.
+- **der Workshop** (DOUBT): The same picture as das Meeting, which has it.
+- **überlegen** (DOUBT): The same picture as denken, which has it.
+- **nachdenken über + A** (DOUBT): The same picture as denken, which has it.
+- **denken an + A** (DOUBT): The same picture as denken, which has it.
+- **sich erinnern an + A** (DOUBT): The same picture as denken, which has it.
+- **meinen** (DOUBT): The same picture as denken, which has it.
+- **der Traum** (DOUBT): The same picture as träumen, which has it.
+- **der Wunschtraum** (DOUBT): The same picture as träumen, which has it.
+- **die Schlafgelegenheit** (DOUBT): The same picture as schlafen, which has it.
+- **die Übernachtung** (DOUBT): The same picture as schlafen, which has it.
+- **wach** (DOUBT): The same picture as aufwachen, which has it.
+- **wecken** (DOUBT): The same picture as aufwachen, which has it.
+- **die Feier** (DOUBT): The same picture as die Party, which has it.
+- **das Fest** (DOUBT): The same picture as die Party, which has it.
+- **die Abschlussfeier** (DOUBT): The same picture as die Party, which has it.
+- **das Dienstjubiläum** (DOUBT): The same picture as die Party, which has it.
+- **die Premierenfeier** (DOUBT): The same picture as die Party, which has it.
+- **das Silvester** (DOUBT): The same picture as das Feuerwerk, which has it.
+- **das Neujahr** (DOUBT): The same picture as das Feuerwerk, which has it.
+- **das Neujahrsfest** (DOUBT): The same picture as das Feuerwerk, which has it.
+- **Weihnachten** (DOUBT): The same picture as der Weihnachtsbaum, which has it.
+- **das Weihnachtsfest** (DOUBT): The same picture as der Weihnachtsbaum, which has it.
+- **der Heiligabend** (DOUBT): The same picture as der Weihnachtsbaum, which has it.
+- **dekorieren** (DOUBT): The same picture as schmücken or die Dekoration, which has it.
+- **der Ostermontag** (DOUBT): The same picture as Ostern or der Osterhase, which has it.
+- **der Karneval** (DOUBT): The same picture as das Kostüm or die Maske, which has it.
+- **die Fastnacht** (DOUBT): The same picture as das Kostüm or die Maske, which has it.
+- **der Rosenmontag** (DOUBT): The same picture as das Kostüm or die Maske, which has it.
+- **das Volksfest** (DOUBT): The same picture as das Riesenrad or das Karussell, which has it.
+- **die Wiese (Festwiese)** (DOUBT): The same picture as das Riesenrad or das Karussell, which has it.
+- **das Festival** (DOUBT): The same picture as das Konzert, which has it.
+- **das Konzerthaus** (DOUBT): The same picture as das Konzert, which has it.
+- **auftreten** (DOUBT): The same picture as das Konzert, which has it.
+- **die Sängerin** (DOUBT): The same picture as singen, which has it.
+- **der Rapper** (DOUBT): The same picture as singen, which has it.
+- **die Schauspielerin** (DOUBT): The same picture as das Theater, which has it.
+- **die Inszenierung** (DOUBT): The same picture as das Theater, which has it.
+- **das Theaterstück** (DOUBT): The same picture as das Theater, which has it.
+- **die Vorstellung (Theater)** (DOUBT): The same picture as das Theater, which has it.
+- **das Kabarett** (DOUBT): The same picture as das Theater, which has it.
+- **die Schau** (DOUBT): The same picture as das Theater, which has it.
+- **die Show** (DOUBT): The same picture as das Theater, which has it.
+- **der Festsaal** (DOUBT): The same picture as das Theater, which has it.
+- **die Hauptrolle** (DOUBT): The same picture as das Theater, which has it.
+- **der Dokumentarfilm** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **der Kurzfilm** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **der Zeichentrickfilm** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **der Spielfilm** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **der Thriller** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **der Krimi** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **der Filmemacher** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **die Serie** (DOUBT): The same picture as der Film or das Kino, which has it.
+- **die Malerei** (DOUBT): The same picture as malen, which has it.
+- **die Künstlerin** (DOUBT): The same picture as malen, which has it.
+- **die Ausstellung** (DOUBT): The same picture as das Museum, which has it.
+- **die Sammlung** (DOUBT): The same picture as das Museum, which has it.
+- **der Fotograf** (DOUBT): The same picture as fotografieren, which has it.
+- **der Journalist** (DOUBT): The same picture as das Interview or der Reporter, which has it.
+- **der Politiker** (DOUBT): The same picture as die Rede, which has it.
+- **die Wissenschaftlerin** (DOUBT): The same picture as der Wissenschaftler, which has it.
+- **die Forschung (Medizin)** (DOUBT): The same picture as der Wissenschaftler, which has it.
+- **der Automechaniker** (DOUBT): The same picture as der Mechaniker, which has it.
+- **die Werkstatt** (DOUBT): The same picture as der Mechaniker, which has it.
+- **die Industrie** (DOUBT): The same picture as die Fabrik, which has it.
+- **die Produktion** (DOUBT): The same picture as die Fabrik, which has it.
+- **die Herstellung** (DOUBT): The same picture as die Fabrik, which has it.
+- **herstellen** (DOUBT): The same picture as die Fabrik, which has it.
+- **produzieren** (DOUBT): The same picture as die Fabrik, which has it.
+- **renovieren** (DOUBT): The same picture as reparieren or bauen, which has it.
+- **die Tätigkeit** (DOUBT): The same picture as arbeiten, which has it.
+- **der Nebenjob** (DOUBT): The same picture as arbeiten, which has it.
+- **der Teilzeitjob** (DOUBT): The same picture as arbeiten, which has it.
+- **der Ferienjob** (DOUBT): The same picture as arbeiten, which has it.
+- **das Amt** (DOUBT): The same picture as das Büro, which has it.
+- **das Sekretariat** (DOUBT): The same picture as das Büro, which has it.
+- **die Sekretärin** (DOUBT): The same picture as das Büro, which has it.
+- **der/die Angestellte** (DOUBT): The same picture as das Büro, which has it.
+- **die Behörde** (DOUBT): The same picture as das Büro, which has it.
+- **die Touristeninformation** (DOUBT): The same picture as die Rezeption, which has it.
+- **der Hausarzt** (DOUBT): The same picture as der Arzt, which has it.
+- **behandeln** (DOUBT): The same picture as der Arzt, which has it.
+- **die Behandlung** (DOUBT): The same picture as der Arzt, which has it.
+- **die Sprechstunde** (DOUBT): The same picture as der Arzt, which has it.
+- **die Praxis** (DOUBT): The same picture as der Arzt, which has it.
+- **der Spezialist** (DOUBT): The same picture as der Arzt, which has it.
+- **die Klinik** (DOUBT): The same picture as das Krankenhaus, which has it.
+- **der Chirurg** (DOUBT): The same picture as die Operation, which has it.
+- **die Krankheit** (DOUBT): The same picture as krank, which has it.
+- **die Patientin** (DOUBT): The same picture as krank, which has it.
+- **der Schmerz** (DOUBT): The same picture as krank, which has it.
+- **die Grippe** (DOUBT): The same picture as krank, which has it.
+- **erkältet** (DOUBT): The same picture as krank, which has it.
+- **sich erkälten** (DOUBT): The same picture as krank, which has it.
+- **der Schnupfen** (DOUBT): The same picture as die Erkältung, which has it.
+- **der Husten** (DOUBT): The same picture as husten, which has it.
+- **sich verletzen** (DOUBT): The same picture as die Verletzung, which has it.
+- **das Vitamin** (DOUBT): The same picture as die Tablette or das Medikament, which has it.
+- **verschreiben** (DOUBT): The same picture as die Tablette or das Medikament, which has it.
+- **nachts** (DOUBT): The same picture as die Nacht, which has it.
+- **das Frühjahr** (DOUBT): The same picture as der Frühling, which has it.
+- **blitzen** (DOUBT): The same picture as das Gewitter, which has it.
+- **donnern** (DOUBT): The same picture as das Gewitter, which has it.
+- **stürmisch** (DOUBT): The same picture as der Sturm, which has it.
+- **windig** (DOUBT): The same picture as der Sturm, which has it.
+- **neblig** (DOUBT): The same picture as der Nebel, which has it.
+- **sonnig** (DOUBT): The same picture as die Sonne, which has it.
+- **der Sonnenaufgang** (DOUBT): The same picture as der Sonnenuntergang, which has it.
+- **schattig** (DOUBT): The same picture as der Schatten, which has it.
+- **die Temperatur** (DOUBT): The same picture as das Thermometer, which has it.
+- **das Celsius** (DOUBT): The same picture as das Thermometer, which has it.
+- **der Wetterbericht** (DOUBT): The same picture as das Wetter, which has it.
+- **die Alpen** (DOUBT): The same picture as der Berg, which has it.
+- **die Farm** (DOUBT): The same picture as der Bauernhof, which has it.
+- **dreckig** (DOUBT): The same picture as schmutzig, which has it.
+- **kühl** (DOUBT): The same picture as kalt, which has it.
+- **sauer** (DOUBT): The same picture as die Zitrone, which has it.
+- **der Ehemann** (DOUBT): The same picture as der Mann, which has it.
+- **die Ehefrau** (DOUBT): The same picture as die Frau, which has it.
+- **die Dame** (DOUBT): The same picture as die Frau, which has it.
+- **der Urgroßvater** (DOUBT): The same picture as der Großvater, which has it.
+- **der Rentner** (DOUBT): The same picture as der Großvater, which has it.
+- **die Gruppe** (DOUBT): The same picture as die Leute, which has it.
+- **die Menge** (DOUBT): The same picture as die Leute, which has it.
+- **das Familienmitglied** (DOUBT): The same picture as die Familie, which has it.
+- **der Ehepartner** (DOUBT): The same picture as das Paar, which has it.
+- **die Beziehung** (DOUBT): The same picture as das Paar, which has it.
+- **die Liebe** (DOUBT): The same picture as verliebt, which has it.
+- **sich verlieben** (DOUBT): The same picture as verliebt, which has it.
+- **verlieben (sich)** (DOUBT): The same picture as verliebt, which has it.
+- **die Ehe** (DOUBT): The same picture as die Hochzeit, which has it.
+- **neben** (DOUBT): The same picture as daneben, which has it.
+- **nebenan** (DOUBT): The same picture as daneben, which has it.
+- **hinter** (DOUBT): The same picture as hinten, which has it.
+- **dahinter** (DOUBT): The same picture as hinten, which has it.
+- **davor** (DOUBT): The same picture as vor, which has it.
+- **vorne** (DOUBT): The same picture as vor, which has it.
+- **vorn** (DOUBT): The same picture as vor, which has it.
+- **dazwischen** (DOUBT): The same picture as zwischen, which has it.
+- **darüber** (DOUBT): The same picture as über, which has it.
+- **drüben** (DOUBT): The same picture as über, which has it.
+- **darunter** (DOUBT): The same picture as unter, which has it.
+- **drauf** (DOUBT): The same picture as auf, which has it.
+- **dran** (DOUBT): The same picture as auf, which has it.
+- **innen** (DOUBT): The same picture as in, which has it.
+- **drinnen** (DOUBT): The same picture as in, which has it.
+- **drin** (DOUBT): The same picture as in, which has it.
+- **darin** (DOUBT): The same picture as in, which has it.
+- **herein** (DOUBT): The same picture as in, which has it.
+- **link** (DOUBT): The same picture as links, which has it.
+- **herum** (DOUBT): The same picture as um, which has it.
+- **rund um** (DOUBT): The same picture as um, which has it.
+- **rund** (DOUBT): The same picture as um, which has it.
+- **hinauf** (DOUBT): The same picture as rauf or runter, which has it.
+- **hinunter** (DOUBT): The same picture as rauf or runter, which has it.
+- **rüber** (DOUBT): The same picture as gegenüber or überqueren, which has it.
+- **zuhören** (DOUBT): The same picture as hören, which has it.
+- **anhören** (DOUBT): The same picture as hören, which has it.
+- **die Sendung** (DOUBT): The same picture as fernsehen, which has it.
+- **die Mahlzeit** (DOUBT): The same picture as essen, which has it.
+- **das Festessen** (DOUBT): The same picture as essen, which has it.
+- **der Arbeitgeber** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Arbeitnehmer** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Nachbar** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Nachbarin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Vermieter** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Vermieterin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Gastgeber** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Schulfreund** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Besucher** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Besuch** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Kollegin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Mitarbeiterin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Chefin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Manager** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Mitbewohner** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Nachmieter** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Enkelin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Schwägerin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Kundin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Liebling** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Bürgerin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Ausländerin** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **die Hilfskraft** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Azubi** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Praktikant** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Werkstudent** (RELATION): A person who is one only beside the others: the firm, the family, the neighbour, the host.
+- **der Berliner** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Wiener** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Frankfurter** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Hamburger** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Kölner** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Schweizer** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Ukrainer** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Amerikaner** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Italiener** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Österreicher** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Niederländer** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Engländer** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Spanier** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Franzose** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **die Hansestadt** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **die Hauptstadt** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **das Nachbarland** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **die Heimatstadt** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **die Heimat (Region)** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Bezirk** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Staat** (PLACE): Someone from a place: no maps, no flags, and no costume that stands for a people.
+- **der Augenoptiker** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Bankkaufmann** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Erzieher** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Rechtsanwalt** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Anwalt** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Übersetzer** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **die Übersetzerin** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Bürgermeister** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Filmstar** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Star** (DOUBT): A job seen only as someone at a desk, in a suit or with a child; a tester names the desk, the suit or the child.
+- **der Krankenpfleger** (DOUBT): A nurse is told from a doctor by a cap no nurse wears now, or by a cross that is a protected emblem.
+- **der Teenager** (DOUBT): A teenager is a young person, which a tester names as a boy or a girl.
+- **das Programm** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Rezept** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Fahrplan** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Lebenslauf** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Anschreiben** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Bewerbung** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Zeugnis** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Antrag** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Hausordnung** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Betreff** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Grußformel** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Abkürzung** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Eintrag** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Titel** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Motto** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Katalog** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Gutschein** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Wörterbuch** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Übersetzung** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Veranstaltungskalender** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Geburtsdatum** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Kosename** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Spitzname** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Schlüsselwort** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Vokabel** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Verb** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Plural** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Nomen** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Umlaut** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Adverb** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Alphabet** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Superlativ** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Adjektiv** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Pronomen** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Singular** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Komma** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **der Dollar** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Quiz** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Warnung** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Zeichen** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Marke** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Datei** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **das Dankeschön** (TEXT): The thing is what is written on it: a form, a list, a price, a certificate, a letter.
+- **die Million** (NUMBER): A number, a unit, a price or a quantity.
+- **die Milliarde** (NUMBER): A number, a unit, a price or a quantity.
+- **das Drittel** (NUMBER): A number, a unit, a price or a quantity.
+- **das Kilogramm** (NUMBER): A number, a unit, a price or a quantity.
+- **die Summe** (NUMBER): A number, a unit, a price or a quantity.
+- **der Betrag** (NUMBER): A number, a unit, a price or a quantity.
+- **das Sonderangebot** (NUMBER): A number, a unit, a price or a quantity.
+- **die Ermäßigung** (NUMBER): A number, a unit, a price or a quantity.
+- **der Anteil** (NUMBER): A number, a unit, a price or a quantity.
+- **die Besucherzahl** (NUMBER): A number, a unit, a price or a quantity.
+- **die Portion** (NUMBER): A number, a unit, a price or a quantity.
+- **der Rest** (NUMBER): A number, a unit, a price or a quantity.
+- **die Länge** (NUMBER): A number, a unit, a price or a quantity.
+- **die Entfernung** (NUMBER): A number, a unit, a price or a quantity.
+- **elfte** (NUMBER): A number, a unit, a price or a quantity.
+- **zwölfte** (NUMBER): A number, a unit, a price or a quantity.
+- **zwanzigste** (NUMBER): A number, a unit, a price or a quantity.
+- **zweimal** (NUMBER): A number, a unit, a price or a quantity.
+- **dreimal** (NUMBER): A number, a unit, a price or a quantity.
+- **doppelt** (NUMBER): A number, a unit, a price or a quantity.
+- **plus** (NUMBER): A number, a unit, a price or a quantity.
+- **pro** (NUMBER): A number, a unit, a price or a quantity.
+- **circa** (NUMBER): A number, a unit, a price or a quantity.
+- **ungefähr** (NUMBER): A number, a unit, a price or a quantity.
+- **mindestens** (NUMBER): A number, a unit, a price or a quantity.
+- **höchstens** (NUMBER): A number, a unit, a price or a quantity.
+- **weniger** (NUMBER): A number, a unit, a price or a quantity.
+- **zählen** (NUMBER): A number, a unit, a price or a quantity.
+- **rechnen** (NUMBER): A number, a unit, a price or a quantity.
+- **das Gehalt** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **der Lohn** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Vergütung** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **das Honorar** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Rente** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Gebühr** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Steuer** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Zinsen** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **der Kredit** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Rate** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Kaution** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **das Pfand** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Kaltmiete** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Nebenkosten** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Kosten** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Fahrtkosten** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **der Semesterbeitrag** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Ablöse** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Überweisung** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **der Umsatz** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **das Girokonto** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Kontoeröffnung** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **das Bankgeschäft** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Bankverbindung** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Versicherung** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Krankenkasse** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Garantie** (ABSTRACT): Money as an idea: what is paid, owed or earned looks like das Geld.
+- **die Zukunft** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Vergangenheit** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Gegenwart** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Jahrhundert** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Augenblick** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Alltag** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Ferien** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Sommerferien** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Semesterferien** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Wintersemester** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Auslandssemester** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Schuljahr** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Arbeitszeit** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Gleitzeit** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Schicht** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Nachtschicht** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Ruhetag** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Sonnabend** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Karfreitag** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Monatsende** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Montagmorgen** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Samstagmorgen** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Sonntagmorgen** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Sonntagnachmittag** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Viertelstunde** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Tageszeit** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Mal** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Jänner** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Mittagspause** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Muttertag** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Vatertag** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Verspätung** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Ankunft** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **der Kurzurlaub** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **die Eile** (TIME): A day, a season, a span or a point of time: it would need a calendar or a numeral.
+- **das Fach** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Abschluss** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Abschluss (Schule)** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **das Abitur** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Ausbildung** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Lehre** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Studienabschluss** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Studienplatz** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Akademie** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Kunstakademie** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Volkshochschule** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Uni** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Immatrikulation** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **das Bildungssystem** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Schulpflicht** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Bachelor** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Master** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **der Fortbildungskurs** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Weiterbildung** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Skischule** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Mathe** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Philosophie** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Kenntnis** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **das Wissen** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Theorie** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Qualifikation** (ABSTRACT): School, study and training as a path or an institution: its rooms and people are other words.
+- **die Gesundheit** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Erfahrung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Berufserfahrung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Auslandserfahrung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Meinung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Umwelt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Natur** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Kultur** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Notfall** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Notruf** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Grund** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Möglichkeit** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Wahrheit** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Lüge** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Erfolg** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Unterschied** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Vergleich** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Schaden** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Gegenteil** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Gegensatz** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Lage** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Stärke** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Reihenfolge** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Brauch** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Tradition** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Absage** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Hoffnung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Tatsache** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Witz** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Humor** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Detail** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Gewissen** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Inhalt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Symptom** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Schlafstörung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Diät** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Immunsystem** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Müdigkeit** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Ruhe** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Abneigung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Vorliebe** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Atmosphäre** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Stimmung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Bedeutung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Geschmack** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Erlebnis** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Ereignis** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Hinweis** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Tipp** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Beachtung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Betreuung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Lebensqualität** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Planung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Überblick** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Überprüfung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Kontrolle** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Regelung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Erlaubnis** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Pflicht** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Voraussetzung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Arbeitswelt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Buchhaltung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Export** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Vertrieb** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Verkauf** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Marketing** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Werbung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Personalabteilung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Abteilung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Rohstoff** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Material** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Plastik** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Einführung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Gründung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Projekt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Karriere** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Wettbewerb** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Service** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Dienstleistung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Politik** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Religion** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Freiheit (Wert)** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Gewalt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Tat** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Strafe** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Weltkrieg** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Schutz** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das System** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Typ** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Art** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Weise** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Form** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Fokus** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Position** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Sache** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Ding** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Objekt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Gegenstand** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Original** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Technik** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Technologie** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Mittel** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Qualität** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Wunder** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Änderung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Verbesserung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Ahnung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Hauptsache** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Schluss** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Kern** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Fall** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Raum** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Ehrlichkeit** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Gemeinsamkeit** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Lebensstation** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Lieblingsort** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Lust** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Pech** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Suche** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Sorge** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Bewertung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Ausgangspunkt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Erklärung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Umgangssprache** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Dialekt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Mundart** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Färbung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Laut** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Stimme** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Aktion** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Verkehrsnachricht** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Verkehrsverbindung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Freizeitaktivität** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Bestellung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Hauptgericht** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Sternzeichen** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Bundesliga** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Finale** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Weltmeisterschaft** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Vollpension** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Reinigung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Wegbeschreibung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Seite** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Rückseite** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Nähe** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Umgebung** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Gegend** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Zentrum** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Reiseziel** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Treffpunkt** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **das Wahrzeichen** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **der Originalschauplatz** (ABSTRACT): No thing to draw: a picture would be a guess at a situation.
+- **die Geburt** (DOUBT): A birth, a death, a god: not a picture to meet a hundred times.
+- **der Tod** (DOUBT): A birth, a death, a god: not a picture to meet a hundred times.
+- **der Gott** (DOUBT): A birth, a death, a god: not a picture to meet a hundred times.
+- **das Christkind** (DOUBT): A birth, a death, a god: not a picture to meet a hundred times.
+- **die Überraschung** (FACE): It shows in the face, and the style draws none.
+- **der Bart** (FACE): It shows in the face, and the style draws none.
+- **die Träne** (FACE): It shows in the face, and the style draws none.
+- **das Emoji** (FACE): It shows in the face, and the style draws none.
+- **der Körper** (DOUBT): A part of the figure, which a tester names as the whole person.
+- **die Haut** (DOUBT): A part of the figure, which a tester names as the whole person.
+- **die Brust** (DOUBT): A part of the figure, which a tester names as the whole person.
+- **der Po** (DOUBT): A part of the figure, which a tester names as the whole person.
+- **die Ader** (DOUBT): A part of the figure, which a tester names as the whole person.
+- **der Nerv** (DOUBT): A part of the figure, which a tester names as the whole person.
+- **der Schwanz** (DOUBT): A tail alone is a brush, and on its animal a tester names the animal.
+- **der Nachtisch** (DOUBT): A dessert or a dish is whichever one is drawn.
+- **das Gericht** (DOUBT): A dessert or a dish is whichever one is drawn.
+- **die Mayonnaise** (DOUBT): A jar of mayonnaise, a slab of Leberkäse or an unlabelled tube looks like another jar, sandwich or toothpaste.
+- **der Leberkäse** (DOUBT): A jar of mayonnaise, a slab of Leberkäse or an unlabelled tube looks like another jar, sandwich or toothpaste.
+- **die Tube** (DOUBT): A jar of mayonnaise, a slab of Leberkäse or an unlabelled tube looks like another jar, sandwich or toothpaste.
+- **die Decke** (DOUBT): Two meanings in one word, and a picture teaches one: a ceiling and a blanket (die Decke (Bett) has the blanket), a step and a level, a button and a key.
+- **die Stufe** (DOUBT): Two meanings in one word, and a picture teaches one: a ceiling and a blanket (die Decke (Bett) has the blanket), a step and a level, a button and a key.
+- **die Taste** (DOUBT): Two meanings in one word, and a picture teaches one: a ceiling and a blanket (die Decke (Bett) has the blanket), a step and a level, a button and a key.
+- **die Bekleidung** (DOUBT): Clothes as such are every picture in the clothes chunk; fashion is a dress.
+- **die Sportkleidung** (DOUBT): Clothes as such are every picture in the clothes chunk; fashion is a dress.
+- **die Mode** (DOUBT): Clothes as such are every picture in the clothes chunk; fashion is a dress.
+- **das Muster** (DOUBT): A sample of cloth is named for its stripes or checks.
+- **das Gästebett** (DOUBT): A room told apart only by its use or its number of beds.
+- **der Aufenthaltsraum** (DOUBT): A room told apart only by its use or its number of beds.
+- **die Ferienwohnung** (DOUBT): A room told apart only by its use or its number of beds.
+- **das Studentenwohnheim** (DOUBT): A room told apart only by its use or its number of beds.
+- **die Spielecke** (DOUBT): A room told apart only by its use or its number of beds.
+- **die Kita** (DOUBT): A room told apart only by its use or its number of beds.
+- **die Innenstadt** (DOUBT): A town centre or a big city is die Stadt; a police station is die Polizei.
+- **die Metropole** (DOUBT): A town centre or a big city is die Stadt; a police station is die Polizei.
+- **die Städtereise** (DOUBT): A town centre or a big city is die Stadt; a police station is die Polizei.
+- **die Polizeiwache** (DOUBT): A town centre or a big city is die Stadt; a police station is die Polizei.
+- **die Landschaft** (DOUBT): A landscape is named for what is in it: the hills, the fields, the wood.
+- **der Nationalpark** (DOUBT): A landscape is named for what is in it: the hills, the fields, the wood.
+- **das Gelände** (DOUBT): A landscape is named for what is in it: the hills, the fields, the wood.
+- **die Luft** (DOUBT): It cannot be seen (air, gas, dust) or is named for its vessel (a liquid).
+- **das Gas** (DOUBT): It cannot be seen (air, gas, dust) or is named for its vessel (a liquid).
+- **der Staub** (DOUBT): It cannot be seen (air, gas, dust) or is named for its vessel (a liquid).
+- **die Flüssigkeit** (DOUBT): It cannot be seen (air, gas, dust) or is named for its vessel (a liquid).
+- **das Küchengerät** (DOUBT): Any one appliance would be named for itself.
+- **der Apparat** (DOUBT): Any one appliance would be named for itself.
+- **der Punkt** (DOUBT): A mark on the page that is named for what it looks like: a dot, a line, a row of chairs, a slice, a lead.
+- **die Linie** (DOUBT): A mark on the page that is named for what it looks like: a dot, a line, a row of chairs, a slice, a lead.
+- **die Reihe** (DOUBT): A mark on the page that is named for what it looks like: a dot, a line, a row of chairs, a slice, a lead.
+- **die Scheibe** (DOUBT): A mark on the page that is named for what it looks like: a dot, a line, a row of chairs, a slice, a lead.
+- **die Leine** (DOUBT): A mark on the page that is named for what it looks like: a dot, a line, a row of chairs, a slice, a lead.
+- **der Schritt** (DOUBT): A step is walking (gehen); a way home is a path; a seat is a chair.
+- **der Heimweg** (DOUBT): A step is walking (gehen); a way home is a path; a seat is a chair.
+- **der Sitzplatz** (DOUBT): A step is walking (gehen); a way home is a path; a seat is a chair.
+- **die Entspannung** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **der Aktivurlaub** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **sich ausruhen** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **sich erholen** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **chillen** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **faulenzen** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **entspannt** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **faul** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **genießen** (DOUBT): Relaxing is a hammock, a deckchair or a sofa, which a tester names instead.
+- **der Nichtraucher** (DOUBT): A non-smoker is the sign of das Rauchverbot.
+- **die Auktion** (DOUBT): An event told only by its crowd: an auction, a trade fair, a club.
+- **die Messe** (DOUBT): An event told only by its crowd: an auction, a trade fair, a club.
+- **der Sportverein** (DOUBT): An event told only by its crowd: an auction, a trade fair, a club.
+- **das Album** (DOUBT): An album is photos, records or a book.
+- **das Verkehrsmittel (Stadt)** (DOUBT): The same meaning as das Verkehrsmittel, a second card.
+- **das Fundbüro (Amt)** (DOUBT): The same meaning as das Fundbüro, a second card.
+- **sich interessieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich interessieren für + A** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **vergleichen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **vorschlagen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich entscheiden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **annehmen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **vereinbaren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **erkennen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **erleben** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **heilen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **analysieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **beachten** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **formulieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **gestalten** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **realisieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **erfahren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **fördern** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **begründen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **übersetzen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **unternehmen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **abschließen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **bestätigen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich gewöhnen an** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich bewerben** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich bewerben um + A** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich eignen für + A** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verbessern** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **bitten um + A** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **entwickeln** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **hinweisen auf + A** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **stammen aus + D** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich etwas vorstellen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **vorstellen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **teilnehmen an + D** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verfügen über + A** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **merken** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **prüfen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **hoffen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **ändern** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **lassen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **schaffen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **nennen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **passieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **entdecken** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **beantworten** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **testen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **lügen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **stören** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **rausfinden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **ausreden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **bedanken** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **aussprechen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **anstrengen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **aufzählen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **auskennen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **ausreichen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **lohnen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **orientieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **veranstalten** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **stimmen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **klappen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **loben** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **recherchieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verlängern** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich weiterbilden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **wechseln** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **exportieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **werben** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **benötigen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verwenden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **betreuen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **einreichen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **berichten** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **kontrollieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **gründen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **besitzen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich befinden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **raten** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verpassen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **beenden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **aufgeben** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **ausgeben** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **anschaffen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **buchen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **reservieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **anmelden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **melden** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **eröffnen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **eröffnen (Veranstaltung)** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **bestehen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **bestehen (Prüfung)** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **durchfallen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **entlassen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **kündigen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **einstellen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **abbauen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **aufbauen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **abhängen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **umstellen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **möblieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **aufwachsen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verlieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **austragen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **heizen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **speichern** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **löschen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **googeln** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **auswählen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **aussuchen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **teilen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sortieren** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sammeln** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **einzeichnen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **losgehen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **umsteigen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **zeugen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **verwöhnen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich trennen** (ABSTRACT): What happens is in the mind or in words; a figure doing it is a figure sitting or talking.
+- **sich fühlen** (FACE): A feeling shows in the face, and the style draws none.
+- **sich wohlfühlen** (FACE): A feeling shows in the face, and the style draws none.
+- **sich ärgern** (FACE): A feeling shows in the face, and the style draws none.
+- **sich freuen** (FACE): A feeling shows in the face, and the style draws none.
+- **sich freuen auf + A** (FACE): A feeling shows in the face, and the style draws none.
+- **vermissen** (FACE): A feeling shows in the face, and the style draws none.
+- **hassen** (FACE): A feeling shows in the face, and the style draws none.
+- **sich beschweren** (FACE): A feeling shows in the face, and the style draws none.
+- **sich verstehen** (FACE): A feeling shows in the face, and the style draws none.
+- **anschauen** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **ansehen** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **schauen** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **gucken** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **zusehen** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **zuschauen** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **umschauen** (FACE): Looking is the eyes; a watcher is named for what is watched or for the binoculars.
+- **leihen** (DOUBT): Giving, taking and lending are one picture seen from two sides.
+- **ausleihen** (DOUBT): Giving, taking and lending are one picture seen from two sides.
+- **wegnehmen** (DOUBT): Giving, taking and lending are one picture seen from two sides.
+- **zurückgeben** (DOUBT): Giving, taking and lending are one picture seen from two sides.
+- **zurücknehmen** (DOUBT): Giving, taking and lending are one picture seen from two sides.
+- **ausgehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **weitergehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **herkommen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **hingehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **reinkommen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **zurückkommen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **hierbleiben** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **rauskommen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **reingehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **weggehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **vorbeikommen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **vorbeigehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **eintreten** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **mitgehen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **wiederkommen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **folgen** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **abfahren** (DOUBT): Coming, going and staying differ in where the speaker stands, not in a picture.
+- **begrüßen** (DOUBT): Two people at a door or shaking hands, named as the handshake.
+- **grüßen** (DOUBT): Two people at a door or shaking hands, named as the handshake.
+- **sich treffen** (DOUBT): Two people at a door or shaking hands, named as the handshake.
+- **verabredet** (DOUBT): Two people at a door or shaking hands, named as the handshake.
+- **drehen** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **anfassen** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **tippen** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **stecken** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **befestigen** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **zumachen** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **verschieben** (DOUBT): A hand on a thing is named for the thing: the knob, the pin, the screen, the door.
+- **setzen** (DOUBT): Putting down, sitting down and hanging differ from lying, sitting and aufhängen in a moment no still picture holds.
+- **hinlegen** (DOUBT): Putting down, sitting down and hanging differ from lying, sitting and aufhängen in a moment no still picture holds.
+- **hinsetzen** (DOUBT): Putting down, sitting down and hanging differ from lying, sitting and aufhängen in a moment no still picture holds.
+- **hängen** (DOUBT): Putting down, sitting down and hanging differ from lying, sitting and aufhängen in a moment no still picture holds.
+- **beladen** (DOUBT): Loading and unloading are the same boxes at the same van.
+- **entladen** (DOUBT): Loading and unloading are the same boxes at the same van.
+- **warten auf + A** (DOUBT): Waiting is someone at a stop or looking at a watch, which a tester names as the stop or the time.
+- **verbieten** (DOUBT): Forbidding is a sign, and a sign names what it forbids (das Rauchverbot).
+- **brennen** (DOUBT): Burning is das Feuer or a candle; glowing is the lamp; dyeing is a pot of colour the box does not have.
+- **leuchten** (DOUBT): Burning is das Feuer or a candle; glowing is the lamp; dyeing is a pot of colour the box does not have.
+- **färben** (DOUBT): Burning is das Feuer or a candle; glowing is the lamp; dyeing is a pot of colour the box does not have.
+- **schlagen** (DOUBT): Beating, shooting and dying are not pictures to meet a hundred times.
+- **schießen** (DOUBT): Beating, shooting and dying are not pictures to meet a hundred times.
+- **sterben** (DOUBT): Beating, shooting and dying are not pictures to meet a hundred times.
+- **orange** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **silbern** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **golden** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **farbig** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **einfarbig** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **blassblau** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **dunkelblau** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **hellgrün** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **dunkelgrün** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **hellgrau** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **dunkelgrau** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **hellrot** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **dunkelbraun** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **hellbraun** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **mintgrün** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **cremeweiß** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **violett** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **marine** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **knallrot** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **blass** (COLOUR): A colour word: the box has no true red, yellow, black, white or metal, and a shade is seen only beside another.
+- **italienisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **britisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **spanisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **japanisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **russisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **amerikanisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **chinesisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **griechisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **indisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **französisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **österreichisch** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **nördlich** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **westlich** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **östlich** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **regional** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **international** (PLACE): A nation or a direction: no maps, no flags, no compass letters.
+- **ehrlich** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **nervös** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **froh** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **stolz** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **enttäuscht** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **überrascht** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **ärgerlich** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **ängstlich** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **neugierig** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **aufgeregt** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **fröhlich** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **aufmerksam** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **peinlich (Situation)** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **ernst** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **unzufrieden** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **unfreundlich** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **streng** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **böse** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **gemein** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **frech** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **brav** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **witzig** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **komisch** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **leid** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **weh** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **verrückt** (FACE): A feeling or a manner shows in the face, and the style draws none.
+- **riesig** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **schwach** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **niedrig** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **dünn** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **schmal** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **schlank** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **flach** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **tief** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **hart** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **weich** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **fett** (DOUBT): A size, a strength or a texture is seen only against another of its kind.
+- **trocken** (DOUBT): Dry and damp are named for the desert or the towel; still is a sound; fresh is the vegetable.
+- **feucht** (DOUBT): Dry and damp are named for the desert or the towel; still is a sound; fresh is the vegetable.
+- **still** (DOUBT): Dry and damp are named for the desert or the towel; still is a sound; fresh is the vegetable.
+- **frisch** (DOUBT): Dry and damp are named for the desert or the towel; still is a sound; fresh is the vegetable.
+- **reich** (DOUBT): Rich and poor are named for the money or the beggar.
+- **arm** (DOUBT): Rich and poor are named for the money or the beggar.
+- **gefährlich** (DOUBT): Danger is a sign or the animal, which a tester names instead.
+- **nackt** (DOUBT): Not a picture for a word card.
+- **sexy** (DOUBT): Not a picture for a word card.
+- **schwul** (DOUBT): Not a picture for a word card.
+- **fleißig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **bequem** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unbequem** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **praktisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unpraktisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **eigentlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **berühmt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **weltberühmt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **sicher** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **deutlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **ähnlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **gemeinsam** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **zentral** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **reduziert** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unbefristet** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **scheußlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **alltäglich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **attraktiv** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **bedeutend** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **kostenlos** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **kostenfrei** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **lebendig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **verschieden** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **hässlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **ungewöhnlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **regelmäßig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **hübsch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **genial** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unglaublich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **reiselustig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **zeitgenössisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **gleichzeitig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **informativ** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **originell** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **übersichtlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **üblich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **vertraut** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **wöchentlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **monatlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **zusätzlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **absolut** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **echt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **elegant** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **familiär** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **fantastisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **großartig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **herrlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **traumhaft** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **vielfältig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **notwendig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **dringend** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **freiwillig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **plötzlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **erfolgreich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **abhängig von + D** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **verantwortlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **schädlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **entfernt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **klug** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **spannend** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **öffentlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **kreativ** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **fair** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **nötig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **nützlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **persönlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unpersönlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **anderer** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **angekündigt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **bereit** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **direkt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **geführt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **häufig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unklar** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **veröffentlicht** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **vorbei** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **aktuell** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **besondere** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **bestimmt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **egal** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **rein** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **pur** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unbedingt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **speziell** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **extra** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **privat** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **schlimm** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **total** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unmöglich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **wahr** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **übrig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **getrennt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **kompliziert** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **schade** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unbekannt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **wild** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **blöd** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **doof** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **cool** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **dumm** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **furchtbar** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **prima** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **super** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **perfekt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **einverstanden** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **schrecklich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **erwachsen** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **fein** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **geheim** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **schlau** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **clever** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **intelligent** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **verdammt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **aufregend** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **einzig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **einzeln** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **typisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **vergangen** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **altmodisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **passend** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **preiswert** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **unverheiratet** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **verwitwet** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **vegan** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **christlich** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **dauernd** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **medizinisch** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **negativ** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **positiv** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **sozial** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **zweisprachig** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **eigen** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **gesamt** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **ungesund** (ABSTRACT): A judgement or a relation, not a look: a picture of it is named for whatever is judged.
+- **wahrscheinlich** (FUNCTION): A grammar word: its meaning is its use.
+- **trotzdem** (FUNCTION): A grammar word: its meaning is its use.
+- **deshalb** (FUNCTION): A grammar word: its meaning is its use.
+- **deswegen** (FUNCTION): A grammar word: its meaning is its use.
+- **besonders** (FUNCTION): A grammar word: its meaning is its use.
+- **ebenso** (FUNCTION): A grammar word: its meaning is its use.
+- **außerdem** (FUNCTION): A grammar word: its meaning is its use.
+- **voraussichtlich** (FUNCTION): A grammar word: its meaning is its use.
+- **zudem** (FUNCTION): A grammar word: its meaning is its use.
+- **genauso** (FUNCTION): A grammar word: its meaning is its use.
+- **anders** (FUNCTION): A grammar word: its meaning is its use.
+- **dadurch** (FUNCTION): A grammar word: its meaning is its use.
+- **durchaus** (FUNCTION): A grammar word: its meaning is its use.
+- **fast** (FUNCTION): A grammar word: its meaning is its use.
+- **lediglich** (FUNCTION): A grammar word: its meaning is its use.
+- **nun** (FUNCTION): A grammar word: its meaning is its use.
+- **somit** (FUNCTION): A grammar word: its meaning is its use.
+- **sonst** (FUNCTION): A grammar word: its meaning is its use.
+- **teilweise** (FUNCTION): A grammar word: its meaning is its use.
+- **dabei** (FUNCTION): A grammar word: its meaning is its use.
+- **dafür** (FUNCTION): A grammar word: its meaning is its use.
+- **dagegen** (FUNCTION): A grammar word: its meaning is its use.
+- **irgendwie** (FUNCTION): A grammar word: its meaning is its use.
+- **nochmal** (FUNCTION): A grammar word: its meaning is its use.
+- **halt** (FUNCTION): A grammar word: its meaning is its use.
+- **normalerweise** (FUNCTION): A grammar word: its meaning is its use.
+- **sowieso** (FUNCTION): A grammar word: its meaning is its use.
+- **wenigstens** (FUNCTION): A grammar word: its meaning is its use.
+- **wieso** (FUNCTION): A grammar word: its meaning is its use.
+- **theoretisch** (FUNCTION): A grammar word: its meaning is its use.
+- **selber** (FUNCTION): A grammar word: its meaning is its use.
+- **vielmals** (FUNCTION): A grammar word: its meaning is its use.
+- **gerade** (FUNCTION): A grammar word: its meaning is its use.
+- **wegen + G** (FUNCTION): A grammar word: its meaning is its use.
+- **außer** (FUNCTION): A grammar word: its meaning is its use.
+- **meistens** (TIME): A point or an order in time.
+- **anschließend** (TIME): A point or an order in time.
+- **neulich** (TIME): A point or an order in time.
+- **danach** (TIME): A point or an order in time.
+- **jedes Mal** (TIME): A point or an order in time.
+- **längst** (TIME): A point or an order in time.
+- **damals** (TIME): A point or an order in time.
+- **zuletzt** (TIME): A point or an order in time.
+- **diesmal** (TIME): A point or an order in time.
+- **vorher** (TIME): A point or an order in time.
+- **nachher** (TIME): A point or an order in time.
+- **zuerst** (TIME): A point or an order in time.
+- **erstmal** (TIME): A point or an order in time.
+- **öfter** (TIME): A point or an order in time.
+- **abends** (TIME): A point or an order in time.
+- **morgens** (TIME): A point or an order in time.
+- **tagsüber** (TIME): A point or an order in time.
+- **unterwegs** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **außen** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **außerhalb** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **irgendwo** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **überall** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **nirgends** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **her** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **heraus** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **hin** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **raus** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **dorthin** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **ran** (RELATION): A direction or a place seen from the speaker, not a thing.
+- **vorwärts** (RELATION): A direction or a place seen from the speaker, not a thing.
+
+## Gender colour
+
+No pencil may predict the article (scripts/heft/gender.ts).
+
+```
+chunk a2-skips: 0 nouns
+  pencil      der  die  das
+  all           0    0    0
+  leave-one-out: pencil predicts 0/0, base rate 0/0, lift 0 points
+  next to a highlighter: sky→der 0/0 · coral→die 0/0 · leaf→das 0/0
+```

@@ -57,6 +57,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Lederjacke",
+     "round": 1,
+     "sha": "5c65c09175",
+     "withSha": "4f2e70ee82",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a brown biker jacket with lapels and a belt, while B is a plain zip jacket."
+    },
+    {
      "with": "voc:A1:der Mantel",
      "round": 1,
      "sha": "5c65c09175",
@@ -167,6 +176,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Eis",
+     "round": 1,
+     "sha": "95d6e86c12",
+     "withSha": "41ab1f60f1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows melting ice cubes and B a drinking glass."
+    },
     {
      "with": "voc:A1:leer",
      "round": 1,
@@ -434,6 +452,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Wecker",
+     "round": 1,
+     "sha": "98fe603709",
+     "withSha": "f55484d23e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has bells and ringing lines, while A is a plain clock."
+    },
+    {
      "with": "voc:A1:die Prüfung",
      "round": 1,
      "sha": "98fe603709",
@@ -467,6 +494,33 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Radfahrer",
+     "round": 1,
+     "sha": "47e45f4704",
+     "withSha": "ea9452f01b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bicycle alone, while B has a person riding it."
+    },
+    {
+     "with": "voc:A2:der Radfahrer",
+     "round": 2,
+     "sha": "47e45f4704",
+     "withSha": "6fe9fa7040",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a bicycle alone, while B shows a helmeted person riding one."
+    },
+    {
+     "with": "voc:A2:das Rad",
+     "round": 1,
+     "sha": "47e45f4704",
+     "withSha": "3e66e0e7d2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single wheel and B a complete bicycle."
+    },
     {
      "with": "voc:A1:reparieren",
      "round": 1,
@@ -566,6 +620,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Präsentation",
+     "round": 1,
+     "sha": "f6dd5858c8",
+     "withSha": "008cf86cb5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A presents charts to an audience, while B points at writing on a blackboard."
+    },
+    {
      "with": "voc:A1:die Lehrerin",
      "round": 3,
      "sha": "f6dd5858c8",
@@ -641,6 +704,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Köchin",
+     "round": 1,
+     "sha": "e3e9e1d305",
+     "withSha": "4f68b0de73",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cook with a long braid and skirt, while B is a cook without them."
+    },
+    {
      "with": "voc:A1:kochen",
      "round": 1,
      "sha": "e3e9e1d305",
@@ -693,6 +765,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Spaziergang",
+     "round": 1,
+     "sha": "457c6f0ba1",
+     "withSha": "2a3c012580",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a leisurely outing with a dog and a tree, while B shows only the act of walking."
+    },
+    {
      "with": "voc:A1:laufen",
      "round": 1,
      "sha": "457c6f0ba1",
@@ -734,6 +815,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a figure off the ground with arms up; B is a figure striding with speed lines."
+    },
+    {
+     "with": "voc:A2:das Rennen",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "3841ac54fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several runners at a finish tape, B a single person running."
+    },
+    {
+     "with": "voc:A2:sich beeilen",
+     "round": 1,
+     "sha": "79566786b0",
+     "withSha": "6572707c35",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a watch and flying papers that signal being late, while B is plain running."
     },
     {
      "with": "voc:A1:gehen",

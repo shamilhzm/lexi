@@ -1,0 +1,440 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-media-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "00ca16aeca": "voc:A1:der Kugelschreiber",
+  "00ed4405ee": "voc:A2:das WLAN",
+  "02080c4cd2": "voc:A2:der Füller",
+  "0a47ee81be": "voc:A1:das Papier",
+  "0da10684f3": "voc:A1:das Geschenk",
+  "14b6bf8b5c": "voc:A2:das Video",
+  "2078c5eb3a": "voc:A2:der Karton",
+  "23aa04ad0f": "voc:A2:das Notizbuch",
+  "27cd7a76fc": "voc:A2:die Unterschrift",
+  "2bea87cbae": "voc:A1:der Computer",
+  "2de0ab3072": "voc:A2:die Webseite",
+  "33d5e23970": "voc:A2:der Aufkleber",
+  "3c31e046d3": "voc:A2:das Paket",
+  "4fdb8dc22e": "voc:A2:das Passwort",
+  "540fef6d66": "voc:A1:der Brief",
+  "55078e7f1d": "voc:A1:der Kalender",
+  "588cd26a37": "voc:A2:die App",
+  "5decfdd993": "voc:A2:das Blatt",
+  "5e908e61db": "voc:A2:herunterladen",
+  "70884d8df9": "voc:A2:die Sprachnachricht",
+  "7698c4bc98": "voc:A2:die Tabelle",
+  "7fceb97f69": "voc:A2:die Paketstation",
+  "8066566301": "voc:A1:das Tablet",
+  "8379b7acc8": "voc:A2:der Umschlag",
+  "866b38a7cc": "voc:A2:der Comic",
+  "919b2fe9d9": "voc:A2:markieren",
+  "995966d370": "voc:A2:das Tagebuch",
+  "9d159cf2d4": "voc:A2:der Bildschirm",
+  "a063c3dd0f": "voc:A1:die Zeitung",
+  "bb40975795": "voc:A1:schreiben",
+  "bdddcc0ff9": "voc:A1:das Handy",
+  "c41d00beb1": "voc:A2:der Chat",
+  "ca46be3c91": "voc:A1:der Fernseher",
+  "dfa8f543f2": "voc:A2:die Grafik",
+  "e509ba17b0": "voc:A2:der Zettel",
+  "e6684e4b8a": "voc:A2:die Zeitschrift",
+  "ef3170428a": "voc:A1:das Heft",
+  "fcad0072fd": "voc:A2:das E-Book"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "00ed4405ee": {
+     "en": "Wi-Fi",
+     "alt": [
+      "router",
+      "wireless internet"
+     ],
+     "de": "das WLAN"
+    },
+    "23aa04ad0f": {
+     "en": "notebook",
+     "alt": [
+      "exercise book",
+      "notepad"
+     ],
+     "de": "das Notizbuch"
+    },
+    "2de0ab3072": {
+     "en": "website",
+     "alt": [
+      "web page",
+      "browser"
+     ],
+     "de": "die Webseite"
+    },
+    "588cd26a37": {
+     "en": "app",
+     "alt": [
+      "apps",
+      "icons"
+     ],
+     "de": "die App"
+    },
+    "70884d8df9": {
+     "en": "voice message",
+     "alt": [
+      "audio message",
+      "recording"
+     ],
+     "de": "die Sprachnachricht"
+    },
+    "8379b7acc8": {
+     "en": "envelope",
+     "alt": [
+      "letter",
+      "mail"
+     ],
+     "de": "der Briefumschlag"
+    },
+    "9d159cf2d4": {
+     "en": "screen",
+     "alt": [
+      "monitor",
+      "computer"
+     ],
+     "de": "der Bildschirm"
+    },
+    "dfa8f543f2": {
+     "en": "chart",
+     "alt": [
+      "graph",
+      "statistics"
+     ],
+     "de": "das Diagramm"
+    },
+    "fcad0072fd": {
+     "en": "e-book",
+     "alt": [
+      "e-reader",
+      "tablet"
+     ],
+     "de": "das E-Book"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "02080c4cd2": {
+     "en": "fountain pen",
+     "alt": [
+      "pen",
+      "ink pen"
+     ],
+     "de": "der Füller"
+    },
+    "27cd7a76fc": {
+     "en": "signature",
+     "alt": [
+      "to sign",
+      "autograph"
+     ],
+     "de": "die Unterschrift"
+    },
+    "3c31e046d3": {
+     "en": "parcel",
+     "alt": [
+      "package",
+      "packet"
+     ],
+     "de": "das Paket"
+    },
+    "5decfdd993": {
+     "en": "leaf",
+     "alt": [
+      "foliage"
+     ],
+     "de": "das Blatt"
+    },
+    "7698c4bc98": {
+     "en": "table",
+     "alt": [
+      "chart",
+      "overview"
+     ],
+     "de": "die Tabelle"
+    },
+    "866b38a7cc": {
+     "en": "comic",
+     "alt": [
+      "comic book",
+      "comic strip"
+     ],
+     "de": "der Comic"
+    },
+    "995966d370": {
+     "en": "diary",
+     "alt": [
+      "journal",
+      "secret"
+     ],
+     "de": "das Tagebuch"
+    },
+    "e509ba17b0": {
+     "en": "note",
+     "alt": [
+      "slip of paper",
+      "memo"
+     ],
+     "de": "der Zettel"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "14b6bf8b5c": {
+     "en": "video",
+     "alt": [
+      "video player",
+      "to play"
+     ],
+     "de": "das Video"
+    },
+    "33d5e23970": {
+     "en": "sticker",
+     "alt": [
+      "sticker sheet",
+      "label"
+     ],
+     "de": "der Aufkleber"
+    },
+    "4fdb8dc22e": {
+     "en": "password",
+     "alt": [
+      "lock",
+      "security"
+     ],
+     "de": "das Passwort"
+    },
+    "5e908e61db": {
+     "en": "download",
+     "alt": [
+      "to download",
+      "cloud download"
+     ],
+     "de": "herunterladen"
+    },
+    "7fceb97f69": {
+     "en": "parcel locker",
+     "alt": [
+      "packing station",
+      "lockers"
+     ],
+     "de": "die Packstation"
+    },
+    "919b2fe9d9": {
+     "en": "to highlight",
+     "alt": [
+      "highlighter",
+      "to mark"
+     ],
+     "de": "markieren"
+    },
+    "c41d00beb1": {
+     "en": "chat",
+     "alt": [
+      "text message",
+      "messaging"
+     ],
+     "de": "der Chat"
+    },
+    "e6684e4b8a": {
+     "en": "magazine",
+     "alt": [
+      "journal",
+      "issue"
+     ],
+     "de": "die Zeitschrift"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2bea87cbae",
+     "B": "9d159cf2d4",
+     "reply": {
+      "A": "computer (der Computer)",
+      "B": "screen (der Bildschirm)",
+      "confidence": "sure",
+      "why": "A includes a keyboard and mouse, while B is only a monitor."
+     }
+    },
+    "p2": {
+     "A": "9d159cf2d4",
+     "B": "ca46be3c91",
+     "reply": {
+      "A": "screen (der Bildschirm)",
+      "B": "television set (der Fernseher)",
+      "confidence": "sure",
+      "why": "A is a monitor with a cursor, while B stands on a TV cabinet."
+     }
+    },
+    "p3": {
+     "A": "588cd26a37",
+     "B": "bdddcc0ff9",
+     "reply": {
+      "A": "app (die App)",
+      "B": "mobile phone (das Handy)",
+      "confidence": "sure",
+      "why": "A shows app icons alone, while B shows a whole phone."
+     }
+    },
+    "p4": {
+     "A": "70884d8df9",
+     "B": "c41d00beb1",
+     "reply": {
+      "A": "voice message (die Sprachnachricht)",
+      "B": "chat (online) (der Chat)",
+      "confidence": "sure",
+      "why": "A has a waveform and microphone, while B shows a back-and-forth of text bubbles."
+     }
+    },
+    "p5": {
+     "A": "8066566301",
+     "B": "fcad0072fd",
+     "reply": {
+      "A": "tablet (das Tablet)",
+      "B": "e-book (das E-Book)",
+      "confidence": "sure",
+      "why": "B shows a book on a screen, while A is just the device."
+     }
+    },
+    "p6": {
+     "A": "14b6bf8b5c",
+     "B": "2de0ab3072",
+     "reply": {
+      "A": "video (das Video)",
+      "B": "website (die Webseite)",
+      "confidence": "sure",
+      "why": "A has a play button and progress bar, while B has a browser address bar."
+     }
+    },
+    "p7": {
+     "A": "a063c3dd0f",
+     "B": "e6684e4b8a",
+     "reply": {
+      "A": "newspaper (die Zeitung)",
+      "B": "magazine, journal (die Zeitschrift)",
+      "confidence": "sure",
+      "why": "A has columns and headlines, while B has a glossy cover with a portrait."
+     }
+    },
+    "p8": {
+     "A": "23aa04ad0f",
+     "B": "995966d370",
+     "reply": {
+      "A": "notebook (das Notizbuch)",
+      "B": "diary (das Tagebuch)",
+      "confidence": "sure",
+      "why": "B has a lock, key and heart, which mark a diary."
+     }
+    },
+    "p9": {
+     "A": "23aa04ad0f",
+     "B": "ef3170428a",
+     "reply": {
+      "A": "notebook (das Notizbuch)",
+      "B": "exercise book; issue (of a magazine) (das Heft)",
+      "confidence": "sure",
+      "why": "B shows thin school exercise books with squared paper, while A is a spiral notebook."
+     }
+    },
+    "p10": {
+     "A": "00ca16aeca",
+     "B": "02080c4cd2",
+     "reply": {
+      "A": "ballpoint pen (der Kugelschreiber)",
+      "B": "fountain pen (der Füller)",
+      "confidence": "sure",
+      "why": "B has a nib and cap, while A has a click button."
+     }
+    },
+    "p11": {
+     "A": "540fef6d66",
+     "B": "8379b7acc8",
+     "reply": {
+      "A": "letter (der Brief)",
+      "B": "envelope; cover (der Umschlag)",
+      "confidence": "fairly sure",
+      "why": "A shows a written sheet coming out, while B shows an envelope with no writing."
+     }
+    },
+    "p12": {
+     "A": "0da10684f3",
+     "B": "3c31e046d3",
+     "reply": {
+      "A": "present, gift (das Geschenk)",
+      "B": "package, parcel (das Paket)",
+      "confidence": "sure",
+      "why": "A is wrapped with a bow, while B has string and an address label."
+     }
+    },
+    "p13": {
+     "A": "2078c5eb3a",
+     "B": "3c31e046d3",
+     "reply": {
+      "A": "carton (der Karton)",
+      "B": "package, parcel (das Paket)",
+      "confidence": "sure",
+      "why": "A is an empty open cardboard box, while B is tied and addressed for posting."
+     }
+    },
+    "p14": {
+     "A": "55078e7f1d",
+     "B": "7698c4bc98",
+     "reply": {
+      "A": "calendar (der Kalender)",
+      "B": "table (die Tabelle)",
+      "confidence": "sure",
+      "why": "A is a hanging sheet of days, while B has row and column headers."
+     }
+    },
+    "p15": {
+     "A": "0a47ee81be",
+     "B": "e509ba17b0",
+     "reply": {
+      "A": "paper (das Papier)",
+      "B": "slip of paper, note (der Zettel)",
+      "confidence": "sure",
+      "why": "A is a stack of blank sheets, while B is a torn, taped scrap with writing."
+     }
+    },
+    "p16": {
+     "A": "27cd7a76fc",
+     "B": "bb40975795",
+     "reply": {
+      "A": "signature (die Unterschrift)",
+      "B": "to write (schreiben)",
+      "confidence": "sure",
+      "why": "A shows a large signature on a line, while B shows a hand writing rows of script."
+     }
+    }
+   }
+  }
+ ]
+}

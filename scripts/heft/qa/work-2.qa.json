@@ -741,6 +741,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Konditor",
+     "round": 1,
+     "sha": "bd9f8b8a19",
+     "withSha": "de5f11f8a8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A takes bread out of an oven, while B decorates a tiered cake."
+    },
+    {
      "with": "voc:A1:die Bäckerei",
      "round": 1,
      "sha": "bd9f8b8a19",
@@ -792,6 +801,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Kellner",
+     "round": 1,
+     "sha": "0237ee49e4",
+     "withSha": "88b03d8b1b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a woman with a bun and dress carrying a tray, and B a man in a waistcoat."
+    },
+    {
      "with": "voc:A1:das Restaurant",
      "round": 1,
      "sha": "0237ee49e4",
@@ -833,6 +851,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Kassiererin",
+     "round": 1,
+     "sha": "3befd7ebcc",
+     "withSha": "0f3f23a932",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "The figure in A has long hair and reads as a woman, while the one in B reads as a man."
+    },
     {
      "with": "voc:A1:die Kasse",
      "round": 1,
@@ -996,6 +1023,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Königin",
+     "round": 1,
+     "sha": "ffec84622a",
+     "withSha": "0c5993a8c5",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has long hair and a gown, while B has short hair and a plain robe."
+    },
+    {
      "with": "voc:A1:der Mann",
      "round": 2,
      "sha": "ffec84622a",
@@ -1080,6 +1116,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Vorstellungsgespräch",
+     "round": 1,
+     "sha": "14baa56e09",
+     "withSha": "d943b6f15f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows colleagues around a table with papers and a laptop, while B shows someone holding a CV across from a candidate."
+    },
+    {
      "with": "voc:A1:der Laptop",
      "round": 2,
      "sha": "14baa56e09",
@@ -1121,6 +1166,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Biergarten",
+     "round": 1,
+     "sha": "4c047a6db3",
+     "withSha": "e21ef83f4d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows chairs, a table and a parasol, while B has beer mugs and a pretzel under a tree."
+    },
     {
      "with": "voc:A1:das Café",
      "round": 1,

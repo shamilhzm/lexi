@@ -1,0 +1,804 @@
+{
+ "chunk": "a2-town-1",
+ "words": {
+  "voc:A2:das Gebäude": {
+   "status": "passed",
+   "sha": "2681385b7a",
+   "bytes": 1514,
+   "pencil": "ochre",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "2681385b7a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "building",
+     "alt": [
+      "apartment building",
+      "old building"
+     ],
+     "de": "das Gebäude",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Hochhaus",
+     "round": 1,
+     "sha": "2681385b7a",
+     "withSha": "bd5ce62fef",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a tall tower block among small houses, while A is an ordinary generic building."
+    }
+   ]
+  },
+  "voc:A2:das Hochhaus": {
+   "status": "passed",
+   "sha": "bd5ce62fef",
+   "bytes": 2240,
+   "pencil": "graphite",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "bd5ce62fef",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "high-rise building",
+     "alt": [
+      "skyscraper",
+      "tower block"
+     ],
+     "de": "das Hochhaus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Gebäude",
+     "round": 1,
+     "sha": "bd5ce62fef",
+     "withSha": "2681385b7a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a tall tower block among small houses, while A is an ordinary generic building."
+    }
+   ]
+  },
+  "voc:A2:das Reihenhaus": {
+   "status": "passed",
+   "sha": "979b986991",
+   "bytes": 1597,
+   "pencil": "graphite",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "979b986991",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "terraced house",
+     "alt": [
+      "row house",
+      "neighbour"
+     ],
+     "de": "das Reihenhaus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Haus",
+     "round": 1,
+     "sha": "979b986991",
+     "withSha": "44aaf0e1b2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a row of joined houses with one highlighted, and A is a single detached house."
+    }
+   ]
+  },
+  "voc:A2:der Dom": {
+   "status": "passed",
+   "sha": "bdbe453fb7",
+   "bytes": 4450,
+   "pencil": "graphite",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "d935f882ad",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "church",
+     "alt": [
+      "cathedral"
+     ],
+     "de": "die Kirche",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "bdbe453fb7",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "cathedral",
+     "alt": [
+      "church",
+      "minster"
+     ],
+     "de": "der Dom",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Kirche",
+     "round": 1,
+     "sha": "d935f882ad",
+     "withSha": "f152c56569",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a grand twin-spired building with a rose window, and B is a modest village church."
+    },
+    {
+     "with": "voc:A1:die Kirche",
+     "round": 2,
+     "sha": "bdbe453fb7",
+     "withSha": "f152c56569",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a huge twin-towered building with a rose window dwarfing the houses and people, while B is a modest single-tower village church."
+    }
+   ]
+  },
+  "voc:A2:der Turm": {
+   "status": "passed",
+   "sha": "c9df29432d",
+   "bytes": 1588,
+   "pencil": "graphite",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "c9df29432d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "tower",
+     "alt": [
+      "castle tower",
+      "castle"
+     ],
+     "de": "der Turm",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Schloss (Gebäude)",
+     "round": 1,
+     "sha": "c9df29432d",
+     "withSha": "72a4731341",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a castle with several turrets and a gate, and B is a single tower."
+    }
+   ]
+  },
+  "voc:A2:die Altstadt": {
+   "status": "passed",
+   "sha": "603baa82ad",
+   "bytes": 1862,
+   "pencil": "brick",
+   "share": 0.44,
+   "tries": [
+    {
+     "sha": "603baa82ad",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "old town",
+     "alt": [
+      "town square",
+      "village"
+     ],
+     "de": "die Altstadt",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Platz",
+     "round": 1,
+     "sha": "603baa82ad",
+     "withSha": "15642dcb48",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A emphasises a wide paved open square, while B shows half-timbered old houses."
+    },
+    {
+     "with": "voc:A2:der Hof",
+     "round": 1,
+     "sha": "603baa82ad",
+     "withSha": "ab10c0128e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a space enclosed by building walls with bins and a bike, and A shows half-timbered houses and a fountain."
+    }
+   ]
+  },
+  "voc:A2:das Schloss (Gebäude)": {
+   "status": "passed",
+   "sha": "72a4731341",
+   "bytes": 2185,
+   "pencil": "camel",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "72a4731341",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "castle",
+     "alt": [
+      "palace",
+      "fortress"
+     ],
+     "de": "das Schloss",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Turm",
+     "round": 1,
+     "sha": "72a4731341",
+     "withSha": "c9df29432d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a castle with several turrets and a gate, and B is a single tower."
+    }
+   ]
+  },
+  "voc:A2:das Rathaus": {
+   "status": "passed",
+   "sha": "5b920c2fc9",
+   "bytes": 2078,
+   "pencil": "brick",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "5b920c2fc9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "town hall",
+     "alt": [
+      "school",
+      "city hall"
+     ],
+     "de": "das Rathaus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Schule",
+     "round": 1,
+     "sha": "5b920c2fc9",
+     "withSha": "1292e76d03",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a children-crossing sign, and B has flags, a large clock and a stepped gable."
+    }
+   ]
+  },
+  "voc:A2:das Denkmal": {
+   "status": "passed",
+   "sha": "f843a5608f",
+   "bytes": 3684,
+   "pencil": "graphite",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "f843a5608f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "monument",
+     "alt": [
+      "memorial",
+      "obelisk"
+     ],
+     "de": "das Denkmal",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Gasse": {
+   "status": "passed",
+   "sha": "e3edd906be",
+   "bytes": 1893,
+   "pencil": "graphite",
+   "share": 0.34,
+   "tries": [
+    {
+     "sha": "e3edd906be",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "alley",
+     "alt": [
+      "lane",
+      "narrow street"
+     ],
+     "de": "die Gasse",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Straße",
+     "round": 1,
+     "sha": "e3edd906be",
+     "withSha": "f33e3b50d8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a narrow cobbled passage between houses, and B is a wide road with street lamps."
+    }
+   ]
+  },
+  "voc:A2:der Hof": {
+   "status": "passed",
+   "sha": "ab10c0128e",
+   "bytes": 2531,
+   "pencil": "camel",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "ab10c0128e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "courtyard",
+     "alt": [
+      "backyard",
+      "yard"
+     ],
+     "de": "der Hof",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Altstadt",
+     "round": 1,
+     "sha": "ab10c0128e",
+     "withSha": "603baa82ad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a space enclosed by building walls with bins and a bike, and A shows half-timbered houses and a fountain."
+    }
+   ]
+  },
+  "voc:A2:die Ampel": {
+   "status": "passed",
+   "sha": "87bc91d0d6",
+   "bytes": 904,
+   "pencil": "coral",
+   "share": 0.33,
+   "tries": [
+    {
+     "sha": "87bc91d0d6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "traffic light",
+     "alt": [
+      "stoplight",
+      "signal"
+     ],
+     "de": "die Ampel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:überqueren",
+     "round": 1,
+     "sha": "87bc91d0d6",
+     "withSha": "3dfbdd6615",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person walking across a zebra crossing, and B shows a traffic light."
+    }
+   ]
+  },
+  "voc:A2:der Stau": {
+   "status": "passed",
+   "sha": "bd98c7ea3a",
+   "bytes": 5700,
+   "pencil": "graphite",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "bd98c7ea3a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "traffic jam",
+     "alt": [
+      "traffic",
+      "congestion"
+     ],
+     "de": "der Stau",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Verkehr",
+     "round": 1,
+     "sha": "bd98c7ea3a",
+     "withSha": "2448cf1307",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows vehicles moving in both directions, and B shows cars packed bumper to bumper."
+    },
+    {
+     "with": "voc:A1:die Autobahn",
+     "round": 1,
+     "sha": "bd98c7ea3a",
+     "withSha": "7836911b65",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a divided multi-lane road with a motorway sign, and B is a queue of stopped cars."
+    },
+    {
+     "with": "voc:A2:der Unfall",
+     "round": 1,
+     "sha": "bd98c7ea3a",
+     "withSha": "abdaed63e4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two cars colliding and B shows rows of queued cars."
+    }
+   ]
+  },
+  "voc:A2:der Verkehr": {
+   "status": "passed",
+   "sha": "2448cf1307",
+   "bytes": 3283,
+   "pencil": "sky",
+   "share": 0.38,
+   "tries": [
+    {
+     "sha": "2448cf1307",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "traffic",
+     "alt": [
+      "road",
+      "street"
+     ],
+     "de": "der Verkehr",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Stau",
+     "round": 1,
+     "sha": "2448cf1307",
+     "withSha": "bd98c7ea3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows vehicles moving in both directions, and B shows cars packed bumper to bumper."
+    }
+   ]
+  },
+  "voc:A2:die Baustelle": {
+   "status": "passed",
+   "sha": "ef41a89bdc",
+   "bytes": 1833,
+   "pencil": "ochre",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "ef41a89bdc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "construction site",
+     "alt": [
+      "building site",
+      "crane"
+     ],
+     "de": "die Baustelle",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Parkhaus": {
+   "status": "passed",
+   "sha": "6f12bf50c6",
+   "bytes": 3170,
+   "pencil": "graphite",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "6f12bf50c6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "parking garage",
+     "alt": [
+      "multi-storey car park",
+      "car park"
+     ],
+     "de": "das Parkhaus",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:parken",
+     "round": 1,
+     "sha": "6f12bf50c6",
+     "withSha": "781396e561",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a building with cars on several levels, and B shows a car manoeuvring into a space."
+    }
+   ]
+  },
+  "voc:A2:parken": {
+   "status": "passed",
+   "sha": "781396e561",
+   "bytes": 2505,
+   "pencil": "graphite",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "781396e561",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to park",
+     "alt": [
+      "parking space",
+      "parallel parking"
+     ],
+     "de": "parken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Parkhaus",
+     "round": 1,
+     "sha": "781396e561",
+     "withSha": "6f12bf50c6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a building with cars on several levels, and B shows a car manoeuvring into a space."
+    }
+   ]
+  },
+  "voc:A2:überqueren": {
+   "status": "passed",
+   "sha": "3dfbdd6615",
+   "bytes": 2205,
+   "pencil": "graphite",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "3dfbdd6615",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to cross (the street)",
+     "alt": [
+      "zebra crossing",
+      "pedestrian"
+     ],
+     "de": "überqueren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Ampel",
+     "round": 1,
+     "sha": "3dfbdd6615",
+     "withSha": "87bc91d0d6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person walking across a zebra crossing, and B shows a traffic light."
+    },
+    {
+     "with": "voc:A2:gegenüber",
+     "round": 1,
+     "sha": "3dfbdd6615",
+     "withSha": "a5f185fdbf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A walks over a zebra crossing and B shows two houses facing each other across a road."
+    }
+   ]
+  },
+  "voc:A2:die Fabrik": {
+   "status": "passed",
+   "sha": "bd904a681e",
+   "bytes": 1662,
+   "pencil": "brick",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "bd904a681e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "factory",
+     "alt": [
+      "plant",
+      "industry"
+     ],
+     "de": "die Fabrik",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Etage": {
+   "status": "passed",
+   "sha": "94676cb637",
+   "bytes": 1031,
+   "pencil": "coral",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "94676cb637",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "floor (storey)",
+     "alt": [
+      "first floor",
+      "upstairs"
+     ],
+     "de": "der Stock",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Erdgeschoss",
+     "round": 1,
+     "sha": "94676cb637",
+     "withSha": "7d98625c38",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the level with the entrance door, and B highlights an upper storey."
+    }
+   ]
+  },
+  "voc:A2:das Erdgeschoss": {
+   "status": "passed",
+   "sha": "7d98625c38",
+   "bytes": 1032,
+   "pencil": "ochre",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "7d98625c38",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ground floor",
+     "alt": [
+      "downstairs",
+      "basement"
+     ],
+     "de": "das Erdgeschoss",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Etage",
+     "round": 1,
+     "sha": "7d98625c38",
+     "withSha": "94676cb637",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the level with the entrance door, and B highlights an upper storey."
+    }
+   ]
+  },
+  "voc:A2:die Hütte": {
+   "status": "passed",
+   "sha": "b1ce37ee48",
+   "bytes": 1994,
+   "pencil": "camel",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "b1ce37ee48",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cabin",
+     "alt": [
+      "log cabin",
+      "hut"
+     ],
+     "de": "die Hütte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Spielplatz": {
+   "status": "passed",
+   "sha": "d1262deccf",
+   "bytes": 1761,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "d1262deccf",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "playground",
+     "alt": [
+      "slide",
+      "swing"
+     ],
+     "de": "der Spielplatz",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Schaukel",
+     "round": 1,
+     "sha": "d1262deccf",
+     "withSha": "fa524593fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a slide, sandpit and swing together, while B shows a single swing."
+    }
+   ]
+  },
+  "voc:A2:die Flagge": {
+   "status": "passed",
+   "sha": "13e51083e6",
+   "bytes": 567,
+   "pencil": "coral",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "13e51083e6",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "flag",
+     "alt": [
+      "banner",
+      "flagpole"
+     ],
+     "de": "die Fahne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

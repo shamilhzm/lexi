@@ -12,13 +12,13 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | die Sonne | sun · die Sonne | ✓ | 1 | der Sommer ✓ fairly sure; der Sommer ✓ sure; heiß ✓ sure | ochre 100% | 435 |
+| ✓ | die Sonne | sun · die Sonne | ✓ | 1 | der Sonnenuntergang ✓ sure; der Sommer ✓ fairly sure; der Sommer ✓ sure; heiß ✓ sure | ochre 100% | 435 |
 | ✓ | der Mond | moon · der Mond | ✓ | 2 | der Stern ✓ sure; die Nacht ✓ sure | ochre 100% | 462 |
 | ✓ | der Stern | star · der Stern | ✓ | 1 | der Mond ✓ sure; der Mond ✓ sure; die Nacht ✓ sure | ochre 100% | 650 |
-| ✓ | der Himmel | sky · der Himmel | ✓ | 1 | die Nacht ✓ sure | sky 93% | 830 |
-| ✓ | der Regen | rain · der Regen | ✓ | 1 | der Regenschirm ✓ sure; das Wetter ✓ sure | graphite 86% | 2719 |
-| ✓ | der Schnee | snow · der Schnee | ✓ | 2 | der Winter ✓ sure; das Wetter ✗ sure; das Wetter ✓ sure | graphite 92% | 1366 |
-| ✓ | der Wind | wind · der Wind | ✓ | 1 | der Herbst ✓ sure | leaf 100% | 1316 |
+| ✓ | der Himmel | sky · der Himmel | ✓ | 1 | die Wolke ✓ sure; die Nacht ✓ sure | sky 93% | 830 |
+| ✓ | der Regen | rain · der Regen | ✓ | 1 | der Regenschirm ✓ sure; das Gewitter ✓ sure; das Wetter ✓ sure | graphite 86% | 2719 |
+| ✓ | der Schnee | snow · der Schnee | ✓ | 2 | der Hagel ✓ sure; der Winter ✓ sure; das Wetter ✗ sure; das Wetter ✓ sure | graphite 92% | 1366 |
+| ✓ | der Wind | wind · der Wind | ✓ | 1 | der Sturm ✓ sure; der Herbst ✓ sure | leaf 100% | 1316 |
 | ✓ | das Wetter | weather · das Wetter | ✓ | 1 | der Regen ✓ sure; der Schnee ✗ sure; der Schnee ✓ sure | graphite 77% | 1951 |
 | ✓ | das Feuer | fire · das Feuer | ✓ | 1 | die Kerze ✓ sure | coral 50% | 1420 |
 | ✓ | der Frühling | spring · der Frühling | ✓ | 2 | der Sommer ✓ sure; die Blume ✓ sure | brown 54% | 3141 |

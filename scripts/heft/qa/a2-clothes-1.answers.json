@@ -1,0 +1,465 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-clothes-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0a3be355c5": "voc:A2:die Maske",
+  "0efac9b1cc": "voc:A2:der Knopf",
+  "1790251ced": "voc:A2:der Ärmel",
+  "19e6dfdd73": "voc:A2:der Kragen",
+  "1f0ee835e7": "voc:A2:der Schlafanzug",
+  "43e464ec3e": "voc:A2:der Schmuck",
+  "46b1afb25a": "voc:A1:die Brille",
+  "4d7d11d6c1": "voc:A2:gestreift",
+  "4f2e70ee82": "voc:A2:die Lederjacke",
+  "5c65c09175": "voc:A1:die Jacke",
+  "5c72c3a859": "voc:A1:das Kleid",
+  "662448e1dc": "voc:A2:die Kette",
+  "66b7a3e106": "voc:A2:das Kostüm",
+  "69add14229": "voc:A1:der Schuh",
+  "82cf71f325": "voc:A2:der Turnschuh",
+  "87259a5b1a": "voc:A1:der Anzug",
+  "8c2aadf48c": "voc:A2:die Regenjacke",
+  "8f3d381967": "voc:A2:gestreift",
+  "8fc10aec64": "voc:A2:der Ring",
+  "998ccda547": "voc:A2:das Dirndl",
+  "a2027bdc2d": "voc:A2:kariert",
+  "a24ce3daef": "voc:A2:die Sandale",
+  "b12cb0a7ad": "voc:A2:die Tracht",
+  "b4b9a2cfbb": "voc:A2:das Nachthemd",
+  "c2d1e021aa": "voc:A2:der Stiefel",
+  "c36295efe4": "voc:A2:die Badehose",
+  "c4237e2ee4": "voc:A2:die Sonnenbrille",
+  "c860a43bcb": "voc:A2:der Ohrring",
+  "d07a67dfb9": "voc:A2:der Hausschuh",
+  "e96d1d6884": "voc:A2:die Unterhose",
+  "fa247f25ee": "voc:A2:kariert"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0a3be355c5": {
+     "en": "mask",
+     "alt": [
+      "carnival mask",
+      "costume"
+     ],
+     "de": "die Maske"
+    },
+    "19e6dfdd73": {
+     "en": "collar",
+     "alt": [
+      "shirt collar",
+      "shirt"
+     ],
+     "de": "der Kragen"
+    },
+    "4f2e70ee82": {
+     "en": "leather jacket",
+     "alt": [
+      "jacket",
+      "biker jacket"
+     ],
+     "de": "die Lederjacke"
+    },
+    "82cf71f325": {
+     "en": "sneaker",
+     "alt": [
+      "shoe",
+      "trainer"
+     ],
+     "de": "der Turnschuh"
+    },
+    "8fc10aec64": {
+     "en": "ring",
+     "alt": [
+      "diamond ring",
+      "jewellery"
+     ],
+     "de": "der Ring"
+    },
+    "a2027bdc2d": {
+     "en": "shirt",
+     "alt": [
+      "checked shirt",
+      "plaid shirt"
+     ],
+     "de": "das Hemd"
+    },
+    "c2d1e021aa": {
+     "en": "boot",
+     "alt": [
+      "winter boot",
+      "lined boot"
+     ],
+     "de": "der Stiefel"
+    },
+    "d07a67dfb9": {
+     "en": "slippers",
+     "alt": [
+      "house shoes",
+      "slipper"
+     ],
+     "de": "der Hausschuh"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "0efac9b1cc": {
+     "en": "button",
+     "alt": [
+      "sewing button"
+     ],
+     "de": "der Knopf"
+    },
+    "1f0ee835e7": {
+     "en": "pyjamas",
+     "alt": [
+      "sleepwear",
+      "nightwear"
+     ],
+     "de": "der Schlafanzug"
+    },
+    "662448e1dc": {
+     "en": "necklace",
+     "alt": [
+      "chain",
+      "jewellery"
+     ],
+     "de": "die Halskette"
+    },
+    "8c2aadf48c": {
+     "en": "raincoat",
+     "alt": [
+      "rain jacket"
+     ],
+     "de": "die Regenjacke"
+    },
+    "998ccda547": {
+     "en": "dirndl",
+     "alt": [
+      "traditional dress",
+      "dress"
+     ],
+     "de": "das Dirndl"
+    },
+    "b4b9a2cfbb": {
+     "en": "nightgown",
+     "alt": [
+      "nightdress",
+      "nightie"
+     ],
+     "de": "das Nachthemd"
+    },
+    "c36295efe4": {
+     "en": "swimming trunks",
+     "alt": [
+      "swim shorts"
+     ],
+     "de": "die Badehose"
+    },
+    "c860a43bcb": {
+     "en": "earrings",
+     "alt": [
+      "jewellery"
+     ],
+     "de": "der Ohrring"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "1790251ced": {
+     "en": "sleeve",
+     "alt": [
+      "shirt sleeve",
+      "arm"
+     ],
+     "de": "der Ärmel"
+    },
+    "43e464ec3e": {
+     "en": "jewellery",
+     "alt": [
+      "jewellery box",
+      "jewels"
+     ],
+     "de": "der Schmuck"
+    },
+    "66b7a3e106": {
+     "en": "costume",
+     "alt": [
+      "clown costume",
+      "fancy dress"
+     ],
+     "de": "das Kostüm"
+    },
+    "8f3d381967": {
+     "en": "shirt",
+     "alt": [
+      "striped shirt",
+      "striped"
+     ],
+     "de": "das Hemd"
+    },
+    "a24ce3daef": {
+     "en": "sandal",
+     "alt": [
+      "sandals",
+      "shoe"
+     ],
+     "de": "die Sandale"
+    },
+    "b12cb0a7ad": {
+     "en": "traditional costume",
+     "alt": [
+      "lederhosen and dirndl",
+      "national dress"
+     ],
+     "de": "die Tracht"
+    },
+    "c4237e2ee4": {
+     "en": "sunglasses",
+     "alt": [
+      "glasses",
+      "shades"
+     ],
+     "de": "die Sonnenbrille"
+    },
+    "e96d1d6884": {
+     "en": "underpants",
+     "alt": [
+      "briefs",
+      "underwear"
+     ],
+     "de": "die Unterhose"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1790251ced",
+     "B": "19e6dfdd73",
+     "reply": {
+      "A": "sleeve (der Ärmel)",
+      "B": "collar (der Kragen)",
+      "confidence": "sure",
+      "why": "A highlights the sleeve of a shirt and B highlights the collar."
+     }
+    },
+    "p2": {
+     "A": "4f2e70ee82",
+     "B": "5c65c09175",
+     "reply": {
+      "A": "leather jacket (die Lederjacke)",
+      "B": "jacket (die Jacke)",
+      "confidence": "sure",
+      "why": "A is a brown biker jacket with lapels and a belt, while B is a plain zip jacket."
+     }
+    },
+    "p3": {
+     "A": "4f2e70ee82",
+     "B": "8c2aadf48c",
+     "reply": {
+      "A": "leather jacket (die Lederjacke)",
+      "B": "rain jacket, raincoat (die Regenjacke)",
+      "confidence": "sure",
+      "why": "B is a hooded yellow coat among raindrops and A is a brown biker jacket."
+     }
+    },
+    "p4": {
+     "A": "69add14229",
+     "B": "c2d1e021aa",
+     "reply": {
+      "A": "shoe (der Schuh)",
+      "B": "boot (der Stiefel)",
+      "confidence": "sure",
+      "why": "B rises high above the ankle while A is a low laced shoe."
+     }
+    },
+    "p5": {
+     "A": "69add14229",
+     "B": "82cf71f325",
+     "reply": {
+      "A": "shoe (der Schuh)",
+      "B": "trainer, sneaker (der Turnschuh)",
+      "confidence": "sure",
+      "why": "B has a thick sporty sole and stripe, while A is a plain leather shoe."
+     }
+    },
+    "p6": {
+     "A": "a24ce3daef",
+     "B": "d07a67dfb9",
+     "reply": {
+      "A": "sandal (die Sandale)",
+      "B": "slipper (der Hausschuh)",
+      "confidence": "sure",
+      "why": "A has open buckled straps and B is a pair of fluffy indoor slippers."
+     }
+    },
+    "p7": {
+     "A": "5c72c3a859",
+     "B": "b4b9a2cfbb",
+     "reply": {
+      "A": "dress (das Kleid)",
+      "B": "nightie (das Nachthemd)",
+      "confidence": "sure",
+      "why": "B is shown with a moon and stars, marking it as nightwear."
+     }
+    },
+    "p8": {
+     "A": "1f0ee835e7",
+     "B": "87259a5b1a",
+     "reply": {
+      "A": "pyjamas (der Schlafanzug)",
+      "B": "suit (der Anzug)",
+      "confidence": "sure",
+      "why": "A is a two-piece with moon prints and B is a formal jacket with trousers."
+     }
+    },
+    "p9": {
+     "A": "c36295efe4",
+     "B": "e96d1d6884",
+     "reply": {
+      "A": "A pair of swimming trunks (die Badehose)",
+      "B": "underpants (die Unterhose)",
+      "confidence": "sure",
+      "why": "A has fish and water, while B is a pair of briefs."
+     }
+    },
+    "p10": {
+     "A": "8f3d381967",
+     "B": "a2027bdc2d",
+     "reply": {
+      "A": "striped (gestreift)",
+      "B": "checked (pattern) (kariert)",
+      "confidence": "sure",
+      "why": "A has vertical stripes and B has a crossing check pattern."
+     }
+    },
+    "p11": {
+     "A": "998ccda547",
+     "B": "b12cb0a7ad",
+     "reply": {
+      "A": "dirndl dress (das Dirndl)",
+      "B": "traditional costume (die Tracht)",
+      "confidence": "sure",
+      "why": "A shows a single dirndl, while B shows lederhosen and a dirndl together as traditional dress."
+     }
+    },
+    "p12": {
+     "A": "0a3be355c5",
+     "B": "66b7a3e106",
+     "reply": {
+      "A": "mask (die Maske)",
+      "B": "costume (das Kostüm)",
+      "confidence": "sure",
+      "why": "A is an eye mask and B is a clown outfit with a hat."
+     }
+    },
+    "p13": {
+     "A": "8fc10aec64",
+     "B": "c860a43bcb",
+     "reply": {
+      "A": "ring (der Ring)",
+      "B": "earring (der Ohrring)",
+      "confidence": "sure",
+      "why": "A is a finger ring with a stone and B is a pair of hooked earrings."
+     }
+    },
+    "p14": {
+     "A": "43e464ec3e",
+     "B": "662448e1dc",
+     "reply": {
+      "A": "jewellery (der Schmuck)",
+      "B": "necklace, chain (die Kette)",
+      "confidence": "sure",
+      "why": "A is a box of assorted pieces and B is a single chain on a bust."
+     }
+    },
+    "p15": {
+     "A": "46b1afb25a",
+     "B": "c4237e2ee4",
+     "reply": {
+      "A": "glasses, spectacles (die Brille)",
+      "B": "sunglasses (die Sonnenbrille)",
+      "confidence": "sure",
+      "why": "B has tinted lenses and a sun above it, while A has clear lenses."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "4d7d11d6c1": {
+     "en": "striped",
+     "alt": [
+      "stripes",
+      "clothes"
+     ],
+     "de": "gestreift"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b2",
+   "model": "sonnet",
+   "replies": {
+    "fa247f25ee": {
+     "en": "checked",
+     "alt": [
+      "plaid",
+      "gingham pattern"
+     ],
+     "de": "kariert"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "4d7d11d6c1",
+     "B": "fa247f25ee",
+     "reply": {
+      "A": "striped (gestreift)",
+      "B": "checked (pattern) (kariert)",
+      "confidence": "sure",
+      "why": "Picture A shows items with parallel stripes, while picture B shows items with a crossing check pattern."
+     }
+    }
+   }
+  }
+ ]
+}

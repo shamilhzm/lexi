@@ -12,17 +12,17 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | das Geld | money · das Geld | ✓ | 1 | bezahlen ✓ sure | leaf 83% | 1706 |
+| ✓ | das Geld | money · das Geld | ✓ | 1 | die Münze ✓ sure; bezahlen ✓ sure | leaf 83% | 1706 |
 | ✓ | die Kreditkarte | credit card · die Karte | ✓ | 1 | bezahlen ✓ sure; die Karte ✓ sure | sky 92% | 1905 |
 | ✓ | die Kasse | cash register · die Kasse | ✓ | 1 | der Automat ✓ sure; der Kassierer ✓ sure | graphite 72% | 1727 |
 | ✓ | die Dose | can · die Dose | ✓ | 1 | die Flasche ✓ sure | graphite 69% | 741 |
 | ✓ | die Tüte | paper bag · die Tüte | ✓ | 1 | die Tasche ✓ fairly sure | camel 93% | 628 |
-| ✓ | die Schachtel | box · die Kiste | ✓ | 1 | in ✓ fairly sure; auf ✓ fairly sure; das Geschenk ✓ sure | camel 83% | 512 |
+| ✓ | die Schachtel | box · die Kiste | ✓ | 1 | der Karton ✓ fairly sure; in ✓ fairly sure; auf ✓ fairly sure; das Geschenk ✓ sure | camel 83% | 512 |
 | ✓ | die Lebensmittel | groceries · die Lebensmittel | ✓ | 1 | einkaufen ✓ sure | camel 45% | 1436 |
-| ✓ | der Automat | vending machine · der Automat | ✓ | 1 | die Kasse ✓ sure | coral 69% | 1070 |
+| ✓ | der Automat | vending machine · der Automat | ✓ | 1 | der Geldautomat ✓ sure; die Kasse ✓ sure | coral 69% | 1070 |
 | ✓ | der Kiosk | kiosk · der Kiosk | ✓ | 2 | das Geschäft ✓ sure; die Zeitung ✓ sure | camel 84% | 2302 |
 | ✓ | der Supermarkt | supermarket · der Supermarkt | ✓ | 1 | einkaufen ✓ sure; das Geschäft ✓ sure; der Kassierer ✓ sure | ochre 38% | 3840 |
-| ✓ | der Markt | market · der Markt | ✓ | 1 | das Geschäft ✓ sure | camel 55% | 2257 |
+| ✓ | der Markt | market · der Markt | ✓ | 1 | der Flohmarkt ✓ sure; das Geschäft ✓ sure | camel 55% | 2257 |
 | ✓ | das Restaurant | restaurant · das Restaurant | ✓ | 1 | das Café ✓ sure; die Kellnerin ✓ sure | sky 84% | 838 |
 | ✓ | das Café | cafe · das Café | ✓ | 1 | der Kaffee ✓ sure; das Restaurant ✓ sure; die Gartenmöbel ✓ sure | coral 92% | 1370 |
 | ✓ | die Polizei | police car · das Polizeiauto | ✗ das | 1 | das Auto ✓ sure | sky 85% | 1116 |

@@ -77,6 +77,11 @@ learner's FSRS history silently points at nothing. Four files hold a card id:
 `vocab.json`, `provenance.json`, `freq.json` and `idmap.ts`. Never delete a learner's
 FSRS rows because a card moved.
 
+A word page moves with its card. If the word itself is spelled differently or goes, add
+its old slug to `scripts/pages/redirects.json`, or `/wort/<slug>` is a 404. The spelling
+that went also needs a line in `OTHER_SPELLINGS` (`src/lib/spellings.ts`), or texts and
+the search box stop finding the card by it.
+
 ## Finding gaps from a word list
 
 Before comparing a list against the corpus, strip government notation

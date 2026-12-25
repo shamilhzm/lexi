@@ -14,15 +14,15 @@ words given, and pass only if told apart with the drawings that ship.
 |---|---|---|---|---|---|---|---|
 | ✓ | der Baum | tree · der Baum | ✓ | 1 | der Herbst ✓ sure; der Wald ✓ sure; der Herbst ✗ sure; die Jahreszeit ✓ sure | leaf 85% | 1860 |
 | ✓ | der Wald | forest · der Wald | ✓ | 1 | der Baum ✓ sure | leaf 93% | 2482 |
-| ✓ | die Blume | flower · die Blume | ✓ | 1 | die Rose ✓ fairly sure; der Frühling ✓ sure; riechen ✓ sure | coral 56% | 1318 |
+| ✓ | die Blume | flower · die Blume | ✓ | 1 | die Sonnenblume ✓ sure; die Rose ✓ fairly sure; der Frühling ✓ sure; riechen ✓ sure | coral 56% | 1318 |
 | ✓ | die Rose | rose · die Rose | ✓ | 1 | die Blume ✓ fairly sure | brick 77% | 1203 |
 | ✓ | der See | lake · der See | ✓ | 1 | der Berg ✓ sure; das Meer ✓ sure; der Fluss ✓ sure; der Fluss ✓ sure | leaf 76% | 1631 |
 | ✓ | der Fluss | river · der Fluss | ✓ | 2 | der See ✓ sure | leaf 73% | 1326 |
-| ✓ | das Meer | sea · das Meer | ✓ | 1 | der See ✓ sure | sky 97% | 1531 |
-| ✓ | der Hund | dog · der Hund | ✓ | 1 | – | camel 94% | 2150 |
-| ✓ | die Katze | cat · die Katze | ✓ | 1 | – | ochre 99% | 1824 |
+| ✓ | das Meer | sea · das Meer | ✓ | 1 | der Strand ✓ sure; der See ✓ sure | sky 97% | 1531 |
+| ✓ | der Hund | dog · der Hund | ✓ | 1 | bellen ✓ sure | camel 94% | 2150 |
+| ✓ | die Katze | cat · die Katze | ✓ | 1 | das Kätzchen ✓ sure; das Kätzchen ✓ sure | ochre 99% | 1824 |
 | ✓ | der Vogel | bird · der Vogel | ✓ | 1 | – | sky 40% | 1441 |
-| ✓ | das Pferd | horse · das Pferd | ✓ | 1 | reiten ✓ sure | camel 79% | 2409 |
+| ✓ | das Pferd | horse · das Pferd | ✓ | 1 | der Esel ✓ sure; reiten ✓ sure | camel 79% | 2409 |
 
 ## Redrawn after a blind failure
 

@@ -13,15 +13,15 @@ words given, and pass only if told apart with the drawings that ship.
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
 | ✓ | der Bauer | farmer · der Bauer | ✓ | 1 | der Mann ✓ sure | ochre 48% | 2359 |
-| ✓ | der Bäcker | baker · der Bäcker | ✓ | 1 | die Bäckerei ✓ sure; der Koch ✓ sure; das Brot ✓ sure | brick 87% | 2406 |
-| ✓ | die Kellnerin | waitress · die Kellnerin | ✓ | 1 | das Restaurant ✓ sure; das Bier ✓ sure | coral 78% | 2499 |
-| ✓ | der Kassierer | cashier · der Kassierer | ✓ | 1 | die Kasse ✓ sure; der Supermarkt ✓ sure | sky 47% | 2588 |
+| ✓ | der Bäcker | baker · der Bäcker | ✓ | 1 | der Konditor ✓ sure; die Bäckerei ✓ sure; der Koch ✓ sure; das Brot ✓ sure | brick 87% | 2406 |
+| ✓ | die Kellnerin | waitress · die Kellnerin | ✓ | 1 | der Kellner ✓ sure; das Restaurant ✓ sure; das Bier ✓ sure | coral 78% | 2499 |
+| ✓ | der Kassierer | cashier · der Kassierer | ✓ | 1 | die Kassiererin ✓ fairly sure; die Kasse ✓ sure; der Supermarkt ✓ sure | sky 47% | 2588 |
 | ✓ | der Schüler | student · der Schüler | ✓ | 1 | der Junge ✓ sure; der Junge ✓ sure; die Schülerin ✓ fairly sure; der Lehrer ✓ sure; die Prüfung ✓ fairly sure; lernen ✓ fairly sure | coral 74% | 2855 |
 | ✓ | die Schülerin | student · die Schülerin | ✓ | 1 | das Mädchen ✓ sure; der Schüler ✓ fairly sure | leaf 64% | 3044 |
-| ✓ | der König | king · der König | ✓ | 1 | der Mann ✓ sure | coral 74% | 2500 |
+| ✓ | der König | king · der König | ✓ | 1 | die Königin ✓ fairly sure; der Mann ✓ sure | coral 74% | 2500 |
 | ✓ | die Prüfung | exam · die Prüfung | ✓ | 1 | der Schüler ✓ fairly sure; die Uhr ✓ sure; lernen ✓ fairly sure | sky 77% | 4313 |
-| ✓ | das Meeting | meeting · die Besprechung | ✗ die | 1 | der Laptop ✓ sure; das Büro ✓ sure | sky 76% | 5912 |
-| ✓ | die Gartenmöbel | patio set · die Terrasse | ✓ | 1 | das Café ✓ sure; der Garten ✓ sure; der Stuhl ✓ sure | leaf 58% | 1072 |
+| ✓ | das Meeting | meeting · die Besprechung | ✗ die | 1 | das Vorstellungsgespräch ✓ sure; der Laptop ✓ sure; das Büro ✓ sure | sky 76% | 5912 |
+| ✓ | die Gartenmöbel | patio set · die Terrasse | ✓ | 1 | der Biergarten ✓ sure; das Café ✓ sure; der Garten ✓ sure; der Stuhl ✓ sure | leaf 58% | 1072 |
 
 ## Skipped
 

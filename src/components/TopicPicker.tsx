@@ -14,11 +14,11 @@ export default function TopicPicker() {
         const on = picks.has(name);
         return (
           <button key={name} onClick={() => toggleInterest(name)} aria-pressed={on}
-            className={`tap-44 flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs transition-colors ${
+            className={`tap-44 flex items-center gap-1.5 max-w-full rounded-full border px-[min(0.75rem,12px)] py-1.5 text-[length:min(0.8125rem,24px)] leading-[normal] [overflow-wrap:anywhere] transition-colors ${
               on ? 'bg-key text-key-ink border-lip font-semibold' : 'bg-panel2 border-line hover:border-accent'}`}>
             {on && <Check size={13} />}
             {name}
-            <span className={`font-mono text-2xs ${on ? '' : 'text-dim'}`}>{cards}</span>
+            <span className={`shrink-0 font-mono text-[length:min(0.6875rem,20px)] leading-[normal] ${on ? '' : 'text-dim'}`}>{cards}</span>
           </button>
         );
       })}

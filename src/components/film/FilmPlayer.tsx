@@ -31,6 +31,7 @@ import { genderColor, haptic } from '../../lib/ui.ts';
 import { chime } from '../../lib/sound.ts';
 import { shownTerm } from '../../lib/focus.ts';
 import { falseFriend, trapOptions } from '../../lib/falseFriends.ts';
+import { bracketArc } from './arc.ts';
 import { markFilmSeen } from '../../store.ts';
 import { loadTransfer, type TransferData } from '../../lib/transfer.ts';
 import type { Beat, Film, Gender } from '../../films/types.ts';
@@ -97,7 +98,10 @@ export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClos
     // too: an SE put *German ch is often…* behind Weiter (2026-11-30). Bring its
     // last line up, or Weiter is pressed over an explanation never seen.
     window.setTimeout(() => {
-      body.current?.querySelector('[data-reveal]')?.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' });
+      // A gender beat has no reveal line: the word and its gloss push the
+      // answered pills under the footer, so bring those up instead.
+      const shown = body.current?.querySelector('[data-reveal]') ?? body.current?.querySelector('[data-options]');
+      shown?.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' });
     }, 80);
   };
   // A guess beat's options can open below the fold on a small phone, under the
@@ -425,14 +429,15 @@ function BracketBeat({ tokens, from, to, label }: { tokens: string[]; from: numb
   }, [from, to]);
   useLayoutEffect(() => { measure(); window.addEventListener('resize', measure); return () => window.removeEventListener('resize', measure); }, [measure]);
   const reduce = useReducedMotion();
+  const shape = arc && bracketArc(arc.x1, arc.x2, arc.y);
   return (
     <div ref={box} className="relative pt-12">
-      {arc && (
+      {arc && shape && (
         <svg className="absolute left-0 top-0 w-full h-12 overflow-visible" aria-hidden>
-          <motion.path d={`M ${arc.x1} ${arc.y + 40} C ${arc.x1} ${arc.y}, ${arc.x2} ${arc.y}, ${arc.x2} ${arc.y + 40}`}
+          <motion.path d={shape.d}
             fill="none" stroke="var(--color-accent)" strokeWidth={2.5} strokeLinecap="round"
             initial={reduce ? undefined : { pathLength: 0.05 }} animate={{ pathLength: 1 }} transition={{ duration: 0.7, delay: 0.2 }} />
-          <text x={(arc.x1 + arc.x2) / 2} y={arc.y + 12} textAnchor="middle" fill="var(--color-accent)" fontSize={12} fontWeight={700}>{label}</text>
+          <text x={(arc.x1 + arc.x2) / 2} y={shape.labelY} textAnchor="middle" fill="var(--color-accent)" fontSize={12} fontWeight={700}>{label}</text>
         </svg>
       )}
       <p lang="de" translate="no" className="text-xl leading-loose flex flex-wrap gap-x-2">
@@ -482,7 +487,7 @@ function Item({ text }: { text: string }) {
   const phrase = !w && /\s/.test(text.trim());
   return (
     <div className="block text-left max-w-full">
-      <span lang="de" translate="no" className={phrase ? 'block text-base font-semibold leading-snug' : 'block headword text-lg font-bold leading-tight break-words'}>
+      <span lang="de" translate="no" className={phrase ? 'block text-base font-semibold leading-snug' : 'block headword text-lg font-bold leading-tight break-words hyphens-auto'}>
         {w ? <InkedArticle term={w.term} gender={w.gender} /> : text}
       </span>
     </div>

@@ -13,14 +13,14 @@ words given, and pass only if told apart with the drawings that ship.
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
 | ✓ | der Geburtstag | birthday cake · der Geburtstag | ✓ | 1 | die Kerze ✓ sure; der Kuchen ✓ fairly sure; die Party ✓ fairly sure | camel 87% | 1850 |
-| ✓ | das Geschenk | gift · das Geschenk | ✓ | 1 | die Schachtel ✓ sure | coral 76% | 795 |
+| ✓ | das Geschenk | gift · das Geschenk | ✓ | 1 | schenken ✓ sure; das Paket ✓ sure; die Schachtel ✓ sure | coral 76% | 795 |
 | ✓ | die Hochzeit | wedding · die Hochzeit | ✓ | 1 | – | graphite 68% | 4518 |
-| ✓ | die Party | party · die Party | ✓ | 1 | der Geburtstag ✓ fairly sure; die Disco ✓ sure | coral 51% | 2776 |
+| ✓ | die Party | party · die Party | ✓ | 1 | die Dekoration ✓ fairly sure; der Geburtstag ✓ fairly sure; die Disco ✓ sure | coral 51% | 2776 |
 | ✓ | anstoßen | cheers · Prost | – | 1 | das Glas ✓ sure | ochre 59% | 2310 |
 | ✓ | das Picknick | picnic · das Picknick | ✓ | 1 | grillen ✓ sure | coral 72% | 1017 |
 | ✓ | tanzen | dance · tanzen | – | 1 | springen ✓ sure; die Disco ✓ sure; die Musik ✓ sure | coral 77% | 2316 |
 | ✓ | die Disco | disco ball · die Disco | ✓ | 1 | die Party ✓ sure; tanzen ✓ sure | graphite 62% | 776 |
-| ✓ | malen | painting · das Gemälde | – | 1 | die Farbe ✓ fairly sure | leaf 72% | 791 |
+| ✓ | malen | painting · das Gemälde | – | 1 | zeichnen ✓ fairly sure; die Farbe ✓ fairly sure | leaf 72% | 791 |
 | ✓ | das Museum | museum · das Museum | ✓ | 1 | das Theater ✓ sure | graphite 48% | 1101 |
 
 ## Skipped

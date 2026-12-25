@@ -276,6 +276,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Münze",
+     "round": 1,
+     "sha": "0703c0c722",
+     "withSha": "1ea7b3cb9e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows notes and coins together and B shows one large coin."
+    },
+    {
      "with": "voc:A1:bezahlen",
      "round": 1,
      "sha": "0703c0c722",
@@ -459,6 +468,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Karton",
+     "round": 1,
+     "sha": "8092bd64c2",
+     "withSha": "2078c5eb3a",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a large shipping carton with flaps and tape, while B is a small box with a hinged lid."
+    },
+    {
      "with": "voc:A1:in",
      "round": 1,
      "sha": "8092bd64c2",
@@ -542,6 +560,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Geldautomat",
+     "round": 1,
+     "sha": "67407c67e3",
+     "withSha": "3d7632c4a1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A dispenses a banknote beside a keypad and B is a vending machine with drinks."
+    },
     {
      "with": "voc:A1:die Kasse",
      "round": 1,
@@ -699,6 +726,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Flohmarkt",
+     "round": 1,
+     "sha": "a15de94525",
+     "withSha": "50d824294b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a table of used odds and ends with price tags and B is produce stalls."
+    },
     {
      "with": "voc:A1:das Geschäft",
      "round": 1,

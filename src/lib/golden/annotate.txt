@@ -848,7 +848,7 @@ Im	Sommer=der Sommer	fahren=fahren	wir=wir	ans	Meer=das Meer
 Den	ganzen=ganz	Sommer=der Sommer	über=über	hat=haben	es=es	kaum=kaum	geregnet=regnen
 Im	Herbst=der Herbst	ist=sein	es=es	windig=windig
 Im	Herbst=der Herbst	werden=werden	die	Blätter=das Blatt	bunt=bunt
-Im	Herbst=der Herbst	zieht=anziehen	man=man	sich=sich	am	besten=gut	in=in	mehreren	Schichten=die Schicht	an=anziehen
+Im	Herbst=der Herbst	zieht=anziehen	man=man	sich=sich	am	besten=gut	in=in	mehreren=mehrere	Schichten=die Schicht	an=anziehen
 Im	Winter=der Winter	schneit=schneien	es=es
 Im	Winter=der Winter	trage=tragen	ich=ich	einen	warmen=warm	Mantel=der Mantel
 Im	Winter=der Winter	wird=werden	es=es	schon=schon	am	Nachmittag=der Nachmittag	dunkel=dunkel
@@ -1023,7 +1023,7 @@ Beim	Zwiebelschneiden	muss=müssen	ich=ich	immer=immer	weinen=weinen
 Schneide=schneiden	die	Zwiebel=die Zwiebel	in=in	feine=fein	Ringe=der Ring
 Ich=ich	esse=essen	gern=gern	Reis=der Reis
 Zum	Fisch=der Fisch	gibt=geben	es=es gibt + A	Reis=der Reis	und=und	Gemüse=das Gemüse
-In=in	vielen=viel	Ländern=das Land	ist=sein	Reis=der Reis	das	wichtigste=wichtig	Grundnahrungsmittel~das Mittel
+In=in	vielen=viel	Ländern=das Land	ist=sein	Reis=der Reis	das	wichtigste=wichtig	Grundnahrungsmittel~das Nahrungsmittel
 Zum	Curry	passt=passen	weißer=weiß	Reis=der Reis
 Der	Reis=der Reis	muss=müssen	zwanzig=zwanzig	Minuten=die Minute	kochen=kochen
 Ich=ich	esse=essen	gern=gern	Nudeln=die Nudel
@@ -1127,7 +1127,7 @@ Den	ganzen=ganz	Tag=der Tag	am	Schreibtisch=der Schreibtisch	zu=zu	sitzen=sitzen
 Das	Buch=das Buch	liegt=liegen	auf=auf	dem	Tisch=der Tisch
 Die	Stadt=die Stadt	liegt=liegen	am	Meer=das Meer
 Am	Sonntag=der Sonntag	bleibe=bleiben	ich=ich	gern=gern	lange=lange	im	Bett=das Bett	liegen=liegen
-Der	deutsche=deutsch	Energieverbrauch~der Rauch	lag=liegen	in=in	den	ersten=erste	drei=drei	Monaten=der Monat	des	Jahres=das Jahr	rund=rund	zwei=zwei	Prozent=das Prozent	unter=unter	dem	Niveau=das Niveau	des	Vorjahreszeitraumes~der Raum
+Der	deutsche=deutsch	Energieverbrauch~der Verbrauch	lag=liegen	in=in	den	ersten=erste	drei=drei	Monaten=der Monat	des	Jahres=das Jahr	rund=rund	zwei=zwei	Prozent=das Prozent	unter=unter	dem	Niveau=das Niveau	des	Vorjahreszeitraumes~der Zeitraum
 Das	Kind=das Kind	läuft=laufen	schnell=schnell
 Jeden	Morgen=der Morgen	laufe=laufen	ich=ich	im	Park=der Park
 Bis=bis	zum	Bahnhof=der Bahnhof	kann=können	man=man	gut=gut	zu=zu	Fuß=der Fuß	laufen=laufen
@@ -2304,7 +2304,7 @@ Der	Berg=der Berg	ist=sein	sehr=sehr	hoch=hoch
 Die	Miete=die Miete	ist=sein	mir=mir	zu=zu	hoch=hoch
 Die	Erwartungen=die Erwartung	an=an	ihn=ihn	waren=sein	sehr=sehr	hoch=hoch
 Ich=ich	kaufe=kaufen	ein	gebrauchtes=gebraucht	Fahrrad=das Fahrrad
-Gebrauchte=gebrauchen	Möbel=die Möbel	sind=sein	oft=oft	günstig=günstig
+Gebrauchte=gebraucht	Möbel=die Möbel	sind=sein	oft=oft	günstig=günstig
 Ein	gebrauchtes=gebraucht	Auto=das Auto	kann=können	eine	gute=gut	Wahl=die Wahl	sein=sein
 Die	Rechnung=die Rechnung	bitte=bitte	separat=separat
 Das	Bad=das Bad	ist=sein	separat=separat
@@ -2507,7 +2507,7 @@ Ich=ich	träume=träumen	von=von	einer	Reise=die Reise
 Heute=heute	Nacht=die Nacht	habe=haben	ich=ich	schlecht=schlecht	geträumt=träumen
 Wer=wer	große=groß	Ziele=das Ziel	erreichen=erreichen	will=wollen	muss=müssen	zuerst=zuerst	träumen=träumen	dürfen=dürfen
 Ich=ich	möchte=mögen	das	neue=neu	Rezept=das Rezept	ausprobieren=ausprobieren
-Probier=ausprobieren	die	App=die App	einfach=einfach	mal=ausmalen	aus=ausmalen
+Probier=ausprobieren	die	App=die App	einfach=einfach	mal=mal	aus=ausprobieren
 Man=man	muss=müssen	vieles=viel	ausprobieren=ausprobieren	um=um	seinen	Weg=der Weg	zu=zu	finden=finden
 Ich=ich	möchte=mögen	ein	neues=neu	Hobby=das Hobby	ausprobieren=ausprobieren
 Ich=ich	probiere=ausprobieren	gerne=gerne	neue=neu	Restaurants=das Restaurant	aus=ausprobieren
@@ -2785,7 +2785,7 @@ Online=online	findet=finden	man=man	oft=oft	günstigere=günstig	Preise=der Prei
 Wer=wer	flexibel=flexibel	ist=sein	kann=können	auch=auch	in=in	der	Hauptsaison	günstig=günstig	verreisen=verreisen
 Ich=ich	möchte=mögen	die	Hose=die Hose	umtauschen=umtauschen
 Kann=können	ich=ich	das	Geschenk=das Geschenk	umtauschen=umtauschen	wenn=wenn	es=es	nicht=nicht	passt=passen
-Reduzierte=reduzieren	Ware=die Ware	lässt=lassen	sich=sich	in=in	vielen=viel	Geschäften=das Geschäft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
+Reduzierte=reduziert	Ware=die Ware	lässt=lassen	sich=sich	in=in	vielen=viel	Geschäften=das Geschäft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
 Kann=können	ich=ich	diese=dieser	Schuhe=der Schuh	umtauschen=umtauschen
 Ohne=ohne	Kassenbon	kann=können	man=man	die	Ware=die Ware	nicht=nicht	umtauschen=umtauschen
 Ich=ich	schreibe=schreiben	eine	E-Mail=die E-Mail
@@ -3540,7 +3540,7 @@ Gegen=gegen	die	Kopfschmerzen=der Kopfschmerz	nahm=nehmen	sie=sie	eine	Tablette=
 Die	ständigen=ständig	Kopfschmerzen=der Kopfschmerz	bereiteten	dem	Arzt=der Arzt	einiges	Kopfzerbrechen
 Die	Jacke=die Jacke	ist=sein	stark=stark	reduziert=reduziert
 Im	Schlussverkauf~der Verkauf	ist=sein	fast=fast	alles=alle	reduziert=reduziert
-Reduzierte=reduzieren	Ware=die Ware	kann=können	man=man	oft=oft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
+Reduzierte=reduziert	Ware=die Ware	kann=können	man=man	oft=oft	nicht=nicht	mehr=mehr	umtauschen=umtauschen
 Auf=auf	der	Klassenfahrt~die Fahrt	schliefen=schlafen	wir=wir	in=in	einer	Jugendherberge=die Jugendherberge
 Die	Jugendherberge=die Jugendherberge	ist=sein	günstiger=günstig	als=als	ein	Hotel=das Hotel
 In=in	der	Jugendherberge=die Jugendherberge	lernt=kennenlernen	man=man	schnell=schnell	andere=andere	Reisende=der/die Reisende	kennen=kennenlernen
@@ -4247,7 +4247,7 @@ Die	Proben=die Probe	werden=werden	im	Labor=das Labor	untersucht=untersuchen
 Im	Labor=das Labor	herrschen=herrschen	strenge=streng	Sicherheitsregeln~die Regel
 Der	Wissenschaftler=der Wissenschaftler	forscht=forschen	an=an	einem	Impfstoff=der Impfstoff
 Wissenschaftler=der Wissenschaftler	aus=aus	aller=alle	Welt=die Welt	arbeiten=zusammenarbeiten	zusammen=zusammenarbeiten
-Die	Wissenschaftler=der Wissenschaftler	veröffentlichten=veröffentlichen	ihre	Ergebnisse=das Ergebnis	in=in	einer	Fachzeitschrift~die Schrift
+Die	Wissenschaftler=der Wissenschaftler	veröffentlichten=veröffentlichen	ihre	Ergebnisse=das Ergebnis	in=in	einer	Fachzeitschrift~die Zeitschrift
 Die	Wissenschaftler=der Wissenschaftler	untersuchen=untersuchen	die	Ursachen=die Ursache	der	Krankheit=die Krankheit
 Der	Wissenschaftler=der Wissenschaftler	veröffentlichte=veröffentlichen	seine	Ergebnisse=das Ergebnis
 Das	Experiment=das Experiment	war=sein	erfolgreich=erfolgreich
@@ -5199,7 +5199,7 @@ Die	Verhandlungen=die Verhandlung	scheiterten=scheitern	letztlich=letztlich	an=a
 Die	Verhandlungen=die Verhandlung	zogen=sich hinziehen	sich=sich	über=über	Monate=der Monat	hin=sich hinziehen
 Die	Verhandlung=die Verhandlung	vor=vor	dem	Landgericht=das Landgericht	beginnt=beginnen	um=um	neun=neun	Uhr=die Uhr
 Ich=ich	möchte=mögen	meinen=mein	Job=der Job	kündigen=kündigen
-Die	Firma=die Firma	musste=müssen	mehreren	Mitarbeitern=der Mitarbeiter	kündigen=kündigen
+Die	Firma=die Firma	musste=müssen	mehreren=mehrere	Mitarbeitern=der Mitarbeiter	kündigen=kündigen
 Sie=sie	kündigte=kündigen	ohne=ohne	bereits=bereits	eine	neue=neu	Stelle=die Stelle	in=in	Aussicht=die Aussicht	zu=zu	haben=haben
 Nach=nach	zehn=zehn	Jahren=das Jahr	hat=haben	er=er	endlich=endlich	gekündigt=kündigen
 Er=er	kündigte=kündigen	um=um	sich=sich	selbstständig=selbstständig	zu=zu	machen=machen
@@ -5411,7 +5411,7 @@ Die	Regierung=die Regierung	steht=stehen	wegen=wegen + G	der	Steuerpläne~der Pl
 Die	Regierung=die Regierung	sah=sehen	sich=sich	gezwungen=zwingen	ihre	Entscheidung=die Entscheidung	öffentlich=öffentlich	zu=zu	rechtfertigen=rechtfertigen
 Das	neue=neu	Gesetz=das Gesetz	gilt=gelten	ab=ab	Januar=der Januar
 Niemand=niemand	steht=stehen	über=über	dem	Gesetz=das Gesetz
-Das	Gesetz=das Gesetz	lässt=lassen	in=in	diesem=dieser	Punkt=der Punkt	einen	erheblichen=erheblich	Auslegungsspielraum~der Raum
+Das	Gesetz=das Gesetz	lässt=lassen	in=in	diesem=dieser	Punkt=der Punkt	einen	erheblichen=erheblich	Auslegungsspielraum~der Spielraum
 Das	Gesetz=das Gesetz	tritt=treten	am	ersten=erste	Januar=der Januar	in=in	Kraft=die Kraft
 Alle=alle	Menschen=der Mensch	sind=sein	vor=vor	dem	Gesetz=das Gesetz	gleich=gleich
 Gouverneur=der Gouverneur	Dannel	P	Malloy	hat=haben	ein	entsprechendes=entsprechend	Gesetz=das Gesetz	unterzeichnet=unterzeichnen	Connecticut	erkennt=anerkennen	damit=damit	Weißkopf~der Kopf	als=als	ersten=erste	Motorflieger~der Flieger	der	Geschichte=die Geschichte	an=anerkennen
@@ -5599,7 +5599,7 @@ Während=während	der	Probezeit=die Probezeit	kann=können	man=man	leichter=leic
 Er=er	bewährte=sich bewähren	sich=sich	in=in	der	Probezeit=die Probezeit	und=und	wurde=werden	fest=fest	übernommen=übernehmen
 Die	Probezeit=die Probezeit	dauert=dauern	bei=bei	uns=uns	sechs=sechs	Monate=der Monat
 Auch=auch	mit=mit	Verbesserungsvorschlägen~der Vorschlag	halten=halten	sich=sich	neue=neu	Mitarbeiter=der Mitarbeiter	während=während	der	Probezeit=die Probezeit	deswegen=deswegen	lieber=gern	zurück=zurück
-In=in	der	Probezeit=die Probezeit	wird=werden	festgestellt=feststellen	ob=ob	die	Schülerin=die Schülerin	oder=oder	der	Schüler=der Schüler	den	Anforderungen=die Anforderung	der	Fachoberschule~die Schule	bzw	der	Berufsoberschule~die Schule	gewachsen=wachsen	ist=sein
+In=in	der	Probezeit=die Probezeit	wird=werden	festgestellt=feststellen	ob=ob	die	Schülerin=die Schülerin	oder=oder	der	Schüler=der Schüler	den	Anforderungen=die Anforderung	der	Fachoberschule~die Oberschule	bzw	der	Berufsoberschule~die Oberschule	gewachsen=wachsen	ist=sein
 Die	Firma=die Firma	hat=haben	mehrere=mehrere	Standorte=der Standort	in=in	Europa
 Der	Standort=der Standort	entscheidet=entscheiden	oft=oft	über=über	den	Erfolg=der Erfolg	eines	Geschäfts=das Geschäft
 Die	Wahl=die Wahl	des	Standorts=der Standort	hängt=abhängen von + D	von=von	zahlreichen=zahlreich	Faktoren=der Faktor	ab=abhängen von + D
@@ -5792,7 +5792,7 @@ Unter=unter	seiner	Herrschaft=die Herrschaft	ging=gehen	es=es	dem	Land=das Land	
 Die	Herrschaft=die Herrschaft	des	Königs=der König	dauerte=dauern	vierzig=vierzig	Jahre=das Jahr
 Jede	Herrschaft=die Herrschaft	braucht=brauchen	am	Ende=das Ende	die	Zustimmung=die Zustimmung	der	Beherrschten=beherrschen
 Die	Herrschaft=die Herrschaft	versammelte=versammeln	sich=sich	im	Palast=der Palast
-Unter=unter	seiner	Herrschaft=die Herrschaft	verdoppelte=verdoppeln	sich=sich	das	Reich=reich
+Unter=unter	seiner	Herrschaft=die Herrschaft	verdoppelte=verdoppeln	sich=sich	das	Reich
 Die	Entscheidung=die Entscheidung	wurde=werden	demokratisch=demokratisch	getroffen=treffen
 In=in	einem	demokratischen=demokratisch	Land=das Land	wählt=wählen	das	Volk=das Volk	die	Regierung=die Regierung
 Demokratische=demokratisch	Werte=der Wert	müssen=müssen	immer=immer	wieder=wieder	verteidigt=verteidigen	werden=werden
@@ -6018,7 +6018,7 @@ Ich=ich	mache=machen	gerade=gerade	einen	Onlinekurs=der Onlinekurs	in=in	Deutsch
 Ein	Onlinekurs=der Onlinekurs	ist=sein	flexibel=flexibel	aber=aber	verlangt=verlangen	Disziplin=die Disziplin
 Onlinekurse=der Onlinekurs	können=können	den	persönlichen=persönlich	Austausch=der Austausch	nur=nur	teilweise=teilweise	ersetzen=ersetzen
 Ich=ich	genieße=genießen	die	Freiheit=die Freiheit	selbst=selbst	zu=zu	entscheiden=entscheiden
-Meinungsfreiheit=die Meinungsfreiheit	ist=sein	ein	hohes=hoch	Gut=gut
+Meinungsfreiheit=die Meinungsfreiheit	ist=sein	ein	hohes=hoch	Gut
 Die	Freiheit=die Freiheit	des	Einzelnen=der Einzelne	endet=enden	dort=dort	wo=wo	die	des	anderen	beginnt=beginnen
 Das	Hochwasser=das Hochwasser	war=sein	eine	echte=echt	Katastrophe=die Katastrophe
 Nach=nach	der	Katastrophe=die Katastrophe	halfen=helfen	viele=viel	Freiwillige=freiwillig
@@ -6890,7 +6890,7 @@ Fremdenfeindlichkeit=die Fremdenfeindlichkeit	entsteht=entstehen	oft=oft	aus=aus
 Fremdenfeindlichkeit=die Fremdenfeindlichkeit	lässt=lassen	sich=sich	am	besten=gut	durch=durch	Begegnung=die Begegnung	abbauen=abbauen
 Sie=sie	hat=haben	hohe=hoch	fachliche=fachlich	Kompetenz=die Kompetenz
 Diese=dieser	Frage=die Frage	fällt=fällen	nicht=nicht	in=in	meine=mein	Kompetenz=die Kompetenz
-Wahre=wahren	Kompetenz=die Kompetenz	zeigt=zeigen	sich=sich	darin=darin	die	eigenen=eigen	Grenzen=die Grenze	zu=zu	kennen=kennen
+Wahre=wahr	Kompetenz=die Kompetenz	zeigt=zeigen	sich=sich	darin=darin	die	eigenen=eigen	Grenzen=die Grenze	zu=zu	kennen=kennen
 Digitale=digital	Kompetenzen=die Kompetenz	werden=werden	in=in	fast=fast	allen=alle	Berufen=der Beruf	verlangt=verlangen
 Für=für	diese=dieser	Stelle=die Stelle	sind=sein	soziale=sozial	Kompetenzen=die Kompetenz	entscheidend=entscheidend
 Sein=sein	Misstrauen=das Misstrauen	war=sein	deutlich=deutlich	zu=zu	spüren=spüren
@@ -6977,7 +6977,7 @@ Wegen=wegen + G	des	Wetters=das Wetter	wurde=werden	das	Fest=das Fest	abgesagt=a
 Kurzfristig=kurzfristig	abzusagen=absagen	gilt=gelten als + N	als=als	unhöflich=unhöflich
 Die	vier=vier	Jahreszeiten=die Jahreszeit	sind=sein	Frühling=der Frühling	Sommer=der Sommer	Herbst=der Herbst	und=und	Winter=der Winter
 Der	Frühling=der Frühling	ist=sein	meine=mein	liebste=lieb	Jahreszeit=die Jahreszeit
-Der	Herbst=der Herbst	ist=sein	meine=mein	Lieblingsjahreszeit~die Zeit
+Der	Herbst=der Herbst	ist=sein	meine=mein	Lieblingsjahreszeit~die Jahreszeit
 In=in	jeder=jeder	Jahreszeit=die Jahreszeit	sieht=aussehen	der	Park=der Park	anders=anders	aus=aussehen
 Die	vier=vier	Jahreszeiten=die Jahreszeit	prägen=prägen	das	Leben=das Leben	auf=auf	dem	Land=das Land
 Die	Besprechung=die Besprechung	beginnt=beginnen	um=um	neun=neun	Uhr=die Uhr
@@ -7085,9 +7085,9 @@ Ein	gelungenes=gelingen	Vorstellungsgespräch=das Vorstellungsgespräch	lebt=leb
 Im	Vorstellungsgespräch=das Vorstellungsgespräch	wurde=werden	sie=sie	nach=nach	ihren	Stärken=die Stärke	gefragt=fragen
 Zum	Vorstellungsgespräch=das Vorstellungsgespräch	erschien=erscheinen	sie=sie	gut=gut	vorbereitet=vorbereiten
 Ich=ich	bewerbe=sich bewerben um + A	mich=mich	um=um	ein	Praktikum=das Praktikum
-Sie=sie	bewirbt=sich bewerben	sich=sich	bei=bei	mehreren	Firmen=die Firma
+Sie=sie	bewirbt=sich bewerben	sich=sich	bei=bei	mehreren=mehrere	Firmen=die Firma
 Ich=ich	bewerbe=sich bewerben um + A	mich=mich	um=um	die	Stelle=die Stelle
-Sie=sie	hat=haben	sich=sich	bei=bei	mehreren	Firmen=die Firma	beworben=sich bewerben
+Sie=sie	hat=haben	sich=sich	bei=bei	mehreren=mehrere	Firmen=die Firma	beworben=sich bewerben
 Wer=wer	sich=sich	überzeugend=überzeugend	bewirbt=sich bewerben	hebt=abheben	sich=sich	von=von	der	Masse=die Masse	der	Kandidaten=der Kandidat	ab=abheben
 Ich=ich	bewerbe=sich bewerben	mich=mich	auf=auf	mehrere=mehrere	Stellen=die Stelle	gleichzeitig=gleichzeitig
 Sie=sie	arbeitet=arbeiten	in=in	der	Abteilung=die Abteilung	für=für	Marketing=das Marketing
@@ -7316,7 +7316,7 @@ Den	Schlüssel=der Schlüssel	habe=haben	ich=ich	im	Fundbüro=das Fundbüro	abge
 Frag=fragen	im	Fundbüro=das Fundbüro	nach=nach	deinem	Regenschirm=der Regenschirm
 Sie=sie	erstattete=erstatten	Anzeige=die Anzeige	gegen=gegen	den	Dieb=der Dieb
 Wenn=wenn	dir=dir	etwas=etwas	gestohlen=stehlen	wird=werden	solltest=sollen	du=du	Anzeige=die Anzeige	erstatten=erstatten
-Freiheit=die Freiheit	ist=sein	ein	hohes=hoch	Gut=gut
+Freiheit=die Freiheit	ist=sein	ein	hohes=hoch	Gut
 Viele=viel	Menschen=der Mensch	kämpfen=kämpfen	für=für	ihre	Freiheit=die Freiheit
 Ich=ich	bitte=bitten um + A	um=um	eine	Auskunft=die Auskunft
 Darf=dürfen	ich=ich	Sie=sie	um=um	Hilfe=die Hilfe	bitten=bitten um + A
@@ -7969,7 +7969,7 @@ Der	zweite=zweite	Bildungsweg=der Bildungsweg	ermöglichte=ermöglichen	ihr=ihr	
 Sie=sie	holte=nachholen	den	Abschluss=der Abschluss	auf=auf	dem	zweiten=zweite	Bildungsweg=der Bildungsweg	nach=nachholen
 Die	Bewerbungsfrist=die Bewerbungsfrist	endet=enden	am	Juli=der Juli
 Die	Bewerbungsfrist=die Bewerbungsfrist	wurde=werden	um=um	zwei=zwei	Wochen=die Woche	verlängert=verlängern
-Nach=nach	dem	Unfall=der Unfall	machte=machen	er=er	eine	Umschulung=die Umschulung	zum	Bürokaufmann~der Mann
+Nach=nach	dem	Unfall=der Unfall	machte=machen	er=er	eine	Umschulung=die Umschulung	zum	Bürokaufmann~der Kaufmann
 Eine	Umschulung=die Umschulung	eröffnet=eröffnen	neue=neu	berufliche=beruflich	Wege=der Weg
 Ein	Fernstudium~das Studium	erfordert=erfordern	viel=viel	Selbstdisziplin=die Selbstdisziplin
 In=in	ihrem	Buch=das Buch	Dinge=das Ding	geregelt=regeln	kriegen=kriegen	ohne=ohne	einen	Funken=der Funke	Selbstdisziplin=die Selbstdisziplin	heilt=heilen	Kathrin	Passig	Ihr=ihr	schlechtes=schlecht	Gewissen=das Gewissen	wegen=wegen + G	Aufschieberitis
@@ -8048,7 +8048,7 @@ Ein	Teil=der Teil	des	Gewinns=der Gewinn	fließt=fließen	in=in	die	Forschung=di
 Das	Geschäft=das Geschäft	mit=mit	gebrauchten=gebraucht	Rädern=das Rad	floriert=florieren
 Dank=dank	der	Touristen=der Tourist	floriert=florieren	der	Handel=der Handel	in=in	der	Altstadt=die Altstadt
 Die	Rendite=die Rendite	dieser=dieser	Anlage=die Anlage	liegt=liegen	bei=bei	vier=vier	Prozent=das Prozent
-Sichere=sichern	Anlagen=die Anlage	bringen=bringen	meist=meist	eine	geringe=gering	Rendite=die Rendite
+Sichere=sicher	Anlagen=die Anlage	bringen=bringen	meist=meist	eine	geringe=gering	Rendite=die Rendite
 Ihr=ihr	Vermögen=das Vermögen	ist=sein	über=über	mehrere=mehrere	Konten=das Konto	und=und	Fonds=der Fonds	verteilt=verteilen
 Vermögen=das Vermögen	aufbauen=aufbauen
 Kapitalerträge	werden=werden	in=in	Deutschland=Deutschland	pauschal=pauschal	besteuert=besteuern
@@ -8060,7 +8060,7 @@ Der	Konzern=der Konzern	beschäftigt=beschäftigen	weltweit=weltweit	über=über
 Die	Pandemie=die Pandemie	hat=haben	globale=global	Lieferketten=die Lieferkette	unterbrochen=unterbrechen
 Ein	Sturm=der Sturm	unterbrach=unterbrechen	die	gesamte=gesamt	Lieferkette=die Lieferkette
 Ein	Gesetz=das Gesetz	verpflichtet=verpflichtet	Firmen=die Firma	ihre	Lieferketten=die Lieferkette	zu=zu	prüfen=prüfen
-Während=während	der	Pandemie=die Pandemie	riss=reißen	die	Lieferkette=die Lieferkette	an=an	mehreren	Stellen=die Stelle
+Während=während	der	Pandemie=die Pandemie	riss=reißen	die	Lieferkette=die Lieferkette	an=an	mehreren=mehrere	Stellen=die Stelle
 In=in	der	Wirtschaftskrise=die Wirtschaftskrise	verloren=verlieren	Tausende=die Tausend	ihre	Stelle=die Stelle
 Nach=nach	der	Wirtschaftskrise=die Wirtschaftskrise	stieg=steigen	die	Arbeitslosigkeit=die Arbeitslosigkeit
 Unser=unser	Unternehmen=das Unternehmen	expandiert=expandieren	weltweit=weltweit
@@ -8205,7 +8205,7 @@ Was=was	als=als	mutig=mutig	gilt=gelten als + N	hängt=abhängen von + D	stark=s
 Die	städtische=städtisch	Lebensweise=die Lebensweise	unterscheidet=unterscheiden	sich=sich	stark=stark	vom	Dorfleben
 Eine	bewusste=bewusst	Lebensweise=die Lebensweise	senkt=senken	das	Krankheitsrisiko~das Risiko	deutlich=deutlich
 Die	Kluft=die Kluft	zwischen=zwischen	Arm=der Arm	und=und	Reich=reich	vertieft=vertiefen	sich=sich
-Eine	kulturelle=kulturell	Kluft=die Kluft	trennt=sich trennen	die	beiden	Landesteile~die Eile
+Eine	kulturelle=kulturell	Kluft=die Kluft	trennt=sich trennen	die	beiden	Landesteile~der Teil
 Über=über	die	Jahre=das Jahr	hatten=haben	sich=sich	Vater=der Vater	und=und	Sohn=der Sohn	entfremdet=sich entfremden
 Durch=durch	die	Jahre=das Jahr	im	Ausland=das Ausland	entfremdete=sich entfremden	er=er	sich=sich	seiner	Heimat=die Heimat
 Die	Lehrjahre	in=in	Paris	waren=sein	für=für	ihr=ihr	Werk=das Werk	prägend=prägend
@@ -8405,7 +8405,7 @@ Wer=wer	alles=alle	in=in	die	Cloud=die Cloud	legt=legen	gibt=abgeben	Kontrolle=d
 Dank=dank	Verschlüsselung=die Verschlüsselung	bleiben=bleiben	die	Nachrichten=die Nachricht	geheim=geheim
 Ohne=ohne	Ende-zu-Ende-Verschlüsselung	ist=sein	der	Dienst=der Dienst	hier=hier	nicht=nicht	zulässig=zulässig
 Die	Digitalisierung=die Digitalisierung	hat=haben	den	Wandel=der Wandel	enorm=enorm	beschleunigt=beschleunigen
-Der	Zug=der Zug	beschleunigt=beschleunigen	auf=auf	über=über	zweihundert	Stundenkilometer~der Meter
+Der	Zug=der Zug	beschleunigt=beschleunigen	auf=auf	über=über	zweihundert	Stundenkilometer~der Kilometer
 Die	Entdeckung=die Entdeckung	galt=gelten als + N	als=als	bahnbrechend=bahnbrechend	für=für	die	Medizin=die Medizin
 Ihre	Arbeit=die Arbeit	über=über	Zellalterung	war=sein	bahnbrechend=bahnbrechend
 Die	Prognosen=die Prognose	für=für	das	nächste=nah	Jahrzehnt=das Jahrzehnt	gehen=gehen	weit=weit	auseinander=auseinander
@@ -8495,7 +8495,7 @@ Der	Aufsatz=der Aufsatz	gliedert=gliedern	sich=sich	in=in	Einleitung=die Einleit
 Sie=sie	fasste=zusammenfassen	die	Debatte=die Debatte	in=in	zwei=zwei	prägnanten=prägnant	Sätzen=der Satz	zusammen=zusammenfassen
 Der	Titel=der Titel	ist=sein	prägnant=prägnant	und=und	bleibt=bleiben	im	Gedächtnis=das Gedächtnis
 Kant	fragte=fragen	was=was	die	Vernunft=die Vernunft	aus=aus	eigener=eigen	Kraft=die Kraft	erkennen=erkennen	kann=können
-Am	Ende=das Ende	siegte=siegen	die	Vernunft=die Vernunft	über=über	den	Stolz=stolz
+Am	Ende=das Ende	siegte=siegen	die	Vernunft=die Vernunft	über=über	den	Stolz
 Wie=wie	Bewusstsein=das Bewusstsein	entsteht=entstehen	ist=sein	bis=bis	heute=heute	ungeklärt=ungeklärt
 Nach=nach	dem	Sturz=der Sturz	erlangte=erlangen	er=er	das	Bewusstsein=das Bewusstsein	rasch=rasch	wieder=wieder
 Heidegger	machte=machen	das	Dasein=das Dasein	zum	Grundbegriff~der Begriff	seiner	Philosophie=die Philosophie
@@ -8714,7 +8714,7 @@ Hecken=die Hecke	und=und	Wiesen=die Wiese	erhöhen=erhöhen	die	Artenvielfalt=di
 Klimaschutz=der Klimaschutz	bedeutet=bedeuten	nicht=nicht	nur=nur	Verzicht=der Verzicht
 Der	freiwillige=freiwillig	Verzicht=der Verzicht	auf=auf	das	Auto=das Auto	fällt=fällen	vielen=viel	schwer=schwer
 Wir=wir	wollen=wollen	unseren	Fleischkonsum~der Konsum	deutlich=deutlich	reduzieren=reduzieren
-Die	Firma=die Firma	will=wollen	ihren	Papierverbrauch~der Rauch	halbieren
+Die	Firma=die Firma	will=wollen	ihren	Papierverbrauch~der Verbrauch	halbieren
 Glas=das Glas	Papier=das Papier	und=und	Plastik=das Plastik	werden=werden	getrennt=getrennt	recycelt=recyceln
 Alte=alt	Handys=das Handy	sollte=sollen	man=man	fachgerecht	recyceln=recyceln
 Gute=gut	Englischkenntnisse~die Kenntnis	sind=sein	in=in	dieser=dieser	Branche=die Branche	unerlässlich=unerlässlich
@@ -8775,7 +8775,7 @@ Der	Aktienmarkt=der Aktienmarkt	reagierte=reagieren	nervös=nervös	auf=auf	die	
 Am	Aktienmarkt=der Aktienmarkt	herrschte=herrschen	den	ganzen=ganz	Tag=der Tag	Unsicherheit=die Unsicherheit
 Die	Konjunktur=die Konjunktur	schwächt	sich=sich	spürbar=spürbar	ab=ab
 Die	Konjunktur=die Konjunktur	zieht=ziehen nach + D	nach=nach	der	Krise=die Krise	langsam=langsam	wieder=wieder	an=an
-Wegen=wegen + G	eines	Lieferengpasses=der Lieferengpass	fehlen=fehlen	wichtige=wichtig	Bauteile~die Eile
+Wegen=wegen + G	eines	Lieferengpasses=der Lieferengpass	fehlen=fehlen	wichtige=wichtig	Bauteile~der Teil
 Ein	Lieferengpass=der Lieferengpass	verzögerte=verzögern	die	Produktion=die Produktion	um=um	Wochen=die Woche
 Heute=heute	habe=haben	ich=ich	das	Inhaltsverzeichnis=das Inhaltsverzeichnis	angelegt=anlegen
 Leg=anlegen	den	Dominostein	doch=doch	dort=dort	an=anlegen
@@ -8840,7 +8840,7 @@ Sie=sie	hat=haben	eine	rein=rein	linguistische=linguistisch	Ausbildung=die Ausbi
 Die	Bedeutung=die Bedeutung	des	Wortes=das Wort	ist=sein	rein=rein	kontextuell=kontextuell
 Kontextuelle=kontextuell	Faktoren=der Faktor	spielen=spielen	bei=bei	der	Auswertung=die Auswertung	eine	große=groß	Rolle=die Rolle
 Mit=mit	dem	Alter=das Alter	lassen=nachlassen	die	kognitiven=kognitiv	Fähigkeiten=die Fähigkeit	langsam=langsam	nach=nachlassen
-Der	Deutschunterricht~der Unterricht	ermöglicht=ermöglichen	der	Sporterziehung~die Ziehung	mit=mit	seinem	fachspezifischen	Instrumentarium	die	kognitive=kognitiv	Erschließung=die Erschließung	ihres	Problemfeldes~das Feld
+Der	Deutschunterricht~der Unterricht	ermöglicht=ermöglichen	der	Sporterziehung~die Erziehung	mit=mit	seinem	fachspezifischen	Instrumentarium	die	kognitive=kognitiv	Erschließung=die Erschließung	ihres	Problemfeldes~das Feld
 Die	Individualisierung=die Individualisierung	der	Gesellschaft=die Gesellschaft	schwächt	traditionelle=traditionell	Bindungen=die Bindung
 Mit=mit	der	Individualisierung=die Individualisierung	wächst=wachsen	auch=auch	die	Einsamkeit=die Einsamkeit
 Die	Polarisierung=die Polarisierung	der	Debatte=die Debatte	macht=machen	Kompromisse=der Kompromiss	schwer=schwer
@@ -9996,7 +9996,7 @@ Die	rosa=rosa	Farbe=die Farbe	kommt=kommen	von=von	der	Nahrung=die Nahrung	des	F
 Ameisen=die Ameise	leben=leben	in=in	großen=groß	Kolonien=die Kolonie
 Eine	einzelne=einzeln	Ameise=die Ameise	trägt=tragen	viel=viel	mehr=mehr	als=als	ihr=ihr	Gewicht=das Gewicht
 Der	Gepard=der Gepard	ist=sein	das	schnellste=schnell	Landtier~das Tier	der	Welt=die Welt
-Der	Gepard=der Gepard	erreicht=erreichen	über=über	hundert=hundert	Stundenkilometer~der Meter
+Der	Gepard=der Gepard	erreicht=erreichen	über=über	hundert=hundert	Stundenkilometer~der Kilometer
 Zum	Steak=das Steak	gibt=geben	es=es gibt + A	einen	frischen=frisch	Salat=der Salat
 Der	Salat=der Salat	ist=sein	mit=mit	einem	leichten=leicht	Dressing	angemacht=anmachen
 Nach=nach	der	Arbeit=die Arbeit	trinkt=trinken	er=er	gern=gern	ein	Bier=das Bier
@@ -10278,7 +10278,7 @@ Hoffnungsvoll=hoffnungsvoll	wartete=warten auf + A	sie=sie	auf=auf	die	Nachricht
 Eine	Depression=die Depression	ist=sein	eine	ernste=ernst	Krankheit=die Krankheit
 Er=er	leidet=leiden	seit=seit	Jahren=das Jahr	an=an	einer	Depression=die Depression
 Nach=nach	dem	Marathon=der Marathon	fiel=umfallen	er=er	vor=vor	Erschöpfung=die Erschöpfung	um=umfallen
-Denkt=denken an + A	nicht=nicht	an=an	Hunger=der Hunger	oder=oder	Erschöpfung=die Erschöpfung	Denkt=denken an + A	nur=nur	an=an	das	großartige=großartig	Deutsche=deutsch	Reich=reich	Das	preußische	Volk=das Volk	erwartet=erwarten	einen	unvergleichlichen=unvergleichlich	Sieg=der Sieg	Für=für	den	Kaiser=der Kaiser
+Denkt=denken an + A	nicht=nicht	an=an	Hunger=der Hunger	oder=oder	Erschöpfung=die Erschöpfung	Denkt=denken an + A	nur=nur	an=an	das	großartige=großartig	Deutsche=deutsch	Reich	Das	preußische	Volk=das Volk	erwartet=erwarten	einen	unvergleichlichen=unvergleichlich	Sieg=der Sieg	Für=für	den	Kaiser=der Kaiser
 Der	Unfall=der Unfall	war=sein	für=für	ihn=ihn	ein	schweres=schwer	Trauma=das Trauma
 In=in	der	ersten=erste	Phase=die Phase	war=sein	das	Fernsehen=das Fernsehen	vor=vor	allem=alle	dazu=dazu	da=da	das	Trauma=das Trauma	des	Zweiten=zweite	Weltkrieges=der Weltkrieg	aufzuarbeiten
 Er=er	macht=machen	eine	Therapie=die Therapie	gegen=gegen	seine	Rückenschmerzen~der Schmerz
@@ -10463,7 +10463,7 @@ In=in	der	Biologie=die Biologie	lernen=lernen	wir=wir	über=über	Pflanzen=die P
 Bakterien=das Bakterium	sind=sein	einfache=einfach	Organismen=der Organismus
 Der	menschliche=menschlich	Organismus=der Organismus	ist=sein	sehr=sehr	komplex=komplex
 Ein	einzelnes=einzeln	Gen=das Gen	kann=können	die	Krankheit=die Krankheit	auslösen=auslösen
-Bestimmte=bestimmen	Gene=das Gen	erhöhen=erhöhen	das	Risiko=das Risiko	für=für	die	Krankheit=die Krankheit
+Bestimmte=bestimmt	Gene=das Gen	erhöhen=erhöhen	das	Risiko=das Risiko	für=für	die	Krankheit=die Krankheit
 Die	Evolution=die Evolution	erklärt=erklären	wie=wie	Arten=die Art	entstehen=entstehen
 Evolution=die Evolution	auf=auf	die	nächste=nah	Stufe=die Stufe
 Bei=bei	der	chemischen=chemisch	Reaktion=die Reaktion	entsteht=entstehen	Wärme=die Wärme
@@ -11065,7 +11065,7 @@ Der	Waffenstillstand=der Waffenstillstand	hielt=halten	nur=nur	wenige=wenig	Tage
 Eine	kleine=klein	Einheit=die Einheit	sicherte=sichern	die	Brücke=die Brücke
 Die	Einheit=die Einheit	wurde=werden	in=in	die	Hauptstadt=die Hauptstadt	verlegt
 Die	Länder=das Land	schlossen=schließen	ein	militärisches=militärisch	Bündnis=das Bündnis
-Das	Bündnis=das Bündnis	besteht=bestehen aus + D	aus=aus	mehreren	Staaten=der Staat
+Das	Bündnis=das Bündnis	besteht=bestehen aus + D	aus=aus	mehreren=mehrere	Staaten=der Staat
 Der	Offizier=der Offizier	gab=geben	den	Befehl=der Befehl	zum	Angriff=der Angriff
 Sein=sein	Großvater=der Großvater	war=sein	Offizier=der Offizier	bei=bei	der	Marine=marine
 Die	Truppen=die Truppe	wurden=werden	an=an	die	Grenze=die Grenze	verlegt
@@ -13445,7 +13445,7 @@ Es=es	würde=werden	eh=eh	keiner	glauben=glauben
 Er=er	lernte=lernen	jeden	Tag=der Tag	eineinhalb=eineinhalb	Stunden=die Stunde	lang=lang
 Der	Film=der Film	dauert=dauern	eineinhalb=eineinhalb	Stunden=die Stunde
 Vor=vor	dem	Rathaus=das Rathaus	weht=wehen	die	Flagge=die Flagge
-Zum	Nationalfeiertag~der Tag	hängen=hängen	überall=überall	Flaggen=die Flagge
+Zum	Nationalfeiertag~der Feiertag	hängen=hängen	überall=überall	Flaggen=die Flagge
 Tom	füllt=füllen	das	Glas=das Glas	mit=mit	Wasser=das Wasser
 Tom	füllte=füllen	den	Kessel
 Füll=füllen	das	Wasser=das Wasser	bitte=bitte	in=in	die	Flasche=die Flasche
@@ -13567,7 +13567,7 @@ Ich=ich	kann=können	kein=kein	Risiko=das Risiko	eingehen=eingehen
 Was=was	ist=sein	deine	Empfehlung=die Empfehlung
 Danke=danke	für=für	Ihre	Empfehlung=die Empfehlung
 Das	Endspiel=das Endspiel	wurde=werden	auf=auf	morgen=morgen	verschoben=verschieben
-Tom	sieht=ansehen	sich=sich	das	Endspiel=das Endspiel	der	Fußballweltmeisterschaft~die Meisterschaft	an=ansehen
+Tom	sieht=ansehen	sich=sich	das	Endspiel=das Endspiel	der	Fußballweltmeisterschaft~die Weltmeisterschaft	an=ansehen
 Toms	Mißerfolg	führte=führen	zu=zu	seiner	Entlassung=die Entlassung
 Für=für	Tom	war=sein	die	Entlassung=die Entlassung	ein	unerwarteter=unerwartet	Schock=der Schock
 Erdgas=das Erdgas	ist=sein	ein	wichtiger=wichtig	Rohstoff=der Rohstoff
@@ -15045,7 +15045,7 @@ Die	Burg=die Burg	wird=werden	belagert
 Die	Stadt=die Stadt	hat=haben	eine	Burg=die Burg
 In=in	Hongkong	wird=werden	demonstriert=demonstrieren
 Wir=wir	sollten=sollen	alle=alle	dagegen=dagegen	demonstrieren=demonstrieren
-Wahre=wahren	Kunst=die Kunst	ist=sein	Diebstahl=der Diebstahl
+Wahre=wahr	Kunst=die Kunst	ist=sein	Diebstahl=der Diebstahl
 Man=man	wirft=vorwerfen	uns=uns	Diebstahl=der Diebstahl	vor=vorwerfen
 Ich=ich	hasse=hassen	Drama=das Drama
 Wie=wie	endet=enden	dieses=dieser	Drama=das Drama
@@ -15402,7 +15402,7 @@ Kartoffeln=die Kartoffel	sind=sein	sehr=sehr	preiswert=preiswert
 Kennst=kennen	du=du	preiswerte=preiswert	Geschäfte=das Geschäft
 Hast=haben	du=du	Rotwein=der Rotwein
 Ich=ich	mag=mögen	Rotwein=der Rotwein
-Drittes=dritte	Spiel=das Spiel	drittes=dritte	Unentschieden=unentschieden	Carlsen	Nepo	Morgen=morgen	ist=sein	Ruhetag=der Ruhetag
+Drittes=dritte	Spiel=das Spiel	drittes=dritte	Unentschieden	Carlsen	Nepo	Morgen=morgen	ist=sein	Ruhetag=der Ruhetag
 Masuda	Tadasu	wohnt=wohnen	im	japanischen=japanisch	Kōbe	Um=um	seiner	Leber=die Leber	einen	Ruhetag=der Ruhetag	zu=zu	gönnen=gönnen	trinkt=trinken	er=er	alkoholarmes	Bier=das Bier
 Wirf=werfen	dich=dich	in=in	Schale=die Schale
 Werft=werfen	euch=euch	in=in	Schale=die Schale
@@ -15793,7 +15793,7 @@ Sie=sie	überschüttete	ihn=ihn	mit=mit	Konfetti=das Konfetti
 Die	Gäste=der Gast	warfen=werfen	Konfetti=das Konfetti	auf=auf	die	Neuvermählten
 Tom	ist=sein	korrupt=korrupt
 Der	Politiker=der Politiker	ist=sein	korrupt=korrupt
-Bei=bei	fachgerechter	Lagerung=die Lagerung	können=können	Streichhölzer=das Streichholz	auch=auch	noch=noch	nach=nach	mehreren	Jahren=das Jahr	einwandfrei=einwandfrei	benutzt=benutzen	werden=werden
+Bei=bei	fachgerechter	Lagerung=die Lagerung	können=können	Streichhölzer=das Streichholz	auch=auch	noch=noch	nach=nach	mehreren=mehrere	Jahren=das Jahr	einwandfrei=einwandfrei	benutzt=benutzen	werden=werden
 Die	Lagerung=die Lagerung	im	Kühlschrank=der Kühlschrank	verlängert=verlängern	die	Haltbarkeit=die Haltbarkeit
 Zu=zu	tragen=tragen	ist=sein	legere=leger	Geschäftskleidung~die Kleidung
 Ihr=ihr	Mantel=der Mantel	war=sein	für=für	diesen=dieser	Anlass=der Anlass	zu=zu	leger=leger
@@ -15879,7 +15879,7 @@ Hast=haben	du=du	den	Videoclip=der Videoclip	gesehen=sehen
 Der	Videoclip=der Videoclip	ist=sein	total=total	witzig=witzig
 In=in	dem	Videoclip=der Videoclip	tanzen=tanzen	die	Sänger=der Sänger	auf=auf	der	Straße=die Straße
 Welche	Musikrichtung=die Musikrichtung	magst=mögen	du=du
-Jazz=der Jazz	ist=sein	meine=mein	Lieblingsmusikrichtung~die Richtung
+Jazz=der Jazz	ist=sein	meine=mein	Lieblingsmusikrichtung~die Musikrichtung
 Zu=zu	diesem=dieser	Konzert=das Konzert	gehören=gehören zu + D	viele=viel	Musikrichtungen=die Musikrichtung
 Das	Musikvideo=das Musikvideo	ist=sein	neu=neu
 Silbermond~der Mond	hat=haben	ein	neues=neu	Musikvideo=das Musikvideo
@@ -16215,7 +16215,7 @@ Wegen=wegen + G	der	Baustelle=die Baustelle	gibt=geben	es=es gibt + A	einen	Stau
 Die	Baustelle=die Baustelle	ist=sein	bis=bis	Juni=der Juni	gesperrt=sperren
 Wegen=wegen + G	der	Baustelle=die Baustelle	gibt=geben	es=es gibt + A	einen	Umweg=der Umweg
 Auf=auf	der	Baustelle=die Baustelle	muss=müssen	man=man	einen	Helm=der Helm	tragen=tragen
-Die	Digitalisierung=die Digitalisierung	der	Schulen=die Schule	bleibt=bleiben	eine	Dauerbaustelle~die Stelle
+Die	Digitalisierung=die Digitalisierung	der	Schulen=die Schule	bleibt=bleiben	eine	Dauerbaustelle~die Baustelle
 Die	Ampel=die Ampel	ist=sein	rot=rot
 An=an	der	Ampel=die Ampel	rechts=rechts	abbiegen=abbiegen
 Warte=warten	bis=bis	die	Ampel=die Ampel	grün=grün	wird=werden
@@ -17242,7 +17242,7 @@ Zwei=zwei	Spanier=der Spanier	arbeiten=arbeiten	in=in	unserem	Büro=das Büro
 Die	Umstellung=die Umstellung	auf=auf	das	neue=neu	System=das System	dauert=dauern	Monate=der Monat
 Für=für	ihn=ihn	war=sein	die	Umstellung=die Umstellung	schwer=schwer
 Sein=sein	Abgang=der Abgang	kam=kommen	völlig=völlig	überraschend=überraschend
-Nach=nach	mehreren	Abgängen=der Abgang	fehlt=fehlen	der	Mannschaft=die Mannschaft	Erfahrung=die Erfahrung
+Nach=nach	mehreren=mehrere	Abgängen=der Abgang	fehlt=fehlen	der	Mannschaft=die Mannschaft	Erfahrung=die Erfahrung
 Der	Pokal=der Pokal	steht=stehen	im	Vereinsheim~das Heim
 Sie=sie	haben=haben	schon=schon	drei=drei	Pokale=der Pokal	gewonnen=gewinnen
 Der	Superstar=der Superstar	kam=kommen	eine	Stunde=die Stunde	zu=zu	spät=spät
@@ -17384,7 +17384,7 @@ Beide=beide	Delegationen=die Delegation	sprachen=sprechen	von=von	Fortschritten=
 Das	ist=sein	eine	rein=rein	interne=intern	Angelegenheit=die Angelegenheit
 Intern=intern	wird=werden	die	Entscheidung=die Entscheidung	längst=längst	kritisiert=kritisieren
 Der	Rückschlag=der Rückschlag	hat=haben	ihn=ihn	nicht=nicht	aufgehalten=aufhalten
-Nach=nach	mehreren	Rückschlägen=der Rückschlag	gab=aufgeben	sie=sie	auf=aufgeben
+Nach=nach	mehreren=mehrere	Rückschlägen=der Rückschlag	gab=aufgeben	sie=sie	auf=aufgeben
 Der	Besuch=der Besuch	kam=kommen	völlig=völlig	unerwartet=unerwartet
 Es=es	gab=geben	ein	unerwartetes=unerwartet	Problem=das Problem
 Der	öffentliche=öffentlich	Rundfunk=der Rundfunk	wird=werden	aus=aus	Beiträgen=der Beitrag	finanziert=finanzieren
@@ -17398,7 +17398,7 @@ Beide=beide	Geschlechter=das Geschlecht	sind=sein	gleich=gleich	vertreten=vertre
 Die	Demo=die Demo	beginnt=beginnen	um=um	zwei=zwei	Uhr=die Uhr	am	Marktplatz=der Marktplatz
 An=an	der	Demo=die Demo	nahmen=teilnehmen an + D	tausende=die Tausend	Menschen=der Mensch	teil=teilnehmen an + D
 Die	Suche=die Suche	blieb=bleiben	erfolglos=erfolglos
-Nach=nach	mehreren	erfolglosen=erfolglos	Versuchen=der Versuch	gab=aufgeben	er=er	auf=aufgeben
+Nach=nach	mehreren=mehrere	erfolglosen=erfolglos	Versuchen=der Versuch	gab=aufgeben	er=er	auf=aufgeben
 An=an	einen	Gott=der Gott	hat=haben	er=er	nie=nie	geglaubt=glauben
 Die	alten=alt	Griechen=der Grieche	verehrten=verehren	viele=viel	Götter=der Gott
 Ich=ich	habe=haben	kein=kein	Geld=das Geld	dabei=dabei
@@ -18420,7 +18420,7 @@ Viele=viel	Familien=die Familie	spüren=spüren	den	Preisanstieg=der Preisanstie
 Der	Preisträger=der Preisträger	bekommt=bekommen	zehntausend	Euro=der Euro
 Sie=sie	ist=sein	die	jüngste=jung	Preisträgerin=der Preisträger	aller=alle	Zeiten=die Zeit
 Die	Teilnahme=die Teilnahme	am	Kurs=der Kurs	ist=sein	optional=optional
-Das	Navi=das Navi	gibt=geben	es=es gibt + A	als=als	optionales=optional	Extra=extra
+Das	Navi=das Navi	gibt=geben	es=es gibt + A	als=als	optionales=optional	Extra
 Das	Team=das Team	arbeitet=arbeiten	agil=agil	in=in	kurzen=kurz	Sprints=der Sprint
 Für=für	ihr=ihr	Alter=das Alter	ist=sein	sie=sie	noch=noch	sehr=sehr	agil=agil
 Zur	Identifikation=die Identifikation	brauchen=brauchen	wir=wir	Ihren	Ausweis=der Ausweis
@@ -19496,7 +19496,7 @@ Die	Preise=der Preis	für=für	Arzneimittel=das Arzneimittel	steigen=steigen
 Über=über	dem	Eingang=der Eingang	hängt=hängen	ein	großes=groß	Banner=das Banner
 Auf=auf	der	Website=die Website	blinkt=blinken	ein	Banner=das Banner
 Bildung=die Bildung	ist=sein	ein	wichtiger=wichtig	Baustein=der Baustein	für=für	Integration=die Integration
-Der	Kurs=der Kurs	besteht=bestehen aus + D	aus=aus	mehreren	Bausteinen=der Baustein
+Der	Kurs=der Kurs	besteht=bestehen aus + D	aus=aus	mehreren=mehrere	Bausteinen=der Baustein
 Höchstwahrscheinlich=höchstwahrscheinlich	kommt=kommen	er=er	morgen=morgen
 Das	Rennen=das Rennen	wird=werden	höchstwahrscheinlich=höchstwahrscheinlich	verschoben=verschieben
 Die	Küstenwache=die Küstenwache	hat=haben	die	Menschen=der Mensch	gerettet=retten
@@ -21596,7 +21596,7 @@ Das	Licht=das Licht	im	Hausflur=der Hausflur	ist=sein	kaputt=kaputt
 Damit=damit	erübrigt=sich erübrigen	sich=sich	die	Frage=die Frage
 Ein	weiterer=weit	Termin=der Termin	erübrigt=sich erübrigen	sich=sich
 Ich=ich	war=sein	unsagbar=unsagbar	müde=müde
-Die	Menschen=der Mensch	haben=haben	unsagbares=unsagbar	Leid=leid	erlebt=erleben
+Die	Menschen=der Mensch	haben=haben	unsagbares=unsagbar	Leid	erlebt=erleben
 Er=er	hat=haben	kein=kein	Schamgefühl=das Schamgefühl
 Das	Schamgefühl=das Schamgefühl	ist=sein	in=in	jeder=jeder	Kultur=die Kultur	anders=anders
 Zur	Belustigung=die Belustigung	der	Gäste=der Gast	tanzte=tanzen	er=er
@@ -21622,7 +21622,7 @@ Der	Arzt=der Arzt	untersucht=untersuchen	routinemäßig=routinemäßig	den	Blutd
 Wir=wir	machen=machen	Urlaub=der Urlaub	in=in	einem	kleinen=klein	Badeort=der Badeort
 Der	Badeort=der Badeort	ist=sein	im	Sommer=der Sommer	voll=voll
 Im	Bad=das Bad	fehlt=fehlen	eine	Kachel=die Kachel
-Auf=auf	dem	Startbildschirm~der Schirm	ist=sein	jede	App=die App	eine	Kachel=die Kachel
+Auf=auf	dem	Startbildschirm~der Bildschirm	ist=sein	jede	App=die App	eine	Kachel=die Kachel
 Auf=auf	dem	Hemd=das Hemd	ist=sein	ein	Klecks=der Klecks	Ketchup
 Gib=geben	einen	Klecks=der Klecks	Sahne=die Sahne	dazu=dazu
 Mach=aufmachen	das	Fenster=das Fenster	auf=aufmachen	dann=dann	gibt=geben	es=es gibt + A	Durchzug=der Durchzug
@@ -24168,7 +24168,7 @@ Ist=sein	diese=dieser	Vorsilbe=die Vorsilbe	trennbar=trennbar
 Verstehen=verstehen	ist=sein	ein	untrennbares=untrennbar	Verb=das Verb
 Die	beiden	sind=sein	untrennbar=untrennbar	miteinander=miteinander	verbunden=verbinden
 Die	Vorsilbe=die Vorsilbe	un-	macht=machen	aus=aus	einem	Wort=das Wort	oft=oft	sein=sein	Gegenteil=das Gegenteil
-Betonte=betonen	Vorsilben=die Vorsilbe	sind=sein	meistens=meistens	trennbar=trennbar
+Betonte=betont	Vorsilben=die Vorsilbe	sind=sein	meistens=meistens	trennbar=trennbar
 Was=was	läuft=laufen	heute=heute	im	Fernsehen=das Fernsehen
 Das	Fernsehen=das Fernsehen	berichtet=berichten	live=live	aus=aus	Berlin
 Kannst=können	du=du	meinen=mein	Text=der Text	noch=noch	einmal=einmal	durchsehen=durchsehen
@@ -26236,7 +26236,7 @@ Die	Toten=der/die Tote	wurden=werden	noch=noch	nicht=nicht	identifiziert=identif
 Trotz=trotz	des	Regens=der Regen	gingen=spazieren gehen	wir=wir	spazieren=spazieren gehen
 Trotz=trotz	seiner	Erkältung=die Erkältung	ist=sein	er=er	zur	Arbeit=die Arbeit	gekommen=kommen
 Ein	Umtausch=der Umtausch	ist=sein	nur=nur	mit=mit	Kassenbon	möglich=möglich
-Reduzierte=reduzieren	Ware=die Ware	ist=sein	vom	Umtausch=der Umtausch	ausgeschlossen=ausschließen
+Reduzierte=reduziert	Ware=die Ware	ist=sein	vom	Umtausch=der Umtausch	ausgeschlossen=ausschließen
 Die	Umweltverschmutzung=die Umweltverschmutzung	ist=sein	ein	großes=groß	Problem=das Problem
 Wir=wir	müssen=müssen	mehr=mehr	gegen=gegen	die	Umweltverschmutzung=die Umweltverschmutzung	tun=tun
 Bitte=bitte	unterlassen=unterlassen	Sie=sie	das	Rauchen=rauchen

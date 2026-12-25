@@ -968,6 +968,890 @@
     [
       "voc:A2:springen",
       "voc:A1:tanzen"
+    ],
+    [
+      "voc:A2:das Schlafzimmer",
+      "voc:A1:das Bett"
+    ],
+    [
+      "voc:A2:das Schlafzimmer",
+      "voc:A1:das Zimmer"
+    ],
+    [
+      "voc:A2:das Wohnzimmer",
+      "voc:A1:das Sofa"
+    ],
+    [
+      "voc:A2:das Wohnzimmer",
+      "voc:A2:das Schlafzimmer"
+    ],
+    [
+      "voc:A2:die Badewanne",
+      "voc:A1:das Bad"
+    ],
+    [
+      "voc:A2:der Wecker",
+      "voc:A1:die Uhr"
+    ],
+    [
+      "voc:A2:das Wandregal",
+      "voc:A1:das Regal"
+    ],
+    [
+      "voc:A2:der Esstisch",
+      "voc:A1:der Tisch"
+    ],
+    [
+      "voc:A2:die Haustür",
+      "voc:A1:die Tür"
+    ],
+    [
+      "voc:A2:der Mülleimer",
+      "voc:A2:die Mülltonne"
+    ],
+    [
+      "voc:A2:der Mülleimer",
+      "voc:A1:der Eimer"
+    ],
+    [
+      "voc:A2:die Terrasse",
+      "voc:A1:der Balkon"
+    ],
+    [
+      "voc:A2:der Ofen",
+      "voc:A1:der Herd"
+    ],
+    [
+      "voc:A2:der Dieb",
+      "voc:A2:stehlen"
+    ],
+    [
+      "voc:A2:klettern",
+      "voc:A2:steigen"
+    ],
+    [
+      "voc:A2:der Radfahrer",
+      "voc:A1:das Fahrrad"
+    ],
+    [
+      "voc:A2:küssen",
+      "voc:A2:das Paar"
+    ],
+    [
+      "voc:A2:die Polizistin",
+      "voc:A2:der Polizist"
+    ],
+    [
+      "voc:A2:der Motorradfahrer",
+      "voc:A2:der Motorroller"
+    ],
+    [
+      "voc:A2:werfen",
+      "voc:A1:spielen"
+    ],
+    [
+      "voc:A2:die Pfanne",
+      "voc:A2:braten"
+    ],
+    [
+      "voc:A2:der Topf",
+      "voc:A2:der Deckel"
+    ],
+    [
+      "voc:A2:das Schneidebrett",
+      "voc:A2:schneiden"
+    ],
+    [
+      "voc:A2:wiegen",
+      "voc:A2:die Waage"
+    ],
+    [
+      "voc:A2:die Kiste",
+      "voc:A2:der Karton"
+    ],
+    [
+      "voc:A2:der Karton",
+      "voc:A1:die Schachtel"
+    ],
+    [
+      "voc:A2:der Korb",
+      "voc:A1:der Waschkorb"
+    ],
+    [
+      "voc:A2:der Pfeffer",
+      "voc:A1:das Salz"
+    ],
+    [
+      "voc:A2:das Mehl",
+      "voc:A1:der Zucker"
+    ],
+    [
+      "voc:A2:probieren",
+      "voc:A1:kochen"
+    ],
+    [
+      "voc:A2:das Geschirr",
+      "voc:A1:der Teller"
+    ],
+    [
+      "voc:A2:das Kochbuch",
+      "voc:A1:das Buch"
+    ],
+    [
+      "voc:A2:das Würstchen",
+      "voc:A1:die Wurst"
+    ],
+    [
+      "voc:A2:das Schnitzel",
+      "voc:A2:das Steak"
+    ],
+    [
+      "voc:A2:das Steak",
+      "voc:A1:das Fleisch"
+    ],
+    [
+      "voc:A2:die Torte",
+      "voc:A1:der Kuchen"
+    ],
+    [
+      "voc:A2:der Schokoladenkuchen",
+      "voc:A2:die Torte"
+    ],
+    [
+      "voc:A2:die Kirsche",
+      "voc:A2:die Pflaume"
+    ],
+    [
+      "voc:A2:die Kirsche",
+      "voc:A1:der Apfel"
+    ],
+    [
+      "voc:A2:der Kakao",
+      "voc:A1:der Kaffee"
+    ],
+    [
+      "voc:A2:die Limonade",
+      "voc:A1:der Saft"
+    ],
+    [
+      "voc:A2:der Kellner",
+      "voc:A1:die Kellnerin"
+    ],
+    [
+      "voc:A2:die Köchin",
+      "voc:A1:der Koch"
+    ],
+    [
+      "voc:A2:der Konditor",
+      "voc:A1:der Bäcker"
+    ],
+    [
+      "voc:A2:die Kneipe",
+      "voc:A2:die Theke"
+    ],
+    [
+      "voc:A2:der Biergarten",
+      "voc:A1:die Gartenmöbel"
+    ],
+    [
+      "voc:A2:das Eis",
+      "voc:A1:das Glas"
+    ],
+    [
+      "voc:A2:das Getreide",
+      "voc:A2:das Feld"
+    ],
+    [
+      "voc:A2:das Rauchverbot",
+      "voc:A1:die Zigarette"
+    ],
+    [
+      "voc:A2:trocknen",
+      "voc:A1:die Wäsche"
+    ],
+    [
+      "voc:A2:die Metzgerei",
+      "voc:A1:die Bäckerei"
+    ],
+    [
+      "voc:A2:die Ente",
+      "voc:A2:die Gans"
+    ],
+    [
+      "voc:A2:die Maus",
+      "voc:A2:die Ratte"
+    ],
+    [
+      "voc:A2:die Maus",
+      "voc:A2:der Hamster"
+    ],
+    [
+      "voc:A2:der Esel",
+      "voc:A1:das Pferd"
+    ],
+    [
+      "voc:A2:das Kätzchen",
+      "voc:A1:die Katze"
+    ],
+    [
+      "voc:A2:bellen",
+      "voc:A1:der Hund"
+    ],
+    [
+      "voc:A2:fressen",
+      "voc:A1:essen"
+    ],
+    [
+      "voc:A2:das Tierheim",
+      "voc:A2:der Zoo"
+    ],
+    [
+      "voc:A2:der Tierarzt",
+      "voc:A1:der Arzt"
+    ],
+    [
+      "voc:A2:der Bauernhof",
+      "voc:A1:das Dorf"
+    ],
+    [
+      "voc:A2:die Biene",
+      "voc:A2:das Insekt"
+    ],
+    [
+      "voc:A2:die Sonnenblume",
+      "voc:A1:die Blume"
+    ],
+    [
+      "voc:A2:die Wolke",
+      "voc:A2:bewölkt"
+    ],
+    [
+      "voc:A2:die Wolke",
+      "voc:A1:der Himmel"
+    ],
+    [
+      "voc:A2:der Hagel",
+      "voc:A1:der Schnee"
+    ],
+    [
+      "voc:A2:das Gewitter",
+      "voc:A1:der Regen"
+    ],
+    [
+      "voc:A2:der Sturm",
+      "voc:A1:der Wind"
+    ],
+    [
+      "voc:A2:der Sonnenuntergang",
+      "voc:A1:die Sonne"
+    ],
+    [
+      "voc:A2:der Strand",
+      "voc:A1:das Meer"
+    ],
+    [
+      "voc:A2:der Strand",
+      "voc:A2:die Küste"
+    ],
+    [
+      "voc:A2:der Strand",
+      "voc:A2:der Strandkorb"
+    ],
+    [
+      "voc:A2:die Düne",
+      "voc:A2:der Hügel"
+    ],
+    [
+      "voc:A2:der Hügel",
+      "voc:A2:der Berg"
+    ],
+    [
+      "voc:A2:der Gipfel",
+      "voc:A2:der Berg"
+    ],
+    [
+      "voc:A2:das Tal",
+      "voc:A2:die Aussicht"
+    ],
+    [
+      "voc:A2:der Ärmel",
+      "voc:A2:der Kragen"
+    ],
+    [
+      "voc:A2:die Lederjacke",
+      "voc:A1:die Jacke"
+    ],
+    [
+      "voc:A2:die Regenjacke",
+      "voc:A2:die Lederjacke"
+    ],
+    [
+      "voc:A2:der Stiefel",
+      "voc:A1:der Schuh"
+    ],
+    [
+      "voc:A2:der Turnschuh",
+      "voc:A1:der Schuh"
+    ],
+    [
+      "voc:A2:der Hausschuh",
+      "voc:A2:die Sandale"
+    ],
+    [
+      "voc:A2:das Nachthemd",
+      "voc:A1:das Kleid"
+    ],
+    [
+      "voc:A2:der Schlafanzug",
+      "voc:A1:der Anzug"
+    ],
+    [
+      "voc:A2:die Badehose",
+      "voc:A2:die Unterhose"
+    ],
+    [
+      "voc:A2:gestreift",
+      "voc:A2:kariert"
+    ],
+    [
+      "voc:A2:das Dirndl",
+      "voc:A2:die Tracht"
+    ],
+    [
+      "voc:A2:das Kostüm",
+      "voc:A2:die Maske"
+    ],
+    [
+      "voc:A2:der Ring",
+      "voc:A2:der Ohrring"
+    ],
+    [
+      "voc:A2:die Kette",
+      "voc:A2:der Schmuck"
+    ],
+    [
+      "voc:A2:die Sonnenbrille",
+      "voc:A1:die Brille"
+    ],
+    [
+      "voc:A2:die Umkleidekabine",
+      "voc:A2:das Bekleidungsgeschäft"
+    ],
+    [
+      "voc:A2:die Handtasche",
+      "voc:A1:die Tasche"
+    ],
+    [
+      "voc:A2:das Portemonnaie",
+      "voc:A2:die Handtasche"
+    ],
+    [
+      "voc:A2:die Münze",
+      "voc:A1:das Geld"
+    ],
+    [
+      "voc:A2:der Geldautomat",
+      "voc:A1:der Automat"
+    ],
+    [
+      "voc:A2:die Buchhandlung",
+      "voc:A1:die Bibliothek"
+    ],
+    [
+      "voc:A2:die Rolltreppe",
+      "voc:A1:die Treppe"
+    ],
+    [
+      "voc:A2:der Flohmarkt",
+      "voc:A1:der Markt"
+    ],
+    [
+      "voc:A2:nähen",
+      "voc:A2:die Nadel"
+    ],
+    [
+      "voc:A2:das Gold",
+      "voc:A2:der Schatz"
+    ],
+    [
+      "voc:A2:die Kassiererin",
+      "voc:A1:der Kassierer"
+    ],
+    [
+      "voc:A2:der Rucksack",
+      "voc:A2:der Schulranzen"
+    ],
+    [
+      "voc:A2:der Rucksack",
+      "voc:A1:der Koffer"
+    ],
+    [
+      "voc:A2:die Seife",
+      "voc:A2:die Creme"
+    ],
+    [
+      "voc:A2:das Gebäude",
+      "voc:A2:das Hochhaus"
+    ],
+    [
+      "voc:A2:das Reihenhaus",
+      "voc:A1:das Haus"
+    ],
+    [
+      "voc:A2:der Dom",
+      "voc:A1:die Kirche"
+    ],
+    [
+      "voc:A2:der Turm",
+      "voc:A2:das Schloss (Gebäude)"
+    ],
+    [
+      "voc:A2:die Altstadt",
+      "voc:A1:der Platz"
+    ],
+    [
+      "voc:A2:der Stau",
+      "voc:A2:der Verkehr"
+    ],
+    [
+      "voc:A2:der Stau",
+      "voc:A1:die Autobahn"
+    ],
+    [
+      "voc:A2:das Parkhaus",
+      "voc:A2:parken"
+    ],
+    [
+      "voc:A2:die Etage",
+      "voc:A2:das Erdgeschoss"
+    ],
+    [
+      "voc:A2:der Spielplatz",
+      "voc:A2:die Schaukel"
+    ],
+    [
+      "voc:A2:die Gasse",
+      "voc:A1:die Straße"
+    ],
+    [
+      "voc:A2:der Hof",
+      "voc:A2:die Altstadt"
+    ],
+    [
+      "voc:A2:das Rathaus",
+      "voc:A1:die Schule"
+    ],
+    [
+      "voc:A2:überqueren",
+      "voc:A2:die Ampel"
+    ],
+    [
+      "voc:A2:das Boot",
+      "voc:A1:rudern"
+    ],
+    [
+      "voc:A2:das Boot",
+      "voc:A2:segeln"
+    ],
+    [
+      "voc:A2:der Hafen",
+      "voc:A1:das Schiff"
+    ],
+    [
+      "voc:A2:der Abflug",
+      "voc:A2:landen"
+    ],
+    [
+      "voc:A2:landen",
+      "voc:A1:das Flugzeug"
+    ],
+    [
+      "voc:A2:der Weg",
+      "voc:A2:der Wanderweg"
+    ],
+    [
+      "voc:A2:der Weg",
+      "voc:A1:die Straße"
+    ],
+    [
+      "voc:A2:die Ausfahrt",
+      "voc:A1:die Autobahn"
+    ],
+    [
+      "voc:A2:der Campingplatz",
+      "voc:A2:das Zelt"
+    ],
+    [
+      "voc:A2:der Wohnwagen",
+      "voc:A2:das Wohnmobil"
+    ],
+    [
+      "voc:A2:das Hotelzimmer",
+      "voc:A2:das Schlafzimmer"
+    ],
+    [
+      "voc:A2:packen",
+      "voc:A1:der Koffer"
+    ],
+    [
+      "voc:A2:die Grenze",
+      "voc:A1:die Straße"
+    ],
+    [
+      "voc:A2:der Unfall",
+      "voc:A2:der Stau"
+    ],
+    [
+      "voc:A2:der Nagel",
+      "voc:A2:die Schraube"
+    ],
+    [
+      "voc:A2:das Kabel",
+      "voc:A2:das Ladegerät"
+    ],
+    [
+      "voc:A2:das Ladegerät",
+      "voc:A2:aufladen"
+    ],
+    [
+      "voc:A2:das Rad",
+      "voc:A2:der Reifen"
+    ],
+    [
+      "voc:A2:das Rad",
+      "voc:A1:das Fahrrad"
+    ],
+    [
+      "voc:A2:lenken",
+      "voc:A1:fahren"
+    ],
+    [
+      "voc:A2:der Handwerker",
+      "voc:A2:der Mechaniker"
+    ],
+    [
+      "voc:A2:der Handwerker",
+      "voc:A2:der Elektriker"
+    ],
+    [
+      "voc:A2:aufhängen",
+      "voc:A2:das Poster"
+    ],
+    [
+      "voc:A2:der Bildschirm",
+      "voc:A1:der Computer"
+    ],
+    [
+      "voc:A2:der Bildschirm",
+      "voc:A1:der Fernseher"
+    ],
+    [
+      "voc:A2:die App",
+      "voc:A1:das Handy"
+    ],
+    [
+      "voc:A2:der Chat",
+      "voc:A2:die Sprachnachricht"
+    ],
+    [
+      "voc:A2:das E-Book",
+      "voc:A1:das Tablet"
+    ],
+    [
+      "voc:A2:die Webseite",
+      "voc:A2:das Video"
+    ],
+    [
+      "voc:A2:die Zeitschrift",
+      "voc:A1:die Zeitung"
+    ],
+    [
+      "voc:A2:das Notizbuch",
+      "voc:A2:das Tagebuch"
+    ],
+    [
+      "voc:A2:das Notizbuch",
+      "voc:A1:das Heft"
+    ],
+    [
+      "voc:A2:der Füller",
+      "voc:A1:der Kugelschreiber"
+    ],
+    [
+      "voc:A2:der Umschlag",
+      "voc:A1:der Brief"
+    ],
+    [
+      "voc:A2:das Paket",
+      "voc:A1:das Geschenk"
+    ],
+    [
+      "voc:A2:das Paket",
+      "voc:A2:der Karton"
+    ],
+    [
+      "voc:A2:die Tabelle",
+      "voc:A1:der Kalender"
+    ],
+    [
+      "voc:A2:der Zettel",
+      "voc:A1:das Papier"
+    ],
+    [
+      "voc:A2:die Unterschrift",
+      "voc:A1:schreiben"
+    ],
+    [
+      "voc:A2:der Arbeiter",
+      "voc:A2:der Handwerker"
+    ],
+    [
+      "voc:A2:der Reporter",
+      "voc:A2:das Interview"
+    ],
+    [
+      "voc:A2:das Vorstellungsgespräch",
+      "voc:A1:das Meeting"
+    ],
+    [
+      "voc:A2:das Interview",
+      "voc:A2:das Vorstellungsgespräch"
+    ],
+    [
+      "voc:A2:die Präsentation",
+      "voc:A2:die Rede"
+    ],
+    [
+      "voc:A2:die Präsentation",
+      "voc:A1:der Lehrer"
+    ],
+    [
+      "voc:A2:das Labor",
+      "voc:A2:das Experiment"
+    ],
+    [
+      "voc:A2:der Wissenschaftler",
+      "voc:A2:das Labor"
+    ],
+    [
+      "voc:A2:das Klassenzimmer",
+      "voc:A2:die Tafel"
+    ],
+    [
+      "voc:A2:zeichnen",
+      "voc:A1:malen"
+    ],
+    [
+      "voc:A2:klingeln",
+      "voc:A2:klopfen"
+    ],
+    [
+      "voc:A2:der Führerschein",
+      "voc:A1:der Ausweis"
+    ],
+    [
+      "voc:A2:das Poster",
+      "voc:A1:die Pinnwand"
+    ],
+    [
+      "voc:A2:gestresst",
+      "voc:A2:der Kopfschmerz"
+    ],
+    [
+      "voc:A2:die Erkältung",
+      "voc:A1:krank"
+    ],
+    [
+      "voc:A2:husten",
+      "voc:A2:die Allergie"
+    ],
+    [
+      "voc:A2:das Medikament",
+      "voc:A2:die Tablette"
+    ],
+    [
+      "voc:A2:der Tropfen",
+      "voc:A2:das Blut"
+    ],
+    [
+      "voc:A2:untersuchen",
+      "voc:A1:der Arzt"
+    ],
+    [
+      "voc:A2:der Muskel",
+      "voc:A2:stark"
+    ],
+    [
+      "voc:A2:der Zeh",
+      "voc:A1:der Fuß"
+    ],
+    [
+      "voc:A2:der Daumen",
+      "voc:A1:die Hand"
+    ],
+    [
+      "voc:A2:aufwachen",
+      "voc:A1:aufstehen"
+    ],
+    [
+      "voc:A2:aufwachen",
+      "voc:A2:der Wecker"
+    ],
+    [
+      "voc:A2:die Verletzung",
+      "voc:A2:das Pflaster"
+    ],
+    [
+      "voc:A2:das Tor",
+      "voc:A2:der Fußballer"
+    ],
+    [
+      "voc:A2:der Fußballer",
+      "voc:A1:der Fußball"
+    ],
+    [
+      "voc:A2:der Volleyball",
+      "voc:A2:der Basketball"
+    ],
+    [
+      "voc:A2:das Rennen",
+      "voc:A1:laufen"
+    ],
+    [
+      "voc:A2:der Sportler",
+      "voc:A1:der Sieger"
+    ],
+    [
+      "voc:A2:der Ski",
+      "voc:A2:der Snowboarder"
+    ],
+    [
+      "voc:A2:die Sporttasche",
+      "voc:A1:die Tasche"
+    ],
+    [
+      "voc:A2:der Musiker",
+      "voc:A2:die Gitarre"
+    ],
+    [
+      "voc:A2:die Band",
+      "voc:A2:das Konzert"
+    ],
+    [
+      "voc:A2:der Musiker",
+      "voc:A2:singen"
+    ],
+    [
+      "voc:A2:das Karussell",
+      "voc:A2:das Riesenrad"
+    ],
+    [
+      "voc:A2:die Turnhalle",
+      "voc:A1:turnen"
+    ],
+    [
+      "voc:A2:der Weihnachtsbaum",
+      "voc:A2:der Tannenbaum"
+    ],
+    [
+      "voc:A2:schmücken",
+      "voc:A2:der Weihnachtsbaum"
+    ],
+    [
+      "voc:A2:der Osterhase",
+      "voc:A2:das Kaninchen"
+    ],
+    [
+      "voc:A2:Ostern",
+      "voc:A2:das Nest"
+    ],
+    [
+      "voc:A2:der Advent",
+      "voc:A2:die Kerze"
+    ],
+    [
+      "voc:A2:schenken",
+      "voc:A1:das Geschenk"
+    ],
+    [
+      "voc:A2:das Märchen",
+      "voc:A1:das Buch"
+    ],
+    [
+      "voc:A2:die Königin",
+      "voc:A1:der König"
+    ],
+    [
+      "voc:A2:die Prinzessin",
+      "voc:A2:die Königin"
+    ],
+    [
+      "voc:A2:die Puppe",
+      "voc:A1:das Mädchen"
+    ],
+    [
+      "voc:A2:der Teddybär",
+      "voc:A2:das Spielzeug"
+    ],
+    [
+      "voc:A2:der Kinderwagen",
+      "voc:A1:das Baby"
+    ],
+    [
+      "voc:A2:die Dekoration",
+      "voc:A1:die Party"
+    ],
+    [
+      "voc:A2:der Spaziergang",
+      "voc:A1:gehen"
+    ],
+    [
+      "voc:A2:der Spaziergang",
+      "voc:A1:wandern (Freizeit)"
+    ],
+    [
+      "voc:A2:saugen",
+      "voc:A2:der Staubsauger"
+    ],
+    [
+      "voc:A2:sich beeilen",
+      "voc:A1:laufen"
+    ],
+    [
+      "voc:A2:reden",
+      "voc:A2:sich streiten"
+    ],
+    [
+      "voc:A2:rufen",
+      "voc:A2:singen"
+    ],
+    [
+      "voc:A2:gegenüber",
+      "voc:A2:überqueren"
+    ],
+    [
+      "voc:A2:rauf",
+      "voc:A2:runter"
+    ],
+    [
+      "voc:A2:der Kreis",
+      "voc:A2:die Kugel"
+    ],
+    [
+      "voc:A2:die Kugel",
+      "voc:A1:der Ball"
+    ],
+    [
+      "voc:A2:aufheben",
+      "voc:A1:putzen"
+    ],
+    [
+      "voc:A2:gießen",
+      "voc:A1:der Garten"
+    ],
+    [
+      "voc:A2:das Fundbüro",
+      "voc:A2:der Flohmarkt"
     ]
   ]
 }

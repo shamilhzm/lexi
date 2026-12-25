@@ -1,0 +1,789 @@
+{
+ "chunk": "a2-shops-1",
+ "words": {
+  "voc:A2:anziehen": {
+   "status": "passed",
+   "sha": "56354351fe",
+   "bytes": 2238,
+   "pencil": "coral",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "aa4c192109",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "too short",
+     "alt": [
+      "too small",
+      "jacket"
+     ],
+     "de": "zu kurz",
+     "pass": false,
+     "article": null
+    },
+    {
+     "sha": "56354351fe",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to put on (a coat)",
+     "alt": [
+      "to get dressed",
+      "to try on"
+     ],
+     "de": "anziehen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:rasieren": {
+   "status": "passed",
+   "sha": "be38c229b2",
+   "bytes": 2953,
+   "pencil": "skin1",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "be38c229b2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to shave",
+     "alt": [
+      "shaving",
+      "razor"
+     ],
+     "de": "sich rasieren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Umkleidekabine": {
+   "status": "passed",
+   "sha": "3ef51918ab",
+   "bytes": 2510,
+   "pencil": "brick",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "3ef51918ab",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fitting room",
+     "alt": [
+      "changing room",
+      "to try on"
+     ],
+     "de": "die Umkleidekabine",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Bekleidungsgeschäft",
+     "round": 1,
+     "sha": "3ef51918ab",
+     "withSha": "1b5313dc3e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a shopfront with clothes in the window and B is a curtained cubicle with feet showing underneath."
+    }
+   ]
+  },
+  "voc:A2:das Bekleidungsgeschäft": {
+   "status": "passed",
+   "sha": "1b5313dc3e",
+   "bytes": 2347,
+   "pencil": "sky",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "1b5313dc3e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "clothing store",
+     "alt": [
+      "boutique",
+      "shop window"
+     ],
+     "de": "das Modegeschäft",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Umkleidekabine",
+     "round": 1,
+     "sha": "1b5313dc3e",
+     "withSha": "3ef51918ab",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a shopfront with clothes in the window and B is a curtained cubicle with feet showing underneath."
+    }
+   ]
+  },
+  "voc:A2:die Handtasche": {
+   "status": "passed",
+   "sha": "a65871d9dd",
+   "bytes": 1198,
+   "pencil": "brick",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "a65871d9dd",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "handbag",
+     "alt": [
+      "bag",
+      "purse"
+     ],
+     "de": "die Handtasche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Tasche",
+     "round": 1,
+     "sha": "a65871d9dd",
+     "withSha": "57dab70f57",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain carrier bag holding a baguette, while B is a structured bag with a clasp."
+    },
+    {
+     "with": "voc:A2:das Portemonnaie",
+     "round": 1,
+     "sha": "a65871d9dd",
+     "withSha": "6447a30d93",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an open wallet with notes and cards and B is a handbag."
+    }
+   ]
+  },
+  "voc:A2:das Portemonnaie": {
+   "status": "passed",
+   "sha": "6447a30d93",
+   "bytes": 1694,
+   "pencil": "brown",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "6447a30d93",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "wallet",
+     "alt": [
+      "purse",
+      "money"
+     ],
+     "de": "das Portemonnaie",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Handtasche",
+     "round": 1,
+     "sha": "6447a30d93",
+     "withSha": "a65871d9dd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an open wallet with notes and cards and B is a handbag."
+    }
+   ]
+  },
+  "voc:A2:der Rucksack": {
+   "status": "passed",
+   "sha": "591a97784e",
+   "bytes": 1897,
+   "pencil": "leaf",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "591a97784e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "backpack",
+     "alt": [
+      "rucksack",
+      "hiking pack"
+     ],
+     "de": "der Rucksack",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Koffer",
+     "round": 1,
+     "sha": "591a97784e",
+     "withSha": "52e49605ad",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a wheeled case and B is a backpack with straps and a bedroll."
+    },
+    {
+     "with": "voc:A2:der Schulranzen",
+     "round": 1,
+     "sha": "591a97784e",
+     "withSha": "37da228cce",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a boxy bag with a ruler sticking out, while B is a hiking pack with a rolled mat on top."
+    }
+   ]
+  },
+  "voc:A2:die Münze": {
+   "status": "passed",
+   "sha": "1ea7b3cb9e",
+   "bytes": 2179,
+   "pencil": "ochre",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "1ea7b3cb9e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "coin",
+     "alt": [
+      "euro",
+      "money"
+     ],
+     "de": "die Münze",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Geld",
+     "round": 1,
+     "sha": "1ea7b3cb9e",
+     "withSha": "0703c0c722",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows notes and coins together and B shows one large coin."
+    }
+   ]
+  },
+  "voc:A2:der Geldautomat": {
+   "status": "passed",
+   "sha": "3d7632c4a1",
+   "bytes": 2493,
+   "pencil": "graphite",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "3d7632c4a1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ATM",
+     "alt": [
+      "cash machine",
+      "to withdraw money"
+     ],
+     "de": "der Geldautomat",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Automat",
+     "round": 1,
+     "sha": "3d7632c4a1",
+     "withSha": "67407c67e3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A dispenses a banknote beside a keypad and B is a vending machine with drinks."
+    }
+   ]
+  },
+  "voc:A2:sparen": {
+   "status": "passed",
+   "sha": "d5af202390",
+   "bytes": 3783,
+   "pencil": "coral",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "d5af202390",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to save money",
+     "alt": [
+      "piggy bank",
+      "savings"
+     ],
+     "de": "sparen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Quittung": {
+   "status": "passed",
+   "sha": "2f7080f41b",
+   "bytes": 1352,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "2f7080f41b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "receipt",
+     "alt": [
+      "bill",
+      "sales slip"
+     ],
+     "de": "die Quittung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Buchhandlung": {
+   "status": "passed",
+   "sha": "3dcfe4c8ca",
+   "bytes": 1851,
+   "pencil": "leaf",
+   "share": 0.44,
+   "tries": [
+    {
+     "sha": "3dcfe4c8ca",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bookshop",
+     "alt": [
+      "bookstore",
+      "shop window"
+     ],
+     "de": "die Buchhandlung",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Bibliothek",
+     "round": 1,
+     "sha": "3dcfe4c8ca",
+     "withSha": "2668adefff",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has full shelves with a ladder and reading desk, and B is a shopfront selling books."
+    }
+   ]
+  },
+  "voc:A2:das Einkaufszentrum": {
+   "status": "passed",
+   "sha": "dbbae6c204",
+   "bytes": 2178,
+   "pencil": "ochre",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "dbbae6c204",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "shopping centre",
+     "alt": [
+      "mall",
+      "department store"
+     ],
+     "de": "das Einkaufszentrum",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Rolltreppe": {
+   "status": "passed",
+   "sha": "a35da08b5e",
+   "bytes": 2430,
+   "pencil": "graphite",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "9e11cda394",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "stairs",
+     "alt": [
+      "to go up the stairs",
+      "handrail"
+     ],
+     "de": "die Treppe",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "a35da08b5e",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "escalator",
+     "alt": [
+      "to go up",
+      "moving stairs"
+     ],
+     "de": "die Rolltreppe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Treppe",
+     "round": 1,
+     "sha": "9e11cda394",
+     "withSha": "41eec42bf7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has moving handrails and a person standing on it, while A is a fixed staircase with a banister."
+    },
+    {
+     "with": "voc:A1:die Treppe",
+     "round": 2,
+     "sha": "a35da08b5e",
+     "withSha": "41eec42bf7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain fixed staircase with a railing, while B has a moving handrail, standing riders and an upward motion arrow."
+    }
+   ]
+  },
+  "voc:A2:der Flohmarkt": {
+   "status": "passed",
+   "sha": "50d824294b",
+   "bytes": 2279,
+   "pencil": "camel",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "50d824294b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "flea market",
+     "alt": [
+      "jumble sale",
+      "second-hand goods"
+     ],
+     "de": "der Flohmarkt",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Markt",
+     "round": 1,
+     "sha": "50d824294b",
+     "withSha": "a15de94525",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a table of used odds and ends with price tags and B is produce stalls."
+    },
+    {
+     "with": "voc:A2:das Fundbüro",
+     "round": 1,
+     "sha": "50d824294b",
+     "withSha": "fc06139a5b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a market table of second-hand goods with price tags, while B has shelves of typically lost items such as an umbrella, key and mitten."
+    }
+   ]
+  },
+  "voc:A2:das Parfüm": {
+   "status": "passed",
+   "sha": "bbb28c5922",
+   "bytes": 1271,
+   "pencil": "coral",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "bbb28c5922",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "perfume",
+     "alt": [
+      "perfume bottle",
+      "fragrance"
+     ],
+     "de": "das Parfüm",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Seife": {
+   "status": "passed",
+   "sha": "14c4cd88f8",
+   "bytes": 1588,
+   "pencil": "leaf",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "14c4cd88f8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "soap",
+     "alt": [
+      "bar of soap",
+      "soap dish"
+     ],
+     "de": "die Seife",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Creme",
+     "round": 1,
+     "sha": "14c4cd88f8",
+     "withSha": "2db4323b7c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bar of soap with bubbles and B is a jar of cream with a dab on a finger."
+    }
+   ]
+  },
+  "voc:A2:die Creme": {
+   "status": "passed",
+   "sha": "2db4323b7c",
+   "bytes": 2657,
+   "pencil": "sky",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "2db4323b7c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cream",
+     "alt": [
+      "ointment",
+      "lotion"
+     ],
+     "de": "die Creme",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Seife",
+     "round": 1,
+     "sha": "2db4323b7c",
+     "withSha": "14c4cd88f8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bar of soap with bubbles and B is a jar of cream with a dab on a finger."
+    }
+   ]
+  },
+  "voc:A2:nähen": {
+   "status": "passed",
+   "sha": "c257aea23e",
+   "bytes": 1992,
+   "pencil": "sky",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "c257aea23e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to sew on",
+     "alt": [
+      "to sew",
+      "button"
+     ],
+     "de": "annähen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Nadel",
+     "round": 1,
+     "sha": "c257aea23e",
+     "withSha": "a697eb48c8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is only a threaded needle and B shows a hand sewing on a button."
+    }
+   ]
+  },
+  "voc:A2:die Nadel": {
+   "status": "passed",
+   "sha": "a697eb48c8",
+   "bytes": 796,
+   "pencil": "graphite",
+   "share": 0.71,
+   "tries": [
+    {
+     "sha": "a697eb48c8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "needle",
+     "alt": [
+      "needle and thread",
+      "to sew"
+     ],
+     "de": "die Nadel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:nähen",
+     "round": 1,
+     "sha": "a697eb48c8",
+     "withSha": "c257aea23e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is only a threaded needle and B shows a hand sewing on a button."
+    }
+   ]
+  },
+  "voc:A2:das Gold": {
+   "status": "passed",
+   "sha": "9ac84111c2",
+   "bytes": 1576,
+   "pencil": "ochre",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "9ac84111c2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "gold",
+     "alt": [
+      "gold bars",
+      "treasure"
+     ],
+     "de": "das Gold",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Schatz",
+     "round": 1,
+     "sha": "9ac84111c2",
+     "withSha": "9fb471de9b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is gold bars and B is a treasure chest."
+    }
+   ]
+  },
+  "voc:A2:der Schatz": {
+   "status": "passed",
+   "sha": "9fb471de9b",
+   "bytes": 3929,
+   "pencil": "brown",
+   "share": 0.71,
+   "tries": [
+    {
+     "sha": "9fb471de9b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "treasure",
+     "alt": [
+      "treasure chest",
+      "wealth"
+     ],
+     "de": "der Schatz",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Gold",
+     "round": 1,
+     "sha": "9fb471de9b",
+     "withSha": "9ac84111c2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is gold bars and B is a treasure chest."
+    }
+   ]
+  },
+  "voc:A2:der Friseur": {
+   "status": "passed",
+   "sha": "537f6e4395",
+   "bytes": 3228,
+   "pencil": "coral",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "537f6e4395",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hairdresser",
+     "alt": [
+      "haircut",
+      "to cut hair"
+     ],
+     "de": "der Friseur",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Kassiererin": {
+   "status": "passed",
+   "sha": "0f3f23a932",
+   "bytes": 2920,
+   "pencil": "brown",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "0f3f23a932",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cashier",
+     "alt": [
+      "checkout",
+      "supermarket checkout"
+     ],
+     "de": "die Kassiererin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kassierer",
+     "round": 1,
+     "sha": "0f3f23a932",
+     "withSha": "3befd7ebcc",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "The figure in A has long hair and reads as a woman, while the one in B reads as a man."
+    }
+   ]
+  }
+ }
+}

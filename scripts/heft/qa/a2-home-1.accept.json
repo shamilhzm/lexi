@@ -1,0 +1,261 @@
+{
+ "_rule": "Fixed before the blind test, from each card's en and syn, with plain variants and the kinds the German word covers where no other card names them. A picture passes when the tester's first English answer or its German answer names the card's meaning (any inflection; a phrase passes when it contains the term). The article is recorded, not scored. Alternates never count. A term that is another card's word never passes: \"room\" for a room with its furniture, \"bed\" for the bedroom, \"table\" for der Esstisch, \"door\" for die Haustür, \"clock\" for der Wecker, \"shelf\" alone for das Wandregal, \"house\" for das Dach, and \"bucket\" or \"wheelie bin\" for der Mülleimer.",
+ "voc:A2:das Schlafzimmer": {
+  "en": [
+   "bedroom",
+   "bed room"
+  ],
+  "de": [
+   "Schlafzimmer",
+   "Schlafkammer"
+  ]
+ },
+ "voc:A2:das Wohnzimmer": {
+  "en": [
+   "living room",
+   "livingroom",
+   "sitting room",
+   "lounge"
+  ],
+  "de": [
+   "Wohnzimmer",
+   "Stube"
+  ]
+ },
+ "voc:A2:der Keller": {
+  "en": [
+   "cellar",
+   "basement"
+  ],
+  "de": [
+   "Keller"
+  ]
+ },
+ "voc:A2:die Garage": {
+  "en": [
+   "garage"
+  ],
+  "de": [
+   "Garage"
+  ]
+ },
+ "voc:A2:das Dach": {
+  "en": [
+   "roof",
+   "rooftop"
+  ],
+  "de": [
+   "Dach"
+  ]
+ },
+ "voc:A2:die Terrasse": {
+  "en": [
+   "terrace",
+   "patio"
+  ],
+  "de": [
+   "Terrasse"
+  ]
+ },
+ "voc:A2:die Heizung": {
+  "en": [
+   "heating",
+   "heater",
+   "radiator"
+  ],
+  "de": [
+   "Heizung",
+   "Heizelement",
+   "Heizkörper"
+  ]
+ },
+ "voc:A2:die Badewanne": {
+  "en": [
+   "bathtub",
+   "bath tub",
+   "tub"
+  ],
+  "de": [
+   "Badewanne",
+   "Wanne"
+  ]
+ },
+ "voc:A2:das Waschbecken": {
+  "en": [
+   "sink",
+   "washbasin",
+   "wash basin",
+   "basin"
+  ],
+  "de": [
+   "Waschbecken",
+   "Lavabo"
+  ]
+ },
+ "voc:A2:die Steckdose": {
+  "en": [
+   "power socket",
+   "socket",
+   "power outlet",
+   "outlet",
+   "electrical outlet",
+   "wall socket"
+  ],
+  "de": [
+   "Steckdose"
+  ]
+ },
+ "voc:A2:das Kissen": {
+  "en": [
+   "pillow",
+   "cushion"
+  ],
+  "de": [
+   "Kissen",
+   "Polster",
+   "Kopfkissen",
+   "Sofakissen"
+  ]
+ },
+ "voc:A2:die Decke (Bett)": {
+  "en": [
+   "blanket",
+   "duvet",
+   "folded blanket",
+   "quilt",
+   "comforter"
+  ],
+  "de": [
+   "Decke",
+   "Bettdecke",
+   "Wolldecke"
+  ]
+ },
+ "voc:A2:der Wecker": {
+  "en": [
+   "alarm clock"
+  ],
+  "de": [
+   "Wecker"
+  ]
+ },
+ "voc:A2:das Wandregal": {
+  "en": [
+   "wall shelf",
+   "wall-mounted shelf",
+   "shelf on the wall",
+   "floating shelf"
+  ],
+  "de": [
+   "Wandregal"
+  ]
+ },
+ "voc:A2:der Esstisch": {
+  "en": [
+   "dining table",
+   "dinner table"
+  ],
+  "de": [
+   "Esstisch"
+  ]
+ },
+ "voc:A2:die Möbel": {
+  "en": [
+   "furniture"
+  ],
+  "de": [
+   "Möbel",
+   "Möbelstück",
+   "Mobiliar"
+  ]
+ },
+ "voc:A2:die Haustür": {
+  "en": [
+   "front door",
+   "house door",
+   "entrance door"
+  ],
+  "de": [
+   "Haustür"
+  ]
+ },
+ "voc:A2:der Ofen": {
+  "en": [
+   "oven",
+   "stove",
+   "wood stove",
+   "wood-burning stove"
+  ],
+  "de": [
+   "Ofen",
+   "Holzofen",
+   "Kaminofen"
+  ]
+ },
+ "voc:A2:die Vase": {
+  "en": [
+   "vase"
+  ],
+  "de": [
+   "Vase",
+   "Blumenvase"
+  ]
+ },
+ "voc:A2:das Handtuch": {
+  "en": [
+   "towel",
+   "hand towel"
+  ],
+  "de": [
+   "Handtuch"
+  ]
+ },
+ "voc:A2:der Staubsauger": {
+  "en": [
+   "vacuum cleaner",
+   "vacuum",
+   "hoover"
+  ],
+  "de": [
+   "Staubsauger"
+  ]
+ },
+ "voc:A2:der Mülleimer": {
+  "en": [
+   "rubbish bin",
+   "trash can",
+   "bin",
+   "pedal bin",
+   "garbage can",
+   "waste bin"
+  ],
+  "de": [
+   "Mülleimer",
+   "Abfalleimer"
+  ]
+ },
+ "voc:A2:die Mülltonne": {
+  "en": [
+   "wheelie bin",
+   "wheeled bin",
+   "wheely bin"
+  ],
+  "de": [
+   "Mülltonne",
+   "Abfalltonne",
+   "Müllcontainer",
+   "Tonne"
+  ]
+ },
+ "voc:A2:der Kleiderbügel": {
+  "en": [
+   "clothes hanger",
+   "hanger",
+   "coat hanger"
+  ],
+  "de": [
+   "Kleiderbügel",
+   "Bügel"
+  ]
+ }
+}

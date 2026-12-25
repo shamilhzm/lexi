@@ -1,0 +1,121 @@
+[
+ {
+  "term": "angleichen",
+  "en": "to align, to adjust",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Die Firma gleicht die Löhne an die Preise an.",
+    "en": "The company is bringing wages into line with prices."
+   },
+   {
+    "de": "Die beiden Länder haben ihre Regeln angeglichen.",
+    "en": "The two countries have aligned their rules."
+   }
+  ]
+ },
+ {
+  "term": "ausarbeiten",
+  "en": "to work out, to draft",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Sie arbeitet gerade einen neuen Plan aus.",
+    "en": "She is working out a new plan."
+   },
+   {
+    "de": "Das Team hat den Vertrag sorgfältig ausgearbeitet.",
+    "en": "The team drafted the contract carefully."
+   }
+  ]
+ },
+ {
+  "term": "gutmachen",
+  "en": "to make up for",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Er macht seinen Fehler mit einem Geschenk wieder gut.",
+    "en": "He makes up for his mistake with a present."
+   },
+   {
+    "de": "Diesen Schaden hat niemand je wieder gutgemacht.",
+    "en": "Nobody ever made good this damage."
+   }
+  ]
+ },
+ {
+  "term": "anspielen",
+  "en": "to allude, to hint",
+  "pos": "verb",
+  "level": "C1",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Er spielt auf den Streit von gestern an.",
+    "en": "He is alluding to yesterday's argument."
+   },
+   {
+    "de": "Sie hat mehrmals auf sein Alter angespielt.",
+    "en": "She hinted at his age several times."
+   }
+  ]
+ },
+ {
+  "term": "ausbessern",
+  "en": "to mend, to repair",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Mein Opa bessert jedes Frühjahr den Zaun aus.",
+    "en": "My grandpa mends the fence every spring."
+   },
+   {
+    "de": "Die Arbeiter haben die Straße nur notdürftig ausgebessert.",
+    "en": "The workers have only patched up the road."
+   }
+  ]
+ },
+ {
+  "term": "leeren",
+  "en": "to empty",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Die Post leert den Briefkasten zweimal am Tag.",
+    "en": "The postal service empties the letterbox twice a day."
+   },
+   {
+    "de": "Er leerte sein Glas in einem Zug.",
+    "en": "He emptied his glass in one go."
+   }
+  ]
+ },
+ {
+  "term": "kühlen",
+  "en": "to cool, to chill",
+  "pos": "verb",
+  "level": "B2",
+  "field": "Core verbs",
+  "ex": [
+   {
+    "de": "Wir kühlen die Getränke im Keller.",
+    "en": "We chill the drinks in the cellar."
+   },
+   {
+    "de": "Er kühlte sein geschwollenes Knie mit Eis.",
+    "en": "He cooled his swollen knee with ice."
+   }
+  ]
+ }
+]

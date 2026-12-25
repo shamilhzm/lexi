@@ -62,13 +62,13 @@ export const A2: Story[] = [
     unit: 'a2-beruf', level: 'A2', title: 'Neue Kollegen', en: 'New colleagues',
     setup: 'March. Tom is leaving Lindner, and Herr Brandt needs someone new.',
     names: ['Maya', 'Collins', 'Brandt', 'Peter Brandt', 'Peter', 'Frau Nowak', 'Nowak', 'Herr Demir', 'Demir', 'Frau Lange', 'Lange', 'Hamburg', 'Lindner', 'Leipzig'],
-    teaches: ['kündigen', 'selbständig', 'gründen', 'die Werbung', 'die Erfahrung', 'sich bewerben', 'die Ausbildung', 'die Abteilung',
+    teaches: ['kündigen', 'gründen', 'die Werbung', 'die Erfahrung', 'sich bewerben', 'die Ausbildung', 'die Abteilung',
       'die Köchin', 'wechseln', 'zeichnen', 'das Gehalt', 'die Kollegin', 'das Projekt', 'die Bewerbung'],
     parts: [
       { genre: 'Dialog', head: 'In der Küche', lines: [
         { who: 'Tom', de: 'Maya, ich muss dir etwas sagen. Ich habe gekündigt.', en: 'Maya, I have to tell you something. I’ve handed in my notice.' },
         { who: 'Maya', de: 'Was? Warum denn?', en: 'What? Why?' },
-        { who: 'Tom', de: 'Ich möchte selbständig arbeiten. Ich gründe mit einem Freund eine kleine Firma für Werbung.', en: 'I want to work for myself. I’m starting a small advertising company with a friend.' },
+        { who: 'Tom', de: 'Ich möchte selbstständig arbeiten. Ich gründe mit einem Freund eine kleine Firma für Werbung.', en: 'I want to work for myself. I’m starting a small advertising company with a friend.' },
         { who: 'Maya', de: 'Toll! Aber ich bin auch traurig. Du bist ein super Kollege.', en: 'Great! But I’m sad too. You’re a brilliant colleague.' },
         { who: 'Tom', de: 'Danke. Du hast jetzt viel Erfahrung. Du schaffst das auch ohne mich.', en: 'Thanks. You’ve got plenty of experience now. You’ll manage without me.' },
       ] },

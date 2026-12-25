@@ -139,11 +139,11 @@ function Setup({ draft, level, cost, today, running, onDraft, onBegin, onCancel,
             <button key={x.d} aria-pressed={draft.by === addDays(today, x.d)} onClick={() => onDraft({ by: addDays(today, x.d) })}
               className={chip(draft.by === addDays(today, x.d))}>{x.label}</button>
           ))}
-          <label className="inline-flex items-center gap-2 text-sm text-dim">
+          <label className="inline-flex flex-wrap max-w-full items-center gap-2 text-sm text-dim">
             <span>or by</span>
             <input type="date" value={draft.by} min={addDays(today, 14)} max={addDays(today, 3650)}
               onChange={(e) => { if (/^\d{4}-\d{2}-\d{2}$/.test(e.target.value) && e.target.value > today) onDraft({ by: e.target.value }); }}
-              className="tap-44 min-w-[9.5rem] bg-panel2 border border-line rounded-md px-2.5 h-10 text-sm text-txt outline-none focus:border-accent" />
+              className="tap-44 min-w-[min(9.5rem,240px)] w-[min(10rem,240px)] max-w-full bg-panel2 border border-line rounded-md px-2.5 h-10 text-[length:min(0.875rem,24px)] leading-[normal] text-txt outline-none focus:border-accent" />
           </label>
         </div>
       </fieldset>

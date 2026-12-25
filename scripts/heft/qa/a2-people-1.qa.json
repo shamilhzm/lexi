@@ -1,0 +1,756 @@
+{
+ "chunk": "a2-people-1",
+ "words": {
+  "voc:A2:der Dieb": {
+   "status": "passed",
+   "sha": "0eb44e864a",
+   "bytes": 2935,
+   "pencil": "camel",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "0eb44e864a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "thief",
+     "alt": [
+      "burglar",
+      "to steal"
+     ],
+     "de": "der Dieb",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:stehlen",
+     "round": 1,
+     "sha": "0eb44e864a",
+     "withSha": "2462ee28ae",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a masked person running with a loot sack, while B shows the act of taking a wallet from a pocket."
+    }
+   ]
+  },
+  "voc:A2:stehlen": {
+   "status": "passed",
+   "sha": "2462ee28ae",
+   "bytes": 2080,
+   "pencil": "sky",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "2462ee28ae",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pickpocket",
+     "alt": [
+      "theft",
+      "to steal"
+     ],
+     "de": "der Taschendieb",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Dieb",
+     "round": 1,
+     "sha": "2462ee28ae",
+     "withSha": "0eb44e864a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a masked person running with a loot sack, while B shows the act of taking a wallet from a pocket."
+    }
+   ]
+  },
+  "voc:A2:klettern": {
+   "status": "passed",
+   "sha": "6e18eb7e67",
+   "bytes": 2706,
+   "pencil": "graphite",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "6e18eb7e67",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to climb",
+     "alt": [
+      "rock climbing",
+      "climber"
+     ],
+     "de": "klettern",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:steigen",
+     "round": 1,
+     "sha": "6e18eb7e67",
+     "withSha": "eec94eca69",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows climbing a rock wall with hands and feet, while B shows going up stairs with a rising arrow."
+    }
+   ]
+  },
+  "voc:A2:steigen": {
+   "status": "passed",
+   "sha": "eec94eca69",
+   "bytes": 2078,
+   "pencil": "brown",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "eec94eca69",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to go up",
+     "alt": [
+      "to climb stairs",
+      "stairs"
+     ],
+     "de": "hinaufgehen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:klettern",
+     "round": 1,
+     "sha": "eec94eca69",
+     "withSha": "6e18eb7e67",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows climbing a rock wall with hands and feet, while B shows going up stairs with a rising arrow."
+    }
+   ]
+  },
+  "voc:A2:fallen": {
+   "status": "passed",
+   "sha": "2ab72949ce",
+   "bytes": 2243,
+   "pencil": "brown",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "2ab72949ce",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to fall",
+     "alt": [
+      "accident",
+      "fall from a ladder"
+     ],
+     "de": "stürzen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:fällen": {
+   "status": "passed",
+   "sha": "b72b01dfd7",
+   "bytes": 3178,
+   "pencil": "leaf",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "b72b01dfd7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to chop down",
+     "alt": [
+      "to fell a tree",
+      "lumberjack"
+     ],
+     "de": "fällen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:bauen": {
+   "status": "passed",
+   "sha": "977bf77502",
+   "bytes": 2349,
+   "pencil": "brick",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "ec88ee3f5e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bricklayer",
+     "alt": [
+      "to build",
+      "construction worker"
+     ],
+     "de": "der Maurer",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "977bf77502",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to build",
+     "alt": [
+      "roof",
+      "builder"
+     ],
+     "de": "bauen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:werfen": {
+   "status": "passed",
+   "sha": "e99614890a",
+   "bytes": 1810,
+   "pencil": "coral",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "e99614890a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to throw",
+     "alt": [
+      "ball",
+      "basketball"
+     ],
+     "de": "werfen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:spielen",
+     "round": 1,
+     "sha": "e99614890a",
+     "withSha": "5be7046add",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two children playing ball together, while B shows one person's throwing motion."
+    }
+   ]
+  },
+  "voc:A2:winken": {
+   "status": "passed",
+   "sha": "174787766f",
+   "bytes": 3353,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "174787766f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to wave",
+     "alt": [
+      "hello",
+      "goodbye"
+     ],
+     "de": "winken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:zeigen": {
+   "status": "passed",
+   "sha": "f599097070",
+   "bytes": 2483,
+   "pencil": "ochre",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "f599097070",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to point",
+     "alt": [
+      "to show",
+      "star"
+     ],
+     "de": "zeigen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:beten": {
+   "status": "passed",
+   "sha": "d26ba1a487",
+   "bytes": 2441,
+   "pencil": "sky",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "d26ba1a487",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to pray",
+     "alt": [
+      "prayer",
+      "to kneel"
+     ],
+     "de": "beten",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:küssen": {
+   "status": "passed",
+   "sha": "68223d98c1",
+   "bytes": 4071,
+   "pencil": "brown",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "da5292e2f9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "love",
+     "alt": [
+      "couple",
+      "to kiss"
+     ],
+     "de": "die Liebe",
+     "pass": false,
+     "article": "die"
+    },
+    {
+     "sha": "68223d98c1",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to kiss",
+     "alt": [
+      "kiss",
+      "couple"
+     ],
+     "de": "küssen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Paar",
+     "round": 1,
+     "sha": "da5292e2f9",
+     "withSha": "b6b1c155f7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people holding hands, while B shows them face to face kissing."
+    },
+    {
+     "with": "voc:A2:das Paar",
+     "round": 2,
+     "sha": "68223d98c1",
+     "withSha": "b6b1c155f7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people about to kiss, while B shows two people holding hands with a heart between them."
+    }
+   ]
+  },
+  "voc:A2:das Paar": {
+   "status": "passed",
+   "sha": "b6b1c155f7",
+   "bytes": 5172,
+   "pencil": "brown",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "b6b1c155f7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "couple",
+     "alt": [
+      "love",
+      "in love"
+     ],
+     "de": "das Paar",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:küssen",
+     "round": 1,
+     "sha": "b6b1c155f7",
+     "withSha": "da5292e2f9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people holding hands, while B shows them face to face kissing."
+    },
+    {
+     "with": "voc:A2:küssen",
+     "round": 2,
+     "sha": "b6b1c155f7",
+     "withSha": "68223d98c1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two people about to kiss, while B shows two people holding hands with a heart between them."
+    }
+   ]
+  },
+  "voc:A2:weinen": {
+   "status": "passed",
+   "sha": "905166a2a7",
+   "bytes": 3352,
+   "pencil": "sky",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "905166a2a7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to cry",
+     "alt": [
+      "sad",
+      "despair"
+     ],
+     "de": "weinen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Radfahrer": {
+   "status": "passed",
+   "sha": "6fe9fa7040",
+   "bytes": 3344,
+   "pencil": "skin2",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "ea9452f01b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bicycle courier",
+     "alt": [
+      "delivery rider",
+      "to cycle"
+     ],
+     "de": "der Fahrradkurier",
+     "pass": false,
+     "article": "der"
+    },
+    {
+     "sha": "6fe9fa7040",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "cyclist",
+     "alt": [
+      "to cycle",
+      "bicycle bell"
+     ],
+     "de": "der Radfahrer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Fahrrad",
+     "round": 1,
+     "sha": "ea9452f01b",
+     "withSha": "47e45f4704",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bicycle alone, while B has a person riding it."
+    },
+    {
+     "with": "voc:A1:das Fahrrad",
+     "round": 2,
+     "sha": "6fe9fa7040",
+     "withSha": "47e45f4704",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a bicycle alone, while B shows a helmeted person riding one."
+    }
+   ]
+  },
+  "voc:A2:der Motorradfahrer": {
+   "status": "passed",
+   "sha": "771c347541",
+   "bytes": 4558,
+   "pencil": "coral",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "a2eefa4eeb",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "motorcycle",
+     "alt": [
+      "motorcyclist",
+      "to ride a motorbike"
+     ],
+     "de": "das Motorrad",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "771c347541",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "motorcyclist",
+     "alt": [
+      "motorcycle",
+      "to ride a motorbike"
+     ],
+     "de": "der Motorradfahrer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Motorroller",
+     "round": 1,
+     "sha": "771c347541",
+     "withSha": "e0f73911f2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a helmeted rider on a motorcycle and B shows a scooter alone."
+    }
+   ]
+  },
+  "voc:A2:stark": {
+   "status": "passed",
+   "sha": "f00056bddf",
+   "bytes": 4717,
+   "pencil": "coral",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "f00056bddf",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "strong",
+     "alt": [
+      "to lift weights",
+      "weightlifter"
+     ],
+     "de": "stark",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Muskel",
+     "round": 1,
+     "sha": "f00056bddf",
+     "withSha": "84cda22333",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the biceps, while B shows a person lifting a heavy barbell."
+    }
+   ]
+  },
+  "voc:A2:der Astronaut": {
+   "status": "passed",
+   "sha": "dd16ebb07a",
+   "bytes": 2942,
+   "pencil": "ochre",
+   "share": 0.37,
+   "tries": [
+    {
+     "sha": "dd16ebb07a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "astronaut",
+     "alt": [
+      "space",
+      "space travel"
+     ],
+     "de": "der Astronaut",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Feuerwehrmann": {
+   "status": "passed",
+   "sha": "c87abea5f7",
+   "bytes": 2912,
+   "pencil": "brick",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "c87abea5f7",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "firefighter",
+     "alt": [
+      "to extinguish",
+      "fire brigade"
+     ],
+     "de": "der Feuerwehrmann",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Polizistin": {
+   "status": "passed",
+   "sha": "9084848f06",
+   "bytes": 3646,
+   "pencil": "sky",
+   "share": 0.57,
+   "tries": [
+    {
+     "sha": "9084848f06",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "policewoman",
+     "alt": [
+      "police officer",
+      "traffic police"
+     ],
+     "de": "die Polizistin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Polizist",
+     "round": 1,
+     "sha": "9084848f06",
+     "withSha": "255561eb8c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has long hair and reads as a woman, while A does not."
+    }
+   ]
+  },
+  "voc:A2:der Polizist": {
+   "status": "passed",
+   "sha": "255561eb8c",
+   "bytes": 3679,
+   "pencil": "sky",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "255561eb8c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "police officer",
+     "alt": [
+      "stop",
+      "policeman"
+     ],
+     "de": "der Polizist",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Polizistin",
+     "round": 1,
+     "sha": "255561eb8c",
+     "withSha": "9084848f06",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has long hair and reads as a woman, while A does not."
+    }
+   ]
+  },
+  "voc:A2:der Richter": {
+   "status": "passed",
+   "sha": "538e7b781b",
+   "bytes": 2845,
+   "pencil": "brown",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "538e7b781b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "judge",
+     "alt": [
+      "lawyer",
+      "court"
+     ],
+     "de": "der Richter",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:schwanger": {
+   "status": "passed",
+   "sha": "53c6be0e25",
+   "bytes": 2035,
+   "pencil": "coral",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "53c6be0e25",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pregnant",
+     "alt": [
+      "pregnant woman",
+      "pregnancy"
+     ],
+     "de": "schwanger",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:blind": {
+   "status": "passed",
+   "sha": "c6c46e7c76",
+   "bytes": 2263,
+   "pencil": "brown",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "c6c46e7c76",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "blind",
+     "alt": [
+      "blind person",
+      "white cane"
+     ],
+     "de": "blind",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

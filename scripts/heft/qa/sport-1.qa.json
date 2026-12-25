@@ -141,6 +141,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Kugel",
+     "round": 1,
+     "sha": "5376313e0f",
+     "withSha": "31f270a884",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is a striped play ball and A is a plain metal-like sphere."
+    },
+    {
      "with": "voc:A1:der Fußball",
      "round": 1,
      "sha": "5376313e0f",
@@ -191,6 +200,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Fußballer",
+     "round": 1,
+     "sha": "bfb2963d89",
+     "withSha": "748cfd3d75",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person playing, B just a large ball on grass."
+    },
     {
      "with": "voc:A1:der Ball",
      "round": 1,
@@ -276,6 +294,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Spaziergang",
+     "round": 1,
+     "sha": "d42e8bb713",
+     "withSha": "2a3c012580",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a backpack, stick and hills, and A is a stroll with a dog."
+    },
+    {
      "with": "voc:A1:laufen",
      "round": 1,
      "sha": "d42e8bb713",
@@ -342,6 +369,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Boot",
+     "round": 1,
+     "sha": "c113fe5e8b",
+     "withSha": "a1a1beaf7b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a person pulling an oar, while A is just a moored boat."
+    },
+    {
      "with": "voc:A1:das Schiff",
      "round": 1,
      "sha": "c113fe5e8b",
@@ -406,7 +442,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Turnhalle",
+     "round": 1,
+     "sha": "18c59c38ee",
+     "withSha": "3faa58d0a4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person doing a handstand, B a hall with wall bars, rings and a vaulting box."
+    }
+   ]
   },
   "voc:A1:der Sport": {
    "status": "passed",
@@ -506,6 +552,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Sportler",
+     "round": 1,
+     "sha": "3d57d2e486",
+     "withSha": "61ad70d2a8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A stands on the top of a podium with a medal, B holds a racket and a ball."
+    },
+    {
      "with": "voc:A1:die Mannschaft",
      "round": 1,
      "sha": "3d57d2e486",
@@ -538,6 +593,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:werfen",
+     "round": 1,
+     "sha": "5be7046add",
+     "withSha": "e99614890a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two children playing ball together, while B shows one person's throwing motion."
+    },
     {
      "with": "voc:A1:der Ball",
      "round": 1,

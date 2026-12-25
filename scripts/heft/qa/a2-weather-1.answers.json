@@ -1,0 +1,394 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-weather-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0d5ed024a8": "voc:A2:der Schatten",
+  "0fef926060": "voc:A2:das Tal",
+  "1024c55f8f": "voc:A1:der Schnee",
+  "1046c7adc3": "voc:A2:die Küste",
+  "18fe083952": "voc:A2:der Strand",
+  "1a1444775d": "voc:A2:bewölkt",
+  "1da3c0a720": "voc:A2:die Düne",
+  "200dcaf624": "voc:A2:der Sonnenuntergang",
+  "3983079b0c": "voc:A1:der Wind",
+  "470015d324": "voc:A2:der Sturm",
+  "5e981e9a7e": "voc:A2:wachsen",
+  "61e99d82cb": "voc:A1:der Himmel",
+  "73969f91ac": "voc:A2:der Regenbogen",
+  "7e9c94f701": "voc:A1:die Sonne",
+  "80883ad73b": "voc:A2:der Hügel",
+  "8180a241b5": "voc:A1:der Regen",
+  "85d1731e1f": "voc:A2:der Stein",
+  "8ab61d603b": "voc:A2:der Berg",
+  "8b076d013e": "voc:A2:die Wolke",
+  "8da846fdc1": "voc:A2:der Sand",
+  "98f647d855": "voc:A2:die Insel",
+  "9d03631b0a": "voc:A2:der Strandkorb",
+  "a1e890c092": "voc:A2:der Gipfel",
+  "aee89159c9": "voc:A1:das Meer",
+  "bbafb03b70": "voc:A2:das Thermometer",
+  "cb171c366f": "voc:A2:der Hagel",
+  "d8f5b19429": "voc:A2:der Nebel",
+  "e2d0a6a883": "voc:A2:der Schneemann",
+  "f3f80617f6": "voc:A2:die Aussicht",
+  "f924132109": "voc:A2:das Gewitter",
+  "faa2cf4fc0": "voc:A2:die Erde"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0d5ed024a8": {
+     "en": "shadow",
+     "alt": [
+      "to wave",
+      "sunshine"
+     ],
+     "de": "der Schatten"
+    },
+    "18fe083952": {
+     "en": "beach",
+     "alt": [
+      "holiday",
+      "parasol"
+     ],
+     "de": "der Strand"
+    },
+    "200dcaf624": {
+     "en": "sunset",
+     "alt": [
+      "sunrise",
+      "sea"
+     ],
+     "de": "der Sonnenuntergang"
+    },
+    "73969f91ac": {
+     "en": "rainbow",
+     "alt": [
+      "colourful",
+      "sky"
+     ],
+     "de": "der Regenbogen"
+    },
+    "8b076d013e": {
+     "en": "cloud",
+     "alt": [
+      "cloudy",
+      "sky"
+     ],
+     "de": "die Wolke"
+    },
+    "a1e890c092": {
+     "en": "summit",
+     "alt": [
+      "mountain peak",
+      "to climb"
+     ],
+     "de": "der Gipfel"
+    },
+    "cb171c366f": {
+     "en": "hail",
+     "alt": [
+      "to hail",
+      "storm"
+     ],
+     "de": "der Hagel"
+    },
+    "f3f80617f6": {
+     "en": "view",
+     "alt": [
+      "viewpoint",
+      "telescope"
+     ],
+     "de": "die Aussicht"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "0fef926060": {
+     "en": "valley",
+     "alt": [
+      "village",
+      "landscape"
+     ],
+     "de": "das Tal"
+    },
+    "1a1444775d": {
+     "en": "cloudy",
+     "alt": [
+      "clouds",
+      "overcast"
+     ],
+     "de": "bewölkt"
+    },
+    "470015d324": {
+     "en": "storm",
+     "alt": [
+      "windy",
+      "wind"
+     ],
+     "de": "der Sturm"
+    },
+    "80883ad73b": {
+     "en": "hill",
+     "alt": [
+      "path",
+      "mound"
+     ],
+     "de": "der Hügel"
+    },
+    "8da846fdc1": {
+     "en": "sand",
+     "alt": [
+      "beach",
+      "pile of sand"
+     ],
+     "de": "der Sand"
+    },
+    "9d03631b0a": {
+     "en": "beach chair",
+     "alt": [
+      "wicker beach chair"
+     ],
+     "de": "der Strandkorb"
+    },
+    "d8f5b19429": {
+     "en": "fog",
+     "alt": [
+      "mist",
+      "foggy"
+     ],
+     "de": "der Nebel"
+    },
+    "f924132109": {
+     "en": "thunderstorm",
+     "alt": [
+      "lightning",
+      "storm"
+     ],
+     "de": "das Gewitter"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "1046c7adc3": {
+     "en": "coast",
+     "alt": [
+      "shore",
+      "seaside"
+     ],
+     "de": "die Küste"
+    },
+    "1da3c0a720": {
+     "en": "dune",
+     "alt": [
+      "sand dunes",
+      "beach"
+     ],
+     "de": "die Düne"
+    },
+    "5e981e9a7e": {
+     "en": "to grow",
+     "alt": [
+      "growth",
+      "plant"
+     ],
+     "de": "wachsen"
+    },
+    "85d1731e1f": {
+     "en": "rock",
+     "alt": [
+      "stone",
+      "boulder"
+     ],
+     "de": "der Felsen"
+    },
+    "98f647d855": {
+     "en": "island",
+     "alt": [
+      "desert island",
+      "palm tree"
+     ],
+     "de": "die Insel"
+    },
+    "bbafb03b70": {
+     "en": "thermometer",
+     "alt": [
+      "temperature"
+     ],
+     "de": "das Thermometer"
+    },
+    "e2d0a6a883": {
+     "en": "snowman",
+     "alt": [
+      "winter",
+      "snow"
+     ],
+     "de": "der Schneemann"
+    },
+    "faa2cf4fc0": {
+     "en": "Earth",
+     "alt": [
+      "world",
+      "planet"
+     ],
+     "de": "die Erde"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1a1444775d",
+     "B": "8b076d013e",
+     "reply": {
+      "A": "cloudy, overcast (bewölkt)",
+      "B": "cloud (die Wolke)",
+      "confidence": "sure",
+      "why": "A shows several grey clouds covering the sun, while B is a single cloud."
+     }
+    },
+    "p2": {
+     "A": "61e99d82cb",
+     "B": "8b076d013e",
+     "reply": {
+      "A": "sky (der Himmel)",
+      "B": "cloud (die Wolke)",
+      "confidence": "sure",
+      "why": "A is a wide blue expanse with small clouds and birds, while B is one cloud alone."
+     }
+    },
+    "p3": {
+     "A": "1024c55f8f",
+     "B": "cb171c366f",
+     "reply": {
+      "A": "snow (der Schnee)",
+      "B": "hail (der Hagel)",
+      "confidence": "sure",
+      "why": "A has snowflakes and a snowdrift, while B has round pellets bouncing off the ground."
+     }
+    },
+    "p4": {
+     "A": "8180a241b5",
+     "B": "f924132109",
+     "reply": {
+      "A": "rain (der Regen)",
+      "B": "thunderstorm (das Gewitter)",
+      "confidence": "sure",
+      "why": "B has a lightning bolt and A has only raindrops and puddles."
+     }
+    },
+    "p5": {
+     "A": "3983079b0c",
+     "B": "470015d324",
+     "reply": {
+      "A": "wind (der Wind)",
+      "B": "storm (der Sturm)",
+      "confidence": "sure",
+      "why": "B shows a bent tree and a blown-out umbrella, while A shows only gusts carrying a few leaves."
+     }
+    },
+    "p6": {
+     "A": "200dcaf624",
+     "B": "7e9c94f701",
+     "reply": {
+      "A": "sunset (der Sonnenuntergang)",
+      "B": "sun (die Sonne)",
+      "confidence": "sure",
+      "why": "A shows the sun half sunk into the sea under an orange sky, while B is just the sun."
+     }
+    },
+    "p7": {
+     "A": "18fe083952",
+     "B": "aee89159c9",
+     "reply": {
+      "A": "beach (der Strand)",
+      "B": "sea (das Meer)",
+      "confidence": "sure",
+      "why": "A shows sand with a parasol and towel, while B is open water with waves and a boat."
+     }
+    },
+    "p8": {
+     "A": "1046c7adc3",
+     "B": "18fe083952",
+     "reply": {
+      "A": "coast (die Küste)",
+      "B": "beach (der Strand)",
+      "confidence": "sure",
+      "why": "A shows a long winding shoreline with a lighthouse, while B is a sandy spot for bathing."
+     }
+    },
+    "p9": {
+     "A": "18fe083952",
+     "B": "9d03631b0a",
+     "reply": {
+      "A": "beach (der Strand)",
+      "B": "roofed beach chair (der Strandkorb)",
+      "confidence": "sure",
+      "why": "B is a hooded wicker beach chair and A is a beach scene."
+     }
+    },
+    "p10": {
+     "A": "1da3c0a720",
+     "B": "80883ad73b",
+     "reply": {
+      "A": "dune (die Düne)",
+      "B": "hill (der Hügel)",
+      "confidence": "sure",
+      "why": "A shows sand mounds with marram grass by the sea, while B is a green mound with a tree."
+     }
+    },
+    "p11": {
+     "A": "80883ad73b",
+     "B": "8ab61d603b",
+     "reply": {
+      "A": "hill (der Hügel)",
+      "B": "mountain (der Berg)",
+      "confidence": "sure",
+      "why": "A is a low rounded green mound and B has tall snow-capped rocky peaks."
+     }
+    },
+    "p12": {
+     "A": "8ab61d603b",
+     "B": "a1e890c092",
+     "reply": {
+      "A": "mountain (der Berg)",
+      "B": "summit, peak (der Gipfel)",
+      "confidence": "sure",
+      "why": "B shows a person at the very top beside a summit cross above the clouds."
+     }
+    },
+    "p13": {
+     "A": "0fef926060",
+     "B": "f3f80617f6",
+     "reply": {
+      "A": "valley (das Tal)",
+      "B": "view; prospect (die Aussicht)",
+      "confidence": "sure",
+      "why": "B has a viewing telescope and railing overlooking a landscape, while A shows low ground between two slopes."
+     }
+    }
+   }
+  }
+ ]
+}

@@ -256,7 +256,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Daumen",
+     "round": 1,
+     "sha": "f823736ab4",
+     "withSha": "09d92faaa1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the thumb with an arrow, while B shows the whole hand."
+    }
+   ]
   },
   "voc:A1:der Fuß": {
    "status": "passed",
@@ -279,7 +289,17 @@
      "article": "der"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:der Zeh",
+     "round": 1,
+     "sha": "bab8555413",
+     "withSha": "88b442b7a3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A highlights the big toe with an arrow, while B shows the whole foot."
+    }
+   ]
   },
   "voc:A1:der Zahn": {
    "status": "passed",
@@ -359,6 +379,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Tierarzt",
+     "round": 1,
+     "sha": "be1a1960fc",
+     "withSha": "16565de4e6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person in a coat examining a dog on a table, while B shows only a person with a stethoscope."
+    },
+    {
+     "with": "voc:A2:untersuchen",
+     "round": 1,
+     "sha": "be1a1960fc",
+     "withSha": "5eefc1f91d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the act of listening to a patient's back, while B shows a single figure in a white coat with a stethoscope."
+    },
     {
      "with": "voc:A1:die Ärztin",
      "round": 2,
@@ -490,6 +528,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Erkältung",
+     "round": 1,
+     "sha": "37023c361d",
+     "withSha": "caca5b7a18",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person in bed with medicine, while B shows nose-blowing, tissues and a hot drink."
+    },
+    {
      "with": "voc:A1:schlafen",
      "round": 2,
      "sha": "1d278d008d",
@@ -619,6 +666,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Rauchverbot",
+     "round": 1,
+     "sha": "b45b46a500",
+     "withSha": "0416c367fd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a prohibition sign over the cigarette and B shows only the cigarette."
+    },
     {
      "with": "voc:A1:rauchen",
      "round": 2,

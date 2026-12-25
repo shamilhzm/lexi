@@ -2079,9 +2079,9 @@
     "fieldSource": "llm"
   },
   {
-    "id": "voc:A2:der Klub",
+    "id": "voc:A2:der Club",
     "lemma": "Klub",
-    "level": "A2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 2918,
     "glossSource": "wiktextract:kaikki-de.jsonl",
@@ -16566,9 +16566,9 @@
     "fieldSource": "llm"
   },
   {
-    "id": "voc:B2:der Whisky",
+    "id": "voc:B1:der Whisky",
     "lemma": "Whisky",
-    "level": "B2",
+    "level": "B1",
     "levelSource": "reference",
     "freqRank": 6801,
     "glossSource": "wiktextract:kaikki-de.jsonl",

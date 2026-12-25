@@ -156,6 +156,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Kakao",
+     "round": 1,
+     "sha": "5107051acf",
+     "withSha": "2a6408474d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has whipped cream and a chocolate bar, while B is a steaming cup on a saucer."
+    },
+    {
      "with": "voc:A1:die Tasse",
      "round": 1,
      "sha": "5107051acf",
@@ -239,6 +248,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Limonade",
+     "round": 1,
+     "sha": "6e88d2a6a7",
+     "withSha": "95c84a446d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a glass beside an apple, while B has a jug with lemon slices and a bubbly glass."
+    },
     {
      "with": "voc:A1:der Orangensaft",
      "round": 1,
@@ -493,6 +511,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Torte",
+     "round": 1,
+     "sha": "c28ad1a776",
+     "withSha": "2070b465d6",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a decorated layered cake on a stand, while B is a plain sponge cake."
+    },
+    {
      "with": "voc:A1:der Geburtstag",
      "round": 1,
      "sha": "c28ad1a776",
@@ -646,6 +673,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Geschirr",
+     "round": 1,
+     "sha": "159e404f4c",
+     "withSha": "140099b2aa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a set of plates, bowls and cups, while B is a single plate."
+    },
     {
      "with": "voc:A1:sauber",
      "round": 1,

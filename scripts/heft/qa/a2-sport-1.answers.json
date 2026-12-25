@@ -1,0 +1,440 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-sport-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0a98389bfe": "voc:A2:das Tor",
+  "1393154515": "voc:A2:das Konzert",
+  "139b41e740": "voc:A2:die Sporttasche",
+  "18c59c38ee": "voc:A1:turnen",
+  "1b4f09a831": "voc:A2:der Snowboarder",
+  "2180bb469a": "voc:A2:der Schlitten",
+  "3841ac54fb": "voc:A2:das Rennen",
+  "3abf6b1abf": "voc:A2:das Tennis",
+  "3b29650119": "voc:A2:der Basketball",
+  "3d57d2e486": "voc:A1:der Sieger",
+  "3faa58d0a4": "voc:A2:die Turnhalle",
+  "4409477fe1": "voc:A2:das Riesenrad",
+  "460cbc2756": "voc:A2:die Gitarre",
+  "50ddc9fac3": "voc:A2:das Instrument",
+  "57dab70f57": "voc:A1:die Tasche",
+  "5efb323dd8": "voc:A2:der Snowboarder",
+  "5f3e79f7b5": "voc:A2:der Musiker",
+  "61ad70d2a8": "voc:A2:der Sportler",
+  "6415c90551": "voc:A2:der Sportplatz",
+  "6b1233e436": "voc:A2:der Ski",
+  "6f8dc3db3d": "voc:A2:das Karussell",
+  "748cfd3d75": "voc:A2:der Fußballer",
+  "79566786b0": "voc:A1:laufen",
+  "82ff8ba193": "voc:A2:die Band",
+  "bfb2963d89": "voc:A1:der Fußball",
+  "c5e80114cc": "voc:A2:der Trainer",
+  "dbbcaef210": "voc:A2:das Klavier",
+  "ecc4fea992": "voc:A2:der Sportplatz",
+  "f06bdbf8f3": "voc:A2:rufen",
+  "f56ec363f3": "voc:A2:der Volleyball",
+  "f780949623": "voc:A2:singen",
+  "f8443ed8c2": "voc:A2:der Skischuh"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0a98389bfe": {
+     "en": "goal",
+     "alt": [
+      "football goal",
+      "to score"
+     ],
+     "de": "das Tor"
+    },
+    "2180bb469a": {
+     "en": "sled",
+     "alt": [
+      "sledge",
+      "toboggan"
+     ],
+     "de": "der Schlitten"
+    },
+    "3b29650119": {
+     "en": "basketball",
+     "alt": [
+      "basket",
+      "hoop"
+     ],
+     "de": "der Basketball"
+    },
+    "460cbc2756": {
+     "en": "guitar",
+     "alt": [
+      "acoustic guitar",
+      "instrument"
+     ],
+     "de": "die Gitarre"
+    },
+    "61ad70d2a8": {
+     "en": "athlete",
+     "alt": [
+      "sporty",
+      "sportswoman"
+     ],
+     "de": "der Sportler"
+    },
+    "6b1233e436": {
+     "en": "ski",
+     "alt": [
+      "skis",
+      "skiing"
+     ],
+     "de": "der Ski"
+    },
+    "82ff8ba193": {
+     "en": "band",
+     "alt": [
+      "music group",
+      "concert"
+     ],
+     "de": "die Band"
+    },
+    "f780949623": {
+     "en": "to sing",
+     "alt": [
+      "singer",
+      "song"
+     ],
+     "de": "singen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "1393154515": {
+     "en": "concert",
+     "alt": [
+      "performance",
+      "stage"
+     ],
+     "de": "das Konzert"
+    },
+    "3841ac54fb": {
+     "en": "race",
+     "alt": [
+      "to win",
+      "finish line"
+     ],
+     "de": "das Rennen"
+    },
+    "3faa58d0a4": {
+     "en": "gym",
+     "alt": [
+      "sports hall",
+      "gymnastics"
+     ],
+     "de": "die Turnhalle"
+    },
+    "50ddc9fac3": {
+     "en": "musical instruments",
+     "alt": [
+      "instruments",
+      "music"
+     ],
+     "de": "das Instrument"
+    },
+    "5f3e79f7b5": {
+     "en": "violinist",
+     "alt": [
+      "to play the violin",
+      "violin"
+     ],
+     "de": "der Geiger"
+    },
+    "6f8dc3db3d": {
+     "en": "carousel",
+     "alt": [
+      "merry-go-round",
+      "funfair"
+     ],
+     "de": "das Karussell"
+    },
+    "c5e80114cc": {
+     "en": "coach",
+     "alt": [
+      "trainer",
+      "tactics"
+     ],
+     "de": "der Trainer"
+    },
+    "f56ec363f3": {
+     "en": "volleyball",
+     "alt": [
+      "beach volleyball",
+      "net"
+     ],
+     "de": "der Volleyball"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "139b41e740": {
+     "en": "sports bag",
+     "alt": [
+      "gym bag",
+      "sports gear"
+     ],
+     "de": "die Sporttasche"
+    },
+    "3abf6b1abf": {
+     "en": "tennis",
+     "alt": [
+      "tennis racket",
+      "tennis court"
+     ],
+     "de": "das Tennis"
+    },
+    "4409477fe1": {
+     "en": "Ferris wheel",
+     "alt": [
+      "funfair",
+      "big wheel"
+     ],
+     "de": "das Riesenrad"
+    },
+    "5efb323dd8": {
+     "en": "snowboarding",
+     "alt": [
+      "snowboarder",
+      "to snowboard"
+     ],
+     "de": "das Snowboarden"
+    },
+    "6415c90551": {
+     "en": "stadium",
+     "alt": [
+      "sports ground",
+      "running track"
+     ],
+     "de": "das Stadion"
+    },
+    "748cfd3d75": {
+     "en": "football player",
+     "alt": [
+      "football",
+      "soccer player"
+     ],
+     "de": "der Fußballspieler"
+    },
+    "dbbcaef210": {
+     "en": "piano",
+     "alt": [
+      "upright piano"
+     ],
+     "de": "das Klavier"
+    },
+    "f8443ed8c2": {
+     "en": "ski boot",
+     "alt": [
+      "boot",
+      "ski boots"
+     ],
+     "de": "der Skischuh"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "0a98389bfe",
+     "B": "748cfd3d75",
+     "reply": {
+      "A": "goal (in sport); gate (das Tor)",
+      "B": "footballer (der Fußballer)",
+      "confidence": "sure",
+      "why": "A shows a ball flying into a goal net, B a player in kit with a foot on a ball."
+     }
+    },
+    "p2": {
+     "A": "748cfd3d75",
+     "B": "bfb2963d89",
+     "reply": {
+      "A": "footballer (der Fußballer)",
+      "B": "football (der Fußball)",
+      "confidence": "sure",
+      "why": "A shows a person playing, B just a large ball on grass."
+     }
+    },
+    "p3": {
+     "A": "3b29650119",
+     "B": "f56ec363f3",
+     "reply": {
+      "A": "basketball (der Basketball)",
+      "B": "volleyball (der Volleyball)",
+      "confidence": "sure",
+      "why": "A shows a ball at a hoop, B a ball over a net."
+     }
+    },
+    "p4": {
+     "A": "3841ac54fb",
+     "B": "79566786b0",
+     "reply": {
+      "A": "race (das Rennen)",
+      "B": "to run, to walk (laufen)",
+      "confidence": "sure",
+      "why": "A shows several runners at a finish tape, B a single person running."
+     }
+    },
+    "p5": {
+     "A": "3d57d2e486",
+     "B": "61ad70d2a8",
+     "reply": {
+      "A": "winner (der Sieger)",
+      "B": "sportsman, athlete (der Sportler)",
+      "confidence": "sure",
+      "why": "A stands on the top of a podium with a medal, B holds a racket and a ball."
+     }
+    },
+    "p6": {
+     "A": "5efb323dd8",
+     "B": "6b1233e436",
+     "reply": {
+      "A": "snowboarder (der Snowboarder)",
+      "B": "ski (der Ski)",
+      "confidence": "sure",
+      "why": "A is a person riding a snowboard, B is a pair of skis with poles."
+     }
+    },
+    "p7": {
+     "A": "139b41e740",
+     "B": "57dab70f57",
+     "reply": {
+      "A": "sports bag, gym bag (die Sporttasche)",
+      "B": "bag; pocket (die Tasche)",
+      "confidence": "sure",
+      "why": "A is a holdall with a towel and ball, B a plain shopping bag."
+     }
+    },
+    "p8": {
+     "A": "460cbc2756",
+     "B": "5f3e79f7b5",
+     "reply": {
+      "A": "guitar (die Gitarre)",
+      "B": "musician (der Musiker)",
+      "confidence": "sure",
+      "why": "A is a guitar alone, B a person playing a violin."
+     }
+    },
+    "p9": {
+     "A": "1393154515",
+     "B": "82ff8ba193",
+     "reply": {
+      "A": "concert (das Konzert)",
+      "B": "band (music group) (die Band)",
+      "confidence": "sure",
+      "why": "A shows a stage with lights and an audience, B a group of three players alone."
+     }
+    },
+    "p10": {
+     "A": "5f3e79f7b5",
+     "B": "f780949623",
+     "reply": {
+      "A": "musician (der Musiker)",
+      "B": "to sing (singen)",
+      "confidence": "sure",
+      "why": "A plays a violin, B sings into a microphone."
+     }
+    },
+    "p11": {
+     "A": "4409477fe1",
+     "B": "6f8dc3db3d",
+     "reply": {
+      "A": "Ferris wheel, big wheel (das Riesenrad)",
+      "B": "carousel (das Karussell)",
+      "confidence": "sure",
+      "why": "A is a tall wheel with gondolas, B a roundabout with horses."
+     }
+    },
+    "p12": {
+     "A": "18c59c38ee",
+     "B": "3faa58d0a4",
+     "reply": {
+      "A": "to do gymnastics (turnen)",
+      "B": "gym, sports hall (die Turnhalle)",
+      "confidence": "sure",
+      "why": "A shows a person doing a handstand, B a hall with wall bars, rings and a vaulting box."
+     }
+    },
+    "p13": {
+     "A": "f06bdbf8f3",
+     "B": "f780949623",
+     "reply": {
+      "A": "to call out, to shout, to cry (rufen)",
+      "B": "to sing (singen)",
+      "confidence": "sure",
+      "why": "A cups a hand by an open mouth, B sings into a microphone with music notes."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "1b4f09a831": {
+     "en": "snowboarder",
+     "alt": [
+      "snowboarding",
+      "snowboard"
+     ],
+     "de": "der Snowboarder"
+    },
+    "ecc4fea992": {
+     "en": "sports ground",
+     "alt": [
+      "sports field",
+      "stadium"
+     ],
+     "de": "der Sportplatz"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1b4f09a831",
+     "B": "6b1233e436",
+     "reply": {
+      "A": "snowboarder (der Snowboarder)",
+      "B": "ski (der Ski)",
+      "confidence": "sure",
+      "why": "A shows a person holding a snowboard, while B shows a pair of skis with poles standing in the snow."
+     }
+    }
+   }
+  }
+ ]
+}

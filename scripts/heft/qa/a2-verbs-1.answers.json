@@ -1,0 +1,519 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-verbs-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "0b7ed18316": "voc:A2:saugen",
+  "0dd072c660": "voc:A2:brechen",
+  "14a4fe4a9e": "voc:A2:rollen",
+  "1b62ee7a93": "voc:A2:sich streiten",
+  "1fcbbfcf75": "voc:A2:aufheben",
+  "2a3c012580": "voc:A2:der Spaziergang",
+  "31f270a884": "voc:A2:die Kugel",
+  "3dfbdd6615": "voc:A2:überqueren",
+  "457c6f0ba1": "voc:A1:gehen",
+  "4d2009f4f3": "voc:A2:rauf",
+  "50d824294b": "voc:A2:der Flohmarkt",
+  "51ff27df35": "voc:A1:putzen",
+  "5376313e0f": "voc:A1:der Ball",
+  "58663c910e": "voc:A2:tauschen",
+  "58aeef2640": "voc:A2:verliebt",
+  "5f24b5dc23": "voc:A2:runter",
+  "6572707c35": "voc:A2:sich beeilen",
+  "6593028e35": "voc:A2:das Kreuz",
+  "6d156b9313": "voc:A2:der Kreis",
+  "6f14ff306c": "voc:A2:gießen",
+  "75958496b3": "voc:A2:entlang",
+  "79566786b0": "voc:A1:laufen",
+  "86c21b69fa": "voc:A2:stoppen",
+  "9851ecc4a0": "voc:A2:der Alarm",
+  "9aff867a4c": "voc:A2:reden",
+  "a5f185fdbf": "voc:A2:gegenüber",
+  "ab66d96071": "voc:A2:reden",
+  "b36013c6d1": "voc:A2:romantisch",
+  "be97cdf217": "voc:A2:stoppen",
+  "c13ca439dc": "voc:A2:reden",
+  "c243bba3f8": "voc:A2:um",
+  "c8b821e04a": "voc:A2:die Rolle",
+  "d3aa805856": "voc:A1:der Garten",
+  "d42e8bb713": "voc:A1:wandern (Freizeit)",
+  "dbdbcdf6ec": "voc:A2:aufheben",
+  "ec540840c2": "voc:A2:verstecken",
+  "ee537583f1": "voc:A2:der Staubsauger",
+  "f06bdbf8f3": "voc:A2:rufen",
+  "f780949623": "voc:A2:singen",
+  "fc06139a5b": "voc:A2:das Fundbüro"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "0b7ed18316": {
+     "en": "to vacuum",
+     "alt": [
+      "vacuum cleaning",
+      "vacuum cleaner"
+     ],
+     "de": "staubsaugen"
+    },
+    "1b62ee7a93": {
+     "en": "argument",
+     "alt": [
+      "to argue",
+      "quarrel"
+     ],
+     "de": "der Streit"
+    },
+    "31f270a884": {
+     "en": "ball",
+     "alt": [
+      "sphere",
+      "marble"
+     ],
+     "de": "die Kugel"
+    },
+    "58aeef2640": {
+     "en": "in love",
+     "alt": [
+      "to daydream",
+      "crush"
+     ],
+     "de": "verliebt"
+    },
+    "6593028e35": {
+     "en": "cross",
+     "alt": [
+      "X",
+      "times sign"
+     ],
+     "de": "das Kreuz"
+    },
+    "75958496b3": {
+     "en": "along",
+     "alt": [
+      "alongside",
+      "fence"
+     ],
+     "de": "entlang"
+    },
+    "a5f185fdbf": {
+     "en": "opposite",
+     "alt": [
+      "across from",
+      "across the street"
+     ],
+     "de": "gegenüber"
+    },
+    "c243bba3f8": {
+     "en": "around",
+     "alt": [
+      "around the house",
+      "to go around"
+     ],
+     "de": "um ... herum"
+    },
+    "f06bdbf8f3": {
+     "en": "to shout",
+     "alt": [
+      "to call",
+      "loud"
+     ],
+     "de": "rufen"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "0dd072c660": {
+     "en": "to break",
+     "alt": [
+      "to snap",
+      "to break apart"
+     ],
+     "de": "brechen"
+    },
+    "1fcbbfcf75": {
+     "en": "to lift",
+     "alt": [
+      "to pick up",
+      "to raise"
+     ],
+     "de": "heben"
+    },
+    "4d2009f4f3": {
+     "en": "to go up",
+     "alt": [
+      "increase",
+      "rise"
+     ],
+     "de": "der Anstieg"
+    },
+    "6572707c35": {
+     "en": "to hurry",
+     "alt": [
+      "to be late",
+      "to rush"
+     ],
+     "de": "sich beeilen"
+    },
+    "6d156b9313": {
+     "en": "circle",
+     "alt": [
+      "ring",
+      "center"
+     ],
+     "de": "der Kreis"
+    },
+    "86c21b69fa": {
+     "en": "hand",
+     "alt": [
+      "to raise your hand",
+      "palm"
+     ],
+     "de": "die Hand"
+    },
+    "9aff867a4c": {
+     "en": "conversation",
+     "alt": [
+      "to talk",
+      "dialogue"
+     ],
+     "de": "das Gespräch"
+    },
+    "c8b821e04a": {
+     "en": "roll of tape",
+     "alt": [
+      "adhesive tape",
+      "toilet paper"
+     ],
+     "de": "das Klebeband"
+    },
+    "fc06139a5b": {
+     "en": "lost and found",
+     "alt": [
+      "lost property office",
+      "flea market"
+     ],
+     "de": "das Fundbüro"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "14a4fe4a9e": {
+     "en": "to roll",
+     "alt": [
+      "downhill",
+      "ball"
+     ],
+     "de": "rollen"
+    },
+    "2a3c012580": {
+     "en": "to walk the dog",
+     "alt": [
+      "walk",
+      "to go for a walk"
+     ],
+     "de": "Gassi gehen"
+    },
+    "58663c910e": {
+     "en": "to exchange",
+     "alt": [
+      "to swap",
+      "trade"
+     ],
+     "de": "tauschen"
+    },
+    "5f24b5dc23": {
+     "en": "down",
+     "alt": [
+      "downstairs",
+      "to go down"
+     ],
+     "de": "hinunter"
+    },
+    "6f14ff306c": {
+     "en": "to water",
+     "alt": [
+      "watering can",
+      "watering flowers"
+     ],
+     "de": "gießen"
+    },
+    "9851ecc4a0": {
+     "en": "alarm",
+     "alt": [
+      "siren",
+      "warning light"
+     ],
+     "de": "der Alarm"
+    },
+    "b36013c6d1": {
+     "en": "romantic",
+     "alt": [
+      "date",
+      "candlelight dinner"
+     ],
+     "de": "romantisch"
+    },
+    "ec540840c2": {
+     "en": "to hide",
+     "alt": [
+      "hide-and-seek",
+      "hiding place"
+     ],
+     "de": "sich verstecken"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "2a3c012580",
+     "B": "457c6f0ba1",
+     "reply": {
+      "A": "walk, stroll (der Spaziergang)",
+      "B": "to go, to walk (gehen)",
+      "confidence": "sure",
+      "why": "A shows a leisurely outing with a dog and a tree, while B shows only the act of walking."
+     }
+    },
+    "p2": {
+     "A": "2a3c012580",
+     "B": "d42e8bb713",
+     "reply": {
+      "A": "walk, stroll (der Spaziergang)",
+      "B": "to hike (wandern (Freizeit))",
+      "confidence": "sure",
+      "why": "B has a backpack, stick and hills, and A is a stroll with a dog."
+     }
+    },
+    "p3": {
+     "A": "0b7ed18316",
+     "B": "ee537583f1",
+     "reply": {
+      "A": "to suck; to vacuum (saugen)",
+      "B": "vacuum cleaner (der Staubsauger)",
+      "confidence": "sure",
+      "why": "A shows a person doing the vacuuming and B shows the appliance alone."
+     }
+    },
+    "p4": {
+     "A": "6572707c35",
+     "B": "79566786b0",
+     "reply": {
+      "A": "to hurry (sich beeilen)",
+      "B": "to run, to walk (laufen)",
+      "confidence": "sure",
+      "why": "A has a watch and flying papers that signal being late, while B is plain running."
+     }
+    },
+    "p5": {
+     "A": "1b62ee7a93",
+     "B": "9aff867a4c",
+     "reply": {
+      "A": "to argue, to quarrel (sich streiten)",
+      "B": "to talk, to speak (reden)",
+      "confidence": "sure",
+      "why": "A shows fists and jagged angry bubbles, while B shows calm speech bubbles."
+     }
+    },
+    "p6": {
+     "A": "f06bdbf8f3",
+     "B": "f780949623",
+     "reply": {
+      "A": "to call out, to shout, to cry (rufen)",
+      "B": "to sing (singen)",
+      "confidence": "sure",
+      "why": "A cups a hand to the mouth to shout and B has a microphone and musical notes."
+     }
+    },
+    "p7": {
+     "A": "3dfbdd6615",
+     "B": "a5f185fdbf",
+     "reply": {
+      "A": "to cross (a street) (überqueren)",
+      "B": "opposite (gegenüber)",
+      "confidence": "sure",
+      "why": "A walks over a zebra crossing and B shows two houses facing each other across a road."
+     }
+    },
+    "p8": {
+     "A": "4d2009f4f3",
+     "B": "5f24b5dc23",
+     "reply": {
+      "A": "up, up here, upstairs (rauf)",
+      "B": "down, down here, downstairs (runter)",
+      "confidence": "sure",
+      "why": "A's arrow goes up the stairs and B's goes down."
+     }
+    },
+    "p9": {
+     "A": "31f270a884",
+     "B": "6d156b9313",
+     "reply": {
+      "A": "scoop, ball, bullet (die Kugel)",
+      "B": "circle (der Kreis)",
+      "confidence": "sure",
+      "why": "A is a solid shaded sphere and B is a flat ring with a centre point."
+     }
+    },
+    "p10": {
+     "A": "31f270a884",
+     "B": "5376313e0f",
+     "reply": {
+      "A": "scoop, ball, bullet (die Kugel)",
+      "B": "ball (der Ball)",
+      "confidence": "sure",
+      "why": "B is a striped play ball and A is a plain metal-like sphere."
+     }
+    },
+    "p11": {
+     "A": "1fcbbfcf75",
+     "B": "51ff27df35",
+     "reply": {
+      "A": "to pick up (aufheben)",
+      "B": "to clean (putzen)",
+      "confidence": "sure",
+      "why": "A bends to lift an object with an up arrow and B wipes a window."
+     }
+    },
+    "p12": {
+     "A": "6f14ff306c",
+     "B": "d3aa805856",
+     "reply": {
+      "A": "to water (plants); to pour (gießen)",
+      "B": "garden (der Garten)",
+      "confidence": "sure",
+      "why": "A shows a watering can pouring and B shows a garden scene."
+     }
+    },
+    "p13": {
+     "A": "50d824294b",
+     "B": "fc06139a5b",
+     "reply": {
+      "A": "flea market (der Flohmarkt)",
+      "B": "lost-and-found office (das Fundbüro)",
+      "confidence": "sure",
+      "why": "A is a market table of second-hand goods with price tags, while B has shelves of typically lost items such as an umbrella, key and mitten."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "be97cdf217": {
+     "en": "to stop",
+     "alt": [
+      "stop",
+      "to halt"
+     ],
+     "de": "anhalten"
+    },
+    "c13ca439dc": {
+     "en": "to explain",
+     "alt": [
+      "to speak",
+      "to tell"
+     ],
+     "de": "erklären"
+    },
+    "dbdbcdf6ec": {
+     "en": "to pick up",
+     "alt": [
+      "to lift",
+      "to put down"
+     ],
+     "de": "aufheben"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1b62ee7a93",
+     "B": "c13ca439dc",
+     "reply": {
+      "A": "to argue, to quarrel (sich streiten)",
+      "B": "to talk, to speak (reden)",
+      "confidence": "sure",
+      "why": "A shows two people with raised fists and jagged angry bubbles, while B shows one person calmly speaking with a text bubble."
+     }
+    },
+    "p2": {
+     "A": "51ff27df35",
+     "B": "dbdbcdf6ec",
+     "reply": {
+      "A": "to clean (putzen)",
+      "B": "to pick up (aufheben)",
+      "confidence": "sure",
+      "why": "A shows someone wiping a window with a spray bottle, while B shows someone bending to lift an object off the floor with an upward arrow."
+     }
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r3-b1",
+   "model": "sonnet",
+   "replies": {
+    "ab66d96071": {
+     "en": "to talk",
+     "alt": [
+      "conversation",
+      "to tell"
+     ],
+     "de": "sprechen"
+    }
+   }
+  },
+  {
+   "round": 3,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r3-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1b62ee7a93",
+     "B": "ab66d96071",
+     "reply": {
+      "A": "to argue, to quarrel (sich streiten)",
+      "B": "to talk, to speak (reden)",
+      "confidence": "sure",
+      "why": "A shows two people with raised fists, jagged angry bubbles and a lightning crack, while B shows two people calmly talking with a speech bubble."
+     }
+    }
+   }
+  }
+ ]
+}

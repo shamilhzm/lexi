@@ -1,0 +1,42 @@
+[
+ {
+  "id": "voc:A2:ein Problem lösen",
+  "expect": {
+   "ipa": "pʁoˈbleːm"
+  },
+  "ipa": "aɪ̯n pʁoˈbleːm ˈløːzn̩",
+  "src": "composed from the card's own head-word IPA and de.wiktionary ein (aɪ̯n), the cards das Problem and lösen, as rechnen mit + D is"
+ },
+ {
+  "id": "voc:A2:denken an + A",
+  "expect": {
+   "ipa": "ˈdɛŋkn̩"
+  },
+  "ipa": "ˈdɛŋkn̩ an",
+  "src": "composed from the card's own head-word IPA and the card an, as rechnen mit + D is"
+ },
+ {
+  "id": "voc:A2:warten auf + A",
+  "expect": {
+   "ipa": "ˈvaʁtn̩"
+  },
+  "ipa": "ˈvaʁtn̩ aʊ̯f",
+  "src": "composed from the card's own head-word IPA and the card auf, as rechnen mit + D is"
+ },
+ {
+  "id": "voc:C1:angewiesen sein auf",
+  "expect": {
+   "ipa": "ˈanɡəviːzn̩"
+  },
+  "ipa": "ˈanɡəviːzn̩ zaɪ̯n aʊ̯f",
+  "src": "composed from the card's own head-word IPA and the cards sein and auf, as rechnen mit + D is"
+ },
+ {
+  "id": "voc:C1:ausrichten auf",
+  "expect": {
+   "ipa": "ˈaʊ̯sʁɪçtn̩"
+  },
+  "ipa": "ˈaʊ̯sʁɪçtn̩ aʊ̯f",
+  "src": "composed from the card's own head-word IPA and the card auf, as rechnen mit + D is"
+ }
+]

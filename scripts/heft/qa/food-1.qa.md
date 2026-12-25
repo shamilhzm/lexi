@@ -12,7 +12,7 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | der Apfel | apple · der Apfel | ✓ | 1 | die Tomate ✓ sure | brick 91% | 799 |
+| ✓ | der Apfel | apple · der Apfel | ✓ | 1 | die Kirsche ✓ sure; die Tomate ✓ sure | brick 91% | 799 |
 | ✓ | die Banane | banana · die Banane | ✓ | 1 | – | ochre 84% | 1231 |
 | ✓ | die Orange | orange · die Orange | ✓ | 1 | – | coral 88% | 1178 |
 | ✓ | die Birne | pear · die Birne | ✓ | 1 | – | leaf 88% | 974 |
@@ -29,14 +29,14 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Käse | cheese · der Käse | ✓ | 1 | – | ochre 88% | 1226 |
 | ✓ | das Ei | egg · das Ei | ✓ | 1 | – | camel 60% | 1212 |
 | ✓ | die Butter | butter · die Butter | ✓ | 1 | – | sky 54% | 1653 |
-| ✓ | die Wurst | sausage · die Wurst | ✓ | 1 | grillen ✓ sure | camel 75% | 1035 |
+| ✓ | die Wurst | sausage · die Wurst | ✓ | 1 | das Würstchen ✓ fairly sure; das Würstchen ✓ fairly sure; grillen ✓ sure | camel 75% | 1035 |
 | ✓ | der Schinken | ham · der Schinken | ✓ | 1 | das Fleisch ✓ fairly sure | brick 61% | 1565 |
-| ✓ | das Fleisch | meat · das Fleisch | ✓ | 1 | der Schinken ✓ fairly sure; das Hähnchen ✓ sure | brick 56% | 1348 |
+| ✓ | das Fleisch | meat · das Fleisch | ✓ | 1 | das Steak ✓ sure; der Schinken ✓ fairly sure; das Hähnchen ✓ sure | brick 56% | 1348 |
 | ✓ | der Fisch | fish · der Fisch | ✓ | 1 | – | graphite 53% | 1621 |
 | ✓ | der Reis | rice · der Reis | ✓ | 1 | – | coral 70% | 1746 |
 | ✓ | die Nudel | pasta · die Nudeln | ✓ | 1 | – | sky 60% | 3302 |
-| ✓ | der Zucker | sugar · der Zucker | ✓ | 1 | das Salz ✓ sure | coral 78% | 2065 |
-| ✓ | das Salz | salt · das Salz | ✓ | 1 | der Zucker ✓ sure | graphite 67% | 1391 |
+| ✓ | der Zucker | sugar · der Zucker | ✓ | 1 | das Mehl ✓ sure; das Salz ✓ sure | coral 78% | 2065 |
+| ✓ | das Salz | salt · das Salz | ✓ | 1 | der Pfeffer ✓ sure; der Zucker ✓ sure | graphite 67% | 1391 |
 | ✓ | das Öl | olive oil · das Olivenöl | ✓ | 1 | – | ochre 75% | 1431 |
 
 ## Changed at the taste test, before the blind test

@@ -12,13 +12,13 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | essen | eat · essen | – | 1 | trinken ✓ sure; kochen ✓ sure; die Suppe ✓ sure | sky 75% | 2596 |
+| ✓ | essen | eat · essen | – | 1 | fressen ✓ sure; trinken ✓ sure; kochen ✓ sure; die Suppe ✓ sure | sky 75% | 2596 |
 | ✓ | arbeiten | work · arbeiten | – | 1 | der Laptop ✓ sure; das Büro ✓ sure; lernen ✓ fairly sure | camel 47% | 2157 |
 | ✓ | lernen | study · lernen | – | 1 | arbeiten ✓ fairly sure; lesen ✓ fairly sure; der Schüler ✓ fairly sure; die Prüfung ✓ fairly sure | leaf 45% | 2321 |
-| ✓ | schreiben | write · schreiben | – | 1 | der Kugelschreiber ✓ sure; der Brief ✓ sure; das Heft ✓ sure; das Heft ✓ sure | coral 57% | 3348 |
+| ✓ | schreiben | write · schreiben | – | 1 | die Unterschrift ✓ sure; der Kugelschreiber ✓ sure; der Brief ✓ sure; das Heft ✓ sure; das Heft ✓ sure | coral 57% | 3348 |
 | ✓ | sitzen | sit · sitzen | – | 1 | der Stuhl ✓ sure; liegen ✓ sure | brown 48% | 1823 |
 | ✓ | liegen | lie · liegen | – | 1 | schlafen ✓ fairly sure; sitzen ✓ sure | coral 49% | 1520 |
-| ✓ | aufstehen | stand up · aufstehen | – | 2 | schlafen ✓ sure; das Bett ✓ sure | sky 51% | 2192 |
+| ✓ | aufstehen | stand up · aufstehen | – | 2 | aufwachen ✓ sure; schlafen ✓ sure; das Bett ✓ sure | sky 51% | 2192 |
 | ✓ | hören | listen · hören | – | 1 | telefonieren ✓ fairly sure; die Musik ✓ sure | leaf 54% | 2203 |
 | ✓ | riechen | smell · riechen | – | 1 | die Blume ✓ sure | leaf 55% | 2343 |
 | ✓ | suchen | search · suchen | – | 1 | – | coral 50% | 1772 |

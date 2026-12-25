@@ -1,0 +1,422 @@
+{
+ "_about": "The blind testers' replies, verbatim, by round. Each tester was a fresh general-purpose subagent (its model is named on the round) that opened only the hash-named 480 px PNGs it was given (white ground, no caption). A single tester gave for each the English word (en), up to two alternatives (alt) and the German word with its article (de); a pair tester was told the two words and said which picture showed which. Scoring is scripts/heft/qa.ts against a2-kitchen-1.accept.json, fixed before the first round. `key` maps every hash ever tested to its card; a hash is the first 10 hex digits of the SHA-256 of the stored markup.",
+ "key": {
+  "04aaeefabc": "voc:A2:die Waage",
+  "06e5743a3d": "voc:A2:das Feuerzeug",
+  "081d0441ee": "voc:A2:der Rauch",
+  "09b7a78f5a": "voc:A2:die Pfanne",
+  "140099b2aa": "voc:A2:das Geschirr",
+  "159e404f4c": "voc:A1:der Teller",
+  "1887b28241": "voc:A1:das Buch",
+  "1c67d8fdf8": "voc:A2:das Kochbuch",
+  "1d4d1a1ad5": "voc:A2:die Soße",
+  "1ea2fd8538": "voc:A1:kochen",
+  "2078c5eb3a": "voc:A2:der Karton",
+  "2ad77ae253": "voc:A2:wiegen",
+  "3e6138a8c2": "voc:A2:braten",
+  "430f48c914": "voc:A2:der Pfeffer",
+  "432dfe7822": "voc:A2:backen",
+  "51e1179aa0": "voc:A2:die Kiste",
+  "6865266c7e": "voc:A2:die Kanne",
+  "6b36ee498b": "voc:A2:probieren",
+  "762fc6d01d": "voc:A1:der Waschkorb",
+  "8092bd64c2": "voc:A1:die Schachtel",
+  "8f30822303": "voc:A2:das Mehl",
+  "93d289b6d2": "voc:A2:der Topf",
+  "9fa61fb683": "voc:A2:schneiden",
+  "a01e729ce5": "voc:A2:das Kochbuch",
+  "a33736221d": "voc:A2:die Zutat",
+  "a431125c54": "voc:A2:die Schüssel",
+  "bf9567328b": "voc:A2:das Schneidebrett",
+  "c0ddf477d0": "voc:A1:der Zucker",
+  "c7a14b1230": "voc:A2:der Korb",
+  "d43e4fb463": "voc:A2:der Deckel",
+  "d8d6541b3a": "voc:A1:das Salz",
+  "f69023512e": "voc:A2:der Senf"
+ },
+ "rounds": [
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b1",
+   "model": "sonnet",
+   "replies": {
+    "04aaeefabc": {
+     "en": "kitchen scale",
+     "alt": [
+      "scales",
+      "to weigh"
+     ],
+     "de": "die Küchenwaage"
+    },
+    "09b7a78f5a": {
+     "en": "frying pan",
+     "alt": [
+      "pan",
+      "skillet"
+     ],
+     "de": "die Pfanne"
+    },
+    "1d4d1a1ad5": {
+     "en": "sauce",
+     "alt": [
+      "gravy",
+      "to pour"
+     ],
+     "de": "die Soße"
+    },
+    "430f48c914": {
+     "en": "pepper",
+     "alt": [
+      "pepper mill",
+      "peppercorns"
+     ],
+     "de": "der Pfeffer"
+    },
+    "51e1179aa0": {
+     "en": "crate",
+     "alt": [
+      "wooden box",
+      "box"
+     ],
+     "de": "die Kiste"
+    },
+    "8f30822303": {
+     "en": "flour",
+     "alt": [
+      "grain",
+      "wheat flour"
+     ],
+     "de": "das Mehl"
+    },
+    "a33736221d": {
+     "en": "ingredients",
+     "alt": [
+      "to bake",
+      "baking"
+     ],
+     "de": "die Zutaten"
+    },
+    "bf9567328b": {
+     "en": "cutting board",
+     "alt": [
+      "chopping board",
+      "board"
+     ],
+     "de": "das Schneidebrett"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b2",
+   "model": "sonnet",
+   "replies": {
+    "06e5743a3d": {
+     "en": "lighter",
+     "alt": [
+      "cigarette lighter",
+      "flame"
+     ],
+     "de": "das Feuerzeug"
+    },
+    "140099b2aa": {
+     "en": "dishes",
+     "alt": [
+      "crockery",
+      "tableware"
+     ],
+     "de": "das Geschirr"
+    },
+    "2078c5eb3a": {
+     "en": "box",
+     "alt": [
+      "cardboard box",
+      "carton"
+     ],
+     "de": "der Karton"
+    },
+    "3e6138a8c2": {
+     "en": "to fry",
+     "alt": [
+      "frying pan",
+      "to roast"
+     ],
+     "de": "braten"
+    },
+    "6865266c7e": {
+     "en": "teapot",
+     "alt": [
+      "pot",
+      "coffee pot"
+     ],
+     "de": "die Teekanne"
+    },
+    "93d289b6d2": {
+     "en": "pot",
+     "alt": [
+      "cooking pot",
+      "saucepan"
+     ],
+     "de": "der Topf"
+    },
+    "a431125c54": {
+     "en": "bowl",
+     "alt": [
+      "dish",
+      "cereal bowl"
+     ],
+     "de": "die Schüssel"
+    },
+    "f69023512e": {
+     "en": "mustard",
+     "alt": [
+      "sausage with mustard",
+      "sausage"
+     ],
+     "de": "der Senf"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r1-b3",
+   "model": "sonnet",
+   "replies": {
+    "081d0441ee": {
+     "en": "smoke",
+     "alt": [
+      "chimney",
+      "steam"
+     ],
+     "de": "der Rauch"
+    },
+    "1c67d8fdf8": {
+     "en": "recipe",
+     "alt": [
+      "cookbook",
+      "recipe book"
+     ],
+     "de": "das Rezept"
+    },
+    "2ad77ae253": {
+     "en": "to weigh oneself",
+     "alt": [
+      "scales",
+      "weight"
+     ],
+     "de": "sich wiegen"
+    },
+    "432dfe7822": {
+     "en": "to bake",
+     "alt": [
+      "oven",
+      "baker"
+     ],
+     "de": "backen"
+    },
+    "6b36ee498b": {
+     "en": "to taste",
+     "alt": [
+      "to try",
+      "to cook"
+     ],
+     "de": "probieren"
+    },
+    "9fa61fb683": {
+     "en": "to cut",
+     "alt": [
+      "to slice",
+      "cucumber"
+     ],
+     "de": "schneiden"
+    },
+    "c7a14b1230": {
+     "en": "basket",
+     "alt": [
+      "shopping basket"
+     ],
+     "de": "der Korb"
+    },
+    "d43e4fb463": {
+     "en": "lid",
+     "alt": [
+      "pot",
+      "pot lid"
+     ],
+     "de": "der Deckel"
+    }
+   }
+  },
+  {
+   "round": 1,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r1-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "09b7a78f5a",
+     "B": "3e6138a8c2",
+     "reply": {
+      "A": "frying pan (die Pfanne)",
+      "B": "to fry, to roast (braten)",
+      "confidence": "sure",
+      "why": "A is an empty pan, while B shows sausages and an egg sizzling over flames."
+     }
+    },
+    "p2": {
+     "A": "93d289b6d2",
+     "B": "d43e4fb463",
+     "reply": {
+      "A": "pot (der Topf)",
+      "B": "lid (der Deckel)",
+      "confidence": "sure",
+      "why": "A is a plain open pot, while B highlights a coloured lid lifted off an uncoloured pot."
+     }
+    },
+    "p3": {
+     "A": "9fa61fb683",
+     "B": "bf9567328b",
+     "reply": {
+      "A": "to cut (schneiden)",
+      "B": "chopping board (das Schneidebrett)",
+      "confidence": "sure",
+      "why": "A shows hands slicing a cucumber with a knife, while B is just the board."
+     }
+    },
+    "p4": {
+     "A": "04aaeefabc",
+     "B": "2ad77ae253",
+     "reply": {
+      "A": "scales; Libra (die Waage)",
+      "B": "to weigh (wiegen)",
+      "confidence": "sure",
+      "why": "A is the device alone, while B shows a person weighing themselves."
+     }
+    },
+    "p5": {
+     "A": "2078c5eb3a",
+     "B": "51e1179aa0",
+     "reply": {
+      "A": "carton (der Karton)",
+      "B": "chest, box (die Kiste)",
+      "confidence": "sure",
+      "why": "A is a corrugated cardboard box, while B is a wooden slatted crate."
+     }
+    },
+    "p6": {
+     "A": "2078c5eb3a",
+     "B": "8092bd64c2",
+     "reply": {
+      "A": "carton (der Karton)",
+      "B": "box (die Schachtel)",
+      "confidence": "fairly sure",
+      "why": "A is a large shipping carton with flaps and tape, while B is a small box with a hinged lid."
+     }
+    },
+    "p7": {
+     "A": "762fc6d01d",
+     "B": "c7a14b1230",
+     "reply": {
+      "A": "laundry basket (der Waschkorb)",
+      "B": "basket; rejection (der Korb)",
+      "confidence": "sure",
+      "why": "A holds clothes, while B is a plain basket with a handle."
+     }
+    },
+    "p8": {
+     "A": "430f48c914",
+     "B": "d8d6541b3a",
+     "reply": {
+      "A": "pepper (der Pfeffer)",
+      "B": "salt (das Salz)",
+      "confidence": "sure",
+      "why": "A is a pepper mill with peppercorns, and B is a salt shaker with white grains."
+     }
+    },
+    "p9": {
+     "A": "8f30822303",
+     "B": "c0ddf477d0",
+     "reply": {
+      "A": "flour (das Mehl)",
+      "B": "sugar (der Zucker)",
+      "confidence": "sure",
+      "why": "A is a bag marked with a wheat ear, and B shows sugar cubes."
+     }
+    },
+    "p10": {
+     "A": "1ea2fd8538",
+     "B": "6b36ee498b",
+     "reply": {
+      "A": "to cook (kochen)",
+      "B": "to try (probieren)",
+      "confidence": "sure",
+      "why": "A shows someone stirring a pot on a stove, while B shows someone tasting from a spoon."
+     }
+    },
+    "p11": {
+     "A": "140099b2aa",
+     "B": "159e404f4c",
+     "reply": {
+      "A": "crockery, dishes (das Geschirr)",
+      "B": "plate (der Teller)",
+      "confidence": "sure",
+      "why": "A is a set of plates, bowls and cups, while B is a single plate."
+     }
+    },
+    "p12": {
+     "A": "1887b28241",
+     "B": "1c67d8fdf8",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "cookbook (das Kochbuch)",
+      "confidence": "sure",
+      "why": "A is a plain closed book, while B is open to a cake and recipe lines."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "a01e729ce5": {
+     "en": "cookbook",
+     "alt": [
+      "recipe book",
+      "cooking"
+     ],
+     "de": "das Kochbuch"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "1887b28241",
+     "B": "a01e729ce5",
+     "reply": {
+      "A": "book (das Buch)",
+      "B": "cookbook (das Kochbuch)",
+      "confidence": "sure",
+      "why": "A is a plain closed book with a bookmark, while B has a chef's hat, whisk, spoon and bowl."
+     }
+    }
+   }
+  }
+ ]
+}

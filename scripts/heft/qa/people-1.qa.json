@@ -418,6 +418,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Puppe",
+     "round": 1,
+     "sha": "ec252df31b",
+     "withSha": "6e5ddf9ad8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stitched, patched figure sitting with legs splayed, while B is a child standing with a balloon."
+    },
+    {
      "with": "voc:A1:der Junge",
      "round": 1,
      "sha": "ec252df31b",
@@ -608,6 +617,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Kinderwagen",
+     "round": 1,
+     "sha": "2e592b365e",
+     "withSha": "06e134517b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pram, while B is a baby sitting with a rattle."
+    },
     {
      "with": "voc:A1:die Mutter",
      "round": 1,

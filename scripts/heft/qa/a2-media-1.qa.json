@@ -1,0 +1,766 @@
+{
+ "chunk": "a2-media-1",
+ "words": {
+  "voc:A2:der Bildschirm": {
+   "status": "passed",
+   "sha": "9d159cf2d4",
+   "bytes": 1134,
+   "pencil": "graphite",
+   "share": 0.59,
+   "tries": [
+    {
+     "sha": "9d159cf2d4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "screen",
+     "alt": [
+      "monitor",
+      "computer"
+     ],
+     "de": "der Bildschirm",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Computer",
+     "round": 1,
+     "sha": "9d159cf2d4",
+     "withSha": "2bea87cbae",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A includes a keyboard and mouse, while B is only a monitor."
+    },
+    {
+     "with": "voc:A1:der Fernseher",
+     "round": 1,
+     "sha": "9d159cf2d4",
+     "withSha": "ca46be3c91",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a monitor with a cursor, while B stands on a TV cabinet."
+    }
+   ]
+  },
+  "voc:A2:herunterladen": {
+   "status": "passed",
+   "sha": "5e908e61db",
+   "bytes": 710,
+   "pencil": "sky",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "5e908e61db",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "download",
+     "alt": [
+      "to download",
+      "cloud download"
+     ],
+     "de": "herunterladen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Chat": {
+   "status": "passed",
+   "sha": "c41d00beb1",
+   "bytes": 2042,
+   "pencil": "graphite",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "c41d00beb1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "chat",
+     "alt": [
+      "text message",
+      "messaging"
+     ],
+     "de": "der Chat",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Sprachnachricht",
+     "round": 1,
+     "sha": "c41d00beb1",
+     "withSha": "70884d8df9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a waveform and microphone, while B shows a back-and-forth of text bubbles."
+    }
+   ]
+  },
+  "voc:A2:die Sprachnachricht": {
+   "status": "passed",
+   "sha": "70884d8df9",
+   "bytes": 1258,
+   "pencil": "leaf",
+   "share": 0.92,
+   "tries": [
+    {
+     "sha": "70884d8df9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "voice message",
+     "alt": [
+      "audio message",
+      "recording"
+     ],
+     "de": "die Sprachnachricht",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Chat",
+     "round": 1,
+     "sha": "70884d8df9",
+     "withSha": "c41d00beb1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a waveform and microphone, while B shows a back-and-forth of text bubbles."
+    }
+   ]
+  },
+  "voc:A2:das Passwort": {
+   "status": "passed",
+   "sha": "4fdb8dc22e",
+   "bytes": 1109,
+   "pencil": "ochre",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "4fdb8dc22e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "password",
+     "alt": [
+      "lock",
+      "security"
+     ],
+     "de": "das Passwort",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das WLAN": {
+   "status": "passed",
+   "sha": "00ed4405ee",
+   "bytes": 1252,
+   "pencil": "sky",
+   "share": 0.69,
+   "tries": [
+    {
+     "sha": "00ed4405ee",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Wi-Fi",
+     "alt": [
+      "router",
+      "wireless internet"
+     ],
+     "de": "das WLAN",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die App": {
+   "status": "passed",
+   "sha": "588cd26a37",
+   "bytes": 2014,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "588cd26a37",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "app",
+     "alt": [
+      "apps",
+      "icons"
+     ],
+     "de": "die App",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Handy",
+     "round": 1,
+     "sha": "588cd26a37",
+     "withSha": "bdddcc0ff9",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows app icons alone, while B shows a whole phone."
+    }
+   ]
+  },
+  "voc:A2:die Webseite": {
+   "status": "passed",
+   "sha": "2de0ab3072",
+   "bytes": 2957,
+   "pencil": "sky",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "2de0ab3072",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "website",
+     "alt": [
+      "web page",
+      "browser"
+     ],
+     "de": "die Webseite",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Video",
+     "round": 1,
+     "sha": "2de0ab3072",
+     "withSha": "14b6bf8b5c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a play button and progress bar, while B has a browser address bar."
+    }
+   ]
+  },
+  "voc:A2:das E-Book": {
+   "status": "passed",
+   "sha": "fcad0072fd",
+   "bytes": 2342,
+   "pencil": "graphite",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "fcad0072fd",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "e-book",
+     "alt": [
+      "e-reader",
+      "tablet"
+     ],
+     "de": "das E-Book",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Tablet",
+     "round": 1,
+     "sha": "fcad0072fd",
+     "withSha": "8066566301",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a book on a screen, while A is just the device."
+    }
+   ]
+  },
+  "voc:A2:das Video": {
+   "status": "passed",
+   "sha": "14b6bf8b5c",
+   "bytes": 792,
+   "pencil": "sky",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "14b6bf8b5c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "video",
+     "alt": [
+      "video player",
+      "to play"
+     ],
+     "de": "das Video",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Webseite",
+     "round": 1,
+     "sha": "14b6bf8b5c",
+     "withSha": "2de0ab3072",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a play button and progress bar, while B has a browser address bar."
+    }
+   ]
+  },
+  "voc:A2:die Grafik": {
+   "status": "passed",
+   "sha": "dfa8f543f2",
+   "bytes": 678,
+   "pencil": "leaf",
+   "share": 0.66,
+   "tries": [
+    {
+     "sha": "dfa8f543f2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "chart",
+     "alt": [
+      "graph",
+      "statistics"
+     ],
+     "de": "das Diagramm",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Tabelle": {
+   "status": "passed",
+   "sha": "7698c4bc98",
+   "bytes": 1046,
+   "pencil": "ochre",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "7698c4bc98",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "table",
+     "alt": [
+      "chart",
+      "overview"
+     ],
+     "de": "die Tabelle",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kalender",
+     "round": 1,
+     "sha": "7698c4bc98",
+     "withSha": "55078e7f1d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a hanging sheet of days, while B has row and column headers."
+    }
+   ]
+  },
+  "voc:A2:der Comic": {
+   "status": "passed",
+   "sha": "866b38a7cc",
+   "bytes": 2096,
+   "pencil": "sky",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "866b38a7cc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "comic",
+     "alt": [
+      "comic book",
+      "comic strip"
+     ],
+     "de": "der Comic",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Zeitschrift": {
+   "status": "passed",
+   "sha": "e6684e4b8a",
+   "bytes": 2299,
+   "pencil": "coral",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "e6684e4b8a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "magazine",
+     "alt": [
+      "journal",
+      "issue"
+     ],
+     "de": "die Zeitschrift",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Zeitung",
+     "round": 1,
+     "sha": "e6684e4b8a",
+     "withSha": "a063c3dd0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has columns and headlines, while B has a glossy cover with a portrait."
+    }
+   ]
+  },
+  "voc:A2:das Notizbuch": {
+   "status": "passed",
+   "sha": "23aa04ad0f",
+   "bytes": 2421,
+   "pencil": "leaf",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "23aa04ad0f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "notebook",
+     "alt": [
+      "exercise book",
+      "notepad"
+     ],
+     "de": "das Notizbuch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Tagebuch",
+     "round": 1,
+     "sha": "23aa04ad0f",
+     "withSha": "995966d370",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a lock, key and heart, which mark a diary."
+    },
+    {
+     "with": "voc:A1:das Heft",
+     "round": 1,
+     "sha": "23aa04ad0f",
+     "withSha": "ef3170428a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows thin school exercise books with squared paper, while A is a spiral notebook."
+    }
+   ]
+  },
+  "voc:A2:das Tagebuch": {
+   "status": "passed",
+   "sha": "995966d370",
+   "bytes": 2033,
+   "pencil": "brick",
+   "share": 0.81,
+   "tries": [
+    {
+     "sha": "995966d370",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "diary",
+     "alt": [
+      "journal",
+      "secret"
+     ],
+     "de": "das Tagebuch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Notizbuch",
+     "round": 1,
+     "sha": "995966d370",
+     "withSha": "23aa04ad0f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a lock, key and heart, which mark a diary."
+    }
+   ]
+  },
+  "voc:A2:der Füller": {
+   "status": "passed",
+   "sha": "02080c4cd2",
+   "bytes": 1432,
+   "pencil": "coral",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "02080c4cd2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fountain pen",
+     "alt": [
+      "pen",
+      "ink pen"
+     ],
+     "de": "der Füller",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Kugelschreiber",
+     "round": 1,
+     "sha": "02080c4cd2",
+     "withSha": "00ca16aeca",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a nib and cap, while A has a click button."
+    }
+   ]
+  },
+  "voc:A2:das Blatt": {
+   "status": "passed",
+   "sha": "5decfdd993",
+   "bytes": 549,
+   "pencil": "leaf",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "5decfdd993",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "leaf",
+     "alt": [
+      "foliage"
+     ],
+     "de": "das Blatt",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Zettel": {
+   "status": "passed",
+   "sha": "e509ba17b0",
+   "bytes": 1623,
+   "pencil": "graphite",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "e509ba17b0",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "note",
+     "alt": [
+      "slip of paper",
+      "memo"
+     ],
+     "de": "der Zettel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Papier",
+     "round": 1,
+     "sha": "e509ba17b0",
+     "withSha": "0a47ee81be",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stack of blank sheets, while B is a torn, taped scrap with writing."
+    }
+   ]
+  },
+  "voc:A2:der Umschlag": {
+   "status": "passed",
+   "sha": "8379b7acc8",
+   "bytes": 618,
+   "pencil": "camel",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "8379b7acc8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "envelope",
+     "alt": [
+      "letter",
+      "mail"
+     ],
+     "de": "der Briefumschlag",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Brief",
+     "round": 1,
+     "sha": "8379b7acc8",
+     "withSha": "540fef6d66",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows a written sheet coming out, while B shows an envelope with no writing."
+    }
+   ]
+  },
+  "voc:A2:das Paket": {
+   "status": "passed",
+   "sha": "3c31e046d3",
+   "bytes": 1054,
+   "pencil": "camel",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "3c31e046d3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "parcel",
+     "alt": [
+      "package",
+      "packet"
+     ],
+     "de": "das Paket",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Geschenk",
+     "round": 1,
+     "sha": "3c31e046d3",
+     "withSha": "0da10684f3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is wrapped with a bow, while B has string and an address label."
+    },
+    {
+     "with": "voc:A2:der Karton",
+     "round": 1,
+     "sha": "3c31e046d3",
+     "withSha": "2078c5eb3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty open cardboard box, while B is tied and addressed for posting."
+    }
+   ]
+  },
+  "voc:A2:die Paketstation": {
+   "status": "passed",
+   "sha": "7fceb97f69",
+   "bytes": 1217,
+   "pencil": "graphite",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "7fceb97f69",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "parcel locker",
+     "alt": [
+      "packing station",
+      "lockers"
+     ],
+     "de": "die Packstation",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Aufkleber": {
+   "status": "passed",
+   "sha": "33d5e23970",
+   "bytes": 1878,
+   "pencil": "sky",
+   "share": 0.67,
+   "tries": [
+    {
+     "sha": "33d5e23970",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sticker",
+     "alt": [
+      "sticker sheet",
+      "label"
+     ],
+     "de": "der Aufkleber",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Unterschrift": {
+   "status": "passed",
+   "sha": "27cd7a76fc",
+   "bytes": 1893,
+   "pencil": "sky",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "27cd7a76fc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "signature",
+     "alt": [
+      "to sign",
+      "autograph"
+     ],
+     "de": "die Unterschrift",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:schreiben",
+     "round": 1,
+     "sha": "27cd7a76fc",
+     "withSha": "bb40975795",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a large signature on a line, while B shows a hand writing rows of script."
+    }
+   ]
+  },
+  "voc:A2:markieren": {
+   "status": "passed",
+   "sha": "919b2fe9d9",
+   "bytes": 3633,
+   "pencil": "coral",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "919b2fe9d9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to highlight",
+     "alt": [
+      "highlighter",
+      "to mark"
+     ],
+     "de": "markieren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

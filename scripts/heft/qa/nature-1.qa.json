@@ -87,6 +87,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Sonnenuntergang",
+     "round": 1,
+     "sha": "7e9c94f701",
+     "withSha": "200dcaf624",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the sun half sunk into the sea under an orange sky, while B is just the sun."
+    },
+    {
      "with": "voc:A1:der Sommer",
      "round": 1,
      "sha": "7e9c94f701",
@@ -266,6 +275,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:die Wolke",
+     "round": 1,
+     "sha": "61e99d82cb",
+     "withSha": "8b076d013e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a wide blue expanse with small clouds and birds, while B is one cloud alone."
+    },
+    {
      "with": "voc:A1:die Nacht",
      "round": 4,
      "sha": "61e99d82cb",
@@ -306,6 +324,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A shows an umbrella with drops around it; B is a rain cloud with falling drops and puddles."
+    },
+    {
+     "with": "voc:A2:das Gewitter",
+     "round": 1,
+     "sha": "8180a241b5",
+     "withSha": "f924132109",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a lightning bolt and A has only raindrops and puddles."
     },
     {
      "with": "voc:A1:das Wetter",
@@ -367,6 +394,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Hagel",
+     "round": 1,
+     "sha": "1024c55f8f",
+     "withSha": "cb171c366f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has snowflakes and a snowdrift, while B has round pellets bouncing off the ground."
+    },
+    {
      "with": "voc:A1:der Winter",
      "round": 1,
      "sha": "80d8c5c7bc",
@@ -426,6 +462,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Sturm",
+     "round": 1,
+     "sha": "3983079b0c",
+     "withSha": "470015d324",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a bent tree and a blown-out umbrella, while A shows only gusts carrying a few leaves."
+    },
     {
      "with": "voc:A1:der Herbst",
      "round": 1,

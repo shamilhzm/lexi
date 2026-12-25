@@ -1,0 +1,743 @@
+{
+ "chunk": "a2-feste-1",
+ "words": {
+  "voc:A2:der Advent": {
+   "status": "skipped",
+   "skip": {
+    "code": "TIME",
+    "why": "A season; its picture is the wreath, der Adventskranz."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A2:die Bombe": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "A weapon; a playful one is the wrong tone for a learner who has met a real one (PICTOGRAMS Part I, SENSITIVE)."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A2:der Weihnachtsmann": {
+   "status": "passed",
+   "sha": "005ee578d2",
+   "bytes": 3309,
+   "pencil": "brick",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "005ee578d2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Santa Claus",
+     "alt": [
+      "Father Christmas",
+      "St. Nicholas"
+     ],
+     "de": "der Weihnachtsmann",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Weihnachtsbaum": {
+   "status": "passed",
+   "sha": "6f25aa30fb",
+   "bytes": 4352,
+   "pencil": "leaf",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "1d20d56f00",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Christmas",
+     "alt": [
+      "Christmas tree"
+     ],
+     "de": "das Weihnachten",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "6f25aa30fb",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "Christmas tree",
+     "alt": [
+      "Christmas",
+      "fir tree"
+     ],
+     "de": "der Weihnachtsbaum",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Tannenbaum",
+     "round": 1,
+     "sha": "1d20d56f00",
+     "withSha": "2aaa134fc8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is decorated with a star, candles and presents, while B shows plain firs with cones."
+    },
+    {
+     "with": "voc:A2:schmücken",
+     "round": 1,
+     "sha": "1d20d56f00",
+     "withSha": "c777b3927e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows someone hanging baubles on a tree, while A is the finished tree."
+    },
+    {
+     "with": "voc:A2:der Tannenbaum",
+     "round": 2,
+     "sha": "6f25aa30fb",
+     "withSha": "2aaa134fc8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows plain firs with cones, while B shows a tree with a star, candles and baubles on a stand."
+    },
+    {
+     "with": "voc:A2:schmücken",
+     "round": 2,
+     "sha": "6f25aa30fb",
+     "withSha": "c777b3927e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the finished decorated tree, while B shows a person hanging baubles on a tree."
+    }
+   ]
+  },
+  "voc:A2:der Tannenbaum": {
+   "status": "passed",
+   "sha": "2aaa134fc8",
+   "bytes": 3551,
+   "pencil": "leaf",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "2aaa134fc8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fir tree",
+     "alt": [
+      "conifer",
+      "forest"
+     ],
+     "de": "die Tanne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Weihnachtsbaum",
+     "round": 1,
+     "sha": "2aaa134fc8",
+     "withSha": "1d20d56f00",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is decorated with a star, candles and presents, while B shows plain firs with cones."
+    },
+    {
+     "with": "voc:A2:der Weihnachtsbaum",
+     "round": 2,
+     "sha": "2aaa134fc8",
+     "withSha": "6f25aa30fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows plain firs with cones, while B shows a tree with a star, candles and baubles on a stand."
+    }
+   ]
+  },
+  "voc:A2:schmücken": {
+   "status": "passed",
+   "sha": "c777b3927e",
+   "bytes": 3361,
+   "pencil": "leaf",
+   "share": 0.61,
+   "tries": [
+    {
+     "sha": "c777b3927e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to decorate",
+     "alt": [
+      "decorating the Christmas tree",
+      "to hang up"
+     ],
+     "de": "schmücken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Weihnachtsbaum",
+     "round": 1,
+     "sha": "c777b3927e",
+     "withSha": "1d20d56f00",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows someone hanging baubles on a tree, while A is the finished tree."
+    },
+    {
+     "with": "voc:A2:der Weihnachtsbaum",
+     "round": 2,
+     "sha": "c777b3927e",
+     "withSha": "6f25aa30fb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows the finished decorated tree, while B shows a person hanging baubles on a tree."
+    }
+   ]
+  },
+  "voc:A2:der Osterhase": {
+   "status": "passed",
+   "sha": "e597a3d27a",
+   "bytes": 3863,
+   "pencil": "camel",
+   "share": 0.83,
+   "tries": [
+    {
+     "sha": "e597a3d27a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Easter bunny",
+     "alt": [
+      "Easter"
+     ],
+     "de": "der Osterhase",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Kaninchen",
+     "round": 1,
+     "sha": "e597a3d27a",
+     "withSha": "b23632154c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B carries a basket of painted eggs, while A is an ordinary rabbit with a carrot."
+    }
+   ]
+  },
+  "voc:A2:Ostern": {
+   "status": "passed",
+   "sha": "9885a2609b",
+   "bytes": 4377,
+   "pencil": "sky",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "9885a2609b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Easter",
+     "alt": [
+      "Easter eggs",
+      "Easter decoration"
+     ],
+     "de": "Ostern",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Nest",
+     "round": 1,
+     "sha": "9885a2609b",
+     "withSha": "dc85c22448",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows decorated eggs hung on branches, while B is a bird's nest on a branch."
+    }
+   ]
+  },
+  "voc:A2:das Feuerwerk": {
+   "status": "passed",
+   "sha": "1ac1eaa544",
+   "bytes": 3567,
+   "pencil": "coral",
+   "share": 0.46,
+   "tries": [
+    {
+     "sha": "1ac1eaa544",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fireworks",
+     "alt": [
+      "New Year's Eve",
+      "firework display"
+     ],
+     "de": "das Feuerwerk",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Dekoration": {
+   "status": "passed",
+   "sha": "6340ccd824",
+   "bytes": 7165,
+   "pencil": "coral",
+   "share": 0.38,
+   "tries": [
+    {
+     "sha": "6340ccd824",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "decoration",
+     "alt": [
+      "paper lanterns",
+      "party"
+     ],
+     "de": "die Dekoration",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Party",
+     "round": 1,
+     "sha": "6340ccd824",
+     "withSha": "97db09ad64",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A shows only hanging lanterns and paper chains, while B has balloons, bunting and confetti suggesting a party."
+    }
+   ]
+  },
+  "voc:A2:der Luftballon": {
+   "status": "passed",
+   "sha": "7a71e2d013",
+   "bytes": 1306,
+   "pencil": "coral",
+   "share": 0.96,
+   "tries": [
+    {
+     "sha": "7a71e2d013",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "balloon",
+     "alt": [
+      "to hold"
+     ],
+     "de": "der Luftballon",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:schenken": {
+   "status": "passed",
+   "sha": "4be3a91862",
+   "bytes": 4528,
+   "pencil": "sky",
+   "share": 0.49,
+   "tries": [
+    {
+     "sha": "4be3a91862",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to give a present",
+     "alt": [
+      "gift",
+      "present"
+     ],
+     "de": "schenken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Geschenk",
+     "round": 1,
+     "sha": "4be3a91862",
+     "withSha": "0da10684f3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows one person handing a present to another, while A is just the present."
+    }
+   ]
+  },
+  "voc:A2:der Zirkus": {
+   "status": "passed",
+   "sha": "08444f475d",
+   "bytes": 1956,
+   "pencil": "ochre",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "08444f475d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "circus",
+     "alt": [
+      "circus tent",
+      "marquee"
+     ],
+     "de": "der Zirkus",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Schaukel": {
+   "status": "passed",
+   "sha": "fa524593fb",
+   "bytes": 1791,
+   "pencil": "brown",
+   "share": 0.56,
+   "tries": [
+    {
+     "sha": "fa524593fb",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "swing",
+     "alt": [
+      "to swing",
+      "rope swing"
+     ],
+     "de": "die Schaukel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Spielplatz",
+     "round": 1,
+     "sha": "fa524593fb",
+     "withSha": "d1262deccf",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a slide, sandpit and swing together, while B shows a single swing."
+    }
+   ]
+  },
+  "voc:A2:das Märchen": {
+   "status": "passed",
+   "sha": "a1bea1c38a",
+   "bytes": 2614,
+   "pencil": "brown",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "a1bea1c38a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "fairy tale",
+     "alt": [
+      "story",
+      "storybook"
+     ],
+     "de": "das Märchen",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Buch",
+     "round": 1,
+     "sha": "a1bea1c38a",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a castle, moon and stars rising from an open book, while A is a plain book."
+    }
+   ]
+  },
+  "voc:A2:die Hexe": {
+   "status": "passed",
+   "sha": "9c518e8b7a",
+   "bytes": 4158,
+   "pencil": "ochre",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "9c518e8b7a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "witch",
+     "alt": [
+      "broom ride",
+      "sorceress"
+     ],
+     "de": "die Hexe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Prinzessin": {
+   "status": "passed",
+   "sha": "d475461b1e",
+   "bytes": 4239,
+   "pencil": "ochre",
+   "share": 0.47,
+   "tries": [
+    {
+     "sha": "d475461b1e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "princess",
+     "alt": [
+      "queen",
+      "fairy tale"
+     ],
+     "de": "die Prinzessin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Königin",
+     "round": 1,
+     "sha": "d475461b1e",
+     "withSha": "0c5993a8c5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a large crown, orb, sceptre and cloak, while B is a young figure with a small crown and a blue dress."
+    }
+   ]
+  },
+  "voc:A2:die Königin": {
+   "status": "passed",
+   "sha": "0c5993a8c5",
+   "bytes": 5005,
+   "pencil": "brick",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "0c5993a8c5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "queen",
+     "alt": [
+      "empress",
+      "king"
+     ],
+     "de": "die Königin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der König",
+     "round": 1,
+     "sha": "0c5993a8c5",
+     "withSha": "ffec84622a",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A has long hair and a gown, while B has short hair and a plain robe."
+    },
+    {
+     "with": "voc:A2:die Prinzessin",
+     "round": 1,
+     "sha": "0c5993a8c5",
+     "withSha": "d475461b1e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a large crown, orb, sceptre and cloak, while B is a young figure with a small crown and a blue dress."
+    }
+   ]
+  },
+  "voc:A2:der Engel": {
+   "status": "passed",
+   "sha": "e916855db8",
+   "bytes": 3118,
+   "pencil": "sky",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "e916855db8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "angel",
+     "alt": [
+      "guardian angel",
+      "heaven"
+     ],
+     "de": "der Engel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Monster": {
+   "status": "passed",
+   "sha": "4017568fc1",
+   "bytes": 3724,
+   "pencil": "leaf",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "4017568fc1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "monster",
+     "alt": [
+      "creature",
+      "alien"
+     ],
+     "de": "das Monster",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Puppe": {
+   "status": "passed",
+   "sha": "6e5ddf9ad8",
+   "bytes": 4455,
+   "pencil": "brick",
+   "share": 0.37,
+   "tries": [
+    {
+     "sha": "6e5ddf9ad8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "doll",
+     "alt": [
+      "rag doll",
+      "toy"
+     ],
+     "de": "die Puppe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Mädchen",
+     "round": 1,
+     "sha": "6e5ddf9ad8",
+     "withSha": "ec252df31b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a stitched, patched figure sitting with legs splayed, while B is a child standing with a balloon."
+    }
+   ]
+  },
+  "voc:A2:der Teddybär": {
+   "status": "passed",
+   "sha": "51b55aebdc",
+   "bytes": 3280,
+   "pencil": "camel",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "51b55aebdc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "teddy bear",
+     "alt": [
+      "cuddly toy",
+      "bear"
+     ],
+     "de": "der Teddybär",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Spielzeug",
+     "round": 1,
+     "sha": "51b55aebdc",
+     "withSha": "79a67fe17e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a teddy bear, while B is a collection of blocks, a spinning top and a car."
+    }
+   ]
+  },
+  "voc:A2:das Spielzeug": {
+   "status": "passed",
+   "sha": "79a67fe17e",
+   "bytes": 2392,
+   "pencil": "coral",
+   "share": 0.43,
+   "tries": [
+    {
+     "sha": "79a67fe17e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "toys",
+     "alt": [
+      "spinning top",
+      "playthings"
+     ],
+     "de": "das Spielzeug",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Teddybär",
+     "round": 1,
+     "sha": "79a67fe17e",
+     "withSha": "51b55aebdc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a teddy bear, while B is a collection of blocks, a spinning top and a car."
+    }
+   ]
+  },
+  "voc:A2:der Kinderwagen": {
+   "status": "passed",
+   "sha": "06e134517b",
+   "bytes": 1499,
+   "pencil": "sky",
+   "share": 0.87,
+   "tries": [
+    {
+     "sha": "06e134517b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pram",
+     "alt": [
+      "baby carriage",
+      "stroller"
+     ],
+     "de": "der Kinderwagen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Baby",
+     "round": 1,
+     "sha": "06e134517b",
+     "withSha": "2e592b365e",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pram, while B is a baby sitting with a rattle."
+    }
+   ]
+  }
+ }
+}

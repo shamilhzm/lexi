@@ -12,29 +12,29 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✓ | das Haus | house · das Haus | ✓ | 1 | – | brick 54% | 1223 |
-| ✓ | das Zimmer | room · das Zimmer | ✓ | 1 | – | camel 73% | 701 |
-| ✓ | das Bad | bathroom · das Badezimmer | ✓ | 1 | baden ✓ sure | sky 87% | 1293 |
-| ✓ | der Garten | garden · der Garten | ✓ | 2 | der Park ✓ sure; die Gartenmöbel ✓ sure | leaf 87% | 2507 |
-| ✓ | der Balkon | balcony · der Balkon | ✓ | 1 | – | sky 75% | 1697 |
-| ✓ | die Treppe | stairs · die Treppe | ✓ | 1 | – | camel 100% | 734 |
+| ✓ | das Haus | house · das Haus | ✓ | 1 | das Reihenhaus ✓ sure | brick 54% | 1223 |
+| ✓ | das Zimmer | room · das Zimmer | ✓ | 1 | das Schlafzimmer ✓ sure | camel 73% | 701 |
+| ✓ | das Bad | bathroom · das Badezimmer | ✓ | 1 | die Badewanne ✓ sure; baden ✓ sure | sky 87% | 1293 |
+| ✓ | der Garten | garden · der Garten | ✓ | 2 | gießen ✓ sure; der Park ✓ sure; die Gartenmöbel ✓ sure | leaf 87% | 2507 |
+| ✓ | der Balkon | balcony · der Balkon | ✓ | 1 | die Terrasse ✓ sure | sky 75% | 1697 |
+| ✓ | die Treppe | stairs · die Treppe | ✓ | 1 | die Rolltreppe ✓ sure; die Rolltreppe ✓ sure | camel 100% | 734 |
 | ✓ | der Aufzug | elevator · der Aufzug | ✓ | 1 | – | graphite 100% | 739 |
-| ✓ | die Tür | door · die Tür | ✓ | 1 | – | brown 94% | 578 |
-| ✓ | der Tisch | table · der Tisch | ✓ | 1 | der Schreibtisch ✓ sure; unter ✓ sure | camel 77% | 904 |
+| ✓ | die Tür | door · die Tür | ✓ | 1 | die Haustür ✓ sure | brown 94% | 578 |
+| ✓ | der Tisch | table · der Tisch | ✓ | 1 | der Esstisch ✓ sure; der Schreibtisch ✓ sure; unter ✓ sure | camel 77% | 904 |
 | ✓ | der Schreibtisch | desk · der Schreibtisch | ✓ | 1 | der Tisch ✓ sure | camel 87% | 1192 |
-| ✓ | das Bett | bed · das Bett | ✓ | 1 | die Matratze ✓ sure; schlafen ✓ sure; aufstehen ✓ sure; aufstehen ✓ sure | brown 56% | 1288 |
+| ✓ | das Bett | bed · das Bett | ✓ | 1 | das Schlafzimmer ✓ sure; die Matratze ✓ sure; schlafen ✓ sure; aufstehen ✓ sure; aufstehen ✓ sure | brown 56% | 1288 |
 | ✓ | die Matratze | mattress · die Matratze | ✓ | 1 | das Bett ✓ sure | sky 73% | 725 |
-| ✓ | das Sofa | sofa · das Sofa | ✓ | 1 | der Sessel ✓ sure | coral 90% | 2203 |
+| ✓ | das Sofa | sofa · das Sofa | ✓ | 1 | das Wohnzimmer ✓ sure; der Sessel ✓ sure | coral 90% | 2203 |
 | ✓ | der Schrank | wardrobe · der Schrank | ✓ | 1 | der Kleiderschrank ✓ sure; die Kommode ✓ sure | camel 95% | 603 |
 | ✓ | der Kleiderschrank | wardrobe · der Kleiderschrank | ✓ | 1 | der Schrank ✓ sure | brown 79% | 1116 |
 | ✓ | die Kommode | dresser · die Kommode | ✓ | 1 | der Schrank ✓ sure | ochre 87% | 1247 |
-| ✓ | das Regal | shelf · das Regal | ✓ | 1 | die Bibliothek ✓ sure | camel 63% | 1236 |
+| ✓ | das Regal | shelf · das Regal | ✓ | 1 | das Wandregal ✓ sure; die Bibliothek ✓ sure | camel 63% | 1236 |
 | ✓ | die Lampe | lamp · die Lampe | ✓ | 1 | die Kerze ✓ sure; die Idee ✓ sure | coral 63% | 642 |
 | ✓ | der Spiegel | mirror · der Spiegel | ✓ | 1 | – | brown 59% | 492 |
 | ✓ | der Teppich | rug · der Teppich | ✓ | 1 | – | ochre 57% | 841 |
-| ✓ | der Fernseher | TV · der Fernseher | ✓ | 1 | fernsehen ✓ sure | graphite 78% | 664 |
-| ✓ | die Pinnwand | bulletin board · die Pinnwand | ✓ | 1 | – | brown 56% | 1105 |
-| ✓ | das Buch | book · das Buch | ✓ | 1 | das Heft ✓ fairly sure; die Zeitung ✓ sure; das Heft ✓ sure | coral 80% | 652 |
+| ✓ | der Fernseher | TV · der Fernseher | ✓ | 1 | der Bildschirm ✓ sure; fernsehen ✓ sure | graphite 78% | 664 |
+| ✓ | die Pinnwand | bulletin board · die Pinnwand | ✓ | 1 | das Poster ✓ sure | brown 56% | 1105 |
+| ✓ | das Buch | book · das Buch | ✓ | 1 | das Märchen ✓ sure; das Kochbuch ✓ sure; das Kochbuch ✓ sure; das Heft ✓ fairly sure; die Zeitung ✓ sure; das Heft ✓ sure | coral 80% | 652 |
 | ✓ | das Holz | firewood · das Brennholz | ✓ | 1 | – | brown 58% | 1566 |
 
 ## Redrawn after a blind failure

@@ -1,0 +1,756 @@
+{
+ "chunk": "a2-kitchen-1",
+ "words": {
+  "voc:A2:der Topf": {
+   "status": "passed",
+   "sha": "93d289b6d2",
+   "bytes": 1393,
+   "pencil": "brick",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "93d289b6d2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pot",
+     "alt": [
+      "cooking pot",
+      "saucepan"
+     ],
+     "de": "der Topf",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Deckel",
+     "round": 1,
+     "sha": "93d289b6d2",
+     "withSha": "d43e4fb463",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain open pot, while B highlights a coloured lid lifted off an uncoloured pot."
+    }
+   ]
+  },
+  "voc:A2:der Deckel": {
+   "status": "passed",
+   "sha": "d43e4fb463",
+   "bytes": 1923,
+   "pencil": "coral",
+   "share": 0.93,
+   "tries": [
+    {
+     "sha": "d43e4fb463",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "lid",
+     "alt": [
+      "pot",
+      "pot lid"
+     ],
+     "de": "der Deckel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Topf",
+     "round": 1,
+     "sha": "d43e4fb463",
+     "withSha": "93d289b6d2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain open pot, while B highlights a coloured lid lifted off an uncoloured pot."
+    }
+   ]
+  },
+  "voc:A2:die Pfanne": {
+   "status": "passed",
+   "sha": "09b7a78f5a",
+   "bytes": 1088,
+   "pencil": "graphite",
+   "share": 0.88,
+   "tries": [
+    {
+     "sha": "09b7a78f5a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "frying pan",
+     "alt": [
+      "pan",
+      "skillet"
+     ],
+     "de": "die Pfanne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:braten",
+     "round": 1,
+     "sha": "09b7a78f5a",
+     "withSha": "3e6138a8c2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty pan, while B shows sausages and an egg sizzling over flames."
+    }
+   ]
+  },
+  "voc:A2:die Schüssel": {
+   "status": "passed",
+   "sha": "a431125c54",
+   "bytes": 863,
+   "pencil": "leaf",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "a431125c54",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "bowl",
+     "alt": [
+      "dish",
+      "cereal bowl"
+     ],
+     "de": "die Schüssel",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Kanne": {
+   "status": "passed",
+   "sha": "6865266c7e",
+   "bytes": 1432,
+   "pencil": "sky",
+   "share": 0.94,
+   "tries": [
+    {
+     "sha": "6865266c7e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "teapot",
+     "alt": [
+      "pot",
+      "coffee pot"
+     ],
+     "de": "die Teekanne",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Geschirr": {
+   "status": "passed",
+   "sha": "140099b2aa",
+   "bytes": 1538,
+   "pencil": "sky",
+   "share": 0.42,
+   "tries": [
+    {
+     "sha": "140099b2aa",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "dishes",
+     "alt": [
+      "crockery",
+      "tableware"
+     ],
+     "de": "das Geschirr",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Teller",
+     "round": 1,
+     "sha": "140099b2aa",
+     "withSha": "159e404f4c",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a set of plates, bowls and cups, while B is a single plate."
+    }
+   ]
+  },
+  "voc:A2:das Schneidebrett": {
+   "status": "passed",
+   "sha": "bf9567328b",
+   "bytes": 1712,
+   "pencil": "camel",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "bf9567328b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cutting board",
+     "alt": [
+      "chopping board",
+      "board"
+     ],
+     "de": "das Schneidebrett",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:schneiden",
+     "round": 1,
+     "sha": "bf9567328b",
+     "withSha": "9fa61fb683",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows hands slicing a cucumber with a knife, while B is just the board."
+    }
+   ]
+  },
+  "voc:A2:schneiden": {
+   "status": "passed",
+   "sha": "9fa61fb683",
+   "bytes": 4223,
+   "pencil": "skin2",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "9fa61fb683",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to cut",
+     "alt": [
+      "to slice",
+      "cucumber"
+     ],
+     "de": "schneiden",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Schneidebrett",
+     "round": 1,
+     "sha": "9fa61fb683",
+     "withSha": "bf9567328b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows hands slicing a cucumber with a knife, while B is just the board."
+    }
+   ]
+  },
+  "voc:A2:backen": {
+   "status": "passed",
+   "sha": "432dfe7822",
+   "bytes": 2613,
+   "pencil": "coral",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "432dfe7822",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to bake",
+     "alt": [
+      "oven",
+      "baker"
+     ],
+     "de": "backen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:braten": {
+   "status": "passed",
+   "sha": "3e6138a8c2",
+   "bytes": 3446,
+   "pencil": "graphite",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "3e6138a8c2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to fry",
+     "alt": [
+      "frying pan",
+      "to roast"
+     ],
+     "de": "braten",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Pfanne",
+     "round": 1,
+     "sha": "3e6138a8c2",
+     "withSha": "09b7a78f5a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty pan, while B shows sausages and an egg sizzling over flames."
+    }
+   ]
+  },
+  "voc:A2:probieren": {
+   "status": "passed",
+   "sha": "6b36ee498b",
+   "bytes": 3176,
+   "pencil": "sky",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "6b36ee498b",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to taste",
+     "alt": [
+      "to try",
+      "to cook"
+     ],
+     "de": "probieren",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:kochen",
+     "round": 1,
+     "sha": "6b36ee498b",
+     "withSha": "1ea2fd8538",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows someone stirring a pot on a stove, while B shows someone tasting from a spoon."
+    }
+   ]
+  },
+  "voc:A2:wiegen": {
+   "status": "passed",
+   "sha": "2ad77ae253",
+   "bytes": 2639,
+   "pencil": "coral",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "2ad77ae253",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to weigh oneself",
+     "alt": [
+      "scales",
+      "weight"
+     ],
+     "de": "sich wiegen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Waage",
+     "round": 1,
+     "sha": "2ad77ae253",
+     "withSha": "04aaeefabc",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is the device alone, while B shows a person weighing themselves."
+    }
+   ]
+  },
+  "voc:A2:das Kochbuch": {
+   "status": "passed",
+   "sha": "a01e729ce5",
+   "bytes": 2227,
+   "pencil": "coral",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "1c67d8fdf8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "recipe",
+     "alt": [
+      "cookbook",
+      "recipe book"
+     ],
+     "de": "das Rezept",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "a01e729ce5",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "cookbook",
+     "alt": [
+      "recipe book",
+      "cooking"
+     ],
+     "de": "das Kochbuch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Buch",
+     "round": 1,
+     "sha": "1c67d8fdf8",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain closed book, while B is open to a cake and recipe lines."
+    },
+    {
+     "with": "voc:A1:das Buch",
+     "round": 2,
+     "sha": "a01e729ce5",
+     "withSha": "1887b28241",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain closed book with a bookmark, while B has a chef's hat, whisk, spoon and bowl."
+    }
+   ]
+  },
+  "voc:A2:die Waage": {
+   "status": "passed",
+   "sha": "04aaeefabc",
+   "bytes": 1227,
+   "pencil": "leaf",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "04aaeefabc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "kitchen scale",
+     "alt": [
+      "scales",
+      "to weigh"
+     ],
+     "de": "die Küchenwaage",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:wiegen",
+     "round": 1,
+     "sha": "04aaeefabc",
+     "withSha": "2ad77ae253",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is the device alone, while B shows a person weighing themselves."
+    }
+   ]
+  },
+  "voc:A2:die Kiste": {
+   "status": "passed",
+   "sha": "51e1179aa0",
+   "bytes": 1633,
+   "pencil": "brown",
+   "share": 0.53,
+   "tries": [
+    {
+     "sha": "51e1179aa0",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "crate",
+     "alt": [
+      "wooden box",
+      "box"
+     ],
+     "de": "die Kiste",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Karton",
+     "round": 1,
+     "sha": "51e1179aa0",
+     "withSha": "2078c5eb3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a corrugated cardboard box, while B is a wooden slatted crate."
+    }
+   ]
+  },
+  "voc:A2:der Karton": {
+   "status": "passed",
+   "sha": "2078c5eb3a",
+   "bytes": 1396,
+   "pencil": "camel",
+   "share": 0.84,
+   "tries": [
+    {
+     "sha": "2078c5eb3a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "box",
+     "alt": [
+      "cardboard box",
+      "carton"
+     ],
+     "de": "der Karton",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Kiste",
+     "round": 1,
+     "sha": "2078c5eb3a",
+     "withSha": "51e1179aa0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a corrugated cardboard box, while B is a wooden slatted crate."
+    },
+    {
+     "with": "voc:A1:die Schachtel",
+     "round": 1,
+     "sha": "2078c5eb3a",
+     "withSha": "8092bd64c2",
+     "pass": true,
+     "confidence": "fairly sure",
+     "why": "A is a large shipping carton with flaps and tape, while B is a small box with a hinged lid."
+    },
+    {
+     "with": "voc:A2:das Paket",
+     "round": 1,
+     "sha": "2078c5eb3a",
+     "withSha": "3c31e046d3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is an empty open cardboard box, while B is tied and addressed for posting."
+    }
+   ]
+  },
+  "voc:A2:der Korb": {
+   "status": "passed",
+   "sha": "c7a14b1230",
+   "bytes": 1642,
+   "pencil": "ochre",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "c7a14b1230",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "basket",
+     "alt": [
+      "shopping basket"
+     ],
+     "de": "der Korb",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Waschkorb",
+     "round": 1,
+     "sha": "c7a14b1230",
+     "withSha": "762fc6d01d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A holds clothes, while B is a plain basket with a handle."
+    }
+   ]
+  },
+  "voc:A2:das Mehl": {
+   "status": "passed",
+   "sha": "8f30822303",
+   "bytes": 2181,
+   "pencil": "camel",
+   "share": 0.9,
+   "tries": [
+    {
+     "sha": "8f30822303",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "flour",
+     "alt": [
+      "grain",
+      "wheat flour"
+     ],
+     "de": "das Mehl",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Zucker",
+     "round": 1,
+     "sha": "8f30822303",
+     "withSha": "c0ddf477d0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a bag marked with a wheat ear, and B shows sugar cubes."
+    }
+   ]
+  },
+  "voc:A2:der Pfeffer": {
+   "status": "passed",
+   "sha": "430f48c914",
+   "bytes": 1968,
+   "pencil": "brown",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "430f48c914",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "pepper",
+     "alt": [
+      "pepper mill",
+      "peppercorns"
+     ],
+     "de": "der Pfeffer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:das Salz",
+     "round": 1,
+     "sha": "430f48c914",
+     "withSha": "d8d6541b3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a pepper mill with peppercorns, and B is a salt shaker with white grains."
+    }
+   ]
+  },
+  "voc:A2:der Senf": {
+   "status": "passed",
+   "sha": "f69023512e",
+   "bytes": 2172,
+   "pencil": "graphite",
+   "share": 0.38,
+   "tries": [
+    {
+     "sha": "f69023512e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "mustard",
+     "alt": [
+      "sausage with mustard",
+      "sausage"
+     ],
+     "de": "der Senf",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Soße": {
+   "status": "passed",
+   "sha": "1d4d1a1ad5",
+   "bytes": 2793,
+   "pencil": "brown",
+   "share": 0.4,
+   "tries": [
+    {
+     "sha": "1d4d1a1ad5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sauce",
+     "alt": [
+      "gravy",
+      "to pour"
+     ],
+     "de": "die Soße",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Zutat": {
+   "status": "passed",
+   "sha": "a33736221d",
+   "bytes": 1603,
+   "pencil": "coral",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "a33736221d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ingredients",
+     "alt": [
+      "to bake",
+      "baking"
+     ],
+     "de": "die Zutaten",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Feuerzeug": {
+   "status": "passed",
+   "sha": "06e5743a3d",
+   "bytes": 1216,
+   "pencil": "leaf",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "06e5743a3d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "lighter",
+     "alt": [
+      "cigarette lighter",
+      "flame"
+     ],
+     "de": "das Feuerzeug",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Rauch": {
+   "status": "passed",
+   "sha": "081d0441ee",
+   "bytes": 1098,
+   "pencil": "graphite",
+   "share": 0.76,
+   "tries": [
+    {
+     "sha": "081d0441ee",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "smoke",
+     "alt": [
+      "chimney",
+      "steam"
+     ],
+     "de": "der Rauch",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  }
+ }
+}

@@ -198,6 +198,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:lenken",
+     "round": 1,
+     "sha": "bed5cd1b65",
+     "withSha": "6b285c9938",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows hands turning a steering wheel, while B shows a car moving along the road."
+    },
+    {
      "with": "voc:A1:das Auto",
      "round": 1,
      "sha": "bed5cd1b65",
@@ -394,6 +403,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:der Hafen",
+     "round": 1,
+     "sha": "e84fa52314",
+     "withSha": "470c076c64",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a quay and a crane, while B is a single ship at sea."
+    },
+    {
      "with": "voc:A1:rudern",
      "round": 1,
      "sha": "e84fa52314",
@@ -426,6 +444,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:landen",
+     "round": 1,
+     "sha": "0719dddcc1",
+     "withSha": "e82571aa34",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plane among clouds, while B is touching down on a runway."
+    },
     {
      "with": "voc:A1:abfliegen",
      "round": 1,
@@ -518,6 +545,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Stau",
+     "round": 1,
+     "sha": "7836911b65",
+     "withSha": "bd98c7ea3a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a divided multi-lane road with a motorway sign, and B is a queue of stopped cars."
+    },
+    {
+     "with": "voc:A2:die Ausfahrt",
+     "round": 1,
+     "sha": "7836911b65",
+     "withSha": "89721ce161",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a divided multi-lane road and B shows a slip road branching off with an arrow."
+    },
     {
      "with": "voc:A1:die Straße",
      "round": 1,

@@ -31,6 +31,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a pond among trees and hills; B is rocky snow-capped peaks."
+    },
+    {
+     "with": "voc:A2:der Hügel",
+     "round": 1,
+     "sha": "8ab61d603b",
+     "withSha": "80883ad73b",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a low rounded green mound and B has tall snow-capped rocky peaks."
+    },
+    {
+     "with": "voc:A2:der Gipfel",
+     "round": 1,
+     "sha": "8ab61d603b",
+     "withSha": "a1e890c092",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows a person at the very top beside a summit cross above the clouds."
     }
    ]
   },
@@ -115,6 +133,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a table lamp with a shade and light rays; B is a wax candle with a flame."
+    },
+    {
+     "with": "voc:A2:der Advent",
+     "round": 1,
+     "sha": "4652dc7822",
+     "withSha": "5cc0fba490",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is an Advent wreath with four candles, two lit, while A is a single candle."
     }
    ]
   },

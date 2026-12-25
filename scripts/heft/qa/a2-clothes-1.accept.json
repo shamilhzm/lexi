@@ -1,0 +1,239 @@
+{
+  "_rule": "Fixed before drawing, from each card's en and syn (a2-clothes-1 word list). A picture passes when the tester's first English answer or its German answer names the card's meaning (any inflection; a phrase passes when it contains the term). The article is recorded, not scored. Alternates never count.",
+  "voc:A2:der Ärmel": {
+    "en": [
+      "sleeve",
+      "sleeves"
+    ],
+    "de": [
+      "Ärmel"
+    ]
+  },
+  "voc:A2:der Kragen": {
+    "en": [
+      "collar",
+      "shirt collar"
+    ],
+    "de": [
+      "Kragen",
+      "Hemdkragen"
+    ]
+  },
+  "voc:A2:der Knopf": {
+    "en": [
+      "button",
+      "buttons"
+    ],
+    "de": [
+      "Knopf"
+    ]
+  },
+  "voc:A2:die Lederjacke": {
+    "en": [
+      "leather jacket"
+    ],
+    "de": [
+      "Lederjacke"
+    ]
+  },
+  "voc:A2:die Regenjacke": {
+    "en": [
+      "rain jacket",
+      "raincoat",
+      "rain coat"
+    ],
+    "de": [
+      "Regenjacke"
+    ]
+  },
+  "voc:A2:die Sandale": {
+    "en": [
+      "sandal",
+      "sandals"
+    ],
+    "de": [
+      "Sandale"
+    ]
+  },
+  "voc:A2:der Stiefel": {
+    "en": [
+      "boot",
+      "boots"
+    ],
+    "de": [
+      "Stiefel"
+    ]
+  },
+  "voc:A2:der Turnschuh": {
+    "en": [
+      "trainer",
+      "trainers",
+      "sneaker",
+      "sneakers"
+    ],
+    "de": [
+      "Turnschuh",
+      "Sneaker"
+    ]
+  },
+  "voc:A2:der Hausschuh": {
+    "en": [
+      "slipper",
+      "slippers"
+    ],
+    "de": [
+      "Hausschuh",
+      "Pantoffel"
+    ]
+  },
+  "voc:A2:der Schlafanzug": {
+    "en": [
+      "pyjamas",
+      "pajamas",
+      "pyjama",
+      "pajama"
+    ],
+    "de": [
+      "Schlafanzug",
+      "Pyjama"
+    ]
+  },
+  "voc:A2:das Nachthemd": {
+    "en": [
+      "nightie",
+      "nightgown",
+      "nightdress",
+      "night dress",
+      "night gown"
+    ],
+    "de": [
+      "Nachthemd"
+    ]
+  },
+  "voc:A2:die Unterhose": {
+    "en": [
+      "underpants",
+      "briefs"
+    ],
+    "de": [
+      "Unterhose"
+    ]
+  },
+  "voc:A2:die Badehose": {
+    "en": [
+      "swimming trunks",
+      "swim trunks",
+      "swim shorts",
+      "swimming shorts"
+    ],
+    "de": [
+      "Badehose",
+      "Schwimmhose"
+    ]
+  },
+  "voc:A2:gestreift": {
+    "en": [
+      "striped",
+      "stripes"
+    ],
+    "de": [
+      "gestreift",
+      "Streifen"
+    ]
+  },
+  "voc:A2:kariert": {
+    "en": [
+      "checked",
+      "checkered",
+      "chequered",
+      "plaid",
+      "checks"
+    ],
+    "de": [
+      "kariert",
+      "Karo"
+    ]
+  },
+  "voc:A2:das Dirndl": {
+    "en": [
+      "dirndl"
+    ],
+    "de": [
+      "Dirndl"
+    ]
+  },
+  "voc:A2:die Tracht": {
+    "en": [
+      "traditional costume",
+      "traditional dress",
+      "traditional clothing",
+      "folk costume"
+    ],
+    "de": [
+      "Tracht"
+    ]
+  },
+  "voc:A2:das Kostüm": {
+    "en": [
+      "costume",
+      "fancy dress",
+      "fancy-dress"
+    ],
+    "de": [
+      "Kostüm",
+      "Verkleidung"
+    ]
+  },
+  "voc:A2:die Maske": {
+    "en": [
+      "mask"
+    ],
+    "de": [
+      "Maske"
+    ]
+  },
+  "voc:A2:die Sonnenbrille": {
+    "en": [
+      "sunglasses"
+    ],
+    "de": [
+      "Sonnenbrille"
+    ]
+  },
+  "voc:A2:der Ring": {
+    "en": [
+      "ring"
+    ],
+    "de": [
+      "Ring"
+    ]
+  },
+  "voc:A2:der Ohrring": {
+    "en": [
+      "earring",
+      "earrings"
+    ],
+    "de": [
+      "Ohrring"
+    ]
+  },
+  "voc:A2:die Kette": {
+    "en": [
+      "necklace",
+      "chain"
+    ],
+    "de": [
+      "Kette",
+      "Halskette"
+    ]
+  },
+  "voc:A2:der Schmuck": {
+    "en": [
+      "jewellery",
+      "jewelry"
+    ],
+    "de": [
+      "Schmuck"
+    ]
+  }
+}

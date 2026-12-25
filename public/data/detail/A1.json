@@ -501,12 +501,7 @@
         "de": "Herzlich willkommen an unserer Schule!",
         "en": "A warm welcome to our school!",
         "lvl": "A1"
-      }
-    ]
-  },
-  "voc:A1:Herzlich willkommen!": {
-    "def": "A warm greeting used to welcome someone.",
-    "ex": [
+      },
       {
         "de": "Herzlich willkommen in unserer Stadt!",
         "en": "Welcome to our city!",
@@ -14156,6 +14151,11 @@
         "de": "Die Disco ist bis vier Uhr offen.",
         "en": "The club is open until four.",
         "lvl": "A1"
+      },
+      {
+        "de": "Die Disco schließt um fünf Uhr morgens.",
+        "en": "The disco closes at five in the morning.",
+        "lvl": "A2"
       }
     ]
   },
@@ -24811,6 +24811,21 @@
         "de": "Selbstständig zu arbeiten bedeutet Freiheit, aber auch volle Verantwortung.",
         "en": "Working independently means freedom, but also full responsibility.",
         "lvl": "C1"
+      },
+      {
+        "de": "Meine Schwester ist selbstständig.",
+        "en": "My sister is self-employed.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Kinder arbeiten schon recht selbstständig.",
+        "en": "The children already work quite independently.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wer selbstständig ist, trägt das ganze Risiko allein.",
+        "en": "Those who are self-employed bear all the risk alone.",
+        "lvl": "B2"
       }
     ]
   },

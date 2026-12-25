@@ -1,0 +1,10 @@
+{
+ "chunk": "a2-food-2",
+ "date": "2026-12-25",
+ "author": "Claude (claude-sonnet-5-6), a drawing subagent; judged and gated by Claude (claude-opus-5-6)",
+ "guide": "docs/PICTOGRAMS.md, Part II (Heftskizze)",
+ "prompt": "The owner's go of 2026-12-22 for A2, applied word by word with the kit in scripts/heft/kit.ts. The drawings are code (scripts/heft/draw/a2-food-2.ts): nothing was sampled, so there is no seed.",
+ "testers": "fresh general-purpose subagents (Claude), batches of up to nine pictures and pairs side by side; each opened only the PNGs it was given (laid out by scripts/heft/blind.ts). Each round in a2-food-2.answers.json names its model where it was not the session's own.",
+ "qa": "a2-food-2.qa.json",
+ "licence": "CC0 1.0 (public/data/heft/LICENSE.txt)"
+}

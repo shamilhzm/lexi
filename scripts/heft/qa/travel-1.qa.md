@@ -14,17 +14,17 @@ words given, and pass only if told apart with the drawings that ship.
 |---|---|---|---|---|---|---|---|
 | ✓ | das Auto | car · das Auto | ✓ | 1 | die Polizei ✓ sure; das Taxi ✓ sure; fahren ✗ sure; fahren ✓ sure | coral 72% | 1481 |
 | ✓ | das Taxi | taxi · das Taxi | ✓ | 1 | das Auto ✓ sure | sky 48% | 1436 |
-| ✓ | fahren | driving · fahren | – | 1 | das Auto ✗ sure; das Auto ✓ sure | coral 82% | 3240 |
+| ✓ | fahren | driving · fahren | – | 1 | lenken ✓ sure; das Auto ✗ sure; das Auto ✓ sure | coral 82% | 3240 |
 | ✓ | der Bus | bus · der Bus | ✓ | 1 | – | ochre 68% | 1699 |
 | ✓ | der LKW | truck · der Lastwagen | ✓ | 1 | – | camel 69% | 1294 |
 | ✓ | der Zug | train · der Zug | ✓ | 1 | die Straßenbahn ✓ sure; die U-Bahn ✓ sure | brick 74% | 1832 |
 | ✓ | die Straßenbahn | tram · die Straßenbahn | ✓ | 1 | der Zug ✓ sure | camel 66% | 2380 |
 | ✓ | die U-Bahn | subway · die U-Bahn | ✓ | 1 | der Zug ✓ sure | brown 83% | 1536 |
-| ✓ | das Schiff | ship · das Schiff | ✓ | 1 | rudern ✓ sure | sky 50% | 2293 |
-| ✓ | das Flugzeug | airplane · das Flugzeug | ✓ | 1 | abfliegen ✓ sure | coral 48% | 2423 |
+| ✓ | das Schiff | ship · das Schiff | ✓ | 1 | der Hafen ✓ sure; rudern ✓ sure | sky 50% | 2293 |
+| ✓ | das Flugzeug | airplane · das Flugzeug | ✓ | 1 | landen ✓ sure; abfliegen ✓ sure | coral 48% | 2423 |
 | ✓ | das Zugrestaurant | dining car · der Speisewagen | ✗ der | 2 | – | sky 64% | 3342 |
 | ✓ | das Autohaus | car dealership · das Autohaus | ✓ | 1 | – | sky 81% | 3124 |
-| ✓ | die Autobahn | highway · die Autobahn | ✓ | 1 | die Straße ✓ fairly sure | graphite 82% | 2101 |
+| ✓ | die Autobahn | highway · die Autobahn | ✓ | 1 | der Stau ✓ sure; die Ausfahrt ✓ sure; die Straße ✓ fairly sure | graphite 82% | 2101 |
 | ✓ | die Kreuzung | intersection · die Kreuzung | ✓ | 1 | abbiegen ✓ sure | leaf 55% | 2815 |
 | ✓ | abbiegen | turn · abbiegen | – | 1 | links ✓ sure; die Kreuzung ✓ sure | leaf 57% | 1223 |
 

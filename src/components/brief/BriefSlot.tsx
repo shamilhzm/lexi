@@ -9,7 +9,7 @@
 // shows the day's lead from this device, or fetches the day's edition once.
 import { useEffect, useState } from 'react';
 import { ArrowRight, Check, Loader2 } from 'lucide-react';
-import { briefSetting, latestKept, loadBrief } from '../../lib/brief/brief.ts';
+import { briefSetting, slotBrief } from '../../lib/brief/brief.ts';
 import type { Brief } from '../../lib/brief/parse.ts';
 import { isRead } from '../../lib/reader/library.ts';
 import { useStore } from '../../useStore.ts';
@@ -34,12 +34,7 @@ export default function BriefSlot({ onOpen }: { onOpen: () => void }) {
     if (setting !== 'on') return;
     let live = true;
     setState('loading');
-    loadBrief()
-      .then((b) => { if (live) { setBrief(b); setState(b ? 'idle' : 'offline'); } })
-      .catch(async () => {
-        const kept = await latestKept();
-        if (live) { setBrief(kept); setState(kept ? 'idle' : 'offline'); }
-      });
+    slotBrief().then((b) => { if (live) { setBrief(b); setState(b ? 'idle' : 'offline'); } });
     return () => { live = false; };
   }, [setting]);
 

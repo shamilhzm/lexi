@@ -112,10 +112,10 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
       <p className="text-dim text-sm mb-3 max-w-[60ch] text-pretty">{LEVEL_LINE[level]}</p>
 
       {/* Levels as chips — taps, never a swipe: one horizontal axis per app. */}
-      <div role="tablist" aria-label="Level" className="flex gap-1.5 mb-3.5">
+      <div role="tablist" aria-label="Level" className="flex gap-[min(0.375rem,6px)] mb-3.5">
         {ALL_LEVELS.map((l) => (
           <button key={l} role="tab" aria-selected={l === level} onClick={() => onLevel(l)}
-            className={`tap-44 flex-1 rounded-full h-10 font-mono text-sm font-bold transition-colors
+            className={`tap-44 flex-1 rounded-full h-10 font-mono text-[length:min(0.875rem,18px)] leading-[normal] font-bold transition-colors
               ${l === level ? 'bg-key text-key-ink' : 'glass text-dim hover:text-txt'}`}>
             {l}
           </button>
@@ -154,9 +154,9 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
           </p>
           <ul className="mt-3 flex flex-col gap-2.5">
             {ROUTES.map((r) => (
-              <li key={r.strand} className="flex gap-3">
+              <li key={r.strand} className="flex flex-wrap gap-x-3">
                 <span className="text-xs font-bold w-[5.5rem] flex-shrink-0 pt-0.5">{r.de} · {main.filter((x) => x.strand === r.strand).length}</span>
-                <span className="text-sm leading-snug">
+                <span className="grow basis-[9rem] min-w-0 text-sm leading-snug">
                   {r.en}
                   <span className="block text-2xs text-dim">The German of {r.exams}</span>
                 </span>

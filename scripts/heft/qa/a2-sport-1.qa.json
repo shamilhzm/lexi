@@ -1,0 +1,773 @@
+{
+ "chunk": "a2-sport-1",
+ "words": {
+  "voc:A2:der Musiker": {
+   "status": "skipped",
+   "skip": {
+    "code": "DOUBT",
+    "why": "Every picture names the instrument's own player: der Geiger, der Gitarrist."
+   },
+   "tries": [],
+   "pairs": []
+  },
+  "voc:A2:das Tor": {
+   "status": "passed",
+   "sha": "0a98389bfe",
+   "bytes": 1074,
+   "pencil": "leaf",
+   "share": 0.97,
+   "tries": [
+    {
+     "sha": "0a98389bfe",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "goal",
+     "alt": [
+      "football goal",
+      "to score"
+     ],
+     "de": "das Tor",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Fußballer",
+     "round": 1,
+     "sha": "0a98389bfe",
+     "withSha": "748cfd3d75",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball flying into a goal net, B a player in kit with a foot on a ball."
+    }
+   ]
+  },
+  "voc:A2:das Tennis": {
+   "status": "passed",
+   "sha": "3abf6b1abf",
+   "bytes": 2441,
+   "pencil": "sky",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "3abf6b1abf",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "tennis",
+     "alt": [
+      "tennis racket",
+      "tennis court"
+     ],
+     "de": "das Tennis",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Basketball": {
+   "status": "passed",
+   "sha": "3b29650119",
+   "bytes": 1498,
+   "pencil": "sky",
+   "share": 0.85,
+   "tries": [
+    {
+     "sha": "3b29650119",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "basketball",
+     "alt": [
+      "basket",
+      "hoop"
+     ],
+     "de": "der Basketball",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Volleyball",
+     "round": 1,
+     "sha": "3b29650119",
+     "withSha": "f56ec363f3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball at a hoop, B a ball over a net."
+    }
+   ]
+  },
+  "voc:A2:der Volleyball": {
+   "status": "passed",
+   "sha": "f56ec363f3",
+   "bytes": 1187,
+   "pencil": "ochre",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "f56ec363f3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "volleyball",
+     "alt": [
+      "beach volleyball",
+      "net"
+     ],
+     "de": "der Volleyball",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Basketball",
+     "round": 1,
+     "sha": "f56ec363f3",
+     "withSha": "3b29650119",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball at a hoop, B a ball over a net."
+    }
+   ]
+  },
+  "voc:A2:der Ski": {
+   "status": "passed",
+   "sha": "6b1233e436",
+   "bytes": 2803,
+   "pencil": "coral",
+   "share": 0.73,
+   "tries": [
+    {
+     "sha": "6b1233e436",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ski",
+     "alt": [
+      "skis",
+      "skiing"
+     ],
+     "de": "der Ski",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Snowboarder",
+     "round": 1,
+     "sha": "6b1233e436",
+     "withSha": "5efb323dd8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person riding a snowboard, B is a pair of skis with poles."
+    },
+    {
+     "with": "voc:A2:der Snowboarder",
+     "round": 2,
+     "sha": "6b1233e436",
+     "withSha": "1b4f09a831",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person holding a snowboard, while B shows a pair of skis with poles standing in the snow."
+    }
+   ]
+  },
+  "voc:A2:der Skischuh": {
+   "status": "passed",
+   "sha": "f8443ed8c2",
+   "bytes": 3014,
+   "pencil": "coral",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "f8443ed8c2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "ski boot",
+     "alt": [
+      "boot",
+      "ski boots"
+     ],
+     "de": "der Skischuh",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Schlitten": {
+   "status": "passed",
+   "sha": "2180bb469a",
+   "bytes": 2379,
+   "pencil": "camel",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "2180bb469a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sled",
+     "alt": [
+      "sledge",
+      "toboggan"
+     ],
+     "de": "der Schlitten",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Sporttasche": {
+   "status": "passed",
+   "sha": "139b41e740",
+   "bytes": 2063,
+   "pencil": "sky",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "139b41e740",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "sports bag",
+     "alt": [
+      "gym bag",
+      "sports gear"
+     ],
+     "de": "die Sporttasche",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:die Tasche",
+     "round": 1,
+     "sha": "139b41e740",
+     "withSha": "57dab70f57",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a holdall with a towel and ball, B a plain shopping bag."
+    }
+   ]
+  },
+  "voc:A2:die Gitarre": {
+   "status": "passed",
+   "sha": "460cbc2756",
+   "bytes": 1997,
+   "pencil": "camel",
+   "share": 0.72,
+   "tries": [
+    {
+     "sha": "460cbc2756",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "guitar",
+     "alt": [
+      "acoustic guitar",
+      "instrument"
+     ],
+     "de": "die Gitarre",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Musiker",
+     "round": 1,
+     "sha": "460cbc2756",
+     "withSha": "5f3e79f7b5",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A is a guitar alone, B a person playing a violin."
+    }
+   ]
+  },
+  "voc:A2:das Klavier": {
+   "status": "passed",
+   "sha": "dbbcaef210",
+   "bytes": 1051,
+   "pencil": "brown",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "dbbcaef210",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "piano",
+     "alt": [
+      "upright piano"
+     ],
+     "de": "das Klavier",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Instrument": {
+   "status": "passed",
+   "sha": "50ddc9fac3",
+   "bytes": 3423,
+   "pencil": "coral",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "50ddc9fac3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "musical instruments",
+     "alt": [
+      "instruments",
+      "music"
+     ],
+     "de": "das Instrument",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Sportplatz": {
+   "status": "passed",
+   "sha": "ecc4fea992",
+   "bytes": 1785,
+   "pencil": "leaf",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "6415c90551",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "stadium",
+     "alt": [
+      "sports ground",
+      "running track"
+     ],
+     "de": "das Stadion",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "ecc4fea992",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "sports ground",
+     "alt": [
+      "sports field",
+      "stadium"
+     ],
+     "de": "der Sportplatz",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Turnhalle": {
+   "status": "passed",
+   "sha": "3faa58d0a4",
+   "bytes": 1619,
+   "pencil": "camel",
+   "share": 0.89,
+   "tries": [
+    {
+     "sha": "3faa58d0a4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "gym",
+     "alt": [
+      "sports hall",
+      "gymnastics"
+     ],
+     "de": "die Turnhalle",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:turnen",
+     "round": 1,
+     "sha": "3faa58d0a4",
+     "withSha": "18c59c38ee",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person doing a handstand, B a hall with wall bars, rings and a vaulting box."
+    }
+   ]
+  },
+  "voc:A2:das Karussell": {
+   "status": "passed",
+   "sha": "6f8dc3db3d",
+   "bytes": 3046,
+   "pencil": "sky",
+   "share": 0.48,
+   "tries": [
+    {
+     "sha": "6f8dc3db3d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "carousel",
+     "alt": [
+      "merry-go-round",
+      "funfair"
+     ],
+     "de": "das Karussell",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Riesenrad",
+     "round": 1,
+     "sha": "6f8dc3db3d",
+     "withSha": "4409477fe1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall wheel with gondolas, B a roundabout with horses."
+    }
+   ]
+  },
+  "voc:A2:das Riesenrad": {
+   "status": "passed",
+   "sha": "4409477fe1",
+   "bytes": 3588,
+   "pencil": "sky",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "4409477fe1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "Ferris wheel",
+     "alt": [
+      "funfair",
+      "big wheel"
+     ],
+     "de": "das Riesenrad",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Karussell",
+     "round": 1,
+     "sha": "4409477fe1",
+     "withSha": "6f8dc3db3d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a tall wheel with gondolas, B a roundabout with horses."
+    }
+   ]
+  },
+  "voc:A2:der Fußballer": {
+   "status": "passed",
+   "sha": "748cfd3d75",
+   "bytes": 2891,
+   "pencil": "leaf",
+   "share": 0.51,
+   "tries": [
+    {
+     "sha": "748cfd3d75",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "football player",
+     "alt": [
+      "football",
+      "soccer player"
+     ],
+     "de": "der Fußballspieler",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Tor",
+     "round": 1,
+     "sha": "748cfd3d75",
+     "withSha": "0a98389bfe",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a ball flying into a goal net, B a player in kit with a foot on a ball."
+    },
+    {
+     "with": "voc:A1:der Fußball",
+     "round": 1,
+     "sha": "748cfd3d75",
+     "withSha": "bfb2963d89",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person playing, B just a large ball on grass."
+    }
+   ]
+  },
+  "voc:A2:das Rennen": {
+   "status": "passed",
+   "sha": "3841ac54fb",
+   "bytes": 5465,
+   "pencil": "brown",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "3841ac54fb",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "race",
+     "alt": [
+      "to win",
+      "finish line"
+     ],
+     "de": "das Rennen",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:laufen",
+     "round": 1,
+     "sha": "3841ac54fb",
+     "withSha": "79566786b0",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows several runners at a finish tape, B a single person running."
+    }
+   ]
+  },
+  "voc:A2:der Trainer": {
+   "status": "passed",
+   "sha": "c5e80114cc",
+   "bytes": 2946,
+   "pencil": "sky",
+   "share": 0.52,
+   "tries": [
+    {
+     "sha": "c5e80114cc",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "coach",
+     "alt": [
+      "trainer",
+      "tactics"
+     ],
+     "de": "der Trainer",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Snowboarder": {
+   "status": "passed",
+   "sha": "1b4f09a831",
+   "bytes": 4164,
+   "pencil": "sky",
+   "share": 0.45,
+   "tries": [
+    {
+     "sha": "5efb323dd8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "snowboarding",
+     "alt": [
+      "snowboarder",
+      "to snowboard"
+     ],
+     "de": "das Snowboarden",
+     "pass": false,
+     "article": "das"
+    },
+    {
+     "sha": "1b4f09a831",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "snowboarder",
+     "alt": [
+      "snowboarding",
+      "snowboard"
+     ],
+     "de": "der Snowboarder",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Ski",
+     "round": 1,
+     "sha": "5efb323dd8",
+     "withSha": "6b1233e436",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a person riding a snowboard, B is a pair of skis with poles."
+    },
+    {
+     "with": "voc:A2:der Ski",
+     "round": 2,
+     "sha": "1b4f09a831",
+     "withSha": "6b1233e436",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a person holding a snowboard, while B shows a pair of skis with poles standing in the snow."
+    }
+   ]
+  },
+  "voc:A2:die Band": {
+   "status": "passed",
+   "sha": "82ff8ba193",
+   "bytes": 7975,
+   "pencil": "coral",
+   "share": 0.62,
+   "tries": [
+    {
+     "sha": "82ff8ba193",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "band",
+     "alt": [
+      "music group",
+      "concert"
+     ],
+     "de": "die Band",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Konzert",
+     "round": 1,
+     "sha": "82ff8ba193",
+     "withSha": "1393154515",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a stage with lights and an audience, B a group of three players alone."
+    }
+   ]
+  },
+  "voc:A2:das Konzert": {
+   "status": "passed",
+   "sha": "1393154515",
+   "bytes": 8175,
+   "pencil": "brick",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "1393154515",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "concert",
+     "alt": [
+      "performance",
+      "stage"
+     ],
+     "de": "das Konzert",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Band",
+     "round": 1,
+     "sha": "1393154515",
+     "withSha": "82ff8ba193",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a stage with lights and an audience, B a group of three players alone."
+    }
+   ]
+  },
+  "voc:A2:singen": {
+   "status": "passed",
+   "sha": "f780949623",
+   "bytes": 3725,
+   "pencil": "coral",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "f780949623",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to sing",
+     "alt": [
+      "singer",
+      "song"
+     ],
+     "de": "singen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Musiker",
+     "round": 1,
+     "sha": "f780949623",
+     "withSha": "5f3e79f7b5",
+     "pass": false,
+     "confidence": "sure",
+     "why": "A plays a violin, B sings into a microphone."
+    },
+    {
+     "with": "voc:A2:rufen",
+     "round": 1,
+     "sha": "f780949623",
+     "withSha": "f06bdbf8f3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A cups a hand by an open mouth, B sings into a microphone with music notes."
+    },
+    {
+     "with": "voc:A2:rufen",
+     "round": 1,
+     "sha": "f780949623",
+     "withSha": "f06bdbf8f3",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A cups a hand to the mouth to shout and B has a microphone and musical notes."
+    }
+   ]
+  },
+  "voc:A2:der Sportler": {
+   "status": "passed",
+   "sha": "61ad70d2a8",
+   "bytes": 3514,
+   "pencil": "skin3",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "61ad70d2a8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "athlete",
+     "alt": [
+      "sporty",
+      "sportswoman"
+     ],
+     "de": "der Sportler",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:der Sieger",
+     "round": 1,
+     "sha": "61ad70d2a8",
+     "withSha": "3d57d2e486",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A stands on the top of a podium with a medal, B holds a racket and a ball."
+    }
+   ]
+  }
+ }
+}

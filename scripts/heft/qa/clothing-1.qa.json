@@ -264,6 +264,15 @@
    ],
    "pairs": [
     {
+     "with": "voc:A2:das Nachthemd",
+     "round": 1,
+     "sha": "5c72c3a859",
+     "withSha": "b4b9a2cfbb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B is shown with a moon and stars, marking it as nightwear."
+    },
+    {
      "with": "voc:A1:der Rock",
      "round": 1,
      "sha": "5c72c3a859",
@@ -296,6 +305,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Schlafanzug",
+     "round": 1,
+     "sha": "87259a5b1a",
+     "withSha": "1f0ee835e7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a two-piece with moon prints and B is a formal jacket with trousers."
+    },
     {
      "with": "voc:A1:die Weste",
      "round": 1,
@@ -484,6 +502,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:der Stiefel",
+     "round": 1,
+     "sha": "69add14229",
+     "withSha": "c2d1e021aa",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B rises high above the ankle while A is a low laced shoe."
+    },
+    {
+     "with": "voc:A2:der Turnschuh",
+     "round": 1,
+     "sha": "69add14229",
+     "withSha": "82cf71f325",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has a thick sporty sole and stripe, while A is a plain leather shoe."
+    },
     {
      "with": "voc:A1:neu",
      "round": 1,
@@ -820,7 +856,17 @@
      "article": "die"
     }
    ],
-   "pairs": []
+   "pairs": [
+    {
+     "with": "voc:A2:die Sonnenbrille",
+     "round": 1,
+     "sha": "46b1afb25a",
+     "withSha": "c4237e2ee4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B has tinted lenses and a sun above it, while A has clear lenses."
+    }
+   ]
   },
   "voc:A1:die Tasche": {
    "status": "passed",
@@ -857,6 +903,24 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Handtasche",
+     "round": 1,
+     "sha": "57dab70f57",
+     "withSha": "a65871d9dd",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain carrier bag holding a baguette, while B is a structured bag with a clasp."
+    },
+    {
+     "with": "voc:A2:die Sporttasche",
+     "round": 1,
+     "sha": "57dab70f57",
+     "withSha": "139b41e740",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a holdall with a towel and ball, B a plain shopping bag."
+    },
     {
      "with": "voc:A1:die Tüte",
      "round": 1,

@@ -16,14 +16,14 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Bluse | blouse · die Bluse | ✓ | 1 | das Hemd ✓ sure | leaf 100% | 1129 |
 | ✓ | das T-Shirt | t-shirt · das T-Shirt | ✓ | 1 | das Hemd ✓ sure | ochre 100% | 595 |
 | ✓ | der Pullover | sweater · der Pullover | ✓ | 1 | das Sweatshirt ✓ fairly sure; das Sweatshirt ✓ fairly sure; das Sweatshirt ✓ fairly sure | brick 100% | 1358 |
-| ✓ | das Kleid | dress · das Kleid | ✓ | 1 | der Rock ✓ sure | coral 100% | 1272 |
-| ✓ | der Anzug | suit · der Anzug | ✓ | 1 | die Weste ✓ sure | graphite 100% | 1566 |
+| ✓ | das Kleid | dress · das Kleid | ✓ | 1 | das Nachthemd ✓ sure; der Rock ✓ sure | coral 100% | 1272 |
+| ✓ | der Anzug | suit · der Anzug | ✓ | 1 | der Schlafanzug ✓ sure; die Weste ✓ sure | graphite 100% | 1566 |
 | ✓ | die Weste | vest · die Weste | ✓ | 1 | der Anzug ✓ sure | brown 100% | 1114 |
 | ✓ | die Hose | trousers · die Hose | ✓ | 1 | die Jeans ✓ sure | camel 100% | 696 |
 | ✓ | die Jeans | jeans · die Jeans | ✓ | 1 | die Hose ✓ sure | sky 93% | 888 |
 | ✓ | der Rock | skirt · der Rock | ✓ | 1 | das Kleid ✓ sure | ochre 100% | 573 |
 | ✓ | der Badeanzug | swimsuit · der Badeanzug | ✓ | 1 | – | coral 100% | 779 |
-| ✓ | der Schuh | shoe · der Schuh | ✓ | 1 | neu ✓ fairly sure; alt ✓ fairly sure; alt ✓ sure | brown 62% | 1230 |
+| ✓ | der Schuh | shoe · der Schuh | ✓ | 1 | der Stiefel ✓ sure; der Turnschuh ✓ sure; neu ✓ fairly sure; alt ✓ fairly sure; alt ✓ sure | brown 62% | 1230 |
 | ✓ | die Socke | sock · die Socke | ✓ | 1 | der Strumpf ✓ fairly sure; der Strumpf ✓ fairly sure; der Strumpf ✓ sure | ochre 83% | 990 |
 | ✓ | der Strumpf | stockings · die Strümpfe | ✗ die | 3 | die Socke ✓ sure | graphite 100% | 2412 |
 | ✓ | der Gürtel | belt · der Gürtel | ✓ | 1 | – | brown 69% | 1103 |
@@ -32,8 +32,8 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Hut | hat · der Hut | ✓ | 1 | die Mütze ✓ sure | camel 82% | 1049 |
 | ✓ | die Mütze | beanie · die Mütze | ✓ | 1 | der Hut ✓ sure | coral 92% | 1188 |
 | ✓ | der Schal | scarf · der Schal | ✓ | 1 | – | brick 87% | 1405 |
-| ✓ | die Brille | glasses · die Brille | ✓ | 1 | – | graphite 100% | 919 |
-| ✓ | die Tasche | bag · die Tasche | ✓ | 2 | die Tüte ✓ fairly sure | coral 83% | 941 |
+| ✓ | die Brille | glasses · die Brille | ✓ | 1 | die Sonnenbrille ✓ sure | graphite 100% | 919 |
+| ✓ | die Tasche | bag · die Tasche | ✓ | 2 | die Handtasche ✓ sure; die Sporttasche ✓ sure; die Tüte ✓ fairly sure | coral 83% | 941 |
 | ✓ | die Wolle | ball of yarn · das Wollknäuel | ✗ das | 1 | die Baumwolle ✓ sure | coral 90% | 484 |
 | ✓ | die Baumwolle | cotton · die Baumwolle | ✓ | 1 | die Wolle ✓ sure | brown 73% | 1510 |
 

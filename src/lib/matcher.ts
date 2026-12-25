@@ -14,6 +14,7 @@
 // `WORDS`, so the pipeline can point it at a candidate build and the app can point
 // it at the shipped one.
 import { conjugate, canConjugate, recognitionPraesens, setKnownVerbs } from './conjugate.ts';
+import { OTHER_SPELLINGS } from './spellings.ts';
 import type { Word } from '../types.ts';
 
 // `der/die` first. An adjectival noun's term carries both articles (*der/die
@@ -82,6 +83,28 @@ const SUBORDINATOR = new Set(['dass', 'weil', 'wenn', 'ob', 'als', 'bis', 'obwoh
   'bevor', 'während', 'sodass', 'falls', 'seit', 'seitdem', 'sobald', 'solange', 'indem', 'da', 'wo',
   'wie', 'was', 'warum', 'wann', 'wer', 'wen', 'wem', 'ehe', 'sofern', 'soweit', 'zumal']);
 const NO_SLOTS: ReadonlySet<string> = new Set();
+/** A separable reading of a stem: the card, and the particle that must land. */
+type SepEntry = { word: Word; particle: string };
+/** Adjectives that become a noun without an ending: languages (*mein Deutsch*),
+ *  colours (*das Rot*, *ein helles Mintgrün*) and the school grades (*ein
+ *  Befriedigend*). The card is the right reading of these; of no other. */
+const BARE_NOMINAL = /(?:deutsch|isch|rot|blau|grün|gelb|schwarz|weiß|braun|grau|rosa|lila|pink|beige|orange|türkis|violett|befriedigend|ausreichend|mangelhaft|ungenügend)$/;
+/** Words that join two clauses without a comma, each with its own verb. */
+const COORDINATOR = new Set(['und', 'oder', 'aber', 'sondern', 'denn']);
+/** What stands between *von* and the word that closes a circumposition: *von
+ *  Anfang an*, *von klein auf*, *von zu Hause aus*. The word after it is the
+ *  second half of *von*, not a verb's particle. Fixed phrases only, because *von
+ *  einem Erfolg aus* belongs to `ausgehen`. */
+const CIRCUMPOSITION: Record<string, ReadonlySet<string>> = {
+  an: new Set(['anfang', 'beginn', 'anbeginn', 'geburt', 'kindheit', 'jugend', 'klein', 'jetzt', 'nun', 'da',
+    'heute', 'morgen']),
+  auf: new Set(['klein', 'kind', 'grund', 'jugend']),
+  aus: new Set(['haus', 'hause', 'natur', 'mir', 'dir', 'sich', 'uns', 'euch', 'hier', 'dort', 'da', 'oben',
+    'unten', 'grund']),
+};
+/** Verbs that cannot take a phrase with *von* before their particle, so that one
+ *  before *aus* is a circumposition: *Ich arbeite vom Laptop aus* is `arbeiten`. */
+const NO_VON = new Set(['ausarbeiten']);
 /** Marks a particle slot written with a capital: inside a sentence that is a noun. */
 const CAP = '^';
 /** A separable verb's particle closes this clause. A capital inside the sentence is a
@@ -319,6 +342,9 @@ const EXTRA_CLOSED_FORMS: Record<string, string[]> = {
   // *Er hat niemandem geholfen* left both A1 cards dark in the serial.
   jemand: ['jemanden', 'jemandem', 'jemandes'],
   niemand: ['niemanden', 'niemandem', 'niemandes'],
+  // *mehrere* is carded as a pronoun, so no adjective ending reaches it, and
+  // *mehreren Leuten* read as nothing (2026-12-22).
+  mehrere: ['mehreren', 'mehrerer', 'mehrerem', 'mehreres'],
 };
 
 // Loanwords keep their diacritics in German — Café, Büro's fine but Café, Résumé,
@@ -423,7 +449,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
   // Separable verbs, keyed by the *stem* token with the particle recorded beside it.
   // `conjugate('anrufen')` yields "rufe an" — a two-token string that single-token
   // lookup could never reach, which is why every separable verb missed entirely.
-  const sepIndex = new Map<string, { word: Word; particle: string }[]>();
+  const sepIndex = new Map<string, SepEntry[]>();
   /** Every particle a separable verb was indexed with — *los*, *teil*, *fest* —
    *  seeded with the noun-spelled ones whose verbs reach the corpus only as
    *  pattern cards (*teilnehmen an + D*), which `addSep` never sees. */
@@ -552,6 +578,16 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
           addNoun(f, w);
         }
       }
+    }
+  }
+  // A card's other accepted spelling. The 2026-12-25 merges left *Klub* and
+  // *selbständig* with no card of their own, and every text that has them read as if
+  // Lexi taught no such word.
+  for (const w of corpus) {
+    for (const spelling of OTHER_SPELLINGS[w.term] ?? []) {
+      add(spelling, w);
+      addNoun(spelling, w);
+      if (w.pos === 'adjective' && !adjIndex.has(spelling)) adjIndex.set(spelling, w);
     }
   }
   // Attested inflections, before anything generated.
@@ -1006,7 +1042,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     perfekt = false,
     /** Punctuation stands between the token and `next` (a comma, colon, dash): the
      *  token ends its clause, so `next` is not the noun it determines (rule 4h). */
-    nextBound = false): Word | null => {
+    nextBound = false,
+    /** True for a separable reading whose particle this clause has already given
+     *  away, or cannot give (rule 2). */
+    barred: (e: SepEntry) => boolean = () => false): Word | null => {
     const lc = tok.toLowerCase();
 
     // 1. A governed verb, when the preposition the card teaches is really in the
@@ -1058,7 +1097,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       // At the **end of the clause**, not merely later in it: *«Er geht mit dem
       // Hund spazieren»* has a `mit` after `geht` and no *mitgehen* — the
       // preposition opens a phrase, the particle closes the clause (2026-10-17).
-      const hit = sep.find((e) => landed(slots, e.particle, e.word));
+      const hit = sep.find((e) => landed(slots, e.particle, e.word) && !barred(e));
       if (hit) { if (out) out.particle = hit.particle; return hit.word; }
     }
 
@@ -1132,6 +1171,22 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         if (isHeadword || !singular) return noun;
       }
     }
+    // 4b′. A capitalised adjective with no ending, after a determiner, is not the
+    //    adjective *(2026-12-22)*: a nominalised one declines (*der Alte*, *das
+    //    Neue*), so *das Elend*, *das Reich*, *ein hohes Gut* are nouns of their
+    //    own, and with no card for them they read as nothing. A noun straight
+    //    after makes it part of a name (*die Smart City*).
+    if (direct && direct.pos === 'adjective' && pos > 0 && tok[0] !== tok[0].toLowerCase()
+      && lc === stripArticle(direct.term).toLowerCase() && !lc.endsWith('e') && !BARE_NOMINAL.test(lc)
+      && !(next && !nextBound && next[0] !== next[0].toLowerCase())) {
+      const isAdjective = (t: string) => index.get(t)?.pos === 'adjective' || !!deinflectAdjective(t);
+      // *unsagbares Elend* needs no article; otherwise walk back over the
+      // adjectives to a determiner (*ein hohes Gut*).
+      const last = before[before.length - 1] ?? '';
+      let k = before.length - 1;
+      while (k >= 0 && k >= before.length - 3 && !DET_GENDER.has(before[k]) && isAdjective(before[k])) k--;
+      if ((last.endsWith('es') && isAdjective(last)) || DET_GENDER.has(before[k] ?? '')) return null;
+    }
     // 4c. And the lowercase half *(2026-10-16)*: a lowercase token is never a noun.
     //    Adjectival nouns index their own stem — *der/die Jugendliche* owns
     //    `jugendliche` — so *jugendliche Täter* and *eine verdächtige Person* were
@@ -1163,7 +1218,10 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     //    Schwangere*. An inflected adjective stands before its noun, so a capital
     //    next is the tell — the same one 4c uses — and a noun opening a sentence is
     //    almost never followed directly by another.
-    if (direct && direct.pos === 'noun' && pos === 0 && next && next[0] !== next[0].toLowerCase()) {
+    //    A verb card that shares the spelling stands the same way: *Kühle Getränke*
+    //    is `kühl`, not `kühlen` (2026-12-22). The polite *Sie* is no noun.
+    if (direct && (direct.pos === 'noun' || isVerbCard(direct)) && pos === 0 && next
+      && next[0] !== next[0].toLowerCase() && !/^(Sie|Ihnen|Ihr\p{L}*)$/u.test(next)) {
       const adj = adjIndex.get(lc) ?? deinflectAdjective(lc);
       if (adj) return adj;
     }
@@ -1347,7 +1405,7 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     if (lc.includes('ss')) {
       for (const alt of [tok.replace(/ss/g, 'ß'), tok.replace('ss', 'ß'), tok.replace(/ss(?!.*ss)/, 'ß')]) {
         if (alt === tok) continue;
-        const hit = matchWord(alt, after, prev, pos, before, out, next, slots, perfekt, nextBound);
+        const hit = matchWord(alt, after, prev, pos, before, out, next, slots, perfekt, nextBound, barred);
         if (hit) return hit;
       }
     }
@@ -1367,11 +1425,22 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
     'arm', 'bus', 'eis', 'uhr', 'hof', 'typ', 'zoo', 'gas', 'tor']);
   const elementOk = (x: string) => x.length >= MIN_ELEMENT || SHORT_ELEMENTS.has(x);
 
+  /** Nouns whose plural ends in -er, by singular. */
+  const erPlural = new Set(corpus
+    .filter((w) => w.pos === 'noun' && pluralForms(w.term, w.plural).some((p) => /er$/.test(p)))
+    .map((w) => stripArticle(w.term).toLowerCase()));
+
   /** Resolve `lc` as a compound whose every element is known. Returns the head. */
   function splitCompound(lc: string, depth: number): Word | null {
     if (depth > 1 || lc.length < 6) return null;
     // Shortest known head first — German puts the head last, and *Bundes|amt* is
-    // right where *Bunde|samt* is not.
+    // right where *Bunde|samt* is not. But where the word before the short head is
+    // no noun card (*Jagdflug*), a longer head after one that is beats it
+    // *(2026-12-22)*: *Jagd|flugzeug* is a plane,
+    // not *Jagdflug|zeug*, and *Grund|nahrungsmittel* is food. Only a head that
+    // reaches into the shorter split's first word counts, so a linking letter is
+    // never read as the head's own (*Versuchs|tier*, not *Versuch|stier*).
+    let first: { head: Word; stemLength: number } | null = null;
     for (let cut = lc.length - 3; cut >= 3; cut--) {
       const tail = lc.slice(cut);
       if (!elementOk(tail)) continue;
@@ -1390,13 +1459,30 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
         // *Radio|sendung*. A schwa does take the -s (*Liebe|s|brief*), so only
         // a, i, o, u and y close the door.
         if ((fuge === 's' || fuge === 'es') && /[aiouy]$/.test(stem)) continue;
+        // The linking -er is a plural ending: *Kind|er|zimmer*. After a stem with no
+        // such plural, where `er` also opens a longer noun, it belongs to that
+        // noun: *Schaden|ersatz* headed *der Satz*, past *der Ersatz* (2026-12-22).
+        if (fuge === 'er' && !erPlural.has(stem) && index.get(`er${tail}`)?.pos === 'noun') continue;
         if (!fuge && pluralOnly.has(stem) && /[aiouy]s$/.test(stem)) continue;
-        if (index.get(stem) || adjIndex.get(stem) || splitCompound(stem, depth + 1)) return head;
+        if (first) {
+          if (cut < first.stemLength && (nounHead.has(stem) || adjIndex.has(stem))) return head;
+        } else if (index.get(stem) || adjIndex.get(stem) || splitCompound(stem, depth + 1)) {
+          // A first word that is a card of its own settles it: *Wandel|stern*.
+          if (depth > 0 || nounHead.has(stem)) return head;
+          first = { head, stemLength: stem.length };
+          break;
+        }
       }
     }
-    return null;
+    return first?.head ?? null;
   }
 
+  /** Is `lc` also spelled like a word that is no verb: *gleich*, *besser*, *leere*?
+   *  A noun does not count, because a lowercase token is never one. */
+  const alsoNoVerb = (lc: string): boolean => {
+    const head = plainHead.get(lc) ?? index.get(lc);
+    return (!!head && head.pos !== 'noun' && !isVerbCard(head)) || !!deinflectAdjective(lc);
+  };
   const annotate = (raw: string): Segment[] => {
     const text = cleanPaste(raw);
     // Two passes, because a separable verb cannot be resolved from its own token:
@@ -1499,17 +1585,51 @@ export function buildMatcher(corpus: Word[], attested?: Record<string, string[]>
       const prov: { viaCompound: boolean; particle?: string } = { viaCompound: false };
       const next = i + 1 < sentenceEnd(i) ? toks[i + 1].text : '';
       const ce = Math.min(cEnd[i], i + 1 + REACH);
+      const inCircumposition = (j: number): boolean => {
+        const set = CIRCUMPOSITION[lower[j]];
+        if (!set || j - 2 < cStart[i] || !set.has(lower[j - 1])) return false;
+        return lower[j - 2] === 'von' || (lower[j - 2] === 'zu' && j - 3 >= cStart[i] && lower[j - 3] === 'von');
+      };
+      /** *von*, or *von zu*, directly before the phrase that `aus` closes. */
+      const afterVon = (j: number): boolean => j - 2 >= cStart[i]
+        && (lower[j - 2] === 'von' || lower[j - 2] === 'vom' || (j - 3 >= cStart[i] && lower[j - 3] === 'von' && lower[j - 2] === 'zu'));
       const slots = new Set<string>();
       for (let j = i + 1; j < ce; j++) {
         if (j !== ce - 1 && !CLAUSE_JOIN.has(toks[j + 1].text.toLowerCase())) continue;
+        if (inCircumposition(j)) continue;
         const t = toks[j].text;
         slots.add(t[0] !== t[0].toLowerCase() ? CAP + t.toLowerCase() : t.toLowerCase());
       }
+      // A particle has one verb. Where another word in the clause can take it and
+      // can only be a verb, an adverb or adjective spelled like a stem leaves it
+      // to that word: *fängt gleich an* is `anfangen`, and *gleich* is no form of
+      // `angleichen` (2026-12-22). The other word must take the same particle, so
+      // *komm, halt dich fest* keeps `festhalten` beside *komm*. The search stops
+      // at a conjunction, whose other side has a verb of its own.
+      const takenElsewhere = (particle: string): boolean => {
+        for (const step of [-1, 1]) {
+          for (let k = i + step; k >= cStart[i] && k < Math.min(cEnd[i], i + 1 + REACH); k += step) {
+            if (COORDINATOR.has(lower[k])) break;
+            if (k !== sStart[k] && toks[k].text[0] !== lower[k][0]) continue;
+            if (!alsoNoVerb(lower[k]) && sepIndex.get(lower[k])?.some((e) => e.particle === particle)) return true;
+          }
+        }
+        return false;
+      };
+      const barred = (e: SepEntry): boolean => {
+        // *gutmachen* is to make amends, and apart it is *wieder gut*; *mach's
+        // gut* and *macht die Soße richtig gut* are `machen` and `gut`.
+        const clause = lower.slice(cStart[i], Math.min(cEnd[i], i + 1 + REACH));
+        if (e.word.term === 'gutmachen' && !clause.includes('wieder')) return true;
+        const last = Math.min(cEnd[i], i + 1 + REACH) - 1;
+        if (NO_VON.has(e.word.term) && lower[last] === e.particle && afterVon(last)) return true;
+        return alsoNoVerb(lower[i]) && takenElsewhere(e.particle);
+      };
       const own = claimed.get(i);
       const head = heads.get(i);
       const perfekt = (closes(i, ce) && lower.slice(cStart[i], i).some((t) => HABEN.has(t)))
         || (i + 1 < ce && HABEN.has(lower[i + 1]) && closes(i + 1, ce));
-      const w = head ?? own ?? (tok.length >= 2 ? matchWord(tok, after, prev, posInSentence, before, prov, next, slots, perfekt, i + 1 < toks.length && clauseB[i + 1]) : null);
+      const w = head ?? own ?? (tok.length >= 2 ? matchWord(tok, after, prev, posInSentence, before, prov, next, slots, perfekt, i + 1 < toks.length && clauseB[i + 1], barred) : null);
       // The particle the verb was matched on is the verb's too: the slot it landed
       // in, the first one that spells it.
       if (w && prov.particle) {
