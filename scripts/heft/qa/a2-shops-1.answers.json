@@ -17,6 +17,7 @@
   "50d824294b": "voc:A2:der Flohmarkt",
   "52e49605ad": "voc:A1:der Koffer",
   "537f6e4395": "voc:A2:der Friseur",
+  "56354351fe": "voc:A2:anziehen",
   "57dab70f57": "voc:A1:die Tasche",
   "591a97784e": "voc:A2:der Rucksack",
   "6447a30d93": "voc:A2:das Portemonnaie",
@@ -25,6 +26,7 @@
   "9e11cda394": "voc:A2:die Rolltreppe",
   "9fb471de9b": "voc:A2:der Schatz",
   "a15de94525": "voc:A1:der Markt",
+  "a35da08b5e": "voc:A2:die Rolltreppe",
   "a65871d9dd": "voc:A2:die Handtasche",
   "a697eb48c8": "voc:A2:die Nadel",
   "aa4c192109": "voc:A2:anziehen",
@@ -389,6 +391,50 @@
       "B": "cream (cosmetic) (die Creme)",
       "confidence": "sure",
       "why": "A is a bar of soap with bubbles and B is a jar of cream with a dab on a finger."
+     }
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "single",
+   "tester": "r2-b1",
+   "model": "sonnet",
+   "replies": {
+    "56354351fe": {
+     "en": "to put on (a coat)",
+     "alt": [
+      "to get dressed",
+      "to try on"
+     ],
+     "de": "anziehen"
+    },
+    "a35da08b5e": {
+     "en": "escalator",
+     "alt": [
+      "to go up",
+      "moving stairs"
+     ],
+     "de": "die Rolltreppe"
+    }
+   }
+  },
+  {
+   "round": 2,
+   "date": "2026-12-25",
+   "kind": "pair",
+   "tester": "r2-pairs",
+   "model": "sonnet",
+   "tests": {
+    "p1": {
+     "A": "41eec42bf7",
+     "B": "a35da08b5e",
+     "reply": {
+      "A": "stairs, staircase (die Treppe)",
+      "B": "escalator (die Rolltreppe)",
+      "confidence": "sure",
+      "why": "A is a plain fixed staircase with a railing, while B has a moving handrail, standing riders and an upward motion arrow."
      }
     }
    }

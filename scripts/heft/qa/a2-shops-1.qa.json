@@ -2,11 +2,11 @@
  "chunk": "a2-shops-1",
  "words": {
   "voc:A2:anziehen": {
-   "status": "failed",
-   "sha": "aa4c192109",
-   "bytes": 2681,
+   "status": "passed",
+   "sha": "56354351fe",
+   "bytes": 2238,
    "pencil": "coral",
-   "share": 0.73,
+   "share": 0.78,
    "tries": [
     {
      "sha": "aa4c192109",
@@ -20,10 +20,22 @@
      "de": "zu kurz",
      "pass": false,
      "article": null
+    },
+    {
+     "sha": "56354351fe",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "to put on (a coat)",
+     "alt": [
+      "to get dressed",
+      "to try on"
+     ],
+     "de": "anziehen",
+     "pass": true,
+     "article": null
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:rasieren": {
    "status": "passed",
@@ -391,11 +403,11 @@
    "pairs": []
   },
   "voc:A2:die Rolltreppe": {
-   "status": "failed",
-   "sha": "9e11cda394",
-   "bytes": 2293,
+   "status": "passed",
+   "sha": "a35da08b5e",
+   "bytes": 2430,
    "pencil": "graphite",
-   "share": 0.78,
+   "share": 0.67,
    "tries": [
     {
      "sha": "9e11cda394",
@@ -409,6 +421,19 @@
      "de": "die Treppe",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "a35da08b5e",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "escalator",
+     "alt": [
+      "to go up",
+      "moving stairs"
+     ],
+     "de": "die Rolltreppe",
+     "pass": true,
+     "article": "die"
     }
    ],
    "pairs": [
@@ -420,9 +445,17 @@
      "pass": true,
      "confidence": "sure",
      "why": "B has moving handrails and a person standing on it, while A is a fixed staircase with a banister."
+    },
+    {
+     "with": "voc:A1:die Treppe",
+     "round": 2,
+     "sha": "a35da08b5e",
+     "withSha": "41eec42bf7",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a plain fixed staircase with a railing, while B has a moving handrail, standing riders and an upward motion arrow."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:der Flohmarkt": {
    "status": "passed",

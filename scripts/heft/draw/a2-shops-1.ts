@@ -4,7 +4,7 @@
 // Kassierer, Koffer) the picture here is built to differ from it.
 import {
   P, d, path, circle, ellipse, rect, pen, pencil, picture, shadow, ground, roundRect,
-  figure, layers3, hand, scaled, gleam, mapPath, turn, circlePath, shoe, type Pt,
+  figure, layers3, hand, hanger, scaled, gleam, mapPath, turn, circlePath, shoe, type Pt,
 } from '../kit.ts';
 import { chunkOf } from '../chunks.ts';
 
@@ -31,25 +31,24 @@ function awning(x0: number, x1: number, y: number, h: number, k: number) {
 // Dressing and shaving.
 
 {
-  // Putting on a jumper: it is halfway down, over the head, arms up in the sleeves and
-  // the hands just out of the cuffs; a tuft of hair comes through the neck hole on top.
-  const BODY = 'M90 116 C88 100 90 88 84 78 L56 40 L76 26 L98 56 C98 40 106 32 120 32 C134 32 142 40 142 56 L164 26 L184 40 L156 78 C150 88 152 100 150 116 C130 121 110 121 90 116 Z';
-  const HAIR = 'M108 38 C102 30 106 20 114 25 C112 12 128 12 126 23 C134 16 142 28 132 38 C126 42 114 42 108 38 Z';
-  const TUMMY = 'M100 114 H140 V132 H100 Z';
-  const JEANS = 'M98 130 H142 L144 170 H126 L120 144 L114 170 H96 Z';
-  const hand0 = (x: number, y: number, f: number) => d`M${x - 5 * f} ${y + 8} C${x - 11 * f} ${y} ${x - 10 * f} ${y - 12} ${x - 2 * f} ${y - 12} C${x + 6 * f} ${y - 12} ${x + 8 * f} ${y - 6} ${x + 8 * f} ${y - 3} C${x + 14 * f} ${y - 6} ${x + 16 * f} ${y} ${x + 9 * f} ${y + 3} L${x + 6 * f} ${y + 6} Z`;
-  const HANDS = hand0(62, 26, 1) + ' ' + hand0(178, 26, -1);
-  const STRIPES = 'M91 100 C110 105 130 105 149 100 M90 108 C110 113 130 113 150 108 M87 82 C108 88 132 88 153 82 M89 90 C110 95 130 95 151 90 M96 64 C112 70 128 70 144 64 M90 71 C110 78 130 78 150 71';
+  // Putting on a coat, seen from behind: one arm is in its sleeve, the coat hangs across
+  // the back, the other arm reaches back into the empty sleeve; the hanger is left empty.
+  const TROUSERS = 'M82 128 H134 L140 186 H114 L108 148 L102 186 H76 Z';
+  const SHIRT = 'M80 72 C86 64 96 62 108 62 C120 62 132 64 138 72 L134 132 C118 136 98 136 82 132 Z';
+  const COAT = 'M98 63 C86 62 74 66 70 76 L60 172 C80 180 110 180 132 172 L142 152 L140 124 C128 106 112 80 98 63 Z';
+  const SLEEVE = 'M70 76 C58 82 52 100 44 134 L62 140 C66 120 70 108 76 100';
+  const EMPTY = 'M138 122 C146 114 164 116 168 126 L184 180 L160 186 L140 150 Z';
+  const HAIR = 'M87 46 C84 14 132 14 129 46 C130 56 126 62 120 64 C112 58 104 58 96 64 C90 62 86 56 87 46 Z';
+  const ARM = 'M134 76 L170 92 L154 124';
   draw('anziehen', picture(
-    pen(path(TUMMY, { fill: 'paper' }), path(JEANS, { fill: 'paper' })),
-    pencil(path(TUMMY, { fill: P.skin2 })),
-    pen(path(JEANS), path('M120 130 V144 M98 136 H142', { 'stroke-width': 1.6 }), shoe([104, 170], -1), shoe([136, 170], 1), path(TUMMY), circle(120, 126, 1.5, { 'stroke-width': 1.6 }),
-      path(HANDS, { fill: 'paper' }), path(BODY, { fill: 'paper' })),
-    pencil(path(BODY, { fill: P.coral }), path(HAIR, { fill: P.brown }), path(HANDS, { fill: P.skin2 })),
-    pen(path(BODY), path(STRIPES, { 'stroke-width': 1.6 }), path('M66 46 L86 32 M174 46 L154 32', { 'stroke-width': 1.8 }), ellipse(120, 37, 15, 5.5, { 'stroke-width': 2.2 }),
-      path(HAIR, { fill: 'paper' })),
-    pencil(path(HAIR, { fill: P.brown })),
-    pen(path(HAIR), path(HANDS), ground(70, 170)),
+    pen(path(TROUSERS, { fill: 'paper' }), path(SHIRT, { fill: 'paper' }), circle(108, 42, 20, { fill: 'paper' })),
+    pencil(circle(108, 42, 20, { fill: P.skin2 }), path(HAIR, { fill: P.brown })),
+    pen(path(TROUSERS), path(SHIRT), circle(108, 42, 20), path(HAIR), path(COAT, { fill: 'paper' }), path(SLEEVE, { fill: 'paper' }), circle(51, 143, 7, { fill: 'paper' }),
+      path(ARM, { 'stroke-width': 5.5 }), path(EMPTY, { fill: 'paper' })),
+    pencil(path(COAT, { fill: P.coral }), path(SLEEVE + ' Z', { fill: P.coral }), path(EMPTY, { fill: P.coral }), circle(51, 143, 7, { fill: P.skin2 })),
+    pen(path(COAT), path(SLEEVE), path('M46 126 L64 132', { 'stroke-width': 1.8 }), circle(51, 143, 7), path('M92 66 C100 74 108 74 112 68 M72 100 C70 130 68 150 66 172 M96 100 C100 130 104 150 104 176', { 'stroke-width': 1.8 }),
+      path(EMPTY), ellipse(153, 122, 15, 6, { 'stroke-width': 2.2 }), path('M160 176 L182 169', { 'stroke-width': 1.8 })),
+    pen(path('M154 124 L156 117', { 'stroke-width': 5.5 }), hanger(205, 46), path('M183 60 H227', {}), circle(205, 26, 3, { fill: 'paper' })),
   ));
 }
 
@@ -307,24 +306,32 @@ function awning(x0: number, x1: number, y: number, h: number, k: number) {
 }
 
 {
-  // The escalator: grooved metal steps in a slope, the moving handrail curling round at
-  // both ends, someone standing still as it carries them up.
-  let STEPS = 'M34 176 H56';
-  for (let i = 0; i < 6; i++) STEPS += d` V${160 - i * 16} H${78 + i * 22}`;
-  STEPS += ' H214 V84 L112 176 Z';
-  const SIDE = 'M44 176 L172 76 H214 V100 L122 176 Z';
-  const RAIL = 'M34 124 C24 124 22 140 36 140 H52 L170 50 C176 46 180 44 188 44 H206 C220 44 220 60 206 60 H190 C186 60 182 62 178 64 L62 154 C58 156 54 156 50 156';
-  const f = figure({
-    head: [112, 34], neck: [110, 48], hip: [108, 88],
-    farArm: [[110, 52], [100, 70], [102, 88]], nearArm: [[110, 52], [124, 70], [138, 76]],
-    farLeg: [[106, 88], [104, 108], [102, 122]], nearLeg: [[110, 88], [116, 108], [116, 122]],
-  }, { skin: P.skin2, hair: 'short', hairPencil: P.graphite, top: P.sky });
-  const treads = Array.from({ length: 6 }, (_, i) => d`M${56 + i * 22} ${163 - i * 16} H${75 + i * 22}`).join(' ');
+  // The escalator: ridged steps behind a glass side, the thick black handrail looping
+  // round at both ends, two people standing still with their luggage, the way it moves.
+  const STEPS = 'M14 170 H60 V152 H84 V134 H108 V116 H132 V98 H156 V80 H230 V100 H188 L96 176 H14 Z';
+  const RAIL = 'M46 150 H32 C16 150 16 126 32 126 H50 L146 54 C152 50 156 48 164 48 H214 C230 48 230 70 214 70 H200';
+  const RAIL2 = mapPath(RAIL, ([x, y]) => [x, y + 3.5]);
+  const treads = 'M22 175 V170 M30 175 V170 M38 175 V170 M46 175 V170 M200 85 V80 M208 85 V80 M216 85 V80 M224 85 V80 M62 156 H82 M86 138 H106 M110 120 H130 M134 102 H154';
+  const ARROW = 'M127.7 168.5 L189.3 120.5 L183.7 113.4 L214 110 L203.5 138.6 L197.9 131.5 L136.3 179.5 Z';
+  const who = (x: number, y: number) => ({
+    head: circle(x, y - 62, 10, { fill: 'paper' }),
+    body: d`M${x - 11} ${y - 26} C${x - 12} ${y - 46} ${x - 8} ${y - 50} ${x} ${y - 50} C${x + 8} ${y - 50} ${x + 12} ${y - 46} ${x + 11} ${y - 26} Z`,
+    legs: d`M${x - 5} ${y - 26} V${y - 2} M${x + 5} ${y - 26} V${y - 2}`,
+    hair: d`M${x - 10} ${y - 60} C${x - 12} ${y - 76} ${x + 12} ${y - 76} ${x + 10} ${y - 60} C${x + 4} ${y - 67} ${x - 4} ${y - 67} ${x - 10} ${y - 60} Z`,
+  });
+  const a = who(95, 134); const b = who(141, 98);
+  const BAG = 'M108 108 H124 L126 128 H106 Z';
+  const CASE = 'M159 54 H176 V77 H159 Z';
+  const arms = 'M104 90 L116 108 M150 54 L167 46';
   draw('die Rolltreppe', picture(
     pencil(path(STEPS, { fill: P.graphite })),
-    pen(path(STEPS), path(treads, { 'stroke-width': 1.3 }), path('M112 176 L214 84', { 'stroke-width': 2.6 }), path('M22 176 H56', { 'stroke-width': 4 })),
-    ...layers3(f),
-    pen(path(RAIL, { 'stroke-width': 5.5 }), path('M66 144 V128 M112 108 V92 M158 72 V60', { 'stroke-width': 2.2 }), ground(14, 230, 180)),
+    pen(path(STEPS), path(treads, { 'stroke-width': 1.6 }), path(a.legs + ' ' + b.legs, { 'stroke-width': 5.5 }), path(a.body, { fill: 'paper' }), path(b.body, { fill: 'paper' }), a.head, b.head),
+    pencil(path(a.body, { fill: P.coral }), path(b.body, { fill: P.coral }), path(a.hair, { fill: P.brown }), path(b.hair, { fill: P.brown })),
+    pen(path(a.body), path(b.body), path(a.hair), path(b.hair), path(arms, { 'stroke-width': 4 }), path(BAG, { fill: 'paper' }), path('M112 108 C112 100 120 100 120 108', { 'stroke-width': 2 }),
+      path(CASE, { fill: 'paper' }), path('M164 54 V46 H171 V54 M165 60 V72 M170 60 V72', { 'stroke-width': 2 }), circle(162, 79, 2, { 'stroke-width': 1.8 }), circle(173, 79, 2, { 'stroke-width': 1.8 }),
+      path('M40 146 L56 134 M50 156 L62 147 M186 66 L196 58', { 'stroke-width': 1.3 }), path(RAIL, { 'stroke-width': 5.5 }), path(RAIL2, { 'stroke-width': 5.5 }), path(ARROW, { fill: 'paper' })),
+    pencil(path(ARROW, { fill: P.coral })),
+    pen(path(ARROW)),
   ));
 }
 

@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-shops-1.answers.json and a2-shops-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **22 passed** · 2 failed · 0 untested · 0 skipped
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -12,7 +12,7 @@ words given, and pass only if told apart with the drawings that ship.
 
 | | Word | Named as (English · German) | Article | Drawings | Pair | Pencil | Bytes |
 |---|---|---|---|---|---|---|---|
-| ✗ | anziehen | too short · zu kurz | – | 1 | – | coral 73% | 2681 |
+| ✓ | anziehen | to put on (a coat) · anziehen | – | 2 | – | coral 78% | 2238 |
 | ✓ | rasieren | to shave · sich rasieren | – | 1 | – | skin1 60% | 2953 |
 | ✓ | die Umkleidekabine | fitting room · die Umkleidekabine | ✓ | 1 | das Bekleidungsgeschäft ✓ sure | brick 82% | 2510 |
 | ✓ | das Bekleidungsgeschäft | clothing store · das Modegeschäft | ✓ | 1 | die Umkleidekabine ✓ sure | sky 68% | 2347 |
@@ -25,7 +25,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Quittung | receipt · die Quittung | ✓ | 1 | – | graphite 100% | 1352 |
 | ✓ | die Buchhandlung | bookshop · die Buchhandlung | ✓ | 1 | die Bibliothek ✓ sure | leaf 44% | 1851 |
 | ✓ | das Einkaufszentrum | shopping centre · das Einkaufszentrum | ✓ | 1 | – | ochre 59% | 2178 |
-| ✗ | die Rolltreppe | stairs · die Treppe | ✓ | 1 | die Treppe ✓ sure | graphite 78% | 2293 |
+| ✓ | die Rolltreppe | escalator · die Rolltreppe | ✓ | 2 | die Treppe ✓ sure | graphite 67% | 2430 |
 | ✓ | der Flohmarkt | flea market · der Flohmarkt | ✓ | 1 | der Markt ✓ sure | camel 50% | 2279 |
 | ✓ | das Parfüm | perfume · das Parfüm | ✓ | 1 | – | coral 73% | 1271 |
 | ✓ | die Seife | soap · die Seife | ✓ | 1 | die Creme ✓ sure | leaf 66% | 1588 |
@@ -37,10 +37,10 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Friseur | hairdresser · der Friseur | ✓ | 1 | – | coral 49% | 3228 |
 | ✓ | die Kassiererin | cashier · die Kassiererin | ✓ | 1 | der Kassierer ✓ fairly sure | brown 45% | 2920 |
 
-## Open
+## Redrawn after a blind failure
 
-- **anziehen** (failed): redraw it.
-- **die Rolltreppe** (failed): redraw it.
+- **anziehen**: round 1, drawing aa4c192109: “too short” · zu kurz ✗ → round 2, drawing 56354351fe: “to put on (a coat)” · anziehen ✓.
+- **die Rolltreppe**: round 1, drawing 9e11cda394: “stairs” · die Treppe ✗ → round 2, drawing a35da08b5e: “escalator” · die Rolltreppe ✓.
 
 ## Skipped
 
