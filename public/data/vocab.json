@@ -47268,43 +47268,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:selbständig",
-    "term": "selbständig",
-    "en": "independent, self-employed",
-    "pos": "adjective",
-    "level": "A2",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈzɛlpstˌʃtɛndɪç",
-    "def": "ohne Hilfe anderer oder Anleitung (auskommend)",
-    "syn": [
-      "eigenständig",
-      "unabhängig"
-    ],
-    "ant": [
-      "angestellt"
-    ],
-    "ex": [
-      {
-        "de": "Meine Schwester ist selbständig.",
-        "en": "My sister is self-employed.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Die Kinder arbeiten schon recht selbständig.",
-        "en": "The children already work quite independently.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Wer selbständig ist, trägt das ganze Risiko allein.",
-        "en": "Those who are self-employed bear all the risk alone.",
-        "lvl": "B2"
-      }
-    ],
-    "field": "Work",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:die Bewerbungsunterlagen",
     "term": "die Bewerbungsunterlagen",
     "en": "application documents",
@@ -53596,8 +53559,14 @@
     "plural": null,
     "ipa": "ˈzɛlpstˌʃtɛndɪç",
     "def": "independent",
-    "syn": [],
-    "ant": [],
+    "syn": [
+      "eigenständig",
+      "unabhängig",
+      "selbständig"
+    ],
+    "ant": [
+      "angestellt"
+    ],
     "ex": [
       {
         "de": "Sie arbeitet selbstständig.",
@@ -53613,6 +53582,21 @@
         "de": "Selbstständig zu arbeiten bedeutet Freiheit, aber auch volle Verantwortung.",
         "en": "Working independently means freedom, but also full responsibility.",
         "lvl": "C1"
+      },
+      {
+        "de": "Meine Schwester ist selbstständig.",
+        "en": "My sister is self-employed.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Die Kinder arbeiten schon recht selbstständig.",
+        "en": "The children already work quite independently.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wer selbstständig ist, trägt das ganze Risiko allein.",
+        "en": "Those who are self-employed bear all the risk alone.",
+        "lvl": "B2"
       }
     ],
     "field": "Adjectives",
@@ -75328,7 +75312,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "pʁoˈbleːm",
+    "ipa": "aɪ̯n pʁoˈbleːm ˈløːzn̩",
     "def": "schwierige, noch ungelöste Aufgabe",
     "syn": [
       "Frage",
@@ -76875,33 +76859,6 @@
       }
     ],
     "field": "Adjectives",
-    "kind": "word"
-  },
-  {
-    "id": "voc:A1:Herzlich willkommen!",
-    "term": "Herzlich willkommen!",
-    "en": "Welcome!",
-    "pos": "phrase",
-    "level": "A1",
-    "gender": null,
-    "plural": null,
-    "ipa": "ˈhɛʁt͡slɪç vɪlˈkɔmən",
-    "def": "A warm greeting used to welcome someone.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Herzlich willkommen in unserer Stadt!",
-        "en": "Welcome to our city!",
-        "lvl": "A1"
-      },
-      {
-        "de": "Herzlich willkommen zu Hause!",
-        "en": "Welcome home!",
-        "lvl": "A1"
-      }
-    ],
-    "field": "Useful Phrases",
     "kind": "word"
   },
   {
@@ -81593,7 +81550,8 @@
     "ipa": "t͡seːʔoːˈt͡svaɪ̯ʔaʊ̯sˌʃtoːs",
     "def": "The carbon dioxide released into the air, mainly by burning fuel.",
     "syn": [
-      "CO2-Emission"
+      "CO2-Emission",
+      "CO₂-Ausstoß"
     ],
     "ant": [],
     "ex": [
@@ -81606,6 +81564,16 @@
         "de": "Der CO2-Ausstoß muss drastisch sinken.",
         "en": "CO2 emissions have to fall drastically.",
         "lvl": "B2"
+      },
+      {
+        "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
+        "en": "Traffic causes a large part of CO₂ emissions.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
+        "en": "Per capita CO₂ emissions are twice as high here.",
+        "lvl": "C1"
       }
     ],
     "field": "Climate Change",
@@ -95376,7 +95344,7 @@
     "level": "C1",
     "gender": null,
     "plural": null,
-    "ipa": "ˈanɡəviːzn̩",
+    "ipa": "ˈanɡəviːzn̩ zaɪ̯n aʊ̯f",
     "def": "To rely on something or someone in order to manage.",
     "syn": [],
     "ant": [],
@@ -95568,7 +95536,7 @@
     "level": "C1",
     "gender": null,
     "plural": null,
-    "ipa": "ˈaʊ̯sʁɪçtn̩",
+    "ipa": "ˈaʊ̯sʁɪçtn̩ aʊ̯f",
     "def": "To direct or shape something toward a particular aim.",
     "syn": [],
     "ant": [],
@@ -97167,33 +97135,6 @@
       {
         "de": "Bei Regen sinkt die Wahlbeteiligung erfahrungsgemäß.",
         "en": "Experience shows that voter turnout falls when it rains.",
-        "lvl": "C1"
-      }
-    ],
-    "field": "Politics & Sustainability",
-    "kind": "word"
-  },
-  {
-    "id": "voc:C1:der CO₂-Ausstoß",
-    "term": "der CO₂-Ausstoß",
-    "en": "CO₂ emissions",
-    "pos": "noun",
-    "level": "C1",
-    "gender": "der",
-    "plural": "die CO₂-Ausstöße",
-    "ipa": "t͡seːʔoːt͡svaɪ̯ˈʔaʊ̯sʃtoːs",
-    "def": "The carbon dioxide released into the air, mainly by burning fuel.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
-        "en": "Traffic causes a large part of CO₂ emissions.",
-        "lvl": "C1"
-      },
-      {
-        "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
-        "en": "Per capita CO₂ emissions are twice as high here.",
         "lvl": "C1"
       }
     ],
@@ -100783,6 +100724,16 @@
       {
         "de": "Herzlich willkommen an unserer Schule!",
         "en": "A warm welcome to our school!",
+        "lvl": "A1"
+      },
+      {
+        "de": "Herzlich willkommen in unserer Stadt!",
+        "en": "Welcome to our city!",
+        "lvl": "A1"
+      },
+      {
+        "de": "Herzlich willkommen zu Hause!",
+        "en": "Welcome home!",
         "lvl": "A1"
       }
     ],
@@ -120036,33 +119987,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:die Dynastíe",
-    "term": "die Dynastíe",
-    "en": "dynasty",
-    "pos": "noun",
-    "level": "B1",
-    "gender": "die",
-    "plural": "die Dynastien",
-    "ipa": "dynasˈtiː",
-    "def": "A line of rulers from the same family.",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Die Dynastie herrschte über dreihundert Jahre.",
-        "en": "The dynasty ruled for over three hundred years.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Nach dem Tod des Königs endete die Dynastie.",
-        "en": "After the king's death the dynasty ended.",
-        "lvl": "B2"
-      }
-    ],
-    "field": "Political and legal philosophy",
-    "kind": "word"
-  },
-  {
     "id": "voc:B1:die Souveränität",
     "term": "die Souveränität",
     "en": "sovereignty",
@@ -138350,7 +138274,7 @@
   {
     "id": "voc:A2:setzen",
     "term": "setzen",
-    "en": "causative of sitzen: to set",
+    "en": "to sit down; put",
     "pos": "verb",
     "level": "A2",
     "gender": null,
@@ -138998,7 +138922,7 @@
   {
     "id": "voc:A2:dabei",
     "term": "dabei",
-    "en": "pronominal adverb of bei",
+    "en": "with it, there",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -139273,7 +139197,7 @@
   {
     "id": "voc:B1:eben",
     "term": "eben",
-    "en": "just, simply, indicating that something is generally known or cannot be changed, and is therefore to be accepted",
+    "en": "just, simply",
     "pos": "adverb",
     "level": "B1",
     "gender": null,
@@ -139333,7 +139257,7 @@
   {
     "id": "voc:B1:eher",
     "term": "eher",
-    "en": "comparative degree of bald / früh: sooner, earlier",
+    "en": "more, rather, sooner",
     "pos": "adverb",
     "level": "B1",
     "gender": null,
@@ -140959,7 +140883,7 @@
   {
     "id": "voc:A2:der Autofahrer",
     "term": "der Autofahrer",
-    "en": "A motorist.",
+    "en": "motorist, car driver",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -146270,7 +146194,7 @@
   {
     "id": "voc:A2:öfter",
     "term": "öfter",
-    "en": "comparative degree of oft",
+    "en": "often, more often",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -147759,7 +147683,7 @@
   {
     "id": "voc:B1:die Spur",
     "term": "die Spur",
-    "en": "trace any small amount)",
+    "en": "trail, trace, sign",
     "pos": "noun",
     "level": "B1",
     "gender": "die",
@@ -149700,7 +149624,7 @@
   {
     "id": "voc:A2:der Amerikaner",
     "term": "der Amerikaner",
-    "en": "American)",
+    "en": "American",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -150150,7 +150074,7 @@
   {
     "id": "voc:A2:halt",
     "term": "halt",
-    "en": "Indicating that something is generally known, or cannot be changed, or the like",
+    "en": "just, simply",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -150318,7 +150242,7 @@
   {
     "id": "voc:A2:die Kugel",
     "term": "die Kugel",
-    "en": "a ball, usually solid",
+    "en": "scoop, ball, bullet",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -150574,7 +150498,7 @@
   {
     "id": "voc:A2:der Motorradfahrer",
     "term": "der Motorradfahrer",
-    "en": "motorcyclist: someone who rides a motorcycle",
+    "en": "motorcyclist, biker",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -151683,7 +151607,7 @@
   {
     "id": "voc:B1:die Autorin",
     "term": "die Autorin",
-    "en": "female equivalent of Autor: female author, authoress",
+    "en": "(female) author",
     "pos": "noun",
     "level": "B1",
     "gender": "die",
@@ -158223,7 +158147,7 @@
   {
     "id": "voc:A2:der Burger",
     "term": "der Burger",
-    "en": "A burger",
+    "en": "burger",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -162497,7 +162421,7 @@
   {
     "id": "voc:B2:die Etappe",
     "term": "die Etappe",
-    "en": "stage, leg of a cycle race or rally)",
+    "en": "stage, leg",
     "pos": "noun",
     "level": "B2",
     "gender": "die",
@@ -169598,7 +169522,7 @@
   {
     "id": "voc:A2:rausfinden",
     "term": "rausfinden",
-    "en": "clipping of herausfinden",
+    "en": "to find out",
     "pos": "verb",
     "level": "A2",
     "gender": null,
@@ -170427,7 +170351,7 @@
   {
     "id": "voc:B1:gewöhnlich",
     "term": "gewöhnlich",
-    "en": "usual, ordinary; usually",
+    "en": "usually; usual, ordinary",
     "pos": "adjective",
     "level": "B1",
     "gender": null,
@@ -170808,7 +170732,7 @@
   {
     "id": "voc:B1:rausholen",
     "term": "rausholen",
-    "en": "clipping of herausholen",
+    "en": "to get out",
     "pos": "verb",
     "level": "B1",
     "gender": null,
@@ -172945,7 +172869,7 @@
   {
     "id": "voc:B1:erschrecken",
     "term": "erschrecken",
-    "en": "to be frightened",
+    "en": "to frighten, to startle",
     "pos": "verb",
     "level": "B1",
     "gender": null,
@@ -178240,7 +178164,7 @@
   {
     "id": "voc:B2:ohnmächtig",
     "term": "ohnmächtig",
-    "en": "unconscious.)",
+    "en": "unconscious",
     "pos": "adjective",
     "level": "B2",
     "gender": null,
@@ -182694,16 +182618,18 @@
     "kind": "word"
   },
   {
-    "id": "voc:B2:der Whisky",
+    "id": "voc:B1:der Whisky",
     "term": "der Whisky",
     "en": "whisky",
     "pos": "noun",
-    "level": "B2",
+    "level": "B1",
     "gender": "der",
     "plural": "die Whiskys",
     "ipa": "ˈvɪski",
     "def": "whisky (alcoholic drink)",
-    "syn": [],
+    "syn": [
+      "der Whiskey"
+    ],
     "ant": [],
     "ex": [
       {
@@ -182715,6 +182641,16 @@
         "de": "Dieser Whisky ist zu stark.",
         "en": "This whisky is too strong.",
         "lvl": "B2"
+      },
+      {
+        "de": "Er trinkt gern einen Whisky am Abend.",
+        "en": "He likes a whisky in the evening.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Whisky kommt aus Schottland.",
+        "en": "The whisky comes from Scotland.",
+        "lvl": "B1"
       }
     ],
     "field": "Food and beverages",
@@ -183222,7 +183158,7 @@
   {
     "id": "voc:C1:dürr",
     "term": "dürr",
-    "en": "dried up, desiccated, especially",
+    "en": "parched, scrawny",
     "pos": "adjective",
     "level": "C1",
     "gender": null,
@@ -183905,7 +183841,7 @@
   {
     "id": "voc:C1:der Komfort",
     "term": "der Komfort",
-    "en": "a state of relative luxury, ample sufficiency, especially with regard to mod cons",
+    "en": "comfort, luxury",
     "pos": "noun",
     "level": "C1",
     "gender": "der",
@@ -185290,7 +185226,7 @@
   {
     "id": "voc:A1:das Menü",
     "term": "das Menü",
-    "en": "a set of dishes with few choices to be made, usually consisting of two or more courses",
+    "en": "set meal, set menu",
     "pos": "noun",
     "level": "A1",
     "gender": "das",
@@ -185631,7 +185567,7 @@
   {
     "id": "voc:A2:die Badehose",
     "term": "die Badehose",
-    "en": "A pair of swimming trunks",
+    "en": "swimming trunks",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -185661,7 +185597,7 @@
   {
     "id": "voc:A2:der Beutel",
     "term": "der Beutel",
-    "en": "a small to medium-sized bag, usually of fabric",
+    "en": "bag, pouch",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -185945,7 +185881,7 @@
   {
     "id": "voc:A2:die Köchin",
     "term": "die Köchin",
-    "en": "cook, a cooker",
+    "en": "(female) cook",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -186968,7 +186904,7 @@
   {
     "id": "voc:A2:der Weißwein",
     "term": "der Weißwein",
-    "en": "white wine)",
+    "en": "white wine",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -187816,7 +187752,7 @@
   {
     "id": "voc:A1:das Oktoberfest",
     "term": "das Oktoberfest",
-    "en": "A two-week public festival in Munich, held yearly in late September and early October, known especially for the large party tents in which revellers consume beer on long benches.",
+    "en": "Munich beer festival",
     "pos": "noun",
     "level": "A1",
     "gender": "das",
@@ -189122,33 +189058,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:A2:der Klub",
-    "term": "der Klub",
-    "en": "alternative spelling of Club",
-    "pos": "noun",
-    "level": "A2",
-    "gender": "der",
-    "plural": "die Klubs",
-    "ipa": "klʊp",
-    "def": "The continuation of a political party in the National Council of Austria and the parliament of an Austrian federal state, in other parliaments called Fraktion",
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Willkommen im Klub!",
-        "en": "Welcome to the club.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Der Klub hat dreißig Mitglieder.",
-        "en": "The club has thirty members.",
-        "lvl": "A2"
-      }
-    ],
-    "field": "Free time",
-    "kind": "word"
-  },
-  {
     "id": "voc:A2:das Kochbuch",
     "term": "das Kochbuch",
     "en": "cookbook",
@@ -189234,7 +189143,7 @@
   {
     "id": "voc:A2:die Leine",
     "term": "die Leine",
-    "en": "line, cord, especially",
+    "en": "line, cord, lead",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -191628,7 +191537,7 @@
   {
     "id": "voc:B1:das Kindermädchen",
     "term": "das Kindermädchen",
-    "en": "nanny)",
+    "en": "nanny",
     "pos": "noun",
     "level": "B1",
     "gender": "das",
@@ -206603,7 +206512,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "ˈdɛŋkn̩",
+    "ipa": "ˈdɛŋkn̩ an",
     "def": "To have someone or something in your mind.",
     "syn": [],
     "ant": [],
@@ -206630,7 +206539,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "ˈvaʁtn̩",
+    "ipa": "ˈvaʁtn̩ aʊ̯f",
     "def": "To stay where you are until someone or something comes.",
     "syn": [],
     "ant": [],
@@ -208023,8 +207932,10 @@
     "gender": "der",
     "plural": "die Clubs",
     "ipa": "klʊp",
-    "def": null,
-    "syn": [],
+    "def": "A group of people who meet for a shared interest.",
+    "syn": [
+      "der Klub"
+    ],
     "ant": [],
     "ex": [
       {
@@ -208035,6 +207946,16 @@
       {
         "de": "Beide Clubs spielen am Samstag gegeneinander.",
         "en": "Both clubs play against each other on Saturday.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Willkommen im Club!",
+        "en": "Welcome to the club.",
+        "lvl": "A2"
+      },
+      {
+        "de": "Der Club hat dreißig Mitglieder.",
+        "en": "The club has thirty members.",
         "lvl": "A2"
       }
     ],
@@ -217762,27 +217683,32 @@
     "kind": "word"
   },
   {
-    "id": "voc:C1:die Dynastie",
+    "id": "voc:B1:die Dynastie",
     "term": "die Dynastie",
     "en": "dynasty",
     "pos": "noun",
-    "level": "C1",
+    "level": "B1",
     "gender": "die",
     "plural": "die Dynastien",
     "ipa": "dynasˈtiː",
-    "def": null,
+    "def": "A line of rulers from the same family.",
     "syn": [],
     "ant": [],
     "ex": [
       {
-        "de": "Die Dynastie regierte über dreihundert Jahre.",
-        "en": "The dynasty ruled for over three hundred years.",
-        "lvl": "C1"
-      },
-      {
         "de": "Die Familie baute eine Dynastie in der Formel 1 auf.",
         "en": "The family built a dynasty in Formula 1.",
         "lvl": "C1"
+      },
+      {
+        "de": "Die Dynastie herrschte über dreihundert Jahre.",
+        "en": "The dynasty ruled for over three hundred years.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Nach dem Tod des Königs endete die Dynastie.",
+        "en": "After the king's death the dynasty ended.",
+        "lvl": "B2"
       }
     ],
     "field": "Politics & History",
@@ -291553,33 +291479,6 @@
     "kind": "word"
   },
   {
-    "id": "voc:B1:der Whiskey",
-    "term": "der Whiskey",
-    "en": "whiskey",
-    "pos": "noun",
-    "level": "B1",
-    "gender": "der",
-    "plural": "die Whiskeys",
-    "ipa": "ˈvɪski",
-    "def": null,
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Er trinkt gern einen Whiskey am Abend.",
-        "en": "He likes a whiskey in the evening.",
-        "lvl": "B1"
-      },
-      {
-        "de": "Der Whiskey kommt aus Irland.",
-        "en": "The whiskey comes from Ireland.",
-        "lvl": "B1"
-      }
-    ],
-    "field": "Food and beverages",
-    "kind": "word"
-  },
-  {
     "id": "voc:C1:prognostizieren",
     "term": "prognostizieren",
     "en": "to forecast",
@@ -302578,7 +302477,9 @@
     "plural": "die Discos",
     "ipa": "ˈdɪsko",
     "def": null,
-    "syn": [],
+    "syn": [
+      "die Disko"
+    ],
     "ant": [],
     "ex": [
       {
@@ -302590,6 +302491,11 @@
         "de": "Die Disco ist bis vier Uhr offen.",
         "en": "The club is open until four.",
         "lvl": "A1"
+      },
+      {
+        "de": "Die Disco schließt um fünf Uhr morgens.",
+        "en": "The disco closes at five in the morning.",
+        "lvl": "A2"
       }
     ],
     "field": "Free time",
@@ -327379,33 +327285,6 @@
       }
     ],
     "field": "Literature",
-    "kind": "word"
-  },
-  {
-    "id": "voc:A2:die Disko",
-    "term": "die Disko",
-    "en": "disco, club",
-    "pos": "noun",
-    "level": "A2",
-    "gender": "die",
-    "plural": "die Diskos",
-    "ipa": "ˈdɪsko",
-    "def": null,
-    "syn": [],
-    "ant": [],
-    "ex": [
-      {
-        "de": "Am Samstag gehen wir in die Disko.",
-        "en": "On Saturday we're going to the disco.",
-        "lvl": "A2"
-      },
-      {
-        "de": "Die Disko schließt um fünf Uhr morgens.",
-        "en": "The disco closes at five in the morning.",
-        "lvl": "A2"
-      }
-    ],
-    "field": "Free time",
     "kind": "word"
   },
   {
@@ -366296,7 +366175,7 @@
   {
     "id": "voc:B2:der Infekt",
     "term": "der Infekt",
-    "en": "infection (especially a cold or a bug)",
+    "en": "infection, bug",
     "pos": "noun",
     "level": "B2",
     "gender": "der",
@@ -391352,7 +391231,7 @@
   {
     "id": "voc:C1:das Gefilde",
     "term": "das Gefilde",
-    "en": "(usually plural) realms, parts, territory",
+    "en": "territory, parts (usually plural)",
     "pos": "noun",
     "level": "C1",
     "gender": "das",
@@ -396099,6 +395978,195 @@
       }
     ],
     "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:angleichen",
+    "term": "angleichen",
+    "en": "to align, to adjust",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌɡlaɪ̯çn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Firma gleicht die Löhne an die Preise an.",
+        "en": "The company is bringing wages into line with prices.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die beiden Länder haben ihre Regeln angeglichen.",
+        "en": "The two countries have aligned their rules.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ausarbeiten",
+    "term": "ausarbeiten",
+    "en": "to work out, to draft",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌʔaʁbaɪ̯tn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie arbeitet gerade einen neuen Plan aus.",
+        "en": "She is working out a new plan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Team hat den Vertrag sorgfältig ausgearbeitet.",
+        "en": "The team drafted the contract carefully.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:gutmachen",
+    "term": "gutmachen",
+    "en": "to make up for",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈɡuːtˌmaxn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er macht seinen Fehler mit einem Geschenk wieder gut.",
+        "en": "He makes up for his mistake with a present.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Diesen Schaden hat niemand je wieder gutgemacht.",
+        "en": "Nobody ever made good this damage.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:anspielen",
+    "term": "anspielen",
+    "en": "to allude, to hint",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌʃpiːlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er spielt auf den Streit von gestern an.",
+        "en": "He is alluding to yesterday's argument.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie hat mehrmals auf sein Alter angespielt.",
+        "en": "She hinted at his age several times.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ausbessern",
+    "term": "ausbessern",
+    "en": "to mend, to repair",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌbɛsɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mein Opa bessert jedes Frühjahr den Zaun aus.",
+        "en": "My grandpa mends the fence every spring.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Arbeiter haben die Straße nur notdürftig ausgebessert.",
+        "en": "The workers have only patched up the road.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:leeren",
+    "term": "leeren",
+    "en": "to empty",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈleːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Post leert den Briefkasten zweimal am Tag.",
+        "en": "The postal service empties the letterbox twice a day.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er leerte sein Glas in einem Zug.",
+        "en": "He emptied his glass in one go.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:kühlen",
+    "term": "kühlen",
+    "en": "to cool, to chill",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈkyːlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir kühlen die Getränke im Keller.",
+        "en": "We chill the drinks in the cellar.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er kühlte sein geschwollenes Knie mit Eis.",
+        "en": "He cooled his swollen knee with ice.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
     "kind": "word"
   }
 ]

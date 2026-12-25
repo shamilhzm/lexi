@@ -1,0 +1,124 @@
+[
+ {
+  "id": "voc:B1:der Whisky",
+  "at": 2,
+  "expect": {
+   "de": "Er trinkt gern einen Whiskey am Abend.",
+   "en": "He likes a whiskey in the evening."
+  },
+  "de": "Er trinkt gern einen Whisky am Abend.",
+  "en": "He likes a whisky in the evening."
+ },
+ {
+  "id": "voc:B1:der Whisky",
+  "at": 3,
+  "expect": {
+   "de": "Der Whiskey kommt aus Irland.",
+   "en": "The whiskey comes from Ireland."
+  },
+  "de": "Der Whisky kommt aus Schottland.",
+  "en": "The whisky comes from Scotland."
+ },
+ {
+  "id": "voc:A1:die Disco",
+  "at": 2,
+  "expect": {
+   "de": "Am Samstag gehen wir in die Disko.",
+   "en": "On Saturday we're going to the disco."
+  },
+  "delete": true
+ },
+ {
+  "id": "voc:A1:die Disco",
+  "at": 3,
+  "expect": {
+   "de": "Die Disko schließt um fünf Uhr morgens.",
+   "en": "The disco closes at five in the morning."
+  },
+  "de": "Die Disco schließt um fünf Uhr morgens.",
+  "en": "The disco closes at five in the morning."
+ },
+ {
+  "id": "voc:B2:der CO2-Ausstoß",
+  "at": 2,
+  "expect": {
+   "de": "Der Verkehr verursacht einen großen Teil des CO₂-Ausstoßes.",
+   "en": "Traffic causes a large part of CO₂ emissions."
+  },
+  "de": "Der Verkehr verursacht einen großen Teil des CO2-Ausstoßes.",
+  "en": "Traffic causes a large part of CO2 emissions."
+ },
+ {
+  "id": "voc:B2:der CO2-Ausstoß",
+  "at": 3,
+  "expect": {
+   "de": "Der CO₂-Ausstoß pro Kopf ist hier doppelt so hoch.",
+   "en": "Per capita CO₂ emissions are twice as high here."
+  },
+  "de": "Der CO2-Ausstoß pro Kopf ist hier doppelt so hoch.",
+  "en": "Per capita CO2 emissions are twice as high here."
+ },
+ {
+  "id": "voc:A1:selbstständig",
+  "expect": {
+   "en": "independent; self-employed",
+   "syn": [
+    "eigenständig",
+    "unabhängig"
+   ]
+  },
+  "syn": [
+   "eigenständig",
+   "unabhängig",
+   "selbständig"
+  ],
+  "src": "spelling variant: the card corpus:dupes retired into this one on 2026-12-25"
+ },
+ {
+  "id": "voc:B1:der Whisky",
+  "expect": {
+   "en": "whisky",
+   "syn": []
+  },
+  "syn": [
+   "der Whiskey"
+  ],
+  "src": "spelling variant: the card corpus:dupes retired into this one on 2026-12-25"
+ },
+ {
+  "id": "voc:A2:der Club",
+  "expect": {
+   "en": "club (association)",
+   "syn": []
+  },
+  "syn": [
+   "der Klub"
+  ],
+  "src": "spelling variant: the card corpus:dupes retired into this one on 2026-12-25"
+ },
+ {
+  "id": "voc:A1:die Disco",
+  "expect": {
+   "en": "disco, club",
+   "syn": []
+  },
+  "syn": [
+   "die Disko"
+  ],
+  "src": "spelling variant: the card corpus:dupes retired into this one on 2026-12-25"
+ },
+ {
+  "id": "voc:B2:der CO2-Ausstoß",
+  "expect": {
+   "en": "CO2 emissions",
+   "syn": [
+    "CO2-Emission"
+   ]
+  },
+  "syn": [
+   "CO2-Emission",
+   "CO₂-Ausstoß"
+  ],
+  "src": "spelling variant: the card corpus:dupes retired into this one on 2026-12-25"
+ }
+]

@@ -1,0 +1,11 @@
+[
+ {"id":"voc:A2:selbständig","expect":{"term":"selbständig","level":"A2"},"term":"selbstständig","why":"One word carded twice: take the keeper's spelling so corpus:dupes can merge into voc:A1:selbstständig."},
+ {"id":"voc:B2:der Whisky","expect":{"term":"der Whisky","level":"B2"},"level":"B1","why":"One word carded twice: the merged card keeps the lower level (B1) and the spelling Whisky."},
+ {"id":"voc:B1:der Whiskey","expect":{"term":"der Whiskey","level":"B1"},"term":"der Whisky","level":"B2","why":"Take the keeper's spelling so corpus:dupes can merge into voc:B1:der Whisky."},
+ {"id":"voc:A2:der Klub","expect":{"term":"der Klub","level":"A2"},"term":"der Club","level":"B1","why":"Take the keeper's spelling so corpus:dupes can merge into voc:A2:der Club."},
+ {"id":"voc:A2:die Disko","expect":{"term":"die Disko","level":"A2"},"term":"die Disco","why":"Take the keeper's spelling so corpus:dupes can merge into voc:A1:die Disco."},
+ {"id":"voc:C1:der CO₂-Ausstoß","expect":{"term":"der CO₂-Ausstoß","level":"C1"},"term":"der CO2-Ausstoß","why":"Spelled like die CO2-Steuer; corpus:dupes then merges into voc:B2:der CO2-Ausstoß."},
+ {"id":"voc:A1:Herzlich willkommen!","expect":{"term":"Herzlich willkommen!","level":"A1"},"term":"Herzlich willkommen","level":"A2","why":"A1's other greetings carry no mark; corpus:dupes then merges into voc:A1:Herzlich willkommen."},
+ {"id":"voc:C1:die Dynastie","expect":{"term":"die Dynastie","level":"C1"},"level":"B1","why":"One word carded twice: the merged card keeps the lower level (B1) and the right spelling."},
+ {"id":"voc:B1:die Dynastíe","expect":{"term":"die Dynastíe","level":"B1"},"term":"die Dynastie","level":"C1","why":"Misspelt headword; take the right spelling so corpus:dupes can merge into voc:B1:die Dynastie."}
+]
