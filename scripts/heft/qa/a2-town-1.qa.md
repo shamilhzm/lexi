@@ -24,7 +24,7 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | die Gasse | alley · die Gasse | ✓ | 1 | die Straße ✓ sure | graphite 34% | 1893 |
 | ✓ | der Hof | courtyard · der Hof | ✓ | 1 | die Altstadt ✓ sure | camel 59% | 2531 |
 | ✓ | die Ampel | traffic light · die Ampel | ✓ | 1 | überqueren ✓ sure | coral 33% | 904 |
-| ✓ | der Stau | traffic jam · der Stau | ✓ | 1 | der Verkehr ✓ sure; die Autobahn ✓ sure | graphite 84% | 5700 |
+| ✓ | der Stau | traffic jam · der Stau | ✓ | 1 | der Verkehr ✓ sure; die Autobahn ✓ sure; der Unfall ✓ sure | graphite 84% | 5700 |
 | ✓ | der Verkehr | traffic · der Verkehr | ✓ | 1 | der Stau ✓ sure | sky 38% | 3283 |
 | ✓ | die Baustelle | construction site · die Baustelle | ✓ | 1 | – | ochre 46% | 1833 |
 | ✓ | das Parkhaus | parking garage · das Parkhaus | ✓ | 1 | parken ✓ sure | graphite 67% | 3170 |

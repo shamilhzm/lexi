@@ -269,15 +269,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a winding dirt path and B is a paved road with street lamps."
+    },
+    {
+     "with": "voc:A2:der Wanderweg",
+     "round": 2,
+     "sha": "a3627e6f23",
+     "withSha": "6583d45ceb",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a trail marker on a tree, a boot signpost and walkers heading up a mountain, while B is just a plain path through a field."
     }
    ]
   },
   "voc:A2:der Wanderweg": {
-   "status": "failed",
-   "sha": "8553c07041",
-   "bytes": 3838,
+   "status": "passed",
+   "sha": "6583d45ceb",
+   "bytes": 3036,
    "pencil": "leaf",
-   "share": 0.8,
+   "share": 0.96,
    "tries": [
     {
      "sha": "8553c07041",
@@ -291,6 +300,19 @@
      "de": "wandern",
      "pass": false,
      "article": null
+    },
+    {
+     "sha": "6583d45ceb",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "hiking trail",
+     "alt": [
+      "hike",
+      "path"
+     ],
+     "de": "der Wanderweg",
+     "pass": true,
+     "article": "der"
     }
    ],
    "pairs": [
@@ -302,16 +324,24 @@
      "pass": true,
      "confidence": "sure",
      "why": "A has a hiker, signposts and mountains, while B is a plain path."
+    },
+    {
+     "with": "voc:A2:der Weg",
+     "round": 2,
+     "sha": "6583d45ceb",
+     "withSha": "a3627e6f23",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a trail marker on a tree, a boot signpost and walkers heading up a mountain, while B is just a plain path through a field."
     }
-   ],
-   "todo": "redraw it"
+   ]
   },
   "voc:A2:die Route": {
-   "status": "failed",
-   "sha": "6ff5a27b4b",
-   "bytes": 1207,
-   "pencil": "leaf",
-   "share": 0.48,
+   "status": "passed",
+   "sha": "4b100172df",
+   "bytes": 4774,
+   "pencil": "brick",
+   "share": 0.55,
    "tries": [
     {
      "sha": "6ff5a27b4b",
@@ -325,10 +355,22 @@
      "de": "die Landkarte",
      "pass": false,
      "article": "die"
+    },
+    {
+     "sha": "4b100172df",
+     "round": 2,
+     "date": "2026-12-25",
+     "en": "route",
+     "alt": [
+      "road trip",
+      "detour"
+     ],
+     "de": "die Route",
+     "pass": true,
+     "article": "die"
     }
    ],
-   "pairs": [],
-   "todo": "redraw it"
+   "pairs": []
   },
   "voc:A2:die Grenze": {
    "status": "passed",

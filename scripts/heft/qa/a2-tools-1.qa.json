@@ -1,0 +1,718 @@
+{
+ "chunk": "a2-tools-1",
+ "words": {
+  "voc:A2:das Werkzeug": {
+   "status": "passed",
+   "sha": "1405e9a6f4",
+   "bytes": 2134,
+   "pencil": "graphite",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "1405e9a6f4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "tools",
+     "alt": [
+      "tool",
+      "toolkit"
+     ],
+     "de": "das Werkzeug",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Nagel": {
+   "status": "passed",
+   "sha": "0af40fe06d",
+   "bytes": 1221,
+   "pencil": "camel",
+   "share": 0.78,
+   "tries": [
+    {
+     "sha": "0af40fe06d",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "nail",
+     "alt": [
+      "screw",
+      "to nail"
+     ],
+     "de": "der Nagel",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:die Schraube",
+     "round": 1,
+     "sha": "0af40fe06d",
+     "withSha": "cf52f738c8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a smooth shaft with a flat head stuck in wood, while B has a thread and a cross-slot head."
+    }
+   ]
+  },
+  "voc:A2:die Schraube": {
+   "status": "passed",
+   "sha": "cf52f738c8",
+   "bytes": 2021,
+   "pencil": "graphite",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "cf52f738c8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "screw",
+     "alt": [
+      "Phillips screw"
+     ],
+     "de": "die Schraube",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Nagel",
+     "round": 1,
+     "sha": "cf52f738c8",
+     "withSha": "0af40fe06d",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A has a smooth shaft with a flat head stuck in wood, while B has a thread and a cross-slot head."
+    }
+   ]
+  },
+  "voc:A2:die Schere": {
+   "status": "untested",
+   "sha": "073b8e2554",
+   "bytes": 2398,
+   "pencil": "coral",
+   "share": 0.65,
+   "tries": [
+    {
+     "sha": "acf8b565b1",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "scissors",
+     "alt": [
+      "pair of scissors",
+      "to cut"
+     ],
+     "de": "die Schere",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [],
+   "todo": "redrawn since its test: test it again"
+  },
+  "voc:A2:die Taschenlampe": {
+   "status": "passed",
+   "sha": "de571f6081",
+   "bytes": 1437,
+   "pencil": "ochre",
+   "share": 0.5,
+   "tries": [
+    {
+     "sha": "de571f6081",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "flashlight",
+     "alt": [
+      "torch",
+      "light"
+     ],
+     "de": "die Taschenlampe",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Stock": {
+   "status": "passed",
+   "sha": "ae918c8353",
+   "bytes": 718,
+   "pencil": "brown",
+   "share": 0.77,
+   "tries": [
+    {
+     "sha": "ae918c8353",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "walking stick",
+     "alt": [
+      "cane"
+     ],
+     "de": "der Stock",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Loch": {
+   "status": "passed",
+   "sha": "77f66abacf",
+   "bytes": 1658,
+   "pencil": "leaf",
+   "share": 0.6,
+   "tries": [
+    {
+     "sha": "77f66abacf",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "hole",
+     "alt": [
+      "pit",
+      "to dig"
+     ],
+     "de": "das Loch",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Schloss": {
+   "status": "passed",
+   "sha": "046b285bc3",
+   "bytes": 1645,
+   "pencil": "ochre",
+   "share": 0.7,
+   "tries": [
+    {
+     "sha": "046b285bc3",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "lock",
+     "alt": [
+      "padlock",
+      "key"
+     ],
+     "de": "das Schloss",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die Batterie": {
+   "status": "passed",
+   "sha": "2ba9dde77e",
+   "bytes": 1339,
+   "pencil": "graphite",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "2ba9dde77e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "battery",
+     "alt": [
+      "batteries",
+      "cell"
+     ],
+     "de": "die Batterie",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:das Kabel": {
+   "status": "passed",
+   "sha": "1ac6e464c5",
+   "bytes": 2408,
+   "pencil": "coral",
+   "share": 0.86,
+   "tries": [
+    {
+     "sha": "1ac6e464c5",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "cable",
+     "alt": [
+      "charging cable",
+      "cord"
+     ],
+     "de": "das Kabel",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Ladegerät",
+     "round": 1,
+     "sha": "1ac6e464c5",
+     "withSha": "6445e4c8b8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a coiled lead with a connector at each end, while B has a mains plug with a lightning bolt."
+    }
+   ]
+  },
+  "voc:A2:das Ladegerät": {
+   "status": "passed",
+   "sha": "6445e4c8b8",
+   "bytes": 2301,
+   "pencil": "sky",
+   "share": 0.68,
+   "tries": [
+    {
+     "sha": "6445e4c8b8",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "charger",
+     "alt": [
+      "charging cable",
+      "power adapter"
+     ],
+     "de": "das Ladegerät",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Kabel",
+     "round": 1,
+     "sha": "6445e4c8b8",
+     "withSha": "1ac6e464c5",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a coiled lead with a connector at each end, while B has a mains plug with a lightning bolt."
+    },
+    {
+     "with": "voc:A2:aufladen",
+     "round": 1,
+     "sha": "6445e4c8b8",
+     "withSha": "55c7e5b26f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a phone filling its battery from a socket, while B shows the charger device on its own."
+    }
+   ]
+  },
+  "voc:A2:aufladen": {
+   "status": "passed",
+   "sha": "55c7e5b26f",
+   "bytes": 2098,
+   "pencil": "sky",
+   "share": 0.74,
+   "tries": [
+    {
+     "sha": "55c7e5b26f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to charge",
+     "alt": [
+      "charging a phone",
+      "charger"
+     ],
+     "de": "aufladen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Ladegerät",
+     "round": 1,
+     "sha": "55c7e5b26f",
+     "withSha": "6445e4c8b8",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a phone filling its battery from a socket, while B shows the charger device on its own."
+    }
+   ]
+  },
+  "voc:A2:der USB-Stick": {
+   "status": "passed",
+   "sha": "bbae3958d2",
+   "bytes": 2226,
+   "pencil": "coral",
+   "share": 0.82,
+   "tries": [
+    {
+     "sha": "bbae3958d2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "USB stick",
+     "alt": [
+      "flash drive",
+      "memory stick"
+     ],
+     "de": "der USB-Stick",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:die SIM-Karte": {
+   "status": "passed",
+   "sha": "a52b52c18c",
+   "bytes": 937,
+   "pencil": "sky",
+   "share": 0.75,
+   "tries": [
+    {
+     "sha": "a52b52c18c",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "SIM card",
+     "alt": [
+      "chip card",
+      "chip"
+     ],
+     "de": "die SIM-Karte",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Roboter": {
+   "status": "passed",
+   "sha": "1cf3418442",
+   "bytes": 3416,
+   "pencil": "sky",
+   "share": 0.71,
+   "tries": [
+    {
+     "sha": "1cf3418442",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "robot",
+     "alt": [
+      "machine"
+     ],
+     "de": "der Roboter",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Motor": {
+   "status": "passed",
+   "sha": "21172579c9",
+   "bytes": 2093,
+   "pencil": "graphite",
+   "share": 0.8,
+   "tries": [
+    {
+     "sha": "21172579c9",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "engine",
+     "alt": [
+      "motor",
+      "car engine"
+     ],
+     "de": "der Motor",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Reifen": {
+   "status": "passed",
+   "sha": "cb93c6f59f",
+   "bytes": 1362,
+   "pencil": "graphite",
+   "share": 1,
+   "tries": [
+    {
+     "sha": "cb93c6f59f",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "tire",
+     "alt": [
+      "wheel",
+      "car tyre"
+     ],
+     "de": "der Reifen",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:das Rad",
+     "round": 1,
+     "sha": "cb93c6f59f",
+     "withSha": "3e66e0e7d2",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a whole wheel with spokes and hub, while B is only a treaded rubber tyre."
+    }
+   ]
+  },
+  "voc:A2:das Rad": {
+   "status": "passed",
+   "sha": "3e66e0e7d2",
+   "bytes": 1953,
+   "pencil": "camel",
+   "share": 0.54,
+   "tries": [
+    {
+     "sha": "3e66e0e7d2",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "wheel",
+     "alt": [
+      "wagon wheel"
+     ],
+     "de": "das Rad",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Reifen",
+     "round": 1,
+     "sha": "3e66e0e7d2",
+     "withSha": "cb93c6f59f",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a whole wheel with spokes and hub, while B is only a treaded rubber tyre."
+    },
+    {
+     "with": "voc:A1:das Fahrrad",
+     "round": 1,
+     "sha": "3e66e0e7d2",
+     "withSha": "47e45f4704",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows a single wheel and B a complete bicycle."
+    }
+   ]
+  },
+  "voc:A2:das Benzin": {
+   "status": "passed",
+   "sha": "dfd184a367",
+   "bytes": 1367,
+   "pencil": "brick",
+   "share": 0.95,
+   "tries": [
+    {
+     "sha": "dfd184a367",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "petrol",
+     "alt": [
+      "jerry can",
+      "fuel"
+     ],
+     "de": "das Benzin",
+     "pass": true,
+     "article": "das"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:lenken": {
+   "status": "passed",
+   "sha": "6b285c9938",
+   "bytes": 3260,
+   "pencil": "graphite",
+   "share": 0.64,
+   "tries": [
+    {
+     "sha": "6b285c9938",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to steer",
+     "alt": [
+      "to turn",
+      "steering wheel"
+     ],
+     "de": "lenken",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A1:fahren",
+     "round": 1,
+     "sha": "6b285c9938",
+     "withSha": "bed5cd1b65",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows hands turning a steering wheel, while B shows a car moving along the road."
+    }
+   ]
+  },
+  "voc:A2:messen": {
+   "status": "untested",
+   "sha": "aaa2abfe1d",
+   "bytes": 2048,
+   "pencil": "camel",
+   "share": 0.55,
+   "tries": [
+    {
+     "sha": "5e4975f35e",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to measure",
+     "alt": [
+      "tape measure",
+      "length"
+     ],
+     "de": "messen",
+     "pass": true,
+     "article": null
+    }
+   ],
+   "pairs": [],
+   "todo": "redrawn since its test: test it again"
+  },
+  "voc:A2:aufhängen": {
+   "status": "passed",
+   "sha": "fe5127efe4",
+   "bytes": 2752,
+   "pencil": "sky",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "fe5127efe4",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to hang up laundry",
+     "alt": [
+      "laundry",
+      "washing"
+     ],
+     "de": "die Wäsche aufhängen",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": []
+  },
+  "voc:A2:der Handwerker": {
+   "status": "untested",
+   "sha": "39f7ffb5de",
+   "bytes": 2927,
+   "pencil": "ochre",
+   "share": 0.63,
+   "tries": [
+    {
+     "sha": "39f7ffb5de",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "handyman",
+     "alt": [
+      "craftsman",
+      "repairman"
+     ],
+     "de": "der Handwerker",
+     "pass": true,
+     "article": "der"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Mechaniker",
+     "round": 1,
+     "sha": "39f7ffb5de",
+     "withSha": "b434fc265a",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows someone working on a car engine with a spanner, while A carries a ladder and toolbox."
+    },
+    {
+     "with": "voc:A2:der Elektriker",
+     "round": 1,
+     "sha": "39f7ffb5de",
+     "withSha": "0b721ba453",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A works on a fuse box marked with a lightning bolt, while B is a general tradesman with ladder and toolbox."
+    }
+   ],
+   "todo": "test it beside der Elektriker"
+  },
+  "voc:A2:der Mechaniker": {
+   "status": "failed",
+   "sha": "b434fc265a",
+   "bytes": 2739,
+   "pencil": "sky",
+   "share": 0.91,
+   "tries": [
+    {
+     "sha": "b434fc265a",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "to repair",
+     "alt": [
+      "mechanic",
+      "car repair"
+     ],
+     "de": "reparieren",
+     "pass": false,
+     "article": null
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Handwerker",
+     "round": 1,
+     "sha": "b434fc265a",
+     "withSha": "39f7ffb5de",
+     "pass": true,
+     "confidence": "sure",
+     "why": "B shows someone working on a car engine with a spanner, while A carries a ladder and toolbox."
+    }
+   ],
+   "todo": "redraw it"
+  },
+  "voc:A2:der Elektriker": {
+   "status": "untested",
+   "sha": "e36cc610cb",
+   "bytes": 3870,
+   "pencil": "coral",
+   "share": 0.79,
+   "tries": [
+    {
+     "sha": "0b721ba453",
+     "round": 1,
+     "date": "2026-12-25",
+     "en": "electrician",
+     "alt": [
+      "fuse box",
+      "to repair"
+     ],
+     "de": "die Elektrikerin",
+     "pass": true,
+     "article": "die"
+    }
+   ],
+   "pairs": [
+    {
+     "with": "voc:A2:der Handwerker",
+     "round": 1,
+     "sha": "0b721ba453",
+     "withSha": "39f7ffb5de",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A works on a fuse box marked with a lightning bolt, while B is a general tradesman with ladder and toolbox."
+    }
+   ],
+   "todo": "redrawn since its test: test it again"
+  }
+ }
+}

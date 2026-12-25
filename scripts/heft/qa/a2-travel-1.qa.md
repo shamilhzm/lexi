@@ -2,7 +2,7 @@
 
 <!-- Written by scripts/heft/qa.ts from a2-travel-1.answers.json and a2-travel-1.accept.json. Do not edit by hand. -->
 
-24 drawn · **22 passed** · 2 failed · 0 untested · 0 skipped
+24 drawn · **24 passed** · 0 failed · 0 untested · 0 skipped · 2 of them on a later drawing
 
 Each picture was shown blind: a fresh tester saw only a hash-named 480 px PNG on white and named it
 in English and in German. It passes when the first English answer or the German one names the card,
@@ -19,9 +19,9 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Abflug | take-off · der Abflug | ✓ | 1 | landen ✓ sure | graphite 83% | 2517 |
 | ✓ | landen | landing · die Landung | – | 1 | der Abflug ✓ sure; das Flugzeug ✓ sure | graphite 86% | 2948 |
 | ✓ | das Gleis | platform · der Bahnsteig | ✗ der | 1 | – | graphite 54% | 879 |
-| ✓ | der Weg | path · der Weg | ✓ | 1 | der Wanderweg ✓ sure; die Straße ✓ sure | leaf 85% | 1398 |
-| ✗ | der Wanderweg | to hike · wandern | (none) | 1 | der Weg ✓ sure | leaf 80% | 3838 |
-| ✗ | die Route | map · die Landkarte | ✓ | 1 | – | leaf 48% | 1207 |
+| ✓ | der Weg | path · der Weg | ✓ | 1 | der Wanderweg ✓ sure; die Straße ✓ sure; der Wanderweg ✓ sure | leaf 85% | 1398 |
+| ✓ | der Wanderweg | hiking trail · der Wanderweg | ✓ | 2 | der Weg ✓ sure | leaf 96% | 3036 |
+| ✓ | die Route | route · die Route | ✓ | 2 | – | brick 55% | 4774 |
 | ✓ | die Grenze | border · die Grenze | ✓ | 1 | die Straße ✓ sure | leaf 78% | 1578 |
 | ✓ | die Ausfahrt | exit (motorway) · die Ausfahrt | ✓ | 1 | die Autobahn ✓ sure | graphite 54% | 1399 |
 | ✓ | das Zelt | tent · das Zelt | ✓ | 1 | der Campingplatz ✓ sure | coral 69% | 877 |
@@ -37,10 +37,10 @@ words given, and pass only if told apart with the drawings that ship.
 | ✓ | der Unfall | accident · der Unfall | ✓ | 1 | der Stau ✓ sure | graphite 37% | 2634 |
 | ✓ | der Container | container · der Container | ✓ | 1 | – | brick 93% | 914 |
 
-## Open
+## Redrawn after a blind failure
 
-- **der Wanderweg** (failed): redraw it.
-- **die Route** (failed): redraw it.
+- **der Wanderweg**: round 1, drawing 8553c07041: “to hike” · wandern ✗ → round 2, drawing 6583d45ceb: “hiking trail” · der Wanderweg ✓.
+- **die Route**: round 1, drawing 6ff5a27b4b: “map” · die Landkarte ✗ → round 2, drawing 4b100172df: “route” · die Route ✓.
 
 ## Skipped
 
@@ -53,15 +53,15 @@ No pencil may predict the article (scripts/heft/gender.ts).
 ```
 chunk a2-travel-1: 20 nouns
   pencil      der  die  das
-  brick         2    ·    ·
+  brick         2    1    ·
   brown         ·    ·    1
   camel         ·    1    ·
   coral         2    ·    1
   graphite      2    1    1
-  leaf          3    2    ·
+  leaf          3    1    ·
   ochre         ·    ·    1
   sky           1    ·    2
   all          10    4    6
   leave-one-out: pencil predicts 9/20, base rate 10/20, lift -5 points
-  next to a highlighter: sky→der 1/3 · coral→die 0/3 · leaf→das 0/5
+  next to a highlighter: sky→der 1/3 · coral→die 0/3 · leaf→das 0/4
 ```

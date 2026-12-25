@@ -10,7 +10,7 @@
   "voc:A1:das Fenster": { "en": ["window"], "de": ["Fenster"] },
   "voc:A1:der Schlüssel": { "en": ["key", "house key", "door key"], "de": ["Schlüssel", "Hausschlüssel", "Haustürschlüssel", "Wohnungsschlüssel"] },
   "voc:A1:die Uhr": { "en": ["clock", "wall clock"], "de": ["Uhr", "Wanduhr"] },
-  "voc:A1:das Fahrrad": { "en": ["bicycle", "bike"], "de": ["Fahrrad", "Rad", "Velo"] },
+  "voc:A1:das Fahrrad": { "en": ["bicycle", "bike"], "de": ["Fahrrad", "Velo"] },
   "voc:A1:der Lehrer": { "en": ["teacher"], "de": ["Lehrer", "Lehrkraft"] },
   "voc:A1:die Lehrerin": { "en": ["teacher"], "de": ["Lehrerin", "Lehrkraft"] },
   "voc:A1:der Koch": { "en": ["cook", "chef"], "de": ["Koch", "Küchenchef"] },

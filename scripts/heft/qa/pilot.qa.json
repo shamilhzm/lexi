@@ -142,7 +142,7 @@
    "note": "Round 1 named the cup of coffee with steam \"coffee\". Redrawn empty, the spoon on its saucer, so the vessel is the subject."
   },
   "voc:A1:das Glas": {
-   "status": "untested",
+   "status": "passed",
    "sha": "95d6e86c12",
    "bytes": 478,
    "pencil": "sky",
@@ -176,6 +176,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:das Eis",
+     "round": 1,
+     "sha": "95d6e86c12",
+     "withSha": "41ab1f60f1",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows melting ice cubes and B a drinking glass."
+    },
     {
      "with": "voc:A1:leer",
      "round": 1,
@@ -222,8 +231,7 @@
      "why": "A shows two hands clinking glasses; B is a single plain drinking glass."
     }
    ],
-   "note": "Round 1 named the tumbler of bubbly water \"water\". Redrawn empty: a tinted base and light down its side.",
-   "todo": "test it beside das Eis"
+   "note": "Round 1 named the tumbler of bubbly water \"water\". Redrawn empty: a tinted base and light down its side."
   },
   "voc:A1:das Brötchen": {
    "status": "passed",
@@ -465,7 +473,7 @@
    "note": "Two glints on the glass read as extra ticks; removed."
   },
   "voc:A1:das Fahrrad": {
-   "status": "passed",
+   "status": "untested",
    "sha": "47e45f4704",
    "bytes": 1418,
    "pencil": "graphite",
@@ -513,7 +521,8 @@
      "confidence": "sure",
      "why": "A is a plain bicycle; B is a person fixing an upside-down bike."
     }
-   ]
+   ],
+   "todo": "test it beside das Rad"
   },
   "voc:A1:der Bahnhof": {
    "status": "passed",
@@ -656,7 +665,7 @@
    ]
   },
   "voc:A1:der Koch": {
-   "status": "untested",
+   "status": "passed",
    "sha": "e3e9e1d305",
    "bytes": 2720,
    "pencil": "camel",
@@ -677,6 +686,15 @@
     }
    ],
    "pairs": [
+    {
+     "with": "voc:A2:die Köchin",
+     "round": 1,
+     "sha": "e3e9e1d305",
+     "withSha": "4f68b0de73",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A is a cook with a long braid and skirt, while B is a cook without them."
+    },
     {
      "with": "voc:A1:kochen",
      "round": 1,
@@ -705,8 +723,7 @@
      "why": "A: baker with oven and bread loaf; B: chef in a tall toque stirring a pot"
     }
    ],
-   "note": "His shoes showed under the counter; the legs now end behind it.",
-   "todo": "test it beside die Köchin"
+   "note": "His shoes showed under the counter; the legs now end behind it."
   },
   "voc:A1:gehen": {
    "status": "passed",

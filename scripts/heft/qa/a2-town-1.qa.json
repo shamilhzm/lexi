@@ -456,6 +456,15 @@
      "pass": true,
      "confidence": "sure",
      "why": "A is a divided multi-lane road with a motorway sign, and B is a queue of stopped cars."
+    },
+    {
+     "with": "voc:A2:der Unfall",
+     "round": 1,
+     "sha": "bd98c7ea3a",
+     "withSha": "abdaed63e4",
+     "pass": true,
+     "confidence": "sure",
+     "why": "A shows two cars colliding and B shows rows of queued cars."
     }
    ]
   },

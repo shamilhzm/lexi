@@ -223,50 +223,78 @@ function plane(c0: Pt, k: number, deg: number, gear: boolean) {
 }
 
 {
-  // A hiking trail: the narrow path climbing into the mountains past the firs, the
-  // signpost with its painted way-mark, and a walker with a rucksack going up it.
-  const MOUNT = 'M6 118 L60 46 L92 88 L140 24 L234 126 V136 H6 Z';
-  const HILL = 'M6 188 V126 C50 108 90 124 130 108 C170 92 204 104 234 112 V188 Z';
-  const TRAIL = 'M70 188 C90 160 176 166 170 142 C166 128 122 130 134 110 H142 C136 124 190 124 188 144 C190 174 116 168 118 188 Z';
-  const fir = (x: number, y: number, s: number) => d`M${x} ${y - 34 * s} L${x + 12 * s} ${y - 16 * s} H${x + 6 * s} L${x + 16 * s} ${y} H${x - 16 * s} L${x - 6 * s} ${y - 16 * s} H${x - 12 * s} Z`;
-  const FIRS = fir(200, 138, 1.1) + ' ' + fir(214, 166, 1) + ' ' + fir(98, 138, 0.8);
-  // The walker: rucksack and stick, going up the path.
-  const w = figure({
-    head: [122, 42], neck: [118, 56], hip: [112, 108],
-    farArm: [[116, 62], [100, 84], [92, 100]], nearArm: [[118, 62], [134, 82], [146, 84]],
-    farLeg: [[112, 108], [96, 138], [82, 166]], nearLeg: [[112, 108], [134, 134], [134, 170]],
-  }, { skin: P.camel, hair: 'short', hairPencil: P.brick });
-  const PACK = 'M110 62 C92 58 84 72 88 92 C90 102 100 106 110 100 Z';
-  const hiker = smaller(0.55, 150, shifted(36, {
-    back: w.back + mask(PACK),
-    fill: w.fill + fill(PACK, P.brick),
-    front: w.front + path(PACK) + path('M146 82 L158 176', { 'stroke-width': 2.6 }),
-  }));
+  // A hiking trail: a narrow stony path with log steps, climbing in bends over the hills
+  // to the peak; in front the tree with its white-red-white way-mark and the yellow
+  // finger post with a boot on it, and two tiny walkers far up.
+  const PEAK = 'M76 100 L150 22 L168 46 L180 38 L234 96 V106 H76 Z';
+  const HILL = 'M6 188 V106 C40 90 76 104 112 94 C150 82 196 104 234 92 V188 Z';
+  const TRAIL = 'M84 188 C92 166 150 164 156 150 C160 140 96 140 96 124 C96 110 146 108 144 94 H154 C160 112 114 116 114 124 C116 132 182 130 180 148 C178 170 132 170 138 188 Z';
+  const UP = 'M146 94 C140 82 166 76 160 64 C156 54 144 48 150 24 M153 94 C150 84 174 78 168 64 C162 52 152 46 152 25';
+  const walker = (x: number, y: number) => circle(x, y - 17, 3.2, { fill: 'paper', 'stroke-width': 2 })
+    + path(d`M${x} ${y - 13} V${y - 6} L${x - 4} ${y} M${x} ${y - 6} L${x + 4} ${y} M${x - 5} ${y - 8} L${x} ${y - 12} L${x + 5} ${y - 8}`, { 'stroke-width': 2.2 });
+  const TRUNK = 'M22 188 C28 150 28 96 24 62 H52 C48 96 48 150 56 188 Z';
+  const CROWN = 'M8 62 C6 48 14 40 24 40 C24 22 48 16 58 28 C72 22 88 34 80 48 C90 60 76 74 62 68 C52 78 36 76 30 70 C20 76 8 72 8 62 Z';
+  const SIGN = 'M182 108 H232 V136 H182 L170 122 Z';
+  const BOOT = 'M196 112 H206 V122 C212 123 222 124 222 128 V132 H196 Z';
   draw('der Wanderweg', picture(
-    pen(path('M6 118 L60 46 L92 88 L140 24 L234 126'), thin('M48 62 L56 58 L62 66 L70 60 M124 46 L134 42 L142 50 L152 44 L160 46'), mask(HILL)),
-    pencil(fill(HILL, P.leaf), fill(FIRS, P.leaf), fill(TRAIL, P.camel)),
-    pen(thin('M6 126 C50 108 90 124 130 108 C170 92 204 104 234 112', 2.2), path('M70 188 C90 160 176 166 170 142 C166 128 122 130 134 110 M142 110 C136 124 190 124 188 144 C190 174 116 168 118 188'),
-      mask(FIRS), path(FIRS), thin('M200 138 V146 M214 166 V174 M98 138 V144', 3),
-      path('M44 184 V92', { 'stroke-width': 5 }), mask('M28 96 H74 L86 106 L74 116 H28 Z M60 122 H20 L10 131 L20 140 H60 Z'), mask(box(35, 144, 18, 18)), hiker.back),
-    pencil(fill('M28 96 H74 L86 106 L74 116 H28 Z M60 122 H20 L10 131 L20 140 H60 Z', P.camel), fill(box(36, 150, 16, 5), P.brick), hiker.fill),
-    pen(path('M28 96 H74 L86 106 L74 116 H28 Z M60 122 H20 L10 131 L20 140 H60 Z'), path(box(35, 144, 18, 18)), hiker.front),
+    pencil(fill(HILL, P.leaf)),
+    pen(path(PEAK.replace(/ V106 H76 Z$/, '')), thin('M138 35 L146 42 L152 36 L158 42'), mask(HILL.replace(/ V188 H6 Z$/, ' V188 H6 Z'))),
+    pencil(fill(HILL, P.leaf), fill(CROWN, P.leaf)),
+    pen(mask(TRAIL), path('M84 188 C92 166 150 164 156 150 C160 140 96 140 96 124 C96 110 146 108 144 94 M154 94 C160 112 114 116 114 124 C116 132 182 130 180 148 C178 170 132 170 138 188'),
+      thin('M95 176 L140 178 M112 165 L148 172 M122 140 L120 152 M100 118 L118 126 M126 108 L134 118', 3.5),
+      thin('M108 182 C110 179 116 180 115 184 C112 186 108 185 108 182 Z M146 156 C149 153 154 155 152 158 Z M162 144 C165 141 170 143 168 146 Z M108 132 C110 130 115 131 113 134 Z', 1.8),
+      thin(UP, 2), walker(166, 62), walker(180, 68),
+      mask(TRUNK), path(TRUNK), mask(CROWN), path(CROWN), thin('M26 52 C32 46 40 48 42 54 M54 40 C60 36 68 40 68 46', 1.8)),
+    pen(mask(box(22, 100, 34, 36)), path('M206 136 V180', { 'stroke-width': 5.5 }), mask(SIGN)),
+    pencil(fill(CROWN, P.leaf), fill(box(22, 112, 34, 12), P.brick), fill(SIGN, P.ochre)),
+    pen(path(box(22, 100, 34, 36)), thin('M22 112 H56 M22 124 H56'), path(SIGN), mask(BOOT), path(BOOT), thin('M196 128 H222 M200 116 H204 M200 120 H204'), thin('M194 182 H220 M8 184 L12 176 L15 184 M214 164 L218 156 L222 164', 2)),
   ));
 }
 
 {
-  // A route: the folded map with one way marked on it in a heavy dashed line, from the
-  // dot where you start to the pin where you are going.
-  const MAP = 'M22 52 L70 36 L120 52 L170 36 L218 52 V170 L170 154 L120 170 L70 154 L22 170 Z';
-  const WOOD = 'M32 66 C44 54 66 58 62 74 C58 88 34 86 32 66 Z M172 122 C188 110 212 118 208 134 C204 148 176 144 172 122 Z';
-  const LAKE = 'M132 74 C142 64 162 68 158 80 C154 90 130 88 132 74 Z';
-  const ROUTE = 'M50 140 L64 130 M74 124 C80 120 86 118 92 120 M104 124 C110 128 118 130 124 126 M134 118 C138 112 138 108 136 104 M140 94 C146 90 154 90 160 92 M172 92 C176 92 180 90 184 86';
-  const PIN = 'M188 88 C182 74 172 68 172 56 C172 46 180 40 188 40 C196 40 204 46 204 56 C204 68 194 74 188 88 Z';
+  // A route: one thick red way winding from the start dot past two stops, a church and
+  // a lake, to the pin; solid where the little car has already been, dashed ahead. The
+  // land under it has no edge and no fold, so the line is the picture.
+  type Seg = [Pt, Pt, Pt, Pt];
+  const SEGS: Seg[] = [
+    [[30, 166], [90, 184], [172, 170], [172, 140]],
+    [[172, 140], [172, 108], [46, 130], [46, 98]],
+    [[46, 98], [46, 62], [108, 66], [134, 80]],
+    [[134, 80], [160, 94], [196, 98], [204, 74]],
+  ];
+  const at = (u: number): Pt => {
+    const i = Math.min(SEGS.length - 1, Math.floor(u)); const t = u - i;
+    const [p0, p1, p2, p3] = SEGS[i]; const m = 1 - t;
+    return [0, 1].map((k) => m * m * m * p0[k] + 3 * m * m * t * p1[k] + 3 * m * t * t * p2[k] + t * t * t * p3[k]) as Pt;
+  };
+  /** The way from u0 to u1 as a closed ribbon 13 wide. */
+  const ribbon = (u0: number, u1: number) => {
+    const N = Math.max(3, Math.round((u1 - u0) * 16));
+    const side = (s: number) => Array.from({ length: N + 1 }, (_, j) => {
+      const u = u0 + ((u1 - u0) * j) / N;
+      const [ax, ay] = at(Math.max(0, u - 0.01)); const [bx, by] = at(Math.min(4, u + 0.01)); const [x, y] = at(u);
+      const len = Math.hypot(bx - ax, by - ay) || 1;
+      return d`${x - (s * 6.5 * (by - ay)) / len} ${y + (s * 6.5 * (bx - ax)) / len}`;
+    });
+    return `M${[...side(1), ...side(-1).reverse()].join(' L')} Z`;
+  };
+  const DONE = ribbon(0, 1.5);
+  const AHEAD = [1.64, 2.06, 2.48, 2.9, 3.32, 3.72].map((u) => ribbon(u, u + 0.24)).join(' ');
+  const LAKE = 'M62 44 C60 28 84 22 100 30 C118 24 132 38 118 48 C108 58 66 58 62 44 Z';
+  const NAVE = 'M194 150 V132 L208 122 L222 132 V150 Z';
+  const TOWER = 'M222 150 V112 L228 98 L234 112 V150 Z';
+  const CAR = 'M86 110 V104 C86 101 89 100 94 99 L101 90 C102 89 104 88 106 88 H118 C121 88 123 90 124 92 L128 100 C131 101 132 103 132 106 V110 Z';
+  const PIN = 'M204 72 C196 56 186 48 186 34 C186 24 194 16 204 16 C214 16 222 24 222 34 C222 48 212 56 204 72 Z';
   draw('die Route', picture(
-    pencil(fill(WOOD, P.leaf), fill(LAKE, P.sky)),
-    pen(path(MAP), thin('M70 36 V154 M120 52 V170 M170 36 V154'), thin(LAKE), thin(ROUTE.replace(/x/g, ''), 5.5),
-      circle(46, 144, 8, { fill: 'paper' }), circle(46, 144, 2.5, { 'stroke-width': 2.2 }), mask(PIN)),
-    pencil(fill(PIN, P.brick)),
-    pen(path(PIN), circle(188, 55, 5.5, { fill: 'paper', 'stroke-width': 2.2 })),
+    pencil(fill('M10 70 C8 46 40 40 48 58 C54 76 16 92 10 70 Z M54 148 C62 128 112 132 108 148 C104 160 58 164 54 148 Z M136 46 C146 28 178 34 172 52 C166 68 132 64 136 46 Z', P.leaf), fill(LAKE, P.sky)),
+    pen(thin(LAKE, 2), thin('M76 40 C82 37 88 43 94 40 M92 48 C98 45 104 51 110 48', 1.6)),
+    pencil(fill(DONE + ' ' + AHEAD, P.brick)),
+    pen(path(DONE), path(AHEAD, { 'stroke-width': 2.2 }), circle(30, 166, 11, { fill: 'paper', 'stroke-width': 3.6 }), circle(30, 166, 3, { 'stroke-width': 3 }),
+      circle(172, 140, 8, { fill: 'paper', 'stroke-width': 3 }), circle(46, 98, 8, { fill: 'paper', 'stroke-width': 3 }),
+      mask(NAVE), path(NAVE), mask(TOWER), path(TOWER), thin('M228 98 V88 M224 92 H232 M204 150 V142 C204 137 212 137 212 142 V150 M228 120 V126', 2),
+      mask(CAR), mask(PIN)),
+    pencil(fill(CAR, P.sky), fill(PIN, P.brick)),
+    pen(path(CAR), thin('M103 99 L108 92 H116 L121 99 Z M110 92 V99', 1.8), circle(97, 111, 6, { fill: 'paper' }), circle(121, 111, 6, { fill: 'paper' }), path(PIN), circle(204, 34, 7, { fill: 'paper' })),
   ));
 }
 
