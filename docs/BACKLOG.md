@@ -69,9 +69,10 @@
 >   the first learner's chats, 1 and 3; noted words into a batch (stories, 3); the German
 >   Commons miner (Focus and Hören, engineering 2).
 > - **Tier 5, surfaces, judged on the simulator:** Die Welt heute 3–5; the next ten, 8;
->   the films not yet played (the course); false friends and compounds (web first, 4);
->   two-slip typos (chats, 2); the CSP console (panel review, 1); pictograms, Tatoeba
->   links and Placement's fades (panel review, engineering 2, 5 and 8).
+>   ~~the films not yet played (the course)~~; false friends and compounds (web first, 4);
+>   ~~two-slip typos (chats, 2); the CSP console (panel review, 1); pictograms~~; Tatoeba
+>   links (panel review, engineering 5); ~~Placement's fades~~. What is struck closed
+>   2026-12-25, with Die Welt heute 3 and the next ten, 8.
 > - **Owner, each answerable in a line:** name and domain; a Developer ID and
 >   notarisation; the Mac App Store; a store copy's age rating with the brief; the two
 >   VISION lines from the next ten; the local-model decisions; Trails; the preposition
@@ -141,10 +142,9 @@
 >
 > *What the A2 pictures' run found or left, lane by lane (CHANGELOG 2026-12-25).*
 >
-> 1. **Three controls in Settings at the largest text sizes.** At AX3 on a 375 px phone
->    *Appearance* breaks inside the word, and *Download the words* (`OfflinePack.tsx`) and
->    *Add the dictionary* (`OnThisDevice.tsx`) run off the screen. Cap their type and padding
->    with `min()` and add `max-w-full`, as `f2131d9` did elsewhere. · XS · 📱
+> 1. ✅ *Done 2026-12-25 (`7a0bc4f`), and seen at AX3 on an iPhone SE.* **Three controls in
+>    Settings at the largest text sizes:** *Appearance* broke inside the word, and *Download
+>    the words* and *Add the dictionary* ran off the screen. · XS · 📱
 > 2. **A film's beat can end below the footer on a small phone.** Title text in most of the
 >    17, the compound's result (*a2-komposita*, *b2-komposita*, *c1-verhandlung*, *c2-recht*),
 >    the chart's sentence in *b2-veraenderung*, and the lists of *c1-forschung*, *c2-stil* and
@@ -157,12 +157,16 @@
 > 4. **What the gate still refuses:** a separated new verb (*wies … zurück*); a governed verb
 >    without *sich* (*warten auf + A*), whose example must hold the head word verbatim; and by
 >    today's rule 13 of the 337 shipped reflexive examples. · S
+> 5. **Not looked at in this run:** the placement test's result screen after its fades went,
+>    the pace of the 17 films, and the worker's registration in a real browser. · S · 📱
+> 6. **Owner: pictures for B1.** Each level has less to draw: 28% of A1's cards have a
+>    picture and 24% of A2's. A2 took 18 chunks and 458 tested drawings. · L
 >
 > ---
 >
 > ## Found while closing tier 1 — 2026-12-14
 >
-> 1. ✅ *Done 2026-12-25 (`6a14ac1`), each with `ID_MAP` entries; the matcher reads the spelling that went as the card that stayed.* **Seven words are carded twice.** Grouping the corpus by IPA found them:
+> 1. ✅ *Done 2026-12-25 (`6a14ac1`), each with `ID_MAP` entries; texts and the search box read the spelling that went as the card that stayed, and its word page redirects.* **Seven words are carded twice.** Grouping the corpus by IPA found them:
 >    *selbständig · selbstständig*, *der Whiskey · der Whisky*, *der Club · der Klub*,
 >    *die Disco · die Disko*, *der CO2-Ausstoß · der CO₂-Ausstoß*, *Herzlich willkommen ·
 >    Herzlich willkommen!*, and *die Dynastie · die Dynastíe*, which is misspelt. Each is
@@ -394,7 +398,7 @@
 >    cards, and Jetzt says *Heute ist Auffahrt* and *Heute ist Bundesfeiertag* to a learner
 >    who chose Switzerland. Still open: whether Swiss Standard German says *Viertel ab*
 >    for :15; no source consulted marks it, so the clock stays standard. *Blocked 2026-12-14 until a source attests a Swiss way of telling the time.* · S
-> 8. ✅ *Done 2026-12-25 at AX3 on an SE (`f2131d9`), but for three controls in Settings, under* Left open by the A2 run. **Left from the accessibility sweep**, to look at on the phone at an accessibility
+> 8. ✅ *Done 2026-12-25 at AX3 on an SE (`f2131d9`), and the last three controls in `7a0bc4f`.* **Left from the accessibility sweep**, to look at on the phone at an accessibility
 >    size before changing anything:
 >    - the interests chips;
 >    - Kurs's level switch;
@@ -1001,8 +1005,8 @@
 > 1. ✅ *Done 2026-12-25, `04eba0a`: «das Elend» reads as nothing, which is right while no noun card exists.* **Capitalised nouns resolve to a same-spelled verb/adjective card.** *das Leben*,
 >    *das Lokal*, *das Elend* cannot pass the gate's example check because the matcher sends
 >    *Leben* to `leben`. A reading-meter bug as much as a gate one. · M, `lib/matcher.ts`
-> 2. *Build, tier 5. A1 shipped 2026-12-21 (CHANGELOG).* **Heftskizzen, A2:** the rest of A2 under the same hand and gates
->    (`docs/PICTOGRAMS.md`, Part II). Open beside it: Safari on an iPhone SE shows no
+> 2. ✅ *A1 shipped 2026-12-21; A2 drawn 2026-12-25: 435 pictures, and a reason for each of the other 1,344 cards (CHANGELOG).* **Heftskizzen, A2:** the rest of A2 under the same hand and gates
+>    (`docs/PICTOGRAMS.md`, Part II). *Owner:* Safari on an iPhone SE shows no
 >    picture in the feed, since a noun's slot leaves 45 px of height there; a smaller
 >    headword on a word with a picture would make room, and has not been tried. · M
 > 3. ~~**Walk mode, after the device test:**~~ Dead 2026-12-14: walk mode went with Hören. show which voices are already cached before the

@@ -8,6 +8,7 @@
 // top bar on every surface, and this module is what both doors call, so the
 // ranking cannot drift into two versions of itself.
 import { WORDS } from '../data/index.ts';
+import { OTHER_SPELLINGS } from './spellings.ts';
 import type { Word } from '../types.ts';
 
 /** How many hits to render. The list is a look-up aid, not a results page: past
@@ -23,7 +24,7 @@ export const MIN_QUERY = 2;
  *  fails on *Übung*, *schön* and *heiß* — which is most of the words anyone looks
  *  up in a hurry. Same folding the matcher uses, kept local because this is a
  *  presentation concern and does not want a dependency on the study path. */
-const clean = (s: string) => s.normalize('NFC').replace(/\p{Cf}/gu, '');
+const clean = (s: string) => s.normalize('NFC').replace(/\p{Cf}/gu, '').replace(/₂/g, '2'); // CO₂ is CO2
 
 export function fold(s: string): string {
   // NFC and no format characters first: a soft hyphen or zero-width space in a
@@ -69,7 +70,7 @@ export function search(q: string): Word[] {
   const out: { w: Word; score: number }[] = [];
   for (const k of keys()) {
     // Each German key twice: umlaut dropped, and umlaut written out.
-    const is = (test: (s: string) => boolean) => test(k.full) || test(k.bare) || test(k.fullD) || test(k.bareD);
+    const is = (test: (s: string) => boolean) => test(k.full) || test(k.bare) || test(k.fullD) || test(k.bareD) || k.other.some(test);
     let score = -1;
     if (is((s) => s === f)) score = 0;
     else if (is((s) => s.startsWith(f))) score = 1;
@@ -88,13 +89,13 @@ export function search(q: string): Word[] {
 /** The folded keys, built once per lexicon rather than once per keystroke — it was
  *  folding all 11,000 terms on every letter typed. Rebuilt when words are added
  *  (the learner's own words join `WORDS` in place, so length is the signal). */
-type Keys = { w: Word; full: string; bare: string; fullD: string; bareD: string; en: string[] };
+type Keys = { w: Word; full: string; bare: string; fullD: string; bareD: string; other: string[]; en: string[] };
 let built: { src: Word[]; n: number; keys: Keys[] } | null = null;
 function keys(): Keys[] {
   if (built && built.src === WORDS && built.n === WORDS.length) return built.keys;
   const keys = WORDS.map((w) => {
     const bareTerm = w.term.replace(ARTICLE, '');
-    return { w, full: fold(w.term), bare: fold(bareTerm), fullD: foldDigraph(w.term), bareD: foldDigraph(bareTerm), en: senses(w.en ?? '') };
+    return { w, full: fold(w.term), bare: fold(bareTerm), fullD: foldDigraph(w.term), bareD: foldDigraph(bareTerm), other: (OTHER_SPELLINGS[w.term] ?? []).map(fold), en: senses(w.en ?? '') };
   });
   built = { src: WORDS, n: WORDS.length, keys };
   return keys;

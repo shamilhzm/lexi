@@ -261,11 +261,13 @@ canvas: a Königsblau fountain-pen line over coloured pencil, as if drawn in the
 own Heft. Each picture must be good enough that a learner would happily see it a hundred
 times.*
 
-**Status (2026-12-21).** A1 is done. Of its 1,258 cards, 353 are drawn and passed every
+**Status (2026-12-25).** A1 and A2 are done. A1: of its 1,258 cards, 353 are drawn and passed every
 gate, and 905 have no picture, each with its reason: 761 skipped by name in a chunk and
 144 by part of speech (DOUBT 307, ABSTRACT 185, FUNCTION 100, TIME 76, TEXT 61, PHRASE 60,
-NUMBER 58, RELATION 29, FACE 24, BLIND 5). A2 has the four words the pilot-01 pictograms
-drew: *der Berg*, *der Regenschirm*, *die Kerze*, *springen*. 357 pictures ship.
+NUMBER 58, RELATION 29, FACE 24, BLIND 5). A2: of its 1,779 cards, 435 are drawn and
+passed, and 1,344 have no picture: 1,269 skipped by name and 75 by part of speech
+(DOUBT 506, ABSTRACT 458, FUNCTION 59, TIME 53, PHRASE 48, FACE 46, TEXT 43, RELATION 39,
+PLACE 37, NUMBER 32, COLOUR 20, BLIND 3). 788 pictures ship.
 
 - [H1. What it is for, and where it appears](#h1-what-it-is-for-and-where-it-appears)
 - [H2. The board and the line](#h2-the-board-and-the-line)
@@ -450,6 +452,13 @@ From the 24-word pilot (`scripts/heft/qa/pilot.qa.md`):
 - **An accepted answer never names another drawn card**, and each new level draws words
   the last one accepted as synonyms (*Rad* for *Fahrrad*). Tighten the list before the
   test; never loosen the scorer.
+- **Two people and two bubbles are a conversation; one open mouth and one bubble are *to
+  talk*.** An open palm turns talking into explaining. For any verb of speech, count the
+  mouths first.
+- **A hand alone is a hand.** *Stoppen* needed the car that had stopped, *aufheben* the
+  small thing that had been dropped: draw what the action did, not only the gesture.
+- **An instrument names its player.** *Der Musiker* was *violinist*. A word for a whole
+  trade whose every example has its own name is a `DOUBT` skip.
 
 ### H11. In the app
 
@@ -457,8 +466,8 @@ From the 24-word pilot (`scripts/heft/qa/pilot.qa.md`):
   counts) and `LICENSE.txt` (CC0, AI-drawn), all written by `scripts/heft/build.ts`. One
   file per level, fetched the first time a word of that level shows its picture; never in
   the worker's install list (`scripts/budget.ts` fails the build if it is), and in the
-  offline download's (`lib/offline.ts`). On 2026-12-21 A1 measured 684,901 bytes raw and
-  140,418 gzipped, A2 7,174 and 1,712.
+  offline download's (`lib/offline.ts`). On 2026-12-25 A1 measured 684,901 bytes raw and
+  140,418 gzipped, A2 1,055,003 and 208,834.
 - `src/components/Heft.tsx` loads and validates a picture, then draws it once, with the
   ink as the accent and the paper as the surface it sits on: the document goes through an
   image onto a canvas and out as a PNG, which the slot shows. It draws a picture when it

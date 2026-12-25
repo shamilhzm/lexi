@@ -11,6 +11,49 @@ it is already built.
 
 ---
 
+### 2026-12-25 · A2 is drawn, and the backlog's lanes are cleared
+
+**Not live yet:** on the branch `swarm/a2`, waiting for the owner's word. It holds
+production's `9b3512e`.
+
+**Why.** The owner asked for A2's pictures at A1's standard or better, and for the backlog
+items that wait on nobody, done by a team of agents under one lead: one draws or codes,
+another who has never seen the work tests it, and nothing is merged on a report alone.
+
+- **435 pictures for A2** (431 new), with a reason for each of the other 1,344 cards. The
+  hand and the gates are A1's (`docs/PICTOGRAMS.md`, Part II). 409 passed on their first
+  tested drawing and 26 on a later one; *das Würstchen*, *der Schokoladenkuchen* and *das
+  Wandregal* never did and are skipped as BLIND. 228 pairs that could be confused were told
+  apart side by side. Over all 788 pictures a pencil predicts the article for 235 of 633
+  nouns, against 248 for always saying the commonest one.
+- **Weight.** A2's file is 208,834 bytes gzipped, of a budget of 320 KB, and is fetched
+  when an A2 word first shows its picture. Nothing at boot changed.
+- **Seen on two phones,** an iPhone SE and a 17 Pro, in light and dark: the entry, the
+  card's back, and the feed. The SE still shows no picture in Safari's feed (BACKLOG).
+- **Seven words had two cards each** and have one now (`6a14ac1`): *selbstständig*, *der
+  Whisky*, *der Club*, *die Disco*, *der CO2-Ausstoß*, *Herzlich willkommen*, *die
+  Dynastie*. A learner's schedule moves with `ID_MAP`. The spelling that went still finds
+  the card, in a text and in the search box (`src/lib/spellings.ts`), and its word page
+  redirects.
+- **Seven owed verbs** (`979d47b`), each through the gate: *angleichen*, *ausarbeiten*,
+  *gutmachen*, *ausbessern*, *leeren*, *kühlen* and *anspielen*. 31 glosses that read like
+  dictionary notes were rewritten, and five governed cards are transcribed in full.
+- **The reader** gives a particle to the verb that can take it, leaves *von Anfang an* and
+  *mach's gut* alone, reads *mehreren*, and no longer takes *das Elend* or *Wahre Kunst* for
+  another word. *Schadenersatz* is a kind of *Ersatz* and *Jagdflugzeug* of *Flugzeug*.
+- **The gate** writes *nur Singular* where the page says so, checks a reflexive verb as a
+  verb, and names a ruling when a fact came from one. `corpus:conjugate-check` holds the
+  present tense too. `npm run authoring:wanted` turns a learner's noted words into a batch.
+- **On a small phone at the largest text sizes,** the topic chips, Kurs, the placement test,
+  the profile, Fortschritt and Settings fit. The placement test's screens no longer fade in
+  from nothing, the brief's slot offers a kept edition on a day without news, and three
+  faults in the 17 newest films are fixed.
+- **Measured and left alone:** a second slip in a typo. One already offers a wrong card for
+  2.9% of correctly spelled words that are no card; a second would add 6.5%.
+- **Left:** BACKLOG, *Left open by the A2 run*.
+
+---
+
 ### 2026-12-25 · A person says the word: recordings for A1
 
 **Put live on 2026-12-25**, on the owner's word and before a German speaker had listened.

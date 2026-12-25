@@ -928,7 +928,9 @@ sense its gloss and its examples do not have. The spelling that went had also st
 being read in texts, because the card it lived on was gone.
 
 **Rule:** a merge is read field by field like a new card, above all the fields the keeper
-lacked. And the spelling that goes needs a reader: `OTHER_SPELLINGS` in `matcher.ts`.
+lacked. And the spelling that goes needs its readers, all of them: I gave it back to the
+matcher and not to the search box, so *Klub*, *Disko* and *selbständig* found nothing
+there until the last look. `OTHER_SPELLINGS` (`src/lib/spellings.ts`) now serves both.
 
 ### 2026-12-25 — I passed a merge on the tests I thought it touched
 

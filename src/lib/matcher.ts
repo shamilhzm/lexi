@@ -14,6 +14,7 @@
 // `WORDS`, so the pipeline can point it at a candidate build and the app can point
 // it at the shipped one.
 import { conjugate, canConjugate, recognitionPraesens, setKnownVerbs } from './conjugate.ts';
+import { OTHER_SPELLINGS } from './spellings.ts';
 import type { Word } from '../types.ts';
 
 // `der/die` first. An adjectival noun's term carries both articles (*der/die
@@ -405,16 +406,6 @@ export interface Matcher {
   isNeutralWord(tok: string): boolean;
   isLikelyEntity(tok: string): boolean;
 }
-
-/** Accepted second spellings of a headword, with the plural where it differs, in lower
- *  case. Only spellings that had a card and were merged into this one; a card's `syn`
- *  is not used, because most of it is other words. */
-const OTHER_SPELLINGS: Record<string, string[]> = {
-  selbstständig: ['selbständig'],
-  'der Club': ['klub', 'klubs'],
-  'die Disco': ['disko', 'diskos'],
-  'der Whisky': ['whiskey', 'whiskeys'],
-};
 
 /** Build a matcher over the given corpus. Primes the conjugation engine and an
  *  index of surface forms (terms, article-stripped terms, plurals, and every
