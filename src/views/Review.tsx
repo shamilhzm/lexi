@@ -755,7 +755,8 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
                     unicode-range stops short of the IPA block, so every ə ʁ ː fell
                     back glyph by glyph to a different monospace. `aria-hidden`
                     because a screen reader spells IPA out as glyph names. */}
-                {card.ipa && <span aria-hidden className="ipa text-base text-dim">{card.ipa}</span>}
+                {/* Held open on a first run, which does not wait for the level's file. */}
+                {(card.ipa || !detailLoadedFor(card.level)) && <span aria-hidden className="ipa text-base text-dim">{card.ipa || '\u00a0'}</span>}
                 {/* Set as the feed sets it *(2026-11-26)*: the same word should not
                     change ink between the feed and its first study card, and green
                     is the verdict colour, which a card nobody has graded yet has not

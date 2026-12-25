@@ -5,7 +5,7 @@ import { rmSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { execSync } from 'node:child_process';
 import { publicCopy } from './scripts/marketing/publicCopyPlugin.ts';
-import { packCards } from './src/data/pack.ts';
+import { packCards, LATE } from './src/data/pack.ts';
 
 /** Which commit this bundle was built from, and when.
  *
@@ -91,7 +91,7 @@ const dropCanonicalCorpus = {
  *  still ships, because a shell older than the pack asks for it. */
 const cardsPack = (() => {
   const source = join('public', 'data', 'cards.json');
-  const packed = () => JSON.stringify(packCards(JSON.parse(readFileSync(source, 'utf8'))));
+  const packed = () => JSON.stringify(packCards(JSON.parse(readFileSync(source, 'utf8')), LATE));
   return {
     name: 'lexi-cards-pack',
     configureServer(server: { middlewares: { use: (fn: (req: { url?: string }, res: { setHeader: (k: string, v: string) => void; end: (s: string) => void }, next: () => void) => void) => void } }) {

@@ -163,3 +163,60 @@ describe('loadDetailFor', () => {
     expect(detail.DETAIL_LEVELS.every((l) => detail.detailLoadedFor(l))).toBe(true);
   });
 });
+
+// The IPA moved here from the boot file (2026-12-25, data/pack.ts).
+describe('the IPA arrives with the detail', () => {
+  const serve = (...answers: Record<string, unknown>[]) => {
+    let i = 0;
+    return vi.fn(async () => ({ ok: true, json: async () => answers[Math.min(i++, answers.length - 1)], arrayBuffer: async () => new ArrayBuffer(0) }));
+  };
+  afterEach(() => { vi.useRealTimers(); });
+
+  it('is attached to the live card, and a row without one leaves the card alone', async () => {
+    const { data, detail } = await fresh();
+    data.registerWords([word('a'), word('b', { ipa: 'beː' })]);
+    detail.attachDetail({ a: { ipa: 'aː' }, b: { def: 'b' } });
+    expect(data.BY_ID.get('a')!.ipa).toBe('aː');
+    expect(data.BY_ID.get('b')!.ipa).toBe('beː');
+  });
+
+  it('asks once more when a cache answers with a file from before the move', async () => {
+    vi.useFakeTimers();
+    const { data, detail } = await fresh();
+    data.registerWords([word('a')]);
+    const fetchMock = serve({ a: { def: 'old' } }, { a: { def: 'new', ipa: 'aː' } });
+    vi.stubGlobal('fetch', fetchMock);
+    await detail.loadDetailLevel('A1');
+    expect(data.BY_ID.get('a')!.ipa).toBeNull();
+    await vi.runAllTimersAsync();
+    expect(data.BY_ID.get('a')!.ipa).toBe('aː');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('asks only once more, and never when the file is current', async () => {
+    vi.useFakeTimers();
+    const stale = await fresh();
+    const old = serve({ a: { def: 'old' } });
+    vi.stubGlobal('fetch', old);
+    await stale.detail.loadDetailLevel('A1');
+    await vi.runAllTimersAsync();
+    expect(old).toHaveBeenCalledTimes(2);
+
+    const current = await fresh();
+    const now = serve({ a: { ipa: 'aː' } });
+    vi.stubGlobal('fetch', now);
+    await current.detail.loadDetailLevel('A1');
+    await vi.runAllTimersAsync();
+    expect(now).toHaveBeenCalledTimes(1);
+  });
+
+  it('asks again for what is loaded, and nothing else, when a worker arrives', async () => {
+    const { detail } = await fresh();
+    const fetchMock = serve({ a: { ipa: 'aː' } });
+    vi.stubGlobal('fetch', fetchMock);
+    await detail.loadDetailLevel('A1');
+    detail.keepLoadedDetail();
+    await vi.waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(2));
+    expect(fetchMock.mock.calls.map((c) => String((c as unknown[])[0]).replace(/.*detail\//, ''))).toEqual(['A1.json', 'A1.json']);
+  });
+});

@@ -59,7 +59,7 @@
 >   pass); `costs.ts` §5 (Focus and Hören, engineering 4); the plural rulings (panel
 >   review, 7).~~ ✅ all nine closed 2026-12-14, `97f51a2` to `2cacb97`. What they turned
 >   up is under *Found while closing tier 1*, below.
-> - **Tier 2, the corpus's critical path, in sequence:** path-50k 2 (chunk the boot pack),
+> - **Tier 2, the corpus's critical path, in sequence:** ~~path-50k 2 (chunk the boot pack)~~ first cut 2026-12-25,
 >   3 (registers home in Themen), 1 (the Open pace).
 > - **Tier 3, the language engine:** ~~path-50k 4 and 5; the circumposition rule
 >   (frequency-gap 3); capitalised nouns (panel review, engineering 1); *mehreren*
@@ -326,10 +326,19 @@
 >    what binds a session, and nothing counts a day's reviews. The cost Settings shows
 >    must therefore be per session a day (one, two, three), generated from
 >    `path50k-load.ts`, never typed in. · M
-> 2. *Build, tier 2, first. Re-measured 2026-12-14: the pack is 471.9 of 480 KB (`scripts/budget.ts`).* **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
+> 2. 🟡 *First cut done 2026-12-25; item 9 is unblocked.* The IPA left the pack for
+>    `detail/<level>.json` (`src/data/pack.ts`, `LATE`): 469.8 → 359.8 of 480 KB. A card
+>    past A2 costs the pack 26.5 bytes, so there is room for about 4,650 more and the
+>    ~3,750 of item 9 land near 457 KB (both projected, from holding 3,000 B2–C2 cards out
+>    of the pack). `detail/` has a ceiling in `budget.ts` now.
+>    **Still open, and due before Phase 2:** the pack would pass 480 KB near 18,250 rows, and
+>    30,000 project to about 784 KB. Register packs need registers homed first (item 3), and
+>    an answer to why cards are not split today: completions and snapshots are written from
+>    the whole corpus (`scripts/corpus/split.ts`).
+>    *The item as it stood. Re-measured 2026-12-14: the pack is 471.9 of 480 KB (`scripts/budget.ts`).* **Phase 0: chunk the boot pack** before ~13,900 rows (409.9 of 480 KB gz after the
 >    merge, 2026-12-12). This means per-register packs, a persisted list of packs with
 >    schedules (never drop a row), `detail/` and inflections by pack, and a `budget.ts`
->    ceiling per pack. **This now blocks item 9.** The batches stopped at 13,497 word
+>    ceiling per pack. The batches stopped at 13,497 word
 >    cards (live 2026-12-14) with the pack at 471.9 of 480 KB, about 240 cards short of
 >    the ceiling (build and budget, 2026-12-14). · L
 > 3. *Build, tier 2, second.* **Phase 0: home registers in Themen, not units.** The course homes every card at
