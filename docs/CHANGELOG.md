@@ -37,7 +37,8 @@ read against the code; BACKLOG opens with what is left and what each part waits 
   word left open; long words wrap at large text sizes; Settings says one learner per browser; the
   legal page credits FrequencyWords as CC BY-SA 4.0; *abraten von* and *zielen auf* join the
   preposition drill.
-- **Owed:** ranks and attested forms for the new cards, which need the word lists on the Mac.
+- **The new cards are ranked and inflected** from the owner's word lists. The attested table caught
+  one wrong form before it shipped: the conjugator made *gesalzt* of *salzen*, now *gesalzen*.
 - **Checked** in Chromium at phone sizes, not on the simulator.
 
 Board: the Lexicographer, the Head of German, the Learning Scientist, the Product Designer, the

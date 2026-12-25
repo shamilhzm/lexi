@@ -53,15 +53,14 @@
 > *Every open item below was read against the code on 2026-12-25 and built, closed, or left
 > with what it waits for. This list is the whole of it; each item's own text has the detail.*
 >
-> 1. **On the Mac, where the word lists are.** The branch that added the everyday words had no
->    `scripts/corpus/data/`. Run, in this order: `npm run corpus:freq` (297 cards have no rank,
->    so they come last in their level), `npm run corpus:inflections` (the new verbs' attested
->    forms; until then «Er rührt die Suppe um» is not read as *umrühren*), `npm run
->    corpus:validate -- --strict`, `npm run corpus:ownership`, `npm test`. · XS
+> 1. ✅ *Done 2026-12-25:* the new cards' ranks (`corpus:freq`) and attested forms. The forms were
+>    taken for the new cards alone, from the 1 GB download on the owner's Mac; the next full
+>    `corpus:inflections` there replaces them.
 > 2. **More cards, from the same lists:** path-50k 9 and 8; the exam audit's 1 and 3; the first
 >    learner's chats, 1 (words that need a source somebody consulted). · XL
 > 3. **Before the pack fills again:** path-50k 3, then the rest of 2. · L
-> 4. **Tatoeba links**, one per example (panel review, engineering 5). Needs `tatoeba-deu.tsv`. · M
+> 4. **Tatoeba links**, one per example (panel review, engineering 5): 2,784 not credited one by one
+>    (`tatoeba-credit.ts`, 2026-12-25). It needs a field per example, which grows the detail files. · M
 > 5. **The plural drill past the rulings** (*Found while closing tier 1*, 4), and three mass nouns
 >    (3) that need a source. · S
 > 6. ***Europa*.** Its page opens on the moon, and the gate wants an article that a continent
