@@ -60,7 +60,7 @@ o I look forward to your reply. | ich / freue / mich / auf Ihre Antwort. || auf 
 t Der Autor schreibt, die Theorie ___ (sein) veraltet. | sei | _sein_ makes _sei_, the form you will meet most.
 t Sie behauptet, sie ___ (haben) keine Daten. | habe | _sie hat_, but in reported speech _sie habe_.
 t Er sagt, das Modell ___ (können) alles erklären. | könne | The stem and _-e_.
-w Die Forscher sagen, sie ___ mehr Zeit. | *bräuchten / brauchten / brauche | _sie brauchen_ would look like the present, so Konjunktiv II steps in.
+w Die Forscher sagen, sie ___ mehr Zeit. | *hätten / habe / hat | _sie haben_ would look like the present, so Konjunktiv II steps in.
 w Laut Weber ___ das Problem ungelöst. | *ist / sei | _laut_ already names the source, so the plain form is enough.
 w Müller ___ ist das falsch. | *zufolge / laut / gemäß dem | _zufolge_ stands behind its noun.
 w Er sagte, er ___ das nie behauptet. | *habe / sei / werde | Reported past: _habe_ or _sei_ and a participle.
@@ -109,7 +109,7 @@ w Nach einem starken ___ fiel der Wert wieder. | *Anstieg / Ansteigung / Steig |
 t Die Zahl der Studierenden ist auf drei Millionen ___ (anwachsen). | angewachsen | Growth is a change of state: _sein_.
 w Die Grafik gibt ___ über den Wasserverbrauch. | *Auskunft / Antwort / Ansage | _Auskunft geben über_: the opening line of most descriptions.
 w Im Vergleich ___ Vorjahr ist der Verbrauch gesunken. | *zum / beim / am | _im Vergleich zu_.
-o The share rose from ten to twenty percent. | der Anteil / stieg / von zehn / auf zwanzig Prozent. | _von … auf_, and no preposition for the change itself.
+o The share rose from ten to twenty percent. | der Anteil / stieg / von zehn / auf zwanzig Prozent. | _von … auf_ gives the two figures. The change between them takes _um_.
 == c1-projekt
 # A loanword takes a German article, usually that of its nearest German word, and German endings: _gescannt_.
 w ___ Meeting beginnt um zehn. | Der / Die / *Das | _das Treffen_ lent it the article.

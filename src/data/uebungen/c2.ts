@@ -85,7 +85,7 @@ o Then call him! (Why haven’t you?) | dann / ruf / ihn / doch / an! | _doch_ s
 w To walk quietly, so that nobody hears | *schleichen / rasen / stolzieren | _schleichen, schlich, geschlichen_.
 w To walk like somebody who is proud of it | *stolzieren / schlurfen / schleichen | _schlurfen_ is to shuffle.
 w You are pleased with the price a friend paid. | *Das war aber preiswert! / Das war aber billig! / Das war aber kleinlich! | _billig_ can also mean cheap and nasty.
-w Er ___ schließlich zu, dass er gelogen hatte. | *gab / sagte / stimmte | _zugeben_ is to admit. _zusagen_ is to accept.
+w Er ___ schließlich zu, dass er gelogen hatte. | *gab / sagte / ließ | _zugeben_ is to admit. _zusagen_ is to accept, _zulassen_ to allow.
 w _schlank_, but as a criticism: | *dürr / zierlich / sportlich | _zierlich_ is delicate, and kind.
 w Kein Wort zu viel: Der Text ist ___. | *prägnant / schwanger / langatmig | _prägnant_ is concise. The false friend is _schwanger_.
 w Der Roman ist lang. Das ___ hat 900 Seiten. (without repeating the word) | *Werk / Ding / Teil | _das Werk_ is the usual second name for a book.

@@ -17,7 +17,7 @@ t Die ___ (verschmutzen) der Luft ist ein Problem. | Verschmutzung | A verb and 
 t Es gibt leider keine andere ___ (möglich). | Möglichkeit | Adjectives in _-lich_ and _-ig_ take _-keit_.
 t Die ___ (sicher) auf der Straße ist wichtig. | Sicherheit | Most other adjectives take _-heit_.
 w Radfahren ist gut für die ___. | Gesundkeit / *Gesundheit / Gesundnis | _gesund_, _die Gesundheit_.
-w Hier gilt eine ___ von 30. | *Geschwindigkeit / Geschwindheit / Geschwindung | _die Geschwindigkeit_: speed.
+w Der Zug fährt mit einer ___ von 200 km/h. | *Geschwindigkeit / Geschwindheit / Geschwindung | _die Geschwindigkeit_: speed.
 w Die Stadt bietet viele ___. | Möglichkeits / *Möglichkeiten / Möglichkeite | The plural of all three is _-en_.
 o The city wants to build more cycle paths. | die Stadt / will / mehr Radwege / bauen. || mehr Radwege / will / die Stadt / bauen | _will_ second, _bauen_ last.
 == b1-bildung
@@ -82,7 +82,7 @@ w Which one is German? | Trotzdem ich bin gekommen. / *Trotzdem bin ich gekommen
 w Er war krank. ___ ist er zur Arbeit gegangen. | Deshalb / *Trotzdem / Obwohl | Being ill did not stop him.
 w Zuerst kamen die Nachrichten, ___ kam das Wetter. | *dann / denn / als | _dann_ is then. _denn_ is because.
 t Ich habe keine Zeit, ___ (that’s why) kann ich nicht kommen. | deshalb / daher / darum / deswegen / also | _deshalb, daher, darum, deswegen_: all of them work the same way.
-o The train was late, so I missed the appointment. | der Zug / war / zu spät, / deshalb / habe / ich / den Termin / verpasst. | After _deshalb_ the verb, then the person.
+o The train was late, so I missed the appointment. | der Zug / hatte / Verspätung, / deshalb / habe / ich / den Termin / verpasst. | After _deshalb_ the verb, then the person.
 o Although he is ill, he goes to work. | obwohl / er / krank / ist, / geht / er / zur Arbeit. | The _obwohl_ part is position 1.
 == b1-gesellschaft
 # The pronoun takes its gender from the noun before it, and its case from its own part. The verb goes last.
@@ -104,5 +104,5 @@ e What is a _Geburtsdatum_? | *a date of birth / a place of birth / a birthday p
 e What do you do with an _Anmeldeformular_? | *register / complain / pay | _sich anmelden_ is to register.
 t Die Nummer von einem Haus ist die ___. | Hausnummer | _das Haus_ and _die Nummer_.
 w ___ Steuererklärung muss bald fertig sein. | Der / *Die / Das | _die Erklärung_ decides.
-o I have to register at the office. | ich / muss / mich / beim Amt / anmelden. || beim Amt / muss / ich / mich / anmelden | _sich anmelden_, with _mich_ straight after the verb.
+o I have to register at the office. | ich / muss / mich / beim Amt / anmelden. || beim Amt / muss / ich / mich / anmelden | _sich anmelden_, with _mich_ as near the verb as it can get.
 `;

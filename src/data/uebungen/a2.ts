@@ -2,7 +2,7 @@
 export default `
 == a2-arzt
 # _müssen_: have to. _sollen_: somebody else wants it. _dürfen_: allowed. _nicht dürfen_ is must not.
-w Der Arzt sagt, ich ___ mehr schlafen. | *soll / darf / kann | _sollen_ passes on what somebody else wants of you.
+w Der Arzt sagt, ich ___ mehr schlafen. (He wants me to.) | *soll / darf / kann | _sollen_ passes on what somebody else wants of you.
 w Hier ___ man nicht rauchen. (It is forbidden.) | muss / *darf / will | Must not is _nicht dürfen_.
 w Du ___ nicht kommen, wenn du krank bist. (You don’t have to.) | *musst / darfst / sollst | _nicht müssen_ only means that you don’t have to.
 t Ich ___ (müssen) jetzt gehen. | muss | _ich_ and _er_ have the same form: _ich muss, er muss_.

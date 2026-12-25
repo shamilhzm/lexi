@@ -11,7 +11,7 @@ w Der ___ von 50 Stellen hat viele überrascht. (from _abbauen_) | *Abbau / Abba
 t Nach ihrer ___ (kündigen) suchte sie lange. | Kündigung | _kündigen, die Kündigung_.
 o Working at home saves a lot of time. | das Arbeiten zu Hause / spart / viel Zeit. || viel Zeit / spart / das Arbeiten zu Hause | The whole phrase is the subject, so it counts as one element.
 == b2-wissenschaft
-# _-tät, -ion_ and _-ik_ are _die_. _-ment_ and _-um_ are _das_. _-ismus_ is _der_.
+# _-tät, -ion_ and _-ik_ are nearly always _die_, _-ment_ and _-um_ mostly _das_. _-ismus_ is always _der_.
 w ___ Universität liegt am Fluss. | Der / *Die / Das | _-tät_ is _die_.
 w ___ Experiment hat funktioniert. | Der / Die / *Das | _-ment_ is _das_.
 w ___ Tourismus ist wichtig für die Region. | *Der / Die / Das | _-ismus_ is _der_.

@@ -98,7 +98,7 @@ t ___ (nehmen) die Tabletten, Lisa! | Nimm | _nehmen_ changes its vowel: _du nim
 w Kinder, ___ bitte leise! | sei / *seid / sind | To several children: _seid_. To one: _sei_.
 w Mein Kopf tut ___. | *weh / krank / müde | _wehtun_ is to hurt: _Mein Kopf tut weh_.
 w Gehen ___ zum Arzt, Herr Klein! | du / ihr / *Sie | The polite form always keeps _Sie_.
-o Please open your mouth. (politely) | öffnen / Sie / bitte / den Mund. || bitte / öffnen / Sie / den Mund | German says _den Mund_, not _your mouth_.
+o Please open your mouth. (politely) | öffnen / Sie / bitte / den Mund. || bitte / öffnen / Sie / den Mund || öffnen / Sie / den Mund / bitte | German says _den Mund_, not _your mouth_.
 o Go to bed! (to a friend) | geh / ins / Bett! | _du gehst_, _Geh!_
 == a1-stadt
 # A question word comes first and the verb second. Without a question word, the verb comes first.
