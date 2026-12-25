@@ -21083,7 +21083,7 @@
     ]
   },
   "voc:C1:der Stakeholder": {
-    "ipa": "ˈsteːkhoʊ̯ldɐ",
+    "ipa": "ˈstɛɪ̯kˌhɔʊ̯ldɐ",
     "def": "A person or group with an interest in an organisation's affairs.",
     "ex": [
       {
@@ -31912,16 +31912,16 @@
   },
   "voc:C1:die Klimagerechtigkeit": {
     "ipa": "ˈkliːmaɡəˌʁɛçtɪçkaɪ̯t",
-    "def": "nur in Verbindungen mit Verben: (schweizerisch, süddeutsch) zu jemandes Vorteil, zu jemandes Gunsten",
+    "def": "The principle that the costs and duties of climate change should be shared fairly.",
     "ex": [
       {
-        "de": "Auf seine Doktorarbeit tat er sich einiges zugute.",
-        "en": "He was rather proud of his doctoral thesis.",
+        "de": "Klimagerechtigkeit bedeutet, dass die Länder mit den höchsten Emissionen die größte Verantwortung tragen.",
+        "en": "Climate justice means that the countries with the highest emissions bear the greatest responsibility.",
         "lvl": "C1"
       },
       {
-        "de": "„Alle Einnahmen kommen behinderten Kindern und Behinderteneinrichtungen in Wilhelmsburg zugute.“",
-        "en": "„All proceeds benefit disabled children and disability facilities in Wilhelmsburg.“",
+        "de": "Die Demonstrierenden forderten mehr Klimagerechtigkeit für den globalen Süden.",
+        "en": "The demonstrators called for more climate justice for the Global South.",
         "lvl": "C1"
       }
     ]
