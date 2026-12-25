@@ -127,18 +127,26 @@ npm run corpus:voice:check -- --level=A1           # does each clip sound like i
 - **`pick` matches the pronunciation, not only the word.** One speaker recorded many words
   once per accepted pronunciation, and the file names only number them. German Wiktionary
   lists the recordings in the order of the pronunciations, and `choose.ts` takes the one the
-  card's IPA writes. That order is nearly always right, and `check` tests it. What `pick`
-  cannot settle, it lists; `rulings.tsv` settles it by hand, with a reason on every line. A `-`
-  there keeps the card silent, because its one recording says something else.
+  card's IPA writes. That order is nearly always right, and `check` tests it: `pick` also names
+  the speaker's other recordings of a word with several pronunciations, `fetch` brings them, and
+  `check` says when one of them fits the card better. What `pick` cannot settle, it lists;
+  `rulings.tsv` settles it by hand, with a reason on every line. A `-` there keeps the card
+  silent, because its one recording says something else.
+- **A child's recording never ships.** One account can hold several voices. Where the page says
+  a child is speaking, `pick` passes the file over. Where it says nothing, `check` lists the
+  clips pitched far from their speaker's others, and a ruling settles it.
+- **A card's IPA can be the one that is wrong.** `pick` lists every card whose IPA the page does
+  not have. Correct it through `scripts/authoring/fix-authored.ts` where the page and the
+  recording agree against the card, and run `pick` again, since the choice follows the IPA.
 - **`fetch` is slow unless it may say who is asking.** Wikimedia rations a client that names
   no contact: ten or eleven recordings, then a ten-minute refusal (measured 2026-12-22). So it
   takes nine in ten minutes, most of a day for a level, and a second run asks only for what is
   missing. `--contact=<web page or e-mail address>` goes to Wikimedia with every request. With
   Lexi's repository named, 886 files came in twenty minutes and none was refused (2026-12-25).
-  That yes was for A1; whom to name is the owner's to give each time.
+  The owner has said yes to that for A1 and for A2; whom to name is theirs to give each time.
 - **Every file must match the hash in its row.** Speakers do replace their recordings: two of
   A1's changed between the choice and the download. `pick --fresh --write` asks Commons again
-  and takes the new ones.
+  and takes the new ones. `--only=<card id>,…` changes those rows and no other.
 - **`build` needs `ffmpeg`** with `libmp3lame`. It cuts the silence, evens the loudness and
   prints the clips that measure oddly.
 - **`check` is a sieve, not an ear.** It trains a small model on the level's own clips and

@@ -44,8 +44,9 @@ const DETAIL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 const PICTO = ['index.json', 'A1.json', 'A2.json'] as const;
 /** The pictures, one file per level that has any (`scripts/heft/build.ts`). */
 const HEFT = ['index.json', 'A1.json', 'A2.json'] as const;
-/** What the recordings weigh, for the button. */
-export const VOICE_MB = 7;
+/** What the recordings weigh, for the button, and whose words they are. */
+export const VOICE_MB = 19;
+export { VOICE_LEVELS };
 const KEY = 'lexi.offline.v1';
 
 /** The data URLs a complete offline copy needs beyond the boot set. Pure, so the
