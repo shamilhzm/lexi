@@ -32286,7 +32286,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "pʁoˈbleːm",
+    "ipa": "aɪ̯n pʁoˈbleːm ˈløːzn̩",
     "syn": [
       "Frage",
       "Komplikation"
@@ -42566,7 +42566,7 @@
     "level": "C1",
     "gender": null,
     "plural": null,
-    "ipa": "ˈanɡəviːzn̩",
+    "ipa": "ˈanɡəviːzn̩ zaɪ̯n aʊ̯f",
     "syn": [],
     "ant": [],
     "field": "Democratic Structures",
@@ -42667,7 +42667,7 @@
     "level": "C1",
     "gender": null,
     "plural": null,
-    "ipa": "ˈaʊ̯sʁɪçtn̩",
+    "ipa": "ˈaʊ̯sʁɪçtn̩ aʊ̯f",
     "syn": [],
     "ant": [],
     "field": "Business Ethics",
@@ -65490,7 +65490,7 @@
   {
     "id": "voc:A2:setzen",
     "term": "setzen",
-    "en": "causative of sitzen: to set",
+    "en": "to sit down; put",
     "pos": "verb",
     "level": "A2",
     "gender": null,
@@ -65839,7 +65839,7 @@
   {
     "id": "voc:A2:dabei",
     "term": "dabei",
-    "en": "pronominal adverb of bei",
+    "en": "with it, there",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -65984,7 +65984,7 @@
   {
     "id": "voc:B1:eben",
     "term": "eben",
-    "en": "just, simply, indicating that something is generally known or cannot be changed, and is therefore to be accepted",
+    "en": "just, simply",
     "pos": "adverb",
     "level": "B1",
     "gender": null,
@@ -66018,7 +66018,7 @@
   {
     "id": "voc:B1:eher",
     "term": "eher",
-    "en": "comparative degree of bald / früh: sooner, earlier",
+    "en": "more, rather, sooner",
     "pos": "adverb",
     "level": "B1",
     "gender": null,
@@ -66903,7 +66903,7 @@
   {
     "id": "voc:A2:der Autofahrer",
     "term": "der Autofahrer",
-    "en": "A motorist.",
+    "en": "motorist, car driver",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -69767,7 +69767,7 @@
   {
     "id": "voc:A2:öfter",
     "term": "öfter",
-    "en": "comparative degree of oft",
+    "en": "often, more often",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -70567,7 +70567,7 @@
   {
     "id": "voc:B1:die Spur",
     "term": "die Spur",
-    "en": "trace any small amount)",
+    "en": "trail, trace, sign",
     "pos": "noun",
     "level": "B1",
     "gender": "die",
@@ -71611,7 +71611,7 @@
   {
     "id": "voc:A2:der Amerikaner",
     "term": "der Amerikaner",
-    "en": "American)",
+    "en": "American",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -71853,7 +71853,7 @@
   {
     "id": "voc:A2:halt",
     "term": "halt",
-    "en": "Indicating that something is generally known, or cannot be changed, or the like",
+    "en": "just, simply",
     "pos": "adverb",
     "level": "A2",
     "gender": null,
@@ -71943,7 +71943,7 @@
   {
     "id": "voc:A2:die Kugel",
     "term": "die Kugel",
-    "en": "a ball, usually solid",
+    "en": "scoop, ball, bullet",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -72082,7 +72082,7 @@
   {
     "id": "voc:A2:der Motorradfahrer",
     "term": "der Motorradfahrer",
-    "en": "motorcyclist: someone who rides a motorcycle",
+    "en": "motorcyclist, biker",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -72684,7 +72684,7 @@
   {
     "id": "voc:B1:die Autorin",
     "term": "die Autorin",
-    "en": "female equivalent of Autor: female author, authoress",
+    "en": "(female) author",
     "pos": "noun",
     "level": "B1",
     "gender": "die",
@@ -76175,7 +76175,7 @@
   {
     "id": "voc:A2:der Burger",
     "term": "der Burger",
-    "en": "A burger",
+    "en": "burger",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -78440,7 +78440,7 @@
   {
     "id": "voc:B2:die Etappe",
     "term": "die Etappe",
-    "en": "stage, leg of a cycle race or rally)",
+    "en": "stage, leg",
     "pos": "noun",
     "level": "B2",
     "gender": "die",
@@ -82304,7 +82304,7 @@
   {
     "id": "voc:A2:rausfinden",
     "term": "rausfinden",
-    "en": "clipping of herausfinden",
+    "en": "to find out",
     "pos": "verb",
     "level": "A2",
     "gender": null,
@@ -82756,7 +82756,7 @@
   {
     "id": "voc:B1:gewöhnlich",
     "term": "gewöhnlich",
-    "en": "usual, ordinary; usually",
+    "en": "usually; usual, ordinary",
     "pos": "adjective",
     "level": "B1",
     "gender": null,
@@ -82968,7 +82968,7 @@
   {
     "id": "voc:B1:rausholen",
     "term": "rausholen",
-    "en": "clipping of herausholen",
+    "en": "to get out",
     "pos": "verb",
     "level": "B1",
     "gender": null,
@@ -84213,7 +84213,7 @@
   {
     "id": "voc:B1:erschrecken",
     "term": "erschrecken",
-    "en": "to be frightened",
+    "en": "to frighten, to startle",
     "pos": "verb",
     "level": "B1",
     "gender": null,
@@ -87102,7 +87102,7 @@
   {
     "id": "voc:B2:ohnmächtig",
     "term": "ohnmächtig",
-    "en": "unconscious.)",
+    "en": "unconscious",
     "pos": "adjective",
     "level": "B2",
     "gender": null,
@@ -89749,7 +89749,7 @@
   {
     "id": "voc:C1:dürr",
     "term": "dürr",
-    "en": "dried up, desiccated, especially",
+    "en": "parched, scrawny",
     "pos": "adjective",
     "level": "C1",
     "gender": null,
@@ -90102,7 +90102,7 @@
   {
     "id": "voc:C1:der Komfort",
     "term": "der Komfort",
-    "en": "a state of relative luxury, ample sufficiency, especially with regard to mod cons",
+    "en": "comfort, luxury",
     "pos": "noun",
     "level": "C1",
     "gender": "der",
@@ -90835,7 +90835,7 @@
   {
     "id": "voc:A1:das Menü",
     "term": "das Menü",
-    "en": "a set of dishes with few choices to be made, usually consisting of two or more courses",
+    "en": "set meal, set menu",
     "pos": "noun",
     "level": "A1",
     "gender": "das",
@@ -91020,7 +91020,7 @@
   {
     "id": "voc:A2:die Badehose",
     "term": "die Badehose",
-    "en": "A pair of swimming trunks",
+    "en": "swimming trunks",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -91037,7 +91037,7 @@
   {
     "id": "voc:A2:der Beutel",
     "term": "der Beutel",
-    "en": "a small to medium-sized bag, usually of fabric",
+    "en": "bag, pouch",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -91191,7 +91191,7 @@
   {
     "id": "voc:A2:die Köchin",
     "term": "die Köchin",
-    "en": "cook, a cooker",
+    "en": "(female) cook",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -91741,7 +91741,7 @@
   {
     "id": "voc:A2:der Weißwein",
     "term": "der Weißwein",
-    "en": "white wine)",
+    "en": "white wine",
     "pos": "noun",
     "level": "A2",
     "gender": "der",
@@ -92186,7 +92186,7 @@
   {
     "id": "voc:A1:das Oktoberfest",
     "term": "das Oktoberfest",
-    "en": "A two-week public festival in Munich, held yearly in late September and early October, known especially for the large party tents in which revellers consume beer on long benches.",
+    "en": "Munich beer festival",
     "pos": "noun",
     "level": "A1",
     "gender": "das",
@@ -92940,7 +92940,7 @@
   {
     "id": "voc:A2:die Leine",
     "term": "die Leine",
-    "en": "line, cord, especially",
+    "en": "line, cord, lead",
     "pos": "noun",
     "level": "A2",
     "gender": "die",
@@ -94211,7 +94211,7 @@
   {
     "id": "voc:B1:das Kindermädchen",
     "term": "das Kindermädchen",
-    "en": "nanny)",
+    "en": "nanny",
     "pos": "noun",
     "level": "B1",
     "gender": "das",
@@ -101690,7 +101690,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "ˈdɛŋkn̩",
+    "ipa": "ˈdɛŋkn̩ an",
     "syn": [],
     "ant": [],
     "field": "Emotions",
@@ -101704,7 +101704,7 @@
     "level": "A2",
     "gender": null,
     "plural": null,
-    "ipa": "ˈvaʁtn̩",
+    "ipa": "ˈvaʁtn̩ aʊ̯f",
     "syn": [],
     "ant": [],
     "field": "Everyday Life",
@@ -184499,7 +184499,7 @@
   {
     "id": "voc:B2:der Infekt",
     "term": "der Infekt",
-    "en": "infection (especially a cold or a bug)",
+    "en": "infection, bug",
     "pos": "noun",
     "level": "B2",
     "gender": "der",
@@ -197491,7 +197491,7 @@
   {
     "id": "voc:C1:das Gefilde",
     "term": "das Gefilde",
-    "en": "(usually plural) realms, parts, territory",
+    "en": "territory, parts (usually plural)",
     "pos": "noun",
     "level": "C1",
     "gender": "das",
@@ -199950,6 +199950,104 @@
     "syn": [],
     "ant": [],
     "field": "Communication",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:angleichen",
+    "term": "angleichen",
+    "en": "to align, to adjust",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌɡlaɪ̯çn̩",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ausarbeiten",
+    "term": "ausarbeiten",
+    "en": "to work out, to draft",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌʔaʁbaɪ̯tn̩",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:gutmachen",
+    "term": "gutmachen",
+    "en": "to make up for",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈɡuːtˌmaxn̩",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:anspielen",
+    "term": "anspielen",
+    "en": "to allude, to hint",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌʃpiːlən",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ausbessern",
+    "term": "ausbessern",
+    "en": "to mend, to repair",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌbɛsɐn",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:leeren",
+    "term": "leeren",
+    "en": "to empty",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈleːʁən",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:kühlen",
+    "term": "kühlen",
+    "en": "to cool, to chill",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈkyːlən",
+    "syn": [],
+    "ant": [],
+    "field": "Core verbs",
     "kind": "word"
   }
 ]

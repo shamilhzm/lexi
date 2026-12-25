@@ -395979,5 +395979,194 @@
     ],
     "field": "Communication",
     "kind": "word"
+  },
+  {
+    "id": "voc:B2:angleichen",
+    "term": "angleichen",
+    "en": "to align, to adjust",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌɡlaɪ̯çn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Firma gleicht die Löhne an die Preise an.",
+        "en": "The company is bringing wages into line with prices.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die beiden Länder haben ihre Regeln angeglichen.",
+        "en": "The two countries have aligned their rules.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ausarbeiten",
+    "term": "ausarbeiten",
+    "en": "to work out, to draft",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌʔaʁbaɪ̯tn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Sie arbeitet gerade einen neuen Plan aus.",
+        "en": "She is working out a new plan.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Team hat den Vertrag sorgfältig ausgearbeitet.",
+        "en": "The team drafted the contract carefully.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:gutmachen",
+    "term": "gutmachen",
+    "en": "to make up for",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈɡuːtˌmaxn̩",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er macht seinen Fehler mit einem Geschenk wieder gut.",
+        "en": "He makes up for his mistake with a present.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Diesen Schaden hat niemand je wieder gutgemacht.",
+        "en": "Nobody ever made good this damage.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:C1:anspielen",
+    "term": "anspielen",
+    "en": "to allude, to hint",
+    "pos": "verb",
+    "level": "C1",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈanˌʃpiːlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Er spielt auf den Streit von gestern an.",
+        "en": "He is alluding to yesterday's argument.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie hat mehrmals auf sein Alter angespielt.",
+        "en": "She hinted at his age several times.",
+        "lvl": "C1"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:ausbessern",
+    "term": "ausbessern",
+    "en": "to mend, to repair",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈaʊ̯sˌbɛsɐn",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Mein Opa bessert jedes Frühjahr den Zaun aus.",
+        "en": "My grandpa mends the fence every spring.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Arbeiter haben die Straße nur notdürftig ausgebessert.",
+        "en": "The workers have only patched up the road.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:leeren",
+    "term": "leeren",
+    "en": "to empty",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈleːʁən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Die Post leert den Briefkasten zweimal am Tag.",
+        "en": "The postal service empties the letterbox twice a day.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er leerte sein Glas in einem Zug.",
+        "en": "He emptied his glass in one go.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
+  },
+  {
+    "id": "voc:B2:kühlen",
+    "term": "kühlen",
+    "en": "to cool, to chill",
+    "pos": "verb",
+    "level": "B2",
+    "gender": null,
+    "plural": null,
+    "ipa": "ˈkyːlən",
+    "def": null,
+    "syn": [],
+    "ant": [],
+    "ex": [
+      {
+        "de": "Wir kühlen die Getränke im Keller.",
+        "en": "We chill the drinks in the cellar.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er kühlte sein geschwollenes Knie mit Eis.",
+        "en": "He cooled his swollen knee with ice.",
+        "lvl": "B2"
+      }
+    ],
+    "field": "Core verbs",
+    "kind": "word"
   }
 ]

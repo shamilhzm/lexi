@@ -2074,6 +2074,20 @@
       }
     ]
   },
+  "voc:C1:anspielen": {
+    "ex": [
+      {
+        "de": "Er spielt auf den Streit von gestern an.",
+        "en": "He is alluding to yesterday's argument.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie hat mehrmals auf sein Alter angespielt.",
+        "en": "She hinted at his age several times.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:ansprechbar": {
     "ex": [
       {
