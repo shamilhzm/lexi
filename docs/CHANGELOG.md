@@ -13,8 +13,13 @@ it is already built.
 
 ### 2026-12-25 · A2 is drawn, and the backlog's lanes are cleared
 
-**Not live yet:** on the branch `swarm/a2`, waiting for the owner's word. It holds
-production's `9b3512e`.
+**Live as `76ff899`** (2026-12-25, built 12:44:35Z). `main` was fast-forwarded from
+production's `9b3512e` on the owner's word. CI's checks had passed on a git clone of the
+commit (140 test files, 4,019 tests; the budget; `corpus:validate --strict`), and CI passed
+again on `main`. Production's picture files match the commit's, and the six old word pages
+redirect. An iPhone 17 Pro simulator that had opened `9b3512e` moved onto the new build at
+its next load: there *Disko* finds *die Disco*, and *der Zirkus* shows its picture.
+`version.json` names `76ff899`; this paragraph came after it.
 
 **Why.** The owner asked for A2's pictures at A1's standard or better, and for the backlog
 items that wait on nobody, done by a team of agents under one lead: one draws or codes,
