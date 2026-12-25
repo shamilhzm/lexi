@@ -4,6 +4,7 @@
 
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
+- [Left open by the A2 run — 2026-12-25](#left-open-by-the-a2-run--2026-12-25)
 - [Found while closing tier 1 — 2026-12-14](#found-while-closing-tier-1--2026-12-14)
 - [⚠ Read this before anything below it — 2026-09-05](#-read-this-before-anything-below-it--2026-09-05)
 - [Die Welt heute — open work](#die-welt-heute--open-work-2026-12-12)
@@ -136,6 +137,29 @@
 >
 > ---
 >
+> ## Left open by the A2 run — 2026-12-25
+>
+> *What the A2 pictures' run found or left, lane by lane (CHANGELOG 2026-12-25).*
+>
+> 1. **Three controls in Settings at the largest text sizes.** At AX3 on a 375 px phone
+>    *Appearance* breaks inside the word, and *Download the words* (`OfflinePack.tsx`) and
+>    *Add the dictionary* (`OnThisDevice.tsx`) run off the screen. Cap their type and padding
+>    with `min()` and add `max-w-full`, as `f2131d9` did elsewhere. · XS · 📱
+> 2. **A film's beat can end below the footer on a small phone.** Title text in most of the
+>    17, the compound's result (*a2-komposita*, *b2-komposita*, *c1-verhandlung*, *c2-recht*),
+>    the chart's sentence in *b2-veraenderung*, and the lists of *c1-forschung*, *c2-stil* and
+>    *c1-studium* wait for a scroll that nothing asks for. Whether a film scrolls by itself is
+>    a design call, for the UX seat. · S · 📱
+> 3. **What the matcher still misreads:** *Leere den Eimer!* and *Leer mal den Eimer* (a noun
+>    or an adjective at a sentence's start), *die Marine* and *Frau Klein* (the adjective), and
+>    two wrong heads, *Postsendung* under *Endung* and *Dortmund* under *Mund*. The
+>    circumpositions and the nouns no *von* joins are lists written by hand. · S
+> 4. **What the gate still refuses:** a separated new verb (*wies … zurück*); a governed verb
+>    without *sich* (*warten auf + A*), whose example must hold the head word verbatim; and by
+>    today's rule 13 of the 337 shipped reflexive examples. · S
+>
+> ---
+>
 > ## Found while closing tier 1 — 2026-12-14
 >
 > 1. *Build, tier 1.* **Seven words are carded twice.** Grouping the corpus by IPA found them:
@@ -202,7 +226,7 @@
 > 2. **Owner: a store copy's age rating with the brief in** (Reserved). `briefAvailable()`
 >    keeps it out of store copies, because the 4+ / Everyone estimate assumed no news.
 >    Answer the questionnaires with it in, then change that one function. · S
-> 3. *Build, tier 5.* **Drive the rest of the brief on the iPhone simulator.** Seen in the browser pane at
+> 3. ✅ *Done 2026-12-25 (`ecde592`): the dwell, the scroll, the offline and the stale-edition states seen on an SE, and one fault fixed: on a day with no news box the slot said the brief "arrives when you are online" while an edition was kept.* **Drive the rest of the brief on the iPhone simulator.** Seen in the browser pane at
 >    430×860 (the slot's invitation, a live edition, a word saved, *In English*, *Done
 >    reading*, the Settings card, the Themen door), in the Mac app under the real CSP, and
 >    against production on the SE simulator (the Themen door, a live edition, the meter,
@@ -370,7 +394,7 @@
 >    cards, and Jetzt says *Heute ist Auffahrt* and *Heute ist Bundesfeiertag* to a learner
 >    who chose Switzerland. Still open: whether Swiss Standard German says *Viertel ab*
 >    for :15; no source consulted marks it, so the clock stays standard. *Blocked 2026-12-14 until a source attests a Swiss way of telling the time.* · S
-> 8. *Build, tier 5.* **Left from the accessibility sweep**, to look at on the phone at an accessibility
+> 8. ✅ *Done 2026-12-25 at AX3 on an SE (`f2131d9`), but for three controls in Settings, under* Left open by the A2 run. **Left from the accessibility sweep**, to look at on the phone at an accessibility
 >    size before changing anything:
 >    - the interests chips;
 >    - Kurs's level switch;
@@ -721,7 +745,7 @@
 > See [COURSE.md](COURSE.md). Play every new film on the iPhone simulator before calling
 > it done — the first films' three layout defects were found there.
 >
-> - *Build, tier 5. Re-measured 2026-12-14: 68 films (`films.ts`).* **Play the 17 newest films on the simulator.** Every unit has a film since the second
+> - ✅ *Done 2026-12-25 (`e9abf8e`): all 17 played to the end on an SE, their guesses answered by a temporary auto-advance, so the pacing is unjudged; three faults fixed, one left under* Left open by the A2 run. **Play the 17 newest films on the simulator.** Every unit has a film since the second
 >   pass (CHANGELOG); six of its 23 were played end to end or to their longest beat
 >   (*Essen und Trinken*, *Meinung*, *Gesundheitssystem*, *Geschäftskorrespondenz*,
 >   *Referat und Diskussion*, *Bewerbung*). The rest share those beat components but have
@@ -955,7 +979,7 @@
 >
 > **Needs the owner** — nothing below can be done from the repo.
 >
-> 1. *Triage 2026-12-14: walk mode is dead with Hören; the storage line is web first's item 2 (the owner's phone); the CSP console is Build, tier 5, read on production.* **A real iPhone, three checks.** Walk mode with the phone locked (does the audio keep
+> 1. *Triage 2026-12-14: walk mode is dead with Hören; the storage line is web first's item 2 (the owner's phone); the CSP console was read on production (`9b30263`) 2026-12-25: no violation on any route, the brief, a film or the legal page.* **A real iPhone, three checks.** Walk mode with the phone locked (does the audio keep
 >    playing, do AirPods double/triple-press grade?); the storage-protection line in
 >    Fortschritt after a week unused; the CSP console on a Vercel preview deploy.
 > 2. **Name and domain before any launch.** At least two App Store vocabulary apps are
@@ -989,7 +1013,7 @@
 > 6. *Blocked on VISION* Focus *(Focus and Hören, parked); the preposition drill shipped.* **Drills the Germanist asked for:** principal parts of strong verbs, verb +
 >    preposition + case, and a redraw of `degree` and `cloze`. · M each
 > 7. ~~**`corpus:validate --strict`:** 8 non-plural warnings left.~~ Dead 2026-12-14, stale: `--strict` passes with 0 warnings. · XS
-> 8. *Triage 2026-12-14: Placement's fades are Build, tier 5 (five entrances from opacity 0 in `Placement.tsx`); search's speakers went with the voice and the feed hint with the tour, so those two are dead.* **UI debts:** Placement's fade-ins from invisible, search's small speaker buttons,
+> 8. ✅ *Placement's five fades went 2026-12-25 (`ba0d23b`), and `entrances.test.ts` holds it.* *Triage 2026-12-14: search's speakers went with the voice and the feed hint with the tour, so those two are dead.* **UI debts:** Placement's fade-ins from invisible, search's small speaker buttons,
 >    the feed hint's 28px close button. · XS each
 >
 > ---
@@ -1014,7 +1038,7 @@
 >    Bundesagentur's Jobsuche API returned 403 to a probe, so this may wait on VISION
 >    open decision 3b), an *Anschreiben* paragraph and an *Über mich* corrected by the
 >    tutor, interview questions answered by dictation.
-> 3. ✅ *Done 2026-12-25, `dee516f`: `node scripts/authoring/wanted-batch.ts <export>`.* **Noted words, with their sentences, into an authoring batch.** · S — the reader
+> 3. ✅ *Done 2026-12-25, `dee516f`: `npm run authoring:wanted -- <export>`.* **Noted words, with their sentences, into an authoring batch.** · S — the reader
 >    now records the sentence and article for every noted word (`WantedWord.ex/src`).
 >    A learner who reads the news generates exactly the list `authoring:new` needs, and
 >    an attested example sentence. `exportWanted` already carries both fields.

@@ -881,6 +881,54 @@ matched no card and been left out of the round without a word.
 **Rule:** a tool that takes a bare word resolves it against the cards it holds and
 stops when it finds none or two. It never builds an id from a level it assumes.
 
+### 2026-12-25 — I changed the scorer when the accept list was wrong
+
+An A2 tester named *der Kellner* for the waitress, and *die Kellnerin*'s list accepted it.
+I first taught the scorer to refuse a rival's name, and it began failing words the
+testers had got right. The fault was in the list: each level draws words the level before
+had accepted as synonyms (*Rad* for *das Fahrrad*, *Hof* for *der Bauernhof*, *zeichnen*
+for *malen*). The change to the scorer went back out.
+
+**Rule:** when an answer passes that should not, or the reverse, read the accept list
+before the scorer. `qa.test.ts` now fails a list that names another drawn card, and
+`gate.py take` prints the clash before the test, while the list may still change.
+
+### 2026-12-25 — a new verb's gate test could pass because the page never loaded
+
+A test of the authoring gate looked its verb up on de.wiktionary and expected a refusal.
+Offline, the look-up failed, the gate refused, and the test was green for a reason it did
+not name.
+
+**Rule:** a test that expects *no* gives its subject every fact from a fixture, and
+asserts the reason as well as the refusal. No unit test calls a network.
+
+### 2026-12-25 — one Vitest flag without its partner reads as a broken suite
+
+`--maxWorkers=2` alone, meant to be kind to a Mac other sessions share, crashes Vitest:
+its default minimum is higher than the maximum asked for. Two agents reported a broken
+suite before one read the message.
+
+**Rule:** cap Vitest with `--minWorkers=1 --maxWorkers=2`, both.
+
+### 2026-12-25 — five things a blind tester reads that the drawer did not mean
+
+A mechanic bent over an engine was *to repair* and a hiker on a trail *to hike*; one
+striped shirt was *shirt*; a map drawn as an object was *map* and never *route*; a
+microphone near a shoulder was a tap on it. Each was drawn correctly. The tester names the
+action before the person, the thing before its property, and whatever is largest.
+
+**Rule:** ask of a sheet what the largest shape is and what the figure is doing, before
+asking whether it is right. The A2 list is in PICTOGRAMS, H10.
+
+### 2026-12-25 — three backlog examples were no longer true
+
+*Schadenfreude* had become a card, a gate gap had been closed on 2026-12-12 without its
+line being struck, and the sentence that proved a misreading read right. Each cost an
+agent a search for a fault that was gone.
+
+**Rule:** the first step of a backlog item is to reproduce its example on the tree in
+hand. If it no longer fails, say so on the item before looking for one that does.
+
 ---
 
 ## Class 3 — a lookup over data with duplicates

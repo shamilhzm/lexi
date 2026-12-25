@@ -66,6 +66,7 @@
     "authoring:plurals": "node scripts/authoring/fetch-plurals.ts",
     "authoring:ipa": "node scripts/authoring/fetch-ipa.ts",
     "authoring:recard": "node scripts/authoring/recard.ts",
+    "authoring:wanted": "node scripts/authoring/wanted-batch.ts",
     "corpus:domains": "node scripts/corpus/domain-coverage.ts",
     "corpus:onboarding": "node scripts/corpus/onboarding-audit.ts",
     "corpus:kernwortschatz": "node scripts/corpus/kernwortschatz.ts",
