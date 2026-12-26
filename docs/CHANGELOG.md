@@ -34,6 +34,33 @@ Board: the Lexicographer, the Head of German, the Corpus Engineer.
 
 ---
 
+### 2026-12-26 · Genau hinhören: an ear trainer
+
+**Merged on 2026-12-26** (PR 14), on the owner's word, with the VISION ruling it needed.
+
+**Why.** Lexi had 2,909 recordings and nothing that asked a learner to listen. A learner who
+hears *Miete* and *Mitte* as one word cannot tell from print that they do.
+
+- **Seven sounds, 41 pairs**, in Themen: long and short vowels, *e* and *i*, *ü*, *ö*, *ch*, *z*
+  and the ending *-er*. Compare the two, say them aloud, then answer *Which word do you hear?*
+  eight times.
+- **It writes nothing.** No schedule, no exposure, no score, and no microphone. The result says
+  that guessing gets about half.
+- **Pairs come from words already recorded**, both by one speaker, one sound apart in the cards'
+  IPA. A test holds all three.
+- **The clips were asked too.** `corpus:voice:pairs` trains the model of `corpus:voice:check` and
+  asks whether each clip fits its own word better than its neighbour. Nine pairs were left out,
+  *Staat · Stadt*, *Mond · Mund* and *Lehrer · Lehre* among them. Nobody who speaks German has
+  listened to the rest yet.
+- **A pair that comes back draws its word afresh.** The first version asked the other word the
+  second time, so whoever remembered the first answer knew the second.
+- **Checked** in Chromium at phone size, at a 40 px root, offline and in the dark, not on an iPhone.
+
+Board: the Speech & Listening Teacher, the Assessment Lead, the Learning Scientist, the Head of
+German, the Product Designer, the Inclusion Lead and Safeguarding.
+
+---
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was
