@@ -79,6 +79,7 @@ const lazyScreens = (): Promise<unknown>[] => [
   // The course: Themen draws its band from this chunk, and a phone that went
   // offline after a deploy could not draw the tab at all (2026-11-20).
   import('../views/Kurs.tsx'),
+  import('../views/Hinhoeren.tsx'),
 ];
 
 export interface OfflineRecord { at: string; dictionary: boolean; voice?: boolean; sha: string }

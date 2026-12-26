@@ -46,8 +46,9 @@ the two ever differ.*
 - **A person can say a word, and no model speaks.** A press plays a volunteer's own
   recording where an open one exists, at A1 and A2 so far. Sentences, Hören and the papers'
   listening parts stay silent until an open-source German voice exists. Two synthesized
-  tones mark a checked answer. (*A human voice for single words*; refusal *A closed voice*;
-  *Two tones*.)
+  tones mark a checked answer. In one place the recording is the question: the ear trainer,
+  which writes nothing. (*A human voice for single words*; *A drill that starts from the
+  sound*; refusal *A closed voice*; *Two tones*.)
 - **A card and a dictionary entry never wear the same chrome.** The corpus grows toward
   about 30,000 verified cards, and the lexicon answers the rest.
   ([Two layers](#two-layers-and-they-never-wear-the-same-chrome-2026-09-05).)
@@ -960,8 +961,30 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   recording whose licence is not on the allow-list or whose speaker is not credited; a word
   that plays by itself; a play that writes anything; the button on a card's front, in a
   drill or in a test. *Leaves open:* B1 to C2, through the same scripts; a drill that
-  starts from the sound, which needs a ruling of its own; and sentences, which need a model
+  starts from the sound *(proposed 2026-12-26, below)*; and sentences, which need a model
   ([LOCAL-AI.md](LOCAL-AI.md), decision 1).
+- **A drill that starts from the sound** *(proposed 2026-12-26; it holds from the day the
+  owner merges it)*. **What it settles.** *Genau hinhören*, in Themen (`#/words/hoeren`), puts
+  two words side by side that differ by one sound (*Miete · Mitte*, *Tür · Tier*, *schön ·
+  schon*), each said by a person. The learner compares them, says them aloud, and then hears
+  one and says which it was. *A human voice* kept the button out of every drill and test and
+  left this to a ruling of its own.
+
+  *Why.* A learner who cannot hear *ü* beside *i* stores two words as one, and no amount of
+  reading shows them. The refusal *Speech-recognition pronunciation scoring* already names
+  minimal-pair listening as the honest version of what it refuses, and PEDAGOGY asked for it.
+  It tests a property of the word: which vowel *Miete* has is a fact about *Miete*.
+
+  *The rules it keeps.* **It writes nothing**: which of two words was heard does not say
+  whether either is known. No schedule, no exposure, no score. A word plays only on a press.
+  Both words of a pair have the same speaker, so the voice never gives the answer away, and
+  the IPA of the two differs in one sound, which a test holds (`lautpaare.test.ts`). Speaking
+  is asked for and never judged: no microphone opens.
+
+  *Forbids:* the button on a card's front or in any other drill or test; a listening result
+  that reaches FSRS or a progress number; a pair the clips cannot tell apart
+  (`npm run corpus:voice:pairs`). *Leaves open:* recording yourself beside the speaker, on the
+  device; more pairs, as levels are recorded.
 
 ---
 

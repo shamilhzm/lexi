@@ -57,6 +57,15 @@ describe('Words depth', () => {
     expect(toHash('words', undefined, { level: 'konnektoren' })).toBe('#/words/konnektoren');
   });
 
+  it('routes the ear trainer and one of its sounds, there and back', () => {
+    for (const h of ['#/words/hoeren', '#/words/hoeren/e-i']) {
+      const r = parseHash(h);
+      expect(toHash(r.view, r.target, r.words)).toBe(h);
+    }
+    expect(parseHash('#/words/hoeren/e-i').words).toEqual({ level: 'hoeren', group: 'e-i' });
+    expect(parseHash('#/words/hoeren/%3Cb%3E').words).toEqual({ level: 'hoeren' });
+  });
+
   // Sector names are authored text. "Arts, Media & Leisure" has no slash today and
   // nothing stops one arriving, so the parser rejoins the tail rather than taking
   // parts[2].

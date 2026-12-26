@@ -2,7 +2,8 @@
 //
 // Two promises are held here. What ships is what the credits say, in both directions: no
 // clip without its speaker and licence, no credit without its clip. And the play button
-// stays off every surface that asks the learner a question. The player is voice.test.ts.
+// stays off every surface that asks the learner a question, but the one whose question is
+// the sound (VISION, *A drill that starts from the sound*). The player is voice.test.ts.
 import { describe, it, expect } from 'vitest';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -71,7 +72,7 @@ describe('what ships', () => {
     expect(said('das')).toBe('das');
   });
 
-  it('is offered where a word is met or has been answered, and nowhere that asks', () => {
+  it('is offered where a word is met or has been answered, and asks in the ear trainer alone', () => {
     const users = (dir: string): string[] => readdirSync(dir).flatMap((n) => {
       const p = join(dir, n);
       if (statSync(p).isDirectory()) return users(p);
@@ -83,6 +84,7 @@ describe('what ships', () => {
       'src/components/WordDetail.tsx',  // the entry
       'src/lib/offline.ts',             // the download
       'src/views/Feed.tsx',             // the feed
+      'src/views/Hinhoeren.tsx',        // the ear trainer, where the sound is the question
       'src/views/Review.tsx',           // the card's back
     ]);
     // On the study card, only after the face that hides the answer.
