@@ -27,7 +27,7 @@ remembers exactly as FSRS predicts, so this measures the queue and not people).
 - **What it costs.** The drills that waited longest are the ones most forgotten, so a few more
   drill answers will be wrong. About as many drills are still owed in all (377 before, 392 now).
 - **Tried and dropped.** *Opening no new drill while old ones wait* cleared the debt and lost
-  about an eighth of everything remembered. *Serving a backlog by predicted recall*, high or low
+  about an eighth of everything remembered, in one 180-day run. *Serving a backlog by predicted recall*, high or low
   first, was no better than longest overdue first after 14, 30 or 90 days away.
 - **Not taken: FSRS-7** (ts-fsrs 6, November 2026). It needs each card's whole review history, and
   the ledger only began on 2026-09-09. See BACKLOG.
