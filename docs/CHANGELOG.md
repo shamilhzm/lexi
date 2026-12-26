@@ -11,6 +11,40 @@ it is already built.
 
 ---
 
+### 2026-12-26 · The first session keeps its promises
+
+**Why.** The app was driven as a newcomer, from the welcome to the next day, on a phone-sized
+screen. The parts were sound and what they said to each other was not.
+
+- **The recap names the day the words come back.** The better a first session went, the emptier
+  its reason to return: ten of ten recalled gives every card two days, so it ended on "Nothing is
+  waiting tomorrow". It now says "10 cards come back on Monday" (`nextReturn`).
+- **A first session cut short is resumed.** After a reload, or a phone reclaiming the app, Üben
+  opened another queue under "You're caught up", and the words just met did not come round again.
+  The queue was stored all along (`interruptedFirstSession`).
+- **The counter shows where the session ends.** It read 1 / 10, 2 / 11, 3 / 12, because each new
+  word adds its second showing. Those are counted from the first card, in every session.
+- **Placement decides where new words start.** It narrowed the filter and the day still counted up
+  from A1, so a learner placed at B1 was taught *das Wasser*. New words now start at the
+  placed level and come back down to the lower ones after it (`teachingOrder`). An unplaced learner's order
+  is unchanged.
+- **The welcome has a line for somebody who knows some German**, *Find your level*. Skipping the
+  test returns to the welcome. The ten words stay the one button.
+- **The welcome is for strangers.** A learner who scrolled past it, saved words and studied them
+  was greeted by it again the next day (`hasBegun`).
+- **Smaller:** the first session's tour is two steps about new words, not three about saved and due
+  ones; its Back arrow returns to Wörter, not Themen; "You're caught up" is not said to somebody
+  who has not started.
+- **Three of the first ten cards were defined as another word:** *auf* "finished; gone (food)",
+  *aus* "over; finished; done; up", *er* as the noun. *sein* had *mein, unser, dein* as opposites.
+  Repaired with `batches/first-session-2026-12-26.json`; `authoring:fix` can now repair opposites.
+- **Checked** in Chromium at phone sizes, not on the simulator.
+
+Board: the Guidance Counsellor, the Head of Year, the Learning Scientist, the Timetabler, the
+Product Designer, the UX Writer, the Classroom Teacher and the Lexicographer.
+
+---
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was

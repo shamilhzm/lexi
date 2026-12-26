@@ -628,6 +628,19 @@ export const SAVED_BYPASS = 5;
  *  the week, on top of a mountain the learner is already climbing. */
 const BACKLOG_CLOSES_FRESH = 2;
 
+/** Which level's words are introduced first: the learner's own, then any above it in the
+ *  filter, then back down from it.
+ *
+ *  **Placement narrowed the filter and changed nothing else** *(2026-12-26)*. The day still
+ *  counted up from A1, so a learner placed at B1, told that Lexi "skips the words you
+ *  already know", was taught *das Wasser*. The lower words are not lost: they follow, and
+ *  the feed shows them. Unplaced, `studyLevel` is the lowest level in the filter, and the
+ *  order is what it was. */
+function teachingOrder(level: CEFR): number {
+  const d = ALL_LEVELS.indexOf(level) - ALL_LEVELS.indexOf(studyLevel());
+  return d >= 0 ? d : ALL_LEVELS.length - d;
+}
+
 /** The day's new-word budget, after what today has already introduced.
  *
  *  **Per day, not per build.** *2026-09-25, from the panel review.* This was
@@ -749,7 +762,8 @@ export function buildBriefing(): Briefing {
       // ordering signal that says which of two equally-eligible A2 nouns the
       // learner is more likely to meet tomorrow. Stable, so unranked cards keep
       // corpus order behind the ranked ones.
-      .sort((a, b) => (ALL_LEVELS.indexOf(a.level) - ALL_LEVELS.indexOf(b.level)) || byFrequency(a, b));
+      // From the level the learner was placed at, not from A1: see `teachingOrder`.
+      .sort((a, b) => (teachingOrder(a.level) - teachingOrder(b.level)) || byFrequency(a, b));
     if (newCards.length === 0) continue;
     weak.push(s.name);
     for (const w of newCards) {
@@ -1832,6 +1846,11 @@ export function setProfileName(name: string) {
 // ---- onboarding ----------------------------------------------------------
 const ONBOARDED_KEY = 'lexi.onboarded.v1';
 export function onboarded(): boolean { return localStorage.getItem(ONBOARDED_KEY) === '1'; }
+/** Has this learner done anything here on purpose: a session, a graded card, a saved
+ *  word? The welcome asks this and not `onboarded()` alone, because only its own button
+ *  sets that flag: somebody who scrolled past, saved words and studied them was greeted
+ *  as a stranger again the next day (2026-12-26). */
+export function hasBegun(): boolean { return onboarded() || hasLearnerWork(); }
 export function setOnboarded(v = true) {
   if (v) localStorage.setItem(ONBOARDED_KEY, '1'); else localStorage.removeItem(ONBOARDED_KEY);
   emit();

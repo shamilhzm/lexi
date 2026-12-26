@@ -41,7 +41,7 @@ import { AnimatePresence, motion, useMotionValue, useTransform, useReducedMotion
 import { Info, Bookmark, GraduationCap, Play, ChevronDown } from 'lucide-react';
 import { BY_ID, WORDS } from '../data/index.ts';
 import {
-  levels, statusOf, cardOf, buildBriefing, onboarded,
+  levels, statusOf, cardOf, buildBriefing, hasBegun,
   isSaved, toggleSaved, noteExposure, DWELL_MS,
   savedWords, savedToday, DAILY_SAVE_GOAL, placementLevel, totals,
 } from '../store.ts';
@@ -268,8 +268,10 @@ function shuffle<T>(a: T[], from = 0, to = a.length): void {
   }
 }
 
-export default function Feed({ onStartFirstRun, onStudy }: {
+export default function Feed({ onStartFirstRun, onPlacement, onStudy }: {
   onStartFirstRun: () => void;
+  /** The placement test, offered on the welcome to somebody who already knows some German. */
+  onPlacement: () => void;
   /** Start a session — the ready slot's one action. */
   onStudy: (t: Target) => void;
 }) {
@@ -451,7 +453,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
   // than a page in front of it: a stranger arriving from a shared link needs the
   // two facts below, and they need them without a door between them and the app.
   // Scroll past it and it is gone.
-  const [cold] = useState(() => !onboarded());
+  const [cold] = useState(() => !hasBegun());
 
   // **One live region for the surface, and the feed owns it.**
   //
@@ -556,7 +558,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
           <span><Kbd>B</Kbd> save</span>
         </p>
       )}
-      {cold && <Welcome onStart={onStartFirstRun} onOpen={setDetail} />}
+      {cold && <Welcome onStart={onStartFirstRun} onPlacement={onPlacement} onOpen={setDetail} />}
       <Tour id="feed" ready={tourSlot !== null} steps={feedTour(tourSlot ?? 0)} />
       {slots.map((w, i) => {
         return (
@@ -663,8 +665,12 @@ function ReadySlot({ ready, onStart }: { ready: Ready; onStart: () => void }) {
  *
  *  Still the two facts a stranger asks before anything else — what is this, and
  *  where does my data go — and still two ways on: scroll, which commits to
- *  nothing, or take the ten-card session. */
-function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) => void }) {
+ *  nothing, or take the ten-card session.
+ *
+ *  *(2026-12-26)* And a line for somebody who is not a beginner. The ten words are the
+ *  commonest there are, so a B1 learner's first session taught *sie* and *auf*, and the
+ *  test that would have skipped them was offered only at its end. */
+function Welcome({ onStart, onPlacement, onOpen }: { onStart: () => void; onPlacement: () => void; onOpen: (w: Word) => void }) {
   const [g] = useState(() => gruss(new Date().getHours()));
   const card = cardForTerm(g.term);
   return (
@@ -705,7 +711,12 @@ function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) =
         <p className="text-dim text-2xs mt-5 flex items-center justify-center gap-1.5">
           <ChevronDown size={13} aria-hidden /> or just scroll
         </p>
-        <p className="text-dim text-2xs mt-7 short:mt-5 leading-relaxed max-w-[40ch] mx-auto">
+        <p className="text-dim text-sm mt-4 short:mt-2">
+          Know some German?{' '}
+          <button type="button" onClick={onPlacement}
+            className="tap-hit text-accent font-semibold underline underline-offset-2">Find your level</button>
+        </p>
+        <p className="text-dim text-2xs mt-7 short:mt-3 leading-relaxed max-w-[40ch] mx-auto">
           Free and open source. No account. Your progress stays on this device.
         </p>
       </div>

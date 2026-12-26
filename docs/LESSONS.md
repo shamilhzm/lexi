@@ -3977,3 +3977,13 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## Two true sentences can make a false one *(added 2026-12-26)*
+
+**Believed:** the first session was finished, because each part had been reviewed and tested.
+**True:** the faults were between the parts. The recap said "Nothing is waiting tomorrow" three
+lines above "These 10 words come back on their own". The placement test said Lexi "skips the
+words you already know", and the queue it fed started at A1. The button said ten words, and the
+counter's end moved away with each one.
+**Rule:** when a screen makes a promise, follow it to the screen that keeps it, as the learner
+who did best as well as the one who struggled. A perfect score was the case nobody had driven.

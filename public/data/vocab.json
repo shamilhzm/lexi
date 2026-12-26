@@ -1272,11 +1272,7 @@
       "bestehen",
       "leben"
     ],
-    "ant": [
-      "mein",
-      "unser",
-      "dein"
-    ],
+    "ant": [],
     "ex": [
       {
         "de": "Ich bin müde.",
@@ -99180,7 +99176,7 @@
     "gender": null,
     "plural": null,
     "ipa": "eːɐ̯",
-    "def": "a person or animal of male gender, a male",
+    "def": "The third-person pronoun for a male person, or for any masculine noun.",
     "syn": [],
     "ant": [],
     "ex": [
@@ -101389,7 +101385,7 @@
     "gender": null,
     "plural": null,
     "ipa": "aʊ̯f",
-    "def": "finished; gone (food)",
+    "def": "In contact with the top of a surface, or moving onto it.",
     "syn": [],
     "ant": [],
     "ex": [
@@ -101556,7 +101552,7 @@
     "gender": null,
     "plural": null,
     "ipa": "aʊ̯s",
-    "def": "over; finished; done; up",
+    "def": "From the inside of something to the outside, or from a place of origin.",
     "syn": [],
     "ant": [],
     "ex": [

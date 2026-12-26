@@ -513,11 +513,7 @@
       "bestehen",
       "leben"
     ],
-    "ant": [
-      "mein",
-      "unser",
-      "dein"
-    ],
+    "ant": [],
     "field": "Core verbs",
     "kind": "word"
   },
