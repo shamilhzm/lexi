@@ -78,7 +78,8 @@ Each has a VISION section behind it. Reversing one is a reserved matter.
   (`docs/DICTIONARY.md`).
 - **A person may say a word; no model speaks** until an open-source German voice exists.
   `lib/voice.ts` plays a volunteer's openly licensed recording of a single word, only on a
-  press, and writes nothing. Never on a card's front, in a drill or in a test. Add no audio
+  press, and writes nothing. Never on a card's front, in a drill or in a test, except the ear
+  trainer (`views/Hinhoeren.tsx`), whose question is the sound. Add no audio
   through a closed model, the device's speech synthesis included. The only other sound is
   `lib/sound.ts`: two synthesized tones when an answer is checked, never a sample, off with
   `lexi.chime.v1`.

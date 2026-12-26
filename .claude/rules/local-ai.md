@@ -19,7 +19,9 @@ bundle, nothing in the cloud. Nothing is installed.
   closed model, the device's speech synthesis included.
 - `lib/voice.ts` plays a person's recording of one word, on a press and never otherwise.
   It imports no store: a play is not evidence. The button stands in the feed, the entry and
-  on a card's back, never where the learner is being asked (`voice-clips.test.ts`).
+  on a card's back, never where the learner is being asked (`voice-clips.test.ts`). The one exception is the ear
+  trainer, *Genau hinhören* (`views/Hinhoeren.tsx`, `data/lautpaare.ts`): it asks which of two
+  words was said, and writes nothing. Run `npm run corpus:voice:pairs` after changing a pair.
 - The clips in `public/data/voice/` come from `scripts/corpus/voice/` (its README section
   has the order) and are never edited by hand. A clip needs a speaker, a licence on the
   allow-list and a match with the card's own IPA. A wrong pairing is corrected in

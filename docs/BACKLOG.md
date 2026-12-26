@@ -80,8 +80,8 @@
 >
 > 1. **Listening is outside Lexi.** The timetable points at free sources and trusts a tick.
 >    It is the largest hole in a year to C2, and it waits for a voice for sentences
->    (refusal *A closed voice*). The recordings of single words are the first step (*A human
->    voice* below).
+>    (refusal *A closed voice*). The recordings of single words and the ear trainer on them
+>    are the first steps (*A human voice* below).
 > 2. **Easy running German at A1 and A2.** The library starts to be readable at B2; below
 >    that there are only the chapters. Needs texts written or found under an open licence,
 >    held to a level by the same check as the chapters.
@@ -174,9 +174,13 @@
 >    A1 and A2 only (2026-12-25), and without it recordings come at about one a minute. B1 has
 >    3,141 word cards. Before it, *Use Lexi offline* needs a button a level: A1 and A2 are
 >    19 MB together. · M a level
-> 5. **Owner: a drill that starts from the sound.** Hear a word, then pick its picture, its
->    spelling or its meaning. It tests a property of the word, so *A drill tests a property
->    of the word* admits it, but *A human voice* leaves it to a ruling of its own. · M
+> 5. **A drill that starts from the sound.** ✅ *Built and merged 2026-12-26:*
+>    *Genau hinhören* asks which of two words one sound apart was said (VISION, *A drill that
+>    starts from the sound*). Open after it: **a German speaker listens to its 41 pairs** (the
+>    model's check is a sieve); the room on the owner's iPhone, silent switch included; and,
+>    the owner's call, recording yourself beside the speaker, kept on the device and never
+>    scored. Hearing a word and picking its meaning is not built: that would be evidence about
+>    the word, so it raises the FSRS question this one avoids. · S
 > 6. **Owner: sentences.** They need a model (LOCAL-AI.md, decision 1). The next step is one
 >    level rendered with Thorsten-Voice VITS, and a German speaker's verdict on it. · M
 > 7. **The cards that stay silent**, 53 at A1 and 74 at A2, are nearly all phrases nobody has

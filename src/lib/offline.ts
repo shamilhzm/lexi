@@ -93,6 +93,7 @@ const LAZY: (() => Promise<unknown>)[] = [
   () => import('../views/Plan.tsx'),
   () => import('../views/Library.tsx'),
   () => import('../views/Konnektoren.tsx'),
+  () => import('../views/Hinhoeren.tsx'),
   // The world brief's text needs the network on the day; its screens must not.
   () => import('../components/brief/BriefSlot.tsx'),
   () => import('../components/brief/BriefLayer.tsx'),
