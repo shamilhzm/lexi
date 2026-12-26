@@ -961,10 +961,9 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   recording whose licence is not on the allow-list or whose speaker is not credited; a word
   that plays by itself; a play that writes anything; the button on a card's front, in a
   drill or in a test. *Leaves open:* B1 to C2, through the same scripts; a drill that
-  starts from the sound *(proposed 2026-12-26, below)*; and sentences, which need a model
+  starts from the sound *(ruled 2026-12-26, below)*; and sentences, which need a model
   ([LOCAL-AI.md](LOCAL-AI.md), decision 1).
-- **A drill that starts from the sound** *(proposed 2026-12-26; it holds from the day the
-  owner merges it)*. **What it settles.** *Genau hinhören*, in Themen (`#/words/hoeren`), puts
+- **A drill that starts from the sound** *(2026-12-26, on the owner's yes to PR 14)*. **What it settles.** *Genau hinhören*, in Themen (`#/words/hoeren`), puts
   two words side by side that differ by one sound (*Miete · Mitte*, *Tür · Tier*, *schön ·
   schon*), each said by a person. The learner compares them, says them aloud, and then hears
   one and says which it was. *A human voice* kept the button out of every drill and test and

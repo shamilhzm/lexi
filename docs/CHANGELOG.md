@@ -13,7 +13,7 @@ it is already built.
 
 ### 2026-12-26 · Genau hinhören: an ear trainer
 
-**Not live yet:** it amends VISION, so it waits for the owner to merge it.
+**Merged on 2026-12-26** (PR 14), on the owner's word, with the VISION ruling it needed.
 
 **Why.** Lexi had 2,909 recordings and nothing that asked a learner to listen. A learner who
 hears *Miete* and *Mitte* as one word cannot tell from print that they do.

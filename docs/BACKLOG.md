@@ -149,7 +149,7 @@
 >    A1 and A2 only (2026-12-25), and without it recordings come at about one a minute. B1 has
 >    3,141 word cards. Before it, *Use Lexi offline* needs a button a level: A1 and A2 are
 >    19 MB together. · M a level
-> 5. **A drill that starts from the sound.** *Built 2026-12-26, for the owner to merge or not:*
+> 5. **A drill that starts from the sound.** ✅ *Built and merged 2026-12-26:*
 >    *Genau hinhören* asks which of two words one sound apart was said (VISION, *A drill that
 >    starts from the sound*). Open after it: **a German speaker listens to its 41 pairs** (the
 >    model's check is a sieve); the room on the owner's iPhone, silent switch included; and,
