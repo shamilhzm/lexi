@@ -105,15 +105,6 @@ async function refreshLevel(level: CEFR): Promise<void> {
   } catch { /* offline: the cards keep what they have */ }
 }
 
-/** Ask again for every level loaded so far, now that a worker is there to keep it.
- *
- *  On a first visit the feed fetches its level before the worker controls the page, so
- *  the file was never kept, and a learner who went offline after one visit had the words
- *  and no examples. Since 2026-12-25 they would have had no IPA either. */
-export function keepLoadedDetail(): void {
-  for (const [level, p] of shards) void p.then(() => fetch(urlOf(level))).then((r) => r.arrayBuffer()).catch(() => {});
-}
-
 /** Fetch and attach one level's shard. Cached, de-duplicated across concurrent
  *  callers, and **never rejects** — a missing or failed fetch leaves those cards
  *  without examples rather than breaking a session. Same contract as

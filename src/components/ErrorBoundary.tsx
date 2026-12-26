@@ -17,7 +17,7 @@ interface Props {
 /** A lazy chunk that failed to arrive (offline after a deploy). React.lazy keeps
  *  the rejection, so re-rendering can never succeed; only a reload fetches again. */
 const isChunkError = (e: Error) =>
-  /dynamically imported module|Importing a module script failed|error loading dynamically imported|ChunkLoadError|Loading chunk/i.test(e.message);
+  /dynamically imported module|Importing a module script failed|error loading dynamically imported|ChunkLoadError|Loading chunk|Unable to preload CSS/i.test(e.message);
 interface State { error: Error | null }
 
 export default class ErrorBoundary extends Component<Props, State> {
@@ -28,13 +28,18 @@ export default class ErrorBoundary extends Component<Props, State> {
   render() {
     if (!this.state.error) return this.props.children;
     if (this.props.fallback !== undefined) return this.props.fallback;
+    // Not a fault: this part of Lexi has never been on this device, and there is no
+    // connection to fetch it with.
+    const missing = isChunkError(this.state.error) && navigator.onLine === false;
     return (
       <div className="grid place-items-center min-h-[440px]" role="alert">
         <Card pad="none" className="px-8 py-10 max-w-md text-center">
           <TriangleAlert size={28} className="text-accent mx-auto mb-3" />
-          <h2 className="text-lg font-bold mb-1">This view hit an error</h2>
-          <p className="text-dim text-xs mb-4">The rest of Lexi is fine. Try again, or switch tabs and come back.</p>
-          <pre className="text-left text-2xs text-red-txt bg-panel2 border border-line rounded-md p-3 overflow-auto max-h-40 whitespace-pre-wrap">{this.state.error.message}</pre>
+          <h2 className="text-lg font-bold mb-1">{missing ? 'Not on this device yet' : 'This view hit an error'}</h2>
+          <p className="text-dim text-xs mb-4">{missing
+            ? 'You’re offline, and this page hasn’t been opened here before. Connect and open it once, and Lexi keeps it.'
+            : 'The rest of Lexi is fine. Try again, or switch tabs and come back.'}</p>
+          {!missing && <pre className="text-left text-2xs text-red-txt bg-panel2 border border-line rounded-md p-3 overflow-auto max-h-40 whitespace-pre-wrap">{this.state.error.message}</pre>}
           {/* The copy promised a way out; until now the only one was navigating
               away, which is not what "try again" means to anyone reading it. */}
           <Button variant="secondary" size="sm" className="mt-4"

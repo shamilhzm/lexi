@@ -54,13 +54,18 @@
         }
         var reload = button('Reload', function () { location.reload(); });
         var reset = button('Reload without the cache', function () {
+          // Only once the server answers: with no connection the cache is the only copy.
+          fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { if (!r.ok) throw r; clear(); })
+            .catch(function () { q.textContent = 'Lexi can’t be reached, so nothing was cleared. Connect and try again. Your words are still on this device.'; });
+        });
+        function clear() {
           var jobs = [];
           try {
             if (window.caches) jobs.push(caches.keys().then(function (ks) { return Promise.all(ks.map(function (k) { return caches.delete(k); })); }));
             if (navigator.serviceWorker) jobs.push(navigator.serviceWorker.getRegistrations().then(function (rs) { return Promise.all(rs.map(function (r) { return r.unregister(); })); }));
           } catch (e) { /* fall through to the reload */ }
           Promise.all(jobs).then(function () { location.reload(); }, function () { location.reload(); });
-        });
+        }
         box.appendChild(p); box.appendChild(q); box.appendChild(reload); box.appendChild(reset);
         boot.textContent = '';
         boot.appendChild(box);
