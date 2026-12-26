@@ -155,6 +155,10 @@ npm run corpus:voice:check -- --level=A1           # does each clip sound like i
   word's own pronunciations better than the card's. A person who speaks German still has to
   listen to a level before it ships.
 
+`npm run corpus:voice:pairs` asks the same model about the ear trainer's pairs
+(`src/data/lautpaare.ts`): does each clip fit its own word better than the word beside it?
+Run it after changing a pair or a clip, and leave out a pair it marks with `?`.
+
 A new level also goes into `VOICE_LEVELS` in `src/lib/voice.ts`; `voice-clips.test.ts` fails
 until the two agree.
 

@@ -84,6 +84,7 @@
     "corpus:voice:fetch": "node scripts/corpus/voice/fetch.ts",
     "corpus:voice:build": "node scripts/corpus/voice/build.ts",
     "corpus:voice:check": "node scripts/corpus/voice/check.ts",
+    "corpus:voice:pairs": "node scripts/corpus/voice/pairs.ts",
     "golden:record": "node scripts/golden/record.ts",
     "pages:lock": "node scripts/pages/build.ts --lock"
   },
