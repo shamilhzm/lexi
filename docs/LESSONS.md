@@ -3977,3 +3977,16 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A public page outlives the feature it describes *(added 2026-12-26)*
+
+**Believed:** the about page could not lie. Its build throws when a word, a compound or a
+count on it is not in the shipped data.
+**True:** it advertised *Stories, German news on the topics you choose* for two weeks after the
+stories went (2026-12-12), and it said "checked by machine" without saying that a model wrote
+many of the glosses and examples, which the legal page and every word page do say. The build
+checks the German and the counts. Nothing checks a sentence about a feature. The install
+screenshots had gone stale the same way: no drawings, no recordings, one practice paper a level.
+**Rule:** when a feature goes or arrives, grep the public pages for it (`scripts/pages/about.ts`,
+`index.html`, the manifest, `store/listing.json`, README) and run `npm run screens`. A claim
+that the facts are checked stands beside the line that says what a model wrote.

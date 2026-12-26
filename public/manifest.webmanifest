@@ -50,8 +50,16 @@
       "label": "The feed: one German word per screen, with its meaning, IPA and an example"
     },
     {
-      "src": "./screenshots/search.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
-      "label": "Search: the words Lexi teaches, and the dictionary entries it only answers"
+      "src": "./screenshots/word-saved.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
+      "label": "Save a word, and your next session teaches it"
+    },
+    {
+      "src": "./screenshots/word-drill.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
+      "label": "Üben: the meaning, the article, the plural, and the German from memory"
+    },
+    {
+      "src": "./screenshots/course-unit.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
+      "label": "Kurs: units from A1 to C2, each with a film, a chapter, lessons and a writing task"
     },
     {
       "src": "./screenshots/progress-sky.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
@@ -59,7 +67,11 @@
     },
     {
       "src": "./screenshots/exam-room.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
-      "label": "Prüfung: short tests from your cards, and a practice paper at every level in the telc and Goethe formats"
+      "label": "Prüfung: short tests from your cards, and practice papers at every level in the telc and Goethe formats"
+    },
+    {
+      "src": "./screenshots/search.jpg", "sizes": "720x1298", "type": "image/jpeg", "form_factor": "narrow",
+      "label": "Search every word Lexi teaches, in German or in English"
     }
   ]
 }

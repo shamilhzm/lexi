@@ -11,6 +11,24 @@ it is already built.
 
 ---
 
+### 2026-12-26 · The about page shows the app first
+
+**Why.** `/about` is the page a stranger is sent to, and it reached the app in section six. It
+had no picture of it, and it still advertised the news stories that went on 2026-12-12. Board:
+Admissions & Marketing, Legal & Licensing, Clerk, UX Writer.
+
+- **The app is section one**: scroll, save, practise, in three screenshots of one word, then
+  what else is there and what Lexi is not. The owner's line stays the headline and Gans follows.
+- **It says what a model wrote**, beside the claim that the facts are looked up
+  (`about.test.ts` holds the two together). The course's unit count is read from the data.
+- **`npm run screens` takes seven pictures**, three of them new (a word saved, its article asked,
+  a course unit). A fixed shuffle makes a rerun draw the same word, and it runs as root on Linux.
+  The install sheet shows all seven.
+- **Link previews.** `/about` names its own address and says what Lexi is. A link to a word page
+  unfurls with the share image; it had none.
+- **Not looked at on the iPhone Simulator**: drawn in headless Chrome at 320, 390 and 1280 px, in
+  both themes on the phone width.
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was
