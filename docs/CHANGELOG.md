@@ -11,6 +11,32 @@ it is already built.
 
 ---
 
+### 2026-12-26 · No drill waits for months, and the queue stops being a list
+
+**Why.** The owner asked for the learning engine to be compared with the evidence and with
+today's open schedulers. A learner who never misses a day was driven through the real session
+builder for 180 days, ten seeds, one session a day (`src/session-habit.test.ts`; the learner
+remembers exactly as FSRS predicts, so this measures the queue and not people).
+
+- **Drills owed the longest are served first.** More come due than a session holds, and they were
+  taken in the order the words were first met, so the same ones were passed over daily. After 180
+  days the longest wait was 143 days on average, and is now 49. Drill answers expected to be
+  remembered rose from 710 to 747; words held did not move (689 and 687).
+- **Reviews due on the same day change order from day to day.** Sorted by the minute, 20% of
+  reviews followed the same card as last time, which lets the last card cue the next. Now 1%.
+- **What it costs.** The drills that waited longest are the ones most forgotten, so a few more
+  drill answers will be wrong. About as many drills are still owed in all (377 before, 392 now).
+- **Tried and dropped.** *Opening no new drill while old ones wait* cleared the debt and lost
+  about an eighth of everything remembered. *Serving a backlog by predicted recall*, high or low
+  first, was no better than longest overdue first after 14, 30 or 90 days away.
+- **Not taken: FSRS-7** (ts-fsrs 6, November 2026). It needs each card's whole review history, and
+  the ledger only began on 2026-09-09. See BACKLOG.
+- **No saved schedule is rewritten.** Only the order of a queue changes.
+
+Board: the Timetabler, the Learning Scientist, the Head of Year, the Registrar. No veto.
+
+---
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was

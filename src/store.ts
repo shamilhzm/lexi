@@ -560,6 +560,28 @@ function poolFor(target: Target): Word[] {
   return pool.filter(inLevels);
 }
 
+/** Due reviews in the order they are served: the longest overdue day first, and within
+ *  one day an order that changes from day to day.
+ *
+ *  Sorted by the minute, words met one after another came back one after another at every
+ *  review, and the card before becomes a cue for the next: the learner recalls the list
+ *  and FSRS records the word *(2026-12-26)*. Fixed for the length of a day, so every
+ *  surface that builds the queue agrees on it. */
+function dueInOrder<T extends { due: number }>(rows: T[], idOf: (r: T) => string): void {
+  const today = todayKey();
+  const key = new Map(rows.map((r) => {
+    let h = 0x811c9dc5;
+    for (const ch of today + idOf(r)) h = Math.imul(h ^ ch.codePointAt(0)!, 0x01000193);
+    // FNV's high bits barely move for ids that differ only at the end, so finish the mix.
+    h = Math.imul(h ^ (h >>> 15), 0x2c1b3c6d);
+    return [r, { day: localDayKey(0, new Date(r.due)), mix: (h ^ (h >>> 13)) >>> 0 }] as const;
+  }));
+  rows.sort((a, b) => {
+    const x = key.get(a)!, y = key.get(b)!;
+    return x.day === y.day ? x.mix - y.mix : x.day < y.day ? -1 : 1;
+  });
+}
+
 /** Build a study queue: due reviews first (oldest due), then fresh cards. */
 export function buildSession(target: Target, maxNew = PACE[pace()].fresh): Word[] {
   const pool = poolFor(target);
@@ -571,7 +593,7 @@ export function buildSession(target: Target, maxNew = PACE[pace()].fresh): Word[
     if (!c || c.state === State.New) { fresh.push(w); continue; }
     if (isDue(c, now)) dueReview.push({ w, due: new Date(c.due).getTime() });
   }
-  dueReview.sort((a, b) => a.due - b.due);
+  dueInOrder(dueReview, (d) => d.w.id);
   // Custom sessions are pre-curated — play them whole, in order.
   if (target.kind === 'custom') return pool;
   const cap = target.kind === 'all' ? maxNew : maxNew * 2;
@@ -683,7 +705,7 @@ export function buildBriefing(): Briefing {
     if (!c || c.state === State.New) continue;
     if (isDue(c, now)) dueReview.push({ id: w.id, due: new Date(c.due).getTime() });
   }
-  dueReview.sort((a, b) => a.due - b.due);
+  dueInOrder(dueReview, (d) => d.id);
   // Oldest-first slice of the backlog; the rest waits for tomorrow's briefing.
   const served = dueReview.slice(0, PACE[pace()].due);
 

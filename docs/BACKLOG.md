@@ -3534,6 +3534,13 @@ user; none of it is built.*
   offers it as a shape.
 - **Textbook-chapter decks · M** (#44). Netzwerk, Menschen, Schritte, Begegnungen.
   Becomes cheap once the comprehension meter lands — paste the chapter.
+- **FSRS-7, and a schedule fitted to the learner · L** *(2026-12-26).* ts-fsrs 6 brings FSRS-7,
+  which cannot start from an FSRS-6 card: its state has to be replayed from the card's whole
+  history, and the ledger began on 2026-09-09 and drops its oldest rows. *Do:* keep FSRS-6 for a
+  card whose ledger has fewer rows than its `reps`, replay the rest, and never move a due date in
+  the replay. Fitting the weights to one learner is the larger gain and needs an optimizer that
+  runs in the browser. *Done when* `lib/calibration.ts` shows, on a real ledger, that the
+  prediction is closer than today's. *Waits for* a learner's ledger long enough to test on.
 - **Discourse-level cloze · S–M.** Gaps are single words in single sentences; B2 needs a
   paragraph with the connectors removed. Blocked on having paragraphs — Lesen ships
   sentences — so it needs a short authored text set, or Now #2 Phase 2.
