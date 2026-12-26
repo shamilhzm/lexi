@@ -76,7 +76,7 @@ export default function Words({ route, onNavigate, onStudy, onText }: {
             <ArrowLeft size={18} />
           </IconButton>
           <nav aria-label="Breadcrumb" className="flex items-baseline gap-1.5 min-w-0 ml-1.5">
-            <Kicker className="flex-shrink-0">{route.level === 'map' ? 'Decks /' : 'Themen /'}</Kicker>
+            <Kicker className="flex-shrink-0">{route.level === 'map' ? 'Decks /' : <><span lang="de" translate="no">Themen</span> /</>}</Kicker>
             <span className="text-base font-semibold truncate">{title}</span>
           </nav>
         </div>

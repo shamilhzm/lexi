@@ -118,7 +118,7 @@ export default function Decks({ initialGroup, onStudy, onMap }:
           <Card key={d.name} tone="sunken" nested pad="none"
             className={`group p-3.5 transition-colors ${done.has(d.name) ? 'border-green/40 hover:border-green' : 'hover:border-accent'}`}>
             <div className="flex items-start justify-between gap-2">
-              <h3 className="text-base font-semibold leading-tight flex items-center gap-1.5 min-w-0">
+              <h2 className="text-base font-semibold leading-tight flex items-center gap-1.5 min-w-0">
                 {/* Somewhere you've been all the way through, marked as such. */}
                 {done.has(d.name) && <Check size={15} className="text-green flex-shrink-0" aria-label="Finished" />}
                 {/* Two lines, not one. `truncate` clipped 77 deck names at 375px —
@@ -136,7 +136,7 @@ export default function Decks({ initialGroup, onStudy, onMap }:
                     and Relationships did the same. Breaking the word keeps every
                     letter on one of the two lines it already has. */}
                 <span className="line-clamp-2 break-words" title={d.name}>{d.name}</span>
-              </h3>
+              </h2>
               {/* These had no sizing class at all — a 15px icon with no
                   padding, the smallest touch targets in the app. */}
               <div className="flex gap-0.5 flex-shrink-0 -mt-2 -mr-2">

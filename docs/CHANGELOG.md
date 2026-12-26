@@ -11,6 +11,36 @@ it is already built.
 
 ---
 
+### 2026-12-26 · Lexi for a keyboard, a screen reader and large text
+
+**Why.** The owner wants Lexi to be the open source language app of the year in 2027, and an app
+that some people cannot use is not that. It was audited against WCAG 2.2 AA with axe and a keyboard
+in Chromium: every route and about forty states inside them, in light, in dark, at 320 px, at twice
+the text size and with wide text spacing.
+
+- **Focus stays where the work is.** Every answer, grade and page change dropped the keyboard at the
+  top of the document. `lib/keepFocus.ts` now puts it on the next step, the new page's heading or
+  the next card. It never takes focus from something that has it.
+- **German is read in a German voice.** The exam room's texts, tasks, notes and model answers carry
+  `lang="de"`, and `german-tagged.test.ts` fails on a German line without it.
+- **The bottom bar has its names at large text.** They were `display: none`, so a screen reader met
+  five nameless buttons.
+- **Single-key shortcuts can be switched off** in Settings, for people who dictate
+  (`lexi.keys.v1`, carried in the backup). Arrows, Enter and Space always work.
+- **An answer is announced**: *Right*, or *Not right* with the answer, in the drills and the quizzes.
+  The der/die/das drill showed the verdict by colour alone and has the tick and cross now.
+- **The arrow keys move inside an answer row** and Tab leaves it, as a radio group promises.
+- **Every page has its own title and a heading.** All of them were called the same.
+- **Edges that can be seen.** A field's border is 3:1, and the pressed yellow key on cream has an ink
+  edge.
+- **Nothing runs off the side** in the exam at twice the text size, or in a session at 320 px.
+- **Not checked:** VoiceOver, TalkBack, NVDA, or any real phone. BACKLOG has the list.
+
+Board: the Inclusion Lead, the Product Designer, the Lead Engineer, the Registrar and the
+Assessment Lead.
+
+---
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was

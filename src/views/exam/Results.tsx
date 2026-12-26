@@ -15,6 +15,7 @@
 // the room that should feel like an event. And Hören, not sat while Lexi is
 // silent, is named rather than hidden: every maximum and floor on this screen is
 // of what was sat, and the screen says so.
+import { DE } from '../../lib/german.ts';
 import { AlertTriangle, ArrowRight, Check, VolumeX, X } from 'lucide-react';
 import Card from '../../components/ui/Card.tsx';
 import Button from '../../components/ui/Button.tsx';
@@ -76,13 +77,13 @@ export default function Results({ paper, result, onReview }: {
     <div className="w-full">
       <div className="flex items-start justify-between gap-4 mb-5">
         <div className="min-w-0">
-          <h2 className="display text-3xl leading-none mb-1.5">Ergebnis</h2>
-          <p className="text-dim text-xs">
+          <h2 {...DE} className="display text-3xl leading-none mb-1.5">Ergebnis</h2>
+          <p {...DE} className="text-dim text-xs">
             {paper.title} · {scheme.modular ? 'Ergebnis nach Modulen' : 'Punkte, Gewichtung und Benotung'}
           </p>
         </div>
         {/* role="status" so the verdict is announced as the result, not read as decoration. */}
-        <p role="status" className={`stamp stamp-in text-lg sm:text-xl flex-shrink-0 mt-1 ${
+        <p role="status" {...DE} className={`stamp stamp-in text-lg sm:text-xl flex-shrink-0 mt-1 ${
           result.provisional ? 'text-accent' : result.passed ? 'text-green' : 'text-red'}`}>
           {verdict}
           {!result.provisional && result.passed && <span className="block text-2xs tracking-widest mt-0.5">{result.note}</span>}
@@ -94,7 +95,7 @@ export default function Results({ paper, result, onReview }: {
           <div className="flex items-start gap-2.5">
             <VolumeX size={16} className="text-dim flex-shrink-0 mt-0.5" />
             <p className="text-xs leading-relaxed">
-              <span className="font-semibold">Hören was not part of this sitting.</span> Lexi can set it
+              <span className="font-semibold"><span {...DE}>Hören</span> was not part of this sitting.</span> Lexi can set it
               only once an open-source German voice exists, because a listening part read as a transcript is a
               reading test. Every maximum and pass mark below is of what you sat — still 60%.
             </p>
@@ -109,7 +110,7 @@ export default function Results({ paper, result, onReview }: {
             <p className="text-sm leading-relaxed">
               {/* Names what is actually unmarked. It said "the letter and the oral"
                   whatever the learner had done (2026-11-26). */}
-              <span className="font-semibold">Provisional.</span> {unmarkedNames.join(' and ')}
+              <span className="font-semibold">Provisional.</span> {unmarkedNames.map((n, i) => <span key={n}>{i > 0 && ' and '}<span {...DE}>{n}</span></span>)}
               {unmarkedNames.length > 1 ? ' are' : ' is'} not marked yet, so everything below is
               a <em>floor</em>, not a score. Mark {unmarkedNames.length > 1 ? 'them' : 'it'} against the
               criteria and this becomes a real total.
@@ -144,7 +145,7 @@ export default function Results({ paper, result, onReview }: {
         </div>
       )}
 
-      <Card pad="md" className="mb-4">
+      <Card {...DE} pad="md" className="mb-4">
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <Kicker tone="accent" className="block mb-1">
@@ -170,7 +171,7 @@ export default function Results({ paper, result, onReview }: {
         <p className="text-2xs text-dim mt-3 leading-relaxed">{passRule(scheme)}</p>
       </Card>
 
-      <Kicker tone="accent" className="block mb-2">Nach Prüfungsteilen</Kicker>
+      <Kicker {...DE} tone="accent" className="block mb-2">Nach Prüfungsteilen</Kicker>
       <div className="space-y-1.5 mb-4">
         {/* A subtest this paper does not have is not a zero — it is absent. No
             Goethe paper has Sprachbausteine, and printing it as 0/0 would read
@@ -182,14 +183,14 @@ export default function Results({ paper, result, onReview }: {
       </div>
 
       <Card tone="sunken" pad="sm" className="mb-4">
-        <Kicker tone="accent" className="block mb-1.5">
+        <Kicker {...DE} tone="accent" className="block mb-1.5">
           Ihr schwächster objektiv bewerteter Teil: {label[weakest]}
         </Kicker>
         <p className="text-sm leading-relaxed">{remedy[weakest]}</p>
       </Card>
 
       <div className="flex flex-wrap gap-2">
-        <Button onClick={onReview}>Antworten durchgehen <ArrowRight size={14} /></Button>
+        <Button {...DE} onClick={onReview}>Antworten durchgehen <ArrowRight size={14} /></Button>
       </div>
     </div>
   );
@@ -241,7 +242,7 @@ function Half({ label, points, max, need, passed, judged = true, pending }: {
   const needPct = need / max;
   const ink = pending ? 'var(--color-dim)' : passed ? 'var(--color-green)' : 'var(--color-red)';
   return (
-    <Card pad="sm">
+    <Card {...DE} pad="sm">
       <div className="flex items-baseline justify-between gap-2 mb-2">
         <span className="text-sm font-semibold">{label}</span>
         {pending ? (
@@ -287,7 +288,7 @@ function SubtestRow({ label, points, max, parts, unmarked = false }: {
 }) {
   const pct = max ? points / max : 0;
   return (
-    <Card pad="sm">
+    <Card {...DE} pad="sm">
       <div className="flex items-center gap-3">
         <span className="flex-1 min-w-0">
           <span className="block text-sm font-semibold truncate">{label}</span>

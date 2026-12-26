@@ -1634,6 +1634,19 @@ export function setChimeOn(on: boolean) {
   emit();
 }
 
+// ---- single-key shortcuts *(2026-12-26)* --------------------------------------
+// J, K, B and 1 to 9 act without a modifier. Someone who dictates to their computer
+// says letters all day, so WCAG 2.1.4 asks for a way to switch such keys off. Arrows,
+// Enter and Space are not characters and always work.
+const KEYS_KEY = 'lexi.keys.v1';
+export function singleKeysOn(): boolean {
+  try { return localStorage.getItem(KEYS_KEY) !== '0'; } catch { return true; }
+}
+export function setSingleKeysOn(on: boolean) {
+  try { if (on) localStorage.removeItem(KEYS_KEY); else localStorage.setItem(KEYS_KEY, '0'); } catch { /* quota */ }
+  emit();
+}
+
 // ---- sound: retired 2026-11-26 ---------------------------------------------
 // `lexi.sound.v1` switched the closed voices (VISION, *A closed voice*), so nothing
 // reads it any more and its getter and setter went. The key stays in SETTING_KEYS: a
@@ -2300,6 +2313,8 @@ const SETTING_KEYS = [
   'lexi.onboarded.v1', 'lexi.retention.v1', 'lexi.hdvoice.v1', 'lexi.theme.v1',
   'lexi.profile.name.v1', 'lexi.interests.v1', 'lexi.flags.v1', 'lexi.goal.v1',
   'lexi.focus.v1', 'lexi.pace.v1',
+  // Single-key shortcuts, off for a learner who dictates (2026-12-26).
+  'lexi.keys.v1',
   // The course: films watched (2026-11-19), chapters read (2026-11-28).
   'lexi.films.v1', 'lexi.kurs.v1',
   // The exam room's sittings and short-test bests (restored 2026-11-26). A sitting

@@ -3977,3 +3977,16 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A comment that says it is accessible is not a name *(added 2026-12-26)*
+
+**Believed:** DESIGN §10 called `lang="de"` on every German string "enforced" by the linter. And
+`index.css` hid the bottom bar's labels at the largest text sizes because the icons "keep … their
+`aria-label`s, so nothing is lost to assistive tech".
+**True:** the linter checks that a `lang` is a real language. It cannot know that a string is
+German, and most of the exam room was untagged: reading texts, tasks and model answers, all read
+out by an English voice. The tab buttons never had an `aria-label`. At those text sizes the five
+doors of the app had no name at all, and the learners who meet that are the ones who use both.
+**Rule:** when a doc or a comment says a machine enforces something, find the check and break it
+once. And audit the states the CSS switches into (large text, 320 px, dark), not only the page as
+it opens: the default screens passed the same audit.

@@ -190,7 +190,7 @@ export default function Wortkarte({ initialSector, onStudy }: { initialSector: s
       <div style={desk ? { display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) 420px', alignItems: 'start' } : undefined}>
       <svg viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`} className="w-full block mx-auto my-3"
         style={{ aspectRatio: `${box.w} / ${box.h}`, maxHeight: narrow ? 'min(62vh, 560px)' : 'min(60vh, 560px)' }}
-        role="img" aria-label={`Word map of ${sel}: ${nodes.length} of ${total} words, on rings by word class`}>
+        role="group" aria-label={`Word map of ${sel}: ${nodes.length} of ${total} words, on rings by word class`}>
         {links.map((l, i) => <line key={i} x1={l.a.x} y1={l.a.y} x2={l.b.x} y2={l.b.y} stroke="var(--color-line)" strokeWidth={1.5} />)}
         {nodes.map((n) => <line key={'h' + n.w.id} x1={0} y1={0} x2={n.x} y2={n.y} stroke="var(--color-line)" strokeWidth={1} opacity={0.5} />)}
 
