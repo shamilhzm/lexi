@@ -3977,3 +3977,15 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A check that CI does not run is a promise nobody keeps *(added 2026-12-26)*
+
+**Believed:** `corpus:selftest` passes 39 of 39. BACKLOG says so, CONTRIBUTING asks every
+contributor to run it, and its own first lines say "run it in CI".
+**True:** on a clean clone it failed three of 39. Its one missing verb was *meinen*, and the
+matcher has since learnt that *meinen* is also a form of *mein*, so the build rightly stopped
+counting it as a gap. CI never ran the script, so a newcomer would have met the failure first.
+The same clone has three more commands that stop at once: `corpus:audit` and `corpus:relevel`
+read a `grammar.json` that is gone, and `corpus:onboarding` names a script that is.
+**Rule:** a check a document asks for runs in `npm test` or CI, or the document does not ask for
+it. When a file is deleted, run every `package.json` script that could read it.

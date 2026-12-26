@@ -184,6 +184,8 @@ Vite 6 · React 19 · TypeScript · Tailwind CSS v4 · `motion` · `lucide-react
 
 ## Run
 
+You need Node 22.18 or newer.
+
 ```bash
 npm install
 ```
@@ -205,8 +207,11 @@ npm run lint       # eslint, including jsx-a11y
 Before pushing anything that touches the corpus:
 
 ```bash
-npm run corpus:validate && npm run corpus:selftest
+npm run corpus:validate -- --strict
 ```
+
+Lexi is a folder of static files, so you can host your own copy:
+[`docs/SELF-HOSTING.md`](docs/SELF-HOSTING.md).
 
 ## Repository layout
 
@@ -268,7 +273,12 @@ are on one page: [`public/legal.html`](public/legal.html).
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](CONTRIBUTING.md). The short version: the corpus is never
+You can help without writing code: [report a card that looks
+wrong](https://github.com/shamilhzm/lexi/issues/new/choose), or, if your German is fluent,
+read a chapter of the course's story. If you write code, start with a [good first
+issue](https://github.com/shamilhzm/lexi/labels/good%20first%20issue).
+
+[`CONTRIBUTING.md`](CONTRIBUTING.md) has the setup and the rules. The short version: the corpus is never
 hand-edited, tests and `corpus:validate` gate every merge, and
 [`docs/VISION.md`](docs/VISION.md) lists what the project deliberately refuses to build.
 

@@ -3,6 +3,7 @@
 ## Contents
 
 - [The end of 2026: what is left, and why](#the-end-of-2026-what-is-left-and-why--2026-12-25)
+- [Found on a clean clone — 2026-12-26](#found-on-a-clean-clone--2026-12-26)
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
 - [Left open by the A2 run — 2026-12-25](#left-open-by-the-a2-run--2026-12-25)
@@ -70,6 +71,22 @@
 >    false friends and compounds (web first, 4); the German Commons miner.
 > 8. **The iPhone.** Nothing on this branch was seen on the simulator, and neither was PR 8. · S · 📱
 > 9. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
+>
+> ---
+>
+> ## Found on a clean clone — 2026-12-26
+>
+> *Every `corpus:*` command that runs without a download was run on a fresh clone. These stop
+> on something the repository itself lacks. Each suits a first contribution.*
+>
+> 1. **`corpus:audit` stops at once.** It reads `grammar.json`, which went with the grammar
+>    syllabus. Drop that read and the `generated-tense-share` check that uses it. · XS
+> 2. **`corpus:relevel` reads the same file,** and moved only grammar points. Retire the script
+>    and its `package.json` line, or say why it stays. · XS
+> 3. **`corpus:onboarding` names a script that is gone.** · XS
+> 4. **`scripts/corpus/README.md` still documents `corpus:lessons`,** gone too. · XS
+> 5. **`corpus:casefix`'s dry run ends in an error.** Its last check refuses the retired `gex:*`
+>    rows of the id map, which are kept on purpose. · S
 >
 > ---
 >
