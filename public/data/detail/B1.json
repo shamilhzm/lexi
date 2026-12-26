@@ -952,6 +952,21 @@
       }
     ]
   },
+  "voc:B1:abgelaufen": {
+    "ipa": "ˈapɡəˌlaʊ̯fn̩",
+    "ex": [
+      {
+        "de": "Mein Pass ist seit März abgelaufen.",
+        "en": "My passport has been out of date since March.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die abgelaufene Milch kommt in den Müll.",
+        "en": "The out-of-date milk goes in the bin.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:abhauen": {
     "ipa": "ˈapˌhaʊ̯ən",
     "def": "colloquial: to leave quickly or secretly, to clear off (haute ab, ist abgehauen); also, with a blade, to cut off",
@@ -1314,6 +1329,21 @@
       }
     ]
   },
+  "voc:B1:abwischen": {
+    "ipa": "ˈapˌvɪʃn̩",
+    "ex": [
+      {
+        "de": "Wisch bitte den Tisch ab!",
+        "en": "Please wipe the table!",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie wischte sich die Tränen ab.",
+        "en": "She wiped away her tears.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:abwärts": {
     "ipa": "ˈapvɛʁt͡s",
     "ex": [
@@ -1495,6 +1525,21 @@
       {
         "de": "Für die Kinder gibt es alkoholfreie Getränke.",
         "en": "There are soft drinks for the children.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:alleinerziehend": {
+    "ipa": "aˈlaɪ̯nʔɛɐ̯ˌt͡siːənt",
+    "ex": [
+      {
+        "de": "Sie ist alleinerziehend und arbeitet halbtags.",
+        "en": "She is a single parent and works part-time.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Alleinerziehende Väter bekommen hier Hilfe.",
+        "en": "Single fathers get help here.",
         "lvl": "B1"
       }
     ]
@@ -1788,6 +1833,21 @@
       }
     ]
   },
+  "voc:B1:angucken": {
+    "ipa": "ˈanˌɡʊkn̩",
+    "ex": [
+      {
+        "de": "Wollen wir uns heute einen Film angucken?",
+        "en": "Shall we watch a film today?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Warum guckst du mich so an?",
+        "en": "Why are you looking at me like that?",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:anhalten": {
     "ipa": "ˈanˌhaltn̩",
     "def": "to stop (cease moving); to continue, to last",
@@ -1835,6 +1895,21 @@
       {
         "de": "Warum willst du mich anlügen?",
         "en": "Why do you want to lie to me?",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:anmalen": {
+    "ipa": "ˈanˌmaːlən",
+    "ex": [
+      {
+        "de": "Die Kinder malen die Ostereier bunt an.",
+        "en": "The children paint the Easter eggs in bright colours.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir haben den alten Stuhl blau angemalt.",
+        "en": "We painted the old chair blue.",
         "lvl": "B1"
       }
     ]
@@ -2635,6 +2710,36 @@
       }
     ]
   },
+  "voc:B1:auslachen": {
+    "ipa": "ˈaʊ̯sˌlaxn̩",
+    "ex": [
+      {
+        "de": "Lach mich bitte nicht aus!",
+        "en": "Please don't laugh at me!",
+        "lvl": "B1"
+      },
+      {
+        "de": "In der Schule wurde er oft ausgelacht.",
+        "en": "He was often laughed at at school.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:ausrechnen": {
+    "ipa": "ˈaʊ̯sˌʁɛçnən",
+    "ex": [
+      {
+        "de": "Kannst du ausrechnen, was das kostet?",
+        "en": "Can you work out what that costs?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich rechne schnell den Preis aus.",
+        "en": "I'll quickly work out the price.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:ausreichend": {
     "ipa": "ˈʔaʊ̯sˌʁaɪ̯çənt",
     "def": "Enough for what is needed.",
@@ -2677,6 +2782,21 @@
       {
         "de": "Mein Vater ist im Bad ausgerutscht.",
         "en": "My father slipped in the bathroom.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:ausschlafen": {
+    "ipa": "ˈaʊ̯sˌʃlaːfn̩",
+    "ex": [
+      {
+        "de": "Am Sonntag kann ich endlich ausschlafen.",
+        "en": "On Sunday I can finally have a lie-in.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Hast du gut ausgeschlafen?",
+        "en": "Did you have a good long sleep?",
         "lvl": "B1"
       }
     ]
@@ -2871,6 +2991,21 @@
       {
         "de": "Tom isst viel auswärts.",
         "en": "Tom eats out a lot.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:barfuß": {
+    "ipa": "ˈbaːɐ̯fuːs",
+    "ex": [
+      {
+        "de": "Im Sommer laufe ich gern barfuß.",
+        "en": "In summer I like to walk barefoot.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie ging barfuß über den Strand.",
+        "en": "She walked barefoot across the beach.",
         "lvl": "B1"
       }
     ]
@@ -5019,6 +5154,21 @@
       }
     ]
   },
+  "voc:B1:das Aquarium": {
+    "ipa": "aˈkvaːʁiʊm",
+    "ex": [
+      {
+        "de": "In unserem Aquarium schwimmen zehn Fische.",
+        "en": "There are ten fish swimming in our aquarium.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Am Sonntag gehen wir mit den Kindern ins Aquarium.",
+        "en": "On Sunday we're taking the children to the aquarium.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Arbeitsrecht": {
     "ipa": "ˈaʁbaɪ̯t͡sʁɛçt",
     "def": "labour law, employment law",
@@ -5680,6 +5830,21 @@
       }
     ]
   },
+  "voc:B1:das Eigelb": {
+    "ipa": "ˈaɪ̯ɡɛlp",
+    "ex": [
+      {
+        "de": "Trennen Sie das Eigelb vom Eiweiß.",
+        "en": "Separate the yolk from the white.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für die Creme braucht man drei Eigelb.",
+        "en": "You need three egg yolks for the cream.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Einkommen": {
     "ipa": "ˈaɪ̯nˌkɔmən",
     "def": "The money a person regularly receives from work or other sources.",
@@ -6097,6 +6262,21 @@
       }
     ]
   },
+  "voc:B1:das Fischstäbchen": {
+    "ipa": "ˈfɪʃˌʃtɛːpçən",
+    "ex": [
+      {
+        "de": "Die Kinder essen am liebsten Fischstäbchen.",
+        "en": "The children like fish fingers best.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Auf dem Teller liegt noch ein Fischstäbchen.",
+        "en": "There is one fish finger left on the plate.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Fitness-Tracking": {
     "ipa": "ˈfɪtnɛsˌtʁɛkɪŋ",
     "def": "Recording exercise and health data, often with a device.",
@@ -6110,6 +6290,21 @@
         "de": "Beim Fitness-Tracking zählt die Uhr die Schritte.",
         "en": "With fitness tracking the watch counts the steps.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:das Fladenbrot": {
+    "ipa": "ˈflaːdn̩ˌbʁoːt",
+    "ex": [
+      {
+        "de": "Der Döner kommt in ein Fladenbrot.",
+        "en": "The doner kebab goes in a flatbread.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Zum Salat gibt es warmes Fladenbrot.",
+        "en": "There is warm flatbread with the salad.",
+        "lvl": "B1"
       }
     ]
   },
@@ -7307,6 +7502,21 @@
       }
     ]
   },
+  "voc:B1:das Klopapier": {
+    "ipa": "ˈkloːpaˌpiːɐ̯",
+    "ex": [
+      {
+        "de": "Das Klopapier ist schon wieder alle.",
+        "en": "We're out of toilet paper again.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Bring bitte noch Klopapier aus dem Supermarkt mit.",
+        "en": "Please bring some toilet paper back from the supermarket too.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Kloster": {
     "ipa": "ˈkloːstɐ",
     "ex": [
@@ -7839,6 +8049,21 @@
       {
         "de": "Das Maß ist voll!",
         "en": "Enough is enough!",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Meerschweinchen": {
+    "ipa": "ˈmeːɐ̯ˌʃvaɪ̯nçən",
+    "ex": [
+      {
+        "de": "Meine Schwester hat zwei Meerschweinchen.",
+        "en": "My sister has two guinea pigs.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Meerschweinchen frisst am liebsten Gurke.",
+        "en": "The guinea pig likes cucumber best.",
         "lvl": "B1"
       }
     ]
@@ -8648,6 +8873,21 @@
       {
         "de": "Möchtest du noch ein Plätzchen?",
         "en": "Would you like another biscuit?",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Popcorn": {
+    "ipa": "ˈpɔpˌkɔʁn",
+    "ex": [
+      {
+        "de": "Im Kino essen wir immer Popcorn.",
+        "en": "We always eat popcorn at the cinema.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Möchtest du süßes oder salziges Popcorn?",
+        "en": "Would you like sweet or salty popcorn?",
         "lvl": "B1"
       }
     ]
@@ -9464,6 +9704,21 @@
       }
     ]
   },
+  "voc:B1:das Shampoo": {
+    "ipa": "ˈʃampu",
+    "ex": [
+      {
+        "de": "Das Shampoo riecht nach Apfel.",
+        "en": "The shampoo smells of apple.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Wir brauchen neues Shampoo, die Flasche ist leer.",
+        "en": "We need new shampoo, the bottle is empty.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:das Sieb": {
     "ipa": "ziːp",
     "ex": [
@@ -9569,6 +9824,21 @@
       {
         "de": "Die Touristen kaufen Souvenirs für ihre Familien.",
         "en": "The tourists buy souvenirs for their families.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:das Spiegelei": {
+    "ipa": "ˈʃpiːɡl̩ˌʔaɪ̯",
+    "ex": [
+      {
+        "de": "Zum Frühstück esse ich ein Spiegelei auf Brot.",
+        "en": "I have a fried egg on bread for breakfast.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Möchten Sie die Spiegeleier mit Speck?",
+        "en": "Would you like the fried eggs with bacon?",
         "lvl": "B1"
       }
     ]
@@ -14605,6 +14875,21 @@
       }
     ]
   },
+  "voc:B1:der Fußboden": {
+    "ipa": "ˈfuːsˌboːdn̩",
+    "ex": [
+      {
+        "de": "Die Kinder spielen auf dem Fußboden.",
+        "en": "The children are playing on the floor.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Fußboden in der Küche ist noch nass.",
+        "en": "The kitchen floor is still wet.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Fußgänger": {
     "ipa": "ˈfuːsˌɡɛŋɐ",
     "def": "pedestrian, walker (male or of unspecified gender)",
@@ -15950,6 +16235,21 @@
       }
     ]
   },
+  "voc:B1:der Kamm": {
+    "ipa": "kam",
+    "ex": [
+      {
+        "de": "Hast du einen Kamm für mich?",
+        "en": "Do you have a comb for me?",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Kamm liegt im Bad neben der Bürste.",
+        "en": "The comb is in the bathroom next to the brush.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Kampf": {
     "ipa": "kam(p)f",
     "def": "A hard effort against an opponent or difficulty.",
@@ -16843,6 +17143,21 @@
       {
         "de": "Viele Kroaten arbeiten in Deutschland.",
         "en": "Many Croats work in Germany.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Kräutertee": {
+    "ipa": "ˈkʁɔɪ̯tɐˌteː",
+    "ex": [
+      {
+        "de": "Abends trinke ich eine Tasse Kräutertee.",
+        "en": "In the evening I drink a cup of herbal tea.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Kräutertee hilft gegen Halsschmerzen.",
+        "en": "The herbal tea helps with a sore throat.",
         "lvl": "B1"
       }
     ]
@@ -18783,6 +19098,21 @@
       }
     ]
   },
+  "voc:B1:der Pudding": {
+    "ipa": "ˈpʊdɪŋ",
+    "ex": [
+      {
+        "de": "Zum Nachtisch gibt es Pudding mit Himbeeren.",
+        "en": "For dessert there is pudding with raspberries.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Der Pudding muss noch eine Stunde kalt stehen.",
+        "en": "The pudding still has to chill for an hour.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Puderzucker": {
     "ipa": "ˈpuːdɐˌt͡sʊkɐ",
     "ex": [
@@ -19789,6 +20119,21 @@
       }
     ]
   },
+  "voc:B1:der Schnabel": {
+    "ipa": "ˈʃnaːbl̩",
+    "ex": [
+      {
+        "de": "Der Vogel hat einen Wurm im Schnabel.",
+        "en": "The bird has a worm in its beak.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Enten haben breite Schnäbel.",
+        "en": "Ducks have broad beaks.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:der Schnaps": {
     "ipa": "ʃnaps",
     "ex": [
@@ -20048,6 +20393,21 @@
       {
         "de": "Wisch die Tafel bitte mit dem Schwamm ab.",
         "en": "Please wipe the board with the sponge.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Schweinebraten": {
+    "ipa": "ˈʃvaɪ̯nəˌbʁaːtn̩",
+    "ex": [
+      {
+        "de": "Sonntags gibt es bei Oma Schweinebraten.",
+        "en": "On Sundays there is roast pork at Grandma's.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ich nehme den Schweinebraten mit Kartoffeln.",
+        "en": "I'll have the roast pork with potatoes.",
         "lvl": "B1"
       }
     ]
@@ -20942,6 +21302,21 @@
       {
         "de": "Tom ließ Mary im Stich.",
         "en": "Tom abandoned Mary.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Stiefvater": {
+    "ipa": "ˈʃtiːfˌfaːtɐ",
+    "ex": [
+      {
+        "de": "Mit meinem Stiefvater verstehe ich mich gut.",
+        "en": "I get on well with my stepfather.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Ihr Stiefvater hat sie zur Schule gebracht.",
+        "en": "Her stepfather took her to school.",
         "lvl": "B1"
       }
     ]
@@ -22032,6 +22407,36 @@
       {
         "de": "Der Valentinstag ist im Februar.",
         "en": "Valentine's Day is in February.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Vegetarier": {
+    "ipa": "veɡeˈtaːʁiɐ",
+    "ex": [
+      {
+        "de": "Er isst kein Fleisch, er ist Vegetarier.",
+        "en": "He doesn't eat meat, he's a vegetarian.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Für Vegetarier gibt es heute Gemüselasagne.",
+        "en": "There is vegetable lasagne for vegetarians today.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:der Ventilator": {
+    "ipa": "vɛntiˈlaːtoːɐ̯",
+    "ex": [
+      {
+        "de": "Im Sommer läuft der Ventilator die ganze Nacht.",
+        "en": "In summer the fan runs all night.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Kannst du bitte den Ventilator einschalten?",
+        "en": "Can you switch the fan on, please?",
         "lvl": "B1"
       }
     ]
@@ -34451,6 +34856,21 @@
       }
     ]
   },
+  "voc:B1:die Rechtschreibung": {
+    "ipa": "ˈʁɛçtˌʃʁaɪ̯bʊŋ",
+    "ex": [
+      {
+        "de": "In dem Brief sind Fehler in der Rechtschreibung.",
+        "en": "There are spelling mistakes in the letter.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Das Programm prüft die Rechtschreibung automatisch.",
+        "en": "The program checks the spelling automatically.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Redewendung": {
     "ipa": "ˈʁeːdəˌvɛndʊŋ",
     "def": "expression, figure of speech, idiom, phrase, turn of phrase",
@@ -36428,6 +36848,21 @@
       }
     ]
   },
+  "voc:B1:die Stiefschwester": {
+    "ipa": "ˈʃtiːfˌʃvɛstɐ",
+    "ex": [
+      {
+        "de": "Meine Stiefschwester ist zwei Jahre älter als ich.",
+        "en": "My stepsister is two years older than me.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Im Märchen sind die Stiefschwestern böse.",
+        "en": "In the fairy tale the stepsisters are wicked.",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:die Stimme abgeben": {
     "ipa": "diː ˈʃtɪmə ˈapɡeːbn̩",
     "def": "To vote in an election.",
@@ -37168,6 +37603,21 @@
         "de": "Die Tschechische Republik wurde 1993 gegründet.",
         "en": "The Czech Republic was founded in 1993.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:die Tulpe": {
+    "ipa": "ˈtʊlpə",
+    "ex": [
+      {
+        "de": "Er schenkt ihr einen Strauß Tulpen.",
+        "en": "He gives her a bunch of tulips.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die erste Tulpe im Garten blüht schon.",
+        "en": "The first tulip in the garden is already in bloom.",
+        "lvl": "B1"
       }
     ]
   },
@@ -38512,6 +38962,21 @@
         "de": "Eine Träne lief ihr langsam über die Wange.",
         "en": "A tear slowly ran down her cheek.",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B1:die Wanne": {
+    "ipa": "ˈvanə",
+    "ex": [
+      {
+        "de": "Nach der Arbeit lege ich mich in die Wanne.",
+        "en": "After work I lie in the bath.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Die Wanne ist voll, dreh bitte das Wasser ab.",
+        "en": "The bath is full, please turn off the water.",
+        "lvl": "B1"
       }
     ]
   },
@@ -40461,6 +40926,21 @@
         "de": "Ich werde Toms Platz einnehmen.",
         "en": "I'll be taking Tom's place.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:einparken": {
+    "ipa": "ˈaɪ̯nˌpaʁkn̩",
+    "ex": [
+      {
+        "de": "Rückwärts einparken finde ich schwer.",
+        "en": "I find reversing into a parking space hard.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Sie parkt das Auto vor der Tür ein.",
+        "en": "She parks the car in front of the door.",
+        "lvl": "B1"
       }
     ]
   },
@@ -45547,6 +46027,21 @@
       }
     ]
   },
+  "voc:B1:kämmen": {
+    "ipa": "ˈkɛmən",
+    "ex": [
+      {
+        "de": "Ich kämme meiner Tochter die Haare.",
+        "en": "I comb my daughter's hair.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Hast du dich heute schon gekämmt?",
+        "en": "Have you combed your hair today?",
+        "lvl": "B1"
+      }
+    ]
+  },
   "voc:B1:kämpfen": {
     "ipa": "ˈkɛmpfn̩",
     "def": "to fight, to struggle",
@@ -46890,6 +47385,36 @@
         "de": "Nachlässig ließ er die Tür offen.",
         "en": "Carelessly he left the door open.",
         "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B1:nachmachen": {
+    "ipa": "ˈnaːxˌmaxn̩",
+    "ex": [
+      {
+        "de": "Mein kleiner Bruder macht mir alles nach.",
+        "en": "My little brother copies everything I do.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Diese Übung kann jeder zu Hause nachmachen.",
+        "en": "Anyone can copy this exercise at home.",
+        "lvl": "B1"
+      }
+    ]
+  },
+  "voc:B1:nachschauen": {
+    "ipa": "ˈnaːxˌʃaʊ̯ən",
+    "ex": [
+      {
+        "de": "Ich schaue mal im Kalender nach.",
+        "en": "I'll just have a look in the diary.",
+        "lvl": "B1"
+      },
+      {
+        "de": "Hast du schon im Keller nachgeschaut?",
+        "en": "Have you checked in the cellar yet?",
+        "lvl": "B1"
       }
     ]
   },

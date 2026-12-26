@@ -11,6 +11,29 @@ it is already built.
 
 ---
 
+### 2026-12-26 · 243 more everyday words
+
+**Why.** BACKLOG, *More cards, from the same lists*. The batch of 2026-12-25 covered jobs, the
+kitchen and the household. These are the everyday words still without a card around them: the
+body, animals, plants, materials, food, school, music, small actions and what people are like.
+
+- **How they were chosen.** Every noun, verb, adjective and adverb in Lexi's own dictionary that
+  no card answers, sorted by how often German uses it, then read by hand. Loans, demonyms, names,
+  slurs and compounds of two cards were passed over. The frequency only ordered the reading
+  (`wordfreq`, not shipped).
+- **Every one passed the gate** against de.wiktionary, read on 2026-12-26. None rests on a ruling.
+  Six nouns whose page holds a second word or gender (*der Klee* and the surname, *das Zink* and
+  the instrument) have their plural from the page's own table, in a batch beside the cards.
+- **35 at B1, 132 at B2, 76 at C1.** Nothing below B1, so the first weeks do not change.
+- **The conjugator** made *missverstehte* of *missverstehen*, now *missverstand*. The attested
+  table caught it before it shipped.
+- **Not ranked yet.** The frequency list is on the owner's Mac, so these cards sort last in their
+  level until `corpus:freq` runs there.
+
+Board: the Lexicographer, the Head of German, the Corpus Engineer.
+
+---
+
 ### 2026-12-25 · The rest of the year's backlog: everyday words, and the open faults
 
 **Why.** The owner asked for the remaining backlog to be worked through. Every open item was
