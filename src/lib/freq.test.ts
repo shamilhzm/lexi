@@ -3,12 +3,19 @@
 // not the edge case.
 import { describe, it, expect, beforeEach } from 'vitest';
 import { readFileSync } from 'node:fs';
-import { primeFreq, freqRankOf, rankedCount, byFrequency, encodeFreq, decodeFreq, ranksOrThrow } from './freq.ts';
+import { primeFreq, freqRankOf, rankedCount, byFrequency, sortedByFrequency, encodeFreq, decodeFreq, ranksOrThrow } from './freq.ts';
 
 const id = (s: string) => ({ id: s });
 
 describe('the frequency index', () => {
   beforeEach(() => primeFreq({ a: 10, b: 2, c: 500 }));
+
+  it('sorts a list as the comparator does, ties and unmeasured words in the order given', () => {
+    primeFreq({ a: 10, b: 2, c: 500, d: 10 });
+    const words = ['x', 'd', 'c', 'y', 'a', 'b'].map(id);
+    expect(sortedByFrequency(words)).toEqual([...words].sort(byFrequency));
+    expect(sortedByFrequency(words).map((w) => w.id).join('')).toBe('bdacxy');
+  });
 
   it('reports a rank, and null for an unmeasured word', () => {
     expect(freqRankOf('b')).toBe(2);

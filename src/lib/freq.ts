@@ -27,8 +27,8 @@
 let ranks: Map<string, number> = new Map();
 
 /** Populate the rank index. Called by initData; safe to call more than once. */
-export function primeFreq(rows: Record<string, number>): void {
-  ranks = new Map(Object.entries(rows));
+export function primeFreq(rows: Record<string, number> | Map<string, number>): void {
+  ranks = rows instanceof Map ? rows : new Map(Object.entries(rows));
 }
 
 /** Rank of a card, 1 = commonest. `null` when the word's frequency is unmeasured. */
@@ -50,6 +50,19 @@ export function byFrequency(a: { id: string }, b: { id: string }): number {
   if (ra == null) return 1;
   if (rb == null) return -1;
   return ra - rb;
+}
+
+/** `words` commonest first, unmeasured last, otherwise in the order given: a stable sort
+ *  by `byFrequency`, asking for each rank once instead of at every comparison. */
+export function sortedByFrequency<T extends { id: string }>(words: readonly T[]): T[] {
+  const ranked: { w: T; r: number }[] = [];
+  const rest: T[] = [];
+  for (const w of words) {
+    const r = ranks.get(w.id);
+    if (r == null) rest.push(w); else ranked.push({ w, r });
+  }
+  ranked.sort((a, b) => a.r - b.r);
+  return [...ranked.map((x) => x.w), ...rest];
 }
 
 // ## The file, by position *(2026-11-21)*
@@ -86,12 +99,18 @@ export function encodeFreq(ids: readonly string[], rankOf: Readonly<Record<strin
 
 /** The id → rank map, or `null` when the file was written against other ids. */
 export function decodeFreq(raw: unknown, ids: readonly string[]): Record<string, number> | null {
+  const m = rankMap(raw, ids);
+  return m && Object.fromEntries(m);
+}
+
+/** The same, as the map the app keeps (`primeFreq`), without the object in between. */
+export function rankMap(raw: unknown, ids: readonly string[]): Map<string, number> | null {
   if (!raw || typeof raw !== 'object') return null;
   const f = raw as Partial<FreqFile>;
-  if (f.v !== 2) return raw as Record<string, number>;   // the pre-2026-11-21 map
+  if (f.v !== 2) return new Map(Object.entries(raw as Record<string, number>));   // the pre-2026-11-21 map
   if (!Array.isArray(f.ranks) || f.n !== ids.length || f.ranks.length !== ids.length || f.hash !== idsHash(ids)) return null;
-  const out: Record<string, number> = {};
-  for (let i = 0; i < ids.length; i++) if (f.ranks[i] > 0) out[ids[i]] = f.ranks[i];
+  const out = new Map<string, number>();
+  for (let i = 0; i < ids.length; i++) if (f.ranks[i] > 0) out.set(ids[i], f.ranks[i]);
   return out;
 }
 

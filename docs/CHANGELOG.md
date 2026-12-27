@@ -11,6 +11,24 @@ it is already built.
 
 ---
 
+### 2026-12-27 · Still TypeScript, and quicker
+
+**Why.** The owner asked for Lexi to be rewritten in Rust, C++ or whatever is optimal, and
+left the choice open. Measured, it is TypeScript: about a quarter of the work at launch is
+Lexi's own code, and the rest is the browser, React and Motion. Search written in Rust built
+its index in 30 ms where the improved TypeScript takes 35. [LANGUAGE.md](LANGUAGE.md) has the
+numbers and what would change the answer.
+
+- **Lexi's own work at launch fell from 502 to 387 ms**, opening Üben from 243 to 189 and the
+  first search from 351 to 130, on a processor slowed four times (`scripts/probe/work.ts`).
+- **Nothing a learner sees or keeps changed.** Search hits, course lessons, word families and
+  frequency order were compared with the old code over the whole corpus.
+- **Not measured on a phone.**
+
+Board: the CTO, the Lead Engineer, the QA Lead, the Registrar.
+
+---
+
 ### 2026-12-27 · One release for the year, and its loose ends
 
 **Why.** The owner: deploy everything, "wrap everything up, no loose ends". The year-one work

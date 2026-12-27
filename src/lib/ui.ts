@@ -99,6 +99,9 @@ export const fmt = (n: number) => n.toLocaleString('en-US');
 export function initialOf(name: string, fallback = 'L'): string {
   const t = name.normalize('NFC').trim();
   if (!t) return fallback;
+  // A plain letter with nothing joined to it is its own grapheme. Building an
+  // `Intl.Segmenter` to learn that was the slowest line of the top bar at launch.
+  if (t.charCodeAt(0) < 0x80 && !(t.charCodeAt(1) >= 0x300)) return t[0].toLocaleUpperCase();
   const first = typeof Intl !== 'undefined' && 'Segmenter' in Intl
     ? new Intl.Segmenter(undefined, { granularity: 'grapheme' }).segment(t)[Symbol.iterator]().next().value?.segment
     : Array.from(t)[0];

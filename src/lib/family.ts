@@ -36,8 +36,7 @@ export function buildFamilies(words: Word[]): Map<string, string[]> {
   const verbs = words.filter((w) => w.kind === 'word' && w.pos === 'verb');
   const known = new Set(verbs.map((w) => infinitive(w.term)));
 
-  const baseOf = (term: string): string => {
-    const inf = infinitive(term);
+  const baseOf = (inf: string): string => {
     for (const p of PREFIXES) {
       // The +2 keeps a prefix from swallowing a word that is barely longer than it.
       if (inf.length > p.length + 2 && inf.startsWith(p) && known.has(inf.slice(p.length))) {
@@ -48,12 +47,17 @@ export function buildFamilies(words: Word[]): Map<string, string[]> {
   };
 
   const fam = new Map<string, string[]>();
+  const listed = new Set<string>();
   for (const w of verbs) {
-    const base = baseOf(w.term);
+    const inf = infinitive(w.term);
+    // The base follows from the infinitive, so one already listed is in this family.
+    if (listed.has(inf)) continue;
+    listed.add(inf);
+    const base = baseOf(inf);
     const members = fam.get(base) ?? [];
     // The corpus carries some lemmas at two levels; a family is a set of words,
-    // not of cards, so the same infinitive is listed once.
-    if (!members.some((m) => infinitive(m) === infinitive(w.term))) members.push(w.term);
+    // not of cards, so the same infinitive is listed once (`listed`).
+    members.push(w.term);
     fam.set(base, members);
   }
   return fam;

@@ -923,6 +923,8 @@ export function buildBriefing(): Briefing {
 
   const sectors = weakestSectors(6);
   const run = climbing();
+  // Asked once: `teachingOrder` reads localStorage, and the sort below compares thousands of times.
+  const order = new Map(ALL_LEVELS.map((l) => [l, teachingOrder(l)]));
   for (const pass of [true, false]) for (const s of sectors) {
     if (want() <= 0) break;
     const newCards = (WORDS_BY_SECTOR.get(s.name) ?? [])
@@ -933,7 +935,7 @@ export function buildBriefing(): Briefing {
       // learner is more likely to meet tomorrow. Stable, so unranked cards keep
       // corpus order behind the ranked ones.
       // From the level the learner was placed at, not from A1: see `teachingOrder`.
-      .sort((a, b) => (teachingOrder(a.level) - teachingOrder(b.level)) || byFrequency(a, b));
+      .sort((a, b) => (order.get(a.level)! - order.get(b.level)!) || byFrequency(a, b));
     if (newCards.length === 0) continue;
     weak.push(s.name);
     for (const w of newCards) {
@@ -1915,12 +1917,11 @@ interface Counts { count: number; learned: number; known: number; recalled: numb
  *  bypasses that gate and a learner may produce a word the flip has not yet
  *  consolidated. An invariant that is merely *usually* true should not be encoded
  *  as arithmetic. */
-function countsFor(words: Word[]): Counts {
+function countsFor(words: Word[], recalledIds = recalledWords()): Counts {
   const now = Date.now();
   let learned = 0, known = 0, recalled = 0, due = 0, newCount = 0;
   for (const w of words) {
-    const r = live.get(`gym:recall:${w.id}`);
-    if (r && r.state === State.Review) recalled++;
+    if (recalledIds.has(w.id)) recalled++;
     const c = live.get(w.id);
     if (!c || c.state === State.New) { newCount++; continue; }
     learned++;
@@ -1930,12 +1931,23 @@ function countsFor(words: Word[]): Counts {
   return { count: words.length, learned, known, recalled, due, newCount };
 }
 
+/** The words whose recall drill has reached Review. Read off the learner's own cards:
+ *  asking `live` for a `gym:recall:` key per word built 14,000 strings a count, and one
+ *  screen counts the lexicon several times. A caller that counts in a loop reads it once. */
+const RECALL = 'gym:recall:';
+function recalledWords(): Set<string> {
+  const out = new Set<string>();
+  for (const [id, c] of live) if (c.state === State.Review && id.startsWith(RECALL)) out.add(id.slice(RECALL.length));
+  return out;
+}
+
 export function groupStats(): GroupStat[] {
+  const recalled = recalledWords();
   const out: GroupStat[] = [];
   for (const group of GROUP_SECTORS.keys()) {
     const words = WORDS.filter((w) => SECTOR_GROUP.get(w.field) === group && inLevels(w));
     if (words.length === 0) continue;
-    const c = countsFor(words);
+    const c = countsFor(words, recalled);
     const sectors = new Set(words.map((w) => w.field)).size;
     out.push({ name: group, ...c, coverage: c.count ? c.learned / c.count : 0, sectors });
   }
@@ -1943,11 +1955,12 @@ export function groupStats(): GroupStat[] {
 }
 
 export function sectorStats(group?: string): SectorStat[] {
+  const recalled = recalledWords();
   return SECTORS
     .filter((s) => !group || s.group === group)
     .map((s) => {
       const words = (WORDS_BY_SECTOR.get(s.name) ?? []).filter(inLevels);
-      const c = countsFor(words);
+      const c = countsFor(words, recalled);
       // The levels of the cards counted, not of the whole sector: "171 cards ·
       // A1–C1" under an A1–B1 filter read as 171 cards running up to C1.
       const levels = s.levels.filter((l) => words.some((w) => w.level === l));
@@ -1980,8 +1993,9 @@ export function knownOutOfScope(): number {
 /** Per-CEFR-level progress across the WHOLE lexicon (ignores the active filter). */
 export interface LevelStat extends Counts { level: CEFR; coverage: number; }
 export function levelStats(): LevelStat[] {
+  const recalled = recalledWords();
   return ALL_LEVELS.map((level) => {
-    const c = countsFor(WORDS.filter((w) => w.level === level));
+    const c = countsFor(WORDS.filter((w) => w.level === level), recalled);
     return { level, ...c, coverage: c.count ? c.learned / c.count : 0 };
   });
 }

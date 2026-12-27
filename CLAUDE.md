@@ -54,6 +54,9 @@ run build && node scripts/budget.ts && npm run e2e && npm run corpus:validate --
 chromium` once). Run a chain like this without
 piping a step through `grep` or `tail`: the pipe's exit code hides the step's.
 
+Lexi is TypeScript throughout, by measurement: read `docs/LANGUAGE.md` before proposing Rust,
+C++ or a rewrite.
+
 After changing a story chapter or a film: `node scripts/course-index.ts --write`.
 Lexi for Mac: `npm run mac` builds, installs and opens it.
 

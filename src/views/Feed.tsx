@@ -49,7 +49,7 @@ import {
 import { SESSION_CEILING, estimateMinutes } from '../session.ts';
 import { readyFrom, nextReadyAt, briefAskAllowed, READY_AT, type Ready } from '../lib/feedSlots.ts';
 import { useStore } from '../useStore.ts';
-import { byFrequency } from '../lib/freq.ts';
+import { sortedByFrequency } from '../lib/freq.ts';
 import { haptic, fmt, LEVEL_INK } from '../lib/ui.ts';
 import Tour, { useSwipeDemo, type TourStep } from '../components/Tour.tsx';
 import { GenderTerm, InkedArticle } from '../components/Reveal.tsx';
@@ -228,7 +228,7 @@ export function feedOrder(): Word[] {
   // backlog learner's overflow reviews landed here among the unseen and the feed
   // opened on a word marked *known*, the exact first impression the ordering above
   // exists to prevent. Both halves keep frequency order.
-  const pool = WORDS.filter((w) => levels().has(w.level) && !seen.has(w.id)).sort(byFrequency);
+  const pool = sortedByFrequency(WORDS.filter((w) => levels().has(w.level) && !seen.has(w.id)));
   const unseen = pool.filter((w) => statusOf(w.id) === 'new');
   const met = pool.filter((w) => statusOf(w.id) !== 'new');
   // **The opening word varies, and the ranking survives.**
