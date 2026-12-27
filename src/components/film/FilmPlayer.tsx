@@ -27,7 +27,8 @@ import { GenderTerm, InkedArticle, fitStyle } from '../Reveal.tsx';
 import { cardByTerm, filmTerms } from '../../data/course.ts';
 import { loadDetailFor } from '../../data/detail.ts';
 import { countEnding, suffixMatch, suffixPairs } from '../../films/measure.ts';
-import { genderColor, haptic } from '../../lib/ui.ts';
+import { genderColor, haptic, markColor } from '../../lib/ui.ts';
+import Snips from '../Snips.tsx';
 import { chime } from '../../lib/sound.ts';
 import { shownTerm } from '../../lib/focus.ts';
 import { falseFriend, trapOptions } from '../../lib/falseFriends.ts';
@@ -246,6 +247,7 @@ function render(beat: Beat, picked: number | undefined, onPick: (k: number) => v
     case 'chart': return <><Line>{beat.line}</Line><ChartBeat bars={beat.bars} de={beat.de} en={beat.en} /></>;
     case 'shift': return <><Line>{beat.line}</Line><ShiftBeat rule={beat.rule} terms={beat.terms} /></>;
     case 'suffix': return <><Line>{beat.line}</Line><SuffixBeat de={beat.de} en={beat.en} terms={beat.terms} /></>;
+    case 'laut': return <><Line>{beat.line}</Line><ul>{beat.rows.map((r, k) => <LautRow key={r.term} {...r} delay={0.12 * k} />)}</ul></>;
     case 'outro': return <OutroBeat line={beat.line} wordCount={wordCount} onStudy={onStudy} onDone={onDone} />;
   }
 }
@@ -310,12 +312,13 @@ function GenderBeat({ term, line, picked, onPick }: { term: string; line: string
         {ARTICLES.map((g, k) => {
           const state = picked === undefined ? 'idle' : k === right ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
-            <button key={g} disabled={picked !== undefined}
+            <button key={g} disabled={picked !== undefined} data-verdict={state === 'idle' ? undefined : state}
               onClick={() => { onPick(k); haptic(k === right ? 'grade' : 'wrong'); chime(k === right); }}
               className={`key rounded-key py-3 font-bold text-xl ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}
               style={state === 'idle' ? { color: genderColor(g) } : undefined}>
               {g}
+              {state === 'right' && picked === k && <Snips pen={markColor(g)} />}
             </button>
           );
         })}
@@ -333,12 +336,13 @@ function ChoiceBeat({ beat, picked, onPick }: { beat: Extract<Beat, { kind: 'cho
         {beat.options.map((o, k) => {
           const state = picked === undefined ? 'idle' : k === beat.answer ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
-            <button key={o} disabled={picked !== undefined}
+            <button key={o} disabled={picked !== undefined} data-verdict={state === 'idle' ? undefined : state}
               onClick={() => { onPick(k); haptic(k === beat.answer ? 'grade' : 'wrong'); chime(k === beat.answer); }}
               className={`key rounded-key py-3 px-5 text-base text-left ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}>
               {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
               {state === 'wrong' && <X size={14} className="inline -mt-0.5 mr-1.5" />}
+              {state === 'right' && picked === k && <Snips />}
               <span lang="de" translate="no">{o}</span>
             </button>
           );
@@ -644,12 +648,13 @@ function TrapBeat({ term, picked, onPick }: { term: string; picked?: number; onP
         {q.options.map((o, k) => {
           const state = picked === undefined ? 'idle' : k === q.answer ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
-            <button key={o} disabled={picked !== undefined}
+            <button key={o} disabled={picked !== undefined} data-verdict={state === 'idle' ? undefined : state}
               onClick={() => { onPick(k); haptic(k === q.answer ? 'grade' : 'wrong'); chime(k === q.answer); }}
               className={`key rounded-key py-3 px-5 text-base text-left ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}>
               {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
               {state === 'wrong' && <X size={14} className="inline -mt-0.5 mr-1.5" />}
+              {state === 'right' && picked === k && <Snips />}
               {o}
             </button>
           );
@@ -818,6 +823,27 @@ function ShiftRow({ term, en, mark, delay }: { term: string; en?: string; mark?:
       <span className="text-dim text-center" aria-hidden>→</span>
       <motion.span {...b} className="headword text-xl font-bold min-w-0 break-words">
         {en ? <Marked text={en} source={mark?.[1]} /> : <span className="text-dim" aria-hidden>…</span>}
+      </motion.span>
+    </li>
+  );
+}
+
+/** A card, the letters in question, and the sound they make in its own IPA. */
+function LautRow({ term, letters, ipa, like, delay }: { term: string; letters: string; ipa: string; like: string; delay: number }) {
+  const w = cardByTerm(term);
+  const a = useIn(delay); const b = useIn(delay + 0.2);
+  if (!w) return null;
+  const art = /^(der|die|das)\s+/i.exec(w.term)?.[1];
+  return (
+    <li className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2.5 border-b border-line last:border-0">
+      <motion.span {...a} lang="de" translate="no" className="headword text-xl font-bold">
+        {art && <span style={w.gender ? { color: genderColor(w.gender) } : undefined}>{art} </span>}
+        <Marked text={bare(w.term)} source={letters} flags="i" />
+      </motion.span>
+      <motion.span {...b} className="text-right">
+        {/* The IPA comes with the level's file: hold its line until then. */}
+        <span className="block text-lg text-dim">{w.ipa ? <>/<Marked text={w.ipa} source={ipa} />/</> : '\u00a0'}</span>
+        <span className="block text-sm">as in <b>{like}</b></span>
       </motion.span>
     </li>
   );

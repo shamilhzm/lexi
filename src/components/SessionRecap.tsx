@@ -12,6 +12,8 @@ import { dueForecast, reminderTime, setReminderTime, studiedToday } from '../sto
 import { SESSION_CEILING } from '../session.ts';
 import { useStore } from '../useStore.ts';
 import CountUp from './CountUp.tsx';
+import Gans from './Gans.tsx';
+import Snips from './Snips.tsx';
 import Card from './ui/Card.tsx';
 import Kicker from './ui/Kicker.tsx';
 
@@ -52,6 +54,7 @@ export default function SessionRecap({ data, title = 'Session complete', childre
   if (data.drills !== undefined) tiles.push({ label: 'Drilled', num: data.drills, tone: 'text-txt' });
   if (data.drills !== undefined && data.drillsCorrect !== undefined)
     tiles.push({ label: 'Correct', num: data.drills ? Math.round((data.drillsCorrect / data.drills) * 100) : 0, suffix: '%', tone: 'text-green' });
+  const worked = (data.reviewed ?? 0) + (data.newLearned ?? 0) + (data.drills ?? 0) > 0;
   const cols = Math.min(tiles.length, 4) || 1;
 
   return (
@@ -63,11 +66,15 @@ export default function SessionRecap({ data, title = 'Session complete', childre
           nothing, entering the way §7 forbids. A Heft gets a stamp when the work is
           done: *Erledigt* and the date, pressed in the ink the page is written in.
           The English title under it is its gloss. */}
-      <p aria-hidden className="mb-5 mt-1">
+      {/* Gans walks in and the stamp comes down *(2026-12-27)*, for work that was done: a
+          session skipped from end to end gets its stamp and no party. */}
+      <div aria-hidden className="mb-5 flex items-end justify-center gap-3 overflow-x-clip pt-10 -mt-14 thud">
+        {worked && <span className="w-[92px] h-[90px] flex-shrink-0"><Gans /></span>}
         <span lang="de" translate="no" className="stamp stamp-in text-accent text-[length:min(1.25rem,24px)] leading-none">
           Erledigt<span className="block mt-1 font-mono text-2xs font-bold tracking-wider tabular-nums">{stampDate()}</span>
+          {worked && <Snips delay={270} n={40} reach={170} />}
         </span>
-      </p>
+      </div>
       <h2 className="text-2xl font-bold mb-1 cursor-blink">{title}</h2>
       {/* **A fact, not a rescue.** *2026-09-25, from the panel review.* This read
           "streak secured" beside a flame that sprang into place — copy that only

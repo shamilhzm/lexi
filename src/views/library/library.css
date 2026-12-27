@@ -1,0 +1,112 @@
+/* The library: spines on two boards, a lending card, and a book's page (2026-12-25).
+   Lazy, with the view. Cloth has its own colours, the same by day and by night: a book
+   does not change when the lamp goes on, and the paper round it does. */
+.shelf {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  padding: 0 6px;
+  border-bottom: 7px solid color-mix(in srgb, var(--color-txt) 78%, transparent);
+  border-radius: 0 0 2px 2px;
+}
+.spine {
+  --cloth: #24365e;
+  position: relative;
+  flex: 1 1 0;
+  min-width: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  writing-mode: vertical-rl;
+  padding: 12px 0 10px;
+  color: #f6efdd;
+  background:
+    linear-gradient(90deg, rgb(255 255 255 / 0.16), transparent 22%, transparent 72%, rgb(0 0 0 / 0.28)),
+    var(--cloth);
+  border-radius: 2px 2px 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 12px;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  transition: transform 180ms cubic-bezier(0.2, 0.9, 0.3, 1.2);
+}
+/* The two raised bands of a sewn binding. */
+.spine::before, .spine::after {
+  content: '';
+  position: absolute;
+  left: 0; right: 0;
+  height: 2px;
+  background: rgb(246 239 221 / 0.55);
+}
+.spine::before { top: 6px; }
+.spine::after { bottom: 34px; }
+.spine-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-height: 0; flex: 1; text-align: left; }
+/* A long title takes two lines, as on a real spine: one line cut four of eighteen short. */
+.spine-long { white-space: normal; font-size: 11px; line-height: 1.12; display: flex; flex-direction: column; justify-content: center; }
+/* A bookmark in a book that is open somewhere. */
+.ribbon {
+  position: absolute;
+  top: -9px; right: 5px;
+  width: 8px; height: 24px;
+  background: var(--color-key);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+}
+/* The library's own label at the foot of a spine: the words a reader at this level has
+   met, of a hundred, or a tick on a book that is finished. */
+.spine-label {
+  writing-mode: horizontal-tb;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 20px;
+  border-radius: 1px;
+  background: #f6efdd;
+  color: #16181f;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+}
+.spine[aria-pressed='true'] { transform: translateY(-12px); }
+.spine:hover { transform: translateY(-5px); }
+.spine[aria-pressed='true']:hover { transform: translateY(-12px); }
+/* Moss, oxblood, ink, tobacco, slate, plum: one cloth a kind of book. */
+.cloth-maerchen { --cloth: #2f5a3f; }
+.cloth-erzaehlung { --cloth: #24365e; }
+.cloth-novelle { --cloth: #6d2b2b; }
+.cloth-roman { --cloth: #4a3357; }
+.cloth-kinderbuch { --cloth: #80500f; }
+.cloth-sach { --cloth: #41474f; }
+
+/* The lending card in the back pocket: a red rule under the head, blue rules below. */
+.leihkarte {
+  position: relative;
+  background-color: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 4px;
+  background-image: linear-gradient(transparent calc(2rem - 1px), var(--color-karo) calc(2rem - 1px));
+  background-size: 100% 2rem;
+  background-blend-mode: normal;
+}
+.leihkarte-head { border-bottom: 2px solid var(--color-margin); background: var(--color-card); }
+
+/* A page of a book, with the pages still to read showing at its fore-edge. */
+.buchseite {
+  position: relative;
+  background: var(--color-card);
+  border: 1px solid var(--color-line);
+  border-radius: 2px 4px 4px 2px;
+  padding: min(1.5rem, 24px) min(1.25rem, 20px) min(1.25rem, 20px);
+}
+.buchseite::after {
+  content: '';
+  position: absolute;
+  top: 3px; bottom: 3px; left: 100%;
+  width: calc(var(--rest, 0) * 9px);
+  border-radius: 0 3px 3px 0;
+  background: repeating-linear-gradient(90deg, var(--color-line) 0 1px, var(--color-card) 1px 3px);
+}
+.buchseite p { text-wrap: pretty; }
+@media (min-width: 640px) { .buchseite { padding: 2.5rem 2.75rem 2rem; } }
+@media (prefers-reduced-motion: reduce) { .spine { transition: none; } }

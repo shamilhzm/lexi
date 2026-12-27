@@ -23,5 +23,9 @@ Mono for data. `docs/DESIGN.md` is the design system. The look before it is the 
   every sheet uses.
 - At 1280 px and wider the readers and the word map lay out flat
   (`components/reader/Desk.tsx`). Its CSS is the lazy `desk.css`, never the boot sheet.
+- **A press gets a reply** (`src/lively.css`, `components/Snips.tsx`; DESIGN §7, *Reactions*).
+  A new answer key takes `data-verdict="right|wrong"`, and `<Snips />` inside the one that
+  was picked and right. A reaction has no `from`, never loops for ever and is not on the
+  boot path.
 - Drive any layout on the iPhone Simulator before believing it works (the
   `lexi-persona-drive` skill), including at an iOS accessibility text size.

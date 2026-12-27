@@ -47,6 +47,7 @@ import {
 import { inflections } from '../lib/inflections.ts';
 import { shownTerm } from '../lib/focus.ts';
 import Button from './ui/Button.tsx';
+import Snips from './Snips.tsx';
 import Kicker from './ui/Kicker.tsx';
 import type { Word } from '../types.ts';
 
@@ -238,7 +239,8 @@ function Done({ word, right, of, onClose, backLabel }: { word: Word; right: numb
     <div className="text-center pt-8">
       <div className="grid place-items-center w-[56px] h-[56px] rounded-full mx-auto mb-4"
         style={{ background: perfect ? 'var(--color-green-d)' : 'var(--color-panel2)' }}>
-        <Check size={24} className={perfect ? 'text-green' : 'text-accent'} />
+        <Check size={24} className={`written ${perfect ? 'text-green' : 'text-accent'}`} />
+        {perfect && <Snips n={26} reach={120} />}
       </div>
       <p className="text-xl font-bold mb-1">
         {right} of {of} right

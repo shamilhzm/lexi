@@ -173,7 +173,7 @@ async function adoptShell(cache, html) {
       }
     }
     // Chunks this build may ask for later: kept if a copy happens to be cached,
-    // never fetched ahead here. Three are, once, on install (`keepRooms`).
+    // never fetched ahead here. Four are, once, on install (`keepRooms`).
     for (const m of text.matchAll(HASHED)) keep.add(new URL(m[0], url).href);
   }
   const tried = new Set();
@@ -233,9 +233,9 @@ async function replacements(cache, had, keep, tried) {
 
 /** **The rooms the bar always shows, kept before they are opened** *(2026-12-26)*.
  *
- *  Kurs, Prüfung and Settings are chunks of their own, so a learner who installed Lexi,
+ *  Kurs, Plan, Prüfung and Settings are chunks of their own, so a learner who installed Lexi,
  *  opened the feed and went offline met an error on two of the five tabs, and on the
- *  page that holds their backup. Together they are about 95 KB gzipped. What is inside
+ *  page that holds their backup. Together they are about 126 KB gzipped. What is inside
  *  them stays as it was: a chapter, a film or a paper is kept when it is opened, or when
  *  the learner asks for everything (lib/offline.ts).
  *
@@ -245,7 +245,7 @@ async function replacements(cache, had, keep, tried) {
  *
  *  A name here that the build no longer has would keep nothing and say nothing, so
  *  `scripts/budget.ts` fails on one. */
-const ROOMS = ['Kurs.js', 'Exam.js', 'Settings.js'];
+const ROOMS = ['Kurs.js', 'Plan.js', 'Exam.js', 'Settings.js'];
 
 async function keepRooms(cache, html) {
   const shellUrl = new URL(INDEX, scopeUrl()).href;

@@ -11,6 +11,37 @@ it is already built.
 
 ---
 
+### 2026-12-27 · The paper answers: reactions across the app
+
+**Why.** The owner: Duolingo "uses way more animation than we do … it needs to all feel
+more alive". Most of what Duolingo animates is a reply to the learner, and Lexi had motion
+between places and hardly any in reply.
+
+- **Right hops and throws paper snips, wrong shakes once**, in Üben's drills, *Practise*,
+  the quizzes and unit tests, films and Genau hinhören. A gender question throws the
+  article's own pen. A flashcard recalled throws from its edge; a first sight does not.
+- **A finish is one.** The stamp comes down harder, the page takes the blow, forty snips
+  fly and Gans walks in: a session done, a test passed, a level found. An exam paper gets
+  the stamp and the snips. *At finishes, nowhere else* is the owner's ruling of the same
+  day (VISION 3c); answers get no goose.
+- **Everywhere else:** keys spring back up, tab icons act out their picture, page rows rise
+  from different depths, the course's rings and bars grow and its next step nods, the level
+  mark slides, and a feed word assembles as it is scrolled in.
+- **Tried and dropped:** the pen stroking the article as a word scrolls in. It repaints on
+  every frame and doubled the feed's style work on a slowed-down processor.
+- **What it costs:** the sheet and the goose load after the first word is up, and nothing
+  moves under reduced motion. Both are kept for offline use, and if either fails to load
+  the finish is still right without it. DESIGN §7, *Reactions*, has the rules and
+  `lib/lively.test.ts` holds them.
+- **Checked** in Chromium at 393 and 320 px wide, in the dark, under reduced motion and
+  with the feed scrolled at a quarter of the processor's speed. Not on an iPhone.
+
+Board: the Motion Designer, the Creative Director, the Product Designer, the Inclusion Lead,
+the Illustrator, the Assessment Lead and the Learning Scientist. The Clerk's concern, that a
+celebration can flatter, is why a first sight, a skipped session and a failed test get none.
+
+---
+
 ### 2026-12-27 · Üben rings when you knew it
 
 **Why.** The owner asked for the success sounds to be fixed, and for a right answer in Üben to
@@ -50,8 +81,10 @@ body, animals, plants, materials, food, school, music, small actions and what pe
 - **35 at B1, 132 at B2, 76 at C1.** Nothing below B1, so the first weeks do not change.
 - **The conjugator** made *missverstehte* of *missverstehen*, now *missverstand*. The attested
   table caught it before it shipped.
-- **Not ranked yet.** The frequency list is on the owner's Mac, so these cards sort last in their
-  level until `corpus:freq` runs there.
+- **Ranked 2026-12-27.** They shipped without a rank and sorted last in their level.
+  `corpus:freq`, run with the lists from the owner's Mac, ranks 238 of the 243, and no older
+  card's rank moved. *jäten*, *kritzeln*, *der Akkusativ*, *der Nominativ* and *das Partizip* are
+  in neither list and still sort last.
 
 Board: the Lexicographer, the Head of German, the Corpus Engineer.
 
@@ -273,6 +306,49 @@ hears *Miete* and *Mitte* as one word cannot tell from print that they do.
 
 Board: the Speech & Listening Teacher, the Assessment Lead, the Learning Scientist, the Head of
 German, the Product Designer, the Inclusion Lead and Safeguarding.
+
+---
+
+### 2026-12-25 · A year to C2: a plan, practice sheets, a library
+
+**On the branch `lexi/year-one`, as pull request 6; not merged, not live.**
+
+**Why.** The owner handed over the whole product with one test: take an English speaker from
+nothing to C2 in a year, using Lexi. Reading the app against that test found what stood in
+the way. The pace was hidden, and a year of it met 1,975 of 13,497 words. Words a lesson
+taught above the level filter never came back. The level never moved. A rule was explained
+and never tried. Past B1 there was almost nothing to read. Nothing said how German sounds.
+
+- **The plan** (`#/plan`, `src/lib/plan.ts`). A level, a date, days a week; Lexi answers with
+  new words a day, the minutes of each month to come and the day each level's words are met.
+  A running plan is a timetable of five subjects with a ruler to the goal. The review cost is
+  simulated with the app's own FSRS settings (`scripts/corpus/plan-load.ts` →
+  `src/data/review-load.ts`). Closes the Open pace. The recap offers one early on; Profile's
+  goal form went, for a row that opens it.
+- **Practice sheets** (`src/data/uebungen/`, `src/lib/uebung.ts`): 66 sheets, 587 items,
+  written by hand. 385 to choose, 123 to write, 79 to put in order, a reason under each, the
+  wrong ones done again until right. This overrides part of the refusal *Drilling grammar*
+  (VISION, *Practice sheets*).
+- **The library** (`#/bibliothek`, `scripts/library/`): 18 books from Project Gutenberg,
+  439,806 words on 1,545 pages, ordered by how much of each a level's cards cover.
+- **How German sounds:** a second A1 prelude film, *Wie man es spricht*, and a beat (`laut`)
+  that marks the letters and their sound in the card's own IPA.
+- **Three defects:** words taught above the filter come back (`includeLevels`); the level
+  moves up when 95 in a hundred of its words are met, with a stamp (`levelUp`); and the recap
+  offers the next sitting when more is due, where a learner with two hundred reviews had to
+  leave and return five times.
+- **The offline pack** fetched four screens under the words "nothing is missing offline". It
+  now fetches every chunk the app loads on demand, and a test reads the list from the source.
+  The words download is 3.8 MB with A2's pictures and every IPA, from 1.4.
+- **Phones:** the session header with three pills fits 375 points; a unit's key and the
+  course's clear the tab bar on an SE.
+- **Fitted to the work of 2026-12-26:** the worker keeps *Plan* on install beside Kurs, Prüfung
+  and Settings, about 126 KB in all; a sheet's number keys obey the new switch, and its focus
+  goes to *Weiter*; and the few words a level was finished without come before the next
+  level's, where the two changes together would have put them behind C2.
+- **Not built:** listening to sentences. A person can say a single A1 or A2 word (the entries
+  below) and *Genau hinhören* asks which one was said (above), but no sentence is spoken until
+  the voice question is ruled, so the plan names where to listen instead.
 
 ---
 

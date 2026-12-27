@@ -29,6 +29,7 @@ import {
   ArrowLeft, ArrowRight, ClipboardCheck, Clock, FileText, Languages, Loader2, LogOut,
   MessagesSquare, PenLine, Play, Shuffle, TextCursorInput, Timer, Trash2, VolumeX,
 } from 'lucide-react';
+import { motion } from 'motion/react';
 import Card from '../components/ui/Card.tsx';
 import Button from '../components/ui/Button.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
@@ -163,9 +164,11 @@ function LevelTabs({ level, onChange }: { level: CEFR; onChange: (l: CEFR) => vo
         const on = l === level;
         return (
           <button key={l} role="tab" aria-selected={on} tabIndex={on ? 0 : -1} onClick={() => onChange(l)}
-            className={`tap-44 rounded-key py-2 display text-base level-key transition-colors
-              ${on ? 'bg-key text-key-ink' : 'text-dim hover:text-txt'}`}>
-            {l}
+            className={`tap-44 relative rounded-key py-2 display text-base level-key transition-colors
+              ${on ? 'text-key-ink' : 'text-dim hover:text-txt'}`}>
+            {on && <motion.span layoutId="exam-level" aria-hidden className="absolute inset-0 rounded-key bg-key"
+              transition={{ type: 'spring', stiffness: 480, damping: 34 }} />}
+            <span className="relative">{l}</span>
           </button>
         );
       })}

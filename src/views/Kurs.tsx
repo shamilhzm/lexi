@@ -13,12 +13,13 @@
 // Nothing is locked. The marked unit is a suggestion — the first one whose words
 // are not yet mostly known — exactly the rule the old syllabus path kept.
 import { useEffect, useState } from 'react';
-import { AnimatePresence } from 'motion/react';
+import { AnimatePresence, motion } from 'motion/react';
 import { Check, ChevronRight, GraduationCap, Play } from 'lucide-react';
 import { unitsFor, unitCards, lessonsOf, nextUnit, nextLesson, UNIT_BY_ID, PRELUDES, type Unit } from '../data/course.ts';
 import { CHAPTERS, FILM_INDEX } from '../data/course-index.ts';
 import { loadFilms, useFilm } from '../films/load.ts';
 import { loadChapters } from '../data/stories/load.ts';
+import { loadSheets } from '../data/uebungen/load.ts';
 import FilmPlayer from '../components/film/FilmPlayer.tsx';
 import UnitPage, { STRAND_LABEL, hours, nextStep, unitMinutes } from './kurs/UnitPage.tsx';
 import { statusOf, filmsSeen, studyLevel } from '../store.ts';
@@ -26,6 +27,7 @@ import { useStore } from '../useStore.ts';
 import { useKurs } from '../lib/kurs-store.ts';
 import Kicker from '../components/ui/Kicker.tsx';
 import UebenSwitch from '../components/UebenSwitch.tsx';
+import LibraryBand from './library/LibraryBand.tsx';
 import { fmt } from '../lib/ui.ts';
 import { ALL_LEVELS, type CEFR, type Target } from '../types.ts';
 
@@ -56,28 +58,30 @@ const known = (x: Unit) => {
   return ws.length ? ws.filter((w) => statusOf(w.id) === 'known').length / ws.length : 0;
 };
 
-export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }: {
+export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, onLibrary, onStudy }: {
   level: CEFR;
   /** The unit open, by id; unknown ids show the level. */
   unit?: string;
   onLevel: (l: CEFR) => void;
   onUnit: (id: string | undefined) => void;
-  /** The other half of Üben: the day's session. */
+  /** The other parts of Üben: the day's session, and the plan. */
   onToday: () => void;
+  onPlan: () => void;
+  onLibrary: (book?: string) => void;
   onStudy: (t: Target) => void;
 }) {
   useStore();
   useKurs();
-  const [prelude, setPrelude] = useState(false);
+  const [playing, setPlaying] = useState<string>();
   // The prelude's beats, fetched with the level page so the film is ready to play.
-  const preFetch = useFilm(PRELUDES[level]?.film);
-  const preBeats = preFetch.film;
-  // Then every level's chapters and the films, once the page has drawn: the same
+  const pres = PRELUDES[level] ?? [];
+  const beats = useFilm(playing ?? pres[0]?.film);
+  // Then every level's chapters, practice sheets and the films, once the page has drawn: the same
   // bytes the Kurs chunk carried before they were split out (2026-11-29), still
   // cached by the service worker, so the course reads offline once seen online.
   useEffect(() => {
     const t = setTimeout(() => {
-      for (const l of ALL_LEVELS) loadChapters(l).catch(() => {});
+      for (const l of ALL_LEVELS) { loadChapters(l).catch(() => {}); loadSheets(l).catch(() => {}); }
       loadFilms().catch(() => {});
     }, 2000);
     return () => clearTimeout(t);
@@ -89,8 +93,6 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
 
   const main = unitsFor(level);
   const seen = filmsSeen();
-  const pre = PRELUDES[level];
-  const preFilm = pre ? FILM_INDEX[pre.film] : undefined;
   const suggested = nextUnit(main, known);
   const words = main.reduce((n, x) => n + unitCards(x).length, 0);
   const knownN = main.reduce((n, x) => n + unitCards(x).filter((w) => statusOf(w.id) === 'known').length, 0);
@@ -101,21 +103,25 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
   return (
     <div className="w-full max-w-[760px] mx-auto">
       {/* No back arrow: the course is a half of a door, not a depth under one. */}
-      <UebenSwitch at="kurs" onGo={(h) => { if (h === 'heute') onToday(); }} className="mt-[9px] mb-4" />
+      <UebenSwitch at="kurs" onGo={(h) => { if (h === 'heute') onToday(); if (h === 'plan') onPlan(); }} className="mt-[9px] mb-4" />
 
       <Kicker className="block mb-0.5"><span lang="de" translate="no">Kurs</span> · {level}</Kicker>
       {/* `hyphens-auto`: at an accessibility text size *Selbstständig* is wider than
           the phone, and German hyphenates it where a German would (2026-11-30). */}
       <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1 hyphens-auto break-words">{LEVEL_NAME[level]}</h1>
-      <p className="text-dim text-sm mb-4 max-w-[60ch] text-balance">{LEVEL_LINE[level]}</p>
+      <p className="text-dim text-sm mb-3 max-w-[60ch] text-pretty">{LEVEL_LINE[level]}</p>
 
       {/* Levels as chips — taps, never a swipe: one horizontal axis per app. */}
-      <div role="tablist" aria-label="Level" className="flex gap-[min(0.375rem,6px)] mb-5">
+      <div role="tablist" aria-label="Level" className="flex gap-[min(0.375rem,6px)] mb-3.5">
         {ALL_LEVELS.map((l) => (
           <button key={l} role="tab" aria-selected={l === level} onClick={() => onLevel(l)}
-            className={`tap-44 flex-1 rounded-full h-10 font-mono text-[length:min(0.875rem,18px)] leading-[normal] font-bold transition-colors
-              ${l === level ? 'bg-key text-key-ink' : 'glass text-dim hover:text-txt'}`}>
-            {l}
+            className={`tap-44 relative flex-1 rounded-full h-10 font-mono text-[length:min(0.875rem,18px)] leading-[normal] font-bold transition-colors
+              ${l === level ? 'text-key-ink' : 'glass text-dim hover:text-txt'}`}>
+            {/* One highlighter mark that slides between the levels, as in the tab bar. It is
+                inert: the button is the control, and it never moves (DESIGN §7). */}
+            {l === level && <motion.span layoutId="kurs-level" aria-hidden className="absolute inset-0 rounded-full bg-key"
+              transition={{ type: 'spring', stiffness: 480, damping: 34 }} />}
+            <span className="relative">{l}</span>
           </button>
         ))}
       </div>
@@ -130,11 +136,11 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
           {main.length} units · {fmt(lessons)} lessons · about {hours(minutes)} the first time through, then reviews in Heute
         </p>
         <div className="h-1.5 rounded-full bg-panel2 mt-2 overflow-hidden" aria-hidden>
-          <div className="h-full bg-green" style={{ width: `${pct}%` }} />
+          <div key={level} className="h-full bg-green fill-in" style={{ width: `${pct}%` }} />
         </div>
         {suggested && (
           <button onClick={() => onUnit(suggested.id)}
-            className="tap-44 mt-3.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
+            className="tap-44 mt-2.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key gleam text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
             <GraduationCap size={16} className="shrink-0" />
             {/* Wraps rather than truncates: at an accessibility text size the unit's
                 name was cut to *Weiter: Be…*, which is the half that says where. */}
@@ -164,27 +170,27 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
         </section>
       )}
 
-      {pre && preFilm && (
-        <div className="-mx-3 sm:-mx-5 border-b border-line px-3 sm:px-5 py-4 flex gap-3.5">
-          <span className="grid place-items-center w-[44px] h-[44px] flex-shrink-0 rounded-full border-[3px] border-line" aria-hidden>
-            <Play size={15} className="text-accent translate-x-[1px]" />
-          </span>
-          <div className="flex-1 min-w-0">
-            <Kicker className="block">Before you start</Kicker>
-            <h2 lang="de" translate="no" className="headword text-xl font-bold leading-tight hyphens-auto break-words">{pre.title}</h2>
-            <p className="text-sm text-dim">{pre.en}</p>
-            <button onClick={() => { setPrelude(true); if (!preBeats) preFetch.retry(); }}
-              className="tap-44 mt-3 inline-flex items-center gap-1.5 rounded-full glass font-semibold text-sm px-4 h-10 active:scale-95 transition">
-              <Play size={14} className="text-accent" /> {seen.has(pre.film) ? 'Watch again' : 'Film'}
-            </button>
-            {prelude && !preBeats && (
-              <p role="status" className="text-xs text-dim mt-2">
-                {preFetch.failed ? 'This film needs a connection the first time it opens.' : 'Fetching it…'}
-              </p>
-            )}
-          </div>
+      {pres.map((pre, k) => (
+        <div key={pre.film} className={`-mx-3 sm:-mx-5 px-3 sm:px-5 flex gap-3.5 ${k ? 'pt-1' : 'pt-4'} ${k === pres.length - 1 ? 'pb-4 border-b border-line' : 'pb-3'}`}>
+          <button onClick={() => { setPlaying(pre.film); if (!beats.film) beats.retry(); }}
+            className="flex-1 min-w-0 flex gap-3.5 text-left">
+            <span className="grid place-items-center w-[44px] h-[44px] flex-shrink-0 rounded-full border-[3px] border-line" aria-hidden>
+              {seen.has(pre.film) ? <Check size={16} className="text-green" /> : <Play size={15} className="text-accent translate-x-[1px]" />}
+            </span>
+            <span className="flex-1 min-w-0">
+              {k === 0 && <Kicker className="block">Before you start</Kicker>}
+              <span lang="de" translate="no" className="block headword text-xl font-bold leading-tight hyphens-auto break-words">{pre.title}</span>
+              <span className="block text-sm text-dim">{pre.en} · film, {FILM_INDEX[pre.film].minutes} min</span>
+              {playing === pre.film && !beats.film && (
+                <span role="status" className="block text-xs text-dim mt-2">
+                  {beats.failed ? 'This film needs a connection the first time it opens.' : 'Fetching it…'}
+                </span>
+              )}
+            </span>
+            <ChevronRight size={16} className="text-dim self-center flex-shrink-0" aria-hidden />
+          </button>
         </div>
-      )}
+      ))}
 
       <ol className="-mx-3 sm:-mx-5 border-b border-line divide-y divide-line">
         {main.map((x, k) => (
@@ -192,14 +198,16 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
         ))}
       </ol>
 
+      <LibraryBand onOpen={onLibrary} />
+
       <p className="text-2xs text-dim mt-5 max-w-[60ch]">
         Every unit is open. Films and chapters explain and never grade. Only Üben grades, and only the words you choose to learn.
       </p>
 
       <AnimatePresence>
-        {prelude && preBeats && pre && (
-          <FilmPlayer key={preBeats.id} film={preBeats} unitTitle={pre.title} wordCount={0}
-            onStudy={() => setPrelude(false)} onClose={() => setPrelude(false)} />
+        {playing && beats.film && (
+          <FilmPlayer key={playing} film={beats.film} unitTitle={beats.film.title} wordCount={0}
+            onStudy={() => setPlaying(undefined)} onClose={() => setPlaying(undefined)} />
         )}
       </AnimatePresence>
     </div>
@@ -215,10 +223,10 @@ function UnitRow({ n, unit, next, onOpen }: { n: number; unit: Unit; next: boole
     <li className={next ? 'bg-[color-mix(in_srgb,var(--color-accent)_7%,transparent)]' : ''}>
       <button onClick={onOpen} className="w-full px-3 sm:px-5 py-4 flex gap-3.5 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
         {/* The unit number in a ring that fills as its words become known. */}
-        <span className="relative grid place-items-center w-[44px] h-[44px] flex-shrink-0" aria-hidden>
+        <span className={`relative grid place-items-center w-[44px] h-[44px] flex-shrink-0${next ? ' beckon' : ''}`} aria-hidden>
           <svg viewBox="0 0 44 44" className="absolute inset-0 -rotate-90">
             <circle cx="22" cy="22" r="19" fill="none" stroke="var(--color-line)" strokeWidth="3" />
-            <circle cx="22" cy="22" r="19" fill="none" stroke="var(--color-green)" strokeWidth="3"
+            <circle className="ring-fill" cx="22" cy="22" r="19" fill="none" stroke="var(--color-green)" strokeWidth="3"
               strokeDasharray={`${(2 * Math.PI * 19 * k).toFixed(1)} 200`} strokeLinecap="round" />
           </svg>
           {done ? <Check size={16} className="text-green" /> : <span className="font-mono text-sm font-bold">{n}</span>}

@@ -13,6 +13,7 @@ export function beatTerms(film: Film): string[] {
     if (b.kind === 'pair') out.push(...b.left.items, ...b.right.items);
     if (b.kind === 'scale') for (const s of b.steps) if (s.term) out.push(s.term);
     if (b.kind === 'shift' || b.kind === 'suffix') out.push(...b.terms);
+    if (b.kind === 'laut') out.push(...b.rows.map((r) => r.term));
   }
   return out;
 }

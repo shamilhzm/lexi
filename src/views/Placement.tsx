@@ -16,6 +16,8 @@ import Card from '../components/ui/Card.tsx';
 import { fitStyle } from '../components/Reveal.tsx';
 import { shownTerm } from '../lib/focus.ts';
 import Button from '../components/ui/Button.tsx';
+import Gans from '../components/Gans.tsx';
+import Snips from '../components/Snips.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
 import { ALL_LEVELS, type CEFR, type Word } from '../types.ts';
 
@@ -147,10 +149,15 @@ export default function Placement({ onDone }: { onDone: () => void }) {
     return (
       <div className="w-full max-w-[520px] mx-auto">
         <Card pad="none" className="px-6 py-10 text-center">
+          {/* Gans comes to say so *(2026-12-27)*: the first finish a learner has. */}
+          <div aria-hidden className="h-[90px] mb-2 flex justify-center overflow-x-clip">
+            <Gans />
+          </div>
           <motion.div initial={{ y: 10 }} animate={{ y: 0 }}
             transition={{ type: 'spring', stiffness: 420, damping: 18 }}
             className="grid place-items-center w-[56px] h-[56px] rounded-full mx-auto mb-4" style={{ background: 'var(--color-green-d)' }}>
             <GraduationCap className="text-green" />
+            <Snips n={40} reach={150} delay={120} />
           </motion.div>
           <Kicker tone="accent" className="block mb-1">Your level</Kicker>
           <motion.div initial={{ y: 10 }} animate={{ y: 0 }}
@@ -187,7 +194,7 @@ export default function Placement({ onDone }: { onDone: () => void }) {
         <button onClick={onDone} className="tap-hit text-xs text-dim hover:text-accent">skip</button>
       </div>
       <div className="h-1.5 bg-panel2 rounded-full overflow-hidden mb-1">
-        <div className="h-full bg-accent transition-[width] duration-300" style={{ width: `${(totalAsked / totalMax) * 100}%` }} />
+        <div className="h-full bg-accent bar-spring transition-[width] duration-300" style={{ width: `${(totalAsked / totalMax) * 100}%` }} />
       </div>
       {/* The bar alone reads as empty on the first word, which makes a test with
           no stated length feel open-ended. The count is the reassurance: the test
