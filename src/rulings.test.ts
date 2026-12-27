@@ -159,7 +159,10 @@ describe('7 — the meaning drill is not answerable without German', () => {
     for (const hit of [longest, shortest, mostWords]) {
       expect(hit / n).toBeLessThanOrEqual(base + 0.01);
     }
-  });
+    // Each card is compared with the whole corpus, so this grows with its square: 22 to 33
+    // seconds on a CI runner on 2026-12-27, and over the suite's 60 on a slow one. The synonym
+    // index (`lexicon`, drills.tsx) has since cut most of that.
+  }, 240_000);
 });
 
 // ---- 9 · A signal the scheduler acts on is a signal it names ---------------
