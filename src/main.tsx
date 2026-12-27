@@ -188,26 +188,12 @@ if (typeof window !== 'undefined' && import.meta.env.PROD) {
   else window.addEventListener('load', () => { void check(); }, { once: true });
 
   // The same question on coming back after a while: a Home Screen app is resumed for
-  // days and boots rarely (`reloadOnReturn`). Only the two pages that hold nothing half
-  // done, with nothing open over them, and only until the first touch.
-  let left = 0;
-  let touched = false;
-  const touch = () => { touched = true; };
-  window.addEventListener('pointerdown', touch, true);
-  window.addEventListener('keydown', touch, true);
-  document.addEventListener('visibilitychange', () => {
-    if (document.hidden) { left = Date.now(); return; }
-    if (!left) return;
-    const awayMs = Date.now() - left;
-    left = 0;
-    touched = false;
-    void import('./lib/build.ts').then((m) => m.reloadOnReturn({
-      awayMs,
-      resting: () => !touched && !document.hidden && !topLayer() && ['feed', 'progress'].includes(parseHash().view),
-      storage: (() => { try { return sessionStorage; } catch { return null; } })(),
-      reload: () => location.reload(),
-      fetchShell: () => navigator.serviceWorker?.controller?.postMessage({ type: 'fetch-shell' }),
-    })).catch(() => { /* offline, or a chunk of a build that is gone: as it was */ });
+  // days and boots rarely. Only the two pages that hold nothing half done, with nothing
+  // open over them. In the lazy module: the entry has no room to spare.
+  afterFirstWord(() => {
+    void import('./lib/build.ts')
+      .then((m) => m.watchReturn(() => !topLayer() && ['feed', 'progress'].includes(parseHash().view)))
+      .catch(() => { /* offline, or a chunk of a build that is gone: as it was */ });
   });
 }
 

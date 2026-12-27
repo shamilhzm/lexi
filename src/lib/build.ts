@@ -265,6 +265,30 @@ export async function reloadOnReturn(opts: {
   }
 }
 
+/** Listen for returns, and ask on each. `idle` says whether the page showing holds
+ *  nothing half done; a touch since coming back ends the chance until the next one. */
+export function watchReturn(idle: () => boolean): void {
+  let left = 0;
+  let touched = false;
+  const touch = () => { touched = true; };
+  window.addEventListener('pointerdown', touch, true);
+  window.addEventListener('keydown', touch, true);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { left = Date.now(); return; }
+    if (!left) return;
+    const awayMs = Date.now() - left;
+    left = 0;
+    touched = false;
+    void reloadOnReturn({
+      awayMs,
+      resting: () => !touched && !document.hidden && idle(),
+      storage: (() => { try { return sessionStorage; } catch { return null; } })(),
+      reload: () => location.reload(),
+      fetchShell: () => navigator.serviceWorker?.controller?.postMessage({ type: 'fetch-shell' }),
+    });
+  });
+}
+
 /** The sha a shell's HTML was stamped with (`vite.config.ts`), or null. A regex,
  *  not a DOMParser: it has to run under Node in the tests too, and the tag is ours. */
 export function shellSha(html: string): string | null {

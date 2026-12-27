@@ -180,8 +180,10 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
           moves on, so nobody is trapped behind a bubble they cannot read. */}
       {rect ? (
         <div aria-hidden onClick={next}
-          className={`tour-spot fixed rounded-xl pointer-events-auto ${step.demo ? 'tour-spot-live' : ''}`}
-          style={{ left: rect.left - PAD, top: rect.top - PAD, width: rect.width + PAD * 2, height: rect.height + PAD * 2 }} />
+          className="tour-spot fixed rounded-xl pointer-events-auto"
+          style={{ left: rect.left - PAD, top: rect.top - PAD, width: rect.width + PAD * 2, height: rect.height + PAD * 2,
+            // Measured every frame on such a step; an ease on top only trails the card.
+            transition: step.demo ? 'none' : undefined }} />
       ) : (
         <div aria-hidden onClick={next} className="tour-scrim fixed inset-0" />
       )}
@@ -199,7 +201,9 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
                 : { bottom: -7, borderRightWidth: 1, borderBottomWidth: 1 }),
             }} />
         )}
-        <div className="tour-words relative px-4 pt-3 pb-2.5">
+        {/* The words scroll, not the bubble: a scrolling bubble cut off its own arrow,
+            which stands outside its edge (2026-12-27). */}
+        <div className="relative overflow-y-auto px-4 pt-3 pb-2.5" style={{ maxHeight: 'calc(100dvh - 2rem)' }}>
         <h2 id={`tour-${id}-t`} className="text-[0.9375em] font-semibold leading-snug mb-0.5">{step.title}</h2>
         <div className="text-[0.8125em] text-dim leading-snug">{step.body}</div>
         <div className="mt-2 flex items-center gap-3">

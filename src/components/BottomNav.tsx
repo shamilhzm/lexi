@@ -79,7 +79,7 @@ export default function BottomNav({ view, onGo }: {
                     // round is 15px narrower than the pill, and bold *Fortschritt* ran onto
                     // its outline. The row's 4px keep the end pills inside the capsule's
                     // own curve.
-                    className="absolute inset-y-1.5 inset-x-0 rounded-[17px] bg-key" />
+                    className="absolute inset-y-1.5 inset-x-0 rounded-2xl bg-key" />
                 )}
                 <span className="relative flex flex-col items-center gap-0.5">
                 <n.icon size={19} strokeWidth={active ? 2.4 : 1.8} className="tab-icon flex-shrink-0" />
@@ -98,7 +98,7 @@ export default function BottomNav({ view, onGo }: {
                     layout boxes and knows nothing about ink outside them, and it was
                     run against the deployed build rather than the one carrying the
                     fix. Both mistakes are in `docs/LESSONS.md`. */}
-                <span lang="de" translate="no" className={`text-2xs leading-[1.35] truncate max-w-full ${active ? 'font-bold tracking-[-.045em]' : 'font-medium tracking-tight'}`}>{n.label}</span>
+                <span lang="de" translate="no" className={`text-2xs leading-[1.35] truncate max-w-full ${active ? 'font-bold' : 'font-medium tracking-tight'}`} style={active ? { letterSpacing: '-.045em' } : undefined}>{n.label}</span>
                 </span>
               </button>
             );

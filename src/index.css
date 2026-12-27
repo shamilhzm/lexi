@@ -481,14 +481,8 @@ html[data-type='ax'] .chart-grid > * { grid-column: 1 / -1; }
 .tour-bubble {
   font-size: min(1rem, 17px);
 }
-/* The words scroll, not the bubble: a scrolling bubble cut off its own arrow, which
-   stands outside its edge (2026-12-27). */
-.tour-words { max-height: calc(100dvh - 2rem); overflow-y: auto; }
 .tour-scrim { background: rgb(0 0 0 / .45); }
 .tour-spot { box-shadow: 0 0 0 200vmax rgb(0 0 0 / .45); transition: left .2s, top .2s, width .2s, height .2s; }
-/* On a step that shows a swipe the hole is measured every frame, and an ease on top of
-   that only trails the card. */
-.tour-spot-live { transition: none; }
 @keyframes tourin { from { transform: translateY(6px); } }
 .tour-in { animation: tourin .22s cubic-bezier(.32,.72,0,1); }
 
