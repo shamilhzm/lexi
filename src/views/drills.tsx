@@ -830,16 +830,26 @@ export function meaningOptions(word: Word): { options: string[]; correct: number
  *  synonym card's gloss goes too, in both directions (LESSONS). Never relax this
  *  to fill four options: a short question beats a wrong one. */
 export function meaningPool(word: Word): Word[] {
-  const syn = synKeys(word);
-  const self = termKey(word);
-  const isSyn = (w: Word) => syn.has(termKey(w)) || synKeys(w).has(self);
-  const synGloss = new Set<string>();
-  for (const w of WORDS) if (w.kind === 'word' && w.id !== word.id && w.en && isSyn(w)) synGloss.add(canon(w.en));
-  // Cheapest test first: the part of speech rules out most of the corpus.
-  return WORDS.filter((w) => w.pos === word.pos && w.kind === 'word' && w.id !== word.id && w.en
-    && !glossOverlap(w.en, word.en)
-    && !isSyn(w)
-    && !(synGloss.size && synGloss.has(canon(w.en))));
+  const right = new Set([word.id]);
+  for (const s of synonymsOf([word])) {
+    if (s.id !== word.id) for (const w of lexicon().byGloss.get(canon(s.en))!) right.add(w.id);
+  }
+  return poolWithout(word, right);
+}
+
+/** The cards that name one of `cards` as a synonym, or that one of them names. */
+function synonymsOf(cards: Word[]): Word[] {
+  const { byTerm, bySyn } = lexicon();
+  return cards.flatMap((c) => [
+    ...[...synKeys(c)].flatMap((k) => byTerm.get(k) ?? []),
+    ...(bySyn.get(termKey(c)) ?? []),
+  ]);
+}
+
+/** Every card of `word`'s part of speech, except the ids in `right` and the cards
+ *  whose gloss shares a content word with its own. */
+function poolWithout(word: Word, right: Set<string>): Word[] {
+  return (lexicon().byPos.get(word.pos) ?? []).filter((w) => !right.has(w.id) && !glossOverlap(w.en, word.en));
 }
 
 /** A headword keyed the way a synonym list compares it, built once per card. */
@@ -861,8 +871,7 @@ function synKeys(w: Word): Set<string> {
   if (!k) SYN_KEYS.set(w, k = new Set(w.syn.map((t) => canon(stripArticle(t)))));
   return k;
 }
-/** `meaningPool` asks every card for its synonyms twice per call; a card's `syn`
- *  does not change after load, so each set is built once. */
+/** A card's `syn` does not change after load, so each set is built once. */
 const SYN_KEYS = new WeakMap<Word, Set<string>>();
 
 /** Do two English glosses share a content word?
@@ -969,31 +978,32 @@ export function RecallItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
  *  *eilen* or *sich beeilen*. Synonyms are asked in both directions, as in
  *  `meaningPool` (2026-12-14: this pool asked only the answer's own list). */
 export function reversePool(word: Word): Word[] {
-  const sameGloss = cardsByGloss().get(canon(word.en)) ?? [word];
-  const keys = new Set(sameGloss.map(termKey));
-  const lists = sameGloss.map(synKeys);
-  const listsMe = (w: Word) => { for (const k of synKeys(w)) if (keys.has(k)) return true; return false; };
-  const isSyn = (w: Word) => lists.some((l) => l.has(termKey(w))) || listsMe(w);
-  return WORDS.filter((w) => w.pos === word.pos && w.kind === 'word' && w.id !== word.id && w.en
-    && !glossOverlap(w.en, word.en) && !isSyn(w));
+  const sameGloss = lexicon().byGloss.get(canon(word.en)) ?? [word];
+  return poolWithout(word, new Set([word.id, ...synonymsOf(sameGloss).map((w) => w.id)]));
 }
 
-/** Word cards by their gloss, rebuilt when the lexicon grows (`WORDS` is replaced or
- *  appended to at load, never edited in place). */
-function cardsByGloss(): Map<string, Word[]> {
-  if (!BY_GLOSS || BY_GLOSS.from !== WORDS || BY_GLOSS.len !== WORDS.length) {
-    const map = new Map<string, Word[]>();
-    for (const w of WORDS) {
-      if (w.kind !== 'word' || !w.en) continue;
-      const k = canon(w.en);
+/** The word cards by gloss, headword, listed synonym and part of speech, so that a pool
+ *  looks its synonyms up. Asking every card instead took most of the time of a sweep of
+ *  the corpus, and CI ran out of it (2026-12-27). Rebuilt when the lexicon grows
+ *  (`WORDS` is replaced or appended to at load, never edited in place). */
+function lexicon() {
+  if (!LEXICON || LEXICON.from !== WORDS || LEXICON.len !== WORDS.length) {
+    const byGloss = new Map<string, Word[]>(), byTerm = new Map<string, Word[]>();
+    const bySyn = new Map<string, Word[]>(), byPos = new Map<string, Word[]>();
+    const add = (map: Map<string, Word[]>, k: string, w: Word) => {
       const list = map.get(k);
       if (list) list.push(w); else map.set(k, [w]);
+    };
+    for (const w of WORDS) {
+      if (w.kind !== 'word' || !w.en) continue;
+      add(byGloss, canon(w.en), w); add(byTerm, termKey(w), w); add(byPos, w.pos, w);
+      for (const k of synKeys(w)) add(bySyn, k, w);
     }
-    BY_GLOSS = { from: WORDS, len: WORDS.length, map };
+    LEXICON = { from: WORDS, len: WORDS.length, byGloss, byTerm, bySyn, byPos };
   }
-  return BY_GLOSS.map;
+  return LEXICON;
 }
-let BY_GLOSS: { from: Word[]; len: number; map: Map<string, Word[]> } | null = null;
+let LEXICON: { from: Word[]; len: number } & Record<'byGloss' | 'byTerm' | 'bySyn' | 'byPos', Map<string, Word[]>> | null = null;
 
 /** English in, German out, as a choice. The recognition half of `recall`.
  *

@@ -4107,3 +4107,13 @@ platform leaves you in, not only the one you hope for.
 purpose, and the browser test sometimes pressed sooner. Which journey failed changed from run to run.
 **Rule:** when a browser test fails now and then, first check that its press did anything. Drive
 the app at a person's pace, or read the guard that refused the press.
+
+## A sweep that grows with the square of the corpus *(added 2026-12-27)*
+
+**Believed:** a limit of 60 seconds was plenty for a test that sweeps the corpus.
+**True:** *cannot be beaten by the shape of the options* builds a question for every third card,
+and each question asked every card for its synonyms. Both sides grow with the corpus, so the time
+grows with its square. On a slow CI runner it passed the limit. The learner's phone did the same
+scan for each meaning question. An index of the synonyms removed most of the time.
+**Rule:** when a corpus test comes near its limit, profile it before raising the limit or taking a
+smaller sample. A lookup that scans every card belongs in an index (`lexicon`, `drills.tsx`).
