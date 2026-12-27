@@ -44,6 +44,7 @@ import {
   levels, statusOf, cardOf, buildBriefing, onboarded,
   isSaved, toggleSaved, noteExposure, DWELL_MS,
   savedWords, savedToday, DAILY_SAVE_GOAL, placementLevel, totals,
+  singleKeysOn,
 } from '../store.ts';
 import { SESSION_CEILING, estimateMinutes } from '../session.ts';
 import { readyFrom, nextReadyAt, briefAskAllowed, READY_AT, type Ready } from '../lib/feedSlots.ts';
@@ -497,6 +498,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
         return gap < el.clientHeight / 2 ? best : null;
       };
       const move = (dir: 1 | -1) => el.scrollBy({ top: dir * el.clientHeight, behavior: reduce ? 'auto' : 'smooth' });
+      if (e.key.length === 1 && !singleKeysOn()) return;
       let used = true;
       if (e.key === 'ArrowDown' || e.key === 'j') move(1);
       else if (e.key === 'ArrowUp' || e.key === 'k') move(-1);
@@ -534,7 +536,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
           with **no `h1` at all** for a returning learner, so a screen reader
           opening Lexi was told nothing about where it had arrived. Every word
           below is an `h2` under this. */}
-      <h1 className="sr-only">Wörter, the German word feed</h1>
+      <h1 className="sr-only"><span lang="de" translate="no">Wörter</span>, the German word feed</h1>
       {/* The one live region. `sr-only`, because the visible confirmation lives
           under the word's own actions where the eye is already looking.
           The region itself is mounted from first render and never replaced — an
@@ -553,7 +555,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
           <span><Kbd>↑</Kbd><Kbd>↓</Kbd> words</span>
           <span><Kbd>←</Kbd> entry</span>
           <span><Kbd>→</Kbd> practise</span>
-          <span><Kbd>B</Kbd> save</span>
+          {singleKeysOn() && <span><Kbd>B</Kbd> save</span>}
         </p>
       )}
       {cold && <Welcome onStart={onStartFirstRun} onOpen={setDetail} />}
@@ -1017,12 +1019,12 @@ function Swipeable({ children, onLeft, onRight, term }: {
       <motion.span aria-hidden style={{ opacity: drill }}
         className="absolute -top-2 left-0 flex items-center gap-1.5 text-accent font-semibold text-2xs
           rounded-full border border-accent px-2.5 py-1 pointer-events-none glass">
-        <GraduationCap size={12} /> Üben
+        <GraduationCap size={12} /> <span lang="de" translate="no">Üben</span>
       </motion.span>
       {/* The gesture is invisible to anyone who cannot see the drag, so it is
           announced once per card rather than not at all. */}
       <span className="sr-only">
-        Swipe right for what Lexi knows about {term}, left to practise it. The
+        Swipe right for what Lexi knows about <span lang="de" translate="no">{term}</span>, left to practise it. The
         buttons below do the same.
       </span>
     </motion.div>
@@ -1055,7 +1057,7 @@ function feedTour(slot: number): TourStep[] {
     },
     {
       title: 'Five doors',
-      body: <><b className="text-txt">Wörter</b> to browse · <b className="text-txt">Themen</b> for topics · <b className="text-txt">Üben</b> for today’s session and the course · <b className="text-txt">Prüfung</b> for practice papers · <b className="text-txt">Fortschritt</b> for what you know. The magnifier looks anything up.</>,
+      body: <><b lang="de" translate="no" className="text-txt">Wörter</b> to browse · <b lang="de" translate="no" className="text-txt">Themen</b> for topics · <b lang="de" translate="no" className="text-txt">Üben</b> for today’s session and the course · <b lang="de" translate="no" className="text-txt">Prüfung</b> for practice papers · <b lang="de" translate="no" className="text-txt">Fortschritt</b> for what you know. The magnifier looks anything up.</>,
       target: '[data-tour="tabs"]',
     },
   ];

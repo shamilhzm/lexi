@@ -9,6 +9,7 @@
 //
 // Usable without a sitting, deliberately. Someone with the exam next week wants
 // this surface at a bus stop, not behind a 90-minute reading paper.
+import { DE, langOf } from '../../lib/german.ts';
 import { useState } from 'react';
 import { MessagesSquare } from 'lucide-react';
 import Card from '../../components/ui/Card.tsx';
@@ -42,7 +43,7 @@ export default function Speaking({ topics, redemittel, marks, onMarks }: {
       <div className="mb-4">
         <div className="flex items-center gap-2.5 mb-1">
           <MessagesSquare size={20} className="text-accent" />
-          <h2 className="text-lg sm:text-xl font-bold">Mündliche Prüfung</h2>
+          <h2 {...DE} className="text-lg sm:text-xl font-bold">Mündliche Prüfung</h2>
         </div>
         <p className="text-dim text-xs leading-relaxed">
           Three parts, and the part of the exam a book cannot rehearse. Marked on four criteria,
@@ -54,7 +55,7 @@ export default function Speaking({ topics, redemittel, marks, onMarks }: {
           is navigation rather than a filter. */}
       <div className="grid grid-cols-3 gap-2 mb-4">
         {TEILE.map((t) => (
-          <Card as="button" key={t} nested pad="none" accent={teil === t}
+          <Card as="button" key={t} {...DE} nested pad="none" accent={teil === t}
             onClick={() => { setTeil(t); setTopicId(topics.find((x) => x.teil === t)?.id ?? ''); }}
             aria-pressed={teil === t}
             className={`tap-44 px-2.5 py-2 text-left transition-colors ${teil === t ? '' : 'hover:border-accent'}`}>
@@ -68,7 +69,7 @@ export default function Speaking({ topics, redemittel, marks, onMarks }: {
       {forTeil.length > 1 && (
         <div className="flex flex-wrap gap-2 mb-4">
           {forTeil.map((t) => (
-            <button key={t.id} onClick={() => setTopicId(t.id)} aria-pressed={t.id === topic?.id}
+            <button key={t.id} {...DE} onClick={() => setTopicId(t.id)} aria-pressed={t.id === topic?.id}
               className={`tap-44 rounded-md border px-3 py-2 text-xs font-semibold transition-colors
                 ${t.id === topic?.id ? 'border-accent text-accent' : 'border-line text-dim hover:border-accent'}`}>
               {t.title}
@@ -92,15 +93,15 @@ function TopicView({ topic }: { topic: SpeakingTopic }) {
   return (
     <>
       <Card pad="md" className="mb-4">
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-2">
+        <div {...DE} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-2">
           <h3 className="text-base font-bold">{topic.title}</h3>
           <Chip tone="dim">{topic.minutes}</Chip>
         </div>
-        <p className="text-sm leading-relaxed">{topic.task}</p>
+        <p {...DE} className="text-sm leading-relaxed">{topic.task}</p>
         <p className="text-xs text-dim leading-relaxed mt-2">{topic.taskEn}</p>
 
         {topic.notes && (
-          <div className="mt-3 pt-3 border-t border-line">
+          <div {...DE} className="mt-3 pt-3 border-t border-line">
             <Kicker tone="accent" className="block mb-1.5">
               {topic.teil === 3 ? 'Ihre Notizen' : 'Worauf es ankommt'}
             </Kicker>
@@ -116,7 +117,7 @@ function TopicView({ topic }: { topic: SpeakingTopic }) {
       {topic.sheets && (
         <div className="grid sm:grid-cols-2 gap-2.5 mb-4">
           {topic.sheets.map((s) => (
-            <Card key={s.label} tone="sunken" pad="sm">
+            <Card key={s.label} {...DE} tone="sunken" pad="sm">
               <Kicker tone="accent" className="block mb-1.5">{s.label}</Kicker>
               <p className="text-sm leading-relaxed">{s.text}</p>
               <ul className="mt-2 space-y-1">
@@ -148,13 +149,13 @@ function PromptCard({ prompt }: { prompt: SpeakingTopic['prompts'][number] }) {
 
   return (
     <Card pad="md">
-      <p className="text-base font-semibold leading-snug">{prompt.de}</p>
+      <p {...DE} className="text-base font-semibold leading-snug">{prompt.de}</p>
       <p className="text-xs text-dim mt-1">{prompt.en}</p>
-      {prompt.cue && <Kicker className="block mt-2">{prompt.cue}</Kicker>}
+      {prompt.cue && <Kicker {...DE} className="block mt-2">{prompt.cue}</Kicker>}
 
       <div className="flex flex-wrap items-center gap-2 mt-3 mb-3">
         {prompt.models.map((m) => (
-          <button key={m.band} onClick={() => setBand(m.band)} aria-pressed={m.band === band}
+          <button key={m.band} {...DE} onClick={() => setBand(m.band)} aria-pressed={m.band === band}
             className={`tap-44 rounded-md border px-3 py-2 text-xs font-semibold transition-colors
               ${m.band === band ? 'bg-panel2' : 'border-line text-dim hover:border-accent'}`}
             style={m.band === band ? { borderColor: LEVEL_INK[m.band], color: LEVEL_INK[m.band] } : undefined}>
@@ -163,7 +164,7 @@ function PromptCard({ prompt }: { prompt: SpeakingTopic['prompts'][number] }) {
         ))}
       </div>
 
-      <p className="text-xs text-dim leading-relaxed mb-3 italic">{model.note}</p>
+      <p {...langOf(model.note)} className="text-xs text-dim leading-relaxed mb-3 italic">{model.note}</p>
 
       <div className="space-y-2">
         {model.lines.map((l, i) => (
@@ -174,7 +175,7 @@ function PromptCard({ prompt }: { prompt: SpeakingTopic['prompts'][number] }) {
               </span>
             )}
             <div className="flex-1 min-w-0">
-              <p className="text-sm leading-relaxed">{l.de}</p>
+              <p {...DE} className="text-sm leading-relaxed">{l.de}</p>
               {showEn && <p className="text-xs text-dim leading-relaxed mt-0.5">{l.en}</p>}
             </div>
           </div>
@@ -197,7 +198,7 @@ function Redemittelbank({ groups }: { groups: Redemittel[] }) {
         className="w-full flex items-center gap-3 px-4 py-3 text-left hover:border-accent transition-colors">
         <span className="grid place-items-center w-[36px] h-[36px] rounded-md bg-panel2 text-accent flex-shrink-0"><MessagesSquare size={16} /></span>
         <span className="flex-1">
-          <span className="block text-base font-semibold">Redemittel</span>
+          <span {...DE} className="block text-base font-semibold">Redemittel</span>
           <span className="block text-2xs text-dim">
             The phrases the oral is actually built from — {groups.reduce((n, g) => n + g.phrases.length, 0)} of them, grouped by what they do.
           </span>
@@ -207,12 +208,12 @@ function Redemittelbank({ groups }: { groups: Redemittel[] }) {
         <div className="grid sm:grid-cols-2 gap-2.5 mt-2.5">
           {groups.map((g) => (
             <Card key={g.group} tone="sunken" pad="sm">
-              <Kicker tone="accent" className="block mb-2">{g.group}</Kicker>
+              <Kicker {...DE} tone="accent" className="block mb-2">{g.group}</Kicker>
               <ul className="space-y-2">
                 {g.phrases.map((p, i) => (
                   <li key={i} className="flex items-start gap-2">
                     <span className="flex-1 min-w-0">
-                      <span className="block text-sm">{p.de}</span>
+                      <span {...DE} className="block text-sm">{p.de}</span>
                       <span className="block text-2xs text-dim">{p.en}</span>
                     </span>
                   </li>
@@ -244,7 +245,7 @@ function SpeakingMarksPanel({ teil, value, onChange }: {
   return (
     <div className="mt-6">
       <div className="flex items-baseline gap-2 mb-1">
-        <h3 className="text-base font-bold">Teil {teil} bewerten</h3>
+        <h3 {...DE} className="text-base font-bold">Teil {teil} bewerten</h3>
         {done && (
           // The speaker's mark of themselves: ink, not the verdict green.
           <Chip>{scoreSpeaking(teil, value!)} / {SPEAK_MAX[teil]}</Chip>

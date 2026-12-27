@@ -87,6 +87,7 @@
   --color-panel2:  #e9e5d8;   /* sunken fills, nested rows */
   --color-card:    #ffffff;   /* the study surface — white, reserved */
   --color-line:    #d9d3c2;   /* hairlines */
+  --color-field:   #7d7768;   /* the edge of a field: 3:1, because the edge is all that says *type here* */
   --color-txt:     #16181f;   /* ink — blue-black, not grey */
   --color-dim:     #4d4f58;   /* secondary ink */
   --color-chrome:  #4a4c54;   /* secondary ink *on glass* — see `.glass-bar` */
@@ -264,6 +265,7 @@ html.dark {
   --color-panel2:  #111317;
   --color-card:    #252830;
   --color-line:    #353943;
+  --color-field:   #80859a;
   --color-txt:     #efebe0;   /* chalk */
   --color-dim:     #b0ada5;
   --color-chrome:  #c9c5bb;
@@ -358,9 +360,13 @@ html.dark .flip-face {
 
 /* The tab bar drops its labels, which is what iOS does — four German words at 19px
    collided into `WörterThemen ÜbenFortschri` with the icons overlapping them. The
-   icons keep their 44px targets and their `aria-label`s, so nothing is lost to
-   assistive tech; what goes is text that had stopped being readable anyway. */
-html[data-type='ax'] nav[aria-label='Main'] span[lang='de'] { display: none; }
+   icons keep their 44px targets and their names; what goes is text that had stopped
+   being readable anyway. **Hidden to the eye, not `display: none`** *(2026-12-26)*: this
+   said the names were safe in an `aria-label` the buttons never had, so at a large text
+   size a screen reader met five buttons called nothing. */
+html[data-type='ax'] nav[aria-label='Main'] span[lang='de'] {
+  position: absolute; clip-path: inset(50%);
+}
 html[data-type='ax'] nav[aria-label='Main'] .tab-icon { width: 26px; height: 26px; }
 
 /* A wordmark is a mark, not prose — the same argument as the touch targets. At
@@ -411,6 +417,8 @@ html[data-type='ax'] nav[aria-label='Main'] .tab-icon { width: 26px; height: 26p
 .ueben-switch button { font-size: min(0.875rem, 15px); padding-inline: min(0.875rem, 14px); }
 .session-count { font-size: min(0.6875rem, 13px); padding: min(0.125rem, 2px) min(0.5rem, 8px); gap: min(0.25rem, 4px); }
 .session-head { column-gap: min(0.625rem, 10px); }
+/* 320 px, which is also 1280 at 400% zoom: the row was 2 px too wide (WCAG 1.4.10). */
+@media (max-width: 340px) { .session-head { column-gap: 6px; } }
 .session-tools { gap: min(0.25rem, 4px); }
 /* Capped, the row still ran 14px past the phone at a 40px root and 43px at 53,
    because the column's gutters are rem and scale. So at `ax` the count goes, as the
@@ -440,16 +448,6 @@ html[data-type='ax'] .session-count { display: none; }
    off. `anywhere`, not `break-word`, so a title that is a flex item (Placement's)
    can shrink to its row. Nothing changes at rest, where every title word fits. */
 h1.display, h2.display { overflow-wrap: anywhere; }
-/* The room's title was the one page title at `text-5xl`, 120px at a 40px root.
-   Capped like the welcome's: 48px and 60px at rest, as before. */
-.room-title { font-size: min(3rem, 60px); }
-@media (min-width: 640px) { .room-title { font-size: min(3.75rem, 72px); } }
-/* The level switch is six keys in one row of a phone, so it is chrome: at a 53px
-   root *A2* measured 61px in a 32px key. */
-.level-keys { gap: min(0.25rem, 4px); padding: min(0.25rem, 4px); }
-.level-key { font-size: min(1rem, 18px); }
-/* The level's own mark on its paper, 238px at a 53px root in a 152px column. */
-.level-stamp { font-size: min(4.5rem, 96px); }
 /* Fortschritt's charts sit two to a row, and a tile's `p-4` is rem: at a 40px root
    each title had 59px, so *Reviews per day* ran 82px out of its tile. One to a row
    from `lg`, as the gender keys do. */
@@ -462,22 +460,20 @@ html[data-type='ax'] .chart-grid > * { grid-column: 1 / -1; }
 /* And a panel's own padding stops growing: at 53px it was 53px a side, and
    *scheduler* in *Was the scheduler right?* no longer fitted between. */
 .stat-panel { padding: min(1rem, 16px); }
-/* A connector's row is word · gloss · level. From `lg` the word takes its own line,
-   since *währenddessen* at a 40px root is wider than the row it shared. */
-html[data-type='lg'] .konn-row,
-html[data-type='ax'] .konn-row { flex-wrap: wrap; }
-/* Wortbau's part tiles: a tile's article and word wrap inside it before the tile
-   leaves the slot (at a 53px root *die Zeit* came to 396px of 296). */
-.wortbau-tile { gap: min(0.375rem, 6px); padding: min(0.5rem, 8px) min(0.875rem, 14px); }
-/* The exam room at a 40px root: the paper's margin was 50px a side, which left
-   *Prüfungsmodus* 215px and the page scrolled sideways on the phone. The margins
-   and the mode keys' padding stop growing, the short tests go one to a row, and
-   a mode's name hyphenates if it still cannot fit. */
-.paper-pad { padding: min(1.25rem, 20px); }
-@media (min-width: 640px) { .paper-pad { padding: min(1.75rem, 28px); } }
-.mode-key { padding: min(0.75rem, 12px) min(1rem, 16px); }
-html[data-type='lg'] .quiz-grid,
-html[data-type='ax'] .quiz-grid { grid-template-columns: minmax(0, 1fr); }
+/* Yellow on the sunken cream is about 1:1, so in light the pressed one of a set was told
+   from its neighbours by hue alone. It wears the ink edge the other keys wear (WCAG
+   1.4.11, 1.4.1). In dark the lip is black on black and the yellow does the work.
+   *(2026-12-26)* */
+.bg-key:is([aria-selected=true], [aria-current=page], [aria-pressed=true]):not(.key),
+[aria-current=page] > .bg-key {
+  box-shadow: inset 0 0 0 1.5px var(--color-lip);
+}
+
+/* Fields draw their edge in `--color-field`. A hairline separates; a field's edge is
+   the control itself (WCAG 1.4.11), and `--color-line` is about 1.3:1. Every field
+   already says `border-line`, so the swap is here and not in each of them.
+   *(2026-12-26)* */
+:is(input, textarea, select).border-line:not(:focus):not(:hover) { border-color: var(--color-field); }
 
 /* First-visit tours (components/Tour.tsx). The bubble's type is capped, not
    scaled: at a 40px root an uncapped bubble outgrew the phone and covered the very

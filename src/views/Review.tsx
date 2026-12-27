@@ -51,6 +51,7 @@ import UebenSwitch from '../components/UebenSwitch.tsx';
 import ErrorBoundary from '../components/ErrorBoundary.tsx';
 import { ALL_LEVELS } from '../types.ts';
 import type { Target, Word, CEFR } from '../types.ts';
+import { singleKeysOn } from '../store.ts';
 
 // The course's "what next" band, shown when the day is done or empty. It lives in the
 // course's chunk, so showing it fetches the course and the switch then opens at once.
@@ -508,7 +509,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
       // they turn it, and the second press grades.
       if (e.key === 'ArrowLeft') { grade(Rating.Again); return; }
       if (e.key === 'ArrowRight') { grade(Rating.Good); return; }
-      if (e.key === '1' || e.key === '2') {
+      if ((e.key === '1' || e.key === '2') && singleKeysOn()) {
         const firstSight = !!item && statusOf(item.srsId) === 'new';
         if (item?.type === 'flip' && !firstSight && !flipped) { flip(); return; }
         grade(SCALE[Number(e.key) - 1].rating);
@@ -657,7 +658,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
             came out 795px, the buttons landed at y629, and the bar starts at y646.
             Bounded here, the card gives up exactly the height the coach took. */}
         <div className="flex-1 min-h-0 flex flex-col items-center justify-center py-4 sm:py-6 px-3 sm:px-6 short:py-2"
-          role="region" aria-live="polite" aria-label="Current card">
+          data-focus-scope role="region" aria-live="polite" aria-label="Current card">
           {/* The card swap is React state, not an animation lifecycle.
               It used to be `AnimatePresence mode="wait"`, which keeps the
               outgoing card mounted until its exit *completes* and only then
@@ -1402,9 +1403,9 @@ function EmptyState({ target, scoped, onPick, onKurs }: {
         <span className="grid place-items-center w-[48px] h-[48px] rounded-full mx-auto mb-4" style={{ background: 'var(--color-green-d)' }}>
           <Check size={22} className="text-green" />
         </span>
-        <h2 className="text-xl font-bold mb-1.5">
+        <h1 className="text-xl font-bold mb-1.5">
           {scoped ? `Nothing due in ${target.name}` : 'All clear'}
-        </h2>
+        </h1>
         <p className="text-dim mb-1.5">
           {scoped
             ? 'Every card in this deck is either scheduled ahead or outside the levels you’re studying.'

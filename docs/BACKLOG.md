@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [Accessibility: what a machine could not check](#accessibility-what-a-machine-could-not-check--2026-12-26)
 - [The end of 2026: what is left, and why](#the-end-of-2026-what-is-left-and-why--2026-12-25)
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
@@ -48,7 +49,19 @@
 
 *The quoted blocks at the top are the open work, newest first; the plain sections below them are older passes, kept for their measurements.*
 
-> ## The end of 2026: what is left, and why — 2026-12-25
+> ## Accessibility: what a machine could not check — 2026-12-26
+
+The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
+
+1. **A pass with VoiceOver on an iPhone**: the feed, one session, one unit, one quiz and one exam
+   part. Listen for a card read twice (its region is live and takes focus) and for German in a
+   German voice. Then the same with TalkBack, and with NVDA on Windows. · M
+2. **Large text on a real iPhone**, at the largest accessibility size, in the exam room. · S
+3. **A person who uses a screen reader every day**, before Lexi is entered for any award. · M
+4. **PR 6's screens** (the plan, the library, the exercises) were not in this audit. Repeat it when
+   they merge. · S
+
+## The end of 2026: what is left, and why — 2026-12-25
 >
 > *Every open item below was read against the code on 2026-12-25 and built, closed, or left
 > with what it waits for. This list is the whole of it; each item's own text has the detail.*

@@ -71,6 +71,7 @@ import { useStore } from './useStore.ts';
 import { startReminderWatch } from './lib/reminder.ts';
 import { parseGateHash } from './lib/tuer.ts';
 import { inMacApp } from './lib/platform.ts';
+import { keepFocus } from './lib/keepFocus.ts';
 import { parseHash, parseWordHash, toHash, hashWrite, knownRoute, type Route, type WordsRoute } from './route.ts';
 import { GROUPS, SECTORS, BY_ID } from './data/index.ts';
 import { ID_MAP } from './data/idmap.ts';
@@ -82,6 +83,13 @@ const ALL: Target = { kind: 'all', name: 'All sectors' };
 const BACK_TO: Partial<Record<View, string>> = {
   feed: 'Wörter', words: 'Themen', kurs: 'Kurs', progress: 'Fortschritt', text: 'your text', profile: 'your profile',
 };
+/** Each page's name in the tab, the history and a screen reader's window list
+ *  *(2026-12-26)*. The feed keeps the title `index.html` gives it. */
+const TITLE: Partial<Record<View, string>> = {
+  session: 'Üben', kurs: 'Kurs', words: 'Themen', exam: 'Prüfung', progress: 'Fortschritt',
+  placement: 'Placement test', interests: 'Topics', profile: 'Profile', settings: 'Settings', text: 'Words from a text',
+};
+const FEED_TITLE = typeof document === 'undefined' ? '' : document.title;
 /** The day's queue, rebuilt from the scheduler each time it is asked for. */
 const TODAY = (): Target => ({ kind: 'custom', name: 'Today’s session', ids: buildBriefing().ids });
 
@@ -152,6 +160,12 @@ export default function App() {
   const [origin, setOrigin] = useState<View | null>(null);
 
   useEffect(() => { recordVisit(); recordSnapshot(); }, []);
+  useEffect(() => keepFocus(), []);
+  const inside = view === 'words' ? words.sector ?? words.group : undefined;
+  useEffect(() => {
+    const t = TITLE[view];
+    document.title = t ? `${inside ? `${inside} · ` : ''}${t} · Lexi` : FEED_TITLE;
+  }, [view, inside]);
 
   // ---- the bars materialise -------------------------------------------------
   // `data-scrolled` on <html>, read by `.glass-bar` in index.css.
