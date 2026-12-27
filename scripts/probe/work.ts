@@ -49,6 +49,7 @@ async function open(root: string) {
       scheduled_days: 40, reps: 6, lapses: 0, learning_steps: 0, state: 2, last_review: new Date(now - 10 * day).toISOString(),
     }]));
     localStorage.setItem('lexi.onboarded.v1', '1');
+    localStorage.setItem('lexi.hints.v1', JSON.stringify(['feed', 'session', 'themen', 'progress']));
     localStorage.setItem('lexi.placement.v1', 'B2');
     localStorage.setItem('lexi.levels.v1', JSON.stringify(['A2', 'B1', 'B2']));
     const o = indexedDB.open('lexi');
