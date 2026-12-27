@@ -11,6 +11,17 @@ it is already built.
 
 ---
 
+### 2026-12-27 · React 19.2.9 and ts-fsrs 5.4.2
+
+The two small updates Dependabot offered after the release. ts-fsrs computes every interval, so
+280,000 simulated reviews at five retention targets went through both versions first: every card and
+every recall estimate was the same. Dependabot no longer offers a major version; Motion 15 and
+Vite 8 joined BACKLOG, *Held updates*.
+
+Board: the Learning Scientist, the Registrar and the Lead Engineer.
+
+---
+
 ### 2026-12-27 · Still TypeScript, and quicker
 
 **Why.** The owner asked for Lexi to be rewritten in Rust, C++ or whatever is optimal, and
