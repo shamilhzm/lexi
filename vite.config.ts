@@ -5,6 +5,7 @@ import { rmSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { execSync } from 'node:child_process';
 import { publicCopy } from './scripts/marketing/publicCopyPlugin.ts';
+import { siteBase } from './scripts/pages/base.ts';
 import { packCards, LATE } from './src/data/pack.ts';
 
 /** Which commit this bundle was built from, and when.
@@ -132,10 +133,11 @@ const storeBuild = process.env.VITE_STORE_BUILD === '1';
 export default defineConfig({
   // GitHub Pages serves from https://<user>.github.io/lexi/ (subpath), but Vercel
   // serves from the domain root. Vercel sets VERCEL=1 at build time, so serve from
-  // '/' there and '/lexi/' everywhere else. Everything (index.html asset URLs, the
+  // '/' there and '/lexi/' everywhere else, or `LEXI_BASE` where a self-hosted copy
+  // names its own path. Everything (index.html asset URLs, the
   // service worker registration via BASE_URL) derives from this. A store build
   // takes precedence: see `storeBuild` above.
-  base: storeBuild ? './' : process.env.VERCEL ? '/' : '/lexi/',
+  base: storeBuild ? './' : siteBase(process.env),
   // `publicCopy` stamps the word counts and the public origin into index.html's
   // meta tags from the shipped data (see src/lib/publicCopy.ts).
   plugins: [react(), tailwindcss(), dropCanonicalCorpus, versionStamp, buildStamp, cardsPack, publicCopy()],

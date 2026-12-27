@@ -24,7 +24,8 @@ cd lexi && npm ci && VERCEL=1 npm run build
 
 `dist/` is the whole site. `VERCEL=1` builds it for the root of a domain
 (`https://german.example/`); nothing is sent to Vercel. Without it, the build expects to
-live under `/lexi/` (`https://example.org/lexi/`).
+live under `/lexi/` (`https://example.org/lexi/`). For any other path, name it:
+`LEXI_BASE=/german/ npm run build` builds for `https://example.org/german/`.
 
 To look at a build without a web server, run `npm run build && npm run preview` and open
 `http://localhost:4318/lexi/`.

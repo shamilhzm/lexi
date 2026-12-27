@@ -13,8 +13,8 @@
 // *golden*; `normal` carded as an adverb, so it gets no adjective de-inflection
 // and «ein normaler Tag» resolves to nothing; `quelloffene Software`, a phrase
 // carded as a noun; and three cards at levels nobody could defend. Every one of
-// them is a one-line change that nothing could make, because `corpus:relevel`
-// moves *grammar points* and `fix-authored` refuses to touch `term`, `level` or
+// them is a one-line change that nothing could make, because the old `corpus:relevel`
+// moved only *grammar points* and `fix-authored` refuses to touch `term`, `level` or
 // `pos` by design.
 //
 // ## Why this is not a field edit

@@ -24,6 +24,7 @@ import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync, rmSync
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { PUBLIC_ORIGIN } from '../../src/lib/publicCopy.ts';
+import { siteBase } from './base.ts';
 import { bare, slug } from '../../src/lib/slug.ts';
 import { transferFor, type Transfer, type TransferData } from '../../src/lib/transfer.ts';
 
@@ -38,7 +39,7 @@ export interface PageCard {
   transfer?: Transfer;
 }
 export interface Ctx {
-  /** The app's base path, as Vite builds it: `/` on Vercel, `/lexi/` elsewhere. */
+  /** The app's base path, as Vite builds it: `/` on Vercel, `/lexi/` elsewhere, or `LEXI_BASE`. */
   base: string;
   /** The settled public origin. Absent means: not indexed, no canonical, no sitemap. */
   origin?: string;
@@ -261,8 +262,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     console.log('pages: skipped (store build)');
   } else {
     const dist = process.argv[2] ?? join(ROOT, 'dist');
-    // The same rule as vite.config.ts's `base`.
-    const base = process.env.VERCEL ? '/' : '/lexi/';
+    const base = siteBase(process.env); // vite.config.ts asks the same function
     const origin = process.env.LEXI_PUBLIC_ORIGIN?.replace(/\/+$/, '') || undefined;
     const r = buildPages(dist, cards, { base, origin, redirects: readRedirects() });
     console.log(`pages: ${r.pages} written to ${join(dist, 'wort')}${r.redirects ? `, ${r.redirects} redirects` : ''}${origin ? `, indexed at ${origin}` : ', noindex (no LEXI_PUBLIC_ORIGIN)'}`);

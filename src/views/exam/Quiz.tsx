@@ -222,7 +222,7 @@ function Prompt({ item, answered }: { item: QuizItem; answered: boolean }): Reac
         {before}
         {answered
           ? <span className="swash swash-in">{key}</span>
-          : <span className="inline-block w-[3.5em] border-b-[3px] border-dim align-baseline" aria-label="Lücke" />}
+          : <span className="inline-block w-[3.5em] border-b-[3px] border-dim align-baseline" role="img" aria-label="Lücke" />}
         {after}
       </p>
     );

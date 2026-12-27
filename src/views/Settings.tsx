@@ -102,8 +102,8 @@ export default function Settings({ onExit }: { onExit: () => void }) {
     try {
       await restoreBackup(await file.text());
       location.reload(); // re-hydrate cleanly from the restored data
-    } catch (err: any) {
-      setRestoreErr(err?.message || 'Could not read that backup file.');
+    } catch (err) {
+      setRestoreErr((err instanceof Error && err.message) || 'Could not read that backup file.');
     }
   };
 

@@ -22,7 +22,8 @@ export function emptyCard(now: Date = new Date()): Card {
 // A date that cannot be read is repaired: ts-fsrs throws on it, so the card could
 // never be graded again and took the session down with it. A row whose numbers are
 // not numbers holds no schedule to keep, and throws here: every caller skips it.
-export function reviveCard(c: any): Card {
+export function reviveCard(row: unknown): Card {
+  const c = row as Card; // checked below; dates may still be strings, which `new Date` takes
   if (c.state && ![c.state, c.reps, c.stability, c.difficulty].every(Number.isFinite)) throw new Error('corrupt card');
   if (c.last_review) c.last_review = new Date(c.last_review);
   if (Number.isNaN(c.last_review?.getTime())) delete c.last_review;
