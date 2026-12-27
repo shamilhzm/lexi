@@ -11,6 +11,24 @@ it is already built.
 
 ---
 
+### 2026-12-26 · A door for contributors
+
+**Why.** The owner wants Lexi to be the open-source language app of 2027. A clean clone was
+set up as a newcomer would do it, and what got in the way was fixed or filed.
+
+- **CONTRIBUTING** opens with where to start: as a learner, as a German speaker, or with code.
+  It no longer asks for all of VISION before a typo, and it names the Node version.
+- **`docs/SELF-HOSTING.md`** is new. Both base paths were built and served through nginx with
+  the guide's own config and production's security policy, and each opened offline.
+- **Bug and idea forms, and a pull request template,** beside the two word forms.
+- **`corpus:selftest` passes again and runs in `npm test`.** It failed three of its 39 checks
+  unseen (LESSONS, *A check that CI does not run*). Four more broken commands and a stale
+  README section are in BACKLOG, *Found on a clean clone*.
+
+Board: People & Development, Community & Partnerships, the QA Lead, Legal & Licensing, the Clerk.
+
+---
+
 ### 2026-12-26 · The about page shows the app first
 
 **Why.** `/about` is the page a stranger is sent to, and it reached the app in section six. It
