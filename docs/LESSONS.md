@@ -4100,12 +4100,10 @@ sounded together. The unit tests used a fake context that was always running.
 **Rule:** schedule sound only on a running context, and drop what is late. Test the state the
 platform leaves you in, not only the one you hope for.
 
-## A script presses before a person could *(added 2026-12-27)*
+## A test faster than a person meets the guard against fast taps *(added 2026-12-27)*
 
-**Believed:** a red *a grade given just before leaving is saved* means that a grade was lost.
-**True:** in its first 280 ms a card ignores a press, so that a double tap cannot grade the next
-one (`GRADE_SETTLE_MS`). CI pressed inside that time, nothing was graded, and the journey blamed
-the storage. Pressed at once, 12 of 12 runs failed that way. Pressed after half a second, none of
-40 lost the grade.
-**Rule:** in a browser test, wait until the app shows that it took the press, and only then check
-what was kept. Otherwise a press that never counted reads as lost work.
+**Believed:** a red *a grade given just before leaving is saved* meant that a grade was lost.
+**True:** the grade was never given. A card ignores a grade in its first 280 ms on screen, on
+purpose, and the browser test sometimes pressed sooner. Which journey failed changed from run to run.
+**Rule:** when a browser test fails now and then, first check that its press did anything. Drive
+the app at a person's pace, or read the guard that refused the press.
