@@ -19,7 +19,6 @@ output.
 - [CEFR leveling (the defensible bit)](#cefr-leveling-the-defensible-bit)
 - [Extending](#extending)
 - [`voice/` — people saying the words](#voice--people-saying-the-words)
-- [`lessons.ts` — grammar lessons (`npm run corpus:lessons`)](#lessonsts--grammar-lessons-npm-run-corpuslessons)
 
 *Paths checked against `0707fbe` on 2026-12-12 (`node scripts/docs-audit.ts`).*
 
@@ -161,24 +160,3 @@ Run it after changing a pair or a clip, and leave out a pair it marks with `?`.
 
 A new level also goes into `VOICE_LEVELS` in `src/lib/voice.ts`; `voice-clips.test.ts` fails
 until the two agree.
-
-## `lessons.ts` — grammar lessons (`npm run corpus:lessons`)
-
-Authored lessons for the Journey's nodes, applied to `grammar.json` idempotently.
-Sibling to `grammar-sections.ts`: that one broke the *longest* rules into structure,
-this one fills in the *thinnest*.
-
-Two gates, and the difference between them matters:
-
-- **factual, hard reject** — every six-person paradigm is checked against
-  `src/lib/conjugate.ts`. A claimed form the engine does not produce fails.
-- **a lint** — a body stating an absolute (*always / never / only / …*) with no
-  `limit` field fails. This cannot prove a grammar claim is true; it catches the
-  *phrasing* that produced the one wrong rule this project has shipped
-  (LESSONS class 6).
-
-```
-node scripts/corpus/lessons.ts            # dry run: lint + diff
-node scripts/corpus/lessons.ts --check    # lint only, non-zero on failure
-node scripts/corpus/lessons.ts --write    # apply
-```

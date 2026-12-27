@@ -4107,3 +4107,13 @@ platform leaves you in, not only the one you hope for.
 purpose, and the browser test sometimes pressed sooner. Which journey failed changed from run to run.
 **Rule:** when a browser test fails now and then, first check that its press did anything. Drive
 the app at a person's pace, or read the guard that refused the press.
+
+## Two green branches can be red together *(added 2026-12-27)*
+
+**Believed:** three pull requests with passing checks and one line of conflict could be merged one
+after another.
+**True:** one had added a test that every file the app loads on demand is in the offline download,
+and another had added two such files. Each branch passed alone, and git saw no conflict between
+them. Merged one by one, `main` would have failed after the second, and Vercel deploys a failing
+`main` all the same.
+**Rule:** join the branches on one branch, run all of CI there, and merge that once.

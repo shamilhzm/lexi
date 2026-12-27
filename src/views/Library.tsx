@@ -81,7 +81,7 @@ export default function Library({ book, onBook, onBack }: {
                 const done = place[b.id]?.done.length ?? 0;
                 return (
                   <button key={b.id} aria-pressed={b.id === sel.id} onClick={() => setPicked(b.id)}
-                    aria-label={`${b.title}, ${b.author}`} className={`spine ${CLOTH[b.kind] ?? 'cloth-sach'}`}
+                    aria-label={`${b.title}, ${b.author}, ${done >= b.pages ? 'read' : `${b.reach[Math.max(li, 3)]} of every hundred words met`}`} className={`spine ${CLOTH[b.kind] ?? 'cloth-sach'}`}
                     style={{ height: tall(b), flexGrow: 1 + Math.min(1.2, b.pages / 220) }}>
                     <span lang="de" translate="no" className={`spine-title ${onSpine(b).length > 14 ? 'spine-long' : ''}`}>{onSpine(b)}</span>
                     {done > 0 && done < b.pages && <span aria-hidden className="ribbon" />}

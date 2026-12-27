@@ -13,7 +13,7 @@ import Button from '../components/ui/Button.tsx';
 import Chip from '../components/ui/Chip.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
 import { ALL_LEVELS } from '../types.ts';
-import type { Target } from '../types.ts';
+import type { SectorStat, Target } from '../types.ts';
 
 type Sort = 'attention' | 'size' | 'coverage';
 
@@ -34,7 +34,7 @@ export default function Decks({ initialGroup, onStudy, onMap }:
 
   const decks = useMemo(() => {
     const s = sectorStats(group ?? undefined);
-    const by: Record<Sort, (a: any, b: any) => number> = {
+    const by: Record<Sort, (a: SectorStat, b: SectorStat) => number> = {
       attention: (a, b) => (b.due - a.due) || (a.coverage - b.coverage),
       size: (a, b) => b.count - a.count,
       coverage: (a, b) => b.coverage - a.coverage,

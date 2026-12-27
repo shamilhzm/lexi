@@ -45,8 +45,6 @@ import type { Word, SectorMeta } from '../../src/types.ts';
 
 const words: Word[] = JSON.parse(readFileSync('public/data/vocab.json', 'utf8'));
 const sectors: SectorMeta[] = JSON.parse(readFileSync('public/data/sectors.json', 'utf8'));
-const grammar: Record<string, { title: string; exercises?: { prompt?: string }[] }[]> =
-  JSON.parse(readFileSync('public/data/grammar.json', 'utf8'));
 
 const argv = process.argv.slice(2);
 const arg = (k: string) => { const i = argv.indexOf(k); return i >= 0 ? argv[i + 1] : null; };
@@ -306,35 +304,6 @@ for (const w of scope) {
         add('warn', 'participle-adjective-pair', w, `${w.term} → ${c.partizip} (also an adjective card)`);
       }
     } catch { /* an unreliable verb has no participle worth comparing */ }
-  }
-}
-
-// ---- a grammar point that is mostly one generated template ------------------
-//
-// Not a card check, so it runs outside the loop and reports against the point id.
-//
-// `corpus:genex` derives exercises from the corpus, which is right for facts — a
-// gender is a fact — and produces a conjugation table when pointed at a tense. The
-// shape `er ___ festlegen. (Konjunktiv II)` is correct and teaches nothing a
-// learner did not get from the first one. Measured 2026-08-25: **968 items across
-// 10 points**, and four of those points held 6 authored items against 150
-// generated. `GrammarDrill` spends authored first and caps a sitting at 25, so it
-// is a supply problem rather than an ordering one — 19 of every 25 items in a
-// sitting on Konjunktiv II were table-filling.
-//
-// Six points gained 32 authored items that day, so this number is expected to have
-// moved. That is the point of counting it here rather than writing it down.
-const GENERATED_TENSE = /^(ich|du|er|sie|es|wir|ihr|sie \(Pl\.\))\s+___\s+\S+\.\s*\([^)]+\)\s*$/i;
-for (const [level, points] of Object.entries(grammar)) {
-  if (onlyLevel && level !== onlyLevel) continue;
-  for (const point of points) {
-    const ex = point.exercises ?? [];
-    if (ex.length < 8) continue;
-    const gen = ex.filter((e) => GENERATED_TENSE.test((e.prompt ?? '').trim())).length;
-    if (gen / ex.length > 0.5) {
-      addRaw('warn', 'generated-tense-share', `gram:${level}:${point.title}`,
-        `${gen} of ${ex.length} are the "person ___ verb. (tag)" template — ${ex.length - gen} authored`);
-    }
   }
 }
 

@@ -414,7 +414,7 @@ function adoptLeftovers() {
     if (raw === null) return null;
     try { return JSON.parse(raw) as T; } catch { return null; }
   };
-  const cards = stored<Record<string, any>>(CARDS_KEY);
+  const cards = stored<Record<string, unknown>>(CARDS_KEY);
   if (cards && typeof cards === 'object' && !Array.isArray(cards)) {
     leftovers.add(CARDS_KEY);
     for (const [was, row] of Object.entries(cards)) {
@@ -442,7 +442,7 @@ export async function hydrate(): Promise<void> {
   // Asked first: `open()` is memoised, so the reads below reuse this connection.
   localOnly = !(await idbReady());
   const [cards, m, att, vis] = await Promise.all([
-    loadKV<Record<string, any>>(CARDS_KEY, {}),
+    loadKV<Record<string, unknown>>(CARDS_KEY, {}),
     loadKV<MissEvent[]>(MISS_KEY, []),
     loadKV<AttemptEvent[]>(ATTEMPT_KEY, []),
     loadKV<string[]>(VISITS_KEY, []),
@@ -2664,12 +2664,19 @@ export async function exportBackup(): Promise<string> {
  *  caller should reload the app so it re-hydrates cleanly. Throws on a bad file. */
 const NOT_A_BACKUP = 'That doesn’t look like a Lexi backup file. Nothing was changed.';
 
+/** A backup's outside is checked; what each part holds is checked where it is read. */
+interface Backup {
+  cards: Record<string, unknown>;
+  misses?: unknown; visits?: unknown; attempts?: unknown; ledger?: unknown;
+  settings?: Record<string, unknown>;
+}
+
 /** Parse and check a backup before anything is written. Every backup Lexi has
  *  ever exported carries `app: 'lexi'` and `v: 1`; a Trello export, a photo or
  *  an empty `{"cards":{}}` used to be accepted and wiped the learner's history,
  *  and a broken file showed the parser's own message (2026-11-20). */
-function parseBackup(json: string): any {
-  let d: any;
+function parseBackup(json: string): Backup {
+  let d: Backup & { app?: unknown; v?: unknown };
   try { d = JSON.parse(json); } catch { throw new Error(NOT_A_BACKUP); }
   const plain = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x);
   if (!plain(d) || d.app !== 'lexi' || !plain(d.cards)) throw new Error(NOT_A_BACKUP);
@@ -2739,7 +2746,7 @@ export async function importData(json: string): Promise<void> {
   }
   // The ledger is its own store, so it is not in that transaction. Its failure
   // leaves the restored schedule intact, which is what a learner needs first.
-  if (Array.isArray(d.ledger)) { try { await replaceLedger(d.ledger); } catch { /* the schedule landed */ } }
+  if (Array.isArray(d.ledger)) { try { await replaceLedger(d.ledger as ReviewEvent[]); } catch { /* the schedule landed */ } }
   // Two settings are cached in module-level variables that were initialised the
   // moment this file was first imported — long before a restore writes over the
   // keys they came from. Without this the restored **CEFR filter** and **muted

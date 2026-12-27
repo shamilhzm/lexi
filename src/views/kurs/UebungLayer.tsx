@@ -231,7 +231,7 @@ function Prompt({ item, answer }: { item: Item; answer: Answer | null }): ReactN
       {note(before)}
       {answer
         ? <>{!answer.ok && <><span className="pen text-lg">{answer.said}</span>{' '}</>}<span className="swash swash-in">{answer.ok ? answer.spelling ?? answer.said : key}</span></>
-        : <span className="gap" aria-label="Lücke">&nbsp;</span>}
+        : <span className="gap" role="img" aria-label="Lücke">&nbsp;</span>}
       {note(after)}
     </p>
   );

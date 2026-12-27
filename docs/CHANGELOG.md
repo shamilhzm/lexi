@@ -11,6 +11,32 @@ it is already built.
 
 ---
 
+### 2026-12-27 · One release for the year, and its loose ends
+
+**Why.** The owner: deploy everything, "wrap everything up, no loose ends". The year-one work
+(entries of 2026-12-25), the reactions and the word ranks went live together as `340b802`.
+
+- **Before it went out,** a learner's saved state from the build then live was opened in the new one: every
+  schedule came through unchanged.
+- **The year-one screens were audited** for WCAG 2.2 AA. A gap in a sheet or a quiz now has a name
+  that a screen reader may read, and a book's spine says how many of its words are met.
+- **A self-hosted copy lives under any path:** `LEXI_BASE=/german/`. The app and the word pages
+  ask one function (`scripts/pages/base.ts`), so they cannot disagree.
+- **The dead corpus commands went.** `corpus:audit` no longer reads the deleted grammar file and
+  `corpus:casefix` ends cleanly on the retired ids. `corpus:relevel`, which moved only grammar
+  points, `corpus:onboarding` and the README's section on `lessons.ts` are gone.
+- **No `any` is left** in the store, the scheduler or the views. An old backup still restores.
+- **Dependencies:** the small updates are in. React 19.3, Tailwind 4.3.5, ts-fsrs 6 and
+  ESLint 10 are held, with
+  the reason for each in BACKLOG, *Held updates*.
+- **Checked** in Chromium only. Not seen on an iPhone.
+
+Board: the Site Reliability Lead, the Registrar, the Lead Engineer, the QA Lead, the Inclusion
+Lead, the Corpus Engineer and the Clerk. The Registrar's concern, that a new scheduler version
+moves every interval, is why ts-fsrs 6 is held.
+
+---
+
 ### 2026-12-27 · The paper answers: reactions across the app
 
 **Why.** The owner: Duolingo "uses way more animation than we do … it needs to all feel

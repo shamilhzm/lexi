@@ -10,6 +10,17 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    # Held on purpose; docs/BACKLOG.md, *Held updates*, says what each waits for.
+    ignore:
+      - { dependency-name: ts-fsrs, update-types: ['version-update:semver-major'] }
+      - { dependency-name: eslint, update-types: ['version-update:semver-major'] }
+      - { dependency-name: '@eslint/js', update-types: ['version-update:semver-major'] }
+      - { dependency-name: '@tailwindcss/vite', versions: ['>=4.3.2'] }
+      - { dependency-name: playwright }
+      - { dependency-name: react, versions: ['>=19.3'] }
+      - { dependency-name: react-dom, versions: ['>=19.3'] }
+      - { dependency-name: '@types/react', versions: ['>=19.3'] }
+      - { dependency-name: '@types/react-dom', versions: ['>=19.3'] }
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }

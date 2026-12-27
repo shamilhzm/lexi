@@ -4,7 +4,7 @@
 
 - [Accessibility: what a machine could not check](#accessibility-what-a-machine-could-not-check--2026-12-26)
 - [The end of 2026: what is left, and why](#the-end-of-2026-what-is-left-and-why--2026-12-25)
-- [Found on a clean clone — 2026-12-26](#found-on-a-clean-clone--2026-12-26)
+- [Held updates — 2026-12-27](#held-updates--2026-12-27)
 - [A year to C2 — open work](#a-year-to-c2--open-work-2026-12-25)
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
@@ -60,8 +60,9 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
    German voice. Then the same with TalkBack, and with NVDA on Windows. · M
 2. **Large text on a real iPhone**, at the largest accessibility size, in the exam room. · S
 3. **A person who uses a screen reader every day**, before Lexi is entered for any award. · M
-4. **PR 6's screens** (the plan, the library, the exercises) were not in this audit. Repeat it when
-   they merge. · S
+4. ✅ *Done 2026-12-27:* **the year-one screens** (the plan, the library, a book, a practice sheet),
+   in light, in dark and at a 32 px root on 320 px. Two faults, both fixed: the gap in a sheet and in
+   a quiz had a name no screen reader may use, and a book's spine did not say its number.
 
 ## The end of 2026: what is left, and why — 2026-12-25
 >
@@ -85,7 +86,8 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 > 7. **Smaller, open:** *Separable or not* (chats, 3); the last 13 reflexive examples the gate
 >    would refuse (A2 run, 4); near-twin examples; a topic's words across days (Die Welt heute, 5);
 >    false friends and compounds (web first, 4); the German Commons miner.
-> 8. **The iPhone.** Nothing on this branch was seen on the simulator, and neither was PR 8. · S · 📱
+> 8. **The iPhone.** Nothing released from 2026-12-25 to 2026-12-27 was seen on the simulator: the year-one
+>    screens, the reactions and Gans, the sounds, the first session. · S · 📱
 >    With them, from 2026-12-26: install it, close it after one visit, and open every tab in
 >    flight mode.
 > 9. **The first session on a real phone** (2026-12-26): the welcome's *Find your level*, the
@@ -96,19 +98,21 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 >
 > ---
 >
-> ## Found on a clean clone — 2026-12-26
+> ## Held updates — 2026-12-27
 >
-> *Every `corpus:*` command that runs without a download was run on a fresh clone. These stop
-> on something the repository itself lacks. Each suits a first contribution.*
+> *Dependabot skips these on purpose (`.github/dependabot.yml`). Take one up as its own change, then
+> delete its line there.*
 >
-> 1. **`corpus:audit` stops at once.** It reads `grammar.json`, which went with the grammar
->    syllabus. Drop that read and the `generated-tense-share` check that uses it. · XS
-> 2. **`corpus:relevel` reads the same file,** and moved only grammar points. Retire the script
->    and its `package.json` line, or say why it stays. · XS
-> 3. **`corpus:onboarding` names a script that is gone.** · XS
-> 4. **`scripts/corpus/README.md` still documents `corpus:lessons`,** gone too. · XS
-> 5. **`corpus:casefix`'s dry run ends in an error.** Its last check refuses the retired `gex:*`
->    rows of the id map, which are kept on purpose. · S
+> 1. **React 19.3.** With it the entry chunk is 288.7 KB against a ceiling of 285. Lexi uses nothing new in
+>    it. Make room in the entry first. · S
+> 2. **ts-fsrs 6.** It renames what `srs.ts` calls (`get_retrievability`), and it computes every interval
+>    a learner has. Before it lands, replay a real review history through both versions and compare the
+>    dates. The Learning Scientist and the Registrar decide. · M
+> 3. **ESLint 10.** `eslint` and `@eslint/js` have to move together, and `eslint-plugin-jsx-a11y` has to
+>    support 10 first. · S
+> 4. **Tailwind 4.3.5** writes a slightly larger boot stylesheet, and that one has almost nothing left
+>    of its 16 KB. Move a lazy screen's rules out of it first. · S
+> 5. **Playwright** stays pinned, so that the cloud machines' own Chromium keeps matching it. · XS
 >
 > ---
 >
