@@ -1242,8 +1242,8 @@ returns, as films"). Stamps and ranks remain undecided and unbuilt.*
 whose footprints are German quotation marks (*Gänsefüßchen*) and whose name is a cognate
 pair with *goose* ([design/mascot/README.md](../design/mascot/README.md)). She replaces
 TRAILS' Dackel. She lives on the public about page (`/about`) and its link preview.
-**Inside the app she is still undecided.** Until it is decided, the panel's answer holds:
-at milestones, and nowhere else. She keeps the Dackel's refusals: she never guilt-trips,
+**Inside the app she appears at finishes, and nowhere else** *(the owner's ruling,
+2026-12-27)*: a session done, a unit's test passed, a level found. She keeps the Dackel's refusals: she never guilt-trips,
 never mourns a streak, never grades, and never says more than a check proved.
 
 

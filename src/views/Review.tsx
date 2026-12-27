@@ -15,6 +15,7 @@ import { ArrowLeft, Check, X, Undo2, SkipForward, Flag, Share2, ClipboardList } 
 import { shareProgress } from '../lib/sharecard.ts';
 import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday, introducedToday } from '../store.ts';
 import { haptic, fmt } from '../lib/ui.ts';
+import { throwSnips } from '../lib/lively.ts';
 import { playTone, wakeSound } from '../lib/sound.ts';
 import { buildMixedSession, loadSession, saveSession, withRetry, secondShowingsAhead, easiestAhead, broughtForward, SESSION_CEILING, type SessionItem } from '../session.ts';
 import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
@@ -432,6 +433,10 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
     setNewLearned((n) => n + dNew);
     setRetrieved((r) => r + dRetr);
     setRetrievedOk((r) => r + dRetrOk);
+    // A word recalled throws snips from the card's edge, with the bell. One just met was
+    // shown, not recalled, so it only moves the bar.
+    const card = dRetrOk ? stageEnd.current?.parentElement : null;
+    if (card) throwSnips(card, { n: 20, reach: 100 });
     setFlipped(false);
     setI((n) => n + 1);
   }, [item, i, queue, built]);
@@ -634,7 +639,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
         <div className="mx-3 sm:mx-5 h-1 rounded-full bg-panel2" role="progressbar" aria-label="Session progress"
           aria-valuenow={i} aria-valuemin={0} aria-valuemax={length}
           aria-valuetext={`${i} of ${length} done`}>
-          <div className="relative h-full rounded-full bg-txt transition-[width] duration-300" style={{ width: `${(i / length) * 100}%` }}>
+          <div className="relative h-full rounded-full bg-txt bar-spring transition-[width] duration-300" style={{ width: `${(i / length) * 100}%` }}>
             {/* The cursor rides the tip of the bar — it writes your session. */}
             {i > 0 && <span aria-hidden key={ack?.n ?? 0} className={ack?.ok ? 'tip tip-hit' : 'tip'} />}
           </div>
@@ -1029,7 +1034,7 @@ function Acknowledgement({ ack }: { ack: { n: number; ok: boolean; interval?: st
   return (
     <span key={ack.n}
       className={`ack-in inline-flex items-center gap-1.5 text-2xs font-mono ${ack.ok ? 'text-green' : 'text-dim'}`}>
-      {ack.ok ? <Check size={11} /> : <X size={11} />}
+      {ack.ok ? <Check size={11} className="written" /> : <X size={11} />}
       {ack.interval ? `back in ${ack.interval}` : ack.ok ? 'right' : 'not yet'}
       {ack.comeback != null && (
         <span className="text-green">· missed {ack.comeback}× before</span>

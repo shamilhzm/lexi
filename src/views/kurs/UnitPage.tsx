@@ -188,12 +188,12 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
         <span className="text-dim">{lessons.length} lessons · {words.length} words · {pct}% known · about {hours(unitMinutes(unit))}</span>
       </p>
       <div className="h-1.5 rounded-full bg-panel2 mt-2 overflow-hidden" aria-hidden>
-        <div className="h-full bg-green" style={{ width: `${pct}%` }} />
+        <div className="h-full bg-green fill-in" style={{ width: `${pct}%` }} />
       </div>
 
       {step && (
         <button onClick={() => start(step)}
-          className="tap-44 mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
+          className="tap-44 mt-5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key gleam text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
           {/* Wraps rather than truncates, as Kurs's *Weiter* does (2026-11-30). */}
           {stepIcon} <span lang="de" translate="no" className="text-balance leading-tight">{stepLabel}</span>
         </button>
@@ -281,7 +281,7 @@ function Part({ icon, done, label, title, line, onClick }: {
     <li>
       <button onClick={onClick} className="w-full px-3 sm:px-5 py-3.5 flex items-center gap-3.5 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
         <span className={`grid place-items-center w-[40px] h-[40px] rounded-full flex-shrink-0 border-[1.5px] ${done ? 'border-green text-green' : 'border-line text-accent'}`} aria-hidden>
-          {done ? <Check size={16} /> : icon}
+          {done ? <Check size={16} className="written" /> : icon}
         </span>
         <span className="flex-1 min-w-0">
           <span className="block text-2xs font-semibold uppercase tracking-widest text-dim">{label}</span>
@@ -306,10 +306,10 @@ function LessonRow({ lesson, open, next, onToggle, onStudy }: {
     <li className={next ? 'bg-[color-mix(in_srgb,var(--color-accent)_7%,transparent)]' : ''}>
       <div className="px-3 sm:px-5 py-3 flex items-center gap-3">
         {/* The lesson's number in a ring that fills as its words become known. */}
-        <span className="relative grid place-items-center w-[40px] h-[40px] flex-shrink-0" aria-hidden>
+        <span className={`relative grid place-items-center w-[40px] h-[40px] flex-shrink-0${next ? ' beckon' : ''}`} aria-hidden>
           <svg viewBox="0 0 40 40" className="absolute inset-0 -rotate-90">
             <circle cx="20" cy="20" r="17" fill="none" stroke="var(--color-line)" strokeWidth="3" />
-            <circle cx="20" cy="20" r="17" fill="none" stroke="var(--color-green)" strokeWidth="3"
+            <circle className="ring-fill" cx="20" cy="20" r="17" fill="none" stroke="var(--color-green)" strokeWidth="3"
               strokeDasharray={`${(2 * Math.PI * 17 * k).toFixed(1)} 200`} strokeLinecap="round" />
           </svg>
           {k >= 0.999 ? <Check size={14} className="text-green" /> : <span className="font-mono text-xs font-bold">{lesson.n}</span>}

@@ -8,6 +8,8 @@ import { applyTheme, watchSystemTheme } from './theme.ts';
 import { shouldReloadForChunk } from './lib/chunkReload.ts';
 import { dropRefParam } from './lib/ref.ts';
 import { parseGateHash } from './lib/tuer.ts';
+import { loadLively } from './lib/lively.ts';
+import { loadGans } from './components/Gans.tsx';
 
 // The splash watchdog in `index.html` stands down the moment this module runs.
 // From here on the boot has its own budgets (below) and its own error screen; the
@@ -189,3 +191,8 @@ if (typeof window !== 'undefined' && import.meta.env.PROD) {
 // Nothing on the feed uses the matcher, so the common session does not have to wait
 // for this; the matcher rebuilds itself when it lands.
 afterFirstWord(() => { void import('./lib/inflections.ts').then((m) => m.loadInflections()); });
+
+// The reactions and the goose, after the first word: every page is right without them
+// (DESIGN §7). Both now rather than when first needed, so a session finished offline, or
+// after a deploy has renamed the files, still gets its finish.
+afterFirstWord(() => { void loadLively(); void loadGans(); });

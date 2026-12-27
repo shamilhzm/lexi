@@ -21,6 +21,8 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import { ArrowRight, Bookmark, Check, GraduationCap, RotateCcw, X } from 'lucide-react';
 import Card from '../../components/ui/Card.tsx';
 import Button from '../../components/ui/Button.tsx';
+import Gans from '../../components/Gans.tsx';
+import Snips from '../../components/Snips.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { Band } from '../../components/ui/Band.tsx';
 import { haptic, markColor } from '../../lib/ui.ts';
@@ -137,7 +139,7 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
           const style = gender && !isMiss && !faded
             ? { background: markColor(o), color: 'var(--color-mark-ink)' } : undefined;
           return (
-            <button key={`${o}-${n}`} onClick={() => choose(n)} disabled={answered}
+            <button key={`${o}-${n}`} onClick={() => choose(n)} disabled={answered} data-verdict={isKey ? 'right' : isMiss ? 'wrong' : undefined}
               style={style} lang={item.kind === 'de-en' ? undefined : 'de'} translate={item.kind === 'de-en' ? undefined : 'no'}
               className={`tap-44 relative w-full rounded-md border-2 px-4 py-3 text-base transition-[opacity,border-color,background-color] duration-200
                 disabled:pointer-events-none
@@ -151,6 +153,7 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
                   <kbd className="hidden sm:grid place-items-center w-[1.8em] h-[1.8em] rounded border border-line font-mono text-2xs text-dim flex-shrink-0">{n + 1}</kbd>
                 )}
                 {isKey && <Check size={16} className="flex-shrink-0" />}
+                {isKey && picked === n && <Snips pen={gender ? markColor(o) : undefined} />}
                 {isMiss && <X size={16} className="flex-shrink-0 text-red-txt" />}
                 <span className={`min-w-0 ${isMiss ? 'line-through decoration-red decoration-2' : ''}`}>{o}</span>
               </span>
@@ -191,7 +194,7 @@ function Tally({ total, marks, at }: { total: number; marks: boolean[]; at: numb
     <div className="flex gap-1" role="img" aria-label={`${marks.filter(Boolean).length} of ${marks.length} right so far, question ${Math.min(at + 1, total)} of ${total}`}>
       {Array.from({ length: total }, (_, k) => (
         <span key={k}
-          className={`h-1.5 flex-1 rounded-full transition-colors duration-300 ${
+          className={`h-1.5 flex-1 rounded-full transition-colors duration-300 ${k === marks.length - 1 ? 'tally-in ' : ''}${
             marks[k] === true ? 'bg-green' : marks[k] === false ? 'bg-red'
               : k === at ? 'bg-key' : 'bg-panel2'}`} />
       ))}
@@ -287,8 +290,12 @@ function Result({ preset, correct, total, wrong, onExit, onRetry, onNew, onPract
         </p>
         {/* 60% is the bar both big certificates set, so a quiz reports against the
             same line rather than inventing a friendlier one. */}
-        <span role="status" {...DE} className={`stamp stamp-in text-lg ${passed ? 'text-green' : 'text-red-txt'}`}>
-          {passed ? 'Bestanden' : 'Noch nicht'}
+        <span className="flex items-end gap-1 flex-shrink-0">
+          {passed && <Gans size={72} />}
+          <span role="status" {...DE} className={`stamp stamp-in text-lg ${passed ? 'text-green' : 'text-red-txt'}`}>
+            {passed ? 'Bestanden' : 'Noch nicht'}
+            {passed && <Snips delay={270} n={40} reach={150} />}
+          </span>
         </span>
       </div>
       <p className="text-xs text-dim mb-6">

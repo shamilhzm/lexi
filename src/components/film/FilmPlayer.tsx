@@ -27,7 +27,8 @@ import { GenderTerm, InkedArticle, fitStyle } from '../Reveal.tsx';
 import { cardByTerm, filmTerms } from '../../data/course.ts';
 import { loadDetailFor } from '../../data/detail.ts';
 import { countEnding, suffixMatch, suffixPairs } from '../../films/measure.ts';
-import { genderColor, haptic } from '../../lib/ui.ts';
+import { genderColor, haptic, markColor } from '../../lib/ui.ts';
+import Snips from '../Snips.tsx';
 import { chime } from '../../lib/sound.ts';
 import { shownTerm } from '../../lib/focus.ts';
 import { falseFriend, trapOptions } from '../../lib/falseFriends.ts';
@@ -310,12 +311,13 @@ function GenderBeat({ term, line, picked, onPick }: { term: string; line: string
         {ARTICLES.map((g, k) => {
           const state = picked === undefined ? 'idle' : k === right ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
-            <button key={g} disabled={picked !== undefined}
+            <button key={g} disabled={picked !== undefined} data-verdict={state === 'idle' ? undefined : state}
               onClick={() => { onPick(k); haptic(k === right ? 'grade' : 'wrong'); chime(k === right); }}
               className={`key rounded-key py-3 font-bold text-xl ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}
               style={state === 'idle' ? { color: genderColor(g) } : undefined}>
               {g}
+              {state === 'right' && picked === k && <Snips pen={markColor(g)} />}
             </button>
           );
         })}
@@ -333,12 +335,13 @@ function ChoiceBeat({ beat, picked, onPick }: { beat: Extract<Beat, { kind: 'cho
         {beat.options.map((o, k) => {
           const state = picked === undefined ? 'idle' : k === beat.answer ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
-            <button key={o} disabled={picked !== undefined}
+            <button key={o} disabled={picked !== undefined} data-verdict={state === 'idle' ? undefined : state}
               onClick={() => { onPick(k); haptic(k === beat.answer ? 'grade' : 'wrong'); chime(k === beat.answer); }}
               className={`key rounded-key py-3 px-5 text-base text-left ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}>
               {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
               {state === 'wrong' && <X size={14} className="inline -mt-0.5 mr-1.5" />}
+              {state === 'right' && picked === k && <Snips />}
               <span lang="de" translate="no">{o}</span>
             </button>
           );
@@ -644,12 +647,13 @@ function TrapBeat({ term, picked, onPick }: { term: string; picked?: number; onP
         {q.options.map((o, k) => {
           const state = picked === undefined ? 'idle' : k === q.answer ? 'right' : k === picked ? 'wrong' : 'idle';
           return (
-            <button key={o} disabled={picked !== undefined}
+            <button key={o} disabled={picked !== undefined} data-verdict={state === 'idle' ? undefined : state}
               onClick={() => { onPick(k); haptic(k === q.answer ? 'grade' : 'wrong'); chime(k === q.answer); }}
               className={`key rounded-key py-3 px-5 text-base text-left ${state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt' : 'bg-card'}`}>
               {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
               {state === 'wrong' && <X size={14} className="inline -mt-0.5 mr-1.5" />}
+              {state === 'right' && picked === k && <Snips />}
               {o}
             </button>
           );

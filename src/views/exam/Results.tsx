@@ -18,6 +18,7 @@
 import { DE } from '../../lib/german.ts';
 import { AlertTriangle, ArrowRight, Check, VolumeX, X } from 'lucide-react';
 import Card from '../../components/ui/Card.tsx';
+import Snips from '../../components/Snips.tsx';
 import Button from '../../components/ui/Button.tsx';
 import Chip from '../../components/ui/Chip.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
@@ -86,6 +87,7 @@ export default function Results({ paper, result, onReview }: {
         <p role="status" {...DE} className={`stamp stamp-in text-lg sm:text-xl flex-shrink-0 mt-1 ${
           result.provisional ? 'text-accent' : result.passed ? 'text-green' : 'text-red'}`}>
           {verdict}
+          {!result.provisional && result.passed && <Snips delay={270} n={40} reach={160} />}
           {!result.provisional && result.passed && <span className="block text-2xs tracking-widest mt-0.5">{result.note}</span>}
         </p>
       </div>
