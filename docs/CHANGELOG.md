@@ -42,7 +42,9 @@ Board: the Head of German, the Lexicographer, the Assessment Lead, the Head of C
 
 The two small updates Dependabot offered after the release. ts-fsrs computes every interval, so
 280,000 simulated reviews at five retention targets went through both versions first: every card and
-every recall estimate was the same. Dependabot no longer offers a major version; Motion 15 and
+every recall estimate was the same. Motion 12.43 and
+lucide-react 0.577 followed the same day: seven icons, the bookmark among them, have slightly rounder
+corners. Dependabot no longer offers a major version; Motion 15 and
 Vite 8 joined BACKLOG, *Held updates*.
 
 Board: the Learning Scientist, the Registrar and the Lead Engineer.
