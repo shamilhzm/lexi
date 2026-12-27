@@ -11,6 +11,33 @@ it is already built.
 
 ---
 
+### 2026-12-27 · Read again, as a German proofreader would
+
+**Why.** The owner: "act like german speaker". Claude read the meanings and examples of the 243
+words added on 2026-12-26, the 587 practice items and all 66 chapters of the story, asking of
+each line whether a German would write it. **It is still Claude's reading.** No German speaker
+has read any of the three, and the issue that asks for one stays open.
+
+- **Nine example sentences.** *Der Hengst lässt niemanden reiten* said that the horse forbids
+  riding; it is *lässt sich von niemandem reiten*. The rest were stiff, or a translation that
+  missed the sense (`batches/2026-12-27-proofread.json`).
+- **Twelve practice items.** Three had a second right answer that was marked wrong: *am längsten*
+  without a comparison in the prompt, *viel erfahren* for *viel Erfahrung*, and *Es macht den
+  Anschein*, which is said in the south-west and in Switzerland. Four refused a right order,
+  *Morgen um neun macht das Geschäft auf* among them. The others got a clearer prompt.
+- **The story, in 51 lines**, four of them only in the English. Grammar (*ein Darlehen nehmen* without *auf*), words no German
+  uses there (*Zusammen oder separat?* is *getrennt*, *ein Tuch* is *ein Kopftuch*, *eine
+  Entzündung der Lunge* is *eine Lungenentzündung*), spelling (*hierhergezogen*), and slips of
+  fact: 36 instalments of 81 euros came to more than the price *ganz ohne Zinsen*, and Dr.
+  Kessler was a man in one chapter and a woman in the rest.
+- **Left as they are:** *Antragformular* stays refused. It has 339 hits in the DWDS corpora
+  against 50,093 for *Antragsformular*, and no dictionary entry there. *Geld verbrauchen*, *der
+  Zins ist hoch* and *lebenslang* read a little stiff, but each is a word its chapter teaches.
+
+Board: the Head of German, the Lexicographer, the Assessment Lead, the Head of Curriculum.
+
+---
+
 ### 2026-12-27 · Still TypeScript, and quicker
 
 **Why.** The owner asked for Lexi to be rewritten in Rust, C++ or whatever is optimal, and

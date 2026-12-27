@@ -8,7 +8,7 @@ t Zum ___ (arbeiten) brauche ich Ruhe. | Arbeiten | _zum_ and a verb: for doing 
 t Die ___ (entwickeln) neuer Produkte dauert Jahre. | Entwicklung | _entwickeln_ loses an _e_: _die Entwicklung_.
 w Ihr ___ in der Firma begann vor zwei Jahren. (from _aufsteigen_) | Aufsteigung / *Aufstieg / Aufsteig | Strong verbs often make a short _der_ noun.
 w Der ___ von 50 Stellen hat viele überrascht. (from _abbauen_) | *Abbau / Abbauung / Abbauer | _der Abbau_: cuts.
-t Nach ihrer ___ (kündigen) suchte sie lange. | Kündigung | _kündigen, die Kündigung_.
+t Nach ihrer ___ (kündigen) suchte sie lange eine neue Stelle. | Kündigung | _kündigen, die Kündigung_.
 o Working at home saves a lot of time. | das Arbeiten zu Hause / spart / viel Zeit. || viel Zeit / spart / das Arbeiten zu Hause | The whole phrase is the subject, so it counts as one element.
 == b2-wissenschaft
 # _-tät, -ion_ and _-ik_ are nearly always _die_, _-ment_ and _-um_ mostly _das_. _-ismus_ is always _der_.

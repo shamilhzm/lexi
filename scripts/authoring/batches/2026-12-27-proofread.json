@@ -1,0 +1,101 @@
+[
+ {
+  "id": "voc:B2:der Hengst",
+  "at": 0,
+  "siblings": 2,
+  "expect": {
+   "de": "Der schwarze Hengst lässt niemanden reiten.",
+   "en": "The black stallion lets no one ride him."
+  },
+  "de": "Der schwarze Hengst lässt sich von niemandem reiten.",
+  "en": "The black stallion lets no one ride him."
+ },
+ {
+  "id": "voc:B2:das Insulin",
+  "at": 1,
+  "siblings": 2,
+  "expect": {
+   "de": "Das Insulin muss im Kühlschrank liegen.",
+   "en": "The insulin has to be kept in the fridge."
+  },
+  "de": "Das Insulin gehört in den Kühlschrank.",
+  "en": "Insulin belongs in the fridge."
+ },
+ {
+  "id": "voc:B2:die Geometrie",
+  "at": 0,
+  "siblings": 2,
+  "expect": {
+   "de": "In Geometrie lernen wir gerade den Kreis.",
+   "en": "In geometry we're just learning about the circle."
+  },
+  "de": "In Geometrie nehmen wir gerade den Kreis durch.",
+  "en": "In geometry we're doing circles at the moment."
+ },
+ {
+  "id": "voc:B1:die Rechtschreibung",
+  "at": 0,
+  "siblings": 2,
+  "expect": {
+   "de": "In dem Brief sind Fehler in der Rechtschreibung.",
+   "en": "There are spelling mistakes in the letter."
+  },
+  "de": "Achten Sie in der Bewerbung auf die Rechtschreibung!",
+  "en": "Watch your spelling in the application!"
+ },
+ {
+  "id": "voc:B2:ahnungslos",
+  "at": 0,
+  "siblings": 2,
+  "expect": {
+   "de": "Er war ahnungslos und öffnete die Tür.",
+   "en": "He was unsuspecting and opened the door."
+  },
+  "de": "Ahnungslos öffnete er die Tür.",
+  "en": "Suspecting nothing, he opened the door."
+ },
+ {
+  "id": "voc:C1:das Temperament",
+  "at": 0,
+  "siblings": 2,
+  "expect": {
+   "de": "Die beiden Schwestern haben ein sehr verschiedenes Temperament.",
+   "en": "The two sisters have very different temperaments."
+  },
+  "de": "Die beiden Schwestern haben ganz unterschiedliche Temperamente.",
+  "en": "The two sisters have very different temperaments."
+ },
+ {
+  "id": "voc:C1:die Ritze",
+  "at": 0,
+  "siblings": 2,
+  "expect": {
+   "de": "Der Wind kommt durch die Ritzen im Fenster.",
+   "en": "The wind comes through the cracks in the window."
+  },
+  "de": "Der Wind pfeift durch die Ritzen im Fensterrahmen.",
+  "en": "The wind is whistling through the cracks in the window frame."
+ },
+ {
+  "id": "voc:B1:nachmachen",
+  "at": 1,
+  "siblings": 2,
+  "expect": {
+   "de": "Diese Übung kann jeder zu Hause nachmachen.",
+   "en": "Anyone can copy this exercise at home."
+  },
+  "de": "Diese Übung kann jeder zu Hause nachmachen.",
+  "en": "Anyone can try this exercise at home."
+ },
+ {
+  "id": "voc:C1:erahnen",
+  "at": 1,
+  "siblings": 2,
+  "expect": {
+   "de": "Niemand erahnte, wie krank sie war.",
+   "en": "Nobody sensed how ill she was."
+  },
+  "de": "Niemand konnte erahnen, wie krank sie war.",
+  "en": "Nobody could have guessed how ill she was."
+ }
+]
