@@ -417,7 +417,11 @@ export function buildMixedSession(target: Target, teachOnly = false): SessionIte
     ? new Set(wordsFor({ kind: 'all', name: 'All sectors' }).map((w) => w.id))
     : new Set(wordsFor(target).map((w) => w.id));
   let orphanBudget = MAX_ORPHANS;
-  for (const rawId of dueGymIds()) {
+  // **Longest owed first** *(2026-12-26)*. More drills come due than a session has room
+  // for, and these were taken in the order the cards were first met, so the same ones
+  // were passed over every day and some waited for months (`session-habit.test.ts`).
+  const owed = dueGymIds().map((id) => ({ id, due: new Date(cardOf(id)!.due).getTime() })).sort((a, b) => a.due - b.due);
+  for (const { id: rawId } of owed) {
     if (orphanBudget <= 0) break;
     const parts = rawId.split(':');
     const mode = parts[1] as Mode;
