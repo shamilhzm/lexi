@@ -281,7 +281,8 @@ export function watchReturn(idle: () => boolean): void {
     touched = false;
     void reloadOnReturn({
       awayMs,
-      resting: () => !touched && !document.hidden && idle(),
+      // Loaded, too: a reload over a load that hung left Safari on an empty page.
+      resting: () => !touched && !document.hidden && document.readyState === 'complete' && idle(),
       storage: (() => { try { return sessionStorage; } catch { return null; } })(),
       reload: () => location.reload(),
       fetchShell: () => navigator.serviceWorker?.controller?.postMessage({ type: 'fetch-shell' }),
