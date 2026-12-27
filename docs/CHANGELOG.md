@@ -11,6 +11,25 @@ it is already built.
 
 ---
 
+### 2026-12-27 · A grade given while the last one was being written
+
+**Why.** The browser journey *a grade given just before leaving is saved* failed now and then,
+and it was right. A grade waits 400 ms, then goes to IndexedDB, which reads before it writes.
+Leaving between the two dropped it: the write died with the page, and the copy kept for the
+next launch took only grades that had not been handed over yet.
+
+- **A batch counts as unsaved until IndexedDB confirms it** (`inFlight` in `store.ts`), so leaving
+  copies it too. Made to leave in that gap, Chromium lost the grade in 4 of 18 tries before and in
+  none of 18 after.
+- **The copy goes only when every batch has landed.** An earlier write used to clear it while a
+  later one was still on its way.
+- **Not changed:** the miss, attempt and visit logs have the same gap, and lose a log line, not a
+  schedule (BACKLOG, *Smaller, open*).
+
+Board: the Registrar, the Lead Engineer, Safeguarding & DPO.
+
+---
+
 ### 2026-12-27 · Used on an iPhone, screen by screen
 
 **Why.** The owner: "why don't you check it on iphone". The live app in Safari on the iOS 26.5

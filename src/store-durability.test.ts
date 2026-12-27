@@ -90,6 +90,65 @@ describe('a page that closes right after a grade', () => {
   });
 });
 
+describe('a page that closes while a grade is being written', () => {
+  /** The store's own write has begun, and stops between its read and its write. */
+  async function midWrite() {
+    const { store, idb } = await page();
+    await store.hydrate();
+    const db = await idb.open();
+    const begin = db.transaction.bind(db);
+    const finish: (() => void)[] = [];
+    db.transaction = ((s: string, mode?: IDBTransactionMode) => {
+      if (mode !== 'readwrite') return begin(s, mode);
+      // Never answers: what a page that is gone sees of its request.
+      const held = { objectStore: () => ({ get: () => ({}), put: () => ({}), add: () => ({}) }), abort() {} } as unknown as { oncomplete?: () => void };
+      finish.push(() => held.oncomplete?.());
+      return held;
+    }) as unknown as typeof db.transaction;
+    return { store, finish };
+  }
+
+  it('keeps the grade', async () => {
+    const { store } = await midWrite();
+    store.review(TISCH, 3);
+    store.flushProgress(); // the write begins, and nothing is waiting any more
+    await new Promise((r) => setTimeout(r, 0));
+    localStorage.clear(); // as after the 400 ms timer, which stashes nothing
+    g.window!.dispatchEvent(new Event('pagehide'));
+    const next = (await page()).store;
+    await next.hydrate();
+    expect(next.cardOf(TISCH)!.reps).toBe(13);
+  });
+
+  it('keeps a later grade when only the earlier write lands', async () => {
+    const { store, finish } = await midWrite();
+    const settle = () => new Promise((r) => setTimeout(r, 0));
+    store.review(TISCH, 3);
+    store.flushProgress();
+    await settle();
+    const first = finish.splice(0);
+    store.review(HAUS, 3);
+    store.flushProgress();
+    await settle();
+    first.forEach((f) => f());
+    await settle();
+    const next = (await page()).store;
+    await next.hydrate();
+    expect(next.cardOf(HAUS)?.reps).toBe(1);
+  });
+
+  it('does not bring back a grade that was undone', async () => {
+    const { store } = await midWrite();
+    store.review(HAUS, 3);
+    store.flushProgress();
+    store.restoreCard(HAUS, undefined);
+    g.window!.dispatchEvent(new Event('pagehide'));
+    const next = (await page()).store;
+    await next.hydrate();
+    expect(next.cardOf(HAUS)).toBeUndefined();
+  });
+});
+
 describe('a session on a boot without IndexedDB', () => {
   it('is merged back on the next good boot, and never over a longer history', async () => {
     const real = g.indexedDB;

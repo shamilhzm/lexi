@@ -195,6 +195,8 @@ const settled = (key: string) => { if (leftovers.delete(key)) localStorage.remov
 /** Cards this tab changed and has not yet written; `null` is an undo to New. */
 const changed = new Map<string, Card | null>();
 const touched = (id: string) => changed.set(id, live.get(id) ?? null);
+/** Batches handed to IndexedDB that it has not confirmed yet, oldest first. */
+const inFlight = new Set<Map<string, Card | null>>();
 
 function writeCards() {
   if (!writable || changed.size === 0) return;
@@ -210,6 +212,7 @@ function writeCards() {
   }
   const delta = new Map(changed);
   changed.clear();
+  inFlight.add(delta);
   let absorbed = 0;
   idbUpdate<Record<string, Card>>(CARDS_KEY, (stored) => {
     const out: Record<string, Card> = stored && typeof stored === 'object' && !Array.isArray(stored) ? stored : {};
@@ -224,7 +227,13 @@ function writeCards() {
       try { live.set(id, reviveCard({ ...theirs })); absorbed++; } catch { /* corrupt row: leave it */ }
     }
     return out;
-  }).then(() => { settled(CARDS_KEY); if (absorbed) emit(); }, () => {
+  }).then(() => {
+    inFlight.delete(delta);
+    // The stash can hold a later batch than this one, so it goes when all have landed.
+    if (inFlight.size === 0 && changed.size === 0) settled(CARDS_KEY);
+    if (absorbed) emit();
+  }, () => {
+    inFlight.delete(delta);
     // Keep the change for the next write rather than dropping a grade.
     for (const [id, c] of delta) if (!changed.has(id)) changed.set(id, c);
   });
@@ -236,13 +245,19 @@ function writeCards() {
  *  its read and its write: a grade given in the last 400 ms before a tab closed was
  *  never stored (found by `scripts/e2e/journeys.ts`, 2026-12-26). localStorage is
  *  written before the call returns. `adoptLeftovers` merges it at the next boot, and
- *  the write below removes it if it does get to finish. */
+ *  the write below removes it if it does get to finish.
+ *
+ *  A batch already handed to IndexedDB is unsaved too, until it is confirmed: leaving
+ *  between its read and its write dropped it, with `changed` empty and nothing stashed
+ *  (2026-12-27). */
 function stashCards() {
-  if (!writable || localOnly || changed.size === 0) return;
-  const graded = [...changed].filter(([, c]) => c);
+  if (!writable || localOnly) return;
+  const unsaved = new Map([...inFlight, changed].flatMap((batch) => [...batch]));
+  if (unsaved.size === 0) return;
   try {
     const kept = JSON.parse(localStorage.getItem(CARDS_KEY) || '{}') as Record<string, Card>;
-    localStorage.setItem(CARDS_KEY, JSON.stringify({ ...kept, ...Object.fromEntries(graded) }));
+    for (const [id, c] of unsaved) { if (c) kept[id] = c; else delete kept[id]; }
+    localStorage.setItem(CARDS_KEY, JSON.stringify(kept));
     leftovers.add(CARDS_KEY);
   } catch { /* quota: the write below is still tried */ }
 }
