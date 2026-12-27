@@ -80,16 +80,22 @@ async function open(page: Page, hash: string) {
   await ready(page);
 }
 
+/** Say *Got it* to the card on view, and return once the session has moved on.
+ *
+ *  A card ignores a press in its first 280 ms (`GRADE_SETTLE_MS`, Review.tsx), and a script is
+ *  quicker than that. A press that was ignored looked like a grade that was lost (2026-12-27). */
+async function gotIt(page: Page) {
+  const at = await page.getByLabel(/^Card \d+ of \d+ in this session$/).getAttribute('aria-label');
+  await page.waitForTimeout(300);
+  await page.getByRole('button', { name: /^Got it, back in/ }).click();
+  await page.waitForFunction((was) => document.querySelector('.session-count')?.getAttribute('aria-label') !== was, at);
+}
+
 /** Answer `n` first sights in *Heute*, and wait until they are stored. */
 async function study(page: Page, n: number) {
   await open(page, '#/session');
   const before = Object.keys(await schedule(page)).length;
-  for (let i = 0; i < n; i++) {
-    const card = page.getByLabel(/^Card \d+ of \d+ in this session$/);
-    const at = await card.getAttribute('aria-label');
-    await page.getByRole('button', { name: /^Got it, back in/ }).click();
-    if (i < n - 1) await page.waitForFunction((was) => document.querySelector('.session-count')?.getAttribute('aria-label') !== was, at);
-  }
+  for (let i = 0; i < n; i++) await gotIt(page);
   for (let i = 0; i < 50; i++) {
     if (Object.keys(await schedule(page)).length === before + n) return;
     await page.waitForTimeout(100);
@@ -102,7 +108,7 @@ const journeys: Record<string, (l: Learner) => Promise<void>> = {
   async 'a first visit shows a word, and every room opens'({ page }) {
     await page.goto(app);
     await page.locator('[id^="hw-"]').first().waitFor();
-    for (const room of ['words', 'decks', 'kurs', 'kurs/a1', 'session', 'exam', 'progress', 'profile', 'settings']) {
+    for (const room of ['words', 'decks', 'kurs', 'kurs/a1', 'plan', 'bibliothek', 'session', 'exam', 'progress', 'profile', 'settings']) {
       await open(page, `#/${room}`);
       await page.waitForFunction(() => (document.querySelector('main')?.textContent ?? '').length > 60)
         .catch(() => assert.fail(`#/${room} is empty`));
@@ -120,7 +126,7 @@ const journeys: Record<string, (l: Learner) => Promise<void>> = {
 
   async 'a grade given just before leaving is saved'({ page }) {
     await open(page, '#/session');
-    await page.getByRole('button', { name: /^Got it, back in/ }).click();
+    await gotIt(page);
     await page.goto(`${app}legal.html`); // inside the store's 400 ms write delay
     await open(page, '#/progress');
     await page.waitForFunction(() => localStorage.getItem('lexi.cards.v1') === null);

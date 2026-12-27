@@ -69,6 +69,10 @@ export type Beat =
    *  count are measured live by `suffixPairs` in `measure.ts`, never typed; `en` is
    *  '' where English drops the ending (-ieren: *organisieren · organise*). */
   | { kind: 'suffix'; line: string; de: string; en: string; terms: string[] }
+  /** How spellings sound *(2026-12-25)*: a card, the letters in question, and the sound
+   *  they make in the card's own IPA. `letters` and `ipa` are regex sources, and a test
+   *  fails if either is not in the card; only `like`, the English to compare, is typed. */
+  | { kind: 'laut'; line: string; rows: { term: string; letters: string; ipa: string; like: string }[] }
   /** The hand-off to the unit's words. */
   | { kind: 'outro'; line: string };
 

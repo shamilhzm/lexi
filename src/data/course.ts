@@ -75,14 +75,18 @@ export interface Unit {
   bridge?: boolean;
 }
 
-/** A level's prelude: a film with no unit and no session, shown before unit 1.
- *  A1's is the German an English speaker already owns (VISION, *The transfer line*):
- *  it explains how to read every unit after it, so it belongs to none of them. */
-export const PRELUDES: Partial<Record<CEFR, { film: string; title: string; en: string }>> = {
-  A1: { film: 'a1-vorspann', title: 'Was du schon kannst', en: 'The German you already know' },
+/** A level's preludes: films with no unit and no session, shown before unit 1.
+ *  A1's are the German an English speaker already owns (VISION, *The transfer line*) and
+ *  what German letters sound like (2026-12-25: nothing in the course said how to read a
+ *  word aloud). They explain how to read every unit after them, so they belong to none. */
+export const PRELUDES: Partial<Record<CEFR, readonly { film: string; title: string; en: string }[]>> = {
+  A1: [
+    { film: 'a1-vorspann', title: 'Was du schon kannst', en: 'The German you already know' },
+    { film: 'a1-laute', title: 'Wie man es spricht', en: 'What the letters sound like' },
+  ],
   // C1's new words are mostly Latin and French, which Wiktionary does not call
   // English relatives, so the transfer line reaches 2.5% of them. Their endings do.
-  C1: { film: 'c1-latein', title: 'Das Latein, das du liest', en: 'The Latin you already read' },
+  C1: [{ film: 'c1-latein', title: 'Das Latein, das du liest', en: 'The Latin you already read' }],
 };
 
 const u = (level: CEFR, id: string, title: string, en: string, focus: string, sectors: string[],

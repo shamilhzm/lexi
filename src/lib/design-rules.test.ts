@@ -64,6 +64,7 @@ const FADED_INK = /(?<![\w:-])(?:text-[a-z0-9-]+\/\d{1,2}(?!\d)|opacity-[1-9]\d?
 /** Fades a learner is not asked to read. Each must still match a line, so the list
  *  cannot outlive the code it excuses. */
 const FADE_ALLOWED: [file: string, fragment: string, why: string][] = [
+  ['src/views/kurs/UebungLayer.tsx', "ready ? '' : 'opacity-40'", 'a disabled control; WCAG exempts inactive components'],
   ['src/components/film/FilmPlayer.tsx', "canNext ? '' : 'opacity-40'", 'a disabled control; WCAG exempts inactive components'],
 ];
 
