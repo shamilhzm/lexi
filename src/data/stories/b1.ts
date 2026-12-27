@@ -17,11 +17,11 @@ export const B1: Story[] = [
         { who: 'Jonas', de: 'Ja, aber ich habe noch nie ein Team geleitet. Das wäre eine große Herausforderung.', en: 'Yes, but I’ve never run a team. It would be a big challenge.' },
         { who: 'Maya', de: 'Du bildest doch schon die neuen Kollegen aus. Und alle fragen dich, wenn es ein Problem gibt.', en: 'But you already train the new colleagues. And everyone asks you when there’s a problem.' },
         { who: 'Jonas', de: 'Stimmt. Aber in der Anzeige steht: »Sie sind flexibel, haben Erfahrung mit Personal und sind für dreißig Mitarbeiter zuständig.«', en: 'True. But the advert says: “You are flexible, have experience managing staff, and will be responsible for thirty employees.”' },
-        { who: 'Maya', de: 'Siehst du? Das kannst du alles. Komm, wir schreiben den Brief zusammen. Ich schreibe jeden Tag Texte für Kunden.', en: 'See? You can do all of that. Come on, let’s write the letter together. I write texts for clients every day.' },
+        { who: 'Maya', de: 'Siehst du? Das kannst du alles. Komm, wir schreiben die Bewerbung zusammen. Ich schreibe jeden Tag Texte für Kunden.', en: 'See? You can do all of that. Come on, let’s write the application together. I write texts for clients every day.' },
         { who: 'Jonas', de: 'Und was schreibe ich über meine Fähigkeiten?', en: 'And what do I write about my skills?' },
         { who: 'Maya', de: 'Die Wahrheit: dass du ruhig bleibst, wenn es stressig wird.', en: 'The truth: that you stay calm when things get stressful.' },
       ] },
-      { genre: 'Brief', head: 'Ihre Anzeige vom 2. Oktober', lines: [
+      { genre: 'E-Mail', head: 'Ihre Anzeige vom 2. Oktober', lines: [
         { de: 'Sehr geehrte Frau Dr. Roth,', en: 'Dear Dr Roth,' },
         { de: 'mit großem Interesse habe ich Ihre Anzeige gelesen und bewerbe mich um die Leitung Ihrer Station.', en: 'I read your advert with great interest and am applying for the post of ward manager.' },
         { de: 'Seit acht Jahren arbeite ich als Krankenpfleger in einem Krankenhaus in Leipzig. Dort bin ich auch für die Ausbildung der neuen Kolleginnen und Kollegen zuständig.', en: 'I have worked as a nurse in a hospital in Leipzig for eight years. There I am also responsible for training new colleagues.' },
@@ -29,7 +29,7 @@ export const B1: Story[] = [
         { de: 'Ich bin flexibel und arbeite gern im Team. Beruflich möchte ich jetzt mehr Verantwortung übernehmen.', en: 'I am flexible and enjoy working in a team. Professionally, I would now like to take on more responsibility.' },
         { de: 'Über eine Einladung zu einem persönlichen Gespräch freue ich mich sehr.', en: 'I would be delighted to be invited to an interview.' },
         { de: 'Mit freundlichen Grüßen, Jonas Lorenz', en: 'Yours sincerely, Jonas Lorenz' },
-        { de: 'Im Anhang: Lebenslauf und Zeugnisse', en: 'Attached: CV and references' },
+        { de: 'Anhang: Lebenslauf und Zeugnisse', en: 'Attached: CV and references' },
       ] },
       { genre: 'Dialog', head: 'Das Gespräch', lines: [
         { who: 'Dr. Roth', de: 'Herr Lorenz, warum möchten Sie die Stelle wechseln?', en: 'Mr Lorenz, why do you want to change jobs?' },
@@ -42,7 +42,7 @@ export const B1: Story[] = [
       ] },
       { genre: 'Nachricht', head: 'Jonas an Maya', lines: [
         { de: 'Sie haben gerade angerufen. Ich habe die Stelle! Am ersten Januar fange ich an.', en: 'They’ve just called. I got the job! I start on the first of January.' },
-        { de: 'Heute Abend koche ich für dich, als Dank für den Brief.', en: 'Tonight I’m cooking for you, to say thank you for the letter.' },
+        { de: 'Heute Abend koche ich für dich, als Dank für deine Hilfe.', en: 'Tonight I’m cooking for you, to say thank you for your help.' },
       ] },
     ],
     task: {
@@ -71,7 +71,7 @@ export const B1: Story[] = [
         { who: 'Maya', de: 'Ich habe schon ein bisschen recherchiert. Ein Auto braucht viel Energie, auch ein elektrisches. Und der Strom kommt nicht immer aus Sonne und Wind.', en: 'I’ve already done a bit of research. A car uses a lot of energy, even an electric one. And the electricity doesn’t always come from sun and wind.' },
         { who: 'Sara', de: 'Aber viele Leute haben Angst auf dem Rad. Die Autos fahren zu schnell, und es gibt zu wenige Radwege.', en: 'But lots of people are scared on a bike. The cars drive too fast, and there aren’t enough cycle lanes.' },
         { who: 'Herr Brandt', de: 'Deshalb plant die Stadt in vielen Straßen Tempo 30. Bei geringer Geschwindigkeit gibt es weniger Unfälle.', en: 'That’s why the city is planning a 30 km/h limit on many streets. At low speeds there are fewer accidents.' },
-        { who: 'Maya', de: 'Und im Sommer? Bei der Hitze will niemand nass ins Büro kommen.', en: 'And in summer? In the heat nobody wants to arrive at the office soaked.' },
+        { who: 'Maya', de: 'Und im Sommer? Bei der Hitze will niemand nass geschwitzt ins Büro kommen.', en: 'And in summer? In the heat nobody wants to arrive at the office soaked in sweat.' },
         { who: 'Sara', de: 'Dann brauchen die Firmen Duschen!', en: 'Then companies need showers!' },
         { who: 'Herr Brandt', de: 'Gute Idee. Schreiben Sie alles auf. Am Freitag präsentieren wir der Stadt unsere Ideen.', en: 'Good idea. Write it all down. On Friday we present our ideas to the city.' },
       ] },
@@ -112,7 +112,7 @@ export const B1: Story[] = [
         { de: 'Wir haben drei Jahre lang 400 Erwachsene beim Lernen beobachtet. Die Methode war einfach: Sie lernten jeden Tag zwanzig Minuten eine neue Sprache.', en: 'For three years we observed 400 adults learning. The method was simple: they studied a new language for twenty minutes every day.' },
         { de: 'Das Ergebnis hat uns überrascht. Die Älteren lernten langsamer, aber sie vergaßen weniger.', en: 'The result surprised us. The older people learned more slowly, but they forgot less.' },
         { de: 'Wichtiger als das Alter sind der Wille und ein klarer Zweck. Wer weiß, warum er lernt, lernt besser.', en: 'More important than age are willpower and a clear purpose. If you know why you’re learning, you learn better.' },
-        { de: 'Unsere Forschung geht weiter. Aber mein Tipp ist schon heute: Beschäftigen Sie sich jeden Tag ein bisschen mit dem, was Sie interessiert.', en: 'Our research continues. But my advice already stands: spend a little time every day on what interests you.' },
+        { de: 'Unsere Forschung geht weiter. Aber mein Tipp gilt schon heute: Beschäftigen Sie sich jeden Tag ein bisschen mit dem, was Sie interessiert.', en: 'Our research continues. But my advice already stands: spend a little time every day on what interests you.' },
       ] },
       { genre: 'Dialog', head: 'Nach dem Vortrag', lines: [
         { who: 'Sara', de: 'Und? Hat sie dich überzeugt?', en: 'Well? Did she convince you?' },
@@ -245,7 +245,7 @@ export const B1: Story[] = [
       { genre: 'Dialog', head: 'Im Fahrradgeschäft', lines: [
         { who: 'Händler', de: 'Das ist unser bestes E-Bike. Mit dem Akku fahren Sie 120 Kilometer weit.', en: 'This is our best e-bike. The battery takes you 120 kilometres.' },
         { who: 'Jonas', de: 'Und was kostet es?', en: 'And what does it cost?' },
-        { who: 'Händler', de: '2900 Euro. Aber Sie können es finanzieren: 36 Raten zu je 81 Euro, ganz ohne Zinsen.', en: '2,900 euros. But you can pay in instalments: 36 payments of 81 euros, with no interest at all.' },
+        { who: 'Händler', de: '2880 Euro. Aber Sie können es finanzieren: 36 Raten zu je 80 Euro, ganz ohne Zinsen.', en: '2,880 euros. But you can pay in instalments: 36 payments of 80 euros, with no interest at all.' },
         { who: 'Maya', de: 'Ohne Zinsen? Wo ist der Haken?', en: 'No interest? What’s the catch?' },
         { who: 'Händler', de: 'Es gibt keinen Haken. Der Hersteller bezahlt die Zinsen, damit die Nachfrage steigt.', en: 'There’s no catch. The manufacturer pays the interest so that demand goes up.' },
         { who: 'Jonas', de: 'Klingt gut, oder?', en: 'Sounds good, doesn’t it?' },
@@ -331,7 +331,7 @@ export const B1: Story[] = [
       { genre: 'Artikel', head: 'Leipzig plant eine Innenstadt ohne Autos', lines: [
         { de: 'Nachdem die Stadt im Sommer Tempo 30 eingeführt hat, plant sie jetzt den nächsten Schritt: Ab 2028 sollen in der Innenstadt keine Autos mehr fahren.', en: 'After bringing in a 30 limit in the summer, the city is now planning the next step: from 2028, no more cars are to drive in the city centre.' },
         { de: 'Statt der Parkplätze soll es mehr Bäume, Bänke und Radwege geben.', en: 'Instead of car parks there are to be more trees, benches and cycle lanes.' },
-        { de: 'Nach einer Umfrage ist die Mehrheit der Leipziger dafür: 58 Prozent finden den Plan gut.', en: 'According to a survey, most people in Leipzig are in favour: 58 per cent like the plan.' },
+        { de: 'Laut einer Umfrage ist die Mehrheit der Leipziger dafür: 58 Prozent finden den Plan gut.', en: 'According to a survey, most people in Leipzig are in favour: 58 per cent like the plan.' },
         { de: 'Trotz dieser Zahlen gibt es Kritik. Viele Geschäfte behaupten, dass sie ohne Autos Kunden verlieren.', en: 'Despite these figures there is criticism. Many shops claim that they will lose customers without cars.' },
         { de: 'Sie machen der Stadt einen Vorwurf: Niemand hat vorher mit ihnen gesprochen.', en: 'They accuse the city of one thing: nobody spoke to them beforehand.' },
         { de: 'Im März gibt es eine Abstimmung. Bis dahin will die Stadt alle offenen Fragen klären.', en: 'There will be a vote in March. Until then the city wants to settle all the open questions.' },
@@ -436,7 +436,7 @@ export const B1: Story[] = [
       ] },
       { genre: 'Brief', head: 'Stadt Leipzig', lines: [
         { de: 'Sehr geehrte Frau Haddad,', en: 'Dear Ms Haddad,' },
-        { de: 'Ihr Antrag ist jetzt komplett. Bitte kommen Sie am 14. Mai um 10 Uhr zu einem Termin in unser Amt.', en: 'Your application is now complete. Please come to our office for an appointment on 14 May at 10 a.m.' },
+        { de: 'Ihr Antrag ist jetzt vollständig. Bitte kommen Sie am 14. Mai um 10 Uhr zu einem Termin in unser Amt.', en: 'Your application is now complete. Please come to our office for an appointment on 14 May at 10 a.m.' },
         { de: 'Bringen Sie bitte Ihren Pass und alle Urkunden mit.', en: 'Please bring your passport and all your certificates.' },
         { de: 'Mit freundlichen Grüßen', en: 'Yours sincerely' },
       ] },

@@ -4,7 +4,7 @@ export default `
 # A verb and its noun travel together: _sich bewerben_, _die Bewerbung_. Nouns in _-ung_ are _die_.
 t Ich habe gestern meine ___ (sich bewerben) abgeschickt. | Bewerbung | _sich bewerben_, _die Bewerbung_.
 t Vielen Dank für die ___ (einladen) zum Gespräch. | Einladung | _einladen_, _die Einladung_.
-t Ich habe viel ___ (erfahren) in diesem Beruf. | Erfahrung | _die Erfahrung_: experience.
+t Für diese Stelle braucht man viel ___ (erfahren). | Erfahrung | _die Erfahrung_: experience.
 t Nach der ___ (ausbilden) hat sie sofort Arbeit gefunden. | Ausbildung | _ausbilden_, _die Ausbildung_.
 w Ich bewerbe mich ___ die Stelle. | *um / an / über | _sich bewerben um_. You will also hear _auf_.
 w Ich interessiere mich ___ die Stelle. | *für / an / um | _sich interessieren für_.
@@ -27,7 +27,7 @@ t Die ___ (prüfen) war schwer. | Prüfung | _prüfen_, _die Prüfung_.
 t Wer forscht, ist ___ oder Forscherin. | Forscher | The person is the verb with _-er_.
 w Das kann man leicht lernen. Es ist leicht ___. | *erlernbar / lernlich / gelernig | _-bar_ on a verb: it can be done.
 w ___ Wissen über die Natur ist wichtig. | Der / Die / *Das | A verb used as a noun is _das_.
-w Which word is not in the family? | Schüler / *Schulter / schulisch | _die Schulter_ is a shoulder.
+w Which word is not in the family of _die Schule_? | Schüler / *Schulter / schulisch | _die Schulter_ is a shoulder.
 w Sie hat das Abitur ___. (She passed.) | *bestanden / passiert / gegangen | _eine Prüfung bestehen_. _passieren_ is to happen.
 o She wants to study medicine after school. | sie / will / nach der Schule / Medizin / studieren. || nach der Schule / will / sie / Medizin / studieren || Medizin / will / sie / nach der Schule / studieren | _will_ is wants to, not will.
 == b1-gesund
@@ -61,7 +61,7 @@ w Wir müssen sparen und weniger Geld ___. | *ausgeben / angeben / aufgeben | _a
 t Ich habe den Fernseher ___ (ausmachen). | ausgemacht | _ge_ goes in the middle.
 t Hast du das Kleid schon ___ (anprobieren)? | anprobiert | In _-ieren_, so there is no _ge_ at all.
 w Which verb does not come apart? | einkaufen / *verkaufen / abholen | _ver-_ never leaves its verb.
-o The shop opens at nine tomorrow. | das Geschäft / macht / morgen / um neun / auf. || morgen / macht / das Geschäft / um neun / auf || um neun / macht / das Geschäft / morgen / auf | _macht_ second, _auf_ last: a bracket round the rest.
+o The shop opens at nine tomorrow. | das Geschäft / macht / morgen / um neun / auf. || morgen / um neun / macht / das Geschäft / auf || morgen / macht / das Geschäft / um neun / auf || um neun / macht / das Geschäft / morgen / auf | _macht_ second, _auf_ last: a bracket round the rest.
 == b1-freizeit
 # The Präteritum is the past of stories and reports. _war, hatte_ and the modal verbs are used in speech too.
 t Wir ___ (sein) letztes Jahr in Italien. | waren | _ich war, wir waren_.
@@ -82,7 +82,7 @@ w Which one is German? | Trotzdem ich bin gekommen. / *Trotzdem bin ich gekommen
 w Er war krank. ___ ist er zur Arbeit gegangen. | Deshalb / *Trotzdem / Obwohl | Being ill did not stop him.
 w Zuerst kamen die Nachrichten, ___ kam das Wetter. | *dann / denn / als | _dann_ is then. _denn_ is because.
 t Ich habe keine Zeit, ___ (that’s why) kann ich nicht kommen. | deshalb / daher / darum / deswegen / also | _deshalb, daher, darum, deswegen_: all of them work the same way.
-o The train was late, so I missed the appointment. | der Zug / hatte / Verspätung, / deshalb / habe / ich / den Termin / verpasst. | After _deshalb_ the verb, then the person.
+o The train was late, so I missed the appointment. | der Zug / hatte / Verspätung, / deshalb / habe / ich / den Termin / verpasst. || der Zug / hatte / Verspätung, / ich / habe / deshalb / den Termin / verpasst | When _deshalb_ opens its part, the verb comes next, then the person.
 o Although he is ill, he goes to work. | obwohl / er / krank / ist, / geht / er / zur Arbeit. || er / geht / zur Arbeit, / obwohl / er / krank / ist | The _obwohl_ part is position 1.
 == b1-gesellschaft
 # The pronoun takes its gender from the noun before it, and its case from its own part. The verb goes last.

@@ -20,7 +20,7 @@ export const B2: Story[] = [
         { de: 'Viele Grüße, Dr. Kessler, Management', en: 'Best regards, Dr Kessler, Management' },
       ] },
       { genre: 'Dialog', head: 'Die Teambesprechung', lines: [
-        { who: 'Maya', de: 'Ihr habt alle die Mail aus Berlin gelesen. Herr Brandt ist in Rente, und sein Nachfolger sitzt in der Zentrale. Wie wir das hier umsetzen, entscheiden wir aber selbst.', en: 'You’ve all read the email from Berlin. Mr Brandt has retired, and his successor sits at head office. But how we put this into practice here is our decision.' },
+        { who: 'Maya', de: 'Ihr habt alle die Mail aus Berlin gelesen. Herr Brandt ist in Rente, und seine Nachfolgerin sitzt in der Zentrale. Wie wir das hier umsetzen, entscheiden wir aber selbst.', en: 'You’ve all read the email from Berlin. Mr Brandt has retired, and his successor sits at head office. But how we put this into practice here is our decision.' },
         { who: 'Sara', de: 'Ich finde die Regelung gut. Zu Hause arbeite ich effizienter, weil mich niemand unterbricht.', en: 'I think the new rule is good. At home I work more efficiently, because nobody interrupts me.' },
         { who: 'Erik', de: 'Ich sehe das anders. Unsere Arbeit lebt von Ideen, und die entstehen oft zufällig beim Kaffee.', en: 'I see it differently. Our work lives on ideas, and they often come up by chance over coffee.' },
         { who: 'Maya', de: 'Beides stimmt. Die Frage ist, wie wir die Abläufe so organisieren, dass beides möglich ist.', en: 'Both are true. The question is how we organise our processes so that both are possible.' },
@@ -64,7 +64,7 @@ export const B2: Story[] = [
         { de: 'Wir zeigten 120 Studierenden Bilder von unbekannten Marken, manche zehn Mal, manche nur einmal.', en: 'We showed 120 students pictures of unknown brands, some ten times, some only once.' },
         { de: 'Der Effekt war erheblich: Die Marken, die öfter gezeigt wurden, wurden deutlich besser bewertet.', en: 'The effect was considerable: the brands shown more often were rated much more highly.' },
         { de: 'In der Psychologie ist dieses Phänomen gut bekannt: Wir mögen, was wir kennen.', en: 'In psychology this phenomenon is well known: we like what we know.' },
-        { de: 'Allerdings gibt es einen wichtigen Aspekt. Der Effekt ist nur wirksam, solange die Werbung nicht nervig ist.', en: 'There is one important aspect, though. The effect only works as long as the advertising isn’t annoying.' },
+        { de: 'Einen wichtigen Aspekt darf man allerdings nicht vergessen: Werbung ist nur wirksam, solange sie nicht nervig ist.', en: 'There is one important aspect we mustn’t forget, though: advertising only works as long as it isn’t annoying.' },
         { de: 'Für die Werbung bedeutet das: Wer seine Anzeige zu oft zeigt, erreicht am Ende das Gegenteil.', en: 'For advertising, that means: show your ad too often, and in the end you achieve the opposite.' },
       ] },
       { genre: 'Dialog', head: 'Die Diskussion', lines: [
@@ -73,7 +73,7 @@ export const B2: Story[] = [
         { who: 'Jakob', de: 'Das stimmt. Wir haben aber vorher genaue Kriterien festgelegt, damit die Bedingungen für alle gleich waren.', en: 'That’s true. But we set exact criteria beforehand so that the conditions were the same for everyone.' },
         { who: 'Dr. Arslan', de: 'Frau Collins hat einen wichtigen Punkt angesprochen. Wie hoch ist die Wahrscheinlichkeit, dass das Ergebnis auch außerhalb des Labors gilt?', en: 'Ms Collins has raised an important point. How likely is it that the result also holds outside the lab?' },
         { who: 'Jakob', de: 'Das können wir noch nicht nachweisen. Die Studien, die es bisher gibt, sind leider widersprüchlich.', en: 'We can’t prove that yet. The studies that exist so far are, unfortunately, contradictory.' },
-        { who: 'Dr. Arslan', de: 'Genau das ist Wissenschaft: Man stellt eine Annahme auf, prüft sie und bleibt neugierig.', en: 'That is exactly what science is: you form an assumption, test it, and stay curious.' },
+        { who: 'Dr. Arslan', de: 'Genau das ist Wissenschaft: Man trifft eine Annahme, prüft sie und bleibt neugierig.', en: 'That is exactly what science is: you form an assumption, test it, and stay curious.' },
       ] },
       { genre: 'Notizen', head: 'Maya nach dem Seminar', lines: [
         { de: 'Wahrnehmung: wie wir Informationen aufnehmen und ordnen.', en: 'Perception: how we take in and order information.' },
@@ -126,7 +126,7 @@ export const B2: Story[] = [
         { de: 'Nach einer ersten Schätzung wird das Wachstum im nächsten Jahr bei etwa fünfundzwanzig Prozent liegen.', en: 'A first estimate puts growth next year at around twenty-five per cent.' },
       ] },
       { genre: 'Nachricht', head: 'Tom an Maya, eine Woche später', lines: [
-        { de: 'Wir haben Nein gesagt. Wir nehmen ein kleines Darlehen und wachsen eben etwas langsamer.', en: 'We said no. We’re taking out a small loan and will just grow a bit more slowly.' },
+        { de: 'Wir haben Nein gesagt. Wir nehmen ein kleines Darlehen auf und wachsen eben etwas langsamer.', en: 'We said no. We’re taking out a small loan and will just grow a bit more slowly.' },
         { de: 'Lukas sagt, Freiheit ist auch ein Vermögen.', en: 'Lukas says freedom is an asset too.' },
       ] },
     ],
@@ -196,13 +196,13 @@ export const B2: Story[] = [
       { genre: 'Dialog', head: 'Schon wieder eine Absage', lines: [
         { who: 'Jonas', de: 'Schon wieder eine Absage. Wegen der vielen Bewerber hatten wir keine Chance.', en: 'Another rejection. Because of all the other applicants we didn’t stand a chance.' },
         { who: 'Maya', de: 'Vor ein paar Jahren war das ganz anders. Damals war Leipzig billig.', en: 'A few years ago it was completely different. Back then Leipzig was cheap.' },
-        { who: 'Jonas', de: 'Während der letzten Jahre sind so viele Menschen hierher gezogen. Der Wohnraum reicht einfach nicht.', en: 'Over the last few years so many people have moved here. There just isn’t enough housing.' },
+        { who: 'Jonas', de: 'Während der letzten Jahre sind so viele Menschen hierhergezogen. Der Wohnraum reicht einfach nicht.', en: 'Over the last few years so many people have moved here. There just isn’t enough housing.' },
         { who: 'Maya', de: 'Und die alten Häuser werden saniert, und danach kostet die Miete das Doppelte.', en: 'And the old buildings get renovated, and afterwards the rent costs twice as much.' },
         { who: 'Jonas', de: 'Frau Petzold hat mir erzählt, dass unser Haus nächstes Jahr saniert wird. Sie hat Angst, dass sie ausziehen muss.', en: 'Mrs Petzold told me our building is being renovated next year. She’s afraid she’ll have to move out.' },
-        { who: 'Maya', de: 'Nach fünfzig Jahren! Das ist doch nicht angemessen.', en: 'After fifty years! That’s just not right.' },
+        { who: 'Maya', de: 'Nach fünfzig Jahren! Und die neue Miete ist bestimmt nicht angemessen.', en: 'After fifty years! And the new rent is bound to be unreasonable.' },
         { who: 'Jonas', de: 'Ihre Tochter hat angeboten, dass sie vorübergehend bei ihr wohnen kann. Aber sie will in ihrem Viertel bleiben.', en: 'Her daughter has offered to let her stay with her for a while. But she wants to stay in her own neighbourhood.' },
         { who: 'Maya', de: 'Und wir? Wenn es nicht anders geht, ziehen wir eben an den Stadtrand.', en: 'And us? If there’s no other way, we’ll just move to the edge of town.' },
-        { who: 'Jonas', de: 'Dann brauche ich morgens eine Stunde ins Krankenhaus. Lass uns noch einen Monat weiter suchen.', en: 'Then it takes me an hour to get to the hospital in the morning. Let’s keep looking for another month.' },
+        { who: 'Jonas', de: 'Dann brauche ich morgens eine Stunde ins Krankenhaus. Lass uns noch einen Monat weitersuchen.', en: 'Then it takes me an hour to get to the hospital in the morning. Let’s keep looking for another month.' },
       ] },
       { genre: 'Artikel', head: 'Wem gehört die Stadt?', lines: [
         { de: 'Trotz des Baus von 3000 neuen Wohnungen pro Jahr wird Wohnraum in Leipzig immer knapper.', en: 'Despite 3,000 new flats being built every year, housing in Leipzig is getting ever scarcer.' },
@@ -240,7 +240,7 @@ export const B2: Story[] = [
       'das Statement', 'der Fakt', 'posten', 'argumentieren', 'kommentieren', 'das Prinzip', 'bezweifeln', 'die Tageszeitung'],
     parts: [
       { genre: 'Dialog', head: 'In der Agentur', lines: [
-        { who: 'Sara', de: 'Hast du die Schlagzeile gesehen? »Fünf Millionen für Plakate!« Schon 20.000 Leute teilen den Beitrag.', en: 'Have you seen the headline? “Five million on posters!” 20,000 people are already sharing the post.' },
+        { who: 'Sara', de: 'Hast du die Schlagzeile gesehen? »Fünf Millionen für Plakate!« Schon 20.000 Leute haben den Beitrag geteilt.', en: 'Have you seen the headline? “Five million on posters!” 20,000 people have already shared the post.' },
         { who: 'Maya', de: 'Das ist doch Unsinn. Die ganze Kampagne hat 180.000 Euro gekostet.', en: 'That’s nonsense. The whole campaign cost 180,000 euros.' },
         { who: 'Sara', de: 'Das weiß ich. Aber das Profil, das den Beitrag verbreitet hat, ist anonym, und darunter stehen über tausend Kommentare.', en: 'I know. But the profile that spread the post is anonymous, and there are over a thousand comments under it.' },
         { who: 'Maya', de: 'Wir dürfen das nicht unterschätzen. Woher kommt die Zahl überhaupt? Gibt es eine Quelle?', en: 'We mustn’t underestimate this. Where does the figure even come from? Is there a source?' },
@@ -333,7 +333,7 @@ export const B2: Story[] = [
         { who: 'Oma Erika', de: 'Der Krieg, als ich ein Kind war. Danach habe ich mich lebenslang nach einem gesehnt: dass Menschen sich gegenseitig respektieren, egal woher sie kommen.', en: 'The war, when I was a child. Ever since, I have longed for one thing: that people respect each other, wherever they come from.' },
       ] },
       { genre: 'Dialog', head: 'In der Straßenbahn', lines: [
-        { who: 'Leyla', de: 'Darf ich etwas erzählen? Letzte Woche saß ich mit Nour in der Straßenbahn. Ein Mann hat uns beschimpft, nur weil ich ein Tuch trage.', en: 'May I tell you something? Last week I was on the tram with Nour. A man shouted abuse at us, just because I wear a headscarf.' },
+        { who: 'Leyla', de: 'Darf ich etwas erzählen? Letzte Woche saß ich mit Nour in der Straßenbahn. Ein Mann hat uns beschimpft, nur weil ich ein Kopftuch trage.', en: 'May I tell you something? Last week I was on the tram with Nour. A man shouted abuse at us, just because I wear a headscarf.' },
         { who: 'Lena', de: 'Wie schrecklich! Und die anderen Leute?', en: 'How awful! And the other people?' },
         { who: 'Leyla', de: 'Die meisten haben auf ihr Handy geschaut. Niemand wagte etwas zu sagen. Rassismus ist nach wie vor weit verbreitet, auch hier.', en: 'Most of them looked at their phones. Nobody dared to say anything. Racism is still widespread, here too.' },
         { who: 'Leyla', de: 'Aber dann ist eine alte Frau aufgestanden und hat laut gesagt: »Sie lassen diese Frau jetzt in Ruhe!« An der nächsten Haltestelle ist der Mann ausgestiegen.', en: 'But then an old woman stood up and said loudly: “You leave this woman alone now!” The man got off at the next stop.' },
@@ -344,7 +344,7 @@ export const B2: Story[] = [
       { genre: 'Tagebuch', head: 'Nach dem Fest', lines: [
         { de: 'Allmählich wurde es still am Tisch, und dann haben alle gelacht.', en: 'Gradually the table went quiet, and then everyone laughed.' },
         { de: 'Je länger ich in Deutschland lebe, desto besser verstehe ich, wie sehr die Geschichte dieses Landes die Menschen geprägt hat.', en: 'The longer I live in Germany, the better I understand how much the history of this country has shaped its people.' },
-        { de: 'Oma Erika hat mir heute zum ersten Mal das Du angeboten. Das ist bei ihr eine Ehre.', en: 'Today Oma Erika offered to let me call her “du” for the first time. With her, that is an honour.' },
+        { de: 'Oma Erika hat mir heute Abend das Du angeboten. Das ist bei ihr eine Ehre.', en: 'This evening Oma Erika said I could call her “du”. With her, that is an honour.' },
         { de: 'Toleranz ist kein Gefühl. Sie ist ein Entschluss, den man jeden Tag neu fasst, auch in der Straßenbahn.', en: 'Tolerance is not a feeling. It is a decision you make afresh every day, on the tram too.' },
       ] },
     ],
@@ -368,7 +368,7 @@ export const B2: Story[] = [
       'überfordern', 'belasten', 'der Psychologe', 'physisch', 'die Genesung', 'das Bedürfnis', 'die Erkrankung'],
     parts: [
       { genre: 'Dialog', head: 'Am Bett', lines: [
-        { who: 'Dr. Okafor', de: 'Frau Petzold, Sie haben eine Entzündung der Lunge. In Ihrem Alter ist das ernst, aber man kann es gut behandeln.', en: 'Mrs Petzold, you have an infection of the lungs. At your age that is serious, but it can be treated well.' },
+        { who: 'Dr. Okafor', de: 'Frau Petzold, Sie haben eine Lungenentzündung. In Ihrem Alter ist das ernst, aber man kann es gut behandeln.', en: 'Mrs Petzold, you have pneumonia. At your age that is serious, but it can be treated well.' },
         { who: 'Frau Petzold', de: 'Bin ich ansteckend? Meine Nachbarin möchte mich besuchen.', en: 'Am I infectious? My neighbour would like to visit me.' },
         { who: 'Dr. Okafor', de: 'Nicht mehr, wenn das Antibiotikum zwei Tage gewirkt hat. Wir erhöhen vorsorglich die Dosis.', en: 'Not once the antibiotic has been working for two days. We’re increasing the dose as a precaution.' },
         { who: 'Jonas', de: 'Ich achte darauf, dass Sie genug trinken. Und darüber, wann Sie nach Hause dürfen, sprechen wir am Freitag.', en: 'I’ll make sure you drink enough. And we’ll talk on Friday about when you can go home.' },
@@ -389,8 +389,8 @@ export const B2: Story[] = [
         { who: 'Jonas', de: 'Daran arbeite ich noch.', en: 'I’m still working on that.' },
       ] },
       { genre: 'Brief', head: 'Arztbrief', lines: [
-        { de: 'Frau Gisela Petzold, 81 Jahre, wurde am 3. März mit einer Entzündung der Lunge aufgenommen.', en: 'Mrs Gisela Petzold, aged 81, was admitted on 3 March with an infection of the lungs.' },
-        { de: 'Unter der Behandlung mit einem Antibiotikum besserte sich ihr Zustand rasch.', en: 'Under treatment with an antibiotic, her condition improved quickly.' },
+        { de: 'Frau Gisela Petzold, 81 Jahre, wurde am 3. März mit einer Lungenentzündung aufgenommen.', en: 'Mrs Gisela Petzold, aged 81, was admitted on 3 March with pneumonia.' },
+        { de: 'Unter der Behandlung mit einem Antibiotikum ging die Entzündung zurück, und ihr Zustand besserte sich rasch.', en: 'Under treatment with an antibiotic the inflammation went down, and her condition improved quickly.' },
         { de: 'Die Patientin wird am 10. März entlassen. Zur Vorbeugung einer weiteren Erkrankung empfehlen wir eine Impfung gegen Grippe sowie viel Ruhe.', en: 'The patient will be discharged on 10 March. To prevent further illness we recommend a flu vaccination and plenty of rest.' },
         { de: 'Die Genesung sollte in zwei bis drei Wochen abgeschlossen sein.', en: 'Recovery should be complete in two to three weeks.' },
       ] },
@@ -400,7 +400,7 @@ export const B2: Story[] = [
       en: 'A friend is in hospital. Write to her: ask how she is and offer to help. Use darauf, dafür and damit.',
       phrases: [
         { de: 'Ich habe gehört, dass …', en: 'I heard that …' },
-        { de: 'Ich freue mich darauf, wenn …', en: 'I’m looking forward to when …' },
+        { de: 'Ich freue mich darauf, dich … zu sehen.', en: 'I’m looking forward to seeing you …' },
         { de: 'Ich sorge dafür, dass …', en: 'I’ll make sure that …' },
         { de: 'Schon dich, damit …', en: 'Take it easy, so that …' },
       ],

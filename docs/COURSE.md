@@ -84,7 +84,7 @@ moves into Üben* and *The course becomes a place to stay*.
 
 ## The serial
 
-One story runs through the whole course, one chapter a unit: 66 chapters, 17,377 words
+One story runs through the whole course, one chapter a unit: 66 chapters, 17,411 words
 of German. **Maya Collins**, from Manchester, arrives in Leipzig for a German course in
 A1 (*Hallo, ich bin Maya*). From A1 to B1 she works, rents, falls ill, makes friends
 and falls in love there. At B2 she is deputy head of her office. At C1 she runs it *and*
