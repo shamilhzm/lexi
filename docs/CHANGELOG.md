@@ -34,6 +34,221 @@ recalled, is why a first sight only ticks.
 
 ---
 
+### 2026-12-26 · 243 more everyday words
+
+**Why.** BACKLOG, *More cards, from the same lists*. The batch of 2026-12-25 covered jobs, the
+kitchen and the household. These are the everyday words still without a card around them: the
+body, animals, plants, materials, food, school, music, small actions and what people are like.
+
+- **How they were chosen.** Every noun, verb, adjective and adverb in Lexi's own dictionary that
+  no card answers, sorted by how often German uses it, then read by hand. Loans, demonyms, names,
+  slurs and compounds of two cards were passed over. The frequency only ordered the reading
+  (`wordfreq`, not shipped).
+- **Every one passed the gate** against de.wiktionary, read on 2026-12-26. None rests on a ruling.
+  Six nouns whose page holds a second word or gender (*der Klee* and the surname, *das Zink* and
+  the instrument) have their plural from the page's own table, in a batch beside the cards.
+- **35 at B1, 132 at B2, 76 at C1.** Nothing below B1, so the first weeks do not change.
+- **The conjugator** made *missverstehte* of *missverstehen*, now *missverstand*. The attested
+  table caught it before it shipped.
+- **Not ranked yet.** The frequency list is on the owner's Mac, so these cards sort last in their
+  level until `corpus:freq` runs there.
+
+Board: the Lexicographer, the Head of German, the Corpus Engineer.
+
+---
+
+### 2026-12-26 · A door for contributors
+
+**Why.** The owner wants Lexi to be the open-source language app of 2027. A clean clone was
+set up as a newcomer would do it, and what got in the way was fixed or filed.
+
+- **CONTRIBUTING** opens with where to start: as a learner, as a German speaker, or with code.
+  It no longer asks for all of VISION before a typo, and it names the Node version.
+- **`docs/SELF-HOSTING.md`** is new. Both base paths were built and served through nginx with
+  the guide's own config and production's security policy, and each opened offline.
+- **Bug and idea forms, and a pull request template,** beside the two word forms.
+- **`corpus:selftest` passes again and runs in `npm test`.** It failed three of its 39 checks
+  unseen (LESSONS, *A check that CI does not run*). Four more broken commands and a stale
+  README section are in BACKLOG, *Found on a clean clone*.
+
+Board: People & Development, Community & Partnerships, the QA Lead, Legal & Licensing, the Clerk.
+
+---
+
+### 2026-12-26 · The about page shows the app first
+
+**Why.** `/about` is the page a stranger is sent to, and it reached the app in section six. It
+had no picture of it, and it still advertised the news stories that went on 2026-12-12. Board:
+Admissions & Marketing, Legal & Licensing, Clerk, UX Writer.
+
+- **The app is section one**: scroll, save, practise, in three screenshots of one word, then
+  what else is there and what Lexi is not. The owner's line stays the headline and Gans follows.
+- **It says what a model wrote**, beside the claim that the facts are looked up
+  (`about.test.ts` holds the two together). The course's unit count is read from the data.
+- **`npm run screens` takes seven pictures**, three of them new (a word saved, its article asked,
+  a course unit). A fixed shuffle makes a rerun draw the same word, and it runs as root on Linux.
+  The install sheet shows all seven.
+- **Link previews.** `/about` names its own address and says what Lexi is. A link to a word page
+  unfurls with the share image; it had none.
+- **Not looked at on the iPhone Simulator**: drawn in headless Chrome at 320, 390 and 1280 px, in
+  both themes on the phone width.
+
+### 2026-12-26 · No drill waits for months, and the queue stops being a list
+
+**Why.** The owner asked for the learning engine to be compared with the evidence and with
+today's open schedulers. A learner who never misses a day was driven through the real session
+builder for 180 days, ten seeds, one session a day (`src/session-habit.test.ts`; the learner
+remembers exactly as FSRS predicts, so this measures the queue and not people).
+
+- **Drills owed the longest are served first.** More come due than a session holds, and they were
+  taken in the order the words were first met, so the same ones were passed over daily. After 180
+  days the longest wait was 143 days on average, and is now 49. Drill answers expected to be
+  remembered rose from 710 to 747; words held did not move (689 and 687).
+- **Reviews due on the same day change order from day to day.** Sorted by the minute, 20% of
+  reviews followed the same card as last time, which lets the last card cue the next. Now 1%.
+- **What it costs.** The drills that waited longest are the ones most forgotten, so a few more
+  drill answers will be wrong. About as many drills are still owed in all (377 before, 392 now).
+- **Tried and dropped.** *Opening no new drill while old ones wait* cleared the debt and lost
+  about an eighth of everything remembered, in one 180-day run. *Serving a backlog by predicted recall*, high or low
+  first, was no better than longest overdue first after 14, 30 or 90 days away.
+- **Not taken: FSRS-7** (ts-fsrs 6, November 2026). It needs each card's whole review history, and
+  the ledger only began on 2026-09-09. See BACKLOG.
+- **No saved schedule is rewritten.** Only the order of a queue changes.
+
+Board: the Timetabler, the Learning Scientist, the Head of Year, the Registrar. No veto.
+
+---
+
+### 2026-12-26 · The first session keeps its promises
+
+**Why.** The app was driven as a newcomer, from the welcome to the next day, on a phone-sized
+screen. The parts were sound and what they said to each other was not.
+
+- **The recap names the day the words come back.** The better a first session went, the emptier
+  its reason to return: ten of ten recalled gives every card two days, so it ended on "Nothing is
+  waiting tomorrow". It now says "10 cards come back on Monday" (`nextReturn`).
+- **A first session cut short is resumed.** After a reload, or a phone reclaiming the app, Üben
+  opened another queue under "You're caught up", and the words just met did not come round again.
+  The queue was stored all along (`interruptedFirstSession`).
+- **The counter shows where the session ends.** It read 1 / 10, 2 / 11, 3 / 12, because each new
+  word adds its second showing. Those are counted from the first card, in every session.
+- **Placement decides where new words start.** It narrowed the filter and the day still counted up
+  from A1, so a learner placed at B1 was taught *das Wasser*. New words now start at the
+  placed level and come back down to the lower ones after it (`teachingOrder`). An unplaced learner's order
+  is unchanged.
+- **The welcome has a line for somebody who knows some German**, *Find your level*. Skipping the
+  test returns to the welcome. The ten words stay the one button.
+- **The welcome is for strangers.** A learner who scrolled past it, saved words and studied them
+  was greeted by it again the next day (`hasBegun`).
+- **Smaller:** the first session's tour is two steps about new words, not three about saved and due
+  ones; its Back arrow returns to Wörter, not Themen; "You're caught up" is not said to somebody
+  who has not started.
+- **Three of the first ten cards were defined as another word:** *auf* "finished; gone (food)",
+  *aus* "over; finished; done; up", *er* as the noun. *sein* had *mein, unser, dein* as opposites.
+  Repaired with `batches/first-session-2026-12-26.json`; `authoring:fix` can now repair opposites.
+- **Checked** in Chromium at phone sizes, not on the simulator.
+
+Board: the Guidance Counsellor, the Head of Year, the Learning Scientist, the Timetabler, the
+Product Designer, the UX Writer, the Classroom Teacher and the Lexicographer.
+
+---
+
+### 2026-12-26 · Lexi for a keyboard, a screen reader and large text
+
+**Why.** The owner wants Lexi to be the open source language app of the year in 2027, and an app
+that some people cannot use is not that. It was audited against WCAG 2.2 AA with axe and a keyboard
+in Chromium: every route and about forty states inside them, in light, in dark, at 320 px, at twice
+the text size and with wide text spacing.
+
+- **Focus stays where the work is.** Every answer, grade and page change dropped the keyboard at the
+  top of the document. `lib/keepFocus.ts` now puts it on the next step, the new page's heading or
+  the next card. It never takes focus from something that has it.
+- **German is read in a German voice.** The exam room's texts, tasks, notes and model answers carry
+  `lang="de"`, and `german-tagged.test.ts` fails on a German line without it.
+- **The bottom bar has its names at large text.** They were `display: none`, so a screen reader met
+  five nameless buttons.
+- **Single-key shortcuts can be switched off** in Settings, for people who dictate
+  (`lexi.keys.v1`, carried in the backup). Arrows, Enter and Space always work.
+- **An answer is announced**: *Right*, or *Not right* with the answer, in the drills and the quizzes.
+  The der/die/das drill showed the verdict by colour alone and has the tick and cross now.
+- **The arrow keys move inside an answer row** and Tab leaves it, as a radio group promises.
+- **Every page has its own title and a heading.** All of them were called the same.
+- **Edges that can be seen.** A field's border is 3:1, and the pressed yellow key on cream has an ink
+  edge.
+- **Nothing runs off the side** in the exam at twice the text size, or in a session at 320 px.
+- **Not checked:** VoiceOver, TalkBack, NVDA, or any real phone. BACKLOG has the list.
+
+Board: the Inclusion Lead, the Product Designer, the Lead Engineer, the Registrar and the
+Assessment Lead.
+
+---
+
+### 2026-12-26 · A faster first word, and every tab offline
+
+**Why.** The owner asked for Lexi to be made the best it can be. This pass measured the
+production build, and read what a learner keeps through an update, a backup and a restore.
+
+**Backup and restore.** When storage would not open at launch and has opened since, the page holds
+only what was done after that. A backup saved then was a fragment recorded as a backup, and a
+restore went where the next launch did not look. Both now ask for a reload first and change nothing.
+
+**Clearing the cache.** *Update now* deleted the dictionary and the recordings a learner had
+downloaded, while Settings went on saying they were there. It now forgets the shell and the boot
+files only. *Reload without the cache*, offered when a launch fails, first checks that the server
+answers: offline, it deleted the only copy of the app.
+
+**The first word.** The three boot files are named in the page, so they load beside the bundle.
+The inflection table and the worker wait for the first word. They waited for `load`, which fires
+while the cards are still arriving.
+
+| `scripts/probe/launch.ts`, the two builds in turn, medians | before | after |
+|---|---|---|
+| first visit, slow 4G | 7,077 ms | 5,101 ms |
+| first visit, fast 4G | 1,863 ms | 1,443 ms |
+| launch, all cached | 906 ms | 828 ms |
+
+**Offline after one visit.** Kurs, Prüfung and Settings, which holds the backup, opened on an error.
+The worker now keeps those three screens on install, about 95 KB gzipped, unless the browser is saving data.
+This narrows a decision of 2026-12-14 (no lazy chunk is fetched ahead): what is *inside* them is still
+kept only when opened or asked for. Everything the first visit fetched is kept too (`lib/keepVisit.ts`),
+and a page that has never been on the device says so.
+
+**Checked** in Chromium, with a deploy between two launches: the schedule, the saved words and the
+downloads all came through. Not on an iPhone.
+
+Board: the Registrar, the Lead Engineer, the DPO, the Site Reliability Lead, the Security Officer
+(the CSP hash moved with the splash script) and the UX Writer.
+
+---
+
+### 2026-12-26 · Five ways a grade could be lost, and a browser in CI
+
+**Why.** The owner asked for the riskiest code and the untested journeys to be hardened. The
+store and `lib/idb.ts` were each tested, with the other mocked; the faults sat between them.
+
+- **A dead database connection is reopened.** The browser can close it under a running page
+  (iOS does, to an app in the background). Every write after that failed until a reload.
+- **A page that closes right after a grade keeps it.** The write reads first, and a closing
+  page never gets to its second half. The unsaved cards now also go to localStorage, and the
+  next boot merges them.
+- **A session without IndexedDB is merged at the next good boot.** It was saved to
+  localStorage and never read again. The more-practised card wins.
+- **A grade given before the history loaded is replayed onto it.** It used to be scheduled as
+  a first sight and saved over the word's real history.
+- **Damaged data no longer blocks anything.** A restored card with an unreadable date could
+  not be graded; one bad row in the exposure log stopped *Heute* from opening.
+- **`npm run e2e`**, in CI: seven journeys over the built app in Chromium, with production's
+  headers and empty storage. It fails on any uncaught error, CSP refusal or request that
+  leaves the device.
+- **CI also lints**, and the development tools have no known vulnerabilities (Vitest 2 → 5).
+  Nothing that ships to a learner had one. Dependabot proposes updates weekly, Vercel installs
+  the lockfile exactly, and `SECURITY.md` says how to report a hole.
+
+Board: the Registrar, the Lead Engineer, the QA Lead, the Security Officer, Legal & Licensing
+(Playwright is Apache-2.0 and never ships).
+
+---
+
 ### 2026-12-26 · Genau hinhören: an ear trainer
 
 **Merged on 2026-12-26** (PR 14), on the owner's word, with the VISION ruling it needed.

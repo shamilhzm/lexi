@@ -91,9 +91,17 @@ const dropCanonicalCorpus = {
  *  still ships, because a shell older than the pack asks for it. */
 const cardsPack = (() => {
   const source = join('public', 'data', 'cards.json');
+  let base = '/';
   const packed = () => JSON.stringify(packCards(JSON.parse(readFileSync(source, 'utf8')), LATE));
   return {
     name: 'lexi-cards-pack',
+    configResolved(config: { base: string }) { base = config.base; },
+    /** The three files the boot asks for (`initData`), named in the page so they are
+     *  fetched beside the bundle and not after it has arrived and run (2026-12-26).
+     *  `crossorigin` is what lets a plain `fetch()` use a preload. */
+    transformIndexHtml: () => ['cards.pack', 'sectors', 'freq'].map((f) => ({
+      tag: 'link', attrs: { rel: 'preload', as: 'fetch', crossorigin: true, href: `${base}data/${f}.json` }, injectTo: 'head' as const,
+    })),
     configureServer(server: { middlewares: { use: (fn: (req: { url?: string }, res: { setHeader: (k: string, v: string) => void; end: (s: string) => void }, next: () => void) => void) => void } }) {
       server.middlewares.use((req, res, next) => {
         if (!req.url?.split('?')[0].endsWith('/data/cards.pack.json')) return next();

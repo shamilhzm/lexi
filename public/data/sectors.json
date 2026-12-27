@@ -105,7 +105,7 @@
   },
   {
     "name": "Hobbies & leisure",
-    "count": 48,
+    "count": 57,
     "levels": [
       "A1",
       "A2",
@@ -128,7 +128,7 @@
   },
   {
     "name": "Intermediate everyday verbs",
-    "count": 91,
+    "count": 136,
     "levels": [
       "A2",
       "B1",
@@ -212,7 +212,7 @@
   },
   {
     "name": "Music & Theatre",
-    "count": 81,
+    "count": 88,
     "levels": [
       "A2",
       "B1",
@@ -439,7 +439,7 @@
   },
   {
     "name": "Language",
-    "count": 60,
+    "count": 64,
     "levels": [
       "A2",
       "B1",
@@ -613,7 +613,7 @@
   },
   {
     "name": "School",
-    "count": 33,
+    "count": 45,
     "levels": [
       "A1",
       "A2",
@@ -740,7 +740,7 @@
   },
   {
     "name": "Emotions",
-    "count": 313,
+    "count": 321,
     "levels": [
       "A1",
       "A2",
@@ -764,7 +764,7 @@
   },
   {
     "name": "Family",
-    "count": 87,
+    "count": 91,
     "levels": [
       "A1",
       "A2",
@@ -808,7 +808,7 @@
   },
   {
     "name": "People",
-    "count": 72,
+    "count": 82,
     "levels": [
       "A1",
       "A2",
@@ -843,7 +843,7 @@
   },
   {
     "name": "Food & drink",
-    "count": 321,
+    "count": 340,
     "levels": [
       "A1",
       "A2",
@@ -933,7 +933,7 @@
   },
   {
     "name": "Body & health",
-    "count": 127,
+    "count": 154,
     "levels": [
       "A1",
       "A2",
@@ -1127,7 +1127,7 @@
   },
   {
     "name": "Home",
-    "count": 330,
+    "count": 348,
     "levels": [
       "A1",
       "A2",
@@ -1249,7 +1249,7 @@
   },
   {
     "name": "Adjectives",
-    "count": 764,
+    "count": 803,
     "levels": [
       "A1",
       "A2",
@@ -1463,7 +1463,7 @@
   },
   {
     "name": "Animals",
-    "count": 135,
+    "count": 151,
     "levels": [
       "A2",
       "B1",
@@ -1518,7 +1518,7 @@
   },
   {
     "name": "Landscape & nature",
-    "count": 89,
+    "count": 107,
     "levels": [
       "A2",
       "B1",
@@ -2098,7 +2098,7 @@
   },
   {
     "name": "Social life",
-    "count": 106,
+    "count": 109,
     "levels": [
       "A1",
       "A2",
@@ -2215,7 +2215,7 @@
   },
   {
     "name": "Science & Technology",
-    "count": 66,
+    "count": 70,
     "levels": [
       "B1",
       "B2",

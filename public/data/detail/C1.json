@@ -6084,6 +6084,21 @@
       }
     ]
   },
+  "voc:C1:betäuben": {
+    "ipa": "bəˈtɔɪ̯bn̩",
+    "ex": [
+      {
+        "de": "Der Zahnarzt betäubt zuerst den Zahn.",
+        "en": "The dentist numbs the tooth first.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Vor dem Eingriff wurde der Finger örtlich betäubt.",
+        "en": "The finger was numbed locally before the procedure.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:beugen": {
     "ipa": "ˈbɔɪ̯ɡn̩",
     "ex": [
@@ -10273,6 +10288,21 @@
       }
     ]
   },
+  "voc:C1:das Ohrläppchen": {
+    "ipa": "ˈoːɐ̯ˌlɛpçən",
+    "ex": [
+      {
+        "de": "Sie trägt drei kleine Ringe im Ohrläppchen.",
+        "en": "She wears three small rings in her earlobe.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Vor Kälte wurden seine Ohrläppchen ganz rot.",
+        "en": "His earlobes turned bright red from the cold.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:das Outsourcing": {
     "ipa": "ˈaʊ̯tsɔːsɪŋ",
     "ex": [
@@ -10284,6 +10314,21 @@
       {
         "de": "Das Outsourcing der IT war ein Fehler.",
         "en": "Outsourcing the IT was a mistake.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Paddel": {
+    "ipa": "ˈpadl̩",
+    "ex": [
+      {
+        "de": "Mir ist das Paddel ins Wasser gefallen.",
+        "en": "I dropped the paddle in the water.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Für das Kanu brauchen wir zwei Paddel.",
+        "en": "We need two paddles for the canoe.",
         "lvl": "C1"
       }
     ]
@@ -10646,6 +10691,21 @@
       {
         "de": "Der Dirigent legte die Noten auf das Pult.",
         "en": "The conductor put the score on the stand.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Quecksilber": {
+    "ipa": "ˈkvɛkˌzɪlbɐ",
+    "ex": [
+      {
+        "de": "In alten Thermometern ist Quecksilber.",
+        "en": "There is mercury in old thermometers.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Quecksilber ist giftig und bei Zimmertemperatur flüssig.",
+        "en": "Mercury is poisonous and liquid at room temperature.",
         "lvl": "C1"
       }
     ]
@@ -11461,6 +11521,21 @@
       }
     ]
   },
+  "voc:C1:das Temperament": {
+    "ipa": "tɛmpəʁaˈmɛnt",
+    "ex": [
+      {
+        "de": "Die beiden Schwestern haben ein sehr verschiedenes Temperament.",
+        "en": "The two sisters have very different temperaments.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mit ihrem Temperament reißt sie alle mit.",
+        "en": "Her liveliness carries everyone along.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:das Terrain": {
     "ipa": "tɛˈʁɛ̃ː",
     "ex": [
@@ -12136,6 +12211,21 @@
       {
         "de": "Seit Januar schwingt sie in der Firma das Zepter.",
         "en": "Since January she has been running the show at the company.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:das Zink": {
+    "ipa": "t͡sɪŋk",
+    "ex": [
+      {
+        "de": "Nüsse und Käse enthalten viel Zink.",
+        "en": "Nuts and cheese contain a lot of zinc.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Dach ist mit Zink beschichtet.",
+        "en": "The roof is coated with zinc.",
         "lvl": "C1"
       }
     ]
@@ -14150,6 +14240,21 @@
       }
     ]
   },
+  "voc:C1:der Bluterguss": {
+    "ipa": "ˈbluːtʔɛɐ̯ˌɡʊs",
+    "ex": [
+      {
+        "de": "Nach dem Sturz hatte sie einen großen Bluterguss am Knie.",
+        "en": "After the fall she had a large bruise on her knee.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Bluterguss ist erst blau und wird dann gelb.",
+        "en": "The bruise is blue at first and then turns yellow.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Bluthochdruck": {
     "ipa": "ˈbluːtˌhoːxdʁʊk",
     "ex": [
@@ -14663,6 +14768,21 @@
       }
     ]
   },
+  "voc:C1:der Efeu": {
+    "ipa": "ˈeːfɔɪ̯",
+    "ex": [
+      {
+        "de": "Die ganze Wand ist mit Efeu bewachsen.",
+        "en": "The whole wall is covered with ivy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Efeu klettert bis zum Dach hinauf.",
+        "en": "The ivy climbs right up to the roof.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Egoismus": {
     "ipa": "eɡoˈɪsmʊs",
     "def": "Putting your own interests first at other people’s expense.",
@@ -14964,6 +15084,21 @@
       {
         "de": "Der Einzug ist für Mai geplant.",
         "en": "The move-in is planned for May.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Eiter": {
+    "ipa": "ˈaɪ̯tɐ",
+    "ex": [
+      {
+        "de": "Aus der Wunde kommt Eiter.",
+        "en": "Pus is coming out of the wound.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Arzt entfernte den Eiter und reinigte die Stelle.",
+        "en": "The doctor removed the pus and cleaned the spot.",
         "lvl": "C1"
       }
     ]
@@ -16337,6 +16472,21 @@
       }
     ]
   },
+  "voc:C1:der Heuchler": {
+    "ipa": "ˈhɔɪ̯çlɐ",
+    "ex": [
+      {
+        "de": "Er predigt Verzicht und fliegt jede Woche, dieser Heuchler!",
+        "en": "He preaches doing without and flies every week, the hypocrite!",
+        "lvl": "C1"
+      },
+      {
+        "de": "Heuchler sagen das eine und tun das andere.",
+        "en": "Hypocrites say one thing and do another.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Hilferuf": {
     "ipa": "ˈhɪlfəˌʁuːf",
     "ex": [
@@ -17149,6 +17299,21 @@
       }
     ]
   },
+  "voc:C1:der Klee": {
+    "ipa": "kleː",
+    "ex": [
+      {
+        "de": "Die Kaninchen fressen gern Klee.",
+        "en": "The rabbits like eating clover.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Auf der Wiese blüht weißer Klee.",
+        "en": "White clover is flowering in the meadow.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Klerus": {
     "ipa": "ˈkleːʁʊs",
     "ex": [
@@ -17585,6 +17750,21 @@
       }
     ]
   },
+  "voc:C1:der Krater": {
+    "ipa": "ˈkʁaːtɐ",
+    "ex": [
+      {
+        "de": "Der Krater des Vulkans ist einen Kilometer breit.",
+        "en": "The volcano's crater is a kilometre wide.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Auf dem Mond gibt es unzählige Krater.",
+        "en": "There are countless craters on the moon.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Krawall": {
     "ipa": "kʁaˈval",
     "ex": [
@@ -17887,6 +18067,21 @@
       }
     ]
   },
+  "voc:C1:der Lehm": {
+    "ipa": "leːm",
+    "ex": [
+      {
+        "de": "Früher baute man Häuser aus Lehm.",
+        "en": "People used to build houses out of clay.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Nach dem Regen klebte der Lehm an den Stiefeln.",
+        "en": "After the rain the clay stuck to the boots.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Lehrauftrag": {
     "ipa": "ˈleːɐ̯ʔaʊ̯fˌtʁaːk",
     "ex": [
@@ -18184,6 +18379,21 @@
       {
         "de": "Der Marktwert der Firma ist gesunken.",
         "en": "The company's market value has fallen.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Marmor": {
+    "ipa": "ˈmaʁmoːɐ̯",
+    "ex": [
+      {
+        "de": "Die Treppe im Rathaus ist aus Marmor.",
+        "en": "The staircase in the town hall is made of marble.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Künstler arbeitet am liebsten mit weißem Marmor.",
+        "en": "The artist likes working with white marble best.",
         "lvl": "C1"
       }
     ]
@@ -18774,6 +18984,21 @@
       }
     ]
   },
+  "voc:C1:der Nieselregen": {
+    "ipa": "ˈniːzl̩ˌʁeːɡn̩",
+    "ex": [
+      {
+        "de": "Bei Nieselregen nehme ich keinen Schirm mit.",
+        "en": "I don't take an umbrella when it's just drizzling.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Nieselregen hielt den ganzen Tag an.",
+        "en": "The drizzle went on all day.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Nordwesten": {
     "ipa": "nɔʁtˈvɛstn̩",
     "def": "The direction or region between north and west.",
@@ -19101,6 +19326,21 @@
       {
         "de": "Der Pegel in Köln zeigte am Morgen acht Meter.",
         "en": "The Cologne gauge showed eight metres in the morning.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Pelikan": {
+    "ipa": "ˈpeːlikaːn",
+    "ex": [
+      {
+        "de": "Der Pelikan fängt Fische mit seinem großen Schnabel.",
+        "en": "The pelican catches fish with its big beak.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Zoo werden um drei Uhr die Pelikane gefüttert.",
+        "en": "The pelicans at the zoo are fed at three o'clock.",
         "lvl": "C1"
       }
     ]
@@ -19875,6 +20115,21 @@
       }
     ]
   },
+  "voc:C1:der Reim": {
+    "ipa": "ʁaɪ̯m",
+    "ex": [
+      {
+        "de": "Das Gedicht hat keinen Reim.",
+        "en": "The poem has no rhyme.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kinder lernen Wörter leichter mit Reimen.",
+        "en": "Children learn words more easily with rhymes.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Reiz": {
     "ipa": "ʁaɪ̯t͡s",
     "ex": [
@@ -20597,6 +20852,21 @@
       }
     ]
   },
+  "voc:C1:der Schwefel": {
+    "ipa": "ˈʃveːfl̩",
+    "ex": [
+      {
+        "de": "An der heißen Quelle riecht es nach Schwefel.",
+        "en": "It smells of sulphur at the hot spring.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Reiner Schwefel ist gelb.",
+        "en": "Pure sulphur is yellow.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Schwung": {
     "ipa": "ʃvʊŋ",
     "ex": [
@@ -21265,6 +21535,21 @@
       }
     ]
   },
+  "voc:C1:der Stickstoff": {
+    "ipa": "ˈʃtɪkˌʃtɔf",
+    "ex": [
+      {
+        "de": "Die Luft besteht zum größten Teil aus Stickstoff.",
+        "en": "Air consists mostly of nitrogen.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Pflanzen brauchen Stickstoff zum Wachsen.",
+        "en": "Plants need nitrogen to grow.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:der Stillstand": {
     "ipa": "ˈʃtɪlˌʃtant",
     "ex": [
@@ -21443,6 +21728,36 @@
       {
         "de": "Der Strukturwandel kostete die Region zehntausende Arbeitsplätze.",
         "en": "Structural change cost the region tens of thousands of jobs.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Stängel": {
+    "ipa": "ˈʃtɛŋl̩",
+    "ex": [
+      {
+        "de": "Schneiden Sie die Stängel der Blumen schräg ab.",
+        "en": "Cut the stems of the flowers at an angle.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Stängel ist zu dünn für die schwere Blüte.",
+        "en": "The stem is too thin for the heavy flower.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Stöpsel": {
+    "ipa": "ˈʃtœpsl̩",
+    "ex": [
+      {
+        "de": "Zieh bitte den Stöpsel aus der Wanne.",
+        "en": "Please pull the plug out of the bath.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ohne Stöpsel läuft das Wasser im Waschbecken ab.",
+        "en": "Without a plug the water runs out of the washbasin.",
         "lvl": "C1"
       }
     ]
@@ -21912,6 +22227,21 @@
       {
         "de": "Die Ärzte entfernen den Tumor.",
         "en": "The doctors are removing the tumour.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Tümpel": {
+    "ipa": "ˈtʏmpl̩",
+    "ex": [
+      {
+        "de": "Im Tümpel leben Frösche und Libellen.",
+        "en": "Frogs and dragonflies live in the pond.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Nach dem trockenen Sommer war der Tümpel leer.",
+        "en": "After the dry summer the pond was empty.",
         "lvl": "C1"
       }
     ]
@@ -23012,6 +23342,21 @@
       {
         "de": "Sie ist eine bekannte Wirtschaftswissenschaftlerin.",
         "en": "She is a well-known economist.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:der Witzbold": {
+    "ipa": "ˈvɪt͡sˌbɔlt",
+    "ex": [
+      {
+        "de": "Welcher Witzbold hat meine Schuhe versteckt?",
+        "en": "Which joker has hidden my shoes?",
+        "lvl": "C1"
+      },
+      {
+        "de": "Unser Onkel ist der Witzbold der Familie.",
+        "en": "Our uncle is the joker of the family.",
         "lvl": "C1"
       }
     ]
@@ -27963,6 +28308,21 @@
       }
     ]
   },
+  "voc:C1:die Eichel": {
+    "ipa": "ˈaɪ̯çl̩",
+    "ex": [
+      {
+        "de": "Das Eichhörnchen versteckt eine Eichel.",
+        "en": "The squirrel is hiding an acorn.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Unter dem Baum liegen viele Eicheln.",
+        "en": "There are many acorns under the tree.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Eigenverantwortung": {
     "ipa": "ˈaɪ̯ɡn̩fɛɐ̯ʔantˌvɔʁtʊŋ",
     "def": "The duty to answer for one's own actions and choices.",
@@ -28274,6 +28634,21 @@
       {
         "de": "Die Einwirkung von Sonne schadet der Haut.",
         "en": "Exposure to the sun harms the skin.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Eleganz": {
+    "ipa": "eleˈɡant͡s",
+    "ex": [
+      {
+        "de": "Die Tänzerin bewegt sich mit großer Eleganz.",
+        "en": "The dancer moves with great elegance.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Kleid verbindet Eleganz und Komfort.",
+        "en": "The dress combines elegance and comfort.",
         "lvl": "C1"
       }
     ]
@@ -29485,6 +29860,21 @@
       {
         "de": "Europa wird immer mehr zur Festung.",
         "en": "Europe is increasingly becoming a fortress.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Fichte": {
+    "ipa": "ˈfɪçtə",
+    "ex": [
+      {
+        "de": "Die Fichte leidet unter der Trockenheit.",
+        "en": "The spruce is suffering from the drought.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Hinter dem Haus stehen hohe Fichten.",
+        "en": "There are tall spruces behind the house.",
         "lvl": "C1"
       }
     ]
@@ -31107,6 +31497,21 @@
       }
     ]
   },
+  "voc:C1:die Heuchelei": {
+    "ipa": "hɔɪ̯çəˈlaɪ̯",
+    "ex": [
+      {
+        "de": "Sein Mitleid war reine Heuchelei.",
+        "en": "His sympathy was pure hypocrisy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie hat genug von der Heuchelei in der Politik.",
+        "en": "She has had enough of the hypocrisy in politics.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Hierarchie": {
     "ipa": "hiʁaʁˈçiː",
     "ex": [
@@ -32033,6 +32438,21 @@
       }
     ]
   },
+  "voc:C1:die Knospe": {
+    "ipa": "ˈknɔspə",
+    "ex": [
+      {
+        "de": "Die Rose hat schon viele Knospen.",
+        "en": "The rose already has many buds.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Aus der Knospe wird bald eine Blüte.",
+        "en": "The bud will soon become a flower.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Kohärenz": {
     "ipa": "kohɛˈʁɛnt͡s",
     "def": "The quality of fitting together in a clear, logical way.",
@@ -32901,6 +33321,21 @@
       }
     ]
   },
+  "voc:C1:die Libelle": {
+    "ipa": "liˈbɛlə",
+    "ex": [
+      {
+        "de": "Eine blaue Libelle fliegt über den Teich.",
+        "en": "A blue dragonfly is flying over the pond.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Libellen leben meistens in der Nähe von Wasser.",
+        "en": "Dragonflies mostly live near water.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Liberalisierung": {
     "ipa": "libeʁaliˈziːʁʊŋ",
     "ex": [
@@ -33674,6 +34109,21 @@
       }
     ]
   },
+  "voc:C1:die Naivität": {
+    "ipa": "naiviˈtɛːt",
+    "ex": [
+      {
+        "de": "Seine Naivität hat ihn viel Geld gekostet.",
+        "en": "His naivety cost him a lot of money.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Mit kindlicher Naivität glaubte sie jedes Wort.",
+        "en": "With childlike naivety she believed every word.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Namensgebung": {
     "ipa": "ˈnaːmənsˌɡeːbʊŋ",
     "ex": [
@@ -34136,6 +34586,21 @@
       {
         "de": "Die Offerte gilt bis Ende des Monats.",
         "en": "The offer is valid until the end of the month.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Ohrfeige": {
+    "ipa": "ˈoːɐ̯ˌfaɪ̯ɡə",
+    "ex": [
+      {
+        "de": "Sie gab ihm eine Ohrfeige.",
+        "en": "She slapped him in the face.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Wahlergebnis ist eine Ohrfeige für die Regierung.",
+        "en": "The election result is a slap in the face for the government.",
         "lvl": "C1"
       }
     ]
@@ -35872,6 +36337,21 @@
       {
         "de": "Er gehört zur alten Riege der Partei.",
         "en": "He belongs to the party's old guard.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Ritze": {
+    "ipa": "ˈʁɪt͡sə",
+    "ex": [
+      {
+        "de": "Der Wind kommt durch die Ritzen im Fenster.",
+        "en": "The wind comes through the cracks in the window.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Münze ist in eine Ritze im Sofa gefallen.",
+        "en": "The coin fell into a gap in the sofa.",
         "lvl": "C1"
       }
     ]
@@ -37855,6 +38335,21 @@
       {
         "de": "Nach dem Regen ist die Talsperre voll.",
         "en": "After the rain the reservoir is full.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Tapferkeit": {
+    "ipa": "ˈtap͡fɐkaɪ̯t",
+    "ex": [
+      {
+        "de": "Der Soldat wurde für seine Tapferkeit geehrt.",
+        "en": "The soldier was honoured for his bravery.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Alle lobten die Tapferkeit des kranken Kindes.",
+        "en": "Everyone praised the sick child's bravery.",
         "lvl": "C1"
       }
     ]
@@ -40051,6 +40546,21 @@
       }
     ]
   },
+  "voc:C1:die Vollnarkose": {
+    "ipa": "ˈfɔlnaʁˌkoːzə",
+    "ex": [
+      {
+        "de": "Die Operation findet unter Vollnarkose statt.",
+        "en": "The operation takes place under general anaesthetic.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Vor der Vollnarkose darf man nichts essen.",
+        "en": "You mustn't eat anything before a general anaesthetic.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Vollstreckung": {
     "ipa": "fɔlˈʃtʁɛkʊŋ",
     "ex": [
@@ -40493,6 +41003,21 @@
       }
     ]
   },
+  "voc:C1:die Widmung": {
+    "ipa": "ˈvɪtmʊŋ",
+    "ex": [
+      {
+        "de": "Vorne im Buch steht eine Widmung des Autors.",
+        "en": "There is a dedication by the author at the front of the book.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie schrieb eine kurze Widmung für ihren Lehrer.",
+        "en": "She wrote a short dedication for her teacher.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:die Wiederaufnahme": {
     "ipa": "viːdɐˈʔaʊ̯fnaːmə",
     "ex": [
@@ -40794,6 +41319,21 @@
       {
         "de": "Der Film fiel der Zensur zum Opfer.",
         "en": "The film fell victim to the censors.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:die Zerrung": {
+    "ipa": "ˈt͡sɛʁʊŋ",
+    "ex": [
+      {
+        "de": "Mit einer Zerrung solltest du nicht laufen.",
+        "en": "You shouldn't run with a pulled muscle.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Stürmer fällt wegen einer Zerrung im Oberschenkel aus.",
+        "en": "The striker is out with a thigh strain.",
         "lvl": "C1"
       }
     ]
@@ -41967,6 +42507,21 @@
       }
     ]
   },
+  "voc:C1:düngen": {
+    "ipa": "ˈdʏŋən",
+    "ex": [
+      {
+        "de": "Im Frühling düngen wir den Rasen.",
+        "en": "In spring we fertilise the lawn.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Rosen werden zweimal im Jahr gedüngt.",
+        "en": "The roses are fertilised twice a year.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:dürftig": {
     "ipa": "ˈdʏʁftɪç",
     "ex": [
@@ -42311,6 +42866,21 @@
       {
         "de": "Wer eine Kaution hinterlegt, bekommt sie am Ende zurück.",
         "en": "Whoever puts down a deposit gets it back in the end.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:einfallsreich": {
+    "ipa": "ˈaɪ̯nfalsˌʁaɪ̯ç",
+    "ex": [
+      {
+        "de": "Unsere Köchin ist sehr einfallsreich.",
+        "en": "Our cook is very inventive.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kinder bauten eine einfallsreiche Maschine aus Karton.",
+        "en": "The children built an inventive machine out of cardboard.",
         "lvl": "C1"
       }
     ]
@@ -43703,6 +44273,21 @@
       {
         "de": "Das Gericht erachtete die Klage für unbegründet.",
         "en": "The court deemed the claim unfounded.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:erahnen": {
+    "ipa": "ɛɐ̯ˈʔaːnən",
+    "ex": [
+      {
+        "de": "Im Nebel konnte man die Berge nur erahnen.",
+        "en": "In the fog you could only guess at the mountains.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Niemand erahnte, wie krank sie war.",
+        "en": "Nobody sensed how ill she was.",
         "lvl": "C1"
       }
     ]
@@ -45394,6 +45979,21 @@
       }
     ]
   },
+  "voc:C1:flackern": {
+    "ipa": "ˈflakɐn",
+    "ex": [
+      {
+        "de": "Die Kerze flackert im Wind.",
+        "en": "The candle is flickering in the wind.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Licht flackerte kurz und ging dann aus.",
+        "en": "The light flickered briefly and then went out.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:flankieren": {
     "ipa": "flaŋˈkiːʁən",
     "ex": [
@@ -45420,6 +46020,21 @@
       {
         "de": "Ein Schmetterling flatterte durch den Garten.",
         "en": "A butterfly fluttered through the garden.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:flauschig": {
+    "ipa": "ˈflaʊ̯ʃɪç",
+    "ex": [
+      {
+        "de": "Der Pullover ist warm und flauschig.",
+        "en": "The jumper is warm and fluffy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Küken hat flauschige Federn.",
+        "en": "The chick has fluffy feathers.",
         "lvl": "C1"
       }
     ]
@@ -47322,6 +47937,21 @@
       }
     ]
   },
+  "voc:C1:glitzern": {
+    "ipa": "ˈɡlɪt͡sɐn",
+    "ex": [
+      {
+        "de": "Der Schnee glitzert in der Sonne.",
+        "en": "The snow is glittering in the sun.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ihr Kleid glitzerte im Licht der Lampen.",
+        "en": "Her dress sparkled in the light of the lamps.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:global": {
     "ipa": "ɡloˈbaːl",
     "def": "Affecting or covering the whole world.",
@@ -47454,6 +48084,21 @@
       {
         "de": "Die Spannung im Raum war greifbar.",
         "en": "The tension in the room was palpable.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:grell": {
+    "ipa": "ɡʁɛl",
+    "ex": [
+      {
+        "de": "Das grelle Licht tut mir in den Augen weh.",
+        "en": "The glaring light hurts my eyes.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Farben auf dem Plakat sind zu grell.",
+        "en": "The colours on the poster are too garish.",
         "lvl": "C1"
       }
     ]
@@ -48611,6 +49256,21 @@
       }
     ]
   },
+  "voc:C1:hinterhältig": {
+    "ipa": "ˈhɪntɐˌhɛltɪç",
+    "ex": [
+      {
+        "de": "Das war ein hinterhältiger Trick.",
+        "en": "That was an underhand trick.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ich finde ihn falsch und hinterhältig.",
+        "en": "I think he's false and devious.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:hinweg": {
     "ipa": "hɪnˈvɛk",
     "ex": [
@@ -49276,6 +49936,21 @@
       }
     ]
   },
+  "voc:C1:inhalieren": {
+    "ipa": "ɪnhaˈliːʁən",
+    "ex": [
+      {
+        "de": "Bei Husten inhaliere ich heißen Dampf.",
+        "en": "When I have a cough I inhale hot steam.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Das Medikament wird zweimal täglich inhaliert.",
+        "en": "The medicine is inhaled twice a day.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:inhaltlich": {
     "ipa": "ˈɪnhaltlɪç",
     "ex": [
@@ -49852,6 +50527,21 @@
       }
     ]
   },
+  "voc:C1:jonglieren": {
+    "ipa": "ʒɔ̃ˈɡliːʁən",
+    "ex": [
+      {
+        "de": "Der Clown jongliert mit fünf Bällen.",
+        "en": "The clown is juggling with five balls.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kannst du jonglieren?",
+        "en": "Can you juggle?",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:journalistisch": {
     "ipa": "ʒʊʁnaˈlɪstɪʃ",
     "ex": [
@@ -49923,6 +50613,21 @@
       {
         "de": "Der Unfall jährt sich im Mai.",
         "en": "May will be a year since the accident.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:jäten": {
+    "ipa": "ˈjɛːtn̩",
+    "ex": [
+      {
+        "de": "Oma jätet im Garten Unkraut.",
+        "en": "Grandma is weeding in the garden.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Ich habe den ganzen Vormittag Unkraut gejätet.",
+        "en": "I spent the whole morning weeding.",
         "lvl": "C1"
       }
     ]
@@ -50184,6 +50889,21 @@
       }
     ]
   },
+  "voc:C1:kleinlaut": {
+    "ipa": "ˈklaɪ̯nˌlaʊ̯t",
+    "ex": [
+      {
+        "de": "Nach der Niederlage war er ziemlich kleinlaut.",
+        "en": "He was rather subdued after the defeat.",
+        "lvl": "C1"
+      },
+      {
+        "de": "„Tut mir leid“, sagte sie kleinlaut.",
+        "en": "\"I'm sorry,\" she said sheepishly.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:klimatisch": {
     "ipa": "kliˈmaːtɪʃ",
     "ex": [
@@ -50210,6 +50930,21 @@
       {
         "de": "Er ist klinisch tot.",
         "en": "He is clinically dead.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:klirren": {
+    "ipa": "ˈklɪʁən",
+    "ex": [
+      {
+        "de": "Bei der Explosion klirrten die Fenster.",
+        "en": "The windows rattled in the explosion.",
+        "lvl": "C1"
+      },
+      {
+        "de": "In der Küche klirren die Gläser.",
+        "en": "Glasses are clinking in the kitchen.",
         "lvl": "C1"
       }
     ]
@@ -50289,6 +51024,21 @@
       }
     ]
   },
+  "voc:C1:knarren": {
+    "ipa": "ˈknaʁən",
+    "ex": [
+      {
+        "de": "Die alte Treppe knarrt bei jedem Schritt.",
+        "en": "The old staircase creaks with every step.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Nachts knarrte irgendwo eine Tür.",
+        "en": "At night a door creaked somewhere.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:knifflig": {
     "ipa": "ˈknɪflɪç",
     "ex": [
@@ -50300,6 +51050,21 @@
       {
         "de": "Die Aufgabe war ziemlich knifflig.",
         "en": "The task was rather fiddly.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:knistern": {
+    "ipa": "ˈknɪstɐn",
+    "ex": [
+      {
+        "de": "Das Feuer knistert im Kamin.",
+        "en": "The fire is crackling in the fireplace.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Hinter mir knisterte jemand mit einer Tüte.",
+        "en": "Someone behind me was rustling a bag.",
         "lvl": "C1"
       }
     ]
@@ -50928,6 +51693,21 @@
       {
         "de": "Ist die Bundeswehr kriegstüchtig?",
         "en": "Is the German army war-ready?",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:kritzeln": {
+    "ipa": "ˈkʁɪt͡sl̩n",
+    "ex": [
+      {
+        "de": "Er kritzelt beim Telefonieren kleine Figuren auf den Block.",
+        "en": "He scribbles little figures on the pad while he's on the phone.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie kritzelte ihre Nummer auf einen Zettel.",
+        "en": "She scribbled her number on a piece of paper.",
         "lvl": "C1"
       }
     ]
@@ -51760,6 +52540,21 @@
       {
         "de": "Er bekam ein lukratives Angebot aus Zürich.",
         "en": "He got a lucrative offer from Zurich.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:lustlos": {
+    "ipa": "ˈlʊstˌloːs",
+    "ex": [
+      {
+        "de": "Er stochert lustlos in seinem Essen.",
+        "en": "He's picking listlessly at his food.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Mannschaft zeigte ein lustloses Spiel.",
+        "en": "The team played an unenthusiastic match.",
         "lvl": "C1"
       }
     ]
@@ -53095,6 +53890,21 @@
       }
     ]
   },
+  "voc:C1:motzen": {
+    "ipa": "ˈmɔt͡sn̩",
+    "ex": [
+      {
+        "de": "Hör auf zu motzen!",
+        "en": "Stop moaning!",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er motzt immer, wenn er aufräumen soll.",
+        "en": "He always moans when he's told to tidy up.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:munkeln": {
     "ipa": "ˈmʊŋkl̩n",
     "ex": [
@@ -53278,6 +54088,21 @@
       }
     ]
   },
+  "voc:C1:nachahmen": {
+    "ipa": "ˈnaːxˌʔaːmən",
+    "ex": [
+      {
+        "de": "Der Papagei kann Stimmen nachahmen.",
+        "en": "The parrot can imitate voices.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Kinder wollen ihre Eltern oft nachahmen.",
+        "en": "Children often want to imitate their parents.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:nachdrücklich": {
     "ipa": "ˈnaːxdʁʏklɪç",
     "ex": [
@@ -53397,6 +54222,21 @@
       {
         "de": "Die Bedingungen waren nachgerade unzumutbar.",
         "en": "The conditions were downright unreasonable.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:nachhaken": {
+    "ipa": "ˈnaːxˌhaːkn̩",
+    "ex": [
+      {
+        "de": "Der Journalist musste mehrmals nachhaken.",
+        "en": "The journalist had to probe several times.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Wenn keine Antwort kommt, musst du nachhaken.",
+        "en": "If no answer comes, you have to follow up.",
         "lvl": "C1"
       }
     ]
@@ -53730,6 +54570,21 @@
       {
         "de": "Das Gymnasium hat einen naturwissenschaftlichen Schwerpunkt.",
         "en": "The school specialises in science.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:necken": {
+    "ipa": "ˈnɛkn̩",
+    "ex": [
+      {
+        "de": "Die Geschwister necken sich gern.",
+        "en": "The brothers and sisters like to tease each other.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er neckte sie wegen ihrer neuen Frisur.",
+        "en": "He teased her about her new hairstyle.",
         "lvl": "C1"
       }
     ]
@@ -54172,6 +55027,21 @@
       }
     ]
   },
+  "voc:C1:nörgeln": {
+    "ipa": "ˈnœʁɡl̩n",
+    "ex": [
+      {
+        "de": "Er nörgelt ständig über das Essen.",
+        "en": "He's constantly grumbling about the food.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Hör auf zu nörgeln und hilf mir lieber!",
+        "en": "Stop nagging and help me instead!",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:obendrein": {
     "ipa": "ˌoːbn̩ˈdʁaɪ̯n",
     "ex": [
@@ -54453,6 +55323,21 @@
       {
         "de": "Sie haben ein altes Restaurant gepachtet.",
         "en": "They leased an old restaurant.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:paddeln": {
+    "ipa": "ˈpadl̩n",
+    "ex": [
+      {
+        "de": "Wir paddeln gemütlich über den See.",
+        "en": "We paddle leisurely across the lake.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Am Wochenende sind sie bis zur Insel gepaddelt.",
+        "en": "At the weekend they paddled as far as the island.",
         "lvl": "C1"
       }
     ]
@@ -54875,6 +55760,21 @@
       {
         "de": "Mich plagt ein schlechtes Gewissen.",
         "en": "I have a guilty conscience.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:plappern": {
+    "ipa": "ˈplapɐn",
+    "ex": [
+      {
+        "de": "Die Kleine plappert den ganzen Tag.",
+        "en": "The little girl chatters all day long.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kinder plapperten fröhlich durcheinander.",
+        "en": "The children were happily chattering all at once.",
         "lvl": "C1"
       }
     ]
@@ -55905,6 +56805,21 @@
       }
     ]
   },
+  "voc:C1:rascheln": {
+    "ipa": "ˈʁaʃl̩n",
+    "ex": [
+      {
+        "de": "Im Laub raschelt eine Maus.",
+        "en": "A mouse is rustling in the leaves.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Blätter raschelten im Wind.",
+        "en": "The leaves rustled in the wind.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:rastlos": {
     "ipa": "ˈʁastˌloːs",
     "ex": [
@@ -56714,6 +57629,21 @@
       }
     ]
   },
+  "voc:C1:rodeln": {
+    "ipa": "ˈʁoːdl̩n",
+    "ex": [
+      {
+        "de": "Wenn es schneit, gehen wir rodeln.",
+        "en": "When it snows we go sledging.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kinder rodeln den Hügel hinunter.",
+        "en": "The children are sledging down the hill.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:roden": {
     "ipa": "ˈʁoːdn̩",
     "ex": [
@@ -57253,6 +58183,21 @@
       }
     ]
   },
+  "voc:C1:schlagfertig": {
+    "ipa": "ˈʃlaːkˌfɛʁtɪç",
+    "ex": [
+      {
+        "de": "Sie ist schlagfertig und lässt sich nichts gefallen.",
+        "en": "She's quick-witted and doesn't put up with anything.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Auf die Frage gab er eine schlagfertige Antwort.",
+        "en": "He gave a quick-witted answer to the question.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:schlechthin": {
     "ipa": "ˈʃlɛçtˈhɪn",
     "ex": [
@@ -57549,6 +58494,21 @@
       }
     ]
   },
+  "voc:C1:schnitzen": {
+    "ipa": "ˈʃnɪt͡sn̩",
+    "ex": [
+      {
+        "de": "Opa schnitzt mir eine Flöte aus Holz.",
+        "en": "Grandpa is carving me a flute out of wood.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Figuren wurden von Hand geschnitzt.",
+        "en": "The figures were carved by hand.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:schnuppern": {
     "ipa": "ˈʃnʊpɐn",
     "ex": [
@@ -57801,6 +58761,21 @@
       {
         "de": "Als Teenager hat er für eine Sängerin geschwärmt.",
         "en": "As a teenager he had a crush on a singer.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:schäbig": {
+    "ipa": "ˈʃɛːbɪç",
+    "ex": [
+      {
+        "de": "Sie wohnten in einem schäbigen Hotel am Bahnhof.",
+        "en": "They stayed in a shabby hotel by the station.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Mantel ist alt und schäbig.",
+        "en": "The coat is old and shabby.",
         "lvl": "C1"
       }
     ]
@@ -58378,6 +59353,36 @@
       {
         "de": "Um gehört zu werden, müssen die Länder sich verbünden.",
         "en": "To be heard, the countries must form an alliance.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:sich vergewissern": {
+    "ipa": "fɛɐ̯ɡəˈvɪsɐn",
+    "ex": [
+      {
+        "de": "Ich vergewissere mich, dass der Herd aus ist.",
+        "en": "I make sure that the cooker is off.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie vergewisserte sich, dass niemand zuhörte.",
+        "en": "She made sure that no one was listening.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:sich verschulden": {
+    "ipa": "fɛɐ̯ˈʃʊldn̩",
+    "ex": [
+      {
+        "de": "Für das Haus haben sie sich hoch verschuldet.",
+        "en": "They got heavily into debt for the house.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Viele Studenten verschulden sich während des Studiums.",
+        "en": "Many students get into debt while studying.",
         "lvl": "C1"
       }
     ]
@@ -59454,6 +60459,21 @@
       }
     ]
   },
+  "voc:C1:stinksauer": {
+    "ipa": "ʃtɪŋkˈzaʊ̯ɐ",
+    "ex": [
+      {
+        "de": "Mein Vater ist stinksauer auf mich.",
+        "en": "My father is really mad at me.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Die Kunden waren stinksauer, weil niemand kam.",
+        "en": "The customers were furious because nobody came.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:stockend": {
     "ipa": "ˈʃtɔkn̩t",
     "ex": [
@@ -60135,6 +61155,21 @@
       }
     ]
   },
+  "voc:C1:temperamentvoll": {
+    "ipa": "ˌtɛmpəʁaˈmɛntfɔl",
+    "ex": [
+      {
+        "de": "Die Band spielte temperamentvolle Musik.",
+        "en": "The band played lively music.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Meine Schwester ist viel temperamentvoller als ich.",
+        "en": "My sister is much more spirited than I am.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:temporär": {
     "ipa": "tɛmpoˈʁɛːɐ̯",
     "ex": [
@@ -60489,6 +61524,21 @@
       {
         "de": "Das Unternehmen trotzt der Krise.",
         "en": "The company is defying the crisis.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:trotzig": {
+    "ipa": "ˈtʁɔt͡sɪç",
+    "ex": [
+      {
+        "de": "„Nein!“, sagte das Kind trotzig.",
+        "en": "\"No!\" said the child defiantly.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie gab eine trotzige Antwort.",
+        "en": "She gave a defiant answer.",
         "lvl": "C1"
       }
     ]
@@ -61183,6 +62233,21 @@
       {
         "de": "Der Verdacht erwies sich als unbegründet.",
         "en": "The suspicion proved groundless.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:unbeholfen": {
+    "ipa": "ˈʊnbəˌhɔlfn̩",
+    "ex": [
+      {
+        "de": "Seine ersten Schritte auf dem Eis waren unbeholfen.",
+        "en": "His first steps on the ice were clumsy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Sie schrieb einen unbeholfenen Liebesbrief.",
+        "en": "She wrote an awkward love letter.",
         "lvl": "C1"
       }
     ]
@@ -63704,6 +64769,21 @@
       }
     ]
   },
+  "voc:C1:verdünnen": {
+    "ipa": "fɛɐ̯ˈdʏnən",
+    "ex": [
+      {
+        "de": "Den Sirup musst du mit Wasser verdünnen.",
+        "en": "You have to dilute the syrup with water.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er verdünnt die Farbe mit etwas Öl.",
+        "en": "He thins the paint with a little oil.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:veredeln": {
     "ipa": "fɛɐ̯ˈʔeːdl̩n",
     "ex": [
@@ -63957,6 +65037,21 @@
       {
         "de": "Die Begeisterung ist längst verflogen.",
         "en": "The enthusiasm faded long ago.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:verführen": {
+    "ipa": "fɛɐ̯ˈfyːʁən",
+    "ex": [
+      {
+        "de": "Die Werbung verführt uns zum Kaufen.",
+        "en": "Advertising tempts us to buy.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Film verführt er die Frau seines Chefs.",
+        "en": "In the film he seduces his boss's wife.",
         "lvl": "C1"
       }
     ]
@@ -65161,6 +66256,21 @@
       {
         "de": "Die Lösung ist sozial verträglich.",
         "en": "The solution is socially acceptable.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:verträumt": {
+    "ipa": "fɛɐ̯ˈtʁɔɪ̯mt",
+    "ex": [
+      {
+        "de": "Sie schaut verträumt aus dem Fenster.",
+        "en": "She's looking dreamily out of the window.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Er war ein verträumtes Kind.",
+        "en": "He was a dreamy child.",
         "lvl": "C1"
       }
     ]
@@ -67371,6 +68481,21 @@
       }
     ]
   },
+  "voc:C1:zappeln": {
+    "ipa": "ˈt͡sapl̩n",
+    "ex": [
+      {
+        "de": "Zappel nicht so auf deinem Stuhl!",
+        "en": "Don't fidget like that on your chair!",
+        "lvl": "C1"
+      },
+      {
+        "de": "Der Fisch zappelte noch im Netz.",
+        "en": "The fish was still wriggling in the net.",
+        "lvl": "C1"
+      }
+    ]
+  },
   "voc:C1:zehren": {
     "ipa": "ˈt͡seːʁən",
     "ex": [
@@ -68618,6 +69743,21 @@
       {
         "de": "Der Kurs ist zwischenzeitlich stark gefallen.",
         "en": "The price fell sharply in the meantime.",
+        "lvl": "C1"
+      }
+    ]
+  },
+  "voc:C1:zwitschern": {
+    "ipa": "ˈt͡svɪt͡ʃɐn",
+    "ex": [
+      {
+        "de": "Am Morgen zwitschern die Vögel vor dem Fenster.",
+        "en": "In the morning the birds chirp outside the window.",
+        "lvl": "C1"
+      },
+      {
+        "de": "Im Baum zwitscherte eine Meise.",
+        "en": "A tit was chirping in the tree.",
         "lvl": "C1"
       }
     ]

@@ -1,6 +1,7 @@
 // Offline end-to-end self-test (no network). Drives the parsers, normalizer,
 // leveling, and the full runBuild() orchestrator over the committed fixtures and
-// asserts the results. This is the pipeline's regression guard — run it in CI.
+// asserts the results. This is the pipeline's regression guard; `npm test` runs it
+// through selftest.test.ts.
 //
 //   node scripts/corpus/selftest.ts        (Node ≥ 22.18 strips types natively)
 import './shim.ts';
@@ -114,7 +115,8 @@ async function main() {
   const byTerm = new Map(added.map((c) => [c.term, c]));
   ok('build: die Rolle present with plural + example', hasCard(byTerm.get('die Rolle'), { plural: 'die Rollen' }));
   ok('build: das Beispiel present', !!byTerm.get('das Beispiel'));
-  ok('build: meinen present as verb', byTerm.get('meinen')?.pos === 'verb');
+  // Not *meinen*: it is also a form of *mein*, so the build does not call it a gap.
+  ok('build: spielen present as verb', byTerm.get('spielen')?.pos === 'verb');
   ok('build: skips inflected form "worden" (form-of, not a lemma)', !added.some((c) => c.term.toLowerCase() === 'worden'));
   ok('build: skips pronoun "denen" (closed-class → grammar)', !added.some((c) => c.term.toLowerCase() === 'denen'));
   ok('build: skips abbreviation "EU"', !added.some((c) => c.term === 'die EU' || c.term === 'EU'));

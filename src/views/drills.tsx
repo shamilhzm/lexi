@@ -43,7 +43,8 @@ import { visibleMode, shownTerm } from '../lib/focus.ts';
 import { pluralForms } from '../lib/matcher.ts';
 import { headPrep, DRILL_PREPS } from '../lib/valency.ts';
 import { governed, ALSO_TAKES } from '../data/government.ts';
-import { cardOf, review, levels, logMiss, logAttempt, streak, statusOf, type MissDetail } from '../store.ts';
+import { DE } from '../lib/german.ts';
+import { cardOf, review, levels, logMiss, logAttempt, singleKeysOn, streak, statusOf, type MissDetail } from '../store.ts';
 import { useStore } from '../useStore.ts';
 import { isDue, Rating } from '../srs.ts';
 import { haptic, markColor } from '../lib/ui.ts';
@@ -577,6 +578,7 @@ export function GenderItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
   };
   return (
     <Card>
+      <Verdict right={picked === null ? null : picked === word.gender} answer={word.gender ?? ''} german />
       <Prompt small="Which article goes with it?" gloss={word.en} fit={shownTerm(stripArticle(word.term))}>{shownTerm(stripArticle(word.term))}</Prompt>
       {/* **Three across, or one column — never two-and-one** *(2026-10-16)*. A fixed
           third of a 375pt card was 67px at an accessibility size, for a 41px "der", and
@@ -595,7 +597,11 @@ export function GenderItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
               // classroom colours der/die/das. Fixed per article, so it gives
               // nothing away; the answer is still marked in green and red pen.
               style={state === 'idle' ? { background: markColor(g), color: 'var(--color-mark-ink)' } : undefined}>
-              {g}
+              {/* Icon and colour, as in every other drill: this one said right and
+                  wrong in green and red alone until 2026-12-26. */}
+              {state === 'right' && <Check size={16} aria-hidden className="inline -mt-0.5 mr-1" />}
+              {state === 'wrong' && <X size={16} aria-hidden className="inline -mt-0.5 mr-1" />}
+              <span lang="de" translate="no">{g}</span>
             </button>
           );
         })}
@@ -683,6 +689,7 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
   });
   return (
     <Card>
+      <Verdict right={picked === null ? null : picked === correct} answer={options[correct]} german={optLang === 'de'} />
       <Prompt small={sub} gloss={hint} big={big} lang={promptLang} fit={fit}>
         {typeof prompt === 'function' ? prompt(picked !== null) : prompt}
       </Prompt>
@@ -706,7 +713,7 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
           );
         })}
       </div>
-      {picked !== null && <div className="mt-5 short:mt-3 flex justify-center"><Button variant="secondary" onClick={() => settle(picked)}>Next →</Button></div>}
+      {picked !== null && <div className="mt-5 short:mt-3 flex justify-center"><Button variant="secondary" data-focus-next onClick={() => settle(picked)}>Next →</Button></div>}
     </Card>
   );
 }
@@ -1431,7 +1438,7 @@ export function TypeItem({ ex, onGrade, promptLang = 'de', noteFor }: {
               </button>
             )}
           </div>
-        : <div className="mt-5 flex justify-center"><Button variant="secondary" onClick={() => onGrade(result)}>Next →</Button></div>}
+        : <div className="mt-5 flex justify-center"><Button variant="secondary" data-focus-next onClick={() => onGrade(result)}>Next →</Button></div>}
     </Card>
   );
 }
@@ -1453,13 +1460,24 @@ function useChoiceKeys({ count, answered, onPick, onNext }: {
         if (answered) { e.preventDefault(); onNext(); }
         return;
       }
-      if (answered) return;
+      if (answered || e.metaKey || e.ctrlKey || e.altKey || !singleKeysOn()) return;
       const n = Number(e.key);
       if (Number.isInteger(n) && n >= 1 && n <= count) { e.preventDefault(); onPick(n - 1); }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
   }, [count, answered, onPick, onNext]);
+}
+
+/** The verdict, for someone who cannot see the option turn green. In the tree before
+ *  the answer, because a live region that arrives with its text is not announced. */
+function Verdict({ right, answer, german }: { right: boolean | null; answer: string; german?: boolean }) {
+  return (
+    <p role="status" className="sr-only">
+      {right === true && 'Right.'}
+      {right === false && <>Not right. The answer is <span {...(german ? DE : {})}>{answer}</span>.</>}
+    </p>
+  );
 }
 
 /** The drill surface. Same material as the flip card — an exercise is the same

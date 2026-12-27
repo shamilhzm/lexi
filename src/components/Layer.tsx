@@ -34,6 +34,7 @@ import { createContext, useCallback, useContext, useEffect, useRef, useState, us
 import { createPortal } from 'react-dom';
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { DE } from '../lib/german.ts';
 
 /** Travel that commits a dismissal. Matches the feed's `SWIPE_PX`: one number
  *  for "a swipe happened", across every surface that has one. */
@@ -124,6 +125,9 @@ const BESIDE = {
   right: 'min-[1280px]:left-auto min-[1280px]:border-l',
 } as const;
 const BESIDE_W = 'min-[1280px]:w-[clamp(340px,calc((100vw-600px)/2),480px)] min-[1280px]:border-line';
+
+/** The doors a layer can lead back to that are named in German. */
+const GERMAN_BACK = new Set(['Wort', 'Wörter', 'Kurs', 'Themen', 'Üben', 'Heute', 'Prüfung', 'Fortschritt']);
 
 export default function Layer({ children, side, label, back = 'Wort', onClose, footer, arrowBack = false, beside = false, wide = false }: {
   children: React.ReactNode;
@@ -279,7 +283,7 @@ export default function Layer({ children, side, label, back = 'Wort', onClose, f
             className="tap-44 inline-flex items-center gap-1.5 rounded-full glass pl-2.5 pr-3.5 h-11
               text-txt active:scale-95 transition mb-3 text-sm font-semibold">
             <BackArrow size={18} />
-            <span lang={back === 'Wort' ? 'de' : undefined} translate={back === 'Wort' ? 'no' : undefined}>{back}</span>
+            <span {...(GERMAN_BACK.has(back) ? DE : {})}>{back}</span>
           </button>
           <LayerOwner value={entry}>{children}</LayerOwner>
           {footer && <div aria-hidden className="h-24" />}
@@ -294,7 +298,7 @@ export default function Layer({ children, side, label, back = 'Wort', onClose, f
       <span className="sr-only">
         {/* Says where back goes, as the button does: "the word" was read out
             over the saved list, the settings and the films alike. */}
-        Swipe {side === 'left' ? 'left' : 'right'} to go back to {back === 'Wort' ? 'the word' : back}.
+        Swipe {side === 'left' ? 'left' : 'right'} to go back to {back === 'Wort' ? 'the word' : <span {...(GERMAN_BACK.has(back) ? DE : {})}>{back}</span>}.
       </span>
     </motion.div>,
     root,

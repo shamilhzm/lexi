@@ -2,7 +2,9 @@
 
 ## Contents
 
+- [Accessibility: what a machine could not check](#accessibility-what-a-machine-could-not-check--2026-12-26)
 - [The end of 2026: what is left, and why](#the-end-of-2026-what-is-left-and-why--2026-12-25)
+- [Found on a clean clone — 2026-12-26](#found-on-a-clean-clone--2026-12-26)
 - [Triage — 2026-12-14](#triage--2026-12-14)
 - [A human voice — open work](#a-human-voice--open-work-2026-12-22)
 - [Left open by the A2 run — 2026-12-25](#left-open-by-the-a2-run--2026-12-25)
@@ -48,7 +50,19 @@
 
 *The quoted blocks at the top are the open work, newest first; the plain sections below them are older passes, kept for their measurements.*
 
-> ## The end of 2026: what is left, and why — 2026-12-25
+> ## Accessibility: what a machine could not check — 2026-12-26
+
+The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
+
+1. **A pass with VoiceOver on an iPhone**: the feed, one session, one unit, one quiz and one exam
+   part. Listen for a card read twice (its region is live and takes focus) and for German in a
+   German voice. Then the same with TalkBack, and with NVDA on Windows. · M
+2. **Large text on a real iPhone**, at the largest accessibility size, in the exam room. · S
+3. **A person who uses a screen reader every day**, before Lexi is entered for any award. · M
+4. **PR 6's screens** (the plan, the library, the exercises) were not in this audit. Repeat it when
+   they merge. · S
+
+## The end of 2026: what is left, and why — 2026-12-25
 >
 > *Every open item below was read against the code on 2026-12-25 and built, closed, or left
 > with what it waits for. This list is the whole of it; each item's own text has the detail.*
@@ -56,6 +70,8 @@
 > 1. ✅ *Done 2026-12-25:* the new cards' ranks (`corpus:freq`) and attested forms. The forms were
 >    taken for the new cards alone, from the 1 GB download on the owner's Mac; the next full
 >    `corpus:inflections` there replaces them.
+>    **Open again 2026-12-26:** the 243 cards of `2026-12-26-everyday-words-02.json` have their
+>    attested forms and no rank. Run `npm run corpus:freq` on the owner's Mac. · XS
 > 2. **More cards, from the same lists:** path-50k 9 and 8; the exam audit's 1 and 3; the first
 >    learner's chats, 1 (words that need a source somebody consulted). · XL
 > 3. **Before the pack fills again:** path-50k 3, then the rest of 2. · L
@@ -69,7 +85,29 @@
 >    would refuse (A2 run, 4); near-twin examples; a topic's words across days (Die Welt heute, 5);
 >    false friends and compounds (web first, 4); the German Commons miner.
 > 8. **The iPhone.** Nothing on this branch was seen on the simulator, and neither was PR 8. · S · 📱
-> 9. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
+>    With them, from 2026-12-26: install it, close it after one visit, and open every tab in
+>    flight mode.
+> 9. **The first session on a real phone** (2026-12-26): the welcome's *Find your level*, the
+>    two-step tour and a resumed session were seen in Chromium only. And a design question the
+>    drive raised: an unplaced learner's second day is 24 adjectives, because the weakest sector
+>    fills the whole day. Mixing sectors is the Timetabler's call. · S · 📱
+> 10. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
+>
+> ---
+>
+> ## Found on a clean clone — 2026-12-26
+>
+> *Every `corpus:*` command that runs without a download was run on a fresh clone. These stop
+> on something the repository itself lacks. Each suits a first contribution.*
+>
+> 1. **`corpus:audit` stops at once.** It reads `grammar.json`, which went with the grammar
+>    syllabus. Drop that read and the `generated-tense-share` check that uses it. · XS
+> 2. **`corpus:relevel` reads the same file,** and moved only grammar points. Retire the script
+>    and its `package.json` line, or say why it stays. · XS
+> 3. **`corpus:onboarding` names a script that is gone.** · XS
+> 4. **`scripts/corpus/README.md` still documents `corpus:lessons`,** gone too. · XS
+> 5. **`corpus:casefix`'s dry run ends in an error.** Its last check refuses the retired `gex:*`
+>    rows of the id map, which are kept on purpose. · S
 >
 > ---
 >
@@ -949,7 +987,7 @@
 > **App:**
 > 6. **Owner:** **The preposition drill in the scheduler.** It is asked for, never woven. Whether
 >    `eligibleModes` should carry it for governed cards is a VISION change, not a patch.
-> 7. ~~**Lazy chunks are not pre-cached**~~ Closed 2026-12-14, answered by design: the offline pack (Settings, *Use Lexi offline*) holds every lazy screen and the dictionary on purpose, and the worker keeps what a learner opened across a deploy (2026-11-30). Pre-caching every chunk would charge every learner for rooms they never open.; the offline pack is the only way to hold all
+> 7. ~~**Lazy chunks are not pre-cached**~~ Closed 2026-12-14, answered by design: the offline pack (Settings, *Use Lexi offline*) holds every lazy screen and the dictionary on purpose, and the worker keeps what a learner opened across a deploy (2026-11-30). Pre-caching every chunk would charge every learner for rooms they never open. *Narrowed 2026-12-26: Kurs, Prüfung and Settings are kept on install (about 95 KB), because the bar shows them and they opened on an error offline; their contents are still not.*; the offline pack is the only way to hold all
 >    of the app. The entry is 280 KB gzipped — motion ~45, the id map 18.
 > 8. ~~The owner's Claude chat export could not be read.~~ Read 2026-11-14; see the
 >    section above.
@@ -3538,6 +3576,13 @@ user; none of it is built.*
   offers it as a shape.
 - **Textbook-chapter decks · M** (#44). Netzwerk, Menschen, Schritte, Begegnungen.
   Becomes cheap once the comprehension meter lands — paste the chapter.
+- **FSRS-7, and a schedule fitted to the learner · L** *(2026-12-26).* ts-fsrs 6 brings FSRS-7,
+  which cannot start from an FSRS-6 card: its state has to be replayed from the card's whole
+  history, and the ledger began on 2026-09-09 and drops its oldest rows. *Do:* keep FSRS-6 for a
+  card whose ledger has fewer rows than its `reps`, replay the rest, and never move a due date in
+  the replay. Fitting the weights to one learner needs an optimizer that runs
+  in the browser (`fsrs-browser` on npm is one; its size is unchecked). *Done when* `lib/calibration.ts` shows, on a real ledger, that the
+  prediction is closer than today's. *Waits for* a learner's ledger long enough to test on.
 - **Discourse-level cloze · S–M.** Gaps are single words in single sentences; B2 needs a
   paragraph with the connectors removed. Blocked on having paragraphs — Lesen ships
   sentences — so it needs a short authored text set, or Now #2 Phase 2.

@@ -75,7 +75,7 @@ export default function Respond({ articleId, title, targets, kicker = 'Your turn
         rows={rows}
         lang="de" translate="no"
         spellCheck={false}
-        aria-label="Your text in German"
+        aria-labelledby="respond-h"
         placeholder={placeholder}
         className="mt-3 w-full rounded-xl bg-panel2 border border-line p-3.5 text-base leading-relaxed focus:border-accent focus:outline-none"
       />

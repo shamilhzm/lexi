@@ -30,7 +30,7 @@ export default function WriteLayer({ story, unitTitle, back, onClose }: {
   return (
     <Layer side="right" label={`Schreiben · ${unitTitle}`} back={back} onClose={onClose}>
       <div className="pb-6">
-        <Kicker className="block">Schreiben · {story.level}</Kicker>
+        <Kicker className="block"><span lang="de" translate="no">Schreiben</span> · {story.level}</Kicker>
         <h2 lang="de" translate="no" className="display text-3xl leading-tight mt-1">{unitTitle}</h2>
         <div className="mt-5 border-y border-line py-4">
           <p lang="de" translate="no" className="text-lg font-semibold leading-snug">{t.de}</p>
@@ -38,7 +38,7 @@ export default function WriteLayer({ story, unitTitle, back, onClose }: {
         </div>
 
         <section aria-labelledby="redemittel" className="mt-5">
-          <h3 id="redemittel" className="text-base font-bold">Redemittel</h3>
+          <h3 id="redemittel" lang="de" translate="no" className="text-base font-bold">Redemittel</h3>
           <p className="text-xs text-dim mt-0.5">Phrases to build it from.</p>
           <ul className="mt-3 flex flex-col divide-y divide-line border-y border-line">
             {t.phrases.map((p) => (

@@ -113,7 +113,7 @@ export default function StoryLayer({ story, n, back, onClose, onLesson, onWrite 
           <p className="text-sm italic text-dim mt-3 max-w-[60ch]">{story.setup}</p>
 
           <div className="mt-5 border-y border-line py-3 flex items-center gap-3 flex-wrap">
-            <p className="flex-1 min-w-[12rem] text-balance">
+            <p className="flex-1 basis-[12rem] min-w-0 text-balance">
               <span className="font-mono text-2xl font-bold tabular-nums">{pct}%</span>
               <span className="text-sm"> of these words you know in Lexi</span>
               <span className="block text-2xs text-dim mt-0.5">

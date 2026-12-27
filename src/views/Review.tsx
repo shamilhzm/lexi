@@ -13,10 +13,10 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import { motion, useMotionValue, useTransform, useReducedMotion, animate } from 'motion/react';
 import { ArrowLeft, Check, X, Undo2, SkipForward, Flag, Share2, ClipboardList } from 'lucide-react';
 import { shareProgress } from '../lib/sharecard.ts';
-import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday } from '../store.ts';
+import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday, introducedToday } from '../store.ts';
 import { haptic, fmt } from '../lib/ui.ts';
 import { playTone, wakeSound } from '../lib/sound.ts';
-import { buildMixedSession, loadSession, saveSession, withRetry, easiestAhead, broughtForward, SESSION_CEILING, type SessionItem } from '../session.ts';
+import { buildMixedSession, loadSession, saveSession, withRetry, secondShowingsAhead, easiestAhead, broughtForward, SESSION_CEILING, type SessionItem } from '../session.ts';
 import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
 import { loadTransfer } from '../lib/transfer.ts';
 // `Grade` is taken in this file — it is the FSRS rating type from srs.ts. The
@@ -32,7 +32,7 @@ import { Rating, emptyCard, previewInterval, retrievability, type Grade, type Ca
 import { familyOf } from '../lib/family.ts';
 import { valencyOf, valencyLabel } from '../lib/valency.ts';
 import { FOCUS } from '../lib/focus.ts';
-import { WORDS } from '../data/index.ts';
+import { BY_ID, WORDS } from '../data/index.ts';
 import { Illustration } from '../lib/illustration.tsx';
 import Heft from '../components/Heft.tsx';
 import { HearButton } from '../components/Hear.tsx';
@@ -52,6 +52,7 @@ import UebenSwitch from '../components/UebenSwitch.tsx';
 import ErrorBoundary from '../components/ErrorBoundary.tsx';
 import { ALL_LEVELS } from '../types.ts';
 import type { Target, Word, CEFR } from '../types.ts';
+import { singleKeysOn } from '../store.ts';
 
 // The course's "what next" band, shown when the day is done or empty. It lives in the
 // course's chunk, so showing it fetches the course and the switch then opens at once.
@@ -122,6 +123,17 @@ const SESSION_TOUR: TourStep[] = [
   },
 ];
 
+/** The first session's own tour *(2026-12-26)*. The one above explains saved and due cards
+ *  to somebody whose ten are all new, and took three screens to reach the first word. */
+const FIRST_TOUR: TourStep[] = [
+  {
+    title: 'Ten words, each shown twice',
+    body: <>A new word arrives with its meaning. Read it, then say how it landed. A few cards later it comes back <b className="text-txt">without</b> the meaning, and you try to remember it.</>,
+    target: '[data-tour="session-card"]',
+  },
+  { ...SESSION_TOUR[1], body: <><b className="text-green">Right</b> if you knew it, <b className="text-red">left</b> if you didn’t, or use the buttons. Lexi brings missed words back sooner.</> },
+];
+
 /** Does this learner get the monolingual layer? A German definition is the right
  *  thing to show from B2 up and the wrong thing below it, so the gate is the
  *  learner's own level rather than the card's — it is a fact about who is reading.
@@ -181,11 +193,21 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
     loadDetailFor(scope).then(() => { if (live) setDetailReady(true); });
     return () => { live = false; };
   }, [detailReady, scope]);
+  // The first run does not wait, but it still asks. The feed had always fetched these
+  // cards' file by the time its button was pressed; a first session resumed after a
+  // reload has no feed behind it, and showed its words with no example (2026-12-26).
+  const [, detailLanded] = useState(0);
+  useEffect(() => {
+    if (!firstRun || target.kind !== 'custom') return;
+    let live = true;
+    void loadDetailFor(target.ids.flatMap((id) => BY_ID.get(id) ?? [])).then(() => { if (live) detailLanded((n) => n + 1); });
+    return () => { live = false; };
+  }, [firstRun, target]);
   // The reveal's English line (lib/transfer.ts) is 24 KB: fetch it while the learner
   // is still on the first front, so the first reveal does not grow a line late.
   useEffect(() => { void loadTransfer(); }, []);
 
-  const restored = useMemo(() => (firstRun ? null : loadSession(target)), [target, lvKey, firstRun]);
+  const restored = useMemo(() => loadSession(target), [target, lvKey]);
   const built = useMemo(
     () => (detailReady ? (restored?.items ?? buildMixedSession(target, firstRun)) : []),
     [restored, target, lvKey, firstRun, detailReady]);
@@ -511,7 +533,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
       // they turn it, and the second press grades.
       if (e.key === 'ArrowLeft') { grade(Rating.Again); return; }
       if (e.key === 'ArrowRight') { grade(Rating.Good); return; }
-      if (e.key === '1' || e.key === '2') {
+      if ((e.key === '1' || e.key === '2') && singleKeysOn()) {
         const firstSight = !!item && statusOf(item.srsId) === 'new';
         if (item?.type === 'flip' && !firstSight && !flipped) { flip(); return; }
         grade(SCALE[Number(e.key) - 1].rating);
@@ -551,12 +573,14 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
   // A reviewed card is judged with the answer in view; a first-sight card already
   // shows it. See the action area under the card.
   const showGrades = isNew || flipped;
+  // Where the session ends, second showings included, so the end does not recede.
+  const length = queue.length + secondShowingsAhead(queue, i, (id) => statusOf(id) === 'new');
 
   return (
     // `isolate`: the swipe wash sits at `z-index: -1` inside this context — above
     // the page's ground, below every card and key (see `.swipe-wash`, index.css).
     <div className="isolate mx-auto w-full max-w-[640px] flex-1 min-h-0 flex flex-col justify-center">
-      <Tour id="session" ready={!!item && item.type === 'flip'} steps={SESSION_TOUR} />
+      <Tour id="session" ready={!!item && item.type === 'flip'} steps={firstRun ? FIRST_TOUR : SESSION_TOUR} />
       {/* **Chrome, not a card.** The session's title, position and controls were
           in a bordered box sitting above the card you actually study, which is a
           box drawn around the frame of a box. It also cost about eighty vertical
@@ -593,8 +617,8 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
               session reads as a backlog with no floor; "7 / 92" is the same fact
               as somewhere you are inside something finite, and it moves forward
               rather than only shrinking. */}
-          <Chip className="session-count" aria-label={`Card ${Math.min(i + 1, queue.length)} of ${queue.length} in this session`}>
-            {Math.min(i + 1, queue.length)} / {queue.length}
+          <Chip className="session-count" aria-label={`Card ${i + 1} of ${length} in this session`}>
+            {i + 1} / {length}
           </Chip>
           <div data-tour="session-tools" className="session-tools ml-auto flex items-center gap-1 flex-shrink-0">
             {/* It restores the FSRS state of the last grade (or steps back over a
@@ -608,9 +632,9 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
         {/* Karteto's track: inset, round-ended, charcoal on a sunken line — a
             ruler you are walking along, not a hairline under the header. */}
         <div className="mx-3 sm:mx-5 h-1 rounded-full bg-panel2" role="progressbar" aria-label="Session progress"
-          aria-valuenow={i} aria-valuemin={0} aria-valuemax={queue.length}
-          aria-valuetext={`${i} of ${queue.length} done`}>
-          <div className="relative h-full rounded-full bg-txt transition-[width] duration-300" style={{ width: `${queue.length ? (i / queue.length) * 100 : 0}%` }}>
+          aria-valuenow={i} aria-valuemin={0} aria-valuemax={length}
+          aria-valuetext={`${i} of ${length} done`}>
+          <div className="relative h-full rounded-full bg-txt transition-[width] duration-300" style={{ width: `${(i / length) * 100}%` }}>
             {/* The cursor rides the tip of the bar — it writes your session. */}
             {i > 0 && <span aria-hidden key={ack?.n ?? 0} className={ack?.ok ? 'tip tip-hit' : 'tip'} />}
           </div>
@@ -660,7 +684,7 @@ export default function Review({ target, onDone, onPick, onKurs, onBack, backTo,
             came out 795px, the buttons landed at y629, and the bar starts at y646.
             Bounded here, the card gives up exactly the height the coach took. */}
         <div className="flex-1 min-h-0 flex flex-col items-center justify-center py-4 sm:py-6 px-3 sm:px-6 short:py-2"
-          role="region" aria-live="polite" aria-label="Current card">
+          data-focus-scope role="region" aria-live="polite" aria-label="Current card">
           {/* The card swap is React state, not an animation lifecycle.
               It used to be `AnimatePresence mode="wait"`, which keeps the
               outgoing card mounted until its exit *completes* and only then
@@ -1171,7 +1195,11 @@ function ReturnNotice({ firstRun }: { firstRun: boolean }) {
   //
   // The fresh words are the right thing to offer; presenting them as a debt is
   // not. One line fixes the whole difference.
-  const caughtUp = !away && b.due === 0 && b.fresh > 0;
+  //
+  // And only to somebody who had words to catch up on: a newcomer who went straight to
+  // Üben was told this over the first card of their life (2026-12-26).
+  const started = introducedToday() > 0 || (gap !== null && totals().learned > 0);
+  const caughtUp = !away && started && b.due === 0 && b.fresh > 0;
   // **Never on a first session.** "You're caught up — nothing is due" is true of
   // somebody who has never studied and it is not *news* to them; it answers a
   // question only a returning learner asks. It also costs 55 vertical points at the
@@ -1405,9 +1433,9 @@ function EmptyState({ target, scoped, onPick, onKurs }: {
         <span className="grid place-items-center w-[48px] h-[48px] rounded-full mx-auto mb-4" style={{ background: 'var(--color-green-d)' }}>
           <Check size={22} className="text-green" />
         </span>
-        <h2 className="text-xl font-bold mb-1.5">
+        <h1 className="text-xl font-bold mb-1.5">
           {scoped ? `Nothing due in ${target.name}` : 'All clear'}
-        </h2>
+        </h1>
         <p className="text-dim mb-1.5">
           {scoped
             ? 'Every card in this deck is either scheduled ahead or outside the levels you’re studying.'

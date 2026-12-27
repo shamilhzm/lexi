@@ -14,6 +14,9 @@ export default defineConfig({
     // the suite unreadable as a signal. (The `to_be_deleted_or_archived/` legacy
     // apps were the other offender; that tree is now deleted, so the pattern is
     // gone with it.)
+    // Several tests sweep the whole corpus. Vitest 2 let a synchronous test run past the
+    // limit; since 3 it fails one, and a CI runner is slower than a laptop.
+    testTimeout: 60_000,
     exclude: ['**/node_modules/**', '**/dist/**', '**/.claude/**'],
   },
 });

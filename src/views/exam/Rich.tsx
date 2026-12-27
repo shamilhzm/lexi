@@ -8,13 +8,17 @@
 //
 // Text is never interpreted as HTML: the split produces React nodes, so a stray
 // angle bracket in a German sentence stays a stray angle bracket.
+import { DE, isGerman } from '../../lib/german.ts';
 import type { ReactNode } from 'react';
 
-const TOKEN = /(\*\*[^*]+\*\*|\*[^*]+\*)/g;
+// A „quotation“ is always the paper's German, so it carries `lang` inside an English
+// explanation; and a note that is German throughout is tagged as a whole (lib/german.ts).
+const TOKEN = /(„[^“”"*]+[“”"]|\*\*[^*]+\*\*|\*[^*]+\*)/g;
 
 export default function Rich({ children }: { children?: string }): ReactNode {
   if (!children) return null;
-  return children.split(TOKEN).map((chunk, i) => {
+  const parts = children.split(TOKEN).map((chunk, i) => {
+    if (chunk.startsWith('„')) return <span key={i} {...DE}>{chunk}</span>;
     if (chunk.startsWith('**') && chunk.endsWith('**') && chunk.length > 4) {
       return <strong key={i} className="font-bold">{chunk.slice(2, -2)}</strong>;
     }
@@ -23,4 +27,5 @@ export default function Rich({ children }: { children?: string }): ReactNode {
     }
     return chunk;
   });
+  return isGerman(children) ? <span {...DE}>{parts}</span> : parts;
 }

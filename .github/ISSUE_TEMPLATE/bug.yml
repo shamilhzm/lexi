@@ -1,0 +1,38 @@
+name: Something is broken
+description: A screen, a button, a session or a backup that does not do what it should.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Please don't attach a Lexi backup: it holds your whole
+        learning history. For a security problem, use the repository's **Security** tab
+        instead. For a wrong word, use **A card looks wrong**.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone else see it?
+      placeholder: |
+        1. Open Themen
+        2. Tap …
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: iPhone 15, iOS 26, Safari, added to the home screen
+    validations:
+      required: true
+  - type: input
+    id: build
+    attributes:
+      label: App build
+      description: In Settings, under "Version".

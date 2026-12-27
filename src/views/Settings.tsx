@@ -3,9 +3,9 @@
 // an open-source German voice exists — VISION.) Everything here lives in localStorage / the browser; nothing is sent
 // anywhere.
 import { useState, useRef, type ChangeEvent } from 'react';
-import { Check, Loader2, Download, Upload, Archive, X, Palette, Sun, Moon, Monitor, Gauge, Type, DoorOpen, CalendarClock, List, Layers, RefreshCw, Info, History, ArrowLeft, MapPin, Volume2, Play } from 'lucide-react';
+import { Check, Loader2, Download, Upload, Archive, X, Palette, Sun, Moon, Monitor, Gauge, Type, DoorOpen, CalendarClock, List, Layers, RefreshCw, Info, History, ArrowLeft, MapPin, Volume2, Play, Keyboard } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
-import { retention, setRetentionTarget, textScale, setTextScale, pace, setPace, PACE, statusOf, mutedModes, toggleDrillMode, setAllDrillModes, region, setRegion, chimeOn, setChimeOn, type Pace } from '../store.ts';
+import { retention, setRetentionTarget, textScale, setTextScale, pace, setPace, PACE, statusOf, mutedModes, toggleDrillMode, setAllDrillModes, region, setRegion, chimeOn, setChimeOn, singleKeysOn, setSingleKeysOn, type Pace } from '../store.ts';
 import { chime } from '../lib/sound.ts';
 import { REGIONS } from '../data/jetzt.ts';
 import { downloadBackup, restoreBackup } from '../lib/backup.ts';
@@ -163,6 +163,19 @@ export default function Settings({ onExit }: { onExit: () => void }) {
         </div>
       </Card>
 
+      {/* Single-key shortcuts (2026-12-26): WCAG 2.1.4 asks for the switch. */}
+      <Card as="section" className="mb-4">
+        <div className="flex items-center gap-2 mb-1"><Keyboard size={16} className="text-accent" /><h2 className="min-w-0 break-words text-[length:min(0.9375rem,28px)] leading-[normal] font-semibold">Keyboard shortcuts</h2></div>
+        <p className="text-dim text-xs mb-3">
+          On a keyboard, <b>J</b> and <b>K</b> move through the words, <b>B</b> saves one, and the number keys answer.
+          Switch these off if you dictate to your computer. The arrows, Enter and Space always work.
+        </p>
+        <div className="flex flex-wrap gap-2">
+          <button onClick={() => setSingleKeysOn(true)} aria-pressed={singleKeysOn()} className={toggle(singleKeysOn())}>On</button>
+          <button onClick={() => setSingleKeysOn(false)} aria-pressed={!singleKeysOn()} className={toggle(!singleKeysOn())}>Off</button>
+        </div>
+      </Card>
+
       {/* Regional German (2026-11-30): what Jetzt adds beside the standard. */}
       <Card as="section" className="mb-4">
         <div className="flex items-center gap-2 mb-1"><MapPin size={16} className="text-accent" /><h2 className="min-w-0 break-words text-[length:min(0.9375rem,28px)] leading-[normal] font-semibold">Regional German</h2></div>
@@ -256,7 +269,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
           <input ref={fileRef} type="file" accept="application/json,.json" aria-label="Choose a Lexi backup file to import"
             onChange={onRestoreFile} className="hidden" tabIndex={-1} />
         </div>
-        {restoreErr && <p className="text-red-txt text-xs mt-2 flex items-center gap-1.5"><X size={14} /> {restoreErr}</p>}
+        {restoreErr && <p role="alert" className="text-red-txt text-xs mt-2 flex items-center gap-1.5"><X size={14} /> {restoreErr}</p>}
       </Card>
 
       {/* Which build is on this device.
@@ -305,7 +318,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
           )}
         </div>
         {update && (
-          <p className={`text-xs mt-2.5 ${update.kind === 'current' ? 'text-green' : update.kind === 'stale' ? 'text-accent' : 'text-dim'}`}>
+          <p role="status" className={`text-xs mt-2.5 ${update.kind === 'current' ? 'text-green' : update.kind === 'stale' ? 'text-accent' : 'text-dim'}`}>
             {update.kind === 'current' && 'You’re on the latest version.'}
             {update.kind === 'stale' && (
               <>A newer version is available ({update.sha}

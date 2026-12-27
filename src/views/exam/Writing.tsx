@@ -6,6 +6,7 @@
 // the Leitpunkte are a checklist you tick as you go, sitting beside the text
 // area rather than above it — the one piece of scaffolding that maps exactly
 // onto how the part is marked.
+import { DE, langOf } from '../../lib/german.ts';
 import { useState } from 'react';
 import { Check, PenLine } from 'lucide-react';
 import Card from '../../components/ui/Card.tsx';
@@ -42,17 +43,17 @@ export default function Writing({ task, provider, points, letter, onLetter, mark
   return (
     <div className="w-full">
       <div className="mb-4">
-        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-1.5">
+        <div {...DE} className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-1.5">
           <h2 className="text-lg sm:text-xl font-bold">{telc ? 'Schriftlicher Ausdruck (Brief)' : 'Schreiben'}</h2>
           <span className="font-mono text-2xs text-dim tracking-wider">{task.minutes} MINUTEN · {points} PUNKTE</span>
         </div>
         <Card tone="sunken" pad="sm" className="text-sm">
-          <p className="leading-relaxed">{task.situation}</p>
+          <p {...DE} className="leading-relaxed">{task.situation}</p>
           <p className="text-dim text-xs mt-2 leading-relaxed">{task.situationEn}</p>
         </Card>
       </div>
 
-      <Card pad="md" className="mb-4">
+      <Card {...DE} pad="md" className="mb-4">
         <Kicker tone="accent" className="block mb-2">{telc ? 'Der Brief, den Sie bekommen haben' : 'Der Text, auf den Sie antworten'}</Kicker>
         <div className="space-y-2.5">
           {task.letter.body.map((p, i) => <p key={i} className="text-sm leading-relaxed">{p}</p>)}
@@ -61,7 +62,7 @@ export default function Writing({ task, provider, points, letter, onLetter, mark
       </Card>
 
       <Card pad="sm" className="mb-4">
-        <Kicker tone="accent" className="block mb-1.5">Schreiben Sie etwas zu {COUNT[task.leitpunkte.length] ?? 'diesen Punkten'}</Kicker>
+        <Kicker {...DE} tone="accent" className="block mb-1.5">Schreiben Sie etwas zu {COUNT[task.leitpunkte.length] ?? 'diesen Punkten'}</Kicker>
         <p className="text-2xs text-dim mb-2.5">
           {/* telc's grid for criterion I is written for four Leitpunkte; a paper with
               another number gets the rule without the figures. */}
@@ -91,7 +92,7 @@ export default function Writing({ task, provider, points, letter, onLetter, mark
                     {on && <Check size={12} />}
                   </span>
                   <span className="flex-1 min-w-0">
-                    <span className="block">{l.de}</span>
+                    <span {...DE} className="block">{l.de}</span>
                     <span className="block text-2xs text-dim">{l.en}</span>
                   </span>
                 </button>
@@ -99,21 +100,21 @@ export default function Writing({ task, provider, points, letter, onLetter, mark
             );
           })}
         </ul>
-        {telc && <p className="text-2xs text-dim mt-2.5 leading-relaxed">
+        {telc && <p {...DE} className="text-2xs text-dim mt-2.5 leading-relaxed">
           Vergessen Sie Datum und Anrede nicht, überlegen Sie sich eine passende Reihenfolge der Punkte
           und schreiben Sie auch eine passende Einleitung und einen passenden Schluss.
         </p>}
       </Card>
 
       <div className="mb-4">
-        <div className="flex items-baseline justify-between mb-1.5">
-          <Kicker tone="accent">{telc ? 'Ihr Brief' : 'Ihr Text'}</Kicker>
+        <div {...DE} className="flex items-baseline justify-between mb-1.5">
+          <Kicker id="letter-h" tone="accent">{telc ? 'Ihr Brief' : 'Ihr Text'}</Kicker>
           <span className="font-mono text-2xs text-dim tabular-nums">
             {words} {words === 1 ? 'Wort' : 'Wörter'}
             {telc && <span> · ~150 üblich</span>}
           </span>
         </div>
-        <textarea
+        <textarea aria-labelledby="letter-h"
           value={letter}
           onChange={(e) => onLetter(e.target.value)}
           disabled={locked}
@@ -136,9 +137,9 @@ export default function Writing({ task, provider, points, letter, onLetter, mark
 
       <div className="mb-5">
         <Button variant="secondary" onClick={() => setShowModels((s) => !s)}>
-          <PenLine size={14} /> {telc
+          <PenLine size={14} /> <span {...DE}>{telc
             ? (showModels ? 'Musterbriefe ausblenden' : 'Musterbriefe ansehen')
-            : (showModels ? 'Mustertexte ausblenden' : 'Mustertexte ansehen')}
+            : (showModels ? 'Mustertexte ausblenden' : 'Mustertexte ansehen')}</span>
         </Button>
         {showModels && (
           <div className="mt-3 space-y-3">
@@ -170,8 +171,8 @@ function ModelLetter({ model }: { model: Model }) {
           {model.band}
         </span>
         <span className="flex-1 min-w-0">
-          <span className="block text-sm font-semibold">{model.label}</span>
-          <span className="block text-2xs text-dim leading-relaxed">{model.note}</span>
+          <span {...DE} className="block text-sm font-semibold">{model.label}</span>
+          <span {...langOf(model.note)} className="block text-2xs text-dim leading-relaxed">{model.note}</span>
         </span>
       </button>
       {open && (
@@ -180,7 +181,7 @@ function ModelLetter({ model }: { model: Model }) {
             {model.lines.map((l, i) => (
               <div key={i} className="flex items-start gap-2">
                 <div className="flex-1 min-w-0">
-                  <p className="text-sm leading-relaxed">{l.de}</p>
+                  <p {...DE} className="text-sm leading-relaxed">{l.de}</p>
                   {showEn && <p className="text-xs text-dim leading-relaxed mt-0.5">{l.en}</p>}
                 </div>
               </div>
@@ -226,10 +227,10 @@ function WritingMarksPanel({ value, onChange, points, telc }: {
   return (
     <div>
       <div className="flex items-baseline gap-2 mb-1">
-        <h3 className="text-base font-bold">{telc ? 'Den Brief bewerten' : 'Den Text bewerten'}</h3>
+        <h3 {...DE} className="text-base font-bold">{telc ? 'Den Brief bewerten' : 'Den Text bewerten'}</h3>
         {/* The paper's own points, not the grid's 45, and in ink rather than the
             verdict green: it is the writer's mark of themselves (2026-11-26). */}
-        {value && <Chip>{fmtPoints(writingOnScheme(value, points))} / {points} Punkte</Chip>}
+        {value && <Chip {...DE}>{fmtPoints(writingOnScheme(value, points))} / {points} Punkte</Chip>}
       </div>
       <p className="text-xs text-dim leading-relaxed mb-3">
         Mark your own text against the three criteria examiners use. One hard rule: a D on
@@ -245,7 +246,7 @@ function WritingMarksPanel({ value, onChange, points, telc }: {
         ))}
 
         <Card pad="sm">
-          <div className="flex items-baseline gap-2 mb-1">
+          <div {...DE} className="flex items-baseline gap-2 mb-1">
             <Kicker tone="accent">Kriterium IV</Kicker>
             <span className="text-sm font-bold">Zusatzpunkte</span>
           </div>
@@ -274,7 +275,7 @@ function WritingMarksPanel({ value, onChange, points, telc }: {
                     ${on ? 'border-accent bg-accent text-bg' : 'border-dim'}`}>
                     {on && <Check size={12} />}
                   </span>
-                  <span className="flex-1 min-w-0">{label}</span>
+                  <span {...DE} className="flex-1 min-w-0">{label}</span>
                 </button>
               );
             })}

@@ -38,6 +38,7 @@ One line each. The full story behind every line is under
 - **…report a visual or interaction defect.** Check it on the iPhone Simulator, not the browser pane, which runs hidden (the `lexi-persona-drive` skill).
 - **…judge a stateful flow on the dev server.** Don't edit source while it is open: a hot reload remounts it ([A hot reload is a remount](#a-hot-reload-is-a-remount-added-2026-11-15)).
 - **…deploy to production.** Read what is live and confirm your tree contains it (the `lexi-deploy` skill; [The tree you were handed](#the-tree-you-were-handed-is-not-the-product-added-2026-09-06)).
+- **…change how progress is written.** Test it through real storage to a second page load, not on a mock ([Two halves](#two-halves-tested-against-each-others-mock-leave-the-join-untested-added-2026-12-26)).
 - **…add a `localStorage` or IndexedDB key.** If a learner would miss it after a restore, add it to `SETTING_KEYS` and to `store-backup.test.ts`.
 - **…land a corpus batch.** Commit only on a `corpus:validate` PASS, then run `corpus:freq`, `corpus:ownership` and `npm test` (the `lexi-corpus-edit` skill; [Ten thousand cards](#ten-thousand-cards-and-what-the-gate-let-through-added-2026-09-25); [A new card can steal its neighbour's forms](#a-new-card-can-steal-its-neighbours-forms-added-2026-10-17)).
 - **…write a regex over German text.** No `\b`. Anchor with `(?<!\p{L})` and the `u` flag, and never compile data into a pattern.
@@ -3977,6 +3978,75 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A check that CI does not run is a promise nobody keeps *(added 2026-12-26)*
+
+**Believed:** `corpus:selftest` passes 39 of 39. BACKLOG says so, CONTRIBUTING asks every
+contributor to run it, and its own first lines say "run it in CI".
+**True:** on a clean clone it failed three of 39. Its one missing verb was *meinen*, and the
+matcher has since learnt that *meinen* is also a form of *mein*, so the build rightly stopped
+counting it as a gap. CI never ran the script, so a newcomer would have met the failure first.
+The same clone has three more commands that stop at once: `corpus:audit` and `corpus:relevel`
+read a `grammar.json` that is gone, and `corpus:onboarding` names a script that is.
+**Rule:** a check a document asks for runs in `npm test` or CI, or the document does not ask for
+it. When a file is deleted, run every `package.json` script that could read it.
+
+## A public page outlives the feature it describes *(added 2026-12-26)*
+
+**Believed:** the about page could not lie. Its build throws when a word, a compound or a
+count on it is not in the shipped data.
+**True:** it advertised *Stories, German news on the topics you choose* for two weeks after the
+stories went (2026-12-12), and it said "checked by machine" without saying that a model wrote
+many of the glosses and examples, which the legal page and every word page do say. The build
+checks the German and the counts. Nothing checks a sentence about a feature. The install
+screenshots had gone stale the same way: no drawings, no recordings, one practice paper a level.
+**Rule:** when a feature goes or arrives, grep the public pages for it (`scripts/pages/about.ts`,
+`index.html`, the manifest, `store/listing.json`, README) and run `npm run screens`. A claim
+that the facts are checked stands beside the line that says what a model wrote.
+
+## Two true sentences can make a false one *(added 2026-12-26)*
+
+**Believed:** the first session was finished, because each part had been reviewed and tested.
+**True:** the faults were between the parts. The recap said "Nothing is waiting tomorrow" three
+lines above "These 10 words come back on their own". The placement test said Lexi "skips the
+words you already know", and the queue it fed started at A1. The button said ten words, and the
+counter's end moved away with each one.
+**Rule:** when a screen makes a promise, follow it to the screen that keeps it, as the learner
+who did best as well as the one who struggled. A perfect score was the case nobody had driven.
+
+## A comment that says it is accessible is not a name *(added 2026-12-26)*
+
+**Believed:** DESIGN §10 called `lang="de"` on every German string "enforced" by the linter. And
+`index.css` hid the bottom bar's labels at the largest text sizes because the icons "keep … their
+`aria-label`s, so nothing is lost to assistive tech".
+**True:** the linter checks that a `lang` is a real language. It cannot know that a string is
+German, and most of the exam room was untagged: reading texts, tasks and model answers, all read
+out by an English voice. The tab buttons never had an `aria-label`. At those text sizes the five
+doors of the app had no name at all, and the learners who meet that are the ones who use both.
+**Rule:** when a doc or a comment says a machine enforces something, find the check and break it
+once. And audit the states the CSS switches into (large text, 320 px, dark), not only the page as
+it opens: the default screens passed the same audit.
+
+## `load` does not wait for a script's own fetches *(added 2026-12-26)*
+
+**Believed:** work hung on `load` runs after the first screen has what it needs. The comment beside
+the inflection table said "after first paint and never before it".
+**True:** `load` waits for what the page names, not for what a script fetches. It fired as soon as
+the bundle had run, and the inflection table shared the connection with the cards the first word
+was waiting for.
+**Rule:** hang deferred work on the thing it must not delay (`afterFirstWord` in `main.tsx`), and
+read the network timeline before believing a comment about order.
+
+## Two halves tested against each other's mock leave the join untested *(added 2026-12-26)*
+
+**Believed:** the write guard made losing a grade structurally impossible. The store's tests
+passed on a mocked `lib/idb.ts`, and `lib/idb.ts` had tests of its own.
+**True:** five losses sat where the two meet. The mock's connection never died, its boot
+without IndexedDB was never followed by a good one, and its writes finished at once. The real
+write reads first, so a page that was closing never reached the second half.
+**Rule:** for anything that must not be lost, run one test through the real storage to a new
+page load, and one in a real browser that leaves right after the action
+(`store-durability.test.ts`, `scripts/e2e/journeys.ts`).
 
 ## A stopped clock keeps every sound it is given *(added 2026-12-27)*
 
