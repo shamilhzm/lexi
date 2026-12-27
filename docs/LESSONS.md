@@ -4047,3 +4047,13 @@ write reads first, so a page that was closing never reached the second half.
 **Rule:** for anything that must not be lost, run one test through the real storage to a new
 page load, and one in a real browser that leaves right after the action
 (`store-durability.test.ts`, `scripts/e2e/journeys.ts`).
+
+## A stopped clock keeps every sound it is given *(added 2026-12-27)*
+
+**Believed:** a tone started on a suspended AudioContext either plays when it resumes or is lost,
+so `chime` could call `resume()` and schedule the tone in the same breath.
+**True:** the context's clock stands still while it sleeps, so every tone is scheduled for the same
+moment and kept. Four answers during a stuck `resume()` queued 20 oscillators that would all have
+sounded together. The unit tests used a fake context that was always running.
+**Rule:** schedule sound only on a running context, and drop what is late. Test the state the
+platform leaves you in, not only the one you hope for.

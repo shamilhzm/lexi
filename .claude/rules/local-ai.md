@@ -27,5 +27,6 @@ bundle, nothing in the cloud. Nothing is installed.
   allow-list and a match with the card's own IPA. A wrong pairing is corrected in
   `rulings.tsv` with its reason.
 - `lib/sound.ts` synthesizes two tones from oscillators (right, wrong) when an answer is
-  checked: in drills, quizzes, a unit's test and a film's guess. Never a sample, never
+  checked: in drills, quizzes, a unit's test, a film's guess and, since 2026-12-27, a
+  flashcard (*Knew it* rings, a first *Got it* only ticks, a miss is silent). Never a sample, never
   where nothing was answered, and off with one switch (`lexi.chime.v1`).
