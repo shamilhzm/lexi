@@ -101,7 +101,7 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 > ## Held updates — 2026-12-27
 >
 > *Dependabot skips these on purpose (`.github/dependabot.yml`). Take one up as its own change, then
-> delete its line there.*
+> delete its line there. No major version is offered at all, and security fixes still come through.*
 >
 > 1. **React 19.3.** With it the entry chunk is 288.7 KB against a ceiling of 285. Lexi uses nothing new in
 >    it. Make room in the entry first. · S
@@ -113,6 +113,12 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 > 4. **Tailwind 4.3.5** writes a slightly larger boot stylesheet, and that one has almost nothing left
 >    of its 16 KB. Move a lazy screen's rules out of it first. · S
 > 5. **Playwright** stays pinned, so that the cloud machines' own Chromium keeps matching it. · XS
+> 6. **Motion 15.** The entry chunk comes to 286.2 KB against 285. Make room first, then look at every
+>    animation again on a phone. · S
+> 7. **Vite 8 with `@vitejs/plugin-react` 6.** The plugin needs the new Vite, so they move together,
+>    and the bundler underneath changes too. Check the budgets and offline use. · M
+> 8. **The other majors** (TypeScript, lucide-react, the two fonts) are not offered either. `npm outdated`
+>    lists them. · S
 >
 > ---
 >

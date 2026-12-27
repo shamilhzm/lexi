@@ -10,17 +10,17 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
-    # Held on purpose; docs/BACKLOG.md, *Held updates*, says what each waits for.
+    # A major version is taken by hand, never offered. The rest are held on purpose:
+    # docs/BACKLOG.md, *Held updates*, says what each waits for. `update-types` holds
+    # version updates only, so a security fix still comes through; `versions` would stop it.
     ignore:
-      - { dependency-name: ts-fsrs, update-types: ['version-update:semver-major'] }
-      - { dependency-name: eslint, update-types: ['version-update:semver-major'] }
-      - { dependency-name: '@eslint/js', update-types: ['version-update:semver-major'] }
-      - { dependency-name: '@tailwindcss/vite', versions: ['>=4.3.2'] }
-      - { dependency-name: playwright }
-      - { dependency-name: react, versions: ['>=19.3'] }
-      - { dependency-name: react-dom, versions: ['>=19.3'] }
-      - { dependency-name: '@types/react', versions: ['>=19.3'] }
-      - { dependency-name: '@types/react-dom', versions: ['>=19.3'] }
+      - { dependency-name: '*', update-types: ['version-update:semver-major'] }
+      - { dependency-name: react, update-types: ['version-update:semver-minor'] }
+      - { dependency-name: react-dom, update-types: ['version-update:semver-minor'] }
+      - { dependency-name: '@types/react', update-types: ['version-update:semver-minor'] }
+      - { dependency-name: '@types/react-dom', update-types: ['version-update:semver-minor'] }
+      - { dependency-name: '@tailwindcss/vite', update-types: ['version-update:semver-minor', 'version-update:semver-patch'] }
+      - { dependency-name: playwright, update-types: ['version-update:semver-minor', 'version-update:semver-patch'] }
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
