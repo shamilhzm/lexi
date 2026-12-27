@@ -38,6 +38,7 @@ One line each. The full story behind every line is under
 - **…report a visual or interaction defect.** Check it on the iPhone Simulator, not the browser pane, which runs hidden (the `lexi-persona-drive` skill).
 - **…judge a stateful flow on the dev server.** Don't edit source while it is open: a hot reload remounts it ([A hot reload is a remount](#a-hot-reload-is-a-remount-added-2026-11-15)).
 - **…deploy to production.** Read what is live and confirm your tree contains it (the `lexi-deploy` skill; [The tree you were handed](#the-tree-you-were-handed-is-not-the-product-added-2026-09-06)).
+- **…change how progress is written.** Test it through real storage to a second page load, not on a mock ([Two halves](#two-halves-tested-against-each-others-mock-leave-the-join-untested-added-2026-12-26)).
 - **…add a `localStorage` or IndexedDB key.** If a learner would miss it after a restore, add it to `SETTING_KEYS` and to `store-backup.test.ts`.
 - **…land a corpus batch.** Commit only on a `corpus:validate` PASS, then run `corpus:freq`, `corpus:ownership` and `npm test` (the `lexi-corpus-edit` skill; [Ten thousand cards](#ten-thousand-cards-and-what-the-gate-let-through-added-2026-09-25); [A new card can steal its neighbour's forms](#a-new-card-can-steal-its-neighbours-forms-added-2026-10-17)).
 - **…write a regex over German text.** No `\b`. Anchor with `(?<!\p{L})` and the `u` flag, and never compile data into a pattern.
@@ -3977,3 +3978,14 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## Two halves tested against each other's mock leave the join untested *(added 2026-12-26)*
+
+**Believed:** the write guard made losing a grade structurally impossible. The store's tests
+passed on a mocked `lib/idb.ts`, and `lib/idb.ts` had tests of its own.
+**True:** five losses sat where the two meet. The mock's connection never died, its boot
+without IndexedDB was never followed by a good one, and its writes finished at once. The real
+write reads first, so a page that was closing never reached the second half.
+**Rule:** for anything that must not be lost, run one test through the real storage to a new
+page load, and one in a real browser that leaves right after the action
+(`store-durability.test.ts`, `scripts/e2e/journeys.ts`).

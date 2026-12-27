@@ -11,6 +11,34 @@ it is already built.
 
 ---
 
+### 2026-12-26 · Five ways a grade could be lost, and a browser in CI
+
+**Why.** The owner asked for the riskiest code and the untested journeys to be hardened. The
+store and `lib/idb.ts` were each tested, with the other mocked; the faults sat between them.
+
+- **A dead database connection is reopened.** The browser can close it under a running page
+  (iOS does, to an app in the background). Every write after that failed until a reload.
+- **A page that closes right after a grade keeps it.** The write reads first, and a closing
+  page never gets to its second half. The unsaved cards now also go to localStorage, and the
+  next boot merges them.
+- **A session without IndexedDB is merged at the next good boot.** It was saved to
+  localStorage and never read again. The more-practised card wins.
+- **A grade given before the history loaded is replayed onto it.** It used to be scheduled as
+  a first sight and saved over the word's real history.
+- **Damaged data no longer blocks anything.** A restored card with an unreadable date could
+  not be graded; one bad row in the exposure log stopped *Heute* from opening.
+- **`npm run e2e`**, in CI: seven journeys over the built app in Chromium, with production's
+  headers and empty storage. It fails on any uncaught error, CSP refusal or request that
+  leaves the device.
+- **CI also lints**, and the development tools have no known vulnerabilities (Vitest 2 → 5).
+  Nothing that ships to a learner had one. Dependabot proposes updates weekly, Vercel installs
+  the lockfile exactly, and `SECURITY.md` says how to report a hole.
+
+Board: the Registrar, the Lead Engineer, the QA Lead, the Security Officer, Legal & Licensing
+(Playwright is Apache-2.0 and never ships).
+
+---
+
 ### 2026-12-26 · Genau hinhören: an ear trainer
 
 **Merged on 2026-12-26** (PR 14), on the owner's word, with the VISION ruling it needed.

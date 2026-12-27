@@ -1,4 +1,4 @@
-# CI — typecheck, tests, build, corpus.
+# CI — typecheck, lint, tests, build, the learner journeys in a browser, corpus.
 #
 # This replaces `deploy.yml`, a GitHub Pages workflow that had failed on every
 # push since it was added. Its *build* job was always green; the deploy step
@@ -37,11 +37,17 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run typecheck
+      # Errors only. The React Compiler rules are warnings on purpose (eslint.config.js).
+      - run: npm run lint -- --quiet
       - run: npm test
       - run: npm run build
       # Ceilings on what a phone downloads before the first word paints, plus the
       # devseed-absence check CLAUDE.md asks for. See scripts/budget.ts.
       - run: node scripts/budget.ts
+      # Starts the build in Chromium with production's headers: it opens, a grade
+      # survives a reload, a backup restores, it works offline. See the script.
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
       # The corpus is data, and until 2026-08-27 nothing in CI looked at it — so
       # `corpus:validate` had drifted to 273 warnings, none of which was a defect
       # and all of which were noise. `--strict` fails on any warning at all, which
