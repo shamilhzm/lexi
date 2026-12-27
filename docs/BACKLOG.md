@@ -70,8 +70,8 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 > 1. ✅ *Done 2026-12-25:* the new cards' ranks (`corpus:freq`) and attested forms. The forms were
 >    taken for the new cards alone, from the 1 GB download on the owner's Mac; the next full
 >    `corpus:inflections` there replaces them.
->    **Open again 2026-12-26:** the 243 cards of `2026-12-26-everyday-words-02.json` have their
->    attested forms and no rank. Run `npm run corpus:freq` on the owner's Mac. · XS
+>    ✅ *Done again 2026-12-27* for the 243 cards of `2026-12-26-everyday-words-02.json`: 238 are
+>    ranked, and five are in neither list (CHANGELOG).
 > 2. **More cards, from the same lists:** path-50k 9 and 8; the exam audit's 1 and 3; the first
 >    learner's chats, 1 (words that need a source somebody consulted). · XL
 > 3. **Before the pack fills again:** path-50k 3, then the rest of 2. · L

@@ -50,8 +50,10 @@ body, animals, plants, materials, food, school, music, small actions and what pe
 - **35 at B1, 132 at B2, 76 at C1.** Nothing below B1, so the first weeks do not change.
 - **The conjugator** made *missverstehte* of *missverstehen*, now *missverstand*. The attested
   table caught it before it shipped.
-- **Not ranked yet.** The frequency list is on the owner's Mac, so these cards sort last in their
-  level until `corpus:freq` runs there.
+- **Ranked 2026-12-27.** They shipped without a rank and sorted last in their level.
+  `corpus:freq`, run with the lists from the owner's Mac, ranks 238 of the 243, and no older
+  card's rank moved. *jäten*, *kritzeln*, *der Akkusativ*, *der Nominativ* and *das Partizip* are
+  in neither list and still sort last.
 
 Board: the Lexicographer, the Head of German, the Corpus Engineer.
 
