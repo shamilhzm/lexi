@@ -135,10 +135,10 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 >    held to a level by the same check as the chapters.
 > 3. **No German speaker has read the sheets.** Each item's own answer, order and vocabulary are
 >    checked by a test; that no wrong option is also good German was checked by reading all
->    587 three times, each time by a Claude session. The third reading changed 69: options and
->    prompts that allowed two right answers, and 24 sentences that refused a right order.
+>    587 four times, each time by a Claude session. The third reading changed 69 and the fourth,
+>    on 2026-12-27, twelve.
 >    A reading by a German speaker comes before anybody relies on them. Ask them first about
->    *Antragformular* (refused), *scheinbar* and *anscheinend*, *dasselbe* and *das gleiche*,
+>    *scheinbar* and *anscheinend*, *dasselbe* and *das gleiche*,
 >    and the order of a time and an object, which the sheets only partly allow to change.
 > 4. **A sheet's second set.** Doing a sheet again shows the same items in the same order.
 > 5. **The plan's minutes are estimates** (`estimateMinutes`, one reading speed a level).
@@ -613,7 +613,7 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 >
 > 1. ~~**Owner: ship or hold.**~~ ✅ Shipped 2026-11-29 as `9212ebe`, on the owner's word,
 >    after the pre-flight. Item 2 comes after it.
-> 2. *Blocked until a fluent German reader reads it.* **A German reader for the serial.** 66 chapters (17,377 words) and 66 writing
+> 2. *Blocked until a fluent German reader reads it.* **A German reader for the serial.** 66 chapters (17,411 words) and 66 writing
 >    tasks have passed every script, and no fluent German reader has read them. Read for
 >    errors first, then for anything a course book would not print. The Head of German
 >    decides (BOARD.md). A wrong line is fixed in `src/data/stories/<level>.ts` and
@@ -622,7 +622,8 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 >    examiner at Maya's C2 defence had Jonas's surname, a C1 chart undid a B2 hire, a
 >    weekly meeting fell on Maya's paid study day, and a pharmacist refused to sell to a
 >    chain, which German law does not allow to exist. Each is fixed. That read was not
->    a fluent human's, and one is still wanted. · L
+>    a fluent human's, and one is still wanted. *Read again on 2026-12-27, as a proofreader*:
+>    51 lines changed. That was Claude too. · L
 > 3. ~~**Not yet driven on the simulator:** the unit page and a chapter at an
 >    accessibility text size; Heute's Kurs band after the split.~~ ✅ Driven 2026-11-30
 >    on an iPhone 17 Pro at an accessibility size; the defects it found are fixed

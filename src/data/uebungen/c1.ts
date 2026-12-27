@@ -60,7 +60,7 @@ o I look forward to your reply. | ich / freue / mich / auf Ihre Antwort. || auf 
 t Der Autor schreibt, die Theorie ___ (sein) veraltet. (Konjunktiv I) | sei | _sein_ makes _sei_, the form you will meet most.
 t Sie behauptet, sie ___ (haben) keine Daten. (Konjunktiv I) | habe | _sie hat_, but in reported speech _sie habe_.
 t Er sagt, das Modell ___ (können) alles erklären. (Konjunktiv I) | könne | The stem and _-e_.
-w Die Forscher sagen, sie ___ mehr Zeit. | *hätten / habe / hat | _sie haben_ would look like the present, so Konjunktiv II steps in.
+w Die Forscher sagen, sie ___ zu wenig Zeit. | *hätten / habe / hat | _sie haben_ would look like the present, so Konjunktiv II steps in.
 w Laut Weber ___ das Problem ungelöst. | *ist / sein / seien | _laut_ already names the source, so the plain form is enough.
 w Müller ___ ist das falsch. | *zufolge / laut / gemäß dem | _zufolge_ stands behind its noun.
 w Er sagte, er ___ das nie behauptet. | *habe / sei / werde | Reported past: _habe_ or _sei_ and a participle.
@@ -103,7 +103,7 @@ o First I would like to define the term. | zuerst / möchte / ich / den Begriff 
 # Name the direction, the amount and the period: _Der Anteil stieg zwischen 2010 und 2020 von zehn auf zwanzig Prozent._
 w Die Zahl hat sich ___. (times two) | *verdoppelt / gedoppelt / zweifach | _sich verdoppeln_.
 w Der Wert bleibt gleich. Er ___. | *stagniert / sinkt / schwankt | _stagnieren_: to stand still.
-w Mal mehr, mal weniger: Die Preise ___. | *schwanken / stagnieren / sinken | _schwanken_: to go up and down.
+w Mal höher, mal niedriger: Die Preise ___. | *schwanken / stagnieren / sinken | _schwanken_: to go up and down.
 w Der Anteil ___ bei 30 Prozent. | *liegt / macht / geht | _liegen bei_ gives the figure.
 w Nach einem starken ___ fiel der Wert wieder. | *Anstieg / Ansteigung / Steig | _ansteigen, der Anstieg_.
 t Die Zahl der Studierenden ist auf drei Millionen ___ (anwachsen). | angewachsen | Growth is a change of state: _sein_.
@@ -127,10 +127,10 @@ w Shorter: _die Mauer, die 1989 gefallen ist_ | die 1989 fallende Mauer / *die 1
 w Shorter: _ein Film, der viel diskutiert wird_ | ein viel diskutierender Film / *ein viel diskutierter Film | The film does not discuss. It is discussed.
 w Shorter: _Kinder, die spielen_ | *spielende Kinder / gespielte Kinder | They do it themselves, now: _-end_.
 t das im Krieg ___ (zerstören) Schloss | zerstörte | The participle takes an adjective’s ending.
-t die ständig ___ (wachsen) Stadt (She keeps growing.) | wachsende | Still going on: _wachsend_ and the ending.
+t die ständig ___ (wachsen) Stadt (It keeps growing.) | wachsende | Still going on: _wachsend_ and the ending.
 w ein im 18. Jahrhundert ___ Haus | *gebautes / gebaute / bauendes | _ein Haus_, so _-es_.
 e _Das gestern eröffnete Museum_ is a museum that | *opened yesterday / opens tomorrow / has closed | _das Museum, das gestern eröffnet wurde_.
-o The stolen picture is back. (stolen from the museum) | das / aus dem Museum / gestohlene / Bild / ist / wieder da. || wieder da / ist / das / aus dem Museum / gestohlene / Bild | Everything that belongs to _gestohlen_ stands in front of it.
+o The picture stolen years ago is back. | das / vor Jahren / gestohlene / Bild / ist / wieder da. || wieder da / ist / das / vor Jahren / gestohlene / Bild | Everything that belongs to _gestohlen_ stands in front of it.
 == c1-gesellschaft
 # _soll_: others say so. _will_: the person says so, and I leave it open. _dürfte_: probably. _muss_: I am nearly sure.
 w Der Minister ___ zurückgetreten sein. (People say so.) | *soll / will / darf | _sollen_ passes on a report.
@@ -156,7 +156,7 @@ o Companies must take responsibility. | Unternehmen / müssen / Verantwortung / 
 # Say how sure you are: _das stimmt, das dürfte stimmen, das könnte stimmen_.
 w Die Ergebnisse ___ darauf hin, dass Schlaf hilft. | *deuten / zeigen / geben | _hindeuten auf_: to point to.
 w ___ liegt es an der Methode. (perhaps) | *Möglicherweise / Zweifellos / Keinesfalls | _möglicherweise_ leaves it open.
-w Es ___ den Anschein, dass der Effekt klein ist. | *hat / gibt / macht | _Es hat den Anschein_: it appears.
+w Es ___ den Anschein, dass der Effekt klein ist. | *hat / gibt / nimmt | _Es hat den Anschein_: it appears.
 w Which is the strongest claim? | Das könnte stimmen. / Das dürfte stimmen. / *Das stimmt zweifellos. | From _könnte_ over _dürfte_ to _zweifellos_.
 w Which is the most careful claim? | *Das könnte stimmen. / Das muss stimmen. / Das stimmt. | _könnte_ only says it is possible.
 w Das lässt ___ schließen, dass der Effekt klein ist. | *darauf / daran / davon | _schließen lassen auf_.

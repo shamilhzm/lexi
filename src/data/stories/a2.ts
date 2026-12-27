@@ -75,7 +75,7 @@ export const A2: Story[] = [
       { genre: 'Dialog', head: 'Im Büro von Herrn Brandt', lines: [
         { who: 'Herr Brandt', de: 'Frau Collins, wir brauchen eine neue Kollegin oder einen neuen Kollegen. Können Sie mir helfen?', en: 'Ms Collins, we need a new colleague. Can you help me?' },
         { who: 'Maya', de: 'Gern. Wer hat sich beworben?', en: 'Of course. Who has applied?' },
-        { who: 'Herr Brandt', de: 'Drei Personen. Frau Nowak ist Fotografin. Sie hat eine Ausbildung gemacht und zehn Jahre Erfahrung.', en: 'Three people. Ms Nowak is a photographer. She trained as one and has ten years’ experience.' },
+        { who: 'Herr Brandt', de: 'Drei Personen. Frau Nowak ist Fotografin. Sie hat eine Ausbildung gemacht, und sie hat zehn Jahre Erfahrung.', en: 'Three people. Ms Nowak is a photographer. She trained as one and has ten years’ experience.' },
         { who: 'Maya', de: 'Und die anderen zwei?', en: 'And the other two?' },
         { who: 'Herr Brandt', de: 'Herr Demir ist mit dem Studium fertig. Er war ein halbes Jahr in der Abteilung für Werbung bei einer großen Firma in Hamburg.', en: 'Mr Demir has finished his degree. He spent six months in the advertising department of a big company in Hamburg.' },
         { who: 'Herr Brandt', de: 'Und Frau Lange ist Köchin. Jetzt möchte sie den Beruf wechseln.', en: 'And Ms Lange is a cook. Now she wants to change careers.' },
@@ -352,7 +352,7 @@ export const A2: Story[] = [
         { who: 'Jonas', de: 'Wir sind oben! Schaut mal, die Landschaft!', en: 'We’re at the top! Look at the landscape!' },
         { who: 'Maya', de: 'Man sieht die Täler und die kleinen Dörfer!', en: 'You can see the valleys and the little villages!' },
         { who: 'Leyla', de: 'Aber dort hinten kommen schwarze Wolken.', en: 'But there are black clouds coming back there.' },
-        { who: 'Jonas', de: 'Im Wetterbericht hat man gesagt, am Nachmittag kommt ein Gewitter. Wir müssen ins Tal!', en: 'The weather forecast said a storm is coming this afternoon. We have to get down to the valley!' },
+        { who: 'Jonas', de: 'Im Wetterbericht haben sie gesagt, am Nachmittag kommt ein Gewitter. Wir müssen ins Tal!', en: 'The weather forecast said a storm is coming this afternoon. We have to get down to the valley!' },
         { who: 'Nour', de: 'Wohin? Schon wieder?', en: 'Where to? Again?' },
         { who: 'Leyla', de: 'Ins Tal, mein Kind. Zum Bauernhof. Dort warten die Tiere auf dich.', en: 'Down to the valley, my love. To the farm. The animals are waiting for you there.' },
       ] },

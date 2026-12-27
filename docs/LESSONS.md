@@ -4127,3 +4127,15 @@ grows with its square. On a slow CI runner it passed the limit. The learner's ph
 scan for each meaning question. An index of the synonyms removed most of the time.
 **Rule:** when a corpus test comes near its limit, profile it before raising the limit or taking a
 smaller sample. A lookup that scans every card belongs in an index (`lexicon`, `drills.tsx`).
+
+## A check that a word is known never asks whether it is the word *(added 2026-12-27)*
+
+**Believed:** the story's German was sound, because every chapter passes its level check and had
+been read through once for continuity.
+**True:** a waiter asked *Zusammen oder separat?*, which is a card at A1 and what no waiter says;
+he says *getrennt*, a card at A2. Leyla wore *ein Tuch* and Frau Petzold had *eine Entzündung der
+Lunge*, because *Kopftuch* and *Lungenentzündung* are no cards. The check had pushed each line
+towards a word it knew, and it passed the result.
+**Rule:** write the line a German would say, then look at the level check. When the right word is
+above the level or not a card, use it: the check has an allowance for that. If a line needs a wrong word
+to pass, change the scene.

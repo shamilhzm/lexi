@@ -36,12 +36,12 @@ o The flat costs 800 euros a month. | die Wohnung / kostet / 800 Euro / im Monat
 t Dieser Rock ist ___ (billig) als der andere. | billiger | Always _-er_. German has no word like _more_ here.
 w Mein Bruder ist größer ___ ich. | wie / *als / dann | After _-er_ comes _als_.
 w Die Schuhe sind so teuer ___ die Stiefel. | *wie / als | Equal things take _so … wie_.
-t Im Sommer sind die Tage ___ (lang). | länger | _lang, länger, am längsten_.
+t Im Sommer sind die Tage ___ (lang) als im Winter. | länger | _lang, länger, am längsten_.
 w Das Hemd gefällt mir ___. | guter / *besser / mehr gut | _gut, besser, am besten_.
 w Welche Jacke ist ___? | *am wärmsten / am warmsten / mehr warm | _warm, wärmer, am wärmsten_.
 t Ich trinke ___ (gern) Tee als Kaffee. | lieber | _gern, lieber, am liebsten_.
 w Im Winter sind Tomaten ___. | *teurer / mehr teuer / am teurer | _teuer_ loses an _e_: _teurer_.
-o This shop is cheaper than the supermarket. | dieser Laden / ist / billiger / als / der Supermarkt. | _billiger als_ stays together.
+o This shop is cheaper than the supermarket. | dieser Laden / ist / billiger / als / der Supermarkt. || billiger / als / der Supermarkt / ist / dieser Laden | _billiger als_ stays together.
 == a2-gestern
 # _haben_ or _sein_ sits second, the participle last. Moving somewhere and changing state take _sein_.
 w Ich ___ nach Berlin gefahren. | habe / *bin | From one place to another: _sein_.
