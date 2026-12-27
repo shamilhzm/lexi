@@ -141,6 +141,15 @@ function Composition({ c }: { c?: RecapData['composition'] }) {
   );
 }
 
+/** The first day after tomorrow with something due, as a weekday, within the week the
+ *  forecast covers. `forecast[0]` is today. */
+export function nextReturn(forecast: number[], now = new Date()): { cards: number; day: string } | null {
+  const k = forecast.findIndex((n, d) => d >= 2 && n > 0);
+  if (k < 0) return null;
+  const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + k);
+  return { cards: forecast[k], day: d.toLocaleDateString('en-GB', { weekday: 'long' }) };
+}
+
 /** The recap used to end the loop cold — a score, and nothing about coming
  *  back. This is the cheapest retention surface in the app: say what tomorrow
  *  holds, name the one thing to watch, and offer the anchor while the learner
@@ -165,8 +174,12 @@ function Tomorrow({ weakest }: { weakest?: string }) {
   // the level filter), and past `SESSION_CEILING` the line names the bounded day
   // first: a learner back from a month away was told "400 cards waiting tomorrow"
   // one screen after the return notice promised the day was bounded.
-  const forecast = dueForecast(2);
+  const forecast = dueForecast(7);
   const back = (forecast[0] ?? 0) + (forecast[1] ?? 0);
+  // **A clean session comes back in two days, not one** *(2026-12-26)*. The better a first
+  // session went, the emptier this line was: ten words of ten recalled ended on "Nothing is
+  // waiting tomorrow", above a sentence saying the ten would come back. It names the day.
+  const next = back === 0 ? nextReturn(forecast) : null;
   const time = reminderTime();
 
   return (
@@ -178,6 +191,8 @@ function Tomorrow({ weakest }: { weakest?: string }) {
             ? <><span className="text-txt font-semibold">Tomorrow serves {SESSION_CEILING}.</span> {back} are waiting in all. The rest keep for the days after.</>
             : back > 0
             ? <><span className="text-txt font-semibold">{back} card{back === 1 ? '' : 's'} waiting tomorrow.</span> Lexi brings each one back just before it slips.</>
+            : next
+            ? <><span className="text-txt font-semibold">{next.cards} card{next.cards === 1 ? ' comes' : 's come'} back on {next.day}</span>, just before {next.cards === 1 ? 'it slips' : 'they slip'}. Tomorrow is free for new words.</>
             : <>Nothing is waiting tomorrow. Come back anyway and Lexi will start something new.</>}
         </span>
       </p>

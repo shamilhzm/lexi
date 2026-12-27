@@ -84,7 +84,11 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 > 8. **The iPhone.** Nothing on this branch was seen on the simulator, and neither was PR 8. · S · 📱
 >    With them, from 2026-12-26: install it, close it after one visit, and open every tab in
 >    flight mode.
-> 9. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
+> 9. **The first session on a real phone** (2026-12-26): the welcome's *Find your level*, the
+>    two-step tour and a resumed session were seen in Chromium only. And a design question the
+>    drive raised: an unplaced learner's second day is 24 adjectives, because the weakest sector
+>    fills the whole day. Mixing sectors is the Timetabler's call. · S · 📱
+> 10. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
 >
 > ---
 >

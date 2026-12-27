@@ -66,7 +66,8 @@ const Exam = lazy(() => import('./views/Exam.tsx'));
 // nothing on the boot path needs a film, and the recap's band prefetches it.
 const Kurs = lazy(() => import('./views/Kurs.tsx'));
 import ErrorBoundary from './components/ErrorBoundary.tsx';
-import { recordVisit, recordSnapshot, setOnboarded, firstRunIds, buildBriefing, profileName, placementLevel, streak, studyLevel } from './store.ts';
+import { clearSession, interruptedFirstSession, FIRST_SESSION } from './session.ts';
+import { recordVisit, recordSnapshot, setOnboarded, hasBegun, firstRunIds, buildBriefing, profileName, placementLevel, streak, studyLevel } from './store.ts';
 import { useStore } from './useStore.ts';
 import { startReminderWatch } from './lib/reminder.ts';
 import { parseGateHash } from './lib/tuer.ts';
@@ -118,7 +119,9 @@ export default function App() {
   useStore(); // keep the top bar's profile (name / level / streak) live
   const boot = routeFromHash();
   const [view, setView] = useState<View>(boot.view);
-  const [target, setTarget] = useState<Target>(() => boot.target ?? TODAY());
+  // A first session the phone cut short is still the first session (session.ts).
+  const [cutShort] = useState(() => (boot.view === 'session' && !boot.target ? interruptedFirstSession() : null));
+  const [target, setTarget] = useState<Target>(() => boot.target ?? cutShort ?? TODAY());
   const [words, setWords] = useState<WordsRoute>(boot.words);
   // The course level on view. Undefined is the learner's own (`studyLevel`), so a
   // bare `#/kurs` follows them as they move up.
@@ -134,7 +137,7 @@ export default function App() {
   // is expected to behave, and on *Lernen* it is also how you rebuild the day's
   // queue after finishing one.
   const [navTick, setNavTick] = useState(0);
-  const [guided, setGuided] = useState(false);   // first run: hero → session → recap → placement
+  const [guided, setGuided] = useState(!!cutShort);   // first run: hero → session → recap → placement
   // Not a route. "What does this word mean?" is asked from wherever you already
   // are, and closing the answer has to put you back there — mid-scroll in the
   // feed, mid-card in a session. See components/SearchSheet.
@@ -340,7 +343,7 @@ export default function App() {
    *  Themen reopens on the deck you were in and the feed on the word you were
    *  reading, rather than on their index and their first word. */
   const returnTo = (v: View) => {
-    setOrigin(null); setDrill(null); setShowSaved(false); setSearching(false); setLink(null);
+    setOrigin(null); setGuided(false); setDrill(null); setShowSaved(false); setSearching(false); setLink(null);
     setView(v); setNavTick((t) => t + 1);
   };
   /** The feed is a fixed, full-bleed surface: it owns the viewport and paints its
@@ -350,7 +353,9 @@ export default function App() {
   const go = (v: View) => {
     // *Lernen* always means the day's queue, never whatever deck you were last
     // inside. A destination in a tab bar is a place, not a resume.
-    if (v === 'session') setTarget(TODAY());
+    // The one exception is a first session left part-way: its words are due back in it.
+    const first = v === 'session' ? interruptedFirstSession() : null;
+    if (v === 'session') setTarget(first ?? TODAY());
     if (v === 'words') setWords({ level: 'index' });
     // The course opens at the learner's own level, as the tab opens Themen at its index.
     if (v === 'kurs') { setCourse(undefined); setUnit(undefined); }
@@ -371,7 +376,7 @@ export default function App() {
     // button pointing at a word the learner was no longer on.
     // A word link's entry is the same sheet as search, so it goes too.
     setShowSaved(false); setSearching(false); setLink(null);
-    setGuided(false); setView(v); setNavTick((t) => t + 1);
+    setGuided(!!first); setView(v); setNavTick((t) => t + 1);
   };
 
   // First run: a hero, then an auto-built ten-card session, then the recap,
@@ -385,8 +390,10 @@ export default function App() {
   const startFirstRun = () => {
     setOnboarded();
     setGuided(true);
-    setOrigin(null);
-    setTarget({ kind: 'custom', name: 'First session', ids: firstRunIds(10) });
+    // It was opened from the feed, so its Back arrow returns there and not to Themen.
+    setOrigin('feed');
+    clearSession();
+    setTarget({ kind: 'custom', name: FIRST_SESSION, ids: firstRunIds(10) });
     // **`setView` was missing here, and only here.** `study()` sets it, `go()`
     // sets it; this one prepared the target, flipped `onboarded` — which is what
     // hides the hero — and left the learner on the feed. So the app's primary
@@ -523,7 +530,7 @@ export default function App() {
                 {drill
                   ? <Drill mode={drill} onExit={() => setDrill(null)} />
                   : <>
-                    {view === 'feed' && <Feed onStartFirstRun={startFirstRun}
+                    {view === 'feed' && <Feed onStartFirstRun={startFirstRun} onPlacement={() => go('placement')}
                       onStudy={study} />}
                     {view === 'session' && (
                       <Review
@@ -575,7 +582,11 @@ export default function App() {
                         <TextGaps key={scan?.n ?? 0} seed={scan?.text} onStudy={study} onExit={() => go('words')} />
                       </Suspense>
                     )}
-                    {view === 'placement' && <Placement onDone={() => { if (guided) setView('interests'); else go('session'); }} />}
+                    {view === 'placement' && <Placement onDone={() => {
+                      if (guided) setView('interests');
+                      // Skipped straight from the welcome: back to it, not into a session.
+                      else go(placementLevel() || hasBegun() ? 'session' : 'feed');
+                    }} />}
                     {view === 'interests' && <Interests onDone={endGuided} />}
                     {view === 'profile' && <Profile onSettings={() => go('settings')} />}
                     {view === 'settings' && (
