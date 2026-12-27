@@ -80,6 +80,15 @@ async function open(page: Page, hash: string) {
   await ready(page);
 }
 
+/** Press *Got it* as a person can: a card ignores a grade in its first 280 ms on screen
+ *  (`GRADE_SETTLE_MS` in Review.tsx), and Playwright is sometimes faster than that. */
+async function gotIt(page: Page) {
+  const key = page.getByRole('button', { name: /^Got it, back in/ });
+  await key.waitFor();
+  await page.waitForTimeout(400);
+  await key.click();
+}
+
 /** Answer `n` first sights in *Heute*, and wait until they are stored. */
 async function study(page: Page, n: number) {
   await open(page, '#/session');
@@ -87,7 +96,7 @@ async function study(page: Page, n: number) {
   for (let i = 0; i < n; i++) {
     const card = page.getByLabel(/^Card \d+ of \d+ in this session$/);
     const at = await card.getAttribute('aria-label');
-    await page.getByRole('button', { name: /^Got it, back in/ }).click();
+    await gotIt(page);
     if (i < n - 1) await page.waitForFunction((was) => document.querySelector('.session-count')?.getAttribute('aria-label') !== was, at);
   }
   for (let i = 0; i < 50; i++) {
@@ -120,7 +129,7 @@ const journeys: Record<string, (l: Learner) => Promise<void>> = {
 
   async 'a grade given just before leaving is saved'({ page }) {
     await open(page, '#/session');
-    await page.getByRole('button', { name: /^Got it, back in/ }).click();
+    await gotIt(page);
     await page.goto(`${app}legal.html`); // inside the store's 400 ms write delay
     await open(page, '#/progress');
     await page.waitForFunction(() => localStorage.getItem('lexi.cards.v1') === null);
