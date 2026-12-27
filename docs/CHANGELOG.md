@@ -26,6 +26,8 @@ it is already built.
   `corpus:casefix` ends cleanly on the retired ids. `corpus:relevel`, which moved only grammar
   points, `corpus:onboarding` and the README's section on `lessons.ts` are gone.
 - **No `any` is left** in the store, the scheduler or the views. An old backup still restores.
+- **A meaning question comes up faster.** Its wrong answers are looked up in an index of synonyms
+  instead of asking every card. The answers offered are the same.
 - **Dependencies:** the small updates are in. React 19.3, Tailwind 4.3.5, ts-fsrs 6 and
   ESLint 10 are held, with
   the reason for each in BACKLOG, *Held updates*.
