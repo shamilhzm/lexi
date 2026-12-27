@@ -225,7 +225,7 @@ export default function TopBar({ view, onGo, onSearch, onProfile, onSaved, name,
           **Absent at zero** (2026-09-25): it counts days with a grade or a save,
           so a stranger's first screen carries no flame they did nothing for. */}
       <button onClick={onProfile} title="Profile"
-        aria-label={`Profile, ${name || 'you'}${level ? `, ${level}` : ''}${streak > 0 ? `, ${streak}-day streak` : ''}`}
+        aria-label={`${name || 'Your profile'}${level ? `, ${level}` : ''}${streak > 0 ? `, ${streak}-day streak` : ''}`}
         aria-current={view === 'profile' ? 'page' : undefined}
         className={`profile-btn tap-44 flex items-center gap-2 ml-1 sm:ml-2 px-1.5 sm:px-2 py-[6px] rounded-full
           hover:bg-panel2/70 transition-colors ${view === 'profile' ? 'bg-panel2/80' : ''}`}>

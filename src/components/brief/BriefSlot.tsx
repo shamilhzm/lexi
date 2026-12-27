@@ -82,7 +82,7 @@ export default function BriefSlot({ onOpen }: { onOpen: () => void }) {
 
         <span className="mt-4 flex items-center gap-3">
           <span className="inline-flex items-center gap-1.5 key rounded-full bg-key text-key-ink font-bold text-sm px-4 h-10">
-            Lesen <ArrowRight size={15} />
+            <span lang="de" translate="no">Lesen</span> <ArrowRight size={15} />
           </span>
         </span>
         <span className="block mt-3 text-2xs text-dim">

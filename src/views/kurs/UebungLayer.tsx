@@ -17,8 +17,10 @@ import Kicker from '../../components/ui/Kicker.tsx';
 import UmlautBar from '../../components/UmlautBar.tsx';
 import { checkTyped, chipsOf, marked, matchOrder, optionOrder, sentence, solved, type Item, type Sheet } from '../../lib/uebung.ts';
 import { recordSheet } from '../../lib/kurs-store.ts';
+import { DE } from '../../lib/german.ts';
 import { chime } from '../../lib/sound.ts';
 import { haptic } from '../../lib/ui.ts';
+import { singleKeysOn } from '../../store.ts';
 import '../paper.css';
 import './uebung.css';
 
@@ -117,7 +119,7 @@ export default function UebungLayer({ sheet, title, level, back, onClose, onLess
       const typing = (e.target as HTMLElement | null)?.tagName === 'INPUT';
       const button = (e.target as HTMLElement | null)?.tagName === 'BUTTON';
       const d = Number(e.key);
-      if (!typing && !k.answered && d >= 1 && d <= k.order.length) { e.preventDefault(); k.choose(k.order[d - 1]); }
+      if (!typing && !k.answered && singleKeysOn() && d >= 1 && d <= k.order.length) { e.preventDefault(); k.choose(k.order[d - 1]); }
       else if (e.key === 'Enter' && !button) { if (k.answered) { e.preventDefault(); k.next(); } else if (k.ready) { e.preventDefault(); k.check(); } }
     };
     window.addEventListener('keydown', onKey);
@@ -128,9 +130,9 @@ export default function UebungLayer({ sheet, title, level, back, onClose, onLess
   const footer = done || (it?.kind === 'wahl' && !answer) ? undefined : (
     <div className="max-w-[560px] mx-auto">
       {answer
-        ? <Button block onClick={next}>{at + 1 < queue.length || !answer.ok || (round === 1 && right < n) ? 'Weiter' : 'Ergebnis'} <ArrowRight size={16} /></Button>
+        ? <Button block data-focus-next {...DE} onClick={next}>{at + 1 < queue.length || !answer.ok || (round === 1 && right < n) ? 'Weiter' : 'Ergebnis'} <ArrowRight size={16} /></Button>
         : it?.kind !== 'wahl' && (
-          <Button block onClick={check} aria-disabled={!ready || undefined} className={ready ? '' : 'opacity-40'}>Prüfen</Button>
+          <Button block {...DE} onClick={check} aria-disabled={!ready || undefined} className={ready ? '' : 'opacity-40'}>Prüfen</Button>
         )}
     </div>
   );
@@ -251,7 +253,8 @@ function Write({ value, onChange, onEnter }: { value: string; onChange: (s: stri
 }
 
 /** Pieces of a sentence and the line they go on. A tap moves a piece, and a second tap
- *  on the line takes it back. */
+ *  on the line takes it back. The piece just pressed is gone, so each group takes the
+ *  focus it leaves (lib/keepFocus.ts). */
 function Order({ chips, placed, answer, end, onChange }: {
   chips: string[]; placed: number[]; answer: Answer | null; end: string; onChange: (p: number[]) => void;
 }) {
@@ -264,7 +267,7 @@ function Order({ chips, placed, answer, end, onChange }: {
   }
   return (
     <div className="mt-3" lang="de" translate="no">
-      <div className="sheet-line" role="group" aria-label="Your sentence">
+      <div className="sheet-line" data-focus-scope role="group" aria-label="Your sentence">
         {placed.map((k, i) => (
           <motion.button key={k} layoutId={reduce ? undefined : `chip-${k}`} transition={{ type: 'spring', stiffness: 520, damping: 38 }}
             className="chip" aria-label={`${chips[k]}, take back`}
@@ -274,7 +277,7 @@ function Order({ chips, placed, answer, end, onChange }: {
         ))}
         {placed.length === chips.length && <span className="text-xl font-bold" aria-hidden>{end}</span>}
       </div>
-      <div className="flex flex-wrap gap-1.5 mt-4" role="group" aria-label="Pieces">
+      <div className="flex flex-wrap gap-1.5 mt-4" data-focus-scope role="group" aria-label="Pieces">
         {chips.map((c, k) => (placed.includes(k)
           ? <span key={k} className="chip chip-gone" aria-hidden>{c}</span>
           : (

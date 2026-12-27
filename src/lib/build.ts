@@ -95,24 +95,52 @@ export async function checkForUpdate(): Promise<UpdateState> {
   }
 }
 
-/** Take the newest build: drop every cache, drop the service worker, reload.
+/** What the next launch reads before its first word. */
+const BOOT_FILE = /\/data\/(?:cards\.pack|cards|sectors|freq)\.json$/;
+
+/** Take the newest build: forget the shell and the boot files, and reload.
  *
- *  A plain reload is not enough — the worker serves the shell and will hand back
- *  the same one. Unregistering leaves the next load to install a fresh worker.
- *  Progress is *not* saved here and does not need to be: everything lives in
- *  IndexedDB, which none of this touches. */
+ *  A plain reload is not enough, because the worker answers with the shell it holds.
+ *  With the shell gone it has to fetch one, and adopting that shell replaces the files
+ *  it renamed (`adoptShell` in sw.js).
+ *
+ *  **Only those** *(2026-12-26)*. This used to delete every cache and the worker with
+ *  it, so pressing *Update now* threw away the dictionary and the recordings a learner
+ *  had downloaded for offline use, about 24 MB, while Settings went on saying they were
+ *  on the device. Progress was never in any of this: it lives in IndexedDB. */
 export async function updateNow(): Promise<void> {
   try {
     if (typeof caches !== 'undefined') {
-      const keys = await caches.keys();
-      await Promise.all(keys.map((k) => caches.delete(k)));
+      for (const name of await caches.keys()) {
+        const cache = await caches.open(name);
+        for (const req of await cache.keys()) {
+          const { pathname } = new URL(req.url);
+          if (/(?:\/|\/index\.html)$/.test(pathname) || BOOT_FILE.test(pathname)) await cache.delete(req);
+        }
+      }
     }
-    if (typeof navigator !== 'undefined' && navigator.serviceWorker) {
-      const regs = await navigator.serviceWorker.getRegistrations();
-      await Promise.all(regs.map((r) => r.unregister()));
-    }
+    await (await navigator.serviceWorker?.getRegistration())?.update();
   } catch { /* a failed clear must still fall through to the reload */ }
   location.reload();
+}
+
+/** Drop every cache and the worker, then reload: the way out when the cache is itself
+ *  what is broken. Resolves to false, having touched nothing, when the server does not
+ *  answer. Without a connection those files are the only copy of the app there is, and
+ *  clearing them turned a launch that failed once into one that could not succeed
+ *  *(2026-12-26)*. */
+export async function resetCaches(): Promise<boolean> {
+  try {
+    const res = await fetch(`${import.meta.env.BASE_URL}version.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return false;
+  } catch { return false; }
+  try {
+    for (const k of await caches.keys()) await caches.delete(k);
+    for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister();
+    localStorage.removeItem('lexi.offline.v1'); // what Settings says is on this device
+  } catch { /* a failed clear must still fall through to the reload */ }
+  location.reload();
+  return true;
 }
 
 /** The reload key, exported so a test can name the thing it is asserting about. */

@@ -18,9 +18,17 @@ export function emptyCard(now: Date = new Date()): Card {
 }
 
 // localStorage round-trips dates to ISO strings; revive them before use.
+//
+// A date that cannot be read is repaired: ts-fsrs throws on it, so the card could
+// never be graded again and took the session down with it. A row whose numbers are
+// not numbers holds no schedule to keep, and throws here: every caller skips it.
 export function reviveCard(c: any): Card {
-  c.due = new Date(c.due);
+  if (c.state && ![c.state, c.reps, c.stability, c.difficulty].every(Number.isFinite)) throw new Error('corrupt card');
   if (c.last_review) c.last_review = new Date(c.last_review);
+  if (Number.isNaN(c.last_review?.getTime())) delete c.last_review;
+  c.due = new Date(c.due);
+  if (Number.isNaN(c.due.getTime())) c.due = new Date();
+  if (c.state && !c.last_review) c.last_review = new Date(Math.min(Date.now(), c.due.getTime() - (c.scheduled_days || 0) * 86_400_000));
   return c as Card;
 }
 

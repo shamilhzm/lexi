@@ -139,6 +139,17 @@ if (/BOOT_DATA\s*=\s*\[[^\]]*(?:heft|voice)/.test(readFileSync(join(DIST, 'sw.js
   console.error('budget: pictures or recordings are in the worker\'s install list; they load on demand');
 }
 
+// The page names the boot's data files so they arrive beside the bundle (vite.config.ts). One
+// it names and the boot does not ask for would be downloaded for nothing, on every visit.
+const early = [...html.matchAll(/<link rel="preload" as="fetch" crossorigin href="[^"]*\/(data\/[\w.-]+)">/g)].map((m) => m[1]).sort();
+if (early.join() !== 'data/cards.pack.json,data/freq.json,data/sectors.json') { failed = true; console.error(`budget: index.html preloads ${early.join(', ') || 'nothing'}, not the boot's three data files`); }
+
+// The worker keeps these screens by name (sw.js, `ROOMS`). A renamed view would be kept by
+// nobody, and nothing else would say so until a learner opened it offline.
+const rooms = [.../ROOMS\s*=\s*\[([^\]]*)\]/.exec(readFileSync(join(DIST, 'sw.js'), 'utf8'))?.[1].matchAll(/'([\w.-]+)\.js'/g) ?? []].map((m) => m[1]);
+const gone = rooms.filter((r) => !assets.some((a) => new RegExp(`^${r}-[\\w-]{8}\\.js$`).test(a)));
+if (!rooms.length || gone.length) { failed = true; console.error(`budget: the worker keeps screens this build does not have (${gone.join(', ') || 'none named'})`); }
+
 const seeded = assets.filter((a) => a.endsWith('.js') && readFileSync(join(DIST, 'assets', a), 'utf8').includes('devseed'));
 if (seeded.length) { failed = true; console.error(`budget: devseed is in the production bundle (${seeded.join(', ')})`); }
 

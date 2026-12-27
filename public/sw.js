@@ -173,7 +173,7 @@ async function adoptShell(cache, html) {
       }
     }
     // Chunks this build may ask for later: kept if a copy happens to be cached,
-    // never fetched ahead — a learner who never opens Settings never pays for it.
+    // never fetched ahead here. Four are, once, on install (`keepRooms`).
     for (const m of text.matchAll(HASHED)) keep.add(new URL(m[0], url).href);
   }
   const tried = new Set();
@@ -231,6 +231,49 @@ async function replacements(cache, had, keep, tried) {
   return out;
 }
 
+/** **The rooms the bar always shows, kept before they are opened** *(2026-12-26)*.
+ *
+ *  Kurs, Plan, Prüfung and Settings are chunks of their own, so a learner who installed Lexi,
+ *  opened the feed and went offline met an error on two of the five tabs, and on the
+ *  page that holds their backup. Together they are about 126 KB gzipped. What is inside
+ *  them stays as it was: a chapter, a film or a paper is kept when it is opened, or when
+ *  the learner asks for everything (lib/offline.ts).
+ *
+ *  On install only, after everything the first word needs, and not for a learner whose
+ *  browser is saving data. A deploy that renames one replaces it because it is held
+ *  (`replacements`), so nothing here runs again.
+ *
+ *  A name here that the build no longer has would keep nothing and say nothing, so
+ *  `scripts/budget.ts` fails on one. */
+const ROOMS = ['Kurs.js', 'Plan.js', 'Exam.js', 'Settings.js'];
+
+async function keepRooms(cache, html) {
+  const shellUrl = new URL(INDEX, scopeUrl()).href;
+  const named = new Map(); // stem → the files this build's entry names
+  for (const url of assetRefs(html, shellUrl)) {
+    if (!url.endsWith('.js')) continue;
+    const entry = await held(cache, url);
+    if (!entry) continue;
+    for (const m of (await entry.clone().text()).matchAll(HASHED)) {
+      const file = new URL(m[0], url).href;
+      const stem = stemOf(file);
+      named.set(stem, (named.get(stem) || new Set()).add(file));
+    }
+  }
+  const queue = ROOMS.flatMap((stem) => [...(named.get(stem) || [])]);
+  const seen = new Set(queue);
+  while (queue.length) {
+    const url = queue.pop();
+    const res = await cacheCopy(cache, url);
+    if (!res || !url.endsWith('.js')) continue;
+    // What it cannot run without: its static imports, and the stylesheet of its name.
+    const needs = [...(await res.clone().text()).matchAll(/(?:from|import)\s*["'](\.\/[^"']+\.js)["']/g)]
+      .map((m) => new URL(m[1], url).href);
+    needs.push(...(named.get((stemOf(url) || '').replace(/js$/, 'css')) || []));
+    for (const n of needs) if (!seen.has(n)) { seen.add(n); queue.push(n); }
+  }
+}
+
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const c = await caches.open(CACHE);
@@ -239,8 +282,10 @@ self.addEventListener('install', (e) => {
     // not be fetched. Whatever is missing is filled in by the next launch.
     try {
       const shell = await c.match(INDEX);
-      if (shell) await adoptShell(c, await shell.clone().text());
+      const html = shell && await shell.clone().text();
+      if (html) await adoptShell(c, html);
       await Promise.all(BOOT_DATA.map((p) => cacheCopy(c, new URL(p, scopeUrl()).href)));
+      if (html && !(self.navigator && self.navigator.connection && self.navigator.connection.saveData)) await keepRooms(c, html);
     } catch { /* see above */ }
     await self.skipWaiting();
   })());

@@ -172,8 +172,8 @@ export default function FilmPlayer({ film, unitTitle, wordCount, onStudy, onClos
             <Button block onClick={next} aria-disabled={!canNext || undefined}
               className={canNext ? '' : 'opacity-40'}>
               {!canNext ? 'Guess first' : more
-                ? <>Weiter <span className="sr-only">(the rest of this part)</span> <ArrowDown size={16} /></>
-                : <>Weiter <ArrowRight size={16} /></>}
+                ? <><span lang="de" translate="no">Weiter</span> <span className="sr-only">(the rest of this part)</span> <ArrowDown size={16} /></>
+                : <><span lang="de" translate="no">Weiter</span> <ArrowRight size={16} /></>}
             </Button>
           )}
         </div>

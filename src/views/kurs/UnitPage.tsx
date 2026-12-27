@@ -189,7 +189,7 @@ export default function UnitPage({ unit, onBack, onUnit, onStudy }: {
   return (
     <div className="w-full max-w-[760px] mx-auto">
       <button onClick={onBack} className="tap-44 inline-flex items-center gap-1.5 text-sm text-dim hover:text-txt mt-[9px] mb-3">
-        <ArrowLeft size={16} /> Kurs · {unit.level}
+        <ArrowLeft size={16} /> <span lang="de" translate="no">Kurs</span> · {unit.level}
       </button>
 
       <Kicker className="block mb-0.5">

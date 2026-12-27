@@ -1677,7 +1677,7 @@
   },
   "voc:A1:auf": {
     "ipa": "aʊ̯f",
-    "def": "finished; gone (food)",
+    "def": "In contact with the top of a surface, or moving onto it.",
     "ex": [
       {
         "de": "Der Teller steht auf dem Tisch.",
@@ -1818,7 +1818,7 @@
   },
   "voc:A1:aus": {
     "ipa": "aʊ̯s",
-    "def": "over; finished; done; up",
+    "def": "From the inside of something to the outside, or from a place of origin.",
     "ex": [
       {
         "de": "Sie kommt aus dem Zimmer.",
@@ -20311,7 +20311,7 @@
   },
   "voc:A1:er": {
     "ipa": "eːɐ̯",
-    "def": "a person or animal of male gender, a male",
+    "def": "The third-person pronoun for a male person, or for any masculine noun.",
     "ex": [
       {
         "de": "Er kommt aus Spanien.",

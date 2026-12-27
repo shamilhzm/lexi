@@ -202,9 +202,12 @@ export default function Placement({ onDone }: { onDone: () => void }) {
       {/* The word swaps in place, so a heading alone would never be re-announced —
           the live region is what makes each new prompt reach a screen reader. */}
       {/* The word is German — say so, or a screen reader reads it in English. */}
+      {/* The region stays and the card inside it changes. It was the card itself, keyed by
+          word, so each word arrived with a new region, and a region that is born with its
+          text is not announced (2026-12-26). */}
+      <div role="status" aria-live="polite">
       <Card as={motion.div} pad="none" key={probe.id}
         initial={{ y: 8 }} animate={{ y: 0 }}
-        role="status" aria-live="polite"
         className="px-6 py-12 text-center mb-4">
         {/* The German in the headword face, as everywhere a word is put to the
             learner — it was the one tested word in the app still set in sans — and
@@ -215,6 +218,7 @@ export default function Placement({ onDone }: { onDone: () => void }) {
         </div>
         {probe.gender && <div lang="de" translate="no" className="text-dim text-base mt-1.5">{probe.gender}</div>}
       </Card>
+      </div>
 
       <div className="grid grid-cols-2 gap-3">
         <button onClick={() => answer(false)}

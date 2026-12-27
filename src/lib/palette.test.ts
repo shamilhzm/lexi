@@ -509,3 +509,16 @@ describe('form controls clear the iOS auto-zoom threshold', () => {
     expect(html).not.toMatch(/user-scalable\s*=\s*no/);
   });
 });
+
+// A hairline separates two things; a field's edge *is* the field. WCAG 1.4.11 asks 3:1
+// of it, and `--color-line` gives about 1.3:1 *(2026-12-26)*.
+describe('a field can be seen to be one', () => {
+  for (const theme of ['light', 'dark'] as const) {
+    it(`${theme}: the field edge is 3:1 on every surface a field sits on`, () => {
+      const p = palette(theme);
+      for (const on of ['bg', 'panel', 'panel2', 'card']) {
+        expect(contrast(p.field, p[on]), `field on ${on}`).toBeGreaterThanOrEqual(3);
+      }
+    });
+  }
+});

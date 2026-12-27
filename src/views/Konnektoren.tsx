@@ -13,6 +13,7 @@ import IconButton from '../components/ui/IconButton.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
 import WordDetail from '../components/WordDetail.tsx';
 import type { Target, Word } from '../types.ts';
+import './konnektoren.css';
 
 export default function Konnektoren({ onBack, onStudy }: { onBack: () => void; onStudy: (t: Target) => void }) {
   const [open, setOpen] = useState<Word | null>(null);
@@ -32,8 +33,8 @@ export default function Konnektoren({ onBack, onStudy }: { onBack: () => void; o
       <div className="flex items-center gap-1.5 mb-3">
         <IconButton label="Back to Themen" pull onClick={onBack}><ArrowLeft size={18} /></IconButton>
         <nav aria-label="Breadcrumb" className="flex items-baseline gap-1.5 min-w-0 ml-1.5">
-          <Kicker className="flex-shrink-0">Themen /</Kicker>
-          <span className="text-base font-semibold truncate">Konnektoren</span>
+          <Kicker className="flex-shrink-0"><span lang="de" translate="no">Themen</span> /</Kicker>
+          <span lang="de" translate="no" className="text-base font-semibold truncate">Konnektoren</span>
         </nav>
       </div>
 

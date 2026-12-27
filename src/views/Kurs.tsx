@@ -105,7 +105,7 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onPlan, on
       {/* No back arrow: the course is a half of a door, not a depth under one. */}
       <UebenSwitch at="kurs" onGo={(h) => { if (h === 'heute') onToday(); if (h === 'plan') onPlan(); }} className="mt-[9px] mb-4" />
 
-      <Kicker className="block mb-0.5">Kurs · {level}</Kicker>
+      <Kicker className="block mb-0.5"><span lang="de" translate="no">Kurs</span> · {level}</Kicker>
       {/* `hyphens-auto`: at an accessibility text size *Selbstständig* is wider than
           the phone, and German hyphenates it where a German would (2026-11-30). */}
       <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1 hyphens-auto break-words">{LEVEL_NAME[level]}</h1>

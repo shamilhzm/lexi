@@ -181,6 +181,22 @@ describe('climbing a level', () => {
     expect(fresh1.every((id) => id.startsWith('a'))).toBe(true);
   });
 
+  it('still teaches the few words a level was finished without, before the next level’s', async () => {
+    const { data, store, srs } = await fresh();
+    const a1 = data.WORDS.filter((w) => w.level === 'A1').map((w) => w.id);
+    data.registerWords([
+      ...Array.from({ length: 60 }, (_, i) => word(`b${i}`, { level: 'A2' })),
+      ...Array.from({ length: 40 }, (_, i) => word(`a${i}`)),
+    ]);
+    for (const id of [...a1, ...Array.from({ length: 39 }, (_, i) => `a${i}`)]) store.review(id, srs.Rating.Good);
+    expect(store.studyLevel()).toBe('A2');
+    vi.useFakeTimers();
+    try {
+      vi.setSystemTime(new Date(Date.now() + 86_400_000)); // today's new words are spent
+      expect(store.buildBriefing().ids.find((id) => store.statusOf(id) === 'new')).toBe('a39');
+    } finally { vi.useRealTimers(); }
+  });
+
   it('moves the learner up when a level’s words are met, and opens the next one once', async () => {
     const { data, store, srs } = await fresh();
     const a1 = data.WORDS.filter((w) => w.level === 'A1').map((w) => w.id);
