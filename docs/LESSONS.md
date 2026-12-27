@@ -4117,3 +4117,13 @@ and another had added two such files. Each branch passed alone, and git saw no c
 them. Merged one by one, `main` would have failed after the second, and Vercel deploys a failing
 `main` all the same.
 **Rule:** join the branches on one branch, run all of CI there, and merge that once.
+
+## A sweep that grows with the square of the corpus *(added 2026-12-27)*
+
+**Believed:** a limit of 60 seconds was plenty for a test that sweeps the corpus.
+**True:** *cannot be beaten by the shape of the options* builds a question for every third card,
+and each question asked every card for its synonyms. Both sides grow with the corpus, so the time
+grows with its square. On a slow CI runner it passed the limit. The learner's phone did the same
+scan for each meaning question. An index of the synonyms removed most of the time.
+**Rule:** when a corpus test comes near its limit, profile it before raising the limit or taking a
+smaller sample. A lookup that scans every card belongs in an index (`lexicon`, `drills.tsx`).
