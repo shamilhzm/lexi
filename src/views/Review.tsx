@@ -1262,7 +1262,7 @@ function PocketList({ words }: { words: Word[] }) {
   const [open, setOpen] = useState(false);
   if (words.length === 0) return null;
   return (
-    <div className="mt-4">
+    <div className="mt-4 mb-5">
       {!open ? (
         <button onClick={() => setOpen(true)}
           className="inline-flex items-center gap-1.5 text-xs text-dim hover:text-accent underline underline-offset-2">
@@ -1389,8 +1389,11 @@ function DoneState({ done, newLearned, retrieved, retrievedOk, drills, drillsOk,
         )}
         <MiniSky ids={met.map((w) => w.id)} />
         <PocketList words={met} />
-        {firstRun && newLearned > 0 && (
-          <p className="text-base mb-5">These {newLearned} words come back on their own: sooner if they slipped, further apart each time they hold.</p>
+        {/* Every word met, not every word that held: the ones that slipped come back too. */}
+        {firstRun && met.length > 0 && (
+          <p className="text-base mb-5">{met.length === 1
+            ? 'This word comes back on its own: sooner if it slipped, further apart each time it holds.'
+            : `These ${met.length} words come back on their own: sooner if they slipped, further apart each time they hold.`}</p>
         )}
         {/* Placement, offered here rather than before the session. It used to be
             the first thing a cold learner met — two minutes of being tested by an

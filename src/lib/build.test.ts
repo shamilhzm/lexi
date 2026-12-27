@@ -6,7 +6,7 @@
 // what is deployed; this pins the comparison, and especially the cases where the
 // honest answer is "I don't know" rather than a reassuring green tick.
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, shellReady, shellSha, updateNow, resetCaches, AUTORELOAD_KEY } from './build.ts';
+import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, shellReady, shellSha, updateNow, resetCaches, AUTORELOAD_KEY, reloadOnReturn, RETURN_KEY, AWAY_MS } from './build.ts';
 
 const realFetch = globalThis.fetch;
 afterEach(() => { globalThis.fetch = realFetch; vi.unstubAllGlobals(); });
@@ -256,6 +256,58 @@ describe('the reload waits for the new shell', () => {
       ready: async () => { t = 5200; return true; },
     })).toBe('in-session');
     expect(reloads).toBe(0);
+  });
+});
+
+// A Home Screen app is resumed for days and boots rarely (2026-12-27).
+describe('reloadOnReturn', () => {
+  const stale = async () => ({ kind: 'stale', sha: 'abc1234', builtAt: '' }) as const;
+  function back(over: Partial<Parameters<typeof reloadOnReturn>[0]> = {}) {
+    const m = new Map<string, string>();
+    const reload = vi.fn(), fetchShell = vi.fn(), check = vi.fn(stale);
+    const storage = { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => { m.set(k, v); } };
+    const go = () => reloadOnReturn({ awayMs: AWAY_MS, resting: () => true, storage, reload, fetchShell, now: () => 0, check, ready: async () => true, ...over });
+    return { go, reload, fetchShell, check, m };
+  }
+
+  it('asks for the new shell and reloads, once for a build', async () => {
+    const b = back();
+    expect(await b.go()).toBe('reloaded');
+    expect(b.fetchShell).toHaveBeenCalledOnce();
+    expect(b.m.get(RETURN_KEY)).toBe('abc1234');
+    expect(await b.go()).toBe('already-tried');
+    expect(b.reload).toHaveBeenCalledOnce();
+  });
+
+  it('does not even ask after a glance at another app', async () => {
+    const b = back({ awayMs: AWAY_MS - 1 });
+    expect(await b.go()).toBe('glance');
+    expect(b.check).not.toHaveBeenCalled();
+  });
+
+  it('leaves a session alone, but has the new shell brought for the next return', async () => {
+    const b = back({ resting: () => false });
+    expect(await b.go()).toBe('in-session');
+    expect(b.fetchShell).toHaveBeenCalledOnce();
+    expect(b.reload).not.toHaveBeenCalled();
+  });
+
+  it('does not reload under a finger that landed during the wait', async () => {
+    let resting = true;
+    const b = back({ resting: () => resting, ready: async () => { resting = false; return true; } });
+    expect(await b.go()).toBe('in-session');
+    expect(b.reload).not.toHaveBeenCalled();
+  });
+
+  it('does not reload late, onto the old shell, or on no answer', async () => {
+    let t = 0;
+    const late = back({ now: () => t, ready: async () => { t = 5001; return true; } });
+    expect(await late.go()).toBe('in-session');
+    const pending = back({ ready: async () => false });
+    expect(await pending.go()).toBe('shell-pending');
+    const offline = back({ check: async () => ({ kind: 'unknown', why: 'offline' }) });
+    expect(await offline.go()).toBe('unknown');
+    for (const b of [late, pending, offline]) expect(b.reload).not.toHaveBeenCalled();
   });
 });
 

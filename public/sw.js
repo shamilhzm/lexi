@@ -364,6 +364,23 @@ async function staleWhileRevalidate(event, req, key) {
   return (await revalidate(cache, req, key, null, event)) || Response.error();
 }
 
+/** **A page that was resumed asks for the shell it did not navigate for** *(2026-12-27)*.
+ *  See `reloadOnReturn` in lib/build.ts. The boot files first and the shell last: the
+ *  page reloads once the shell is here, and what it then reads has to match it. */
+async function fetchShell(event) {
+  const cache = await caches.open(CACHE);
+  const again = async (path, key) => {
+    const url = new URL(path, scopeUrl()).href;
+    return revalidate(cache, new Request(url), key || url, await cache.match(key || url), event);
+  };
+  await Promise.all(BOOT_DATA.map((p) => again(p)));
+  await again('./', INDEX);
+}
+
+self.addEventListener('message', (e) => {
+  if (e.data && e.data.type === 'fetch-shell') e.waitUntil(fetchShell(e).catch(() => {}));
+});
+
 self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET' || new URL(req.url).origin !== self.location.origin) return;

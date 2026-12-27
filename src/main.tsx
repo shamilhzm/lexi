@@ -8,6 +8,8 @@ import { applyTheme, watchSystemTheme } from './theme.ts';
 import { shouldReloadForChunk } from './lib/chunkReload.ts';
 import { dropRefParam } from './lib/ref.ts';
 import { parseGateHash } from './lib/tuer.ts';
+import { topLayer } from './components/Layer.tsx';
+import { parseHash } from './route.ts';
 import { loadLively } from './lib/lively.ts';
 import { loadGans } from './components/Gans.tsx';
 
@@ -184,6 +186,15 @@ if (typeof window !== 'undefined' && import.meta.env.PROD) {
   };
   if (document.readyState === 'complete') void check();
   else window.addEventListener('load', () => { void check(); }, { once: true });
+
+  // The same question on coming back after a while: a Home Screen app is resumed for
+  // days and boots rarely. Only the two pages that hold nothing half done, with nothing
+  // open over them. In the lazy module: the entry has no room to spare.
+  afterFirstWord(() => {
+    void import('./lib/build.ts')
+      .then((m) => m.watchReturn(() => !topLayer() && ['feed', 'progress'].includes(parseHash().view)))
+      .catch(() => { /* offline, or a chunk of a build that is gone: as it was */ });
+  });
 }
 
 // The attested inflection table, after first paint and never before it.

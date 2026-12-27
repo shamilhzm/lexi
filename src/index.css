@@ -480,8 +480,6 @@ html[data-type='ax'] .chart-grid > * { grid-column: 1 / -1; }
    control it pointed at. It is chrome over the page, so it is pinned like the bars. */
 .tour-bubble {
   font-size: min(1rem, 17px);
-  max-height: calc(100dvh - 2rem);
-  overflow-y: auto;
 }
 .tour-scrim { background: rgb(0 0 0 / .45); }
 .tour-spot { box-shadow: 0 0 0 200vmax rgb(0 0 0 / .45); transition: left .2s, top .2s, width .2s, height .2s; }

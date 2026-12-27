@@ -214,6 +214,82 @@ export async function reloadIfBuildMoved(opts: {
   }
 }
 
+/** The build a return last reloaded for, so one return cannot lead to two reloads. */
+export const RETURN_KEY = 'lexi.returnreload.v1';
+
+/** Away this long and coming back is a new visit, not a glance at a message. */
+export const AWAY_MS = 10 * 60_000;
+
+/** **The launch that never comes** *(2026-12-27)*.
+ *
+ *  `reloadIfBuildMoved` speaks only while booting, and leaves a page that missed that
+ *  window to "the next launch". An iPhone has few of those: an app on the Home Screen is
+ *  resumed, for days, with the page it already had, and so is a Safari tab. Found on the
+ *  simulator, where a whole first visit ran on a build two days old.
+ *
+ *  So a return after `AWAY_MS` asks too. The worker looks for a new shell only when a page
+ *  is opened, which a return is not, so `fetchShell` asks it to. The reload then has the
+ *  guards of the boot one, and one more: `resting` must hold before *and* after the wait.
+ *  It means a page that loses nothing by reloading, which nobody has touched since coming
+ *  back. Otherwise it waits for the next return, with the new shell already on the device. */
+export async function reloadOnReturn(opts: {
+  awayMs: number;
+  resting: () => boolean;
+  storage: Pick<Storage, 'getItem' | 'setItem'> | null;
+  reload: () => void;
+  fetchShell: () => void;
+  now?: () => number;
+  check?: () => Promise<UpdateState>;
+  ready?: (sha: string, withinMs: number) => Promise<boolean>;
+  windowMs?: number;
+}): Promise<ReloadDecision | 'glance'> {
+  const { awayMs, resting, storage, reload, fetchShell, now = Date.now, check = checkForUpdate, windowMs = 5000 } = opts;
+  const ready = opts.ready ?? ((sha: string, withinMs: number) => shellReady(sha, { timeoutMs: withinMs }));
+  if (awayMs < AWAY_MS) return 'glance';
+  const back = now();
+  try {
+    const state = await check();
+    if (state.kind === 'current') return 'current';
+    if (state.kind !== 'stale') return 'unknown';
+    if (storage?.getItem(RETURN_KEY) === state.sha) return 'already-tried';
+    fetchShell();
+    if (!resting()) return 'in-session';
+    const has = await ready(state.sha, Math.max(0, windowMs - (now() - back)));
+    if (!resting() || now() - back > windowMs) return 'in-session';
+    if (!has) return 'shell-pending';
+    storage?.setItem(RETURN_KEY, state.sha);
+    reload();
+    return 'reloaded';
+  } catch {
+    return 'unknown'; // as above: no record of the reload, no reload
+  }
+}
+
+/** Listen for returns, and ask on each. `idle` says whether the page showing holds
+ *  nothing half done; a touch since coming back ends the chance until the next one. */
+export function watchReturn(idle: () => boolean): void {
+  let left = 0;
+  let touched = false;
+  const touch = () => { touched = true; };
+  window.addEventListener('pointerdown', touch, true);
+  window.addEventListener('keydown', touch, true);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) { left = Date.now(); return; }
+    if (!left) return;
+    const awayMs = Date.now() - left;
+    left = 0;
+    touched = false;
+    void reloadOnReturn({
+      awayMs,
+      // Loaded, too: a reload over a load that hung left Safari on an empty page.
+      resting: () => !touched && !document.hidden && document.readyState === 'complete' && idle(),
+      storage: (() => { try { return sessionStorage; } catch { return null; } })(),
+      reload: () => location.reload(),
+      fetchShell: () => navigator.serviceWorker?.controller?.postMessage({ type: 'fetch-shell' }),
+    });
+  });
+}
+
 /** The sha a shell's HTML was stamped with (`vite.config.ts`), or null. A regex,
  *  not a DOMParser: it has to run under Node in the tests too, and the tag is ours. */
 export function shellSha(html: string): string | null {

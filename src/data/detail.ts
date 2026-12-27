@@ -82,8 +82,11 @@ export function attachDetail(rows: Record<string, DetailRow>): void {
 }
 
 const urlOf = (level: CEFR) => `${import.meta.env.BASE_URL || '/'}data/detail/${level}.json`;
-const fetchLevel = (level: CEFR) => fetch(urlOf(level))
-  .then((r) => (r.ok ? (r.json() as Promise<Record<string, DetailRow>>) : {}));
+type Rows = Record<string, DetailRow>;
+const etagOf = (r: Response | undefined) => r?.headers?.get('ETag') ?? null;
+const askLevel = (level: CEFR) => fetch(urlOf(level))
+  .then(async (r) => ({ rows: r.ok ? (await r.json()) as Rows : {}, etag: r.ok ? etagOf(r) : null }));
+const fetchLevel = (level: CEFR) => askLevel(level).then((a) => a.rows);
 
 /** A shard from before the IPA moved here (2026-12-25). The worker answers from its cache
  *  and refreshes it behind the answer, so a learner who had this level before that deploy
@@ -105,6 +108,22 @@ async function refreshLevel(level: CEFR): Promise<void> {
   } catch { /* offline: the cards keep what they have */ }
 }
 
+/** **The file behind the answer** *(2026-12-27)*. The worker answers with the copy it holds
+ *  and replaces that copy behind the answer, so the first launch after a correction still
+ *  showed the wrong definition all day. Once the replacement has had time to land, the
+ *  copy in the cache is read, and attached when it is not the one these cards came from.
+ *  No request of its own: the worker has already made it. */
+async function takeReplacement(level: CEFR, had: string | null): Promise<void> {
+  if (!had || typeof caches === 'undefined') return;
+  try {
+    const copy = await caches.match(new URL(urlOf(level), location.href).href);
+    const has = etagOf(copy);
+    if (!copy || !has || has === had) return;
+    attachDetail(await copy.json() as Rows);
+    notifyLexiconChanged();
+  } catch { /* the next launch has it */ }
+}
+
 /** Fetch and attach one level's shard. Cached, de-duplicated across concurrent
  *  callers, and **never rejects** — a missing or failed fetch leaves those cards
  *  without examples rather than breaking a session. Same contract as
@@ -116,11 +135,11 @@ async function refreshLevel(level: CEFR): Promise<void> {
 export function loadDetailLevel(level: CEFR): Promise<void> {
   const existing = shards.get(level);
   if (existing) return existing;
-  const p = fetchLevel(level)
-    .then((rows) => {
+  const p = askLevel(level)
+    .then(({ rows, etag }) => {
       attachDetail(rows);
       done.add(level);
-      if (predatesIpa(rows)) setTimeout(() => { void refreshLevel(level); }, REFRESH_MS);
+      setTimeout(() => { void (predatesIpa(rows) ? refreshLevel(level) : takeReplacement(level, etag)); }, REFRESH_MS);
       // The parsed map is deliberately not retained: nothing queries it once the
       // fields are on the cards, and holding it would double the memory for the
       // heaviest thing the app loads.

@@ -112,7 +112,15 @@ function load(fetchImpl: (req: Request) => Promise<Response>) {
     await settle();
   }
 
-  return { cache, request, settle, install, fetches, deletes };
+  /** What a page sends with `postMessage`. */
+  async function message(data: unknown) {
+    for (const h of handlers.message ?? []) {
+      h({ data, waitUntil: (p: Promise<unknown>) => { pending.push(p); } } as unknown as FetchEventLike);
+    }
+    await settle();
+  }
+
+  return { cache, request, settle, install, message, fetches, deletes };
 }
 
 const body = (etag: string, text = 'x') =>
@@ -170,6 +178,25 @@ describe('a warm launch writes nothing', () => {
     await broken.settle();
     expect(broken.cache.puts).toEqual([]);
     expect(await (await broken.cache.match(`${ORIGIN}/data/detail/A1.json`))!.text()).toBe('keep');
+  });
+});
+
+describe('a resumed page asking for the new shell', () => {
+  it('stores the boot files first and the shell last', async () => {
+    const sw = load(async () => basic(body('"new"', 'fresh')));
+    sw.cache.store.set('./index.html', basic(body('"old"', 'shell')));
+    await sw.message({ type: 'fetch-shell' });
+    expect(sw.cache.puts.at(-1)).toBe('./index.html');
+    expect(sw.cache.puts).toContain(`${ORIGIN}/data/cards.pack.json`);
+    expect(await (await sw.cache.match('./index.html'))!.text()).toBe('fresh');
+  });
+
+  it('keeps what it has when there is no connection, and ignores other messages', async () => {
+    const sw = load(async () => { throw new TypeError('offline'); });
+    sw.cache.store.set('./index.html', basic(body('"old"', 'shell')));
+    await sw.message({ type: 'fetch-shell' });
+    await sw.message('hello');
+    expect(sw.cache.puts).toEqual([]);
   });
 });
 

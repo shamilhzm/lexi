@@ -101,14 +101,14 @@ export default function BookReader({ book, onBack }: { book: ShelfBook; onBack: 
 
   return (
     <div className={desk ? 'w-full max-w-[1120px] mx-auto' : 'w-full max-w-[720px] mx-auto'}>
-      <div ref={top} className="scroll-mt-4 flex items-center gap-3 mt-[9px] mb-3">
+      <div ref={top} className="scroll-mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 mt-[9px] mb-3">
         <button onClick={onBack} className="tap-44 inline-flex items-center gap-1.5 text-sm text-dim hover:text-txt">
           <ArrowLeft size={16} /> Bibliothek
         </button>
         {heads.length > 1 && (
           <select aria-label="Go to a chapter" value={heads.filter((x) => x.i <= at).pop()?.i ?? ''} onChange={(e) => turn(Number(e.target.value))}
             lang="de" translate="no"
-            className="tap-44 ml-auto max-w-[55%] bg-panel2 border border-line rounded-md px-2.5 h-9 text-sm outline-none focus:border-accent">
+            className="tap-44 ml-auto min-w-0 max-w-[min(100%,max(55%,11rem))] bg-panel2 border border-line rounded-md px-2.5 h-9 text-sm outline-none focus:border-accent">
             {heads[0].i > at && <option value="">Anfang</option>}
             {heads.map((x) => <option key={x.i} value={x.i}>{x.h}</option>)}
           </select>
