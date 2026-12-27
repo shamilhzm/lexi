@@ -4090,6 +4090,14 @@ write reads first, so a page that was closing never reached the second half.
 page load, and one in a real browser that leaves right after the action
 (`store-durability.test.ts`, `scripts/e2e/journeys.ts`).
 
+## A flaky test of a promise is a report *(added 2026-12-27)*
+
+**Believed:** a journey that failed once and passed on the next run had met a busy machine.
+**True:** *a grade given just before leaving is saved* was losing the grade, in the moment between
+IndexedDB's read and its write.
+**Rule:** when a test of something that must not be lost fails once, find the moment it failed in
+and force it, before running it again for a pass.
+
 ## A stopped clock keeps every sound it is given *(added 2026-12-27)*
 
 **Believed:** a tone started on a suspended AudioContext either plays when it resumes or is lost,

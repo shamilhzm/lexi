@@ -85,7 +85,8 @@ The audit of 2026-12-26 ran in Chromium only (CHANGELOG). Still open:
 >    does not take. The gate needs a rule for names used without one, as *Deutschland* is. · XS
 > 7. **Smaller, open:** *Separable or not* (chats, 3); the last 13 reflexive examples the gate
 >    would refuse (A2 run, 4); near-twin examples; a topic's words across days (Die Welt heute, 5);
->    false friends and compounds (web first, 4); the German Commons miner.
+>    false friends and compounds (web first, 4); the German Commons miner;
+>    the miss, attempt and visit logs, which can drop a line when the page closes mid-write.
 > 8. **The iPhone.** Nothing released from 2026-12-25 to 2026-12-27 was seen on the simulator: the year-one
 >    screens, the reactions and Gans, the sounds, the first session. · S · 📱
 >    With them, from 2026-12-26: install it, close it after one visit, and open every tab in
