@@ -150,6 +150,7 @@ export default function Settings({ onExit }: { onExit: () => void }) {
         <div className="flex items-center gap-2 mb-1"><Volume2 size={16} className="text-accent" /><h2 className="min-w-0 break-words text-[length:min(0.9375rem,28px)] leading-[normal] font-semibold">Sounds</h2></div>
         <p className="text-dim text-xs mb-3">
           Two short tones when an answer is checked: a bell when it’s right, two soft notes when it isn’t.
+          A flashcard rings the bell when you knew it, and only ticks the first time you meet it.
           They are not a voice. On an iPhone, the silent switch mutes them.
         </p>
         <div className="flex flex-wrap gap-2">

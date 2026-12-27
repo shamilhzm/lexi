@@ -31,7 +31,9 @@ class FakeContext {
   createBiquadFilter() { return { ...this.node(), type: '', frequency: this.param(), Q: this.param() }; }
   createBuffer(_ch: number, n: number) { const d = new Float32Array(n); return { getChannelData: () => d }; }
   createBufferSource() { return { ...this.node(), buffer: null, start() {} }; }
-  resume() { return Promise.resolve(); }
+  wakes = true;
+  resume() { if (!this.wakes) return new Promise<void>(() => {}); this.state = 'running'; return Promise.resolve(); }
+  close() { return Promise.resolve(); }
 }
 
 let last: FakeContext | null = null;
@@ -72,6 +74,46 @@ describe('chime', () => {
     const { chime } = await import('./sound.ts');
     chime(true, { force: true });
     expect(FakeContext.made).toBe(1);
+  });
+
+  it('ticks without the bell for a card met for the first time', async () => {
+    const { playTone } = await import('./sound.ts');
+    playTone('met');
+    expect(last?.oscillators).toEqual(['sine', 'sine']);
+  });
+
+  it('saves up nothing while the context is stuck, and replaces it', async () => {
+    vi.useFakeTimers();
+    try {
+      const { chime, audioContext } = await import('./sound.ts');
+      audioContext();
+      const stuck = last!;
+      stuck.state = 'interrupted'; stuck.wakes = false;
+      chime(true); chime(true); chime(true);
+      await vi.advanceTimersByTimeAsync(1100);
+      expect(stuck.oscillators).toEqual([]);
+      chime(true);
+      expect(FakeContext.made).toBe(2);
+      expect(last?.oscillators).toHaveLength(5);
+    } finally { vi.useRealTimers(); }
+  });
+
+  it('plays once a sleeping context wakes, and only the newest tone', async () => {
+    const { chime, audioContext } = await import('./sound.ts');
+    audioContext();
+    last!.state = 'suspended';
+    chime(true);
+    last!.state = 'suspended';
+    chime(false);
+    await new Promise((ok) => setTimeout(ok, 0));
+    expect(last?.oscillators).toEqual(['triangle', 'triangle']);
+  });
+
+  it('wakes nothing with the sounds off', async () => {
+    localStorage.setItem('lexi.chime.v1', '0');
+    const { wakeSound } = await import('./sound.ts');
+    wakeSound();
+    expect(FakeContext.made).toBe(0);
   });
 
   it('is synthesized: it fetches, decodes and loads nothing', () => {

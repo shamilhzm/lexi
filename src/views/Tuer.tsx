@@ -11,6 +11,7 @@ import { buildMixedSession, type SessionItem } from '../session.ts';
 import { loadDetailFor } from '../data/detail.ts';
 import { inflections } from '../lib/inflections.ts';
 import { haptic } from '../lib/ui.ts';
+import { playTone } from '../lib/sound.ts';
 import { Rating, type Grade } from '../srs.ts';
 import { ModeItem, MODE_TAG } from './drills.tsx';
 import { GenderTerm } from '../components/Reveal.tsx';
@@ -83,8 +84,10 @@ function Gate({ app }: { app: GateApp }) {
   };
   const gradeFlip = (g: Grade) => {
     if (!item) return;
+    const first = statusOf(item.srsId) === 'new';
     review(item.srsId, g);
     haptic(g === Rating.Again ? 'wrong' : 'grade');
+    if (g !== Rating.Again) playTone(first ? 'met' : 'right');
     next();
   };
   const gradeDrill = (ok: boolean, detail?: Parameters<typeof logMiss>[2]) => {

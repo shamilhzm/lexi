@@ -834,8 +834,8 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   unit's test, a film's guess), a right one sounds a nib's tick and a small bell, and a
   wrong one two soft falling notes. `lib/sound.ts` synthesizes both from oscillators at
   the moment of checking: nothing is fetched or decoded, no sample ships, and no
-  AudioContext exists until the first answer is checked. They peak at −6.1 dBFS and
-  last about half a second and a third of one. They are on by default and off with one
+  AudioContext exists until the first card is turned or answer checked. They peak at
+  about −6 dBFS and last about three quarters of a second and a third of one. They are on by default and off with one
   switch (Settings, *Sounds*; `lexi.chime.v1`). On an iPhone the audio session is
   `ambient`, so the silent switch silences them and the learner's music keeps playing.
 
@@ -849,7 +849,14 @@ Recorded so they are not re-litigated by drift. Date is when the call was made.
   own, made from the Heft's materials (a pen on paper, a small bell), and copies no
   other app's sounds.
 
-  *Forbids:* a tone where nothing was answered (the feed, a save, a self-grade, a page
+  *Extended 2026-12-27, at the owner's direction* ("getting a right answer in uben should
+  include some sort of success sound"). Most of Üben is flashcards, and a self-grade was
+  silent, so a session was too. *Knew it* now rings the bell. *Got it*, on a card met for
+  the first time, makes only the nib's tick: the meaning was on the card, so nothing was
+  recalled and the bell would flatter. *Didn't know* and *Still learning* stay silent,
+  because saying so honestly is not an error.
+
+  *Forbids:* a tone where nothing was answered (the feed, a save, a page
   turn, a film beat that asks nothing); a recorded sample; a fanfare, a streak sound,
   or a tone that grows with a run of right answers, which is the game layer refused
   above; a tone while the page is hidden.
