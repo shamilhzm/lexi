@@ -1,0 +1,26 @@
+/* The exam room's own rules. Its chunk loads them, so the boot stylesheet does not carry them. */
+
+/* The room's title was the one page title at `text-5xl`, 120px at a 40px root.
+   Capped like the welcome's: 48px and 60px at rest, as before. */
+.room-title { font-size: min(3rem, 60px); }
+@media (min-width: 640px) { .room-title { font-size: min(3.75rem, 72px); } }
+/* The level switch is six keys in one row of a phone, so it is chrome: at a 53px
+   root *A2* measured 61px in a 32px key. */
+.level-keys { gap: min(0.25rem, 4px); padding: min(0.25rem, 4px); }
+.level-key { font-size: min(1rem, 18px); }
+/* The level's own mark on its paper, 238px at a 53px root in a 152px column. */
+.level-stamp { font-size: min(4.5rem, 96px); }
+/* The exam room at a 40px root: the paper's margin was 50px a side, which left
+   *Prüfungsmodus* 215px and the page scrolled sideways on the phone. The margins
+   and the mode keys' padding stop growing, the short tests go one to a row, and
+   a mode's name hyphenates if it still cannot fit. */
+.paper-pad { padding: min(1.25rem, 20px); }
+@media (min-width: 640px) { .paper-pad { padding: min(1.75rem, 28px); } }
+.mode-key { padding: min(0.75rem, 12px) min(1rem, 16px); }
+html[data-type='lg'] .quiz-grid,
+html[data-type='ax'] .quiz-grid { grid-template-columns: minmax(0, 1fr); }
+
+/* The exam's nouns are the longest in the app (*Berücksichtigung der Leitpunkte*), and at
+   a large text size one of them pushed the whole sheet off the right edge. */
+html:is([data-type='lg'], [data-type='ax']) .exam-sheet { overflow-wrap: anywhere; }
+html:is([data-type='lg'], [data-type='ax']) .exam-sheet :lang(de) { hyphens: auto; }

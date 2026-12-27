@@ -70,3 +70,16 @@ export function throwSnips(from: Element, { n = 14, reach = 90, pen }: SnipOptio
   window.setTimeout(clear, longest + 40);
   return clear;
 }
+
+/** Fetch the reactions' stylesheet (main.tsx, after the first word).
+ *
+ *  A page already on screen has arrived. The sheet landing late would make it arrive a
+ *  second time, so the arrivals it starts by landing are put straight at their end. The
+ *  feed's are tied to its scroll, not to a clock, and are left alone. */
+export async function loadLively(): Promise<void> {
+  try { await import('../lively.css'); } catch { return; }
+  if (typeof document.getAnimations !== 'function') return;
+  for (const a of document.getAnimations()) {
+    if (a.timeline === document.timeline && a instanceof CSSAnimation && /^(?:rise|ring|fill|tab-\w+)$/.test(a.animationName)) a.finish();
+  }
+}

@@ -67,5 +67,5 @@ and from the panel's ruling that a mascot appears at milestones and nowhere else
   (`npm run og:gans`).
 - **Inside the app, at a finish** *(2026-12-27)*: a session done, a quiz passed, a level
   found by the placement test (`src/components/GansWalk.tsx`). She walks in, hops, flaps
-  and says nothing. That follows the panel's answer, at milestones and nowhere else, which
-  stands until the owner decides VISION open decision 3c.
+  and says nothing. At finishes and nowhere else is the owner's ruling of that day
+  (VISION 3c).

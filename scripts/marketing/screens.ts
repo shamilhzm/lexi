@@ -1,5 +1,6 @@
 // npm run screens — redraw public/screenshots/*.jpg, the phone pictures the install
-// sheet shows (manifest.webmanifest → screenshots).
+// sheet shows (manifest.webmanifest → screenshots) and the about page's first section
+// (scripts/pages/about.ts).
 //
 // **Why a script** *(2026-11-26)*. The three that shipped were taken by hand on
 // 2026-10-12 and still showed the card box, a speaker button and the Hören
@@ -21,6 +22,8 @@ import { spawn } from 'node:child_process';
 
 const root = process.cwd();
 const BASE = (process.env.LEXI_DEV_URL || 'http://localhost:5173/lexi').replace(/\/$/, '');
+/** Seeds the page's Math.random. Chosen so that the feed opens on a noun and its drill asks der, die or das. */
+const SHUFFLE = 4;
 const W = 360, H = 649, DPR = 2;
 const CHROME = [
   process.env.CHROME_PATH,
@@ -36,6 +39,8 @@ async function main() {
   const chrome = spawn(CHROME!, [
     '--headless=new', '--disable-gpu', '--hide-scrollbars', '--no-first-run',
     '--disable-extensions', '--disable-background-networking',
+    // Chrome will not start as root with its sandbox, and a cloud container is root.
+    ...(process.getuid?.() === 0 ? ['--no-sandbox'] : []),
     `--user-data-dir=${dir}`, '--remote-debugging-port=0', 'about:blank',
   ], { stdio: 'ignore' });
   try {
@@ -81,10 +86,47 @@ async function main() {
       { name: 'prefers-reduced-motion', value: 'reduce' },
     ] });
 
+    // The feed and the drills shuffle. A fixed sequence makes a rerun draw the same word.
+    await send('Page.addScriptToEvaluateOnNewDocument', { source:
+      `(() => { let s = ${SHUFFLE}; Math.random = () => (s = (s * 16807) % 2147483647) / 2147483647; })()` });
+
     // 1 · the feed, for a B1 learner three weeks in.
     await send('Page.navigate', { url: `${BASE}/?seed=b1#/` });
     await until(`!!document.querySelector('[data-word]') && !location.search.includes('seed')`);
     await shoot('feed-word');
+
+    // 1b · the same word, saved: the loop's second step, on the same card.
+    await evaluate(`document.querySelector('[data-word] button[aria-pressed="false"]').click(), true`);
+    await until(`!!document.querySelector('[data-word] button[aria-pressed="true"]')`);
+    await sleep(900);
+    await shoot('word-saved');
+
+    // 1c · and practised: its article, asked. The word's own drills open on its meaning, so
+    // that is answered first, from the card's gloss. It fails here if the
+    // feed opened on a word with no article to ask about: change SHUFFLE.
+    await evaluate(`(() => {
+      const b = [...document.querySelectorAll('[data-word] button')].find((x) => x.textContent.trim().startsWith('Practise '));
+      b.click(); return true;
+    })()`);
+    await until(`document.body.innerText.includes('What does it mean?')`);
+    const answered = await evaluate(`(async () => {
+      const id = document.querySelector('[data-word]').dataset.word;
+      const card = (await (await fetch('${BASE}/data/cards.json')).json()).find((c) => c.id === id);
+      const option = [...document.querySelectorAll('button')].find((b) => {
+        const t = b.innerText.replace(/^\\d+\\s*/, '').trim();
+        return card && t && (card.en === t || card.en.startsWith(t));
+      });
+      option?.click();
+      return !!option;
+    })()`);
+    if (!answered) throw new Error('word-drill: no answer matches the gloss');
+    await until(`[...document.querySelectorAll('button')].some((b) => b.innerText.startsWith('Next'))`);
+    await evaluate(`[...document.querySelectorAll('button')].find((b) => b.innerText.startsWith('Next')).click(), true`);
+    await until(`document.body.innerText.includes('Which article goes with it?')`, 4000);
+    await shoot('word-drill');
+    await send('Page.navigate', { url: 'about:blank' });
+    await send('Page.navigate', { url: `${BASE}/?seed=b1#/` });
+    await until(`!!document.querySelector('[data-word]') && !location.search.includes('seed')`);
 
     // 2 · search: a card and a dictionary entry under one box.
     await evaluate(`document.querySelector('button[data-tour="search"]')?.click(), true`);
@@ -111,6 +153,12 @@ async function main() {
     await until(`location.hash === '#/exam' && document.body.innerText.includes('Prüfung')`);
     await sleep(900);
     await shoot('exam-room');
+
+    // 5 · the course: a unit, with its film, chapter and lessons.
+    await evaluate(`location.hash = '#/kurs/A1/a1-hallo', true`);
+    await until(`document.body.innerText.includes('Greetings and first words')`);
+    await sleep(900);
+    await shoot('course-unit');
     ws.close();
   } finally {
     chrome.kill();

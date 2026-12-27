@@ -188,7 +188,7 @@ export default function WordDrill({ word, onClose, backLabel = 'Back to the feed
           <button onClick={onClose} aria-label="Close"
             className="sr-only">Close</button>
           <div className="min-w-0 flex-1">
-            <Kicker className="block">Üben</Kicker>
+            <Kicker className="block"><span lang="de" translate="no">Üben</span></Kicker>
             {/* See `headerTerm`. The line keeps its height when it has nothing it
                 may say, so the card below does not move between steps. */}
             <span lang="de" translate="no" aria-hidden={shown === null} className={`block text-base font-semibold truncate ${shown === null ? 'invisible' : ''}`}>

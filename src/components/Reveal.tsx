@@ -17,6 +17,7 @@ import { useEffect, useState, type CSSProperties } from 'react';
 import { Info, TriangleAlert } from 'lucide-react';
 import { widestRun } from '../lib/fit.ts';
 import { genderColor, markColor } from '../lib/ui.ts';
+import { singleKeysOn } from '../store.ts';
 import { shownTerm } from '../lib/focus.ts';
 import { falseFriend } from '../lib/falseFriends.ts';
 import { loadTransfer, transferFor, type TransferData } from '../lib/transfer.ts';
@@ -48,7 +49,7 @@ export function useChoiceKeys({ count, answered, onPick, onNext }: {
         if (answered) { e.preventDefault(); onNext(); }
         return;
       }
-      if (answered) return;
+      if (answered || e.metaKey || e.ctrlKey || e.altKey || !singleKeysOn()) return;
       const n = Number(e.key);
       if (Number.isInteger(n) && n >= 1 && n <= count) { e.preventDefault(); onPick(n - 1); }
     };

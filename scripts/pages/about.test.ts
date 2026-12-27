@@ -2,6 +2,8 @@
 // card, an example or a dictionary entry that ships today; it carries no inline
 // script (the CSP forbids one); and every word link lands on a word page.
 import { describe, it, expect } from 'vitest';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import { loadFacts, renderAbout } from './about.ts';
 import { loadCards, groupPages } from './build.ts';
 
@@ -37,6 +39,24 @@ describe('the about page', () => {
         expect(new RegExp(en).test(e), `${key}: ${en} in ${e}`).toBe(true);
       }
     }
+  });
+  it('shows the app before it tells the story, in pictures that ship', () => {
+    expect(html.indexOf('id="how"')).toBeGreaterThan(0);
+    expect(html.indexOf('id="how"')).toBeLessThan(html.indexOf('id="meet"'));
+    const shots = [...html.matchAll(/<img class="shot" src="([^"]+)"[^>]*alt="([^"]*)"/g)];
+    expect(shots.length).toBe(3);
+    for (const [, src, alt] of shots) {
+      expect(existsSync(join('public', src)), src).toBe(true);
+      expect(alt.length).toBeGreaterThan(20);
+    }
+  });
+  it('says which part of a card a model wrote, beside the claim that its facts are looked up', () => {
+    expect(html).toMatch(/come from Wiktionary\. Many of the English meanings and example sentences were written with an AI model/);
+  });
+  it('unfurls: an absolute image that ships, and its own address', () => {
+    expect(html).toContain('property="og:url" content="https://example.test/about"');
+    const img = /property="og:image" content="https:\/\/example\.test\/([^"]+)"/.exec(html)?.[1] ?? '';
+    expect(existsSync(join('public', img)), img).toBe(true);
   });
   it('is one page: relative links only, so it serves under any base', () => {
     expect([...html.matchAll(/(?:href|src)="\/(?!\/)/g)]).toEqual([]);

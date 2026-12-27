@@ -1,0 +1,4 @@
+/* A connector's row is word · gloss · level. From `lg` the word takes its own line,
+   since *währenddessen* at a 40px root is wider than the row it shared. */
+html[data-type='lg'] .konn-row,
+html[data-type='ax'] .konn-row { flex-wrap: wrap; }

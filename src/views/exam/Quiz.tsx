@@ -16,20 +16,20 @@
 // highlighters the drills use; the right article is *drawn into* the gap. And a
 // quiz ends somewhere: the words you missed can be saved for Üben or practised
 // now. Nothing here writes a schedule — Üben grades, a quiz only reports.
-import { lazy, Suspense, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { DE } from '../../lib/german.ts';
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { ArrowRight, Bookmark, Check, GraduationCap, RotateCcw, X } from 'lucide-react';
 import Card from '../../components/ui/Card.tsx';
 import Button from '../../components/ui/Button.tsx';
+import Gans from '../../components/Gans.tsx';
 import Snips from '../../components/Snips.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { Band } from '../../components/ui/Band.tsx';
 import { haptic, markColor } from '../../lib/ui.ts';
 import { chime } from '../../lib/sound.ts';
 import { recordQuiz } from '../../lib/exam-store.ts';
-import { isSaved, toggleSaved } from '../../store.ts';
+import { isSaved, singleKeysOn, toggleSaved } from '../../store.ts';
 import type { QuizItem, QuizPreset } from '../../lib/quiz.ts';
-
-const GansWalk = lazy(() => import('../../components/GansWalk.tsx'));
 
 /** The card behind an item — a cloze item carries a suffix so it never collides
  *  with the same word's vocabulary item inside one quiz. */
@@ -81,7 +81,7 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const k = keys.current;
-      const d = Number(e.key);
+      const d = singleKeysOn() ? Number(e.key) : NaN;
       if (k.picked == null && d >= 1 && d <= k.count) { e.preventDefault(); k.choose(d - 1); }
       else if (k.picked != null && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); k.next(); }
     };
@@ -98,7 +98,7 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
     return (
       <div className="w-full max-w-[640px] mx-auto py-10">
         <p className="text-sm">Not enough material at this level to build that test yet.</p>
-        <Button className="mt-3" variant="secondary" onClick={onExit}>Zurück</Button>
+        <Button className="mt-3" variant="secondary" {...DE} onClick={onExit}>Zurück</Button>
       </div>
     );
   }
@@ -109,13 +109,13 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
   return (
     <div className="w-full max-w-[640px] mx-auto">
       <div className="flex items-center gap-3 mb-3">
-        <span className="flex-1 min-w-0">
-          <span className="block text-sm font-bold truncate">{preset.label}</span>
+        <div {...DE} className="flex-1 min-w-0">
+          <h1 className="block text-sm font-bold truncate">{preset.label}</h1>
           <span className="block font-mono text-2xs text-dim tabular-nums">
             {i + 1} / {items.length} · {correct} richtig{run >= 3 ? ` · ${run} in Folge` : ''}
           </span>
-        </span>
-        <button onClick={onExit}
+        </div>
+        <button onClick={onExit} {...DE}
           className="tap-44 rounded-key border border-line px-3.5 py-2 text-xs font-semibold text-dim hover:border-accent hover:text-accent transition-colors">
           Beenden
         </button>
@@ -124,7 +124,7 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
       <Tally total={items.length} marks={marks} at={i} />
 
       <Card pad="lg" tone="card" className="mb-4 mt-4">
-        <Kicker tone="accent" className="block mb-3">{KIND_LABEL[item.kind]}</Kicker>
+        <Kicker {...DE} tone="accent" className="block mb-3">{KIND_LABEL[item.kind]}</Kicker>
         <Prompt item={item} answered={answered} />
         {item.sub && <p className="text-sm text-dim mt-3">{item.sub}</p>}
       </Card>
@@ -162,16 +162,30 @@ export default function Quiz({ preset, items, level, onExit, onRetry, onNew, onP
         })}
       </div>
 
+      {/* In the tree before there is anything to say, or it says nothing. */}
+      <div role="status">
+        {answered && (
+          <p className="mt-4 text-sm leading-relaxed border-l-2 border-accent pl-3">
+            <span className="sr-only">{picked === item.answer ? 'Right. ' : 'Not right. '}</span>
+            <Why text={item.why} />
+          </p>
+        )}
+      </div>
       {answered && (
-        <div className="mt-4">
-          <p className="text-sm leading-relaxed border-l-2 border-accent pl-3">{item.why}</p>
-          <Button className="mt-4" block onClick={next}>
+        <div>
+          <Button className="mt-4" block data-focus-next {...DE} onClick={next}>
             {i + 1 === items.length ? 'Ergebnis' : 'Weiter'} <ArrowRight size={15} />
           </Button>
         </div>
       )}
     </div>
   );
+}
+
+/** An explanation opens with the German it explains: *die Tür — door*. */
+function Why({ text }: { text: string }) {
+  const cut = text.indexOf(' — ');
+  return cut < 0 ? text : <><span {...DE}>{text.slice(0, cut)}</span>{text.slice(cut)}</>;
 }
 
 /** One stroke per question. */
@@ -269,7 +283,7 @@ function Result({ preset, correct, total, wrong, onExit, onRetry, onNew, onPract
 
   return (
     <div className="w-full max-w-[640px] mx-auto">
-      <Kicker tone="accent" className="block mb-2">{preset.label}</Kicker>
+      <h1 {...DE} className="text-2xs font-semibold uppercase tracking-widest text-accent mb-2">{preset.label}</h1>
       <div className="flex items-center justify-between gap-4 mb-1">
         <p className="display text-6xl tabular-nums leading-none">
           {correct}<span className="text-dim text-3xl font-semibold">/{total}</span>
@@ -277,8 +291,8 @@ function Result({ preset, correct, total, wrong, onExit, onRetry, onNew, onPract
         {/* 60% is the bar both big certificates set, so a quiz reports against the
             same line rather than inventing a friendlier one. */}
         <span className="flex items-end gap-1 flex-shrink-0">
-          {passed && <Suspense fallback={null}><GansWalk size={72} /></Suspense>}
-          <span role="status" className={`stamp stamp-in text-lg ${passed ? 'text-green' : 'text-red-txt'}`}>
+          {passed && <Gans size={72} />}
+          <span role="status" {...DE} className={`stamp stamp-in text-lg ${passed ? 'text-green' : 'text-red-txt'}`}>
             {passed ? 'Bestanden' : 'Noch nicht'}
             {passed && <Snips delay={270} n={40} reach={150} />}
           </span>
@@ -292,33 +306,33 @@ function Result({ preset, correct, total, wrong, onExit, onRetry, onNew, onPract
         <>
           <div className="flex flex-wrap gap-2 mb-5">
             {onPractise && (
-              <Button onClick={() => onPractise(ids)}>
+              <Button {...DE} onClick={() => onPractise(ids)}>
                 <GraduationCap size={15} /> {ids.length === 1 ? 'Dieses Wort üben' : `Diese ${ids.length} üben`}
               </Button>
             )}
-            <Button variant="secondary" onClick={saveAll} disabled={saved}>
+            <Button {...DE} variant="secondary" onClick={saveAll} disabled={saved}>
               <Bookmark size={15} fill={saved ? 'currentColor' : 'none'} /> {saved ? 'Gemerkt' : 'Alle merken'}
             </Button>
           </div>
-          <Kicker className="block mb-2">Was schiefging</Kicker>
+          <Kicker {...DE} className="block mb-2">Was schiefging</Kicker>
           <Band className="mb-6" label="Was schiefging">
             {wrong.map((w, k) => (
               <div key={`${w.id}-${k}`} className="px-3 sm:px-5 py-3">
                 <Missed item={w} />
-                <p className="text-xs text-dim mt-1 leading-relaxed">{w.why}</p>
+                <p className="text-xs text-dim mt-1 leading-relaxed"><Why text={w.why} /></p>
               </div>
             ))}
           </Band>
         </>
       )}
 
-      <div className="flex flex-wrap gap-2">
+      <div {...DE} className="flex flex-wrap gap-2">
         <Button variant={wrong.length ? 'secondary' : 'primary'} onClick={onRetry}><RotateCcw size={14} /> Dieselben Fragen</Button>
         <Button variant="secondary" onClick={onNew}>Neue Fragen</Button>
         <Button variant="quiet" onClick={onExit}>Fertig</Button>
       </div>
       <p className="text-2xs text-dim mt-3 leading-relaxed">
-        “Dieselben Fragen” repeats this exact test — which is what makes a second run a
+        “<span {...DE}>Dieselben Fragen</span>” repeats this exact test — which is what makes a second run a
         measurement rather than a different, possibly easier, one. A quiz never touches your
         schedule; practising the missed words in Üben does.
       </p>

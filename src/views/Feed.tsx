@@ -41,9 +41,10 @@ import { AnimatePresence, motion, useMotionValue, useTransform, useReducedMotion
 import { Info, Bookmark, GraduationCap, Play, ChevronDown } from 'lucide-react';
 import { BY_ID, WORDS } from '../data/index.ts';
 import {
-  levels, statusOf, cardOf, buildBriefing, onboarded,
+  levels, statusOf, cardOf, buildBriefing, hasBegun,
   isSaved, toggleSaved, noteExposure, DWELL_MS,
   savedWords, savedToday, DAILY_SAVE_GOAL, placementLevel, totals,
+  singleKeysOn,
 } from '../store.ts';
 import { SESSION_CEILING, estimateMinutes } from '../session.ts';
 import { readyFrom, nextReadyAt, briefAskAllowed, READY_AT, type Ready } from '../lib/feedSlots.ts';
@@ -269,8 +270,10 @@ function shuffle<T>(a: T[], from = 0, to = a.length): void {
   }
 }
 
-export default function Feed({ onStartFirstRun, onStudy }: {
+export default function Feed({ onStartFirstRun, onPlacement, onStudy }: {
   onStartFirstRun: () => void;
+  /** The placement test, offered on the welcome to somebody who already knows some German. */
+  onPlacement: () => void;
   /** Start a session — the ready slot's one action. */
   onStudy: (t: Target) => void;
 }) {
@@ -452,7 +455,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
   // than a page in front of it: a stranger arriving from a shared link needs the
   // two facts below, and they need them without a door between them and the app.
   // Scroll past it and it is gone.
-  const [cold] = useState(() => !onboarded());
+  const [cold] = useState(() => !hasBegun());
 
   // **One live region for the surface, and the feed owns it.**
   //
@@ -498,6 +501,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
         return gap < el.clientHeight / 2 ? best : null;
       };
       const move = (dir: 1 | -1) => el.scrollBy({ top: dir * el.clientHeight, behavior: reduce ? 'auto' : 'smooth' });
+      if (e.key.length === 1 && !singleKeysOn()) return;
       let used = true;
       if (e.key === 'ArrowDown' || e.key === 'j') move(1);
       else if (e.key === 'ArrowUp' || e.key === 'k') move(-1);
@@ -535,7 +539,7 @@ export default function Feed({ onStartFirstRun, onStudy }: {
           with **no `h1` at all** for a returning learner, so a screen reader
           opening Lexi was told nothing about where it had arrived. Every word
           below is an `h2` under this. */}
-      <h1 className="sr-only">Wörter, the German word feed</h1>
+      <h1 className="sr-only"><span lang="de" translate="no">Wörter</span>, the German word feed</h1>
       {/* The one live region. `sr-only`, because the visible confirmation lives
           under the word's own actions where the eye is already looking.
           The region itself is mounted from first render and never replaced — an
@@ -554,10 +558,10 @@ export default function Feed({ onStartFirstRun, onStudy }: {
           <span><Kbd>↑</Kbd><Kbd>↓</Kbd> words</span>
           <span><Kbd>←</Kbd> entry</span>
           <span><Kbd>→</Kbd> practise</span>
-          <span><Kbd>B</Kbd> save</span>
+          {singleKeysOn() && <span><Kbd>B</Kbd> save</span>}
         </p>
       )}
-      {cold && <Welcome onStart={onStartFirstRun} onOpen={setDetail} />}
+      {cold && <Welcome onStart={onStartFirstRun} onPlacement={onPlacement} onOpen={setDetail} />}
       <Tour id="feed" ready={tourSlot !== null} steps={feedTour(tourSlot ?? 0)} />
       {slots.map((w, i) => {
         return (
@@ -664,8 +668,12 @@ function ReadySlot({ ready, onStart }: { ready: Ready; onStart: () => void }) {
  *
  *  Still the two facts a stranger asks before anything else — what is this, and
  *  where does my data go — and still two ways on: scroll, which commits to
- *  nothing, or take the ten-card session. */
-function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) => void }) {
+ *  nothing, or take the ten-card session.
+ *
+ *  *(2026-12-26)* And a line for somebody who is not a beginner. The ten words are the
+ *  commonest there are, so a B1 learner's first session taught *sie* and *auf*, and the
+ *  test that would have skipped them was offered only at its end. */
+function Welcome({ onStart, onPlacement, onOpen }: { onStart: () => void; onPlacement: () => void; onOpen: (w: Word) => void }) {
   const [g] = useState(() => gruss(new Date().getHours()));
   const card = cardForTerm(g.term);
   return (
@@ -706,7 +714,12 @@ function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) =
         <p className="text-dim text-2xs mt-5 flex items-center justify-center gap-1.5">
           <ChevronDown size={13} aria-hidden /> or just scroll
         </p>
-        <p className="text-dim text-2xs mt-7 short:mt-5 leading-relaxed max-w-[40ch] mx-auto">
+        <p className="text-dim text-sm mt-4 short:mt-2">
+          Know some German?{' '}
+          <button type="button" onClick={onPlacement}
+            className="tap-hit text-accent font-semibold underline underline-offset-2">Find your level</button>
+        </p>
+        <p className="text-dim text-2xs mt-7 short:mt-3 leading-relaxed max-w-[40ch] mx-auto">
           Free and open source. No account. Your progress stays on this device.
         </p>
       </div>
@@ -1021,12 +1034,12 @@ function Swipeable({ children, onLeft, onRight, term }: {
       <motion.span aria-hidden style={{ opacity: drill }}
         className="absolute -top-2 left-0 flex items-center gap-1.5 text-accent font-semibold text-2xs
           rounded-full border border-accent px-2.5 py-1 pointer-events-none glass">
-        <GraduationCap size={12} /> Üben
+        <GraduationCap size={12} /> <span lang="de" translate="no">Üben</span>
       </motion.span>
       {/* The gesture is invisible to anyone who cannot see the drag, so it is
           announced once per card rather than not at all. */}
       <span className="sr-only">
-        Swipe right for what Lexi knows about {term}, left to practise it. The
+        Swipe right for what Lexi knows about <span lang="de" translate="no">{term}</span>, left to practise it. The
         buttons below do the same.
       </span>
     </motion.div>
@@ -1059,7 +1072,7 @@ function feedTour(slot: number): TourStep[] {
     },
     {
       title: 'Five doors',
-      body: <><b className="text-txt">Wörter</b> to browse · <b className="text-txt">Themen</b> for topics · <b className="text-txt">Üben</b> for today’s session and the course · <b className="text-txt">Prüfung</b> for practice papers · <b className="text-txt">Fortschritt</b> for what you know. The magnifier looks anything up.</>,
+      body: <><b lang="de" translate="no" className="text-txt">Wörter</b> to browse · <b lang="de" translate="no" className="text-txt">Themen</b> for topics · <b lang="de" translate="no" className="text-txt">Üben</b> for today’s session and the course · <b lang="de" translate="no" className="text-txt">Prüfung</b> for practice papers · <b lang="de" translate="no" className="text-txt">Fortschritt</b> for what you know. The magnifier looks anything up.</>,
       target: '[data-tour="tabs"]',
     },
   ];

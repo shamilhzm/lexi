@@ -1,0 +1,50 @@
+[
+  {
+    "id": "voc:C1:der Klee",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Klee"
+  },
+  {
+    "id": "voc:C1:der Eiter",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Eiter"
+  },
+  {
+    "id": "voc:B2:das Stroh",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Stroh"
+  },
+  {
+    "id": "voc:C1:der Krater",
+    "expect": {
+      "plural": null
+    },
+    "plural": "die Krater",
+    "src": "de.wiktionary.org/wiki/Krater"
+  },
+  {
+    "id": "voc:C1:der Efeu",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Efeu"
+  },
+  {
+    "id": "voc:C1:das Zink",
+    "expect": {
+      "plural": null
+    },
+    "plural": "nur Singular",
+    "src": "de.wiktionary.org/wiki/Zink"
+  }
+]

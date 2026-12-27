@@ -3,7 +3,7 @@
 // flip-only or drill-only session omits what it didn’t produce and only the
 // present tiles render. Phases 3 (copy) and 5 (streak/milestone/mining) extend
 // this by populating already-declared fields — never by changing the shape.
-import { lazy, Suspense, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { motion } from 'motion/react';
 import { Bell, CalendarClock, Check, Flame, TrendingDown, Trophy } from 'lucide-react';
 import { dueForecast, reminderTime, setReminderTime, studiedToday } from '../store.ts';
@@ -12,12 +12,10 @@ import { dueForecast, reminderTime, setReminderTime, studiedToday } from '../sto
 import { SESSION_CEILING } from '../session.ts';
 import { useStore } from '../useStore.ts';
 import CountUp from './CountUp.tsx';
+import Gans from './Gans.tsx';
 import Snips from './Snips.tsx';
 import Card from './ui/Card.tsx';
 import Kicker from './ui/Kicker.tsx';
-
-// Hers alone, so the goose costs the boot nothing.
-const GansWalk = lazy(() => import('./GansWalk.tsx'));
 
 /** The evening slot most people can actually keep. Offered, never imposed —
  *  the profile picker owns the real choice. */
@@ -71,7 +69,7 @@ export default function SessionRecap({ data, title = 'Session complete', childre
       {/* Gans walks in and the stamp comes down *(2026-12-27)*, for work that was done: a
           session skipped from end to end gets its stamp and no party. */}
       <div aria-hidden className="mb-5 flex items-end justify-center gap-3 overflow-x-clip pt-10 -mt-14 thud">
-        {worked && <span className="w-[92px] h-[90px] flex-shrink-0"><Suspense fallback={null}><GansWalk /></Suspense></span>}
+        {worked && <span className="w-[92px] h-[90px] flex-shrink-0"><Gans /></span>}
         <span lang="de" translate="no" className="stamp stamp-in text-accent text-[length:min(1.25rem,24px)] leading-none">
           Erledigt<span className="block mt-1 font-mono text-2xs font-bold tracking-wider tabular-nums">{stampDate()}</span>
           {worked && <Snips delay={270} n={40} reach={170} />}
@@ -150,6 +148,15 @@ function Composition({ c }: { c?: RecapData['composition'] }) {
   );
 }
 
+/** The first day after tomorrow with something due, as a weekday, within the week the
+ *  forecast covers. `forecast[0]` is today. */
+export function nextReturn(forecast: number[], now = new Date()): { cards: number; day: string } | null {
+  const k = forecast.findIndex((n, d) => d >= 2 && n > 0);
+  if (k < 0) return null;
+  const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + k);
+  return { cards: forecast[k], day: d.toLocaleDateString('en-GB', { weekday: 'long' }) };
+}
+
 /** The recap used to end the loop cold — a score, and nothing about coming
  *  back. This is the cheapest retention surface in the app: say what tomorrow
  *  holds, name the one thing to watch, and offer the anchor while the learner
@@ -174,8 +181,12 @@ function Tomorrow({ weakest }: { weakest?: string }) {
   // the level filter), and past `SESSION_CEILING` the line names the bounded day
   // first: a learner back from a month away was told "400 cards waiting tomorrow"
   // one screen after the return notice promised the day was bounded.
-  const forecast = dueForecast(2);
+  const forecast = dueForecast(7);
   const back = (forecast[0] ?? 0) + (forecast[1] ?? 0);
+  // **A clean session comes back in two days, not one** *(2026-12-26)*. The better a first
+  // session went, the emptier this line was: ten words of ten recalled ended on "Nothing is
+  // waiting tomorrow", above a sentence saying the ten would come back. It names the day.
+  const next = back === 0 ? nextReturn(forecast) : null;
   const time = reminderTime();
 
   return (
@@ -187,6 +198,8 @@ function Tomorrow({ weakest }: { weakest?: string }) {
             ? <><span className="text-txt font-semibold">Tomorrow serves {SESSION_CEILING}.</span> {back} are waiting in all. The rest keep for the days after.</>
             : back > 0
             ? <><span className="text-txt font-semibold">{back} card{back === 1 ? '' : 's'} waiting tomorrow.</span> Lexi brings each one back just before it slips.</>
+            : next
+            ? <><span className="text-txt font-semibold">{next.cards} card{next.cards === 1 ? ' comes' : 's come'} back on {next.day}</span>, just before {next.cards === 1 ? 'it slips' : 'they slip'}. Tomorrow is free for new words.</>
             : <>Nothing is waiting tomorrow. Come back anyway and Lexi will start something new.</>}
         </span>
       </p>

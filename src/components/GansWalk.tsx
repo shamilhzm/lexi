@@ -2,7 +2,7 @@
 //
 // Finishes and nowhere else, which is the panel's answer in VISION's open decision 3c.
 // She waddles in on her own two quotation marks, hops, flaps and honks without a sound.
-// She keeps the refusals in design/mascot/README.md: she says nothing, grades nothing and
+// Rendered through `Gans.tsx`. She keeps the refusals in design/mascot/README.md: she says nothing, grades nothing and
 // never looks sad. Decorative, so hidden from a screen reader, and under reduced motion
 // she is simply standing there.
 import { gans } from '../lib/gans.ts';

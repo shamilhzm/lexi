@@ -212,6 +212,9 @@ const TABLE: Record<string, Entry> = {
   stilllegen: { praesens: six('lege still','legst still','legt still','legen still','legt still','legen still'), praeteritum: six('legte still','legtest still','legte still','legten still','legtet still','legten still'), partizip: 'stillgelegt', aux: 'haben' },
   umkippen: { praesens: six('kippe um','kippst um','kippt um','kippen um','kippt um','kippen um'), praeteritum: six('kippte um','kipptest um','kippte um','kippten um','kipptet um','kippten um'), partizip: 'umgekippt', aux: 'sein' },
   misslingen: { praesens: six('misslinge','misslingst','misslingt','misslingen','misslingt','misslingen'), praeteritum: six('misslang','misslangst','misslang','misslangen','misslangt','misslangen'), partizip: 'misslungen', aux: 'sein' },
+  // *missverstehen* has two inseparable prefixes, and the scan takes off one: it came out
+  // weak (*missverstehte*). de.wiktionary's forms.
+  missverstehen: { praesens: six('missverstehe','missverstehst','missversteht','missverstehen','missversteht','missverstehen'), praeteritum: six('missverstand','missverstandest','missverstand','missverstanden','missverstandet','missverstanden'), partizip: 'missverstanden', aux: 'haben' },
   // *aufweichen* ("soften") is weak, and came out with *weichen* "give way"'s *wich*;
   // *trügen* is strong (*trog*); *näherbringen* and *daherkommen* are separable.
   aufweichen: { praesens: six('weiche auf','weichst auf','weicht auf','weichen auf','weicht auf','weichen auf'), praeteritum: six('weichte auf','weichtest auf','weichte auf','weichten auf','weichtet auf','weichten auf'), partizip: 'aufgeweicht', aux: 'haben' },
