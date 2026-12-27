@@ -3977,3 +3977,13 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 **Rule:** an account uploads whoever is in the room. Read what a page writes beside a file, and
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
+
+## A stopped clock keeps every sound it is given *(added 2026-12-27)*
+
+**Believed:** a tone started on a suspended AudioContext either plays when it resumes or is lost,
+so `chime` could call `resume()` and schedule the tone in the same breath.
+**True:** the context's clock stands still while it sleeps, so every tone is scheduled for the same
+moment and kept. Four answers during a stuck `resume()` queued 20 oscillators that would all have
+sounded together. The unit tests used a fake context that was always running.
+**Rule:** schedule sound only on a running context, and drop what is late. Test the state the
+platform leaves you in, not only the one you hope for.

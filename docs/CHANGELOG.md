@@ -11,6 +11,29 @@ it is already built.
 
 ---
 
+### 2026-12-27 · Üben rings when you knew it
+
+**Why.** The owner asked for the success sounds to be fixed, and for a right answer in Üben to
+sound. Drills chimed; the flashcards, which are most of a session, were silent by rule.
+
+- **A flashcard sounds**, by button, swipe or key, in Üben and at the Türsteher. *Knew it* rings
+  the bell. *Got it* on a first sight makes only the tick. A miss is silent (VISION, *Two tones*).
+- **The bell rings longer.** It faded below −50 dBFS after 0.44 s and now after 0.73 s, at the
+  same peak.
+- **No tone is saved up.** With the audio asleep, as Safari leaves it after a call, each tone
+  waited on the stopped clock and they all sounded at once later: four answers queued 20
+  oscillators. Now the audio is woken first, only the newest tone plays, and only within 0.6 s.
+  An audio context that will not wake is replaced.
+- **A swipe can be heard on iOS.** It grades on a timer after the finger has left, when iOS no
+  longer starts audio, so turning or letting go of a card wakes the sound first.
+- **Checked** in Chromium at phone size, by tap and by swipe. Not heard on an iPhone.
+
+Board: the Speech & Listening Teacher, the Assessment Lead, the Learning Scientist,
+Safeguarding. The Learning Scientist's concern, that a bell would reward a card nobody had
+recalled, is why a first sight only ticks.
+
+---
+
 ### 2026-12-26 · Genau hinhören: an ear trainer
 
 **Merged on 2026-12-26** (PR 14), on the owner's word, with the VISION ruling it needed.
