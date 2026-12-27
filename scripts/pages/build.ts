@@ -23,6 +23,7 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { PUBLIC_ORIGIN } from '../../src/lib/publicCopy.ts';
 import { bare, slug } from '../../src/lib/slug.ts';
 import { transferFor, type Transfer, type TransferData } from '../../src/lib/transfer.ts';
 
@@ -144,6 +145,9 @@ export function renderPage(s: string, cards: PageCard[], ctx: Ctx): string {
 <title>${esc(title(cards))}</title>
 <meta name="description" content="${esc(description(cards))}">
 ${robots}${canonical}
+<meta property="og:site_name" content="Lexi">
+<meta property="og:image" content="${esc(ctx.origin ?? PUBLIC_ORIGIN)}/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${ctx.base}icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${ctx.base}wort/pages.css">
 </head>

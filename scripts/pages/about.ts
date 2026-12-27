@@ -5,8 +5,10 @@
 // **What it is.** One static page outside the app, like `legal.html` and the word
 // pages: it has to open without the bundle, from a link anywhere, and it must not
 // depend on the thing it describes. Its theme is the user's line, *language is always
-// in dialogue with itself*, and every section is one of the ways English and German
-// talk: shared words, built words, a verb that splits, a friend that lies.
+// in dialogue with itself*, and every section after the first is one of the ways English
+// and German talk: shared words, built words, a verb that splits, a friend that lies.
+// The first is the app itself, with real screenshots (`npm run screens`): this is the page
+// a stranger is sent to, and until 2026-12-26 it reached the app in section six.
 //
 // **Every German word on it is a card, and the build proves it.** The page is
 // written from the shipped data — `cards.json`, `detail/`, `transfer.json`, the
@@ -27,6 +29,7 @@ import { gans, footprints } from './gans.ts';
 import { FALSE_FRIENDS } from '../../src/lib/falseFriends.ts';
 import { countTaught, roundedDown, PUBLIC_ORIGIN } from '../../src/lib/publicCopy.ts';
 import { slug } from '../../src/lib/slug.ts';
+import { CHAPTERS } from '../../src/data/course-index.ts';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..', '..');
@@ -85,6 +88,8 @@ interface Transfer { rules: Record<string, Rule>; words: Record<string, (string 
 export interface Facts {
   words: number;
   dictionary: number;
+  /** Course units, each with a chapter and a film. */
+  units: number;
   card: (term: string) => Card;
   examples: Record<string, Example[]>;
   transfer: Transfer;
@@ -114,6 +119,7 @@ export function loadFacts(dataDir = join(ROOT, 'public', 'data')): Facts {
   const facts: Facts = {
     words: countTaught(cards),
     dictionary: Number(read('lex/index.json').n),
+    units: Object.keys(CHAPTERS).length,
     card, examples,
     transfer: read('transfer.json') as Transfer,
   };
@@ -196,6 +202,12 @@ function sectionHead(n: string, kicker: string, en: string, de: string, id: stri
     `<h2 id="${id}"><span class="h-en">${esc(en)}</span><span class="h-de" lang="de" translate="no"><span class="q" aria-hidden="true">„</span>${esc(de)}<span class="q" aria-hidden="true">“</span></span></h2></header>`;
 }
 
+/** A phone picture of the running app, drawn by `npm run screens`. 720 × 1298. */
+function shot(name: string, alt: string): string {
+  if (!existsSync(join(ROOT, 'public', 'screenshots', `${name}.jpg`))) throw new Error(`about: no screenshot ${name}.jpg (npm run screens)`);
+  return `<img class="shot" src="screenshots/${name}.jpg" width="720" height="1298" loading="lazy" decoding="async" alt="${esc(alt)}">`;
+}
+
 /** A row of footprints between two sections: Gans walked through here. */
 function trail(): string {
   const steps = [0, 1, 2, 3, 4, 5].map((i) =>
@@ -231,7 +243,6 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
   // What Gans says when pressed: hallo, then one pair from every counted pattern.
   const lines: [string, string][] = [[f.card('hallo').term, firstSense(f.card('hallo').en)], ...rules.map(([, r]) => r.ex[0])];
 
-  const buch = f.card('das Buch');
   const fonts = opts.fonts ?? {};
   const face = (family: string, file: string | undefined, weight: string, fmt = 'woff2') =>
     file ? `@font-face{font-family:"${family}";src:url("assets/${file}") format("${fmt}");font-weight:${weight};font-display:swap}` : '';
@@ -242,9 +253,9 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
     <p class="kicker">Lexi · German for English speakers</p>
     <h1 id="h1"><span class="feet-open">${footprints({ cls: 'q-open' })}</span>Language is always in dialogue with&nbsp;itself.<span class="feet-close">${footprints({ closing: true, cls: 'q-close' })}</span></h1>
     <p class="reply" lang="de" translate="no">Sprache ist immer im Gespräch mit sich selbst.</p>
-    <p class="lede">English and German are two halves of one very old conversation. Lexi teaches German to English speakers by letting you listen in: <strong>${words}</strong> words you can study, every one machine-checked, and <strong>${dictionary}</strong> more you can look up.</p>
-    <p class="ctas"><a class="key" href="./">Open Lexi</a><a class="ghost" href="#how">How it works</a></p>
-    <p class="small">Free · open source · no account · nothing tracked</p>
+    <p class="lede">Lexi is a German vocabulary app for English speakers. Scroll <strong>${words}</strong> words from A1 to C2, save the ones you want, and it brings each one back just before you would forget it.</p>
+    <p class="ctas"><a class="key" href="./">Open Lexi</a><a class="ghost" href="#how">See how it works</a></p>
+    <p class="small">Free · open source · no account · runs in your browser</p>
   </div>
   <div class="hero-gans">
     <p class="bubble" id="bubble" aria-live="polite"><span lang="de" translate="no">„Hallo!“</span></p>
@@ -252,9 +263,34 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
   </div>
 </section>`;
 
+  const how = `
+<section class="sec" aria-labelledby="how">
+  ${sectionHead('01', 'The app', 'Scroll, save, practise', 'So funktioniert Lexi.', 'how')}
+  <ol class="loop">
+    <li>${shot('feed-word', 'Lexi’s feed on a phone: a drawing of a café, das Café with its article highlighted, the pronunciation, the meaning and an example sentence.')}
+      <div><h3>Scroll</h3><p>One German word per screen, with its meaning showing. Scroll as far as you like: scrolling never counts as a test.</p></div></li>
+    <li>${shot('word-saved', 'The same word after pressing the bookmark: Café is highlighted in yellow, and a line says the next session will teach it.')}
+      <div><h3>Save</h3><p>Keep the words that catch you. A save is an instruction: your next session teaches those words first.</p></div></li>
+    <li>${shot('word-drill', 'Practising the word: Which article goes with it? The choices are der, die and das.')}
+      <div><h3>Practise</h3><p><span lang="de" translate="no">Üben</span> asks for the meaning, the gender, the plural, and the German typed from memory. Each word comes back just before you would forget it.</p></div></li>
+  </ol>
+  <p class="small shots-note">Screenshots of the app with a sample learner’s progress.</p>
+  <ul class="facts">
+    <li><b>Facts looked up, not generated</b><span>Gender, plural, part of speech and pronunciation come from Wiktionary. Many of the English meanings and example sentences were written with an AI model, then checked by machine: every example must contain a real form of its word.</span></li>
+    <li><b>A course, A1 to C2</b><span>${f.units} units, each with a short film, a chapter of a story, word lessons and a writing task. The films explain grammar and never grade it.</span></li>
+    <li><b>Practice papers</b><span>Reading, language and writing in the telc and Goethe formats, at every level. The texts are Lexi’s own, and Lexi is not affiliated with either board.</span></li>
+    <li><b>The day’s news, in German</b><span>German Wikipedia’s news box, as its editors wrote it. Tap a word to look it up or save it.</span></li>
+    <li><b>Real voices</b><span>Volunteers’ recordings from Wikimedia Commons, for A1 and A2 words so far. Never a synthetic voice.</span></li>
+    <li><b>${dictionary} dictionary entries</b><span>For the words Lexi does not teach. Clearly marked as unchecked, with one action: note this word.</span></li>
+    <li><b>Yours</b><span>No account, no ads and no tracking. Your progress stays on your device, and you can back it up whenever you like.</span></li>
+    <li><b>Open</b><span>MIT-licensed code, and word data under CC BY-SA that credits every source.</span></li>
+  </ul>
+  <p class="aside">What Lexi is not: a whole course in German. It has no speaking practice and no listening papers, and it does not try to teach you all the grammar. If you are starting from zero, use it beside a course.</p>
+</section>`;
+
   const meet = `
 <section class="sec" aria-labelledby="meet">
-  ${sectionHead('01', 'Gans', 'Meet Gans', 'Das ist die Gans.', 'meet')}
+  ${sectionHead('02', 'Gans', 'Meet Gans', 'Das ist die Gans.', 'meet')}
   <p class="lead">Lexi’s mascot is a goose, for two reasons a linguist would sign.</p>
   <div class="two">
     <article class="why">
@@ -280,7 +316,7 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
 
   const shift = `
 <section class="sec" aria-labelledby="shift">
-  ${sectionHead('02', 'Cognates', 'Same word, two mouths', 'Ein Wort, zwei Münder.', 'shift')}
+  ${sectionHead('03', 'Cognates', 'Same word, two mouths', 'Ein Wort, zwei Münder.', 'shift')}
   <p class="lead">English and German grew from one language, and their consonants drifted apart in patterns. Lexi finds the patterns in its own cards: <strong>${related}</strong> of them are related to an English word, <strong>${kinds.b}</strong> were borrowed from English, and a pattern gets a name only when at least <strong>${minN}</strong> cards follow it.</p>
   <div class="machine">
     <button type="button" class="m-pause" aria-pressed="false" hidden>Pause</button>
@@ -301,7 +337,7 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
 
   const compounds = `
 <section class="sec" aria-labelledby="built">
-  ${sectionHead('03', 'Compounds', 'Words made of words', 'Wörter aus Wörtern.', 'built')}
+  ${sectionHead('04', 'Compounds', 'Words made of words', 'Wörter aus Wörtern.', 'built')}
   <p class="lead">German makes a new word by letting two old ones talk. A glove is a hand-shoe. Tap one to hear the conversation.</p>
   <ul class="specimens">${COMPOUNDS.map(({ whole, parts }) => {
     const c = f.card(whole);
@@ -327,7 +363,7 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
 
   const splits = `
 <section class="sec" aria-labelledby="split">
-  ${sectionHead('04', 'Separable verbs', 'The verb that calls itself', 'Das Verb, das sich selbst anruft.', 'split')}
+  ${sectionHead('05', 'Separable verbs', 'The verb that calls itself', 'Das Verb, das sich selbst anruft.', 'split')}
   <p class="lead">Some German verbs come apart in a sentence. The verb takes second place, and its first half waits at the very end, so the sentence answers itself in its last word.</p>
   <ul class="sents">${SPLITS.map((s) => {
     const c = f.card(s.card);
@@ -349,7 +385,7 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
 
   const friends = `
 <section class="sec" aria-labelledby="friends">
-  ${sectionHead('05', 'False friends', 'When the dialogue goes wrong', 'Falsche Freunde.', 'friends')}
+  ${sectionHead('06', 'False friends', 'When the dialogue goes wrong', 'Falsche Freunde.', 'friends')}
   <div class="friends-intro">
     <p class="lead">Not every lookalike is family. Some German words look English and mean something else entirely. Lexi names the trap on the card the moment you meet one, and gives you the word you meant.</p>
     ${gans({ pose: 'alarm', cls: 'side' })}
@@ -368,27 +404,6 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
       </button>
     </li>`;
   }).join('')}
-  </ul>
-</section>`;
-
-  const how = `
-<section class="sec" aria-labelledby="how">
-  ${sectionHead('06', 'The app', 'How Lexi works', 'So funktioniert Lexi.', 'how')}
-  <ol class="loop">
-    <li><div class="mini"><p class="mini-k">Wörter</p><p class="mini-w" lang="de" translate="no">${term(f.card('das Wasser'))}</p><p class="mini-g">water</p><p class="mini-hint" aria-hidden="true">↕</p></div>
-      <h3>Browse</h3><p>One German word per screen, with its meaning showing. Scroll as far as you like: scrolling never counts as a test.</p></li>
-    <li><div class="mini"><p class="mini-k">Wörter</p><p class="mini-w" lang="de" translate="no">${term(f.card('der Apfel'))}</p><p class="mini-g">apple</p><p class="mini-save" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></p></div>
-      <h3>Save</h3><p>Keep the words that catch you. A save is the one thing Lexi takes from the feed, and it is an instruction: saved words come first.</p></li>
-    <li><div class="mini"><p class="mini-k">Üben</p><p class="mini-w" lang="de" translate="no">${esc(bareOf(buch.term))}</p><p class="mini-keys" aria-hidden="true">${['der', 'die', 'das'].map((a) => `<span${a === buch.gender ? ' class="on"' : ''}>${a}</span>`).join('')}</p></div>
-      <h3>Practise</h3><p>Üben practises what you chose: the meaning, the gender, the plural, writing it yourself. Each word comes back just before you would forget it.</p></li>
-  </ol>
-  <ul class="facts">
-    <li><b>${words} words, checked by machine</b><span>Gender, plural, part of speech and pronunciation are looked up in Wiktionary before a card ships, and every example sentence is proven to contain its word.</span></li>
-    <li><b>${dictionary} dictionary entries</b><span>For everything else. Clearly marked as unchecked, with one action: note this word.</span></li>
-    <li><b>A course, A1 to C2</b><span>Units with short films that explain the grammar a word needs. Films never grade.</span></li>
-    <li><b>Stories</b><span>German news on the topics you choose. Tap any word in it.</span></li>
-    <li><b>Yours</b><span>No account and no tracking. Your progress lives on your device, and you can back it up whenever you like.</span></li>
-    <li><b>Open</b><span>MIT-licensed code, and data that credits every source.</span></li>
   </ul>
 </section>`;
 
@@ -424,12 +439,15 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f4f1e8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#16181d" media="(prefers-color-scheme: dark)">
-<title>Lexi · German, in dialogue with English</title>
-<meta name="description" content="Lexi is a free, open-source German vocabulary app for English speakers: ${esc(words)} machine-checked words, no account, no tracking. Meet Gans, the goose whose footprints are German quotation marks.">
+<title>Lexi · German vocabulary for English speakers, free and open source</title>
+<meta name="description" content="Scroll ${esc(words)} German words from A1 to C2, save the ones you want, and Lexi brings each back before you forget it. Free, open source, no account.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Lexi · German, in dialogue with English">
-<meta property="og:description" content="Language is always in dialogue with itself. Meet Gans, and learn German by listening in.">
+<meta property="og:site_name" content="Lexi">
+<meta property="og:url" content="${esc(origin)}/about">
+<meta property="og:title" content="Lexi · German vocabulary for English speakers">
+<meta property="og:description" content="Scroll ${esc(words)} German words, save the ones you want, and Lexi brings each back before you forget it. Free, open source, no account. Meet Gans, the goose whose footprints are German quotation marks.">
 <meta property="og:image" content="${esc(origin)}/og-gans.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Gans, Lexi's goose: white, with a pink wing (the die highlighter, because she is die Gans) and coral beak and feet, beside the words Language is always in dialogue with itself.">
@@ -444,11 +462,12 @@ export function renderAbout(f: Facts, opts: { fonts?: { display?: string; mono40
 <a class="skip" href="#main">Skip to the page</a>
 <header class="bar">
   <a class="brand" href="./" aria-label="Lexi, open the app"><svg viewBox="0 0 150 150" aria-hidden="true"><rect width="150" height="150" rx="36" fill="#16181f"/><rect x="46" y="34" width="24" height="80" rx="4" fill="#ffe45e"/><rect x="46" y="90" width="64" height="24" rx="4" fill="#ffe45e"/><rect x="86" y="34" width="24" height="24" rx="12" fill="#ff9466"/></svg><span>Lexi</span></a>
-  <nav aria-label="On this page"><a href="#meet">Gans</a><a href="#shift">Cognates</a><a href="#how">The app</a></nav>
+  <nav aria-label="On this page"><a href="#how">The app</a><a href="#meet">Gans</a><a href="#shift">Cognates</a></nav>
   <a class="open" href="./">Open the app <span aria-hidden="true">→</span></a>
 </header>
 <main id="main">
 ${hero}
+${how}
 ${trail()}
 ${meet}
 ${trail()}
@@ -459,8 +478,6 @@ ${trail()}
 ${splits}
 ${trail()}
 ${friends}
-${trail()}
-${how}
 ${trail()}
 ${rulesSec}
 ${end}
