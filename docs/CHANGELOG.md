@@ -11,6 +11,32 @@ it is already built.
 
 ---
 
+### 2026-12-27 · Used on an iPhone, screen by screen
+
+**Why.** The owner: "why don't you check it on iphone". The live app in Safari on the iOS 26.5
+simulator (iPhone 17e): a newcomer's first session, every tab, the year-one screens, large text,
+and every tab offline.
+
+- **A phone could stay on an old build for days.** The version check spoke only in the first five
+  seconds after a launch, and an app on the Home Screen is resumed far more often than it is
+  launched. The first visit here ran on a build two days old from start to finish. Coming back
+  after ten minutes now asks too, has the worker fetch the new shell, and reloads, only on Wörter
+  or Fortschritt, with nothing open, and before the first touch (`reloadOnReturn`).
+- **A corrected definition arrives in the same visit.** The worker answered with the old card
+  details and replaced them behind the answer, where nothing read them until the next launch.
+- **A practice sheet reacts like every other exercise:** a right answer hops and throws snips, a
+  wrong choice shakes. It had neither.
+- **The tour points again.** Its bubble cut off its own arrow, and the highlight trailed the card
+  during the swipe it was showing.
+- **Smaller:** bold *Fortschritt* ran onto the outline of its tab, the chapter menu of a book left
+  the screen at large text, and the first finish counted only the words that held when it said how
+  many come back.
+- **Not settled by a simulator:** how it feels in the hand, the silent switch, sound and speed.
+
+Board: the Design Director, the Lead Engineer, the QA Lead.
+
+---
+
 ### 2026-12-27 · Read again, as a German proofreader would
 
 **Why.** The owner: "act like german speaker". Claude read the meanings and examples of the 243

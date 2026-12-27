@@ -94,11 +94,18 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
     measure();
     // Polled too, slowly: a target can move without a scroll or a resize (a
     // demo settling, a font arriving), and four reads a second is nothing.
-    const t = window.setInterval(measure, 250);
+    // Not on a step that shows its gesture: there the hole has to move with the card.
+    const t = step?.demo ? 0 : window.setInterval(measure, 250);
+    let raf = 0;
+    if (step?.demo) {
+      const follow = () => { measure(); raf = requestAnimationFrame(follow); };
+      raf = requestAnimationFrame(follow);
+    }
     window.addEventListener('resize', measure);
     window.addEventListener('scroll', measure, true);
     return () => {
       window.clearInterval(t);
+      cancelAnimationFrame(raf);
       window.removeEventListener('resize', measure);
       window.removeEventListener('scroll', measure, true);
     };
@@ -173,7 +180,7 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
           moves on, so nobody is trapped behind a bubble they cannot read. */}
       {rect ? (
         <div aria-hidden onClick={next}
-          className="tour-spot fixed rounded-xl pointer-events-auto"
+          className={`tour-spot fixed rounded-xl pointer-events-auto ${step.demo ? 'tour-spot-live' : ''}`}
           style={{ left: rect.left - PAD, top: rect.top - PAD, width: rect.width + PAD * 2, height: rect.height + PAD * 2 }} />
       ) : (
         <div aria-hidden onClick={next} className="tour-scrim fixed inset-0" />
@@ -182,7 +189,7 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
           dismissed, and the real gesture comes after. */}
       {rect && <div aria-hidden onClick={next} className="fixed inset-0" />}
       <div key={k} ref={bubble} role="dialog" aria-modal="true" aria-labelledby={`tour-${id}-t`}
-        className="tour-bubble tour-in fixed bg-card border border-line rounded-lg shadow-xl px-4 pt-3 pb-2.5" style={style}>
+        className="tour-bubble tour-in fixed bg-card border border-line rounded-lg shadow-xl" style={style}>
         {arrow && (
           <span aria-hidden className="absolute w-3 h-3 bg-card border-line rotate-45"
             style={{
@@ -192,6 +199,7 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
                 : { bottom: -7, borderRightWidth: 1, borderBottomWidth: 1 }),
             }} />
         )}
+        <div className="tour-words relative px-4 pt-3 pb-2.5">
         <h2 id={`tour-${id}-t`} className="text-[0.9375em] font-semibold leading-snug mb-0.5">{step.title}</h2>
         <div className="text-[0.8125em] text-dim leading-snug">{step.body}</div>
         <div className="mt-2 flex items-center gap-3">
@@ -204,6 +212,7 @@ export default function Tour({ id, steps, ready = true }: { id: TourId; steps: T
           <Button ref={primary} size="sm" onClick={next} className={k + 1 < steps.length ? '' : 'ml-auto'}>
             {k + 1 < steps.length ? 'Next' : 'Got it'}
           </Button>
+        </div>
         </div>
       </div>
     </div>,

@@ -210,3 +210,31 @@ describe('the IPA arrives with the detail', () => {
     expect(now).toHaveBeenCalledTimes(1);
   });
 });
+
+// The worker answers with the copy it holds and replaces it behind the answer (2026-12-27).
+describe('a correction that landed behind the answer', () => {
+  afterEach(() => { vi.useRealTimers(); });
+  const file = (etag: string, def: string) => new Response(JSON.stringify({ a: { def, ipa: 'aː' } }), { headers: { ETag: etag } });
+  async function launch(replaced: Response) {
+    vi.useFakeTimers();
+    const { data, detail } = await fresh();
+    data.registerWords([word('a')]);
+    const fetchMock = vi.fn(async () => file('"old"', 'wrong'));
+    vi.stubGlobal('fetch', fetchMock);
+    vi.stubGlobal('location', { href: 'https://lexi.test/' });
+    vi.stubGlobal('caches', { match: async () => replaced });
+    await detail.loadDetailLevel('A1');
+    expect(data.BY_ID.get('a')!.def).toBe('wrong');
+    await vi.runAllTimersAsync();
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    return data.BY_ID.get('a')!.def;
+  }
+
+  it('reaches the cards in the same visit, without a request of its own', async () => {
+    expect(await launch(file('"new"', 'right'))).toBe('right');
+  });
+
+  it('is not looked for in a copy that did not change', async () => {
+    expect(await launch(file('"old"', 'never read'))).toBe('wrong');
+  });
+});

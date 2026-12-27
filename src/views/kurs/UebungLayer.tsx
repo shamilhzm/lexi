@@ -14,6 +14,7 @@ import { ArrowRight, Check, GraduationCap, Lightbulb, RotateCcw, X } from 'lucid
 import Layer from '../../components/Layer.tsx';
 import Button from '../../components/ui/Button.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
+import Snips from '../../components/Snips.tsx';
 import UmlautBar from '../../components/UmlautBar.tsx';
 import { checkTyped, chipsOf, marked, matchOrder, optionOrder, sentence, solved, type Item, type Sheet } from '../../lib/uebung.ts';
 import { recordSheet } from '../../lib/kurs-store.ts';
@@ -191,13 +192,14 @@ export default function UebungLayer({ sheet, title, level, back, onClose, onLess
                   const key = !!answer && k === it.answer;
                   const miss = !!answer && !answer.ok && it.options[k] === answer.said;
                   return (
-                    <button key={k} onClick={() => choose(k)} disabled={!!answer} {...(it.en ? {} : { lang: 'de', translate: 'no' as const })}
+                    <button key={k} onClick={() => choose(k)} disabled={!!answer} data-verdict={key && answer.ok ? 'right' : miss ? 'wrong' : undefined} {...(it.en ? {} : { lang: 'de', translate: 'no' as const })}
                       className={`tap-44 w-full rounded-md border-2 px-4 py-3 text-base font-semibold transition-colors disabled:pointer-events-none flex items-center gap-2 ${short ? 'justify-center !px-2' : 'text-left'}
                         ${key ? 'border-green bg-knew' : miss ? 'border-red bg-again' : answer ? 'border-line bg-panel2 text-dim' : 'border-line bg-card hover:border-accent'}`}>
                       {!answer && <kbd aria-hidden className="hidden sm:grid place-items-center w-[1.8em] h-[1.8em] rounded border border-line font-mono text-2xs text-dim flex-shrink-0">{pos + 1}</kbd>}
                       {key && <Check size={16} className="flex-shrink-0" aria-label="right" />}
                       {miss && <X size={16} className="flex-shrink-0 text-red-txt" aria-label="your answer" />}
                       <span className={miss ? 'pen' : ''}>{it.options[k]}</span>
+                      {key && answer.ok && <Snips />}
                     </button>
                   );
                 })}
@@ -230,7 +232,7 @@ function Prompt({ item, answer }: { item: Item; answer: Answer | null }): ReactN
     <p lang="de" translate="no" className="text-xl font-semibold leading-relaxed">
       {note(before)}
       {answer
-        ? <>{!answer.ok && <><span className="pen text-lg">{answer.said}</span>{' '}</>}<span className="swash swash-in">{answer.ok ? answer.spelling ?? answer.said : key}</span></>
+        ? <>{!answer.ok && <><span className="pen text-lg">{answer.said}</span>{' '}</>}<span className="swash swash-in">{answer.ok ? answer.spelling ?? answer.said : key}{answer.ok && item.kind === 'schreib' && <Snips />}</span></>
         : <span className="gap" role="img" aria-label="Lücke">&nbsp;</span>}
       {note(after)}
     </p>
@@ -262,7 +264,7 @@ function Order({ chips, placed, answer, end, onChange }: {
   const cap = (s: string, first: boolean) => (first ? s.charAt(0).toUpperCase() + s.slice(1) : s);
   if (answer) {
     return answer.ok
-      ? <p lang="de" translate="no" className="text-lg font-bold leading-snug mt-2"><span className="swash swash-in">{answer.said}</span></p>
+      ? <p lang="de" translate="no" className="text-lg font-bold leading-snug mt-2"><span className="swash swash-in">{answer.said}<Snips /></span></p>
       : <p lang="de" translate="no" className="pen text-base mt-2">{answer.said}</p>;
   }
   return (
