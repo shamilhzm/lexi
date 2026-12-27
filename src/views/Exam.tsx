@@ -21,6 +21,9 @@
 // The runner is a *sheet*, not a wizard. Every item of a Teil is on one surface
 // and you move between Teile freely, because that is how a real candidate works:
 // skip 14, do 15–20, come back. The clock is per block, as the exam runs it.
+import { DE } from '../lib/german.ts';
+import './exam/exam.css';
+import { onRovingKeys } from '../lib/roving.ts';
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import {
   ArrowLeft, ArrowRight, ClipboardCheck, Clock, FileText, Languages, Loader2, LogOut,
@@ -100,7 +103,7 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
   }
 
   return (
-    <div ref={top} className="w-full max-w-[820px] mx-auto scroll-mt-4">
+    <div ref={top} className="exam-sheet w-full max-w-[820px] mx-auto scroll-mt-4">
       <header className="mb-5">
         <Kicker tone="accent">Testraum · A1–C2</Kicker>
         <h1 lang="de" translate="no" className="display room-title leading-none mt-1.5 hyphens-auto">Prüfung</h1>
@@ -114,7 +117,7 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
       <Standing level={level} />
 
       <section className="mt-6" aria-labelledby="paper-h">
-        <h2 id="paper-h" className="text-lg font-bold mb-2.5">Die Prüfung</h2>
+        <h2 id="paper-h" {...DE} className="text-lg font-bold mb-2.5">Die Prüfung</h2>
         {/* Two papers a level since 2026-12-01. They share the level's oral sheet,
             so its lab is offered once, on the first cover. */}
         <div className="grid gap-4">
@@ -126,7 +129,7 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
 
       <section className="mt-8" aria-labelledby="quiz-h">
         <div className="flex items-baseline justify-between gap-3 mb-1">
-          <h2 id="quiz-h" className="text-lg font-bold">Kurze Tests</h2>
+          <h2 id="quiz-h" {...DE} className="text-lg font-bold">Kurze Tests</h2>
           <span className="font-mono text-2xs text-dim">3–5 min</span>
         </div>
         <p className="text-xs text-dim leading-relaxed mb-3">
@@ -155,11 +158,11 @@ function Room({ onStudy }: { onStudy: (t: Target) => void }) {
 /** Six levels, one highlighter — the same pressed key the bottom bar uses. */
 function LevelTabs({ level, onChange }: { level: CEFR; onChange: (l: CEFR) => void }) {
   return (
-    <div role="tablist" aria-label="Niveau" className="level-keys grid grid-cols-6 gap-1 p-1 rounded-key bg-panel2">
+    <div role="tablist" tabIndex={-1} aria-label="Level" onKeyDown={onRovingKeys} className="level-keys grid grid-cols-6 gap-1 p-1 rounded-key bg-panel2">
       {ALL_LEVELS.map((l) => {
         const on = l === level;
         return (
-          <button key={l} role="tab" aria-selected={on} onClick={() => onChange(l)}
+          <button key={l} role="tab" aria-selected={on} tabIndex={on ? 0 : -1} onClick={() => onChange(l)}
             className={`tap-44 rounded-key py-2 display text-base level-key transition-colors
               ${on ? 'bg-key text-key-ink' : 'text-dim hover:text-txt'}`}>
             {l}
@@ -183,7 +186,7 @@ function Standing({ level }: { level: CEFR }) {
       <span className="flex-1 h-1.5 rounded-full bg-panel2 overflow-hidden">
         <span className="block h-full bg-accent transition-[width] duration-500" style={{ width: `${Math.max(share * 100, s.learned ? 1 : 0)}%` }} />
       </span>
-      <span className="font-mono text-2xs text-dim tabular-nums">
+      <span {...DE} className="font-mono text-2xs text-dim tabular-nums">
         {s.learned.toLocaleString('de-DE')} / {s.count.toLocaleString('de-DE')} Karten bis {level}
       </span>
     </div>
@@ -208,7 +211,7 @@ function Cover({ meta, onLab }: { meta: PaperMeta; onLab?: () => void }) {
             <h3 lang="de" translate="no" className="text-base font-bold mt-2 leading-snug hyphens-auto break-words">{meta.title}</h3>
           </div>
           {best && (
-            <span className={`stamp text-xs mt-1 flex-shrink-0 ${
+            <span role="img" {...DE} className={`stamp text-xs mt-1 flex-shrink-0 ${
               best.provisional ? 'text-accent' : best.passed ? 'text-green' : 'text-red-txt'}`}
               aria-label={`Bestes Ergebnis ${fmt(best.total)} von ${fmt(best.max)}`}>
               Bestes<br />{fmt(best.total)}/{fmt(best.max)}
@@ -218,7 +221,7 @@ function Cover({ meta, onLab }: { meta: PaperMeta; onLab?: () => void }) {
 
         <p className="text-sm text-dim leading-relaxed mt-3 max-w-[60ch]">{meta.blurb}</p>
 
-        <ul className="flex flex-wrap gap-1.5 mt-4" aria-label="Teile">
+        <ul {...DE} className="flex flex-wrap gap-1.5 mt-4" aria-label="Teile">
           {parts.map((p) => (
             <li key={p} className="rounded-key border border-line bg-card px-2.5 py-1 text-xs font-semibold">{p}</li>
           ))}
@@ -226,7 +229,7 @@ function Cover({ meta, onLab }: { meta: PaperMeta; onLab?: () => void }) {
             <VolumeX size={12} aria-hidden /> <s>Hören</s> ruht
           </li>
         </ul>
-        <p className="font-mono text-2xs text-dim tabular-nums mt-2">
+        <p {...DE} className="font-mono text-2xs text-dim tabular-nums mt-2">
           ~{minutes} min ohne Hören · {meta.minutes} min im Original
         </p>
 
@@ -241,7 +244,7 @@ function Cover({ meta, onLab }: { meta: PaperMeta; onLab?: () => void }) {
             className="tap-44 mt-2 w-full flex items-center gap-3 rounded-md border border-line bg-card px-3.5 py-3 text-left hover:border-accent transition-colors">
             <MessagesSquare size={16} className="text-accent flex-shrink-0" />
             <span className="flex-1 min-w-0">
-              <span className="block text-sm font-semibold">Sprechen — Aufgaben und Modelle</span>
+              <span {...DE} className="block text-sm font-semibold">Sprechen — Aufgaben und Modelle</span>
               <span className="block text-2xs text-dim">The oral on its own, with model answers at three strengths. No sitting needed.</span>
             </span>
             <ArrowRight size={15} className="text-dim flex-shrink-0" />
@@ -282,9 +285,9 @@ function QuizTile({ preset, level, onClick }: { preset: QuizPreset; level: CEFR;
         <Glyph k={preset.key} />
         <span className="font-mono text-2xs text-dim tabular-nums whitespace-nowrap">{preset.n} · {preset.minutes}′</span>
       </span>
-      <span className="block text-sm font-bold mt-3 leading-snug hyphens-auto [overflow-wrap:anywhere]">{preset.label}</span>
+      <span {...DE} className="block text-sm font-bold mt-3 leading-snug hyphens-auto [overflow-wrap:anywhere]">{preset.label}</span>
       <span className="block text-2xs text-dim leading-relaxed mt-1 flex-1">{preset.blurb}</span>
-      <span className={`block font-mono text-2xs tabular-nums mt-2 ${pct == null ? 'text-dim' : pct >= 60 ? 'text-green' : 'text-red-txt'}`}>
+      <span {...DE} className={`block font-mono text-2xs tabular-nums mt-2 ${pct == null ? 'text-dim' : pct >= 60 ? 'text-green' : 'text-red-txt'}`}>
         {pct == null ? 'noch nicht gemacht' : `bestes ${pct}%`}
       </span>
     </button>
@@ -311,7 +314,7 @@ function History() {
   if (!past.length) return null;
   return (
     <section className="mt-8" aria-labelledby="hist-h">
-      <h2 id="hist-h" className="text-lg font-bold mb-2.5">Frühere Sitzungen</h2>
+      <h2 id="hist-h" {...DE} className="text-lg font-bold mb-2.5">Frühere Sitzungen</h2>
       <Band label="Frühere Sitzungen">
         {past.slice(0, 12).map((a, i) => {
           const meta = PAPERS.find((p) => p.id === a.paperId);
@@ -325,7 +328,7 @@ function History() {
                 style={meta ? { color: LEVEL_INK[meta.level] } : undefined}>
                 {meta?.level ?? '—'}
               </span>
-              <span className="flex-1 min-w-0">
+              <span {...DE} className="flex-1 min-w-0">
                 <span className="block text-sm font-semibold truncate">{meta?.title ?? a.paperId}</span>
                 <span className="block font-mono text-2xs text-dim">
                   {new Date(a.finished ?? a.started).toLocaleDateString('de-DE')} · {a.mode === 'exam' ? 'Prüfungsmodus' : 'Übungsmodus'}
@@ -337,7 +340,7 @@ function History() {
                   a.score.provisional ? 'text-accent' : passed ? 'text-green' : 'text-red-txt'}`}>
                   {fmt(a.score.total)}<span className="text-dim font-normal">/{fmt(max)}</span>
                 </span>
-                : <span className="font-mono text-2xs text-dim">abgebrochen</span>}
+                : <span {...DE} className="font-mono text-2xs text-dim">abgebrochen</span>}
             </div>
           );
         })}
@@ -351,10 +354,11 @@ function History() {
 function SpeakingLab({ paperId, onExit }: { paperId: string; onExit: () => void }) {
   const paper = usePaper(paperId);
   return (
-    <div className="w-full max-w-[820px] mx-auto">
+    <div className="exam-sheet w-full max-w-[820px] mx-auto">
       <button onClick={onExit} className="tap-44 inline-flex items-center gap-1.5 text-xs font-semibold text-dim hover:text-accent mb-3">
-        <ArrowLeft size={14} /> Prüfung
+        <ArrowLeft size={14} /> <span {...DE}>Prüfung</span>
       </button>
+      <h1 {...DE} className="sr-only">Sprechen</h1>
       {!paper ? <Spinner /> : <SpeakingView topics={paper.speaking} redemittel={paper.redemittel} />}
     </div>
   );
@@ -466,7 +470,7 @@ function Runner({ attempt }: { attempt: ex.Attempt }) {
     && (attempt.clocks?.[c.label] ?? c.minutes * 60) <= 0;
 
   return (
-    <div className="w-full max-w-[820px] mx-auto">
+    <div className="exam-sheet w-full max-w-[820px] mx-auto">
       <div ref={topRef} className="scroll-mt-4" />
 
       {/* ---- the running head ----
@@ -474,14 +478,14 @@ function Runner({ attempt }: { attempt: ex.Attempt }) {
           the leave key left it "telc Deutsch B1 · Ü…" (simulator, 2026-11-26). */}
       <div className="mb-3">
         <div className="flex items-start gap-2">
-          <span className="flex-1 min-w-0 text-sm font-bold leading-snug pt-1.5">{paper.title}</span>
-          <button onClick={leave}
+          <h1 {...DE} className="flex-1 min-w-0 text-sm font-bold leading-snug pt-1.5">{paper.title}</h1>
+          <button onClick={leave} {...DE}
             className="tap-44 shrink-0 inline-flex items-center gap-1.5 rounded-key border border-line px-3.5 py-2 text-xs font-semibold text-dim hover:border-accent hover:text-accent transition-colors">
             <LogOut size={13} /> {submitted ? 'Fertig' : 'Verlassen'}
           </button>
         </div>
         <div className="flex items-center gap-2 mt-1">
-          <span className="flex-1 min-w-0 font-mono text-2xs text-dim tabular-nums">
+          <span {...DE} className="flex-1 min-w-0 font-mono text-2xs text-dim tabular-nums">
             {attempt.mode === 'exam' ? 'Prüfungsmodus' : 'Übungsmodus'} · {answered}/{itemCount} beantwortet
           </span>
           {clock && <BlockClock key={clock.label} clock={clock} attempt={attempt} />}
@@ -489,7 +493,7 @@ function Runner({ attempt }: { attempt: ex.Attempt }) {
       </div>
 
       {/* ---- the stepper ---- */}
-      <nav ref={navRef} aria-label="Teile" className="relative flex gap-1.5 overflow-x-auto pb-2 mb-4 -mx-3 px-3 sm:mx-0 sm:px-0">
+      <nav ref={navRef} {...DE} aria-label="Teile" className="relative flex gap-1.5 overflow-x-auto pb-2 mb-4 -mx-3 px-3 sm:mx-0 sm:px-0">
         {screens.map((s, i) => {
           const on = i === ix;
           const done = s.kind === 'part' ? s.part.items.every((it) => attempt.responses[it.n])
@@ -549,17 +553,17 @@ function Runner({ attempt }: { attempt: ex.Attempt }) {
 
       {/* ---- moving on ---- */}
       <div className="flex flex-wrap items-center gap-2 mt-5">
-        <Button variant="quiet" size="sm" disabled={ix === 0} onClick={() => setIx((i) => Math.max(0, i - 1))}>
+        <Button variant="quiet" size="sm" disabled={ix === 0} {...DE} onClick={() => setIx((i) => Math.max(0, i - 1))}>
           <ArrowLeft size={13} /> Zurück
         </Button>
         {ix < screens.length - 1 && (
-          <Button size="sm" onClick={() => setIx((i) => i + 1)}>
+          <Button size="sm" {...DE} onClick={() => setIx((i) => i + 1)}>
             Weiter <ArrowRight size={13} />
           </Button>
         )}
         <span className="flex-1" />
         {!submitted && (
-          <Button variant="secondary" size="sm" onClick={hand}>
+          <Button variant="secondary" size="sm" {...DE} onClick={hand}>
             <ClipboardCheck size={13} /> Abgeben
           </Button>
         )}
@@ -580,7 +584,7 @@ function TimeUp({ clock }: { clock: Clock }) {
   return (
     <Card accent pad="sm" className="mb-4">
       <p className="text-sm">
-        <span className="font-semibold">Zeit abgelaufen.</span> {clock.label}’s {clock.minutes} minutes are
+        <span {...DE} className="font-semibold">Zeit abgelaufen.</span> <span {...DE}>{clock.label}</span>’s {clock.minutes} minutes are
         up, so the sheet is closed — as an invigilator would close it. Move on; your answers are kept.
       </p>
     </Card>
@@ -609,11 +613,11 @@ function PartScreen({ attempt, part, clock, submitted, expired }: {
 
       {attempt.mode === 'practice' && !reveal && (
         <div className="mt-5 flex flex-wrap items-center gap-3">
-          <Button variant="secondary" size="sm" onClick={() => ex.markChecked(part.id)}>
+          <Button variant="secondary" size="sm" {...DE} onClick={() => ex.markChecked(part.id)}>
             <ClipboardCheck size={13} /> Diesen Teil prüfen
           </Button>
           <span className="font-mono text-2xs text-dim tabular-nums">
-            {done}/{part.items.length} beantwortet · checking is final for this Teil
+            {done}/{part.items.length} <span {...DE}>beantwortet</span> · checking is final for this Teil
           </span>
         </div>
       )}
@@ -656,7 +660,7 @@ function BlockClock({ clock, attempt }: { clock: Clock; attempt: ex.Attempt }) {
   const s = left % 60;
   const low = left <= 300;
   return (
-    <span role="timer" aria-label={`${clock.label}: ${m} Minuten ${s} Sekunden übrig`}
+    <span role="timer" {...DE} aria-label={`${clock.label}: ${m} Minuten ${s} Sekunden übrig`}
       className={`inline-flex items-center gap-1.5 rounded-key border px-3 py-1.5 font-mono text-sm font-bold tabular-nums
       ${left === 0 ? 'border-red text-red-txt' : low ? 'border-transparent bg-key text-key-ink' : 'border-line text-dim'}`}
       title={`${clock.label} · ${clock.minutes} Minuten`}>
@@ -676,7 +680,7 @@ function Brief({ paper, mode }: { paper: ExamPaper; mode: ex.Mode }) {
   const board = paper.provider === 'telc' ? 'telc' : 'the Goethe-Institut';
   return (
     <div className="w-full">
-      <h2 className="display text-2xl sm:text-3xl mb-1">Vor der Prüfung</h2>
+      <h2 {...DE} className="display text-2xl sm:text-3xl mb-1">Vor der Prüfung</h2>
       <p className="text-dim text-xs mb-4 leading-relaxed">
         {mode === 'exam'
           ? `Prüfungsmodus: no feedback until you hand in, and each block locks when it runs out — `
@@ -684,7 +688,7 @@ function Brief({ paper, mode }: { paper: ExamPaper; mode: ex.Mode }) {
           : 'Übungsmodus: check each Teil when you finish it and read why each key is the key. The clock runs but nothing locks.'}
       </p>
 
-      <Card pad="md" tone="card" className="mb-4">
+      <Card {...DE} pad="md" tone="card" className="mb-4">
         <Kicker tone="accent" className="block mb-2">Der Ablauf</Kicker>
         <div className="space-y-1.5">
           {rows.map((b) => (
@@ -696,7 +700,7 @@ function Brief({ paper, mode }: { paper: ExamPaper; mode: ex.Mode }) {
           {silent.map((b) => (
             <div key={b.label} className="flex items-baseline gap-3 text-sm text-dim">
               <span className="font-mono tabular-nums w-16 flex-shrink-0"><s>{b.minutes} min</s></span>
-              <span className="flex-1 inline-flex items-center gap-1.5"><VolumeX size={13} aria-hidden /><s>{b.label}</s>, not set until an open voice can read it</span>
+              <span className="flex-1 inline-flex items-center gap-1.5"><VolumeX size={13} aria-hidden /><s>{b.label}</s><span lang="en">, not set until an open voice can read it</span></span>
             </div>
           ))}
           <div className="flex items-baseline gap-3 text-sm">
@@ -712,7 +716,7 @@ function Brief({ paper, mode }: { paper: ExamPaper; mode: ex.Mode }) {
       <div className="space-y-2 mb-4">
         {paper.briefing.map((b, i) => (
           <Card key={i} pad="sm" tone="card">
-            <p className="text-sm font-semibold mb-1">{b.q}</p>
+            <p {...DE} className="text-sm font-semibold mb-1">{b.q}</p>
             <p className="text-sm text-dim leading-relaxed"><Rich>{b.a}</Rich></p>
           </Card>
         ))}

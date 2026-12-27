@@ -22,7 +22,7 @@ const HOMOPHONES = [
   'die Stadt · statt · statt + G', 'der Mann · man', 'das Meer · mehr', 'die Wehr · wer',
   'bunt · der Bund', 'das Malen · mahlen · malen', 'faul · das Foul', 'die Leere · die Lehre',
   'der Wal · die Wahl', 'der Coup · die Kuh', 'das Rad · der Rat', 'die Waise · die Weise',
-  'der Tod · tot', 'der Code · der Kot', 'die Mine · die Miene', 'der Block · der Blog',
+  'der Tod · tot', 'der Stiel · der Stil', 'der Code · der Kot', 'die Mine · die Miene', 'der Block · der Blog',
   'die Waage · vage', 'die Leerstelle · die Lehrstelle', 'die Mathe · die Matte',
   // The verb and its own noun, once *Rad fahren* had its page's stress (2026-12-25).
   'Rad fahren · das Radfahren',

@@ -27,6 +27,7 @@ import { cardForTerm } from '../data/byTerm.ts';
 import Kicker from './ui/Kicker.tsx';
 import Button from './ui/Button.tsx';
 import type { Word } from '../types.ts';
+import './wortbau.css';
 
 /** The day's order, made once and shared by every Wortbau slot in the feed, so the
  *  second slot shows the next compound rather than the first one again. It holds

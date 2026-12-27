@@ -48,8 +48,10 @@ npm test             # Vitest over the pure logic
 npm run build
 ```
 
-CI runs, in this order: `npm run typecheck && npm test && npm run build && node
-scripts/budget.ts && npm run corpus:validate -- --strict`. Run a chain like this without
+CI runs, in this order: `npm run typecheck && npm run lint -- --quiet && npm test && npm
+run build && node scripts/budget.ts && npm run e2e && npm run corpus:validate -- --strict`.
+`npm run e2e` drives the main journeys over `dist/` in Chromium (`npx playwright install
+chromium` once). Run a chain like this without
 piping a step through `grep` or `tail`: the pipe's exit code hides the step's.
 
 After changing a story chapter or a film: `node scripts/course-index.ts --write`.

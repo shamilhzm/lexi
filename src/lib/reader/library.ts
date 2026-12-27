@@ -36,7 +36,7 @@ const MAX_LOG = 500;
 
 export function readingLog(): ReadEntry[] {
   const v = read<ReadEntry[]>(READING_KEY, []);
-  return Array.isArray(v) ? v : [];
+  return Array.isArray(v) ? v.filter((e) => typeof e?.id === 'string') : [];
 }
 export function isRead(id: string): boolean { return readingLog().some((e) => e.id === id); }
 export function markRead(e: Omit<ReadEntry, 'at'>) {
@@ -101,7 +101,7 @@ const MAX_JOURNAL = 200;
 
 export function journal(): JournalEntry[] {
   const v = read<JournalEntry[]>(JOURNAL_KEY, []);
-  return Array.isArray(v) ? v : [];
+  return Array.isArray(v) ? v.filter((e) => typeof e?.id === 'string') : [];
 }
 export function addJournal(e: Omit<JournalEntry, 'id' | 'at'>): JournalEntry {
   const entry: JournalEntry = { ...e, id: `j:${Date.now().toString(36)}`, at: Date.now() };

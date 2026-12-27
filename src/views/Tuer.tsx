@@ -45,9 +45,9 @@ export default function Tuer() {
   return (
     <div className="min-h-[100dvh] bg-bg text-txt flex flex-col"
       style={{ paddingTop: 'max(16px, env(safe-area-inset-top))', paddingBottom: 'max(16px, env(safe-area-inset-bottom))' }}>
-      <div className="w-full max-w-[520px] mx-auto px-4 flex-1 flex flex-col">
+      <main className="w-full max-w-[520px] mx-auto px-4 flex-1 flex flex-col">
         {app ? <Gate key={app.slug} app={app} /> : <Setup />}
-      </div>
+      </main>
     </div>
   );
 }
@@ -112,7 +112,7 @@ function Gate({ app }: { app: GateApp }) {
     return (
       <div className="flex-1 flex flex-col">
         <div className="mt-10 flex flex-col gap-2">
-          <Kicker>Türsteher</Kicker>
+          <Kicker><span lang="de" translate="no">Türsteher</span></Kicker>
           <h1 className="display text-3xl leading-tight">{app.name} is open for {PASS_MINUTES} minutes.</h1>
           <p className="text-dim text-sm">
             {n === 0
@@ -252,7 +252,7 @@ function Setup() {
   const day = useMemo(() => todayAtDoor(store), []);
   return (
     <div className="pb-10">
-      <Kicker className="mt-6 block">Türsteher · setup</Kicker>
+      <Kicker className="mt-6 block"><span lang="de" translate="no">Türsteher</span> · setup</Kicker>
       <h1 lang="de" translate="no" className="display text-4xl leading-tight mt-1">Der Türsteher</h1>
       <p className="text-dim mt-2">
         Open Reddit, Instagram or YouTube and Lexi asks three words first, then lets you in

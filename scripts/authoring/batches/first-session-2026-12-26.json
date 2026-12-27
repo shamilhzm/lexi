@@ -1,0 +1,36 @@
+[
+  {
+    "id": "voc:A1:auf",
+    "expect": {
+      "def": "finished; gone (food)"
+    },
+    "def": "In contact with the top of a surface, or moving onto it."
+  },
+  {
+    "id": "voc:A1:aus",
+    "expect": {
+      "def": "over; finished; done; up"
+    },
+    "def": "From the inside of something to the outside, or from a place of origin."
+  },
+  {
+    "id": "voc:A1:er",
+    "expect": {
+      "def": "a person or animal of male gender, a male"
+    },
+    "def": "The third-person pronoun for a male person, or for any masculine noun."
+  },
+  {
+    "id": "voc:A1:sein",
+    "expect": {
+      "en": "to be",
+      "ant": [
+        "mein",
+        "unser",
+        "dein"
+      ]
+    },
+    "ant": [],
+    "src": "mein, unser and dein are the other possessives, opposites of the pronoun sein (his), not of the verb this card teaches"
+  }
+]

@@ -30,7 +30,7 @@
 // It is written on grade and read only when something asks for history. Every
 // operation is fire-and-forget: a ledger failure must never break a session, so
 // errors are swallowed and the worst case is a merge that falls back to reps-wins.
-import { open, LEDGER_STORE } from './idb.ts';
+import { open, withDb, LEDGER_STORE } from './idb.ts';
 import type { Grade } from '../srs.ts';
 
 export interface ReviewEvent {
@@ -104,8 +104,7 @@ export function ledgerAvailable(): boolean {
 export function logReview(id: string, g: Grade, at = Date.now(), meta?: ReviewMeta): Promise<void> {
   return (async () => {
     try {
-      const db = await open();
-      await new Promise<void>((resolve, reject) => {
+      await withDb((db) => new Promise<void>((resolve, reject) => {
         const tx = db.transaction(LEDGER_STORE, 'readwrite');
         // Spread rather than assign the four fields: an undefined `r` must not be
         // stored as an explicit `undefined` key, because a reader distinguishing
@@ -114,7 +113,7 @@ export function logReview(id: string, g: Grade, at = Date.now(), meta?: ReviewMe
         tx.oncomplete = () => resolve();
         tx.onerror = () => reject(tx.error);
         tx.onabort = () => reject(tx.error ?? new Error('indexeddb-abort'));
-      });
+      }));
       available = true;
       if (++sinceCheck >= PRUNE_EVERY) { sinceCheck = 0; await prune(); }
     } catch { available = false; }
@@ -129,8 +128,7 @@ export function logReview(id: string, g: Grade, at = Date.now(), meta?: ReviewMe
 export function dropLastReview(id: string): Promise<void> {
   return (async () => {
     try {
-      const db = await open();
-      await new Promise<void>((resolve, reject) => {
+      await withDb((db) => new Promise<void>((resolve, reject) => {
         const tx = db.transaction(LEDGER_STORE, 'readwrite');
         // Reverse cursor: the first match walking backwards is the newest.
         const req = tx.objectStore(LEDGER_STORE).openCursor(null, 'prev');
@@ -143,7 +141,7 @@ export function dropLastReview(id: string): Promise<void> {
         req.onerror = () => reject(req.error);
         tx.onerror = () => reject(tx.error);
         tx.onabort = () => reject(tx.error ?? new Error('indexeddb-abort'));
-      });
+      }));
     } catch { /* a ledger that misses one deletion is still better than none */ }
   })();
 }
@@ -151,12 +149,11 @@ export function dropLastReview(id: string): Promise<void> {
 /** Every event, oldest first. Only for history views and (later) sync. */
 export async function loadLedger(): Promise<ReviewEvent[]> {
   try {
-    const db = await open();
-    return await new Promise<ReviewEvent[]>((resolve, reject) => {
+    return await withDb((db) => new Promise<ReviewEvent[]>((resolve, reject) => {
       const req = db.transaction(LEDGER_STORE, 'readonly').objectStore(LEDGER_STORE).getAll();
       req.onsuccess = () => resolve((req.result ?? []) as ReviewEvent[]);
       req.onerror = () => reject(req.error);
-    });
+    }));
   } catch { available = false; return []; }
 }
 
@@ -175,8 +172,7 @@ export async function replaceLedger(rows: unknown[]): Promise<boolean> {
     && typeof (r as ReviewEvent).g === 'number'
     && typeof (r as ReviewEvent).at === 'number');
   try {
-    const db = await open();
-    await new Promise<void>((resolve, reject) => {
+    await withDb((db) => new Promise<void>((resolve, reject) => {
       const tx = db.transaction(LEDGER_STORE, 'readwrite');
       const store = tx.objectStore(LEDGER_STORE);
       store.clear();
@@ -186,7 +182,7 @@ export async function replaceLedger(rows: unknown[]): Promise<boolean> {
       tx.oncomplete = () => resolve();
       tx.onerror = () => reject(tx.error);
       tx.onabort = () => reject(tx.error ?? new Error('indexeddb-abort'));
-    });
+    }));
     available = true;
     return true;
   } catch { available = false; return false; }

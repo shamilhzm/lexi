@@ -168,7 +168,7 @@ export default function TextGaps({ onStudy, onExit, seed }: {
                      focus:border-accent focus:outline-none"
           placeholder="Die Bundesregierung hat heute ein neues Gesetz beschlossen …"
         />
-        <div className="mt-3 flex items-center gap-2">
+        <div className="mt-3 flex flex-wrap items-center gap-2">
           <Button onClick={() => { setSubmitted(text); setSelected(null); }} disabled={!text.trim()}>
             Check it
           </Button>

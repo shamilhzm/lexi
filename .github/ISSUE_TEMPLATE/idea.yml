@@ -1,0 +1,31 @@
+name: An idea
+description: Something Lexi could do for a learner that it does not do today.
+title: "[idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Some ideas have been argued and declined on the record, such as grammar drills,
+        accounts, an AI chat and leagues. The list is in
+        [What won't be accepted](https://github.com/shamilhzm/lexi/blob/main/CONTRIBUTING.md#what-wont-be-accepted).
+        If yours is there and you see something the argument missed, say what.
+  - type: textarea
+    id: moment
+    attributes:
+      label: When did you need it?
+      description: The moment you were learning or reading, and what got in the way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+    validations:
+      required: true
+  - type: checkboxes
+    id: build
+    attributes:
+      label: Would you like to build it?
+      options:
+        - label: Yes, once we agree on the shape of it

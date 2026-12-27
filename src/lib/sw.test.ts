@@ -343,9 +343,29 @@ describe('the cache holds one build, and all of it', () => {
       '/assets/bricolage-grotesque-var-DihXLNYH.woff2', '/data/cards.pack.json', '/data/sectors.json', '/data/freq.json']) {
       expect(keys).toContain(`${ORIGIN}${f}`);
     }
-    // Lazy chunks are named but never fetched ahead, and a data URI names no file.
-    expect(sw.fetches).not.toContain(`${ORIGIN}/assets/Settings-zumihNS4.js`);
+    // Lazy chunks are named but never fetched ahead, but for the rooms the bar always
+    // shows (below), and a data URI names no file.
+    expect(sw.fetches).not.toContain(`${ORIGIN}/assets/ArticleLayer-D5ZsCXgN.js`);
     expect(sw.fetches.filter((u) => u.includes('%23'))).toEqual([]);
+  });
+
+  // A learner who installed Lexi, opened the feed and went offline met an error on
+  // Kurs, on Prüfung and on the page that holds their backup (2026-12-26).
+  it('install keeps the rooms the bar shows, with what they cannot run without, and not their contents', async () => {
+    const sw = load(server({
+      ...BUILD_2,
+      '/assets/index-NEWentry.js': 'const d=["assets/Kurs-NEWkurs1.js","assets/text-NEWtext1.js","assets/text-NEWtext1.css","assets/Exam-NEWexam1.js","assets/films-NEWfilms.js"];import("./Settings-zumihNS4.js")',
+      '/assets/Kurs-NEWkurs1.js': 'import{a}from"./index-NEWentry.js";import{t}from"./text-NEWtext1.js";const c=()=>import("./a1-CHAPTER1.js")',
+      '/assets/text-NEWtext1.js': 't', '/assets/text-NEWtext1.css': '.t{}',
+      '/assets/Exam-NEWexam1.js': 'x', '/assets/Settings-zumihNS4.js': 's',
+      '/assets/a1-CHAPTER1.js': 'chapter', '/assets/films-NEWfilms.js': 'films',
+    }));
+    await sw.install();
+    const keys = await sw.cache.keys();
+    for (const f of ['Kurs-NEWkurs1.js', 'text-NEWtext1.js', 'text-NEWtext1.css', 'Exam-NEWexam1.js', 'Settings-zumihNS4.js']) {
+      expect(keys).toContain(`${ORIGIN}/assets/${f}`);
+    }
+    for (const f of ['a1-CHAPTER1.js', 'films-NEWfilms.js']) expect(keys).not.toContain(`${ORIGIN}/assets/${f}`);
   });
 
   it('an extra that cannot be fetched never fails the install', async () => {

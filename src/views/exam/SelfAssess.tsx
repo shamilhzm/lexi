@@ -10,6 +10,8 @@
 //
 // The descriptors below are telc's published wording, quoted because a
 // paraphrase would change what is being assessed.
+import { DE } from '../../lib/german.ts';
+import { onRovingKeys, rovingTab } from '../../lib/roving.ts';
 import Card from '../../components/ui/Card.tsx';
 import Kicker from '../../components/ui/Kicker.tsx';
 import { BANDS, type Band } from '../../lib/exam.ts';
@@ -33,18 +35,18 @@ export function CriterionRow({ c, value, onPick }: {
 }) {
   return (
     <Card pad="sm">
-      <div className="flex items-baseline gap-2 mb-1">
+      <div {...DE} id={`crit-${c.key}`} className="flex items-baseline gap-2 mb-1">
         <Kicker tone="accent">Kriterium {c.n}</Kicker>
         <span className="text-sm font-bold">{c.title}</span>
       </div>
-      <p className="text-xs text-dim leading-relaxed mb-1">{c.judges}</p>
+      <p {...DE} className="text-xs text-dim leading-relaxed mb-1">{c.judges}</p>
       <p className="text-xs leading-relaxed mb-2.5">{c.hint}</p>
-      <div className="grid gap-1.5">
+      <div role="radiogroup" tabIndex={-1} {...DE} aria-labelledby={`crit-${c.key}`} onKeyDown={onRovingKeys} className="grid gap-1.5">
         {BANDS.map((b, i) => {
           const picked = value === b;
           return (
             <button
-              key={b} role="radio" aria-checked={picked} onClick={() => onPick(b)}
+              key={b} role="radio" aria-checked={picked} tabIndex={rovingTab(picked, value != null, i)} onClick={() => onPick(b)}
               className={`tap-44 w-full flex items-start gap-2.5 rounded-md border px-3 py-2 text-left text-sm
                 transition-colors ${picked ? 'border-accent bg-accent text-bg' : 'border-line bg-panel2 hover:border-accent'}`}
             >
