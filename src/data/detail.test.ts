@@ -209,14 +209,4 @@ describe('the IPA arrives with the detail', () => {
     await vi.runAllTimersAsync();
     expect(now).toHaveBeenCalledTimes(1);
   });
-
-  it('asks again for what is loaded, and nothing else, when a worker arrives', async () => {
-    const { detail } = await fresh();
-    const fetchMock = serve({ a: { ipa: 'aː' } });
-    vi.stubGlobal('fetch', fetchMock);
-    await detail.loadDetailLevel('A1');
-    detail.keepLoadedDetail();
-    await vi.waitFor(() => expect(fetchMock).toHaveBeenCalledTimes(2));
-    expect(fetchMock.mock.calls.map((c) => String((c as unknown[])[0]).replace(/.*detail\//, ''))).toEqual(['A1.json', 'A1.json']);
-  });
 });

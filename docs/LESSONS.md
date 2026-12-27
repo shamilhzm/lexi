@@ -3979,6 +3979,16 @@ note without a word. Nothing says it about the fourth, *die Hausaufgabe*; its pi
 let a parser report what it cannot use instead of dropping it. Then measure the voice as well as
 the word: `check.ts` lists the clips whose pitch is far from their speaker's own.
 
+## `load` does not wait for a script's own fetches *(added 2026-12-26)*
+
+**Believed:** work hung on `load` runs after the first screen has what it needs. The comment beside
+the inflection table said "after first paint and never before it".
+**True:** `load` waits for what the page names, not for what a script fetches. It fired as soon as
+the bundle had run, and the inflection table shared the connection with the cards the first word
+was waiting for.
+**Rule:** hang deferred work on the thing it must not delay (`afterFirstWord` in `main.tsx`), and
+read the network timeline before believing a comment about order.
+
 ## Two halves tested against each other's mock leave the join untested *(added 2026-12-26)*
 
 **Believed:** the write guard made losing a grade structurally impossible. The store's tests

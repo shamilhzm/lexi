@@ -11,6 +11,44 @@ it is already built.
 
 ---
 
+### 2026-12-26 · A faster first word, and every tab offline
+
+**Why.** The owner asked for Lexi to be made the best it can be. This pass measured the
+production build, and read what a learner keeps through an update, a backup and a restore.
+
+**Backup and restore.** When storage would not open at launch and has opened since, the page holds
+only what was done after that. A backup saved then was a fragment recorded as a backup, and a
+restore went where the next launch did not look. Both now ask for a reload first and change nothing.
+
+**Clearing the cache.** *Update now* deleted the dictionary and the recordings a learner had
+downloaded, while Settings went on saying they were there. It now forgets the shell and the boot
+files only. *Reload without the cache*, offered when a launch fails, first checks that the server
+answers: offline, it deleted the only copy of the app.
+
+**The first word.** The three boot files are named in the page, so they load beside the bundle.
+The inflection table and the worker wait for the first word. They waited for `load`, which fires
+while the cards are still arriving.
+
+| `scripts/probe/launch.ts`, the two builds in turn, medians | before | after |
+|---|---|---|
+| first visit, slow 4G | 7,077 ms | 5,101 ms |
+| first visit, fast 4G | 1,863 ms | 1,443 ms |
+| launch, all cached | 906 ms | 828 ms |
+
+**Offline after one visit.** Kurs, Prüfung and Settings, which holds the backup, opened on an error.
+The worker now keeps those three screens on install, about 95 KB gzipped, unless the browser is saving data.
+This narrows a decision of 2026-12-14 (no lazy chunk is fetched ahead): what is *inside* them is still
+kept only when opened or asked for. Everything the first visit fetched is kept too (`lib/keepVisit.ts`),
+and a page that has never been on the device says so.
+
+**Checked** in Chromium, with a deploy between two launches: the schedule, the saved words and the
+downloads all came through. Not on an iPhone.
+
+Board: the Registrar, the Lead Engineer, the DPO, the Site Reliability Lead, the Security Officer
+(the CSP hash moved with the splash script) and the UX Writer.
+
+---
+
 ### 2026-12-26 · Five ways a grade could be lost, and a browser in CI
 
 **Why.** The owner asked for the riskiest code and the untested journeys to be hardened. The

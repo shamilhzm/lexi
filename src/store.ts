@@ -2479,8 +2479,18 @@ export function exportData(extra: { ledger?: ReviewEvent[] } = {}): string {
   });
 }
 
+/** **The history is on this device and not on this screen** *(2026-12-26)*. IndexedDB
+ *  would not open at launch and does now, so this page holds only what was done since.
+ *  A backup taken here would be that and nothing more, and recorded as taken; a restore
+ *  would go to localStorage, under a history the next launch reads first. A reload is
+ *  all either needs. */
+async function refuseHalfLoaded(why: string): Promise<void> {
+  if (localOnly && await idbReady()) throw new Error(`Your progress hasn’t finished loading, so ${why}. Reload Lexi and try again.`);
+}
+
 /** The backup a learner saves: everything `exportData` carries, plus the ledger. */
 export async function exportBackup(): Promise<string> {
+  await refuseHalfLoaded('there’s nothing safe to save yet');
   return exportData({ ledger: await loadLedger() });
 }
 
@@ -2505,6 +2515,7 @@ function parseBackup(json: string): any {
 
 export async function importData(json: string): Promise<void> {
   const d = parseBackup(json);
+  await refuseHalfLoaded('nothing was changed');
   // Drop any debounced write still in flight. It would fire after these writes
   // land and overwrite the restored cards with the in-memory ones we are
   // replacing — the caller reloads the app, so `live` is about to be discarded.

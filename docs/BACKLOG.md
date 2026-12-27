@@ -69,6 +69,8 @@
 >    would refuse (A2 run, 4); near-twin examples; a topic's words across days (Die Welt heute, 5);
 >    false friends and compounds (web first, 4); the German Commons miner.
 > 8. **The iPhone.** Nothing on this branch was seen on the simulator, and neither was PR 8. · S · 📱
+>    With them, from 2026-12-26: install it, close it after one visit, and open every tab in
+>    flight mode.
 > 9. **The owner's, and what is blocked:** the two lists under *Triage*, unchanged.
 >
 > ---
@@ -949,7 +951,7 @@
 > **App:**
 > 6. **Owner:** **The preposition drill in the scheduler.** It is asked for, never woven. Whether
 >    `eligibleModes` should carry it for governed cards is a VISION change, not a patch.
-> 7. ~~**Lazy chunks are not pre-cached**~~ Closed 2026-12-14, answered by design: the offline pack (Settings, *Use Lexi offline*) holds every lazy screen and the dictionary on purpose, and the worker keeps what a learner opened across a deploy (2026-11-30). Pre-caching every chunk would charge every learner for rooms they never open.; the offline pack is the only way to hold all
+> 7. ~~**Lazy chunks are not pre-cached**~~ Closed 2026-12-14, answered by design: the offline pack (Settings, *Use Lexi offline*) holds every lazy screen and the dictionary on purpose, and the worker keeps what a learner opened across a deploy (2026-11-30). Pre-caching every chunk would charge every learner for rooms they never open. *Narrowed 2026-12-26: Kurs, Prüfung and Settings are kept on install (about 95 KB), because the bar shows them and they opened on an error offline; their contents are still not.*; the offline pack is the only way to hold all
 >    of the app. The entry is 280 KB gzipped — motion ~45, the id map 18.
 > 8. ~~The owner's Claude chat export could not be read.~~ Read 2026-11-14; see the
 >    section above.
