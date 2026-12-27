@@ -412,11 +412,11 @@ function assignment(): Plan {
       dealt.add(w.id);
     });
   }
+  const ledIn = new Map([...lead].map(([id, ws]) => [id, new Set(ws.map((w) => w.id))]));
   for (const w of pool) {
     const to = home.get(w.id);
     if (!to) continue;
-    const named = lead.get(to)!;
-    if (named.some((x) => x.id === w.id)) continue;
+    if (ledIn.get(to)!.has(w.id)) continue;
     const a = homed.get(to) ?? [];
     a.push(w);
     homed.set(to, a);

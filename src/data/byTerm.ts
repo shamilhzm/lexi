@@ -22,7 +22,9 @@ export function cardByTerm(term: string): Word | undefined {
       if (!byTerm.has(k)) byTerm.set(k, w);
     }
     for (const w of WORDS) {
-      const k = w.term.replace(/^(der|die|das)\s+/i, '').toLowerCase();
+      const bare = w.term.replace(/^(der|die|das)\s+/i, '');
+      if (bare === w.term) continue; // no article: the first pass has it
+      const k = bare.toLowerCase();
       if (!byTerm.has(k)) byTerm.set(k, w);
     }
     byTermFor = WORDS;

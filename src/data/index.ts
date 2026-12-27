@@ -14,7 +14,7 @@
 // still the file every script reads, and it is the fallback in `loadCards`.
 import type { Word, SectorMeta, CEFR } from '../types.ts';
 import { setKnownVerbs } from '../lib/conjugate.ts';
-import { primeFreq, decodeFreq } from '../lib/freq.ts';
+import { primeFreq, rankMap } from '../lib/freq.ts';
 import { unpackCards } from './pack.ts';
 
 export let WORDS: Word[] = [];
@@ -167,7 +167,7 @@ export async function initData(): Promise<void> {
       .then((r) => (r.ok ? (r.json() as Promise<unknown>) : null))
       .catch(() => null),
   ]);
-  const ranks = freq == null ? {} : decodeFreq(freq, words.map((w) => w.id));
+  const ranks = freq == null ? {} : rankMap(freq, words.map((w) => w.id));
   if (!ranks) console.warn('freq.json does not match cards.json; words keep corpus order within a level');
   primeFreq(ranks ?? {});
 

@@ -53,6 +53,8 @@ describe('the two folds', () => {
   it('agree on everything but the umlaut', () => {
     expect(fold('Straße')).toBe(foldDigraph('Straße'));
     expect(fold('Übung')).toBe('ubung');
+    // The quick path for plain letters must not keep what the Unicode passes drop.
+    expect(['a^b`c', 'Woh\u00adnung', 'Ma\u0308dchen', 'Café', 'CO₂', 'ẞ'].map(fold)).toEqual(['abc', 'wohnung', 'madchen', 'cafe', 'co2', 'ss']);
     expect(foldDigraph('Übung')).toBe('uebung');
   });
 });
