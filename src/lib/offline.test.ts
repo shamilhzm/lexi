@@ -41,8 +41,8 @@ describe('offline pack — the list is the shipped data, not a memory of it', ()
       .map((m) => relative(SRC, resolve(SRC, dirname(f), m[1])));
     const packed = new Set(importsOf('lib/offline.ts'));
     // Fetched at boot (main.tsx; the feed imports data/detail.ts itself), or a page for
-    // setting up a shortcut that needs iOS.
-    const BOOT = ['data/detail.ts', 'store.ts', 'lib/build.ts', 'lib/keepVisit.ts', 'lib/inflections.ts', 'lib/shell.ts', 'views/Tuer.tsx'];
+    // setting up a shortcut that needs iOS. main.tsx asks for the reactions and Gans right after the first word.
+    const BOOT = ['data/detail.ts', 'store.ts', 'lib/build.ts', 'lib/keepVisit.ts', 'lib/inflections.ts', 'lib/shell.ts', 'lively.css', 'components/GansWalk.tsx', 'views/Tuer.tsx'];
     // These load a file a level or a paper; the pack calls them rather than their files.
     const VIA = ['data/stories/load.ts', 'data/uebungen/load.ts', 'lib/exam.ts'];
     for (const v of VIA) expect(packed.has(v), v).toBe(true);
