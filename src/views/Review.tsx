@@ -15,6 +15,7 @@ import { ArrowLeft, Check, X, Undo2, SkipForward, Flag, Share2, ClipboardList } 
 import { shareProgress } from '../lib/sharecard.ts';
 import { review, restoreCard, cardOf, levels, statusOf, streak, logMiss, logAttempt, checkMilestones, checkCompletions, flagCard, isFlagged, placementLevel, totals, type MissDetail, lastGapDays, longestStreak, buildBriefing, studiedToday, introducedToday, planGoal, levelUp, goal, reviewLog } from '../store.ts';
 import { haptic, fmt } from '../lib/ui.ts';
+import { playTone, wakeSound } from '../lib/sound.ts';
 import { buildMixedSession, loadSession, saveSession, withRetry, secondShowingsAhead, easiestAhead, broughtForward, estimateMinutes, SESSION_CEILING, type SessionItem } from '../session.ts';
 import { loadDetailFor, detailLoadedFor } from '../data/detail.ts';
 import { loadTransfer } from '../lib/transfer.ts';
@@ -351,7 +352,7 @@ export default function Review({ target, onDone, onPick, onKurs, onPlan, onMore,
   const shownAt = useRef(0);
   useEffect(() => { shownAt.current = performance.now(); }, [item?.srsId, i]);
   const settled = () => performance.now() - shownAt.current >= GRADE_SETTLE_MS;
-  const flip = useCallback(() => { shownAt.current = performance.now(); setFlipped((f) => !f); }, []);
+  const flip = useCallback(() => { wakeSound(); shownAt.current = performance.now(); setFlipped((f) => !f); }, []);
 
   // **The answers are never left behind the tab bar** *(2026-10-14)*. The stage
   // shrinks the card to fit, but a drill's four answer keys cannot shrink, and at a
@@ -428,6 +429,8 @@ export default function Review({ target, onDone, onPick, onKurs, onPlan, onMore,
       history.current[history.current.length - 1].retryAt = again.at;
     }
     haptic(g === Rating.Again ? 'wrong' : 'grade');
+    // The bell for a word recalled, the tick for one just met, nothing for a miss (sound.ts).
+    if (g !== Rating.Again) playTone(wasNew ? 'met' : 'right');
     setDone((d) => d + 1);
     setNewLearned((n) => n + dNew);
     setRetrieved((r) => r + dRetr);
@@ -731,7 +734,7 @@ export default function Review({ target, onDone, onPick, onKurs, onPlan, onMore,
               <ModeItem key={item.srsId} mode={item.type} word={card} forms={inflections()?.[card.id]} onGrade={gradeDrill} />
             </div>
           ) : (<>
-          <SwipeCard key={item.srsId} onFlip={flip} onSwipe={(knew) => grade(knew ? Rating.Good : Rating.Again, 'swipe')} labelledBy={`card-hw-${item.srsId}`} behind={Math.min(2, queue.length - i - 1)}>
+          <SwipeCard key={item.srsId} onFlip={flip} onSwipe={(knew) => grade(knew ? Rating.Good : Rating.Again, 'swipe')} onThrow={wakeSound} labelledBy={`card-hw-${item.srsId}`} behind={Math.min(2, queue.length - i - 1)}>
             <div className={`flip-inner ${flipped ? 'is-flipped' : ''}`}>
               {/* FRONT — the prompt: word + German context, no translation to spoil
                   the test. Except on first sight: a card the learner has never met
