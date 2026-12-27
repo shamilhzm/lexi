@@ -1,6 +1,7 @@
 // A tiny bar of German special characters that insert at the caret of a text
 // input/textarea. Helps on keyboards without easy umlaut access.
 import type { RefObject } from 'react';
+import { DE } from '../lib/german.ts';
 
 const CHARS = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'];
 
@@ -24,10 +25,10 @@ export default function UmlautBar({ targetRef, value, onChange }: {
     });
   };
   return (
-    <div className="flex flex-wrap gap-1.5">
+    <div className="flex flex-wrap gap-1.5" role="group" aria-label="German letters" {...DE}>
       {CHARS.map((ch) => (
         <button key={ch} type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => insert(ch)}
-          className="w-9 h-8 rounded-md bg-panel2 border border-line text-base text-dim hover:text-accent hover:border-accent transition-colors">
+          className="tap-44 w-9 h-8 rounded-md bg-panel2 border border-line text-base text-dim hover:text-accent hover:border-accent transition-colors">
           {ch}
         </button>
       ))}

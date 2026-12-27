@@ -38,7 +38,7 @@ const OPEN_TIMEOUT_MS = 2000;
 
 export function open(): Promise<IDBDatabase> {
   if (dbp) return dbp;
-  dbp = new Promise<IDBDatabase>((resolve, reject) => {
+  const mine = new Promise<IDBDatabase>((resolve, reject) => {
     if (typeof indexedDB === 'undefined') { reject(new Error('no-indexeddb')); return; }
     // Never let the timer outlive the request, and never let a late event
     // resolve a promise the timeout already rejected.
@@ -63,7 +63,16 @@ export function open(): Promise<IDBDatabase> {
         db.createObjectStore(LEDGER_STORE, { autoIncrement: true });
       }
     };
-    req.onsuccess = () => done(() => resolve(req.result));
+    req.onsuccess = () => {
+      const db = req.result;
+      // The browser can close a connection under a running page: iOS does it to a
+      // web app that was in the background. Forget it, so the next call reopens.
+      db.onclose = () => { if (dbp === mine) dbp = null; };
+      // Another tab wants a newer version. Holding on would leave it blocked.
+      db.onversionchange = () => { db.close(); if (dbp === mine) dbp = null; };
+      if (settled) { db.close(); return; } // opened after the timeout gave up on it
+      done(() => resolve(db));
+    };
     req.onerror = () => done(() => reject(req.error ?? new Error('indexeddb-error')));
     // Another tab is holding an older version open. It may close in a moment, so
     // this is not resolved immediately — but the timeout above now bounds it.
@@ -72,8 +81,32 @@ export function open(): Promise<IDBDatabase> {
   // A failed open must not be memoised as a permanently broken database: the tab
   // holding the old version may close, and the next read should try again rather
   // than fall back to localStorage for the life of the page.
-  dbp.catch(() => { dbp = null; });
-  return dbp;
+  dbp = mine;
+  mine.catch(() => { if (dbp === mine) dbp = null; });
+  return mine;
+}
+
+/** `InvalidStateError`: the connection was already closed when a transaction was
+ *  asked for. `UnknownError`: what WebKit reports for "Connection to Indexed
+ *  Database server lost", usually before any `close` event. */
+const connectionLost = (err: unknown) =>
+  err instanceof Error && (err.name === 'InvalidStateError' || err.name === 'UnknownError');
+
+/** Run one transaction, and once more on a new connection if the old one is dead.
+ *
+ *  **The connection is memoised for the life of the page, and it can die first.**
+ *  Every transaction after that threw, so every grade until the next reload stayed
+ *  in memory and was lost with the page (2026-12-26). Retrying is safe because a
+ *  transaction that failed wrote nothing. */
+export async function withDb<T>(run: (db: IDBDatabase) => Promise<T>): Promise<T> {
+  const p = open();
+  const db = await p;
+  try { return await run(db); } catch (err) {
+    if (!connectionLost(err)) throw err;
+    if (dbp === p) dbp = null;
+    try { db.close(); } catch { /* already closed */ }
+    return run(await open());
+  }
 }
 
 /** Close the connection and forget it, so the next call reopens.
@@ -97,18 +130,21 @@ export async function closeDb(): Promise<void> {
  *  later. Writing through `idbSet` from then on would put that near-empty map on
  *  top of it, so the store writes to localStorage only for the rest of the page. */
 export async function idbReady(): Promise<boolean> {
-  try { await open(); return true; } catch { return false; }
+  // A read, not only an open: a database that opens and cannot be read would load as
+  // an empty history, and the first grades would be written over the real one.
+  try { await withDb((db) => read(db, 'ready')); return true; } catch { return false; }
 }
+
+const read = <T>(db: IDBDatabase, key: string) => new Promise<T | undefined>((resolve, reject) => {
+  const req = db.transaction(STORE, 'readonly').objectStore(STORE).get(key);
+  req.onsuccess = () => resolve(req.result as T | undefined);
+  req.onerror = () => reject(req.error);
+});
 
 /** Read a value. Falls back to localStorage if IndexedDB is unavailable. */
 export async function idbGet<T>(key: string): Promise<T | undefined> {
   try {
-    const db = await open();
-    return await new Promise<T | undefined>((resolve, reject) => {
-      const req = db.transaction(STORE, 'readonly').objectStore(STORE).get(key);
-      req.onsuccess = () => resolve(req.result as T | undefined);
-      req.onerror = () => reject(req.error);
-    });
+    return await withDb((db) => read<T>(db, key));
   } catch {
     const raw = localStorage.getItem(key);
     return raw == null ? undefined : (JSON.parse(raw) as T);
@@ -118,8 +154,7 @@ export async function idbGet<T>(key: string): Promise<T | undefined> {
 /** Write a value. Falls back to localStorage if IndexedDB is unavailable. */
 export async function idbSet(key: string, value: unknown): Promise<void> {
   try {
-    const db = await open();
-    await new Promise<void>((resolve, reject) => {
+    await withDb((db) => new Promise<void>((resolve, reject) => {
       const tx = db.transaction(STORE, 'readwrite');
       tx.objectStore(STORE).put(value, key);
       tx.oncomplete = () => resolve();
@@ -127,7 +162,7 @@ export async function idbSet(key: string, value: unknown): Promise<void> {
       // A failure at commit (how Chromium reports a full disk) fires only
       // `abort`; without this the promise never settled (2026-11-20).
       tx.onabort = () => reject(tx.error ?? new Error('indexeddb-abort'));
-    });
+    }));
   } catch {
     try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* quota */ }
   }
@@ -138,15 +173,14 @@ export async function idbSet(key: string, value: unknown): Promise<void> {
  *  cards failed, the settings did not) is worse than one that is refused, and
  *  `idbSet`'s quiet localStorage fallback left a dead copy of the cards there. */
 export async function idbSetMany(entries: [string, unknown][]): Promise<void> {
-  const db = await open();
-  await new Promise<void>((resolve, reject) => {
+  await withDb((db) => new Promise<void>((resolve, reject) => {
     const tx = db.transaction(STORE, 'readwrite');
     const os = tx.objectStore(STORE);
     for (const [k, v] of entries) os.put(v, k);
     tx.oncomplete = () => resolve();
     tx.onerror = () => reject(tx.error ?? new Error('indexeddb-error'));
     tx.onabort = () => reject(tx.error ?? new Error('indexeddb-abort'));
-  });
+  }));
 }
 
 /** Read, change and write one value inside a single readwrite transaction.
@@ -157,8 +191,7 @@ export async function idbSetMany(entries: [string, unknown][]): Promise<void> {
  *  stored, instead of its whole (possibly stale) copy (2026-11-20). Rejects on
  *  failure; there is no fallback, so the caller can keep its change and retry. */
 export async function idbUpdate<T>(key: string, change: (current: T | undefined) => T): Promise<void> {
-  const db = await open();
-  await new Promise<void>((resolve, reject) => {
+  await withDb((db) => new Promise<void>((resolve, reject) => {
     const tx = db.transaction(STORE, 'readwrite');
     const os = tx.objectStore(STORE);
     const req = os.get(key);
@@ -168,19 +201,18 @@ export async function idbUpdate<T>(key: string, change: (current: T | undefined)
     tx.oncomplete = () => resolve();
     tx.onerror = () => reject(tx.error ?? new Error('indexeddb-error'));
     tx.onabort = () => reject(tx.error ?? new Error('indexeddb-abort'));
-  });
+  }));
 }
 
 /** Delete a value (best-effort, both backends). */
 export async function idbDel(key: string): Promise<void> {
   try {
-    const db = await open();
-    await new Promise<void>((resolve) => {
+    await withDb((db) => new Promise<void>((resolve) => {
       const tx = db.transaction(STORE, 'readwrite');
       tx.objectStore(STORE).delete(key);
       tx.oncomplete = () => resolve();
       tx.onerror = () => resolve();
       tx.onabort = () => resolve();
-    });
+    }));
   } catch { /* ignore */ }
 }

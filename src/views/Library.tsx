@@ -65,7 +65,7 @@ export default function Library({ book, onBook, onBack }: {
   return (
     <div className="w-full max-w-[760px] mx-auto">
       <button onClick={onBack} className="tap-44 inline-flex items-center gap-1.5 text-sm text-dim hover:text-txt mt-[9px] mb-3">
-        <ArrowLeft size={16} /> Kurs
+        <ArrowLeft size={16} /> <span lang="de" translate="no">Kurs</span>
       </button>
       <h1 lang="de" translate="no" className="display text-3xl sm:text-4xl mb-1">Bibliothek</h1>
       <p className="text-dim text-sm max-w-[60ch] text-pretty">

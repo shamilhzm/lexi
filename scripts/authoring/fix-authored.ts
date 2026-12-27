@@ -77,9 +77,11 @@ interface IpaRow {
  *  judgement and needs no source, but a row that rewrites both does. */
 interface SenseRow {
   id: string;
-  expect: { en: string; syn?: string[] };
+  expect: { en: string; syn?: string[]; ant?: string[] };
   en?: string;
   syn?: string[];
+  /** Opposites, under the same guard and `src` rule as `syn` (2026-12-26). */
+  ant?: string[];
   src?: string;
 }
 
@@ -190,8 +192,13 @@ for (const row of rows) {
       refuse(row, 'expect.syn no longer matches the corpus');
       continue;
     }
+    if (row.ant && JSON.stringify(card.ant ?? []) !== JSON.stringify(row.expect.ant)) {
+      refuse(row, 'expect.ant no longer matches the corpus');
+      continue;
+    }
+    if (row.ant && !row.src?.trim()) { refuse(row, 'no source given for the opposites'); continue; }
     const nextEn = norm(row.en ?? '');
-    if (!nextEn && !row.syn) { pending++; continue; }
+    if (!nextEn && !row.syn && !row.ant) { pending++; continue; }
     if (row.syn && !row.src?.trim()) { refuse(row, 'no source given for the synonyms'); continue; }
     // The gloss is what the learner is graded against in recall mode, so it may
     // not be the definition verbatim — that would make the prompt its own answer.
@@ -201,6 +208,7 @@ for (const row of rows) {
     }
     if (nextEn) card.en = nextEn;
     if (row.syn) card.syn = row.syn;
+    if (row.ant) card.ant = row.ant;
     applied++;
     continue;
   }

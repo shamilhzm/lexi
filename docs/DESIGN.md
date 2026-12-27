@@ -1084,10 +1084,21 @@ small one. Rules it keeps, so a later change does not quietly turn it into decor
 
 ## 10. Accessibility
 
-Non-negotiable, and enforced by `eslint-plugin-jsx-a11y` (`npm run lint`):
+Non-negotiable. The target is WCAG 2.2 AA. `eslint-plugin-jsx-a11y` (`npm run lint`) checks
+what markup alone can show; the tests named below check the rest.
 
-- `lang="de"` on **every** German string. Without it a screen reader pronounces
-  the entire lexicon of a German app in an English voice.
+- `lang="de"` on **every** German string: spread `DE` from `lib/german.ts`, or `langOf(text)`
+  where a text may be either language. Without it a screen reader pronounces the entire
+  lexicon of a German app in an English voice. `german-tagged.test.ts` reads the JSX; German
+  that arrives in a variable is yours to tag.
+- Focus never falls to the top of the page. `lib/keepFocus.ts` places it when a control goes:
+  mark a next step with `data-focus-next`, and a part that should take focus itself with
+  `data-focus-scope`.
+- A letter or digit that acts without a modifier asks `singleKeysOn()` first.
+- A result is announced by a `role="status"` that was on the page before it.
+- A field's edge is `--color-field`, at 3:1 (`palette.test.ts`). `--color-line` only separates.
+- Text hidden because it does not fit is hidden from the eye, never with `display: none` when it
+  is a control's name.
 - No `maximum-scale` — pinch-zoom stays available (WCAG 1.4.4).
 - Icon-only controls carry a real name. `title` alone is not reliably announced
   and is invisible on touch.

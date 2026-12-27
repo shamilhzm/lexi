@@ -384,7 +384,7 @@ export default function BriefLayer({ onClose, back = 'Wörter' }: { onClose: () 
                   </button>
                 </div>
                 <p className="mt-6 text-2xs text-dim leading-relaxed max-w-[70ch]">
-                  Text from <a href={NEWS_PAGE} target="_blank" rel="noopener noreferrer" className="underline decoration-dotted hover:text-accent">Wikipedia, die freie Enzyklopädie</a>
+                  Text from <a href={NEWS_PAGE} target="_blank" rel="noopener noreferrer" className="underline decoration-dotted hover:text-accent"><span lang="de" translate="no">Wikipedia, die freie Enzyklopädie</span></a>
                   {' '}(<i lang="de" translate="no">In den Nachrichten</i> and the articles linked above, by their authors), under{' '}
                   <a href={LICENCE} target="_blank" rel="noopener noreferrer" className="underline decoration-dotted hover:text-accent">CC BY-SA 4.0</a>;
                   English names from Wikidata (CC0); an English opening, when you ask for one, from English Wikipedia under the

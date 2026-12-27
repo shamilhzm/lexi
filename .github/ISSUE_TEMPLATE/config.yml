@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: How to contribute
+    url: https://github.com/shamilhzm/lexi/blob/main/CONTRIBUTING.md
+    about: Setup, the four rules, and where to start with or without code.
+  - name: Run your own copy
+    url: https://github.com/shamilhzm/lexi/blob/main/docs/SELF-HOSTING.md
+    about: Building Lexi and serving it from your own host.

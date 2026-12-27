@@ -65,6 +65,17 @@ describe('exportData', () => {
     expect(store.region()).toBeNull();
   });
 
+  it('carries whether the single-key shortcuts are off (2026-12-26)', async () => {
+    const store = await import('./store.ts');
+    await store.hydrate();
+    expect(store.singleKeysOn()).toBe(true);
+    store.setSingleKeysOn(false);
+    expect(store.singleKeysOn()).toBe(false);
+    expect(JSON.parse(store.exportData()).settings['lexi.keys.v1']).toBe('0');
+    store.setSingleKeysOn(true);
+    expect(localStorage.getItem('lexi.keys.v1')).toBeNull();
+  });
+
   it('carries the reader’s state', async () => {
     // 'lexi.ai.v1' (provider and model) left the list with bring-your-own-key, 2026-10-04.
     for (const k of ['lexi.news.topics.v1', 'lexi.reading.v1', 'lexi.savedfrom.v1', 'lexi.journal.v1']) {

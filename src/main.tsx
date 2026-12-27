@@ -101,7 +101,7 @@ async function boot() {
 
 // Load the lexicon and hydrate the learner’s progress (IndexedDB) before first
 // paint, so the app renders with real data in one shot.
-boot()
+const booted = boot()
   .catch((err) => {
     console.error('Failed to load lexicon', err);
     // Tokens, not hex. The old literals (#e6edf3 on #8b97a7) were written for the
@@ -109,7 +109,7 @@ boot()
     // app has used since 2026-08-26 — the one screen that has to be legible.
     //
     // The second button is for a cache that is itself the problem: it clears the
-    // worker and Cache Storage (`updateNow`) and never touches progress.
+    // worker and Cache Storage (`resetCaches`) and never touches progress.
     const btn = { marginTop: 12, padding: '10px 18px', borderRadius: 999, fontWeight: 700, cursor: 'pointer', font: 'inherit' } as const;
     root.render(
       <div role="alert" style={{ display: 'grid', placeItems: 'center', alignContent: 'center', gap: 4, height: '100dvh', padding: 24, textAlign: 'center', color: 'var(--color-txt)', fontFamily: 'var(--font-sans)' }}>
@@ -119,7 +119,10 @@ boot()
           style={{ ...btn, border: 0, background: 'var(--color-accent)', color: 'var(--color-bg)' }}>
           Reload
         </button>
-        <button onClick={() => { void import('./lib/build.ts').then((m) => m.updateNow()); }}
+        <button onClick={() => {
+          void import('./lib/build.ts').then((m) => m.resetCaches())
+            .then((ok) => { if (!ok) alert('Lexi can’t be reached, so nothing was cleared. Connect and try again.'); });
+        }}
           style={{ ...btn, border: '1px solid var(--color-line)', background: 'transparent', color: 'var(--color-txt)' }}>
           Reload without the cache
         </button>
@@ -142,15 +145,23 @@ window.addEventListener('vite:preloadError', (event) => {
   location.reload();
 });
 
+/** Run something once the first word is up, or the boot has said it can't be.
+ *
+ *  **`load` is not that moment** *(2026-12-26)*. A fetch made by a script does not hold
+ *  `load` back, so it fired as soon as the bundle had run, with the cards still on their
+ *  way, and everything waiting on it shared the connection with them. The inflection
+ *  table alone is over half the size of the cards. */
+const afterFirstWord = (fn: () => void) => { void booted.then(() => setTimeout(fn, 0)); };
+
 // Register the service worker for offline use (production only).
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
-  // The first visit's detail was fetched before this worker existed (data/detail.ts).
+  // What the first visit fetched before this worker existed (lib/keepVisit.ts). Asked
+  // twice, for what was still on its way the first time.
   if (!navigator.serviceWorker.controller) {
-    navigator.serviceWorker.addEventListener('controllerchange', () => {
-      void import('./data/detail.ts').then((m) => m.keepLoadedDetail());
-    }, { once: true });
+    const keep = () => { void import('./lib/keepVisit.ts').then((m) => m.keepVisit()); };
+    navigator.serviceWorker.addEventListener('controllerchange', () => { keep(); setTimeout(keep, 5000); }, { once: true });
   }
-  window.addEventListener('load', () => {
+  afterFirstWord(() => {
     navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => {});
   });
 }
@@ -175,12 +186,6 @@ if (typeof window !== 'undefined' && import.meta.env.PROD) {
 
 // The attested inflection table, after first paint and never before it.
 //
-// Nothing on the feed uses the matcher, so this is 370 KB the common session
-// does not have to wait for; the matcher rebuilds itself when it lands. Fired on
-// `load` rather than immediately for the same reason the service worker is —
-// whatever is still fetching for the first screen should finish first.
-if (typeof window !== 'undefined') {
-  const kick = () => { void import('./lib/inflections.ts').then((m) => m.loadInflections()); };
-  if (document.readyState === 'complete') kick();
-  else window.addEventListener('load', kick, { once: true });
-}
+// Nothing on the feed uses the matcher, so the common session does not have to wait
+// for this; the matcher rebuilds itself when it lands.
+afterFirstWord(() => { void import('./lib/inflections.ts').then((m) => m.loadInflections()); });

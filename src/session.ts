@@ -236,6 +236,20 @@ export function loadSession(target: Target): { items: SessionItem[]; position: n
   return { items, position: stored.i };
 }
 
+/** The first session's name, which is also its key in the resume slot. */
+export const FIRST_SESSION = 'First session';
+
+/** The first session, if it was left part-way today, or null.
+ *
+ *  *(2026-12-26)* A phone that reclaimed the app four words in brought a newcomer back to
+ *  another queue of new words, headed "You're caught up", and the four never came round
+ *  again that day. The queue was stored all along; nothing asked for it. */
+export function interruptedFirstSession(): Target | null {
+  const target = { kind: 'custom' as const, name: FIRST_SESSION, ids: [] as string[] };
+  const s = loadSession(target);
+  return s && { ...target, ids: [...new Set(s.items.map((it) => it.word.id))] };
+}
+
 // ---- fitting a session to real minutes ------------------------------------
 // "Quick 5" was the right idea at the wrong unit: nobody has five cards spare,
 // they have four minutes. A queue length is only a proxy for a duration, and a bad
@@ -403,7 +417,11 @@ export function buildMixedSession(target: Target, teachOnly = false): SessionIte
     ? new Set(wordsFor({ kind: 'all', name: 'All sectors' }).map((w) => w.id))
     : new Set(wordsFor(target).map((w) => w.id));
   let orphanBudget = MAX_ORPHANS;
-  for (const rawId of dueGymIds()) {
+  // **Longest owed first** *(2026-12-26)*. More drills come due than a session has room
+  // for, and these were taken in the order the cards were first met, so the same ones
+  // were passed over every day and some waited for months (`session-habit.test.ts`).
+  const owed = dueGymIds().map((id) => ({ id, due: new Date(cardOf(id)!.due).getTime() })).sort((a, b) => a.due - b.due);
+  for (const { id: rawId } of owed) {
     if (orphanBudget <= 0) break;
     const parts = rawId.split(':');
     const mode = parts[1] as Mode;
@@ -533,6 +551,18 @@ export function withRetry(queue: SessionItem[], i: number, grade: Grade, wasNew:
   const at = Math.min(i + 1 + RETRY_GAP, queue.length);
   const again: SessionItem = { type: 'flip', word: item.word, srsId: item.srsId, reason: { kind: 'retry', missed } };
   return { items: [...queue.slice(0, at), again, ...queue.slice(at)], at };
+}
+
+/** Second showings still to be added if the rest of the queue goes well: one for each
+ *  word ahead that is new, within `MAX_RETRIES`.
+ *
+ *  The counter adds them from the first card *(2026-12-26)*. It read 1 / 10, then 2 / 11,
+ *  then 3 / 12: every right answer moved the end one card further off. */
+export function secondShowingsAhead(queue: SessionItem[], i: number, isNew: (srsId: string) => boolean): number {
+  const room = MAX_RETRIES - queue.filter((it) => it.reason.kind === 'retry').length;
+  const ahead = queue.filter((it, k) => k >= i && it.type === 'flip' && it.reason.kind !== 'retry' && isNew(it.srsId)
+    && !queue.slice(k + 1).some((later) => later.type === 'flip' && later.srsId === it.srsId));
+  return Math.max(0, Math.min(room, ahead.length));
 }
 
 /** The most items a session will put in front of somebody who did not ask for a

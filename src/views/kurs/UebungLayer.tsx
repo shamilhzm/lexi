@@ -130,7 +130,7 @@ export default function UebungLayer({ sheet, title, level, back, onClose, onLess
       {answer
         ? <Button block onClick={next}>{at + 1 < queue.length || !answer.ok || (round === 1 && right < n) ? 'Weiter' : 'Ergebnis'} <ArrowRight size={16} /></Button>
         : it?.kind !== 'wahl' && (
-          <Button block onClick={check} aria-disabled={!ready || undefined} className={ready ? '' : 'opacity-40'}>Prüfen</Button>
+          <Button block onClick={check} aria-disabled={!ready || undefined} className={ready ? '' : 'opacity-40'}><span lang="de" translate="no">Prüfen</span></Button>
         )}
     </div>
   );

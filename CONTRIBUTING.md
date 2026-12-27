@@ -4,13 +4,40 @@ Lexi is MIT-licensed and built in the open. This file is the door: what the proj
 trying to be, what it deliberately won't build, and the four rules that keep a
 local-first learning app from quietly corrupting somebody's year of work.
 
-Read [`docs/VISION.md`](docs/VISION.md) first. It will save you building something that
-gets declined for reasons that were settled months ago. Then
-[`docs/BOARD.md`](docs/BOARD.md) tells you which seats review a change like yours
-(the Registrar for learner data, the Head of German for anything that shows German, and
-so on), and [`docs/ROLES.md`](docs/ROLES.md) lists the questions each seat asks.
+## Contents
+
+- [Where to start](#where-to-start)
+- [Getting set up](#getting-set-up)
+- [The four rules](#the-four-rules)
+- [Before you open a pull request](#before-you-open-a-pull-request)
+- [What makes a good change here](#what-makes-a-good-change-here)
+- [What won't be accepted](#what-wont-be-accepted)
+- [Reporting a problem with a card](#reporting-a-problem-with-a-card)
+- [Licence](#licence)
+
+## Where to start
+
+- **You are learning German.** Report a card that looks wrong, or a word Lexi did not
+  have. It needs no code, and it is the most useful help there is.
+- **You speak German well.** Read a chapter of the course's story, or listen to a level's
+  recordings, and say what sounds wrong. Both are waiting for a fluent reader.
+- **You write code.** Take an issue labelled
+  [good first issue](https://github.com/shamilhzm/lexi/labels/good%20first%20issue) and
+  comment on it, so that two people don't do the same work. For anything larger, open an
+  issue before you build it.
+
+You don't have to read all of `docs/`. Before a small fix, read this page. Before a
+feature, read [What won't be accepted](#what-wont-be-accepted) and the part of
+[`docs/VISION.md`](docs/VISION.md) it touches: it will save you building something that was
+declined for reasons already settled. [`docs/BACKLOG.md`](docs/BACKLOG.md) opens with what
+is left to do. [`docs/BOARD.md`](docs/BOARD.md) and [`docs/ROLES.md`](docs/ROLES.md) are how
+the maintainer reviews a change; you don't need to follow them, but the seat for your files
+lists the questions your change will be asked.
 
 ## Getting set up
+
+You need Git and Node 22.18 or newer (`nvm use` picks it up): older versions can't run the
+TypeScript scripts directly. Fork the repository, clone your fork, then:
 
 ```bash
 npm install && npm run dev
@@ -18,7 +45,18 @@ npm install && npm run dev
 
 The app opens at `http://localhost:5173/lexi/`. There is no backend, no API key, no
 account and no seed step — the corpus is static JSON in `public/data/` and the app
-fetches it at boot.
+fetches it at boot. macOS, Linux and Windows under WSL all work; only `npm run mac` needs
+a Mac.
+
+**To see the app as somebody who has used it for months,** add `?seed=b1` to the address:
+`http://localhost:5173/lexi/?seed=b1#/`. The other states are in `src/lib/devseed.ts`. A
+seed replaces the progress stored at that address, so don't use it where you study.
+
+**Some corpus commands need more than a clone.** Those that read word lists stop and ask
+for `npm run corpus:fetch`, a download of about 1.6 GB. `authoring:new` needs to reach
+de.wiktionary.org. Nothing in the app, its tests or `corpus:validate` needs either.
+
+To run your own copy for other people, see [`docs/SELF-HOSTING.md`](docs/SELF-HOSTING.md).
 
 ## The four rules
 
@@ -58,11 +96,16 @@ npm test && npm run typecheck && npm run lint
 If you touched the corpus or anything under `scripts/`:
 
 ```bash
-npm run corpus:validate && npm run corpus:selftest
+npm run corpus:validate -- --strict
 ```
 
-All of it should be green. `corpus:selftest` runs offline against fixtures, so it works
-without network access.
+All of it should be green, and none of it needs the network. Lint prints warnings that were
+there before you; it fails only on errors. CI runs the same checks, then builds the app and
+measures what a phone would download.
+
+For anything a learner can see, say which device and browser you looked at and add a
+screenshot. A phone matters most. If you don't have one to hand, say so, and it will be
+checked before the merge. Merging to `main` puts a change live, so the maintainer merges.
 
 ## What makes a good change here
 
@@ -122,6 +165,7 @@ id (e.g. `voc:A1:die Sprache`), shown under *Where this came from* on the card.
 ## Licence
 
 By contributing you agree that your code contributions are licensed under the MIT
-licence in [`LICENSE`](LICENSE). Corpus contributions must be compatible with the terms
-recorded in [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md), and any new source must be added there
+licence in [`LICENSE`](LICENSE), and your corpus contributions under CC BY-SA 4.0, the
+licence the corpus already carries ([`LICENSE-DATA.md`](LICENSE-DATA.md)). Anything you
+bring from elsewhere must be compatible with the terms recorded in [`ATTRIBUTIONS.md`](ATTRIBUTIONS.md), and any new source must be added there
 with its licence and citation before the data it produces can ship.

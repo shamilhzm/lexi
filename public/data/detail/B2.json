@@ -224,6 +224,21 @@
       }
     ]
   },
+  "voc:B2:abladen": {
+    "ipa": "ˈapˌlaːdn̩",
+    "ex": [
+      {
+        "de": "Die Männer laden die Möbel vom Wagen ab.",
+        "en": "The men are unloading the furniture from the van.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Hier darf man keinen Müll abladen.",
+        "en": "You're not allowed to dump rubbish here.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:ablenken": {
     "ipa": "ˈapˌlɛŋkən",
     "def": "to divert; to distract",
@@ -570,6 +585,21 @@
       }
     ]
   },
+  "voc:B2:addieren": {
+    "ipa": "aˈdiːʁən",
+    "ex": [
+      {
+        "de": "Addieren Sie die beiden Zahlen.",
+        "en": "Add the two numbers.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wenn man alles addiert, kommt man auf hundert Euro.",
+        "en": "If you add everything up, you get to a hundred euros.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:adoptieren": {
     "ipa": "adɔpˈtiːʁən",
     "ex": [
@@ -596,6 +626,21 @@
       {
         "de": "Viele afghanische Familien leben in Köln.",
         "en": "Many Afghan families live in Cologne.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:ahnungslos": {
+    "ipa": "ˈaːnʊŋsloːs",
+    "ex": [
+      {
+        "de": "Er war ahnungslos und öffnete die Tür.",
+        "en": "He was unsuspecting and opened the door.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die ahnungslosen Touristen zahlten den doppelten Preis.",
+        "en": "The unsuspecting tourists paid double the price.",
         "lvl": "B2"
       }
     ]
@@ -886,6 +931,21 @@
       {
         "de": "Zweifel sind nicht angebracht.",
         "en": "There's no room for doubt.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:angehören": {
+    "ipa": "ˈanɡəˌhøːʁən",
+    "ex": [
+      {
+        "de": "Sie gehört keiner Partei an.",
+        "en": "She doesn't belong to any party.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er hat dem Verein zwanzig Jahre angehört.",
+        "en": "He belonged to the club for twenty years.",
         "lvl": "B2"
       }
     ]
@@ -1412,6 +1472,21 @@
       }
     ]
   },
+  "voc:B2:aufblasen": {
+    "ipa": "ˈaʊ̯fˌblaːzn̩",
+    "ex": [
+      {
+        "de": "Wir müssen noch die Luftballons aufblasen.",
+        "en": "We still have to blow up the balloons.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Kannst du die Luftmatratze aufblasen?",
+        "en": "Can you blow up the air mattress?",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:aufbrechen": {
     "ipa": "ˈaʊ̯fˌbʁɛçn̩",
     "ex": [
@@ -1423,6 +1498,21 @@
       {
         "de": "Die Diebe haben das Auto aufgebrochen.",
         "en": "The thieves broke into the car.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:aufdringlich": {
+    "ipa": "ˈaʊ̯fˌdʁɪŋlɪç",
+    "ex": [
+      {
+        "de": "Der Verkäufer war mir zu aufdringlich.",
+        "en": "The salesman was too pushy for me.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie trägt ein aufdringliches Parfüm.",
+        "en": "She wears an overpowering perfume.",
         "lvl": "B2"
       }
     ]
@@ -1535,6 +1625,21 @@
       }
     ]
   },
+  "voc:B2:aufmuntern": {
+    "ipa": "ˈaʊ̯fˌmʊntɐn",
+    "ex": [
+      {
+        "de": "Ich wollte dich nur ein bisschen aufmuntern.",
+        "en": "I only wanted to cheer you up a bit.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ihre Nachricht munterte mich auf.",
+        "en": "Her message cheered me up.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:aufregen": {
     "ipa": "ˈaʊ̯fˌʁeːɡn̩",
     "def": "to excite; to upset; to get upset, to get worked up about something",
@@ -1547,6 +1652,21 @@
       {
         "de": "Solche Kommentare können mich wirklich aufregen.",
         "en": "Comments like that can really annoy me.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:aufsammeln": {
+    "ipa": "ˈaʊ̯fˌzaml̩n",
+    "ex": [
+      {
+        "de": "Sammle bitte die Papiere vom Boden auf.",
+        "en": "Please pick up the papers from the floor.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Fest haben wir den Müll aufgesammelt.",
+        "en": "After the party we picked up the rubbish.",
         "lvl": "B2"
       }
     ]
@@ -1669,6 +1789,21 @@
       {
         "de": "Das Team hat den Vertrag sorgfältig ausgearbeitet.",
         "en": "The team drafted the contract carefully.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:ausatmen": {
+    "ipa": "ˈaʊ̯sˌʔaːtmən",
+    "ex": [
+      {
+        "de": "Sie atmet langsam aus.",
+        "en": "She breathes out slowly.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bitte tief einatmen und wieder ausatmen!",
+        "en": "Please breathe in deeply and breathe out again!",
         "lvl": "B2"
       }
     ]
@@ -2086,6 +2221,21 @@
       }
     ]
   },
+  "voc:B2:ausschütten": {
+    "ipa": "ˈaʊ̯sˌʃʏtn̩",
+    "ex": [
+      {
+        "de": "Sie schüttete das kalte Wasser aus.",
+        "en": "She poured out the cold water.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ich habe ihr mein Herz ausgeschüttet.",
+        "en": "I poured out my heart to her.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:aussortieren": {
     "ipa": "ˈaʊ̯szɔʁˌtiːʁən",
     "ex": [
@@ -2340,6 +2490,21 @@
       {
         "de": "Er wird es bedauern.",
         "en": "He's going to regret this.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:bedecken": {
+    "ipa": "bəˈdɛkn̩",
+    "ex": [
+      {
+        "de": "Dicke Wolken bedecken den Himmel.",
+        "en": "Thick clouds cover the sky.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Boden war mit Blättern bedeckt.",
+        "en": "The ground was covered with leaves.",
         "lvl": "B2"
       }
     ]
@@ -3049,6 +3214,21 @@
       }
     ]
   },
+  "voc:B2:bestreichen": {
+    "ipa": "bəˈʃtʁaɪ̯çn̩",
+    "ex": [
+      {
+        "de": "Bestreichen Sie das Brot mit Butter.",
+        "en": "Spread the bread with butter.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Teig wird mit Eigelb bestrichen.",
+        "en": "The dough is brushed with egg yolk.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:betonen": {
     "ipa": "bəˈtoːnən",
     "def": "to emphasize; to stress",
@@ -3598,6 +3778,21 @@
       }
     ]
   },
+  "voc:B2:bummeln": {
+    "ipa": "ˈbʊml̩n",
+    "ex": [
+      {
+        "de": "Am Samstag bummeln wir gern durch die Stadt.",
+        "en": "On Saturdays we like strolling through town.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Bummel nicht so, wir kommen zu spät!",
+        "en": "Don't dawdle like that, we'll be late!",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:bundesweit": {
     "ipa": "ˈbʊndəsˌvaɪ̯t",
     "def": "Across the whole country.",
@@ -3731,6 +3926,21 @@
       {
         "de": "Die Fabrik leitete giftige Abwässer in den Fluss.",
         "en": "The factory discharged toxic effluent into the river.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Akkordeon": {
+    "ipa": "aˈkɔʁdeˌɔn",
+    "ex": [
+      {
+        "de": "Auf dem Fest spielte ein Mann Akkordeon.",
+        "en": "A man played the accordion at the party.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Akkordeon gehörte meinem Großvater.",
+        "en": "The accordion belonged to my grandfather.",
         "lvl": "B2"
       }
     ]
@@ -3980,6 +4190,21 @@
       }
     ]
   },
+  "voc:B2:das Asthma": {
+    "ipa": "ˈastma",
+    "ex": [
+      {
+        "de": "Mein Bruder hat seit seiner Kindheit Asthma.",
+        "en": "My brother has had asthma since childhood.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wegen ihres Asthmas trägt sie immer ein Spray bei sich.",
+        "en": "Because of her asthma she always carries a spray with her.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Atomkraftwerk": {
     "ipa": "aˈtoːmkʁaftˌvɛʁk",
     "ex": [
@@ -4112,6 +4337,21 @@
       {
         "de": "Sie legt im Garten ein neues Beet an.",
         "en": "She is laying out a new flower bed in the garden.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Begräbnis": {
+    "ipa": "bəˈɡʁɛːpnɪs",
+    "ex": [
+      {
+        "de": "Zum Begräbnis kam das ganze Dorf.",
+        "en": "The whole village came to the funeral.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach dem Begräbnis trafen wir uns im Gasthaus.",
+        "en": "After the funeral we met at the inn.",
         "lvl": "B2"
       }
     ]
@@ -4268,6 +4508,21 @@
       }
     ]
   },
+  "voc:B2:das Cello": {
+    "ipa": "ˈt͡ʃɛlo",
+    "ex": [
+      {
+        "de": "Sie spielt seit zehn Jahren Cello.",
+        "en": "She has been playing the cello for ten years.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Cello steht in der Ecke des Zimmers.",
+        "en": "The cello is in the corner of the room.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Cover": {
     "ipa": "ˈkavɐ",
     "ex": [
@@ -4391,6 +4646,36 @@
       }
     ]
   },
+  "voc:B2:das Einhorn": {
+    "ipa": "ˈaɪ̯nˌhɔʁn",
+    "ex": [
+      {
+        "de": "Das Mädchen malt ein Einhorn mit bunter Mähne.",
+        "en": "The girl is painting a unicorn with a colourful mane.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Einhörner gibt es nur im Märchen.",
+        "en": "Unicorns only exist in fairy tales.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Einmaleins": {
+    "ipa": "ˌaɪ̯nmaːlˈʔaɪ̯ns",
+    "ex": [
+      {
+        "de": "Die Kinder lernen das kleine Einmaleins.",
+        "en": "The children are learning their times tables.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Einmaleins muss man auswendig können.",
+        "en": "You have to know your times tables by heart.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Element": {
     "ipa": "eləˈmɛnt",
     "ex": [
@@ -4466,6 +4751,21 @@
       }
     ]
   },
+  "voc:B2:das Fohlen": {
+    "ipa": "ˈfoːlən",
+    "ex": [
+      {
+        "de": "Das Fohlen steht schon nach einer Stunde auf.",
+        "en": "The foal is on its feet after only an hour.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Frühling kommen die Fohlen zur Welt.",
+        "en": "The foals are born in spring.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Format": {
     "ipa": "fɔʁˈmaːt",
     "def": "The size or shape of something; also a person's calibre or a media format.",
@@ -4508,6 +4808,21 @@
       {
         "de": "Das Gaspedal ist rechts, die Bremse in der Mitte.",
         "en": "The accelerator is on the right, the brake in the middle.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Geländer": {
+    "ipa": "ɡəˈlɛndɐ",
+    "ex": [
+      {
+        "de": "Halt dich bitte am Geländer fest!",
+        "en": "Please hold on to the railing!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Balkon hat ein Geländer aus Metall.",
+        "en": "The balcony has a metal railing.",
         "lvl": "B2"
       }
     ]
@@ -5066,6 +5381,21 @@
       }
     ]
   },
+  "voc:B2:das Insulin": {
+    "ipa": "ɪnzuˈliːn",
+    "ex": [
+      {
+        "de": "Er spritzt sich vor dem Essen Insulin.",
+        "en": "He injects himself with insulin before meals.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Insulin muss im Kühlschrank liegen.",
+        "en": "The insulin has to be kept in the fridge.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Jugendamt": {
     "ipa": "ˈjuːɡn̩tˌʔamt",
     "ex": [
@@ -5112,6 +5442,21 @@
       }
     ]
   },
+  "voc:B2:das Kanu": {
+    "ipa": "ˈkaːnu",
+    "ex": [
+      {
+        "de": "Wir fahren mit dem Kanu den Fluss hinunter.",
+        "en": "We go down the river by canoe.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In jedes Kanu passen drei Personen.",
+        "en": "Each canoe holds three people.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Kapital": {
     "ipa": "kapiˈtaːl",
     "ex": [
@@ -5153,6 +5498,21 @@
       {
         "de": "Sie bringt viel Know-how aus dem Bankwesen mit.",
         "en": "She brings a lot of know-how from banking.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Koffein": {
+    "ipa": "kɔfeˈiːn",
+    "ex": [
+      {
+        "de": "Grüner Tee enthält auch Koffein.",
+        "en": "Green tea contains caffeine too.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ohne Koffein komme ich morgens nicht in Gang.",
+        "en": "I can't get going in the morning without caffeine.",
         "lvl": "B2"
       }
     ]
@@ -5355,6 +5715,21 @@
       {
         "de": "Das Label steht für nachhaltige Mode.",
         "en": "The label stands for sustainable fashion.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Labyrinth": {
+    "ipa": "labyˈʁɪnt",
+    "ex": [
+      {
+        "de": "Im Labyrinth haben wir uns völlig verlaufen.",
+        "en": "We got completely lost in the maze.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Altstadt ist ein Labyrinth aus engen Gassen.",
+        "en": "The old town is a labyrinth of narrow lanes.",
         "lvl": "B2"
       }
     ]
@@ -5767,6 +6142,21 @@
       }
     ]
   },
+  "voc:B2:das Nilpferd": {
+    "ipa": "ˈniːlˌp͡feːɐ̯t",
+    "ex": [
+      {
+        "de": "Das Nilpferd liegt den ganzen Tag im Wasser.",
+        "en": "The hippopotamus lies in the water all day.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nilpferde sehen gemütlich aus, sind aber gefährlich.",
+        "en": "Hippos look easy-going but are dangerous.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Nudelholz": {
     "ipa": "ˈnuːdl̩ˌhɔlt͡s",
     "ex": [
@@ -5793,6 +6183,21 @@
       {
         "de": "Er hat sich als Spender für Organe registriert.",
         "en": "He has registered as an organ donor.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Partizip": {
+    "ipa": "paʁtiˈt͡siːp",
+    "ex": [
+      {
+        "de": "Das Partizip von „gehen“ ist „gegangen“.",
+        "en": "The participle of \"gehen\" is \"gegangen\".",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Perfekt steht das Partizip am Ende des Satzes.",
+        "en": "In the perfect tense the participle comes at the end of the sentence.",
         "lvl": "B2"
       }
     ]
@@ -6310,6 +6715,21 @@
       }
     ]
   },
+  "voc:B2:das Stroh": {
+    "ipa": "ʃtʁoː",
+    "ex": [
+      {
+        "de": "Die Kühe liegen auf frischem Stroh.",
+        "en": "The cows are lying on fresh straw.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Hut ist aus Stroh.",
+        "en": "The hat is made of straw.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:das Stromnetz": {
     "ipa": "ˈʃtʁoːmˌnɛt͡s",
     "ex": [
@@ -6382,6 +6802,21 @@
       {
         "de": "Im Testspiel probiert der Trainer junge Spieler aus.",
         "en": "The coach tries out young players in the friendly.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:das Tomatenmark": {
+    "ipa": "toˈmaːtn̩ˌmaʁk",
+    "ex": [
+      {
+        "de": "Geben Sie zwei Löffel Tomatenmark in den Topf.",
+        "en": "Put two spoonfuls of tomato purée in the pot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit etwas Tomatenmark wird die Soße kräftiger.",
+        "en": "A little tomato purée gives the sauce more body.",
         "lvl": "B2"
       }
     ]
@@ -7256,6 +7691,21 @@
       }
     ]
   },
+  "voc:B2:der Adapter": {
+    "ipa": "aˈdaptɐ",
+    "ex": [
+      {
+        "de": "Für die Steckdosen in England brauchst du einen Adapter.",
+        "en": "You need an adapter for the sockets in England.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Adapter passt nicht zu meinem Laptop.",
+        "en": "The adapter doesn't fit my laptop.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Administrator": {
     "ipa": "ˌatminɪsˈtʁaːtoːɐ̯",
     "ex": [
@@ -7297,6 +7747,36 @@
       {
         "de": "Der Spieler hat einen neuen Agenten.",
         "en": "The player has a new agent.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Akademiker": {
+    "ipa": "akaˈdeːmɪkɐ",
+    "ex": [
+      {
+        "de": "Viele Akademiker finden nach dem Studium schnell eine Stelle.",
+        "en": "Many graduates find a job quickly after their studies.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er ist der erste Akademiker in der Familie.",
+        "en": "He is the first graduate in the family.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Akkusativ": {
+    "ipa": "ˈakuzaˌtiːf",
+    "ex": [
+      {
+        "de": "Nach dieser Präposition steht immer der Akkusativ.",
+        "en": "This preposition is always followed by the accusative.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das direkte Objekt steht im Akkusativ.",
+        "en": "The direct object is in the accusative.",
         "lvl": "B2"
       }
     ]
@@ -7371,6 +7851,21 @@
         "de": "„Insbesondere beruhen die meisten modernen Algorithmen auf mathematischen Strukturen.“",
         "en": "„In particular, most modern algorithms are based on mathematical structures.“",
         "lvl": "C1"
+      }
+    ]
+  },
+  "voc:B2:der Alkoholiker": {
+    "ipa": "alkoˈhoːlɪkɐ",
+    "ex": [
+      {
+        "de": "Sein Vater war Alkoholiker.",
+        "en": "His father was an alcoholic.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Gruppe hilft Alkoholikern und ihren Familien.",
+        "en": "The group helps alcoholics and their families.",
+        "lvl": "B2"
       }
     ]
   },
@@ -8258,6 +8753,21 @@
       }
     ]
   },
+  "voc:B2:der Bettler": {
+    "ipa": "ˈbɛtlɐ",
+    "ex": [
+      {
+        "de": "Vor der Kirche sitzt ein Bettler.",
+        "en": "A beggar is sitting outside the church.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie gibt dem Bettler zwei Euro.",
+        "en": "She gives the beggar two euros.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Bewerber": {
     "ipa": "bəˈvɛʁbɐ",
     "def": "applicant (one who applies)",
@@ -9016,6 +9526,21 @@
       }
     ]
   },
+  "voc:B2:der Doppelpunkt": {
+    "ipa": "ˈdɔpl̩ˌpʊŋkt",
+    "ex": [
+      {
+        "de": "Nach dem Doppelpunkt folgt die Liste.",
+        "en": "The list follows after the colon.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vor der direkten Rede steht ein Doppelpunkt.",
+        "en": "There is a colon before direct speech.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Draht": {
     "ipa": "dʁaːt",
     "ex": [
@@ -9139,6 +9664,21 @@
       }
     ]
   },
+  "voc:B2:der Egoist": {
+    "ipa": "eɡoˈɪst",
+    "ex": [
+      {
+        "de": "Du denkst nur an dich, du Egoist!",
+        "en": "You only think of yourself, you selfish thing!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit einem Egoisten kann man schwer zusammenleben.",
+        "en": "It's hard to live with an egoist.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Eifer": {
     "ipa": "ˈaɪ̯fɐ",
     "ex": [
@@ -9258,6 +9798,21 @@
       {
         "de": "In der Klasse galt sie als Einzelgängerin, er als Einzelgänger.",
         "en": "In class she was seen as a loner, and so was he.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Ekel": {
+    "ipa": "ˈeːkl̩",
+    "ex": [
+      {
+        "de": "Vor Spinnen empfindet sie Ekel.",
+        "en": "She feels disgust at spiders.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er verzog vor Ekel das Gesicht.",
+        "en": "He pulled a face in disgust.",
         "lvl": "B2"
       }
     ]
@@ -9981,6 +10536,21 @@
       }
     ]
   },
+  "voc:B2:der Gitarrist": {
+    "ipa": "ɡitaˈʁɪst",
+    "ex": [
+      {
+        "de": "Der Gitarrist spielt ein langes Solo.",
+        "en": "The guitarist is playing a long solo.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Unsere Band sucht einen neuen Gitarristen.",
+        "en": "Our band is looking for a new guitarist.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Gletscher": {
     "ipa": "ˈɡlɛt͡ʃɐ",
     "ex": [
@@ -10253,6 +10823,21 @@
       }
     ]
   },
+  "voc:B2:der Hengst": {
+    "ipa": "hɛŋst",
+    "ex": [
+      {
+        "de": "Der schwarze Hengst lässt niemanden reiten.",
+        "en": "The black stallion lets no one ride him.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Hengste sind oft schwerer zu führen als Stuten.",
+        "en": "Stallions are often harder to handle than mares.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Hering": {
     "ipa": "ˈheːʁɪŋ",
     "ex": [
@@ -10295,6 +10880,21 @@
       {
         "de": "Er starb an einem Herzschlag.",
         "en": "He died of a heart attack.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Heuschnupfen": {
+    "ipa": "ˈhɔɪ̯ˌʃnʊp͡fn̩",
+    "ex": [
+      {
+        "de": "Im Frühling plagt mich der Heuschnupfen.",
+        "en": "Hay fever bothers me in spring.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wegen meines Heuschnupfens tränen mir die Augen.",
+        "en": "My eyes are watering because of my hay fever.",
         "lvl": "B2"
       }
     ]
@@ -10694,6 +11294,21 @@
       }
     ]
   },
+  "voc:B2:der Kies": {
+    "ipa": "kiːs",
+    "ex": [
+      {
+        "de": "Der Weg zum Haus ist mit Kies bedeckt.",
+        "en": "The path to the house is covered with gravel.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Unter seinen Schuhen knirschte der Kies.",
+        "en": "The gravel crunched under his shoes.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Klecks": {
     "ipa": "klɛks",
     "ex": [
@@ -10923,6 +11538,21 @@
       }
     ]
   },
+  "voc:B2:der Koriander": {
+    "ipa": "koˈʁi̯andɐ",
+    "ex": [
+      {
+        "de": "Manche Leute finden, dass Koriander nach Seife schmeckt.",
+        "en": "Some people think coriander tastes of soap.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Streuen Sie zum Schluss frischen Koriander über die Suppe.",
+        "en": "Finally, sprinkle fresh coriander over the soup.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Korkenzieher": {
     "ipa": "ˈkɔʁkn̩ˌt͡siːɐ",
     "ex": [
@@ -10949,6 +11579,21 @@
       {
         "de": "Die Preise für Kraftstoff sind gestiegen.",
         "en": "Fuel prices have risen.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Krampf": {
+    "ipa": "kʁamp͡f",
+    "ex": [
+      {
+        "de": "Nachts habe ich oft einen Krampf im Bein.",
+        "en": "I often get a cramp in my leg at night.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Beim Schwimmen bekam er plötzlich Krämpfe.",
+        "en": "He suddenly got cramps while swimming.",
         "lvl": "B2"
       }
     ]
@@ -11133,6 +11778,21 @@
       {
         "de": "Wie viele Landkreise gibt es in Florida?",
         "en": "How many counties are there in Florida?",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Langweiler": {
+    "ipa": "ˈlaŋˌvaɪ̯lɐ",
+    "ex": [
+      {
+        "de": "Auf der Party saß ich neben einem Langweiler.",
+        "en": "At the party I sat next to a bore.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Seine Freunde halten ihn für einen Langweiler.",
+        "en": "His friends think he's a bore.",
         "lvl": "B2"
       }
     ]
@@ -11358,6 +12018,36 @@
       {
         "de": "Die Pakete werden mit dem Lieferwagen gebracht.",
         "en": "The parcels are brought by delivery van.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Linkshänder": {
+    "ipa": "ˈlɪŋksˌhɛndɐ",
+    "ex": [
+      {
+        "de": "Als Linkshänder brauche ich eine andere Schere.",
+        "en": "As a left-hander I need different scissors.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Etwa jeder zehnte Mensch ist Linkshänder.",
+        "en": "About one person in ten is left-handed.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Locher": {
+    "ipa": "ˈlɔxɐ",
+    "ex": [
+      {
+        "de": "Kann ich mal deinen Locher haben?",
+        "en": "Can I borrow your hole punch?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Locher schafft nur zehn Blätter auf einmal.",
+        "en": "The hole punch can only manage ten sheets at a time.",
         "lvl": "B2"
       }
     ]
@@ -11908,6 +12598,21 @@
       }
     ]
   },
+  "voc:B2:der Nominativ": {
+    "ipa": "ˈnoːminaˌtiːf",
+    "ex": [
+      {
+        "de": "Das Subjekt steht im Nominativ.",
+        "en": "The subject is in the nominative.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Wörterbuch findet man das Nomen im Nominativ.",
+        "en": "In the dictionary you find the noun in the nominative.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Notar": {
     "ipa": "noˈtaːɐ̯",
     "ex": [
@@ -12015,6 +12720,21 @@
       }
     ]
   },
+  "voc:B2:der Orthopäde": {
+    "ipa": "ɔʁtoˈpɛːdə",
+    "ex": [
+      {
+        "de": "Wegen meiner Knieschmerzen gehe ich zum Orthopäden.",
+        "en": "I'm going to the orthopaedic specialist because of my knee pain.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Orthopäde hat mir Einlagen verschrieben.",
+        "en": "The orthopaedic specialist prescribed me insoles.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Palästinenser": {
     "ipa": "palɛstiˈnɛnzɐ",
     "ex": [
@@ -12071,6 +12791,21 @@
       {
         "de": "Ich bin ein echter Pechvogel, bei mir geht alles schief.",
         "en": "I'm really unlucky, everything goes wrong for me.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Pelz": {
+    "ipa": "pɛlt͡s",
+    "ex": [
+      {
+        "de": "Der Fuchs hat im Winter einen dicken Pelz.",
+        "en": "The fox has thick fur in winter.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie trägt aus Überzeugung keinen Pelz.",
+        "en": "She doesn't wear fur, on principle.",
         "lvl": "B2"
       }
     ]
@@ -12424,6 +13159,21 @@
       }
     ]
   },
+  "voc:B2:der Rassist": {
+    "ipa": "ʁaˈsɪst",
+    "ex": [
+      {
+        "de": "Nur ein Rassist würde so etwas sagen.",
+        "en": "Only a racist would say something like that.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Fans stellten sich gegen die Rassisten.",
+        "en": "The fans stood up to the racists.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Ratgeber": {
     "ipa": "ˈʁaːtˌɡeːbɐ",
     "ex": [
@@ -12526,6 +13276,21 @@
       {
         "de": "Am Reformationstag erinnert man an Martin Luther.",
         "en": "On Reformation Day people remember Martin Luther.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Refrain": {
+    "ipa": "ʁəˈfʁɛ̃ː",
+    "ex": [
+      {
+        "de": "Beim Refrain singen alle mit.",
+        "en": "Everyone sings along with the chorus.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Den Refrain des Liedes kann ich auswendig.",
+        "en": "I know the chorus of the song by heart.",
         "lvl": "B2"
       }
     ]
@@ -13110,6 +13875,21 @@
       }
     ]
   },
+  "voc:B2:der Schaum": {
+    "ipa": "ʃaʊ̯m",
+    "ex": [
+      {
+        "de": "Auf dem Bier ist zu viel Schaum.",
+        "en": "There is too much froth on the beer.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Kind spielt mit dem Schaum in der Badewanne.",
+        "en": "The child is playing with the foam in the bath.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Scheck": {
     "ipa": "ʃɛk",
     "ex": [
@@ -13245,6 +14025,36 @@
       }
     ]
   },
+  "voc:B2:der Schleim": {
+    "ipa": "ʃlaɪ̯m",
+    "ex": [
+      {
+        "de": "Beim Husten löst sich der Schleim.",
+        "en": "Coughing loosens the mucus.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Schnecke hinterlässt eine Spur aus Schleim.",
+        "en": "The snail leaves a trail of slime.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Schlitz": {
+    "ipa": "ʃlɪt͡s",
+    "ex": [
+      {
+        "de": "Stecken Sie die Karte in den Schlitz.",
+        "en": "Put the card in the slot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Rock hat an der Seite einen langen Schlitz.",
+        "en": "The skirt has a long slit at the side.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Schlosser": {
     "ipa": "ˈʃlɔsɐ",
     "ex": [
@@ -13256,6 +14066,21 @@
       {
         "de": "Er hat in der Fabrik Schlosser gelernt.",
         "en": "He trained as a fitter in the factory.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Schluckauf": {
+    "ipa": "ˈʃlʊkˌʔaʊ̯f",
+    "ex": [
+      {
+        "de": "Ich habe Schluckauf und kann kaum sprechen.",
+        "en": "I have hiccups and can hardly speak.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Gegen den Schluckauf trinkt sie ein Glas Wasser.",
+        "en": "She drinks a glass of water to get rid of the hiccups.",
         "lvl": "B2"
       }
     ]
@@ -13681,6 +14506,21 @@
       }
     ]
   },
+  "voc:B2:der Splitter": {
+    "ipa": "ˈʃplɪtɐ",
+    "ex": [
+      {
+        "de": "Ich habe einen Splitter im Finger.",
+        "en": "I have a splinter in my finger.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vorsicht, auf dem Boden liegen Splitter aus Glas!",
+        "en": "Careful, there are splinters of glass on the floor!",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Sponsor": {
     "ipa": "ˈʃpɔnzoːɐ̯",
     "ex": [
@@ -13896,6 +14736,21 @@
       }
     ]
   },
+  "voc:B2:der Stiel": {
+    "ipa": "ʃtiːl",
+    "ex": [
+      {
+        "de": "Der Stiel des Besens ist gebrochen.",
+        "en": "The handle of the broom is broken.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Halten Sie das Weinglas am Stiel.",
+        "en": "Hold the wine glass by the stem.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Stier": {
     "ipa": "ʃtiːɐ̯",
     "ex": [
@@ -14061,6 +14916,21 @@
       {
         "de": "Im Südwesten regnet es morgen.",
         "en": "It will rain in the south-west tomorrow.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Süßstoff": {
+    "ipa": "ˈsyːsˌʃtɔf",
+    "ex": [
+      {
+        "de": "Er trinkt seinen Kaffee mit Süßstoff.",
+        "en": "He drinks his coffee with sweetener.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In der Limonade ist Süßstoff statt Zucker.",
+        "en": "There is sweetener instead of sugar in the lemonade.",
         "lvl": "B2"
       }
     ]
@@ -14442,6 +15312,21 @@
       }
     ]
   },
+  "voc:B2:der Ultraschall": {
+    "ipa": "ˈʊltʁaʃal",
+    "ex": [
+      {
+        "de": "Im Ultraschall sieht man das Herz des Babys.",
+        "en": "You can see the baby's heart on the ultrasound.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Ärztin untersucht den Bauch mit Ultraschall.",
+        "en": "The doctor examines the abdomen with ultrasound.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Umbau": {
     "ipa": "ˈʊmbaʊ̯",
     "def": "Building work that alters an existing structure rather than replacing it.",
@@ -14485,6 +15370,21 @@
       {
         "de": "Im Umkreis des Doms ist alles teuer.",
         "en": "Everything around the cathedral is expensive.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Unfug": {
+    "ipa": "ˈʊnfuːk",
+    "ex": [
+      {
+        "de": "Macht keinen Unfug, während ich weg bin!",
+        "en": "Don't get up to any mischief while I'm away!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Was er da erzählt, ist völliger Unfug.",
+        "en": "What he's saying is complete nonsense.",
         "lvl": "B2"
       }
     ]
@@ -14870,6 +15770,21 @@
       }
     ]
   },
+  "voc:B2:der Walzer": {
+    "ipa": "ˈvalt͡sɐ",
+    "ex": [
+      {
+        "de": "Das Brautpaar tanzt einen Walzer.",
+        "en": "The bride and groom are dancing a waltz.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wiener Walzer sind auf der ganzen Welt bekannt.",
+        "en": "Viennese waltzes are known all over the world.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Wandel": {
     "ipa": "ˈvandl̩",
     "def": "transformation, change",
@@ -15045,6 +15960,21 @@
       }
     ]
   },
+  "voc:B2:der Wirsing": {
+    "ipa": "ˈvɪʁzɪŋ",
+    "ex": [
+      {
+        "de": "Im Winter koche ich gern Wirsing mit Speck.",
+        "en": "In winter I like to cook savoy cabbage with bacon.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Wirsing kommt direkt vom Bauernhof.",
+        "en": "The savoy cabbage comes straight from the farm.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Wirtschaftsminister": {
     "ipa": "ˈvɪʁtʃaft͡smiˌnɪstɐ",
     "ex": [
@@ -15121,6 +16051,21 @@
       }
     ]
   },
+  "voc:B2:der Zahnstocher": {
+    "ipa": "ˈt͡saːnˌʃtɔxɐ",
+    "ex": [
+      {
+        "de": "Haben Sie einen Zahnstocher für mich?",
+        "en": "Do you have a toothpick for me?",
+        "lvl": "B2"
+      },
+      {
+        "de": "In jeder Olive steckt ein Zahnstocher.",
+        "en": "There is a toothpick in every olive.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:der Zaun": {
     "ipa": "tsaʊ̯n",
     "def": "A barrier of wood or wire around a piece of land.",
@@ -15133,6 +16078,36 @@
       {
         "de": "Streiche den Zaun.",
         "en": "Paint the fence.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Zement": {
+    "ipa": "t͡seˈmɛnt",
+    "ex": [
+      {
+        "de": "Der Maurer mischt Zement mit Sand und Wasser.",
+        "en": "The bricklayer mixes cement with sand and water.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir brauchen noch zwei Säcke Zement.",
+        "en": "We need another two bags of cement.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Ziegel": {
+    "ipa": "ˈt͡siːɡl̩",
+    "ex": [
+      {
+        "de": "Der Sturm hat einige Ziegel vom Dach geweht.",
+        "en": "The storm blew some tiles off the roof.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das alte Haus ist aus roten Ziegeln gebaut.",
+        "en": "The old house is built of red bricks.",
         "lvl": "B2"
       }
     ]
@@ -15345,6 +16320,21 @@
       {
         "de": "Im Garten steht ein Zwerg aus Plastik.",
         "en": "There's a plastic gnome in the garden.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:der Zwieback": {
+    "ipa": "ˈt͡sviːbak",
+    "ex": [
+      {
+        "de": "Bei Bauchschmerzen esse ich nur Zwieback.",
+        "en": "When I have stomach ache I only eat rusks.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Zwieback liegt im Schrank neben dem Tee.",
+        "en": "The rusks are in the cupboard next to the tea.",
         "lvl": "B2"
       }
     ]
@@ -15594,6 +16584,21 @@
       }
     ]
   },
+  "voc:B2:desinfizieren": {
+    "ipa": "dɛsʔɪnfiˈt͡siːʁən",
+    "ex": [
+      {
+        "de": "Vor dem Besuch müssen Sie sich die Hände desinfizieren.",
+        "en": "You have to disinfect your hands before the visit.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Krankenschwester desinfiziert die Wunde.",
+        "en": "The nurse disinfects the wound.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:detailliert": {
     "ipa": "detaˈjiːɐ̯t",
     "ex": [
@@ -15838,6 +16843,36 @@
       {
         "de": "Seine Abwesenheit ist allen aufgefallen.",
         "en": "Everyone noticed his absence.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Achsel": {
+    "ipa": "ˈaksl̩",
+    "ex": [
+      {
+        "de": "Das Thermometer kommt unter die Achsel.",
+        "en": "The thermometer goes under the armpit.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie rasiert sich die Achseln.",
+        "en": "She shaves her armpits.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Adoption": {
+    "ipa": "adɔpˈt͡si̯oːn",
+    "ex": [
+      {
+        "de": "Die Adoption dauerte fast drei Jahre.",
+        "en": "The adoption took almost three years.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Paar hat sich für eine Adoption entschieden.",
+        "en": "The couple have decided to adopt.",
         "lvl": "B2"
       }
     ]
@@ -16276,6 +17311,21 @@
       {
         "de": "In der Arena finden Konzerte statt.",
         "en": "Concerts take place in the arena.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Arroganz": {
+    "ipa": "aʁoˈɡant͡s",
+    "ex": [
+      {
+        "de": "Seine Arroganz macht ihn unbeliebt.",
+        "en": "His arrogance makes him unpopular.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Viele halten ihre Schüchternheit für Arroganz.",
+        "en": "Many people mistake her shyness for arrogance.",
         "lvl": "B2"
       }
     ]
@@ -17524,6 +18574,21 @@
       }
     ]
   },
+  "voc:B2:die Delle": {
+    "ipa": "ˈdɛlə",
+    "ex": [
+      {
+        "de": "Das Auto hat eine Delle in der Tür.",
+        "en": "The car has a dent in the door.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wegen der kleinen Delle war der Kühlschrank billiger.",
+        "en": "The fridge was cheaper because of the small dent.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Demenz": {
     "ipa": "deˈmɛnt͡s",
     "ex": [
@@ -17860,6 +18925,21 @@
       {
         "de": "Der Tisch ist aus Eiche.",
         "en": "The table is made of oak.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Eidechse": {
+    "ipa": "ˈaɪ̯dɛksə",
+    "ex": [
+      {
+        "de": "Eine Eidechse liegt auf dem warmen Stein.",
+        "en": "A lizard is lying on the warm stone.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Eidechsen können ihren Schwanz verlieren.",
+        "en": "Lizards can lose their tails.",
         "lvl": "B2"
       }
     ]
@@ -18897,6 +19977,21 @@
       }
     ]
   },
+  "voc:B2:die Fußbodenheizung": {
+    "ipa": "ˈfuːsboːdn̩ˌhaɪ̯t͡sʊŋ",
+    "ex": [
+      {
+        "de": "Das neue Bad hat eine Fußbodenheizung.",
+        "en": "The new bathroom has underfloor heating.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Dank der Fußbodenheizung haben wir nie kalte Füße.",
+        "en": "Thanks to the underfloor heating we never have cold feet.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Fälschung": {
     "ipa": "ˈfɛlʃʊŋ",
     "def": "A copy made to pass as the genuine article.",
@@ -19087,6 +20182,21 @@
       }
     ]
   },
+  "voc:B2:die Geometrie": {
+    "ipa": "ɡeomeˈtʁiː",
+    "ex": [
+      {
+        "de": "In Geometrie lernen wir gerade den Kreis.",
+        "en": "In geometry we're just learning about the circle.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Für die Geometrie braucht man Lineal und Zirkel.",
+        "en": "You need a ruler and compasses for geometry.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Gepflogenheit": {
     "ipa": "ɡəˈpfloːɡn̩haɪ̯t",
     "def": "habit (action done on a regular basis)",
@@ -19161,6 +20271,21 @@
       {
         "de": "Die Gestik hat in anderen Kulturen oft eine andere Bedeutung.",
         "en": "Gestures often mean something different in other cultures.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Glatze": {
+    "ipa": "ˈɡlat͡sə",
+    "ex": [
+      {
+        "de": "Mein Opa hat eine Glatze.",
+        "en": "My grandpa is bald.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit Mütze sieht man seine Glatze nicht.",
+        "en": "With a hat on you can't see his bald head.",
         "lvl": "B2"
       }
     ]
@@ -19571,6 +20696,21 @@
       {
         "de": "Die Helligkeit blendete mich.",
         "en": "The brightness dazzled me.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Henne": {
+    "ipa": "ˈhɛnə",
+    "ex": [
+      {
+        "de": "Die Henne sitzt auf ihren Eiern.",
+        "en": "The hen is sitting on her eggs.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Unsere Hennen legen fast jeden Tag ein Ei.",
+        "en": "Our hens lay an egg almost every day.",
         "lvl": "B2"
       }
     ]
@@ -20082,6 +21222,21 @@
       }
     ]
   },
+  "voc:B2:die Kastanie": {
+    "ipa": "kasˈtaːni̯ə",
+    "ex": [
+      {
+        "de": "Im Herbst sammeln die Kinder Kastanien.",
+        "en": "In autumn the children collect chestnuts.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vor der Schule steht eine alte Kastanie.",
+        "en": "There is an old chestnut tree in front of the school.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Kiefer": {
     "ipa": "ˈkiːfɐ",
     "ex": [
@@ -20169,6 +21324,21 @@
       {
         "de": "Über den Lärm gab es viele Klagen.",
         "en": "There were many complaints about the noise.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Klarinette": {
+    "ipa": "klaʁiˈnɛtə",
+    "ex": [
+      {
+        "de": "Im Orchester spielt er Klarinette.",
+        "en": "He plays the clarinet in the orchestra.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Klarinette ist aus schwarzem Holz.",
+        "en": "The clarinet is made of black wood.",
         "lvl": "B2"
       }
     ]
@@ -20360,6 +21530,21 @@
       }
     ]
   },
+  "voc:B2:die Kralle": {
+    "ipa": "ˈkʁalə",
+    "ex": [
+      {
+        "de": "Die Katze zeigt ihre Krallen.",
+        "en": "The cat is showing its claws.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Adler hält die Maus mit einer Kralle fest.",
+        "en": "The eagle holds the mouse with one claw.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Krankenversicherung": {
     "ipa": "ˈkʁaŋkn̩fɛɐ̯ˌzɪçəʁʊŋ",
     "def": "Insurance that covers the cost of medical care.",
@@ -20388,6 +21573,21 @@
       {
         "de": "Die Bergfee ist eine schöne Kreatur.",
         "en": "The mountain fairy is a beautiful creature.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Kreide": {
+    "ipa": "ˈkʁaɪ̯də",
+    "ex": [
+      {
+        "de": "Die Lehrerin schreibt mit Kreide an die Tafel.",
+        "en": "The teacher writes on the board with chalk.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit bunter Kreide malen die Kinder auf die Straße.",
+        "en": "The children draw on the street with coloured chalk.",
         "lvl": "B2"
       }
     ]
@@ -21231,6 +22431,21 @@
       }
     ]
   },
+  "voc:B2:die Migräne": {
+    "ipa": "miˈɡʁɛːnə",
+    "ex": [
+      {
+        "de": "Bei Migräne hilft mir nur ein dunkles Zimmer.",
+        "en": "With a migraine, only a dark room helps me.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat seit gestern Migräne und bleibt im Bett.",
+        "en": "She has had a migraine since yesterday and is staying in bed.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Mimik": {
     "ipa": "ˈmiːmɪk",
     "ex": [
@@ -21637,6 +22852,36 @@
       }
     ]
   },
+  "voc:B2:die Ohnmacht": {
+    "ipa": "ˈoːnˌmaxt",
+    "ex": [
+      {
+        "de": "Er fiel vor Schreck in Ohnmacht.",
+        "en": "He fainted from the shock.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Nach einer kurzen Ohnmacht kam sie wieder zu sich.",
+        "en": "After a brief faint she came round again.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Orchidee": {
+    "ipa": "ˌɔʁçiˈdeːə",
+    "ex": [
+      {
+        "de": "Die Orchidee braucht nur wenig Wasser.",
+        "en": "The orchid needs only a little water.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Auf dem Fensterbrett stehen drei weiße Orchideen.",
+        "en": "There are three white orchids on the windowsill.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Organspende": {
     "ipa": "ɔʁˈɡaːnˌʃpɛndə",
     "ex": [
@@ -21729,6 +22974,21 @@
       }
     ]
   },
+  "voc:B2:die Pappe": {
+    "ipa": "ˈpapə",
+    "ex": [
+      {
+        "de": "Der Karton ist aus dicker Pappe.",
+        "en": "The box is made of thick cardboard.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Papier und Pappe kommen in die blaue Tonne.",
+        "en": "Paper and cardboard go in the blue bin.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Parade": {
     "ipa": "paˈʁaːdə",
     "ex": [
@@ -21786,6 +23046,21 @@
       {
         "de": "Das Café ist eine echte Perle.",
         "en": "The café is a real gem.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Perücke": {
+    "ipa": "peˈʁʏkə",
+    "ex": [
+      {
+        "de": "Die Schauspielerin trägt auf der Bühne eine rote Perücke.",
+        "en": "The actress wears a red wig on stage.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Zum Fasching setzt er sich eine Perücke auf.",
+        "en": "He puts on a wig for carnival.",
         "lvl": "B2"
       }
     ]
@@ -22829,6 +24104,21 @@
       }
     ]
   },
+  "voc:B2:die Schüchternheit": {
+    "ipa": "ˈʃʏçtɐnhaɪ̯t",
+    "ex": [
+      {
+        "de": "Aus Schüchternheit sagte er kein Wort.",
+        "en": "Out of shyness he didn't say a word.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ihre Schüchternheit verschwand nach ein paar Minuten.",
+        "en": "Her shyness disappeared after a few minutes.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Sehnsucht": {
     "ipa": "ˈzeːnˌzʊxt",
     "def": "A strong, aching wish for someone or something far away.",
@@ -23011,6 +24301,21 @@
       {
         "de": "Sie besuchen jede Sitzung.",
         "en": "They attend every meeting.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Skizze": {
+    "ipa": "ˈskɪt͡sə",
+    "ex": [
+      {
+        "de": "Der Architekt zeigt uns eine erste Skizze.",
+        "en": "The architect shows us a first sketch.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Machen Sie bitte eine Skizze vom Unfallort.",
+        "en": "Please make a sketch of the scene of the accident.",
         "lvl": "B2"
       }
     ]
@@ -23445,6 +24750,21 @@
       }
     ]
   },
+  "voc:B2:die Stute": {
+    "ipa": "ˈʃtuːtə",
+    "ex": [
+      {
+        "de": "Die Stute hat gestern ein Fohlen bekommen.",
+        "en": "The mare had a foal yesterday.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Auf der Weide stehen zwei braune Stuten.",
+        "en": "There are two brown mares in the pasture.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Stärkung": {
     "ipa": "ˈʃtɛʁkʊŋ",
     "def": "The act of making something stronger; also a refreshment.",
@@ -23550,6 +24870,21 @@
       {
         "de": "Welche Tastenkombination kopiert den Text?",
         "en": "Which shortcut copies the text?",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Teekanne": {
+    "ipa": "ˈteːˌkanə",
+    "ex": [
+      {
+        "de": "Die Teekanne steht auf dem Tisch.",
+        "en": "The teapot is on the table.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Meine Tante sammelt alte Teekannen.",
+        "en": "My aunt collects old teapots.",
         "lvl": "B2"
       }
     ]
@@ -23705,6 +25040,21 @@
       {
         "de": "Rahels tödlicher Schuss mit dem linken Fuß krachte gegen den Pfosten und prallte unter gequältem Aufstöhnen von der Tribüne in sichere Entfernung zurück.",
         "en": "Rachel's left-footed piledriver smacked the goalpost and rebounded away to safety to a chorus of agonised groans from the terraces.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:die Trompete": {
+    "ipa": "tʁɔmˈpeːtə",
+    "ex": [
+      {
+        "de": "Mein Nachbar übt jeden Abend Trompete.",
+        "en": "My neighbour practises the trumpet every evening.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Trompete ist lauter als die Geige.",
+        "en": "The trumpet is louder than the violin.",
         "lvl": "B2"
       }
     ]
@@ -25075,6 +26425,21 @@
       }
     ]
   },
+  "voc:B2:die Zuckerwatte": {
+    "ipa": "ˈt͡sʊkɐˌvatə",
+    "ex": [
+      {
+        "de": "Auf dem Jahrmarkt kaufen wir Zuckerwatte.",
+        "en": "We buy candyfloss at the fair.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Zuckerwatte klebt an seinen Fingern.",
+        "en": "The candyfloss is sticking to his fingers.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:die Zufahrt": {
     "ipa": "ˈt͡suːˌfaːɐ̯t",
     "ex": [
@@ -25394,6 +26759,21 @@
       }
     ]
   },
+  "voc:B2:diktieren": {
+    "ipa": "dɪkˈtiːʁən",
+    "ex": [
+      {
+        "de": "Der Chef diktiert einen Brief.",
+        "en": "The boss is dictating a letter.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat mir die Adresse am Telefon diktiert.",
+        "en": "She dictated the address to me over the phone.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:diskret": {
     "ipa": "dɪsˈkʁeːt",
     "ex": [
@@ -25511,6 +26891,21 @@
       {
         "de": "Die Nachricht dringt an die Öffentlichkeit.",
         "en": "The news is reaching the public.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:drängeln": {
+    "ipa": "ˈdʁɛŋl̩n",
+    "ex": [
+      {
+        "de": "Bitte nicht drängeln, alle kommen an die Reihe.",
+        "en": "Please don't push, everyone will get their turn.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Auf der Autobahn drängelte ein Fahrer hinter uns.",
+        "en": "A driver was tailgating us on the motorway.",
         "lvl": "B2"
       }
     ]
@@ -25663,6 +27058,21 @@
       {
         "de": "Innovationen setzen sich meist nur dann durch, wenn ranghohe Tiere sie einführen.",
         "en": "Innovations mostly only catch on when high-ranking animals introduce them.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:durchsichtig": {
+    "ipa": "ˈdʊʁçˌzɪçtɪç",
+    "ex": [
+      {
+        "de": "Die Folie ist dünn und durchsichtig.",
+        "en": "The film is thin and transparent.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Flugzeug kommen Flüssigkeiten in einen durchsichtigen Beutel.",
+        "en": "On a plane, liquids go in a see-through bag.",
         "lvl": "B2"
       }
     ]
@@ -26102,6 +27512,21 @@
       }
     ]
   },
+  "voc:B2:einreden": {
+    "ipa": "ˈaɪ̯nˌʁeːdn̩",
+    "ex": [
+      {
+        "de": "Lass dir nicht einreden, dass du zu alt bist.",
+        "en": "Don't let anyone talk you into believing you're too old.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er redet sich ein, dass alles gut wird.",
+        "en": "He's persuading himself that everything will be fine.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:einsammeln": {
     "ipa": "ˈaɪ̯nˌzaml̩n",
     "ex": [
@@ -26335,6 +27760,21 @@
       }
     ]
   },
+  "voc:B2:einwickeln": {
+    "ipa": "ˈaɪ̯nˌvɪkl̩n",
+    "ex": [
+      {
+        "de": "Wickeln Sie die Gläser bitte in Papier ein.",
+        "en": "Please wrap the glasses in paper.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Baby ist in eine warme Decke eingewickelt.",
+        "en": "The baby is wrapped in a warm blanket.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:einwohnerreich": {
     "ipa": "ˈaɪ̯nvoːnɐʁaɪ̯ç",
     "def": "populous (having a large population)",
@@ -26347,6 +27787,21 @@
       {
         "de": "Die einwohnerreichen Städte kämpfen mit dem Verkehr.",
         "en": "The populous cities struggle with traffic.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:eitel": {
+    "ipa": "ˈaɪ̯təl",
+    "ex": [
+      {
+        "de": "Er ist so eitel, dass er ständig in den Spiegel schaut.",
+        "en": "He's so vain that he's always looking in the mirror.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie hat einen eitlen Bruder.",
+        "en": "She has a vain brother.",
         "lvl": "B2"
       }
     ]
@@ -27834,6 +29289,21 @@
       }
     ]
   },
+  "voc:B2:gastfreundlich": {
+    "ipa": "ˈɡastˌfʁɔɪ̯ntlɪç",
+    "ex": [
+      {
+        "de": "Die Menschen auf der Insel sind sehr gastfreundlich.",
+        "en": "The people on the island are very hospitable.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir wohnten bei einer gastfreundlichen Familie.",
+        "en": "We stayed with a hospitable family.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:geborgen": {
     "ipa": "ɡəˈbɔʁɡən",
     "def": "Feeling safe, protected, and cared for.",
@@ -27955,6 +29425,21 @@
       {
         "de": "Sie gehorchte.",
         "en": "She obeyed.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:gelblich": {
+    "ipa": "ˈɡɛlplɪç",
+    "ex": [
+      {
+        "de": "Das Papier ist alt und gelblich.",
+        "en": "The paper is old and yellowish.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Wand hat eine gelbliche Farbe.",
+        "en": "The wall is a yellowish colour.",
         "lvl": "B2"
       }
     ]
@@ -28762,6 +30247,21 @@
       }
     ]
   },
+  "voc:B2:hastig": {
+    "ipa": "ˈhastɪç",
+    "ex": [
+      {
+        "de": "Sie trank hastig ihren Kaffee aus.",
+        "en": "She hurriedly finished her coffee.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Mit einer hastigen Bewegung stieß er das Glas um.",
+        "en": "With a hasty movement he knocked over the glass.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:heilbar": {
     "ipa": "ˈhaɪ̯lbaːɐ̯",
     "ex": [
@@ -28788,6 +30288,21 @@
       {
         "de": "Die heimische Wirtschaft leidet unter den Zöllen.",
         "en": "The domestic economy is suffering from the tariffs.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:heiser": {
+    "ipa": "ˈhaɪ̯zɐ",
+    "ex": [
+      {
+        "de": "Nach dem Konzert war ich ganz heiser.",
+        "en": "I was completely hoarse after the concert.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er sprach mit heiserer Stimme.",
+        "en": "He spoke in a hoarse voice.",
         "lvl": "B2"
       }
     ]
@@ -29342,6 +30857,21 @@
       }
     ]
   },
+  "voc:B2:hohl": {
+    "ipa": "hoːl",
+    "ex": [
+      {
+        "de": "Der alte Baum ist innen hohl.",
+        "en": "The old tree is hollow inside.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In dem hohlen Stamm wohnt eine Eule.",
+        "en": "An owl lives in the hollow trunk.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:homosexuell": {
     "ipa": "ˌhomosɛksuˈɛl",
     "ex": [
@@ -29519,6 +31049,21 @@
       {
         "de": "Das weiß man immer erst im Nachhinein.",
         "en": "You only ever know that afterwards.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:immun": {
+    "ipa": "ɪˈmuːn",
+    "ex": [
+      {
+        "de": "Wer die Krankheit hatte, ist danach oft immun.",
+        "en": "Anyone who has had the illness is often immune afterwards.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Gegen seinen Charme bin ich immun.",
+        "en": "I'm immune to his charm.",
         "lvl": "B2"
       }
     ]
@@ -30147,6 +31692,21 @@
       }
     ]
   },
+  "voc:B2:kinderleicht": {
+    "ipa": "ˈkɪndɐˈlaɪ̯çt",
+    "ex": [
+      {
+        "de": "Die Bedienung ist kinderleicht.",
+        "en": "It's dead easy to use.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das ist ein kinderleichtes Rezept.",
+        "en": "That's a dead easy recipe.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:kindlich": {
     "ipa": "ˈkɪntlɪç",
     "ex": [
@@ -30329,6 +31889,21 @@
       }
     ]
   },
+  "voc:B2:knabbern": {
+    "ipa": "ˈknabɐn",
+    "ex": [
+      {
+        "de": "Beim Fernsehen knabbern wir Nüsse.",
+        "en": "We nibble nuts while watching television.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Kaninchen knabbert an einer Karotte.",
+        "en": "The rabbit is nibbling at a carrot.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:knacken": {
     "ipa": "ˈknakn̩",
     "ex": [
@@ -30370,6 +31945,21 @@
       {
         "de": "Sie knetet den Teig mit den Händen.",
         "en": "She kneads the dough with her hands.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:knicken": {
+    "ipa": "ˈknɪkn̩",
+    "ex": [
+      {
+        "de": "Bitte die Fotos nicht knicken!",
+        "en": "Please do not bend the photos!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er knickte das Blatt in der Mitte.",
+        "en": "He folded the sheet in the middle.",
         "lvl": "B2"
       }
     ]
@@ -30829,6 +32419,21 @@
       {
         "de": "Die kubanische Küche ist einfach und lecker.",
         "en": "Cuban cuisine is simple and tasty.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:kurzsichtig": {
+    "ipa": "ˈkʊʁt͡sˌzɪçtɪç",
+    "ex": [
+      {
+        "de": "Ohne Brille sehe ich wenig, ich bin kurzsichtig.",
+        "en": "I can't see much without glasses, I'm short-sighted.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das war eine kurzsichtige Entscheidung.",
+        "en": "That was a short-sighted decision.",
         "lvl": "B2"
       }
     ]
@@ -31366,6 +32971,21 @@
       }
     ]
   },
+  "voc:B2:länglich": {
+    "ipa": "ˈlɛŋlɪç",
+    "ex": [
+      {
+        "de": "Auberginen sind länglich und lila.",
+        "en": "Aubergines are elongated and purple.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In dem länglichen Paket war ein Regenschirm.",
+        "en": "There was an umbrella in the oblong parcel.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:lässig": {
     "ipa": "ˈlɛsɪç",
     "ex": [
@@ -31467,6 +33087,21 @@
       {
         "de": "Die Soldaten marschieren durch die Stadt.",
         "en": "The soldiers march through the town.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:massieren": {
+    "ipa": "maˈsiːʁən",
+    "ex": [
+      {
+        "de": "Kannst du mir bitte den Rücken massieren?",
+        "en": "Can you massage my back, please?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Therapeutin massiert die verspannte Schulter.",
+        "en": "The therapist massages the tense shoulder.",
         "lvl": "B2"
       }
     ]
@@ -31686,6 +33321,21 @@
       }
     ]
   },
+  "voc:B2:missverstehen": {
+    "ipa": "ˈmɪsfɛɐ̯ˌʃteːən",
+    "ex": [
+      {
+        "de": "Ich möchte nicht, dass du mich missverstehst.",
+        "en": "I don't want you to misunderstand me.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Man kann den Satz leicht missverstehen.",
+        "en": "The sentence is easy to misunderstand.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:miterleben": {
     "ipa": "ˈmɪtʔɛɐ̯ˌleːbn̩",
     "ex": [
@@ -31852,6 +33502,21 @@
       }
     ]
   },
+  "voc:B2:multiplizieren": {
+    "ipa": "mʊltipliˈt͡siːʁən",
+    "ex": [
+      {
+        "de": "Multiplizieren Sie die Länge mit der Breite.",
+        "en": "Multiply the length by the width.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Ergebnis wird mit zwei multipliziert.",
+        "en": "The result is multiplied by two.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:muslimisch": {
     "ipa": "mʊsˈliːmɪʃ",
     "ex": [
@@ -31940,6 +33605,21 @@
       {
         "de": "Sie wohnt nach wie vor in Berlin.",
         "en": "She still lives in Berlin.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:nachfüllen": {
+    "ipa": "ˈnaːxˌfʏlən",
+    "ex": [
+      {
+        "de": "Darf ich Ihr Glas nachfüllen?",
+        "en": "May I refill your glass?",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir haben das Öl im Auto nachgefüllt.",
+        "en": "We topped up the oil in the car.",
         "lvl": "B2"
       }
     ]
@@ -32072,6 +33752,21 @@
       {
         "de": "Hast du einen Freund namens Tom?",
         "en": "Do you have a friend named Tom?",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:naschen": {
+    "ipa": "ˈnaʃn̩",
+    "ex": [
+      {
+        "de": "Vor dem Essen wird nicht genascht!",
+        "en": "No snacking before dinner!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Kinder naschen heimlich Schokolade.",
+        "en": "The children are secretly nibbling chocolate.",
         "lvl": "B2"
       }
     ]
@@ -32457,6 +34152,21 @@
       }
     ]
   },
+  "voc:B2:pflegeleicht": {
+    "ipa": "ˈp͡fleːɡəˌlaɪ̯çt",
+    "ex": [
+      {
+        "de": "Kakteen sind sehr pflegeleicht.",
+        "en": "Cacti are very easy to care for.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Ich suche einen pflegeleichten Teppich.",
+        "en": "I'm looking for an easy-care carpet.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:pflücken": {
     "ipa": "ˈp͡flʏkn̩",
     "ex": [
@@ -32529,6 +34239,21 @@
       {
         "de": "Tote plaudern nicht.",
         "en": "Dead men tell no tales.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:polieren": {
+    "ipa": "poˈliːʁən",
+    "ex": [
+      {
+        "de": "Der Kellner poliert die Gläser.",
+        "en": "The waiter is polishing the glasses.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Vor der Feier habe ich das Silber poliert.",
+        "en": "I polished the silver before the party.",
         "lvl": "B2"
       }
     ]
@@ -32727,6 +34452,21 @@
       }
     ]
   },
+  "voc:B2:quetschen": {
+    "ipa": "ˈkvɛt͡ʃn̩",
+    "ex": [
+      {
+        "de": "Ich habe mir den Finger in der Tür gequetscht.",
+        "en": "I crushed my finger in the door.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Wir quetschen uns zu fünft ins Auto.",
+        "en": "The five of us squeeze into the car.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:quietschen": {
     "ipa": "ˈkviːt͡ʃn̩",
     "ex": [
@@ -32918,6 +34658,21 @@
       {
         "de": "Die rebellischen Truppen besetzten die Stadt.",
         "en": "The rebel troops occupied the city.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:rechteckig": {
+    "ipa": "ˈʁɛçtʔɛkɪç",
+    "ex": [
+      {
+        "de": "Unser Esstisch ist rechteckig.",
+        "en": "Our dining table is rectangular.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Schneiden Sie den Teig in rechteckige Stücke.",
+        "en": "Cut the dough into rectangular pieces.",
         "lvl": "B2"
       }
     ]
@@ -33138,6 +34893,21 @@
       }
     ]
   },
+  "voc:B2:rezeptfrei": {
+    "ipa": "ʁeˈt͡sɛptˌfʁaɪ̯",
+    "ex": [
+      {
+        "de": "Das Mittel ist in der Apotheke rezeptfrei erhältlich.",
+        "en": "The remedy is available from the chemist's without a prescription.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Gegen Kopfschmerzen gibt es rezeptfreie Tabletten.",
+        "en": "There are non-prescription tablets for headaches.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:riesengroß": {
     "ipa": "ˈʁiːzn̩ˈɡʁoːs",
     "ex": [
@@ -33300,6 +35070,21 @@
       {
         "de": "Ich röste das Brot kurz in der Pfanne.",
         "en": "I toast the bread briefly in the pan.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:rötlich": {
+    "ipa": "ˈʁøːtlɪç",
+    "ex": [
+      {
+        "de": "Am Abend wird der Himmel rötlich.",
+        "en": "The sky turns reddish in the evening.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er hat rötliche Haare und Sommersprossen.",
+        "en": "He has reddish hair and freckles.",
         "lvl": "B2"
       }
     ]
@@ -33518,6 +35303,21 @@
       }
     ]
   },
+  "voc:B2:schläfrig": {
+    "ipa": "ˈʃlɛːfʁɪç",
+    "ex": [
+      {
+        "de": "Nach dem Essen werde ich immer schläfrig.",
+        "en": "I always get sleepy after eating.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Sie rieb sich die schläfrigen Augen.",
+        "en": "She rubbed her sleepy eyes.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:schlürfen": {
     "ipa": "ˈʃlʏʁfn̩",
     "ex": [
@@ -33605,6 +35405,21 @@
       {
         "de": "Wir suchen eine schnellstmögliche Lösung.",
         "en": "We are looking for the quickest possible solution.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:schnurren": {
+    "ipa": "ˈʃnʊʁən",
+    "ex": [
+      {
+        "de": "Die Katze schnurrt auf meinem Schoß.",
+        "en": "The cat is purring on my lap.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Kater schnurrte zufrieden.",
+        "en": "The tomcat purred contentedly.",
         "lvl": "B2"
       }
     ]
@@ -34094,6 +35909,21 @@
       }
     ]
   },
+  "voc:B2:sich betrinken": {
+    "ipa": "bəˈtʁɪŋkn̩",
+    "ex": [
+      {
+        "de": "Auf der Party haben sich einige Gäste betrunken.",
+        "en": "Some guests got drunk at the party.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er betrinkt sich nie.",
+        "en": "He never gets drunk.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:sich blamieren": {
     "ipa": "blaˈmiːʁən",
     "ex": [
@@ -34120,6 +35950,21 @@
       {
         "de": "Duck dich, da kommt ein Ball!",
         "en": "Duck, there's a ball coming!",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:sich einbilden": {
+    "ipa": "ˈaɪ̯nˌbɪldn̩",
+    "ex": [
+      {
+        "de": "Das bildest du dir nur ein!",
+        "en": "You're only imagining it!",
+        "lvl": "B2"
+      },
+      {
+        "de": "Er bildet sich ein, krank zu sein.",
+        "en": "He imagines that he is ill.",
         "lvl": "B2"
       }
     ]
@@ -34692,6 +36537,21 @@
       }
     ]
   },
+  "voc:B2:stampfen": {
+    "ipa": "ˈʃtamp͡fn̩",
+    "ex": [
+      {
+        "de": "Das Kind stampft wütend mit dem Fuß.",
+        "en": "The child angrily stamps its foot.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die gekochten Kartoffeln werden gestampft.",
+        "en": "The boiled potatoes are mashed.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:stapeln": {
     "ipa": "ˈʃtaːpl̩n",
     "ex": [
@@ -34888,6 +36748,21 @@
       {
         "de": "Bis zwei Tage vorher kann man kostenlos stornieren.",
         "en": "Up to two days in advance you can cancel free of charge.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:stottern": {
+    "ipa": "ˈʃtɔtɐn",
+    "ex": [
+      {
+        "de": "Wenn er nervös ist, stottert er.",
+        "en": "He stutters when he's nervous.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Der Motor stotterte und ging dann aus.",
+        "en": "The engine stuttered and then cut out.",
         "lvl": "B2"
       }
     ]
@@ -37113,6 +38988,21 @@
       }
     ]
   },
+  "voc:B2:unwohl": {
+    "ipa": "ˈʊnˌvoːl",
+    "ex": [
+      {
+        "de": "Mir ist unwohl, ich muss mich setzen.",
+        "en": "I feel unwell, I have to sit down.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In großen Gruppen fühlt sie sich unwohl.",
+        "en": "She feels uneasy in large groups.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:unüblich": {
     "ipa": "ˈʊnˌʔyːplɪç",
     "ex": [
@@ -37170,6 +39060,21 @@
       {
         "de": "Ich habe nur eine vage Erinnerung daran.",
         "en": "I only have a vague memory of it.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:veraltet": {
+    "ipa": "fɛɐ̯ˈʔaltət",
+    "ex": [
+      {
+        "de": "Die Software ist völlig veraltet.",
+        "en": "The software is completely outdated.",
+        "lvl": "B2"
+      },
+      {
+        "de": "In dem Buch stehen veraltete Zahlen.",
+        "en": "There are outdated figures in the book.",
         "lvl": "B2"
       }
     ]
@@ -38163,6 +40068,21 @@
       }
     ]
   },
+  "voc:B2:volljährig": {
+    "ipa": "ˈfɔlˌjɛːʁɪç",
+    "ex": [
+      {
+        "de": "Mit 18 ist man in Deutschland volljährig.",
+        "en": "In Germany you come of age at 18.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Paar hat zwei volljährige Kinder.",
+        "en": "The couple have two grown-up children.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:vollkommen": {
     "ipa": "ˈfɔlkɔmən",
     "def": "perfect (fitting its definition precisely)",
@@ -39016,6 +40936,21 @@
       }
     ]
   },
+  "voc:B2:wund": {
+    "ipa": "vʊnt",
+    "ex": [
+      {
+        "de": "Vom vielen Laufen sind meine Füße wund.",
+        "en": "My feet are sore from all the walking.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Die Creme hilft bei wunder Haut.",
+        "en": "The cream helps with sore skin.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:wählerisch": {
     "ipa": "ˈvɛːləʁɪʃ",
     "ex": [
@@ -39046,6 +40981,21 @@
       }
     ]
   },
+  "voc:B2:wühlen": {
+    "ipa": "ˈvyːlən",
+    "ex": [
+      {
+        "de": "Sie wühlt in ihrer Tasche nach dem Schlüssel.",
+        "en": "She's rummaging in her bag for the key.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Das Schwein wühlte in der Erde.",
+        "en": "The pig was digging in the earth.",
+        "lvl": "B2"
+      }
+    ]
+  },
   "voc:B2:zahllos": {
     "ipa": "ˈt͡saːlloːs",
     "ex": [
@@ -39057,6 +41007,21 @@
       {
         "de": "Ich habe es ihm zahllose Male erklärt.",
         "en": "I have explained it to him countless times.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zahm": {
+    "ipa": "t͡saːm",
+    "ex": [
+      {
+        "de": "Der Vogel ist so zahm, dass er aus der Hand frisst.",
+        "en": "The bird is so tame that it eats out of your hand.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Im Park leben zahme Enten.",
+        "en": "There are tame ducks in the park.",
         "lvl": "B2"
       }
     ]
@@ -39314,6 +41279,21 @@
       {
         "de": "Bei dem lauten Knall zucken alle.",
         "en": "Everyone flinches at the loud bang.",
+        "lvl": "B2"
+      }
+    ]
+  },
+  "voc:B2:zudecken": {
+    "ipa": "ˈt͡suːˌdɛkn̩",
+    "ex": [
+      {
+        "de": "Der Vater deckt das Kind mit einer Decke zu.",
+        "en": "The father covers the child with a blanket.",
+        "lvl": "B2"
+      },
+      {
+        "de": "Hast du den Topf zugedeckt?",
+        "en": "Have you covered the pot?",
         "lvl": "B2"
       }
     ]

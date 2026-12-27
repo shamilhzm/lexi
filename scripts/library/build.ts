@@ -4,6 +4,8 @@
 //   node scripts/library/build.ts            → report only
 //   node scripts/library/build.ts --write    → write the files
 //   node scripts/library/build.ts --spelling → print every ß word, changed and kept
+//   … --shipped → take the pages from public/data/library, not the source files: enough to
+//                 measure the shelf again after new cards, with nothing to download
 //
 // A book is a list of pages of about 300 words, cut at paragraph ends, or at a sentence
 // end inside a paragraph longer than a page. Each page is one screen of reading and one
@@ -23,6 +25,7 @@ import { ALL_LEVELS, type Word } from '../../src/types.ts';
 
 const PAGE = 300;
 const write = process.argv.includes('--write');
+const shipped = process.argv.includes('--shipped');
 const spelling = new Map<string, string>();
 
 interface Page { h?: string; p: string[] }
@@ -114,7 +117,7 @@ setInflections(JSON.parse(readFileSync('public/data/inflections.json', 'utf8')))
 const rows: string[] = [];
 if (write) mkdirSync('public/data/library', { recursive: true });
 const shelf = BOOKS.map((b) => {
-  const ps = pages(b);
+  const ps: Page[] = shipped ? JSON.parse(readFileSync(`public/data/library/${b.id}.json`, 'utf8')).pages : pages(b);
   const text = ps.flatMap((p) => p.p).join('\n');
   // A sample of evenly spaced pages keeps a novel from taking minutes to measure.
   const step = Math.max(1, Math.floor(ps.length / 40));

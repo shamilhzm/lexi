@@ -188,6 +188,10 @@ function writeKV(key: string, value: unknown) {
 // inside one IndexedDB transaction (`idbUpdate`), which the browser runs one at a
 // time across tabs. A tab that changed nothing writes nothing, and cards another
 // tab stored are read back into this one as it writes.
+/** Keys a boot without IndexedDB left in localStorage, until they are merged back. */
+const leftovers = new Set<string>();
+const settled = (key: string) => { if (leftovers.delete(key)) localStorage.removeItem(key); };
+
 /** Cards this tab changed and has not yet written; `null` is an undo to New. */
 const changed = new Map<string, Card | null>();
 const touched = (id: string) => changed.set(id, live.get(id) ?? null);
@@ -220,14 +224,32 @@ function writeCards() {
       try { live.set(id, reviveCard({ ...theirs })); absorbed++; } catch { /* corrupt row: leave it */ }
     }
     return out;
-  }).then(() => { if (absorbed) emit(); }, () => {
+  }).then(() => { settled(CARDS_KEY); if (absorbed) emit(); }, () => {
     // Keep the change for the next write rather than dropping a grade.
     for (const [id, c] of delta) if (!changed.has(id)) changed.set(id, c);
   });
 }
 
+/** Put unsaved cards where the next boot will find them, without waiting.
+ *
+ *  A page that is closing gets no more callbacks, and `idbUpdate` needs one between
+ *  its read and its write: a grade given in the last 400 ms before a tab closed was
+ *  never stored (found by `scripts/e2e/journeys.ts`, 2026-12-26). localStorage is
+ *  written before the call returns. `adoptLeftovers` merges it at the next boot, and
+ *  the write below removes it if it does get to finish. */
+function stashCards() {
+  if (!writable || localOnly || changed.size === 0) return;
+  const graded = [...changed].filter(([, c]) => c);
+  try {
+    const kept = JSON.parse(localStorage.getItem(CARDS_KEY) || '{}') as Record<string, Card>;
+    localStorage.setItem(CARDS_KEY, JSON.stringify({ ...kept, ...Object.fromEntries(graded) }));
+    leftovers.add(CARDS_KEY);
+  } catch { /* quota: the write below is still tried */ }
+}
+
 function flushCards() {
   if (persistTimer !== null) { clearTimeout(persistTimer); persistTimer = null; }
+  stashCards();
   writeCards();
 }
 
@@ -278,6 +300,7 @@ function appendLog<T>(key: string, whole: T[], cap: number, id: (e: T) => string
     merged = out.length > cap ? out.slice(-cap) : out;
     return merged;
   }).then(() => {
+    settled(key);
     if (!merged) return;
     const later = queue.slice();
     adopt(later.length ? merged.concat(later) : merged);
@@ -340,8 +363,10 @@ async function loadKV<T>(key: string, fallback: T): Promise<T> {
     const legacy = localStorage.getItem(key);
     if (legacy != null) {
       const parsed = JSON.parse(legacy) as T;
-      await idbSet(key, parsed);
-      localStorage.removeItem(key);
+      // Rejects where `idbSet` falls back to localStorage: the line after it would
+      // then have deleted the copy the fallback had just written (2026-12-26).
+      try { await idbSetMany([[key, parsed]]); localStorage.removeItem(key); }
+      catch { localOnly = true; /* it stays where it is, and so does this session */ }
       return parsed;
     }
   } catch { /* corrupt legacy — ignore */ }
@@ -374,6 +399,41 @@ function migrateIds(): number {
 // inert, they cost a few kilobytes, and if the syllabus ever returns they are
 // still correct. Nothing here writes to them.
 
+/** Grades given before the stored history arrived (main.tsx paints after a budget). */
+let early: { id: string; grade: Grade; at: number }[] = [];
+
+/** Merge back what a boot without IndexedDB saved to localStorage.
+ *
+ *  Such a boot writes there and nowhere else, and the next good boot read only
+ *  IndexedDB: a whole session's grades stayed on the disk and were never seen again
+ *  (2026-12-26). The more-practised card wins, the rule `migrateIds` uses, so a word
+ *  the bad boot took for new cannot replace its real schedule. */
+function adoptLeftovers() {
+  const stored = <T>(key: string): T | null => {
+    const raw = localStorage.getItem(key);
+    if (raw === null) return null;
+    try { return JSON.parse(raw) as T; } catch { return null; }
+  };
+  const cards = stored<Record<string, any>>(CARDS_KEY);
+  if (cards && typeof cards === 'object' && !Array.isArray(cards)) {
+    leftovers.add(CARDS_KEY);
+    for (const [was, row] of Object.entries(cards)) {
+      const id = ID_MAP[was] ?? was;
+      let card: Card;
+      try { card = reviveCard(row); } catch { continue; }
+      if (card.reps > (live.get(id)?.reps ?? 0)) { live.set(id, card); touched(id); }
+    }
+    if (changed.size === 0) settled(CARDS_KEY);
+  }
+  for (const key of [MISS_KEY, ATTEMPT_KEY, VISITS_KEY]) {
+    const rows = stored<unknown[]>(key);
+    if (!Array.isArray(rows)) continue;
+    leftovers.add(key);
+    const good = rows.filter((r) => typeof r === 'string' || (!!r && typeof r === 'object' && 'tag' in r));
+    if (good.length) unwritten[key].unshift(...good); else settled(key);
+  }
+}
+
 let hydrated = false;
 /** Hydrate progress state from IndexedDB (with one-time localStorage migration).
  *  Call once, awaited, before the app first renders. Idempotent. */
@@ -388,19 +448,36 @@ export async function hydrate(): Promise<void> {
     loadKV<string[]>(VISITS_KEY, []),
   ]);
   live.clear();
+  // Whatever was graded before this line was scheduled against an empty map, so a word
+  // with a year behind it was marked as brand new and would have been written over its
+  // own history (2026-12-26). The grades themselves are real: they are replayed below.
+  changed.clear();
   for (const id of Object.keys(cards)) { try { live.set(id, reviveCard(cards[id])); } catch { /* skip corrupt */ } }
   const moved = migrateIds();
   // A merge in the id map can legitimately shrink the map, so the floor is taken
   // after it; from here on the map only grows.
   floor = live.size;
   writable = true;
-  if (moved) persistCards();
+  if (!localOnly) adoptLeftovers();
+  for (const e of early) {
+    live.set(e.id, schedule(live.get(e.id) ?? emptyCard(), e.grade, new Date(e.at)));
+    touched(e.id);
+  }
+  early = [];
+  if (moved || changed.size) persistCards();
   misses = Array.isArray(m) ? m : [];
   // Absent for every learner who existed before the attempt log; an empty array
   // is the correct starting state and `missStats` falls back to count ranking
   // until it fills.
   attempts = Array.isArray(att) ? att : [];
   visits = Array.isArray(vis) ? vis : [];
+  // Logged before the history arrived, or left by a boot without IndexedDB. Visits
+  // first: the study days below are seeded from them.
+  const tagged = (e: { tag: string } | null) => typeof e?.tag === 'string';
+  misses = misses.concat(unwritten[MISS_KEY] as MissEvent[]).filter(tagged);
+  attempts = attempts.concat(unwritten[ATTEMPT_KEY] as AttemptEvent[]).filter(tagged);
+  visits = [...new Set(visits.concat(unwritten[VISITS_KEY] as string[]))].filter((d) => typeof d === 'string').sort();
+  persistMisses(); persistAttempts(); persistVisits();
   migrateStudyDays();
   hydrated = true;
   if (pendingBoot.visit) recordVisit();
@@ -472,7 +549,8 @@ export function setAllDrillModes(all: string[], on: boolean) {
 function loadLevels(): Set<CEFR> {
   try {
     const a = JSON.parse(localStorage.getItem(LEVELS_KEY) || 'null');
-    if (Array.isArray(a) && a.length) return new Set(a as CEFR[]);
+    const known = Array.isArray(a) ? ALL_LEVELS.filter((l) => a.includes(l)) : [];
+    if (known.length) return new Set(known);
   } catch { /* */ }
   return new Set(ALL_LEVELS);
 }
@@ -531,6 +609,7 @@ export function review(id: string, grade: Grade) {
   const after = schedule(cur, grade);
   live.set(id, after);
   touched(id);
+  if (!hydrated) early.push({ id, grade, at: Date.now() });
   emitCard({ id, grade, before, after, at: Date.now(), undo: false });
   recordVisit();
   noteStudyDay();
@@ -575,6 +654,8 @@ export function restoreCard(id: string, snap: Card | undefined, wasAgain = false
   const before = live.get(id);
   if (snap) live.set(id, snap); else live.delete(id);
   touched(id);
+  const last = early.map((e) => e.id).lastIndexOf(id);
+  if (last >= 0) early.splice(last, 1);
   // A rewound review did not happen, so anything that lit up for it has to go
   // back out — the same reasoning `unbumpReviewLog` applies to the daily counts.
   emitCard({ id, grade: null, before, after: snap, at: Date.now(), undo: true });
@@ -616,6 +697,28 @@ function poolFor(target: Target): Word[] {
   return pool.filter(inLevels);
 }
 
+/** Due reviews in the order they are served: the longest overdue day first, and within
+ *  one day an order that changes from day to day.
+ *
+ *  Sorted by the minute, words met one after another came back one after another at every
+ *  review, and the card before becomes a cue for the next: the learner recalls the list
+ *  and FSRS records the word *(2026-12-26)*. Fixed for the length of a day, so every
+ *  surface that builds the queue agrees on it. */
+function dueInOrder<T extends { due: number }>(rows: T[], idOf: (r: T) => string): void {
+  const today = todayKey();
+  const key = new Map(rows.map((r) => {
+    let h = 0x811c9dc5;
+    for (const ch of today + idOf(r)) h = Math.imul(h ^ ch.codePointAt(0)!, 0x01000193);
+    // FNV's high bits barely move for ids that differ only at the end, so finish the mix.
+    h = Math.imul(h ^ (h >>> 15), 0x2c1b3c6d);
+    return [r, { day: localDayKey(0, new Date(r.due)), mix: (h ^ (h >>> 13)) >>> 0 }] as const;
+  }));
+  rows.sort((a, b) => {
+    const x = key.get(a)!, y = key.get(b)!;
+    return x.day === y.day ? x.mix - y.mix : x.day < y.day ? -1 : 1;
+  });
+}
+
 /** Build a study queue: due reviews first (oldest due), then fresh cards. */
 export function buildSession(target: Target, maxNew = dayCaps().fresh): Word[] {
   const pool = poolFor(target);
@@ -627,7 +730,7 @@ export function buildSession(target: Target, maxNew = dayCaps().fresh): Word[] {
     if (!c || c.state === State.New) { fresh.push(w); continue; }
     if (isDue(c, now)) dueReview.push({ w, due: new Date(c.due).getTime() });
   }
-  dueReview.sort((a, b) => a.due - b.due);
+  dueInOrder(dueReview, (d) => d.w.id);
   // Custom sessions are pre-curated — play them whole, in order.
   if (target.kind === 'custom') return pool;
   const cap = target.kind === 'all' ? maxNew : maxNew * 2;
@@ -684,6 +787,19 @@ export const SAVED_BYPASS = 5;
  *  the week, on top of a mountain the learner is already climbing. */
 const BACKLOG_CLOSES_FRESH = 2;
 
+/** Which level's words are introduced first: the learner's own, then any above it in the
+ *  filter, then back down from it.
+ *
+ *  **Placement narrowed the filter and changed nothing else** *(2026-12-26)*. The day still
+ *  counted up from A1, so a learner placed at B1, told that Lexi "skips the words you
+ *  already know", was taught *das Wasser*. The lower words are not lost: they follow, and
+ *  the feed shows them. Unplaced, `studyLevel` is the lowest level in the filter, and the
+ *  order is what it was. */
+function teachingOrder(level: CEFR): number {
+  const d = ALL_LEVELS.indexOf(level) - ALL_LEVELS.indexOf(studyLevel());
+  return d >= 0 ? d : ALL_LEVELS.length - d;
+}
+
 /** The day's new-word budget, after what today has already introduced.
  *
  *  **Per day, not per build.** *2026-09-25, from the panel review.* This was
@@ -739,7 +855,7 @@ export function buildBriefing(): Briefing {
     if (!c || c.state === State.New) continue;
     if (isDue(c, now)) dueReview.push({ id: w.id, due: new Date(c.due).getTime() });
   }
-  dueReview.sort((a, b) => a.due - b.due);
+  dueInOrder(dueReview, (d) => d.id);
   // Oldest-first slice of the backlog; the rest waits for tomorrow's briefing.
   const served = dueReview.slice(0, dayCaps().due);
 
@@ -787,7 +903,7 @@ export function buildBriefing(): Briefing {
   //
   // Twice, not once — see `REPEAT_DWELL`.
   const repeats = Object.entries(exposures())
-    .filter(([, e]) => e.n >= REPEAT_DWELL)
+    .filter(([, e]) => e?.n >= REPEAT_DWELL)
     .sort((a, b) => b[1].n - a[1].n || b[1].at - a[1].at)
     .map(([id]) => id);
   if (repeats.length) {
@@ -812,7 +928,8 @@ export function buildBriefing(): Briefing {
       // ordering signal that says which of two equally-eligible A2 nouns the
       // learner is more likely to meet tomorrow. Stable, so unranked cards keep
       // corpus order behind the ranked ones.
-      .sort((a, b) => (ALL_LEVELS.indexOf(a.level) - ALL_LEVELS.indexOf(b.level)) || byFrequency(a, b));
+      // From the level the learner was placed at, not from A1: see `teachingOrder`.
+      .sort((a, b) => (teachingOrder(a.level) - teachingOrder(b.level)) || byFrequency(a, b));
     if (newCards.length === 0) continue;
     weak.push(s.name);
     for (const w of newCards) {
@@ -1512,7 +1629,7 @@ export function noteExposure(id: string): number {
 export function metToday(): number {
   const start = new Date(); start.setHours(0, 0, 0, 0);
   const from = start.getTime();
-  return Object.values(readExposures()).filter((e) => e.at >= from).length;
+  return Object.values(readExposures()).filter((e) => e?.at >= from).length;
 }
 
 
@@ -1694,6 +1811,19 @@ export function chimeOn(): boolean {
 }
 export function setChimeOn(on: boolean) {
   try { if (on) localStorage.removeItem(CHIME_KEY); else localStorage.setItem(CHIME_KEY, '0'); } catch { /* quota */ }
+  emit();
+}
+
+// ---- single-key shortcuts *(2026-12-26)* --------------------------------------
+// J, K, B and 1 to 9 act without a modifier. Someone who dictates to their computer
+// says letters all day, so WCAG 2.1.4 asks for a way to switch such keys off. Arrows,
+// Enter and Space are not characters and always work.
+const KEYS_KEY = 'lexi.keys.v1';
+export function singleKeysOn(): boolean {
+  try { return localStorage.getItem(KEYS_KEY) !== '0'; } catch { return true; }
+}
+export function setSingleKeysOn(on: boolean) {
+  try { if (on) localStorage.removeItem(KEYS_KEY); else localStorage.setItem(KEYS_KEY, '0'); } catch { /* quota */ }
   emit();
 }
 
@@ -1935,6 +2065,11 @@ export function setProfileName(name: string) {
 // ---- onboarding ----------------------------------------------------------
 const ONBOARDED_KEY = 'lexi.onboarded.v1';
 export function onboarded(): boolean { return localStorage.getItem(ONBOARDED_KEY) === '1'; }
+/** Has this learner done anything here on purpose: a session, a graded card, a saved
+ *  word? The welcome asks this and not `onboarded()` alone, because only its own button
+ *  sets that flag: somebody who scrolled past, saved words and studied them was greeted
+ *  as a stranger again the next day (2026-12-26). */
+export function hasBegun(): boolean { return onboarded() || hasLearnerWork(); }
 export function setOnboarded(v = true) {
   if (v) localStorage.setItem(ONBOARDED_KEY, '1'); else localStorage.removeItem(ONBOARDED_KEY);
   emit();
@@ -2188,7 +2323,7 @@ export interface Completion { id: string; name: string; at: number }
 export function completions(): Completion[] {
   try {
     const a = JSON.parse(localStorage.getItem(COMPLETIONS_KEY) || '[]');
-    return Array.isArray(a) ? (a as Completion[]) : [];
+    return Array.isArray(a) ? (a as Completion[]).filter((c) => typeof c?.id === 'string') : [];
   } catch { return []; }
 }
 
@@ -2403,6 +2538,8 @@ const SETTING_KEYS = [
   'lexi.onboarded.v1', 'lexi.retention.v1', 'lexi.hdvoice.v1', 'lexi.theme.v1',
   'lexi.profile.name.v1', 'lexi.interests.v1', 'lexi.flags.v1', 'lexi.goal.v1',
   'lexi.focus.v1', 'lexi.pace.v1',
+  // Single-key shortcuts, off for a learner who dictates (2026-12-26).
+  'lexi.keys.v1',
   // The course: films watched (2026-11-19), chapters read (2026-11-28).
   'lexi.films.v1', 'lexi.kurs.v1',
   // The plan and the reading, listening and speaking log; the library's bookmarks (both
@@ -2504,8 +2641,18 @@ export function exportData(extra: { ledger?: ReviewEvent[] } = {}): string {
   });
 }
 
+/** **The history is on this device and not on this screen** *(2026-12-26)*. IndexedDB
+ *  would not open at launch and does now, so this page holds only what was done since.
+ *  A backup taken here would be that and nothing more, and recorded as taken; a restore
+ *  would go to localStorage, under a history the next launch reads first. A reload is
+ *  all either needs. */
+async function refuseHalfLoaded(why: string): Promise<void> {
+  if (localOnly && await idbReady()) throw new Error(`Your progress hasn’t finished loading, so ${why}. Reload Lexi and try again.`);
+}
+
 /** The backup a learner saves: everything `exportData` carries, plus the ledger. */
 export async function exportBackup(): Promise<string> {
+  await refuseHalfLoaded('there’s nothing safe to save yet');
   return exportData({ ledger: await loadLedger() });
 }
 
@@ -2530,11 +2677,13 @@ function parseBackup(json: string): any {
 
 export async function importData(json: string): Promise<void> {
   const d = parseBackup(json);
+  await refuseHalfLoaded('nothing was changed');
   // Drop any debounced write still in flight. It would fire after these writes
   // land and overwrite the restored cards with the in-memory ones we are
   // replacing — the caller reloads the app, so `live` is about to be discarded.
   if (persistTimer !== null) { clearTimeout(persistTimer); persistTimer = null; }
   changed.clear();
+  early = [];
   // …and stop every later write too: the reload's own `pagehide` would otherwise
   // flush the map being replaced straight over the restore.
   const wasWritable = writable;
@@ -2569,7 +2718,11 @@ export async function importData(json: string): Promise<void> {
     // keeping this device's streak beside somebody else's history.
     if (typeof d.settings?.['lexi.studydays.v1'] !== 'string') localStorage.removeItem('lexi.studydays.v1');
     if (localOnly) for (const [k, v] of kv) localStorage.setItem(k, JSON.stringify(v));
-    else await idbSetMany(kv);
+    else {
+      await idbSetMany(kv);
+      // A copy an older boot left in localStorage belongs to the history just replaced.
+      for (const [k] of kv) localStorage.removeItem(k);
+    }
   } catch (err) {
     for (const [k, v] of before) {
       try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch { /* best effort */ }

@@ -6,7 +6,7 @@
 // what is deployed; this pins the comparison, and especially the cases where the
 // honest answer is "I don't know" rather than a reassuring green tick.
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, shellReady, shellSha, AUTORELOAD_KEY } from './build.ts';
+import { BUILD, buildLabel, checkForUpdate, reloadIfBuildMoved, stampFrom, shellReady, shellSha, updateNow, resetCaches, AUTORELOAD_KEY } from './build.ts';
 
 const realFetch = globalThis.fetch;
 afterEach(() => { globalThis.fetch = realFetch; vi.unstubAllGlobals(); });
@@ -256,5 +256,46 @@ describe('the reload waits for the new shell', () => {
       ready: async () => { t = 5200; return true; },
     })).toBe('in-session');
     expect(reloads).toBe(0);
+  });
+});
+
+// Two buttons that clear caches, and what each may take (2026-12-26).
+describe('clearing the caches', () => {
+  const O = 'https://lexi.test';
+  const HELD = ['/', '/index.html', '/data/cards.pack.json', '/data/freq.json', '/data/detail/A1.json',
+    '/data/lex/7.json', '/data/voice/A1/tag.mp3', '/assets/Kurs-abcdefgh.js'];
+  function device(answers: boolean) {
+    const files = new Set(HELD.map((p) => O + p));
+    const reload = vi.fn(), unregister = vi.fn(async () => true), update = vi.fn(async () => undefined);
+    const cache = { keys: async () => [...files].map((url) => ({ url })), delete: async (r: { url: string }) => files.delete(r.url) };
+    vi.stubGlobal('caches', { keys: async () => ['lexi-v6'], open: async () => cache, delete: async () => { files.clear(); return true; } });
+    vi.stubGlobal('navigator', { onLine: true, serviceWorker: { getRegistration: async () => ({ update }), getRegistrations: async () => [{ unregister }] } });
+    vi.stubGlobal('location', { reload });
+    vi.stubGlobal('fetch', async () => { if (!answers) throw new TypeError('offline'); return new Response('{}'); });
+    return { left: () => [...files].map((f) => f.slice(O.length)), reload, unregister, update };
+  }
+  afterEach(() => { vi.unstubAllGlobals(); });
+
+  it('Update now takes the shell and the boot files, and leaves what was downloaded', async () => {
+    const d = device(true);
+    await updateNow();
+    expect(d.left()).toEqual(['/data/detail/A1.json', '/data/lex/7.json', '/data/voice/A1/tag.mp3', '/assets/Kurs-abcdefgh.js']);
+    expect(d.unregister).not.toHaveBeenCalled();
+    expect(d.reload).toHaveBeenCalledOnce();
+  });
+
+  it('a reset with no connection clears nothing: the cache is the only copy of the app', async () => {
+    const d = device(false);
+    expect(await resetCaches()).toBe(false);
+    expect(d.left()).toHaveLength(HELD.length);
+    expect(d.reload).not.toHaveBeenCalled();
+  });
+
+  it('a reset the server can follow clears everything', async () => {
+    const d = device(true);
+    expect(await resetCaches()).toBe(true);
+    expect(d.left()).toEqual([]);
+    expect(d.unregister).toHaveBeenCalledOnce();
+    expect(d.reload).toHaveBeenCalledOnce();
   });
 });
