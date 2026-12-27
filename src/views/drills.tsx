@@ -49,6 +49,7 @@ import { isDue, Rating } from '../srs.ts';
 import { haptic, markColor } from '../lib/ui.ts';
 import { chime } from '../lib/sound.ts';
 import { lookupSurface } from '../lib/surface.ts';
+import Snips from '../components/Snips.tsx';
 import UmlautBar from '../components/UmlautBar.tsx';
 import { GenderTerm, fitStyle } from '../components/Reveal.tsx';
 import SessionRecap from '../components/SessionRecap.tsx';
@@ -586,7 +587,7 @@ export function GenderItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
         {GENDER.map(({ g }) => {
           const state = !picked ? 'idle' : g === word.gender ? 'right' : g === picked ? 'wrong' : 'idle';
           return (
-            <button key={g} onClick={() => choose(g)} disabled={!!picked}
+            <button key={g} onClick={() => choose(g)} disabled={!!picked} data-verdict={state === 'idle' ? undefined : state}
               className={`key rounded-key py-3.5 short:py-2 px-3 font-bold text-xl leading-tight ${
                 state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt'
@@ -596,6 +597,8 @@ export function GenderItem({ word, onGrade }: { word: Word; onGrade: Grade }) {
               // nothing away; the answer is still marked in green and red pen.
               style={state === 'idle' ? { background: markColor(g), color: 'var(--color-mark-ink)' } : undefined}>
               {g}
+              {/* The snips are cut in the article's own pen. */}
+              {state === 'right' && picked === g && <Snips pen={markColor(g)} />}
             </button>
           );
         })}
@@ -690,7 +693,7 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
         {options.map((o, i) => {
           const state = picked === null ? 'idle' : i === correct ? 'right' : i === picked ? 'wrong' : 'idle';
           return (
-            <button key={i} onClick={() => pick(i)} disabled={picked !== null}
+            <button key={i} onClick={() => pick(i)} disabled={picked !== null} data-verdict={state === 'idle' ? undefined : state}
               className={`key rounded-key py-3 short:py-2 px-5 text-base text-center ${
                 state === 'right' ? 'bg-[var(--color-green-d)] border-green text-green font-semibold'
                 : state === 'wrong' ? 'bg-[var(--color-red-d)] border-red text-red-txt'
@@ -701,6 +704,7 @@ function MCItem({ prompt, sub, hint, options, correct, askedLabel, optLang = 'de
               {/* icon + colour: right/wrong never rides on colour alone */}
               {state === 'right' && <Check size={14} className="inline -mt-0.5 mr-1.5" />}
               {state === 'wrong' && <X size={14} className="inline -mt-0.5 mr-1.5" />}
+              {state === 'right' && picked === i && <Snips />}
               <span lang={optLang} translate={optLang === 'de' ? 'no' : undefined}>{o}</span>
             </button>
           );
@@ -1385,7 +1389,7 @@ export function TypeItem({ ex, onGrade, promptLang = 'de', noteFor }: {
     <Card>
       {ex.prompt && <p lang={promptLang} translate={promptLang === 'de' ? 'no' : undefined} className="headword text-xl sm:text-2xl font-bold text-center mb-4 leading-snug">{ex.prompt}</p>}
       <label className="sr-only" htmlFor="drill-answer">Your answer</label>
-      <input id="drill-answer" lang="de" translate="no" ref={ref}
+      <input id="drill-answer" lang="de" translate="no" ref={ref} data-verdict={result === null ? undefined : result ? 'right' : 'wrong'}
         // iOS autocapitalises and autocorrects German by default, then the drill
         // marks the learner wrong for the phone's edit. Grading lowercases, so
         // the capital was only ever noise; the autocorrect was changing words.
@@ -1416,7 +1420,7 @@ export function TypeItem({ ex, onGrade, promptLang = 'de', noteFor }: {
         <motion.div initial={{ y: 6 }} animate={{ y: 0 }}
           className="mt-4 text-center" role="status" aria-live="polite">
           {result
-            ? <p className="text-green font-semibold flex items-center justify-center gap-1.5"><Check size={16} /> Correct</p>
+            ? <p className="written text-green font-semibold flex items-center justify-center gap-1.5"><Check size={16} /> Correct<Snips /></p>
             : <p className="text-base"><X size={15} className="inline text-red -mt-0.5 mr-1" /> Answer: <span lang="de" translate="no" className="text-green font-bold">{canonical}</span></p>}
           {note && <p className="text-accent text-xs mt-1">{note}</p>}
           {ex.explain && <p className="text-dim text-xs mt-1.5">{ex.explain}</p>}

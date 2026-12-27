@@ -1,0 +1,23 @@
+/* Gans walking in (GansWalk.tsx). Loads with her, never with the boot sheet. */
+.gans-walk { display: block; flex-shrink: 0; }
+.gans-walk svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.gans-walk .beak-open { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .gans-walk { animation: gans-in .85s linear, gans-hop .62s .95s cubic-bezier(.3,.7,.3,1); }
+  .gans-walk svg { animation: gans-waddle .2125s 4 ease-in-out; transform-origin: 50% 92%; }
+  .gans-walk .gans-leg { animation: gans-step .2125s 4 ease-in-out; transform-box: fill-box; transform-origin: 50% 0; }
+  .gans-walk .gans-leg:last-child { animation-direction: reverse; }
+  .gans-walk .gans-wing { animation: gans-flap .2s .95s 4 ease-in-out; transform-origin: 134px 128px; }
+  .gans-walk .beak-open { animation: gans-open .24s 1s 3 step-end; }
+  .gans-walk .beak-closed { animation: gans-shut .24s 1s 3 step-end; }
+  .gans-walk .gans-eye { animation: gans-blink .16s 2.6s 2 ease-in-out; transform-origin: 166px 44px; }
+}
+@keyframes gans-in { from { transform: translateX(-170px); } }
+@keyframes gans-hop { 30% { transform: translateY(-20px); } 62% { transform: translateY(0); } 78% { transform: translateY(-6px); } }
+@keyframes gans-waddle { 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+@keyframes gans-step { 25% { transform: rotate(22deg); } 75% { transform: rotate(-22deg); } }
+@keyframes gans-flap { 50% { transform: rotate(24deg); } }
+@keyframes gans-open { 0% { display: inline; } 55% { display: none; } }
+@keyframes gans-shut { 0% { display: none; } 55% { display: inline; } }
+@keyframes gans-blink { 50% { transform: scaleY(.1); } }

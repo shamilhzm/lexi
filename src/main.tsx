@@ -23,6 +23,10 @@ applyTextScale(); // rem ramp: apply the learner’s text-size choice before pai
 
 const root = createRoot(document.getElementById('root')!);
 
+// The reactions (hops, springs, arrivals) load beside the boot, never on it: every page is
+// right without them (DESIGN §7), and the boot stylesheet has no room to spare.
+void import('./lively.css').catch(() => {});
+
 /** How long the boot waits for stored progress before painting without it.
  *  Well past a real hydrate (tens of milliseconds, even for a large card map)
  *  and well short of the point where somebody force-quits. */

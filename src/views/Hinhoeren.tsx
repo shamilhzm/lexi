@@ -18,6 +18,7 @@ import { VOICE_LEVELS, hearing, loadVoice, recordingOf, say, subscribe } from '.
 import { useStore } from '../useStore.ts';
 import { Band, BandRow } from '../components/ui/Band.tsx';
 import Button from '../components/ui/Button.tsx';
+import Snips from '../components/Snips.tsx';
 import Hear from '../components/Hear.tsx';
 import IconButton from '../components/ui/IconButton.tsx';
 import Kicker from '../components/ui/Kicker.tsx';
@@ -217,8 +218,9 @@ function Round({ fragen, onAgain, onStop, onDone }: {
         </div>
       ) : (
         <>
-          <p role="status" className={`flex items-center justify-center gap-2 text-base font-semibold mb-3 ${picked === f.said ? 'text-green' : 'text-red-txt'}`}>
+          <p role="status" data-verdict={picked === f.said ? 'right' : 'wrong'} className={`flex items-center justify-center gap-2 text-base font-semibold mb-3 ${picked === f.said ? 'text-green' : 'text-red-txt'}`}>
             {picked === f.said ? <Check size={18} aria-hidden /> : <X size={18} aria-hidden />}
+            {picked === f.said && <Snips />}
             <span>{picked === f.said ? 'Yes, ' : 'No, it was '}<span lang="de" translate="no">{word(id)}</span>.</span>
           </p>
           <Pairs pairs={[f.pair]} mark={id} />

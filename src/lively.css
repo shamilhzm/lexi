@@ -1,0 +1,105 @@
+/* **Reactions** — the paper answers what the learner does *(2026-12-27)*.
+ *
+ * Everything here is a reply to a press, an arrival or a scroll, and all of it is extra:
+ * the sheet loads after the first paint (main.tsx) and every page is right without it.
+ *
+ * Three rules hold the whole file, and `lib/lively.test.ts` checks them:
+ *   1. It is all inside `prefers-reduced-motion: no-preference`.
+ *   2. A reaction starts and ends at rest: its keyframes have no `from`, so one that
+ *      stalls or never runs leaves the element exactly where it belongs. An arrival may
+ *      have a `from`, and then it only moves (DESIGN §7).
+ *   3. No opacity, and no scale on anything that holds a control.
+ *
+ * `--spring` overshoots once. It is for things that react; things that travel keep §7's
+ * one easing. */
+@media (prefers-reduced-motion: no-preference) {
+  :root { --spring: cubic-bezier(.3, 1.7, .5, 1); }
+
+  /* ── Keys ── They already go down under a thumb; now they come back up with it. */
+  .key {
+    transition: transform .28s var(--spring), box-shadow .28s var(--spring),
+      background-color .18s, border-color .18s, color .18s;
+  }
+  .key:active:not(:disabled) { transition-duration: .06s; }
+
+  /* ── A checked answer ── Right hops, wrong shakes its head, and the tick is written. */
+  [data-verdict='right'] { animation: hop .52s cubic-bezier(.3,.7,.3,1); }
+  [data-verdict='wrong'] { animation: shake .4s ease-in-out; }
+  [data-verdict] .lucide-check path, .written .lucide-check path, .lucide-check.written path {
+    stroke-dasharray: 24; animation: written .34s .08s cubic-bezier(.4,0,.2,1);
+  }
+
+  /* ── The run ── The session's bar springs to its new length, a tally mark jumps. */
+  .bar-spring { transition: width .5s var(--spring); }
+  .tally-in { animation: tally .42s cubic-bezier(.3,.7,.3,1); }
+
+  /* ── Tabs ── Each icon does what it is a picture of when you arrive. */
+  [data-nav][aria-current='page'] .tab-icon { animation: tab-lift .46s cubic-bezier(.3,.7,.3,1); }
+  [data-nav='session'][aria-current='page'] .tab-icon { animation-name: tab-toss; animation-duration: .6s; }
+  [data-nav='words'][aria-current='page'] .tab-icon { animation-name: tab-turn; }
+  [data-nav='exam'][aria-current='page'] .tab-icon { animation-name: tab-stamp; }
+  [data-nav='progress'][aria-current='page'] .tab-icon { animation-name: tab-climb; }
+
+  /* ── A page arriving ── Its rows rise together from different depths, as the welcome
+     does (`.greet-in`): depth from distance, so no row waits for another. */
+  .route-in > :not(.isolate) > * { animation: rise .48s cubic-bezier(.2,.8,.2,1); --rise: 44px; }
+  .route-in > :not(.isolate) > :nth-child(1) { --rise: 6px; }
+  .route-in > :not(.isolate) > :nth-child(2) { --rise: 12px; }
+  .route-in > :not(.isolate) > :nth-child(3) { --rise: 18px; }
+  .route-in > :not(.isolate) > :nth-child(4) { --rise: 26px; }
+  .route-in > :not(.isolate) > :nth-child(5) { --rise: 35px; }
+
+  /* ── Progress ── Rings and bars grow to where they stand, from a tenth, never nothing. */
+  .ring-fill { animation: ring .9s cubic-bezier(.32,.72,0,1); }
+  .fill-in { transform-origin: left; animation: fill .8s cubic-bezier(.32,.72,0,1); }
+
+  /* ── What next ── The one suggested step nods three times, then keeps still. A light
+     crosses the key twice. Nothing loops for ever beside something to read. */
+  .beckon { animation: beckon 1.1s 1s 3 ease-in-out; }
+  .gleam {
+    background-image: linear-gradient(105deg, transparent 42%, rgb(255 255 255 / .6) 50%, transparent 58%);
+    background-size: 260% 100%; background-position: 130% 0; background-repeat: no-repeat;
+    animation: gleam 1s 1.1s 2 ease-in-out;
+  }
+
+  /* ── A finish ── The stamp comes down from the hand and the page takes the blow. */
+  .stamp-in { animation: stamp-down .5s cubic-bezier(.5,0,.3,1); }
+  .thud { animation: thud .34s .27s ease-out; }
+
+  /* ── The save ── */
+  .feed-actions [aria-pressed='true'] svg { animation: hop .5s cubic-bezier(.3,.7,.3,1); }
+
+  /* ── The feed ── A word assembles as it is scrolled in: the picture leans upright
+     and each line catches up with the one above. Driven by the scroll itself, so it runs
+     exactly as fast as the thumb. Transforms only: the pen stroking the article was tried
+     here, and repainting it on every frame dropped frames on a slowed-down processor. A
+     browser without scroll timelines gets the feed as it was. */
+  @supports (animation-timeline: view()) and (animation-range: entry) {
+    .feed-slot[data-word] { view-timeline: --slot block; }
+    .feed-slot[data-word] [data-tour='feed-word'] > :is(p, .feed-pic, .feed-actions) {
+      animation: rise linear both; animation-timeline: --slot; animation-range: entry 0% entry 100%;
+    }
+    .feed-slot[data-word] [data-tour='feed-word'] > .feed-pic { animation-name: lean; }
+    .feed-slot[data-word] [data-tour='feed-word'] > p { --rise: 70px; }
+    .feed-slot[data-word] [data-tour='feed-word'] > p[lang] { --rise: 120px; }
+    .feed-slot[data-word] [data-tour='feed-word'] > .feed-actions { --rise: 170px; }
+  }
+}
+
+@keyframes hop { 28% { transform: translateY(-10px) rotate(-1.2deg); } 58% { transform: translateY(0); } 76% { transform: translateY(-3px); } }
+@keyframes shake { 18% { transform: translateX(-7px); } 40% { transform: translateX(6px); } 62% { transform: translateX(-4px); } 82% { transform: translateX(2px); } }
+@keyframes written { from { stroke-dashoffset: 16; } }
+@keyframes tally { 35% { transform: scaleY(2.6); } 70% { transform: scaleY(.8); } }
+@keyframes tab-lift { 35% { transform: translateY(-5px); } 70% { transform: translateY(1px); } }
+@keyframes tab-toss { 40% { transform: translateY(-9px) rotate(-18deg); } 72% { transform: translateY(1px) rotate(4deg); } }
+@keyframes tab-turn { 45% { transform: rotate(90deg); } 46% { transform: rotate(-90deg); } }
+@keyframes tab-stamp { 30% { transform: translateY(-6px) rotate(-10deg); } 55% { transform: translateY(2px); } }
+@keyframes tab-climb { 40% { transform: translate(3px, -5px); } 72% { transform: translate(-1px, 1px); } }
+@keyframes rise { from { transform: translateY(var(--rise, 12px)); } }
+@keyframes lean { from { transform: translateY(40px) rotate(-9deg); } }
+@keyframes ring { from { stroke-dasharray: 10 200; } }
+@keyframes fill { from { transform: scaleX(.1); } }
+@keyframes beckon { 40% { transform: translateY(-5px); } 70% { transform: translateY(1px); } }
+@keyframes gleam { from { background-position: 130% 0; } to { background-position: -30% 0; } }
+@keyframes stamp-down { from { transform: translateY(-34px) rotate(-20deg) scale(2.1); } 55% { transform: rotate(-5deg) scale(.92); } 75% { transform: rotate(-8deg) scale(1.04); } }
+@keyframes thud { 25% { transform: translateY(5px); } 60% { transform: translateY(-2px); } }

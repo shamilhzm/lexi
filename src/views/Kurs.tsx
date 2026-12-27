@@ -13,7 +13,7 @@
 // Nothing is locked. The marked unit is a suggestion — the first one whose words
 // are not yet mostly known — exactly the rule the old syllabus path kept.
 import { useEffect, useState } from 'react';
-import { AnimatePresence } from 'motion/react';
+import { AnimatePresence, motion } from 'motion/react';
 import { Check, ChevronRight, GraduationCap, Play } from 'lucide-react';
 import { unitsFor, unitCards, lessonsOf, nextUnit, nextLesson, UNIT_BY_ID, PRELUDES, type Unit } from '../data/course.ts';
 import { CHAPTERS, FILM_INDEX } from '../data/course-index.ts';
@@ -113,9 +113,13 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
       <div role="tablist" aria-label="Level" className="flex gap-[min(0.375rem,6px)] mb-5">
         {ALL_LEVELS.map((l) => (
           <button key={l} role="tab" aria-selected={l === level} onClick={() => onLevel(l)}
-            className={`tap-44 flex-1 rounded-full h-10 font-mono text-[length:min(0.875rem,18px)] leading-[normal] font-bold transition-colors
-              ${l === level ? 'bg-key text-key-ink' : 'glass text-dim hover:text-txt'}`}>
-            {l}
+            className={`tap-44 relative flex-1 rounded-full h-10 font-mono text-[length:min(0.875rem,18px)] leading-[normal] font-bold transition-colors
+              ${l === level ? 'text-key-ink' : 'glass text-dim hover:text-txt'}`}>
+            {/* One highlighter mark that slides between the levels, as in the tab bar. It is
+                inert: the button is the control, and it never moves (DESIGN §7). */}
+            {l === level && <motion.span layoutId="kurs-level" aria-hidden className="absolute inset-0 rounded-full bg-key"
+              transition={{ type: 'spring', stiffness: 480, damping: 34 }} />}
+            <span className="relative">{l}</span>
           </button>
         ))}
       </div>
@@ -130,11 +134,11 @@ export default function Kurs({ level, unit, onLevel, onUnit, onToday, onStudy }:
           {main.length} units · {fmt(lessons)} lessons · about {hours(minutes)} the first time through, then reviews in Heute
         </p>
         <div className="h-1.5 rounded-full bg-panel2 mt-2 overflow-hidden" aria-hidden>
-          <div className="h-full bg-green" style={{ width: `${pct}%` }} />
+          <div key={level} className="h-full bg-green fill-in" style={{ width: `${pct}%` }} />
         </div>
         {suggested && (
           <button onClick={() => onUnit(suggested.id)}
-            className="tap-44 mt-3.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
+            className="tap-44 mt-3.5 w-full inline-flex items-center justify-center gap-2 rounded-full key bg-key gleam text-key-ink font-semibold px-5 min-h-12 py-2 active:scale-[0.98] transition">
             <GraduationCap size={16} className="shrink-0" />
             {/* Wraps rather than truncates: at an accessibility text size the unit's
                 name was cut to *Weiter: Be…*, which is the half that says where. */}
@@ -215,10 +219,10 @@ function UnitRow({ n, unit, next, onOpen }: { n: number; unit: Unit; next: boole
     <li className={next ? 'bg-[color-mix(in_srgb,var(--color-accent)_7%,transparent)]' : ''}>
       <button onClick={onOpen} className="w-full px-3 sm:px-5 py-4 flex gap-3.5 text-left hover:bg-panel2 active:bg-panel2 transition-colors">
         {/* The unit number in a ring that fills as its words become known. */}
-        <span className="relative grid place-items-center w-[44px] h-[44px] flex-shrink-0" aria-hidden>
+        <span className={`relative grid place-items-center w-[44px] h-[44px] flex-shrink-0${next ? ' beckon' : ''}`} aria-hidden>
           <svg viewBox="0 0 44 44" className="absolute inset-0 -rotate-90">
             <circle cx="22" cy="22" r="19" fill="none" stroke="var(--color-line)" strokeWidth="3" />
-            <circle cx="22" cy="22" r="19" fill="none" stroke="var(--color-green)" strokeWidth="3"
+            <circle className="ring-fill" cx="22" cy="22" r="19" fill="none" stroke="var(--color-green)" strokeWidth="3"
               strokeDasharray={`${(2 * Math.PI * 19 * k).toFixed(1)} 200`} strokeLinecap="round" />
           </svg>
           {done ? <Check size={16} className="text-green" /> : <span className="font-mono text-sm font-bold">{n}</span>}

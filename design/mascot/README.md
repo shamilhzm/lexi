@@ -18,8 +18,8 @@ never wear the same clothes (VISION, *Two layers*), the mascot included.
 
 ## How she is built
 
-One source, [`scripts/pages/gans.ts`](../../scripts/pages/gans.ts). It is a pure function
-that returns SVG, and `node scripts/pages/gans.ts --write` redraws every file in this
+One source, [`src/lib/gans.ts`](../../src/lib/gans.ts), shared by the app and the pages. It is
+a pure function that returns SVG, and `node scripts/pages/gans.ts --write` redraws every file in this
 folder.
 
 - **The Heft's materials and nothing else** *(2026-11-26)*. The study card's white for
@@ -65,6 +65,7 @@ and from the panel's ruling that a mascot appears at milestones and nowhere else
   with her head.
 - **`public/og-gans.jpg`**, the picture a link to `/about` unfurls as
   (`npm run og:gans`).
-- **Inside the app, nowhere yet**, apart from a link in Profile. Where she may appear
-  there is VISION open decision 3c, and the panel's answer stands until it is decided:
-  at milestones, and nowhere else.
+- **Inside the app, at a finish** *(2026-12-27)*: a session done, a quiz passed, a level
+  found by the placement test (`src/components/GansWalk.tsx`). She walks in, hops, flaps
+  and says nothing. That follows the panel's answer, at milestones and nowhere else, which
+  stands until the owner decides VISION open decision 3c.

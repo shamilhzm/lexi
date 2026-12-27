@@ -55,6 +55,7 @@ import { GenderTerm, InkedArticle } from '../components/Reveal.tsx';
 import { cardForTerm } from '../data/byTerm.ts';
 import { gruss, tageszeit } from '../data/gruss.ts';
 import { flyToUeben } from '../lib/flight.ts';
+import { throwSnips } from '../lib/lively.ts';
 import { freqRankOf } from '../lib/freq.ts';
 import Heft from '../components/Heft.tsx';
 import Hear from '../components/Hear.tsx';
@@ -635,7 +636,7 @@ function ReadySlot({ ready, onStart }: { ready: Ready; onStart: () => void }) {
             <p className="text-sm text-dim mt-1 mb-6">
               {parts} · about {estimateMinutes(n)} min
             </p>
-            <Button onClick={onStart}><Play size={14} /> Learn them now</Button>
+            <Button className="gleam" onClick={onStart}><Play size={14} /> Learn them now</Button>
             <p className="text-dim text-2xs mt-5">Back from the session brings you to this spot.</p>
           </>
         ) : (
@@ -701,7 +702,7 @@ function Welcome({ onStart, onOpen }: { onStart: () => void; onOpen: (w: Word) =
           <b lang="de" translate="no" className="font-semibold">Üben</b> brings it back before you’d forget.
         </p>
 
-        <Button onClick={onStart}><Play size={14} /> Learn ten words now</Button>
+        <Button className="gleam" onClick={onStart}><Play size={14} /> Learn ten words now</Button>
         <p className="text-dim text-2xs mt-5 flex items-center justify-center gap-1.5">
           <ChevronDown size={13} aria-hidden /> or just scroll
         </p>
@@ -757,6 +758,9 @@ function Slot({ word, at, version, onInfo, onDrill, onAnnounce, onSaved, watch }
     haptic(now ? 'grade' : 'wrong');
     // The marked word drops into Üben's tab (lib/flight.ts): where it goes, shown.
     const hw = now ? document.getElementById(`hw-${word.id}`) : null;
+    // And the bookmark that sent it throws a few yellow snips.
+    const mark = hw?.closest('section')?.querySelector('button[aria-pressed]');
+    if (mark) throwSnips(mark, { n: 8, reach: 46, pen: 'var(--color-key)' });
     if (hw) flyToUeben(hw.querySelector('.swash:last-child') ?? hw, word.term.replace(/^(der|die|das)\s+/, ''));
     // Reported upward rather than announced here — the feed owns the one live
     // region. See the `aria-hidden` note below the actions.
@@ -843,7 +847,7 @@ function Slot({ word, at, version, onInfo, onDrill, onAnnounce, onSaved, watch }
             (docs/PICTOGRAMS.md, Part II). Its height gives way first on a short
             screen, so the word, the meaning and the example keep their room, and
             below a legible size it goes, with its gap (`heftOn`). */}
-        <Heft id={word.id} className="w-full" style={{ marginBottom: heftOn('0.75rem') }} width={heftOn(HEFT_FIT)} px={260} />
+        <Heft id={word.id} className="feed-pic w-full" style={{ marginBottom: heftOn('0.75rem') }} width={heftOn(HEFT_FIT)} px={260} />
 
         {/* The headword. `lang="de"` and gender ink on the article — the single
             most useful mark on a German card, and the reason this is not just a

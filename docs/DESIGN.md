@@ -676,6 +676,37 @@ the loop is shown as it happens.
   and the motion test carried an exemption for it. It is now *Erledigt* with the date,
   pressed in by `.stamp-in`, and the exemption is gone.
 
+### Reactions: the paper answers *(2026-12-27)*
+
+The owner asked for Lexi to come closer to Duolingo's level of animation. What Duolingo
+animates is mostly *replies*: every press, answer and finish gets one at once. Lexi had
+good motion between places and almost none in reply. Reactions are that missing kind. They
+live in `src/lively.css`, `lib/lively.ts` (`components/Snips.tsx`) and
+`components/GansWalk.tsx`.
+
+| The learner | The paper |
+|---|---|
+| answers right | the key hops, the tick is written, paper snips fly from it (in the article's own pen for a gender question) |
+| answers wrong | the key shakes its head once, and nothing more |
+| recalls a card | snips from the card's edge, and the session's bar springs on. A word just met moves only the bar: it was shown, not recalled |
+| finishes a session, passes a test, finds a level | the stamp comes down, the page takes the blow, forty snips fly, and Gans walks in (an exam paper gets all but Gans) |
+| saves a word | the bookmark hops and throws yellow snips, as the word flies to Üben |
+| arrives somewhere | the tab's icon does what it pictures; the page's rows rise from different depths; rings and bars grow |
+| scrolls the feed | the picture leans upright and each line catches up with the one above |
+| wonders what is next | the suggested step nods three times and a light crosses its key twice |
+
+- **A reaction starts and ends at rest.** Its keyframes have no `from`, so a stalled one
+  leaves everything where it belongs. An arrival may have a `from`, and then the safety
+  rule above holds: it moves, it never fades, and it never scales a control.
+- **A second easing, for reactions only:** `--spring` (`cubic-bezier(.3, 1.7, .5, 1)`)
+  overshoots once. What travels keeps the one easing of the scale.
+- **Nothing loops for ever, and nothing waits.** The longest is over in under five seconds,
+  no reaction delays the next question, and none is on the boot path.
+- **A reaction may not claim more than the event did.** No snips for a self-grade on a
+  first sight, none for a session skipped to its end, none for a failed test.
+- **Reduced motion gets none of it**, and the same page. `lib/lively.test.ts` holds all
+  of this except the last sentence of the rule before, which is the caller's to keep.
+
 ## 8. Two moods, one room
 
 > **Rewritten 2026-09-05.** This section was called *Two rooms* and its rule was that
